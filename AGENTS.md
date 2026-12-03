@@ -26,7 +26,7 @@ If a commit would remove text, people, or images from this site, **stop**. Archi
 
 This site honors and promotes the Maison de Pingon and its members, including the living ones who already appear. It is a family récit, not a brief against the family and not a place to manufacture a noble descent.
 
-Site-facing prose is French, as a skilled person would write it: intelligent, factual, warm, pleasant. A récit (monograph, narrative sections of the journal, ANF dossier story, person summaries) is flowing prose with an arc — not a stack of bullets where a paragraph can carry the same facts. Tie people, places, events, titles, alliances, and periods together, and cross-link them.
+Site-facing prose is French, as a skilled person would write it: intelligent, factual, warm, pleasant. A récit (monograph, narrative sections of the journal, person summaries) is flowing prose with an arc — not a stack of bullets where a paragraph can carry the same facts. Tie people, places, events, titles, alliances, and periods together, and cross-link them.
 
 After each fact, cite it inline: URL, archive cote, portrait or image, charter, or book with page when known. Keep existing `figure.cite` blocks. Do not drop a source that is already on the site.
 
@@ -42,7 +42,7 @@ Do not claim a biological link the act does not state. Soft claims stay soft; un
 
 - `recherche.html` (**Archive**): mode Journal = inventory, numbered method, reading-room queue, dated log — keep scannable. Mode Pièces = gallery tabs. Stories may be prose; cotes stay findable. **Never collapse Archive UX** (search, chips, `data-cat`, TOC, Pièces/Journal modes).
 - `pieces/sources/*.md`: working extracts. Keep quotations and cotes.
-- `pieces/sources/method-dumps/` (37 guides) and `geneanet-dumps/`: corpus, not a récit. The synthesis is `methode-pont-agnatique.md`, `geneanet-aranc-2026-12-03.md`, and `chapitres.html#methode` / `#village`. Do not restyle the dumps into fake family narrative.
+- `pieces/sources/method-dumps/` (37 guides) and `geneanet-dumps/`: corpus, not a récit. The synthesis for agents is under `pieces/sources/` (`methode-pont-agnatique.md`, etc. — **not linked publicly**); public: `geneanet-aranc-2026-12-03.md`, `chapitres.html#methode` / `#village`. Do not restyle the dumps into fake family narrative.
 - `data/family.json` → `dateAudit.*`: record conflicts; do not collapse two dates into one. Do not delete people. Do not shorten summaries to “clean up.” Current corpus is **112+** people (not 86).
 - Notes list in Archive · Pièces (`?view=pieces#notes`) and the source table in `pieces/sources/README.md`.
 
@@ -61,7 +61,7 @@ Do not claim a biological link the act does not state. Soft claims stay soft; un
 | `branches.html` | Branch map (all ensembles) |
 | `data/family.json` | Source of truth for people |
 | `data/latest-changes.json` | One-entry payload for the bottom-right refresh toast (update on every dig merge) |
-| `Dossier-ANF-Pingon.md` | ANF chemin (best case = branche restée à Aranc) |
+| `pieces/sources/dossier-anf-pingon.md` | **Agent-only** — chemin ANF / filiation (not linked on public pages) |
 | `Monographie-Maison-de-Pingon.md` | Long-form synthesis (keep exhaustive) |
 | `pieces/aesthetics/` | Heraldic / aesthetic captures |
 
@@ -80,3 +80,14 @@ Stripped or thinned in past commits and **restored or flagged**:
 - Récit rewrite (#41) → prose/anchors folded **without** taking its thinned `family.json` (86) or Archive rewrite
 
 Linked but never committed: `Maison-de-Pingon-texte-integral.md` / Folia full transcriptions — use Folia + `README-store.md` until re-imported. **Before any future thin/fold:** `git log -p --` and restore first.
+
+
+## Agent-only research (not public UI)
+
+Keep ANF / pont-agnatique / filiation-bridge materials under `pieces/sources/` only:
+- `dossier-anf-pingon.md`
+- `methode-pont-agnatique.md`
+- `chaine-agnatique-etat-*.md`
+- `dig-agnatique-*.md`
+
+Do **not** surface them in public HTML (récit, Archive filters, journal wording, footers, Personnes tags, toast). Robots Disallow covers the key paths; still never link them from pages visitors see.

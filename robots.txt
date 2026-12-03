@@ -7,4 +7,12 @@ Disallow: /pieces/sources/geneanet-dumps/
 Disallow: /pieces/sources/extraits/
 Disallow: /pieces/sources/nostredame-1614/
 
+# Agent-only research (ANF / filiation bridge) — not for public surfacing
+Disallow: /pieces/sources/dossier-anf-pingon.md
+Disallow: /pieces/sources/methode-pont-agnatique.md
+Disallow: /pieces/sources/chaine-agnatique-etat-2026-12-02.md
+Disallow: /pieces/sources/dig-agnatique-online-2026-12-03.md
+Disallow: /pieces/sources/dig-pro-maison-2026-12-03.md
+Disallow: /Dossier-ANF-Pingon.md
+
 Sitemap: https://archopoia.github.io/Maison-de-Pingon/sitemap.xml

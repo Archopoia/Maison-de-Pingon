@@ -1090,8 +1090,7 @@
       "occupation": "Cultivateur",
       "summary": "Il se marie le 22 juin 1789 avec Agathe Pingon. Le corps de l’acte dit « Sr Augustin de pingon ». Il signe « Augustin pingon », sans de. C’est l’ancêtre sûr de la branche vivante.",
       "tags": [
-        "mariage 1789",
-        "clé ANF"
+        "mariage 1789"
       ],
       "parents": [
         "claude-francois",
@@ -1392,7 +1391,7 @@
         "jean-1952"
       ],
       "sources": [
-        "Dossier ANF / monographie familiale",
+        "pieces/sources/dossier-anf-pingon.md",
         "WP Mécalac ; grutiers.net (Pingon / Mécalac)",
         {
           "label": "grutiers.net — fabricant Pingon",
@@ -2114,13 +2113,12 @@
       "place": "Aranc",
       "sex": "M",
       "branch": "aranc",
-      "occupation": "Plafond agnatique (père allégué de Jean-Antoine)",
-      "summary": "Père allégué de Jean-Antoine Pingon. Parents inconnus. Plafond agnatique actuel de la ligne vivante — à confirmer sur le contrat Rivat (AD Ain 3 E 1774), pas sur un arbre public. Distinct du greffier Jean × Nalliod et du Jean × Maygre 1662. Id technique historique jean-pigoz conservé pour les ancres.",
+      "occupation": "Père allégué de Jean-Antoine",
+      "summary": "Père allégué de Jean-Antoine Pingon. Parents inconnus. Plafond actuel de la ligne vivante — à confirmer sur le contrat Rivat (AD Ain 3 E 1774), pas sur un arbre public. Distinct du greffier Jean × Nalliod et du Jean × Maygre 1662. Id technique historique jean-pigoz conservé pour les ancres.",
       "tags": [
         "dubreuil",
         "lucile1950",
         "graphie BMS (side note)",
-        "plafond agnatique",
         "à colliger"
       ],
       "parents": [],
@@ -2824,7 +2822,7 @@
       "sex": "M",
       "branch": "collateral",
       "occupation": "",
-      "summary": "Il est le fils de Claude et de Savey. Il épouse Jeanne Galeroz en 1682, et Benoite Pingon Mathieu en 1696. Les parents de Benoite manquent chez dubreuil. Une alliance avec la souche Mathieu et Jean-Antoine est possible. La descendance compte François, né en 1698, et d’autres. C’est un pont d’alliance à l’intérieur des Pingon, pas une preuve agnatique vers 1424.",
+      "summary": "Il est le fils de Claude et de Savey. Il épouse Jeanne Galeroz en 1682, et Benoite Pingon Mathieu en 1696. Les parents de Benoite manquent chez dubreuil. Une alliance avec la souche Mathieu et Jean-Antoine est possible. La descendance compte François, né en 1698, et d’autres. C’est un pont d’alliance à l’intérieur des Pingon, pas une preuve de filiation vers 1424.",
       "tags": [
         "dubreuil",
         "1696",
@@ -3566,7 +3564,7 @@
       "sex": "M",
       "branch": "collateral",
       "occupation": "Capitaine / sergent d’Annecy ; industriel (clouterie hydraulique, Maison Pingon)",
-      "summary": "Figure du XVIIe siècle liée à la Maison Pingon d’Annecy (21 rue Jean-Jacques Rousseau). D’après le panneau patrimonial et Lake Annecy Story : transforme la maison Suchet en clouterie vers 1637, avec roues sur le Thiou ; litige d’eau avec le couvent Sainte-Catherine ; activité industrielle jusqu’à la fin du XVIIIe. Rattachement agnatique à Cusy/Prangin ou aux Pingon d’Aranc : non prouvé — carte collatérale.",
+      "summary": "Figure du XVIIe siècle liée à la Maison Pingon d’Annecy (21 rue Jean-Jacques Rousseau). D’après le panneau patrimonial et Lake Annecy Story : transforme la maison Suchet en clouterie vers 1637, avec roues sur le Thiou ; litige d’eau avec le couvent Sainte-Catherine ; activité industrielle jusqu’à la fin du XVIIIe. Rattachement généalogique à Cusy/Prangin ou aux Pingon d’Aranc : non prouvé — carte collatérale.",
       "tags": [
         "Annecy",
         "Maison Pingon",
@@ -3779,15 +3777,15 @@
       "pierre-joseph": {
         "birth": "Lyon",
         "death": "Veyrier-du-Lac",
-        "source": "Dossier ANF"
+        "source": "Notes de travail"
       },
       "jean-1952": {
         "birth": "Annecy",
-        "source": "Dossier ANF"
+        "source": "Notes de travail"
       },
       "jean-louis": {
         "birth": "Aranc",
-        "source": "Dossier ANF, requête 1906"
+        "source": "Requête 1906"
       },
       "alexis-1702": {
         "birth": "Aranc",

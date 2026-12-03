@@ -28,9 +28,9 @@ Images JPEG, 100 dpi, en gris : `small/{preuves,m21,m22,gene}/`.
 3. **Mémoires.** Guichenon demande la preuve littérale du chancelierat de Guillaume ; réponse = carte parchemin + inventaire Cusy + Nostradamus → **à colliger**, pas à effacer.
 4. **Pingone ≠ Pignone.** BnF : Pingon/Pingone **DB 525** ; Pignone **DB 524**. Voir [`pieces/sources/bnf-cabinet-titres-pingon.md`](./pieces/sources/bnf-cabinet-titres-pingon.md).
 
-## Texte / monographie / ANF
+## Texte / monographie
 
 - Transcriptions Folia : référencées ci-dessus (`transcriptions/` dans le store Folia d’origine — à réimporter si absentes du dépôt). Aperçus JPEG dans `pieces/guichenon/`.
 - [`Monographie-Maison-de-Pingon.md`](./Monographie-Maison-de-Pingon.md). Synthèse **exhaustive** (restaurée).
-- [`Dossier-ANF-Pingon.md`](./Dossier-ANF-Pingon.md). Chemin ANF — branche restée à Aranc (hypothèse de travail).
+- - Notes ANF / filiation : `pieces/sources/dossier-anf-pingon.md` (**agent-only**, non lié depuis les pages).
 - [`AGENTS.md`](./AGENTS.md). Conventions agents.

@@ -1,8 +1,8 @@
 {
-  "id": "2026-12-03-17h50-voix-neutre",
-  "at": "2026-12-03T17:50:00+01:00",
-  "title": "Voix factuelle — sans kickers",
-  "summary": "Retrait des pastilles hero (kickers) et des formulations d’advocacy (« pro–de Pingon », « meilleur cas », « lecture favorable ») sur les pages publiques.",
-  "href": "branches.html",
-  "hrefLabel": "Voir Branches"
+  "id": "2026-12-03-18h05-notes-privees",
+  "at": "2026-12-03T18:05:00+01:00",
+  "title": "Notes de travail hors pages publiques",
+  "summary": "Certaines notes de recherche restent dans pieces/sources/ pour les agents, sans lien depuis le récit ni l’Archive.",
+  "href": "recherche.html",
+  "hrefLabel": "Archive"
 }
