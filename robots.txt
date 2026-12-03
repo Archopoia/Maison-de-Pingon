@@ -1,0 +1,10 @@
+User-agent: *
+Allow: /
+
+# Working notes / dumps — keep crawl light
+Disallow: /pieces/sources/method-dumps/
+Disallow: /pieces/sources/geneanet-dumps/
+Disallow: /pieces/sources/extraits/
+Disallow: /pieces/sources/nostredame-1614/
+
+Sitemap: https://archopoia.github.io/Maison-de-Pingon/sitemap.xml
