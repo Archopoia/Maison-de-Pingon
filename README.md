@@ -22,9 +22,9 @@ Site statique **pro–de Pingon** : maximiser toute information utile sur la mai
 ## Live
 
 - https://archopoia.github.io/Maison-de-Pingon/ (dedicated public repo, Pages at root)
-
-One-time: **GitHub → Settings → Pages → Deploy from a branch → `main` / (root)** — same as `villa-caroline`.
 - Récit · Chapitres · Arbre · Personnes · Branches · Archive
+
+**One-time:** GitHub → Settings → Pages → Deploy from a branch → `main` / (root) — same as `villa-caroline`.
 
 ## Verdict (meilleur cas, 2026-12-03)
 
