@@ -21,6 +21,6 @@ Commune de Saint-Romain-en-Gier, notice [Louis Pingon (1894–1944)](https://sai
 - Lombard Déaux, 2012 : *« Le dernier seigneur de Givors : Gaspard de Pingon de Prangin »* (USHR, *Givors et sa région*). À lire en salle.
 - Fonds des Archives du Rhône, **1E2333–2336**, baronnie de Givors. Voir `givors-baronie-1e2333-note.md`.
 
-## Lecture pour Aranc (meilleur cas)
+## Lecture pour Aranc
 
-Même schéma documenté ailleurs : **patronyme Pingon + particule + appui d’un Gaspard titré**. Lecture favorable : un Prangin **reconnaît et aide** un porteur du nom — mémoire de maison, pas simple homonymie de hasard. Contre Noticia « famille homonyme non noble », c’est un **indice de solidarité onomastique**. Cela ne remplace pas le pont père→fils des Pigoz vers François (1424) ; cela le rend **plus crédible** à tester en salle.
+Même schéma documenté ailleurs : **patronyme Pingon + particule + appui d’un Gaspard titré**. Lecture : un Prangin **reconnaît et aide** un porteur du nom — mémoire de maison, pas simple homonymie de hasard. Contre Noticia « famille homonyme non noble », c’est un **indice de solidarité onomastique**. Cela ne remplace pas le pont père→fils des Pigoz vers François (1424) ; cela le rend **plus crédible** à tester en salle.

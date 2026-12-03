@@ -2,7 +2,7 @@
 
 Mise à jour : 3 déc. 2026 ~15h45 (Europe/Paris).
 
-Site **pro-maison**, faits sourcés. Lecture privilégiée : **souche aixoise** (Henry / Bermond Equessery 1332 / Louis & Peyret Germi 1337 / Guillaume) que Filiberto, Guichenon 27-23 et l’arrêt 1779 retiennent — branche `savoy-tradition` — **plus** un bras bugiste–savoisien (Aranc → Pierre → Cusy / Prangin / Dôle / Pigoz). Foras IV (Poncin) et Mareschal sont d’autres lectures, à colliger ; pas besoin de les qualifier. On assemble **tous** les indices positifs, y compris face à Noticia « homonyme non noble ». Prochaines salles : originaux 1332/1337 (AD13 / Turin) ; maillon père→fils 1424–1644 (Rivat, Barbier, 1E2328).
+Faits sourcés. Lecture documentée : **souche aixoise** (Henry / Bermond Equessery 1332 / Louis & Peyret Germi 1337 / Guillaume) que Filiberto, Guichenon 27-23 et l’arrêt 1779 retiennent — branche `savoy-tradition` — **plus** un bras bugiste–savoisien (Aranc → Pierre → Cusy / Prangin / Dôle / Pigoz). Foras IV (Poncin) et Mareschal sont d’autres lectures, à colliger ; pas besoin de les qualifier. On assemble **tous** les indices positifs, y compris face à Noticia « homonyme non noble ». Prochaines salles : originaux 1332/1337 (AD13 / Turin) ; maillon père→fils 1424–1644 (Rivat, Barbier, 1E2328).
 
 ## 1. Souche Aix + bras Bugey
 

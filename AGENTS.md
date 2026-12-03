@@ -1,13 +1,13 @@
 # AGENTS — Maison de Pingon site
 
-This repository is the **pro–de Pingon** family website. Future agents must treat it as an **information maximizer** for the house, not a minimizer or skeptic’s brief.
+This repository is the **Maison de Pingon** family website. Future agents must treat it as an **information maximizer** for the house (additive, never thin), while keeping **site-facing prose factual and non-advocacy** — no « pro–de Pingon », « meilleur cas », or « lecture favorable » labels on public pages.
 
 Published at <https://archopoia.github.io/Maison-de-Pingon/> (for example `monographie.html#aranc`). Site lives at the repository root (dedicated public repo). Static files, no Jekyll (`.nojekyll`). French. **Public** GitHub Pages (indexable: `robots.txt`, `sitemap.xml`, Open Graph).
 
 ## Standing rules (do not weaken)
 
 1. **Maximize information.** Never delete or thin family history, traditions, titles, feats, dig notes, images, or Geneanet/archive leads to “simplify.” Additive edits only. If a rewrite is needed, **restore prior detail first**, then reframe.
-2. **Pro–de Pingon.** While remaining truthful about what is sourced vs tradition vs piste, **read every convergence in the family’s favor.** Other readings (Mareschal, Foras, Noticia, “homonyme”) are just alternative perspectives — cite them when useful, without combat framing or “not the site’s voice” disclaimers.
+2. **Factual site voice.** Stay truthful about sourced vs tradition vs piste. Cite convergences and alternative readings (Mareschal, Foras, Noticia, « homonyme ») without advocacy labels or combat framing. Soft claims stay soft.
 3. **Aix is the stem.** Guichenon 27-23 / Filiberto / arrêt 1779 (Henry, Bermond Equessery 1332, Louis & Peyret Germi 1337, Guillaume, Aix 1566) is the house’s antiquity — treat it as true unless an original contradicts it. Malte / La Motte / Aranc are the Bugey–Savoie terrain of the cadettes and the living line. Foras / Mareschal may offer another take; keep them as sources to collate, not as foes. Do not call Aix a “greffe,” “légende,” or “mere memory.”
 4. **All branches stay visible.** Antiquité, nobles Aranc, Cusy–Prangin, Dôle, Aranc vivante, collatéraux — tree canvas shows **all** by default; Personnes lists all.
 5. **Proofs always filled.** New PDFs, Folia crops, screenshots → `pieces/` + Archive mode **Pièces** (`recherche.html?view=pieces` tabs) + `pieces/sources/` note + README catalog. See `pieces/sources/pingon-preuves-always-fill.md`. (`preuves.html` redirects there.)

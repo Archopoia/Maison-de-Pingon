@@ -4,13 +4,13 @@
 
 ---
 
-## Conclusion — meilleur cas pour la maison
+## Conclusion — état des sources
 
 Il a existé une maison noble **de Pingon** en Savoie. Elle sort d’**Aranc** (fonds Prangin), passe par La Motte, Cusy, Prangin et Sallenôves. Les pièces la documentent solidement, du XVe siècle jusqu’à la fin de l’Ancien Régime.
 
 Les porteurs vivants du nom — Jean, Pierre et Hugues « de Pingon », descendants de Pierre-Joseph (1922–1988) — sont la lignée d’**Aranc**, au Bugey. Meilleure lecture : **branche restée au village d’origine**, pas une invention moderne. Aux XVIIIe et XIXe siècles : cultivateurs, artisans, notables locaux (*Depingon écuyer* 1790). Puis mécanicien, ingénieur, Mécalac. La particule figure déjà dans le registre paroissial d’Aranc le **22 juin 1789** (*de pingon*). Elle disparaît de l’état civil après la Révolution. Une **rectification** à Belley en **1906** (abbé Jean Julien Pingon, grand-oncle de Pierre-Joseph) la réintroduit. Au XXe siècle, usage continu (tombes, presse, civil). Une ordonnance de 1975 est parfois invoquée pour « DE PINGON » — **pièce à retrouver**.
 
-**Pour l’ANF aujourd’hui.** Le faisceau (origine Aranc du fonds, Pierre secrétaire → Cusy, chapelle Saint-Michel, Dôle fondatrice, B 12140, particule 1789) est **favorable**. Il manque encore le maillon père→fils 1424–1644 (et la collation Joseph 1725) exigé par l’article 3. Un dépôt est **prématuré** tant que Rivat / Barbier / 1E2328 physique n’ont pas été lus — pas parce que le dossier serait vain, mais parce que la pièce décisive est encore en salle. Objectif : fermer ce maillon.
+**Pour l’ANF aujourd’hui.** Le faisceau (origine Aranc du fonds, Pierre secrétaire → Cusy, chapelle Saint-Michel, Dôle fondatrice, B 12140, particule 1789) est **documenté**. Il manque encore le maillon père→fils 1424–1644 (et la collation Joseph 1725) exigé par l’article 3. Un dépôt est **prématuré** tant que Rivat / Barbier / 1E2328 physique n’ont pas été lus — pas parce que le dossier serait vain, mais parce que la pièce décisive est encore en salle. Objectif : fermer ce maillon.
 
 ---
 
@@ -98,11 +98,11 @@ Le curé écrit bien la particule dans le corps de l’acte. L’ouverture dit :
 
 Les signatures disent autre chose. L’époux signe **Augustin pingon**. L’épouse signe **agathe pingon**, sans *de*. Au-dessous, le père signe **De Pingon père**, avec une majuscule à *De*. Un témoin signe **NITELON**. Le curé paraphe à part.
 
-Donc la requête de 1906 **ne force pas** le texte du mariage : en juin 1789, le registre paroissial d’Aranc porte **déjà** *de pingon* pour Augustin, Claude François et Agathe. Chronologie gagnée : particule **avant** la Révolution → chute à l’état civil → restauration 1906. Lecture favorable : continuité onomastique nobiliaire locale (*Sr*, *demoiselle*, *de*), à rattacher à la maison titrée par les actes en salle — la particule seule n’est pas l’acte récognitif ANF, mais elle **soutient** le chemin 2 (branche cadette).
+Donc la requête de 1906 **ne force pas** le texte du mariage : en juin 1789, le registre paroissial d’Aranc porte **déjà** *de pingon* pour Augustin, Claude François et Agathe. Chronologie gagnée : particule **avant** la Révolution → chute à l’état civil → restauration 1906. Lecture : continuité onomastique nobiliaire locale (*Sr*, *demoiselle*, *de*), à rattacher à la maison titrée par les actes en salle — la particule seule n’est pas l’acte récognitif ANF, mais elle **soutient** le chemin 2 (branche cadette).
 
 **Complément du 2 décembre 2026, inventaire Jacquet d’Aranc, 1990.** Dès **1790**, le greffe de la curialité du marquisat de Rougemont mentionne un sieur **C.F. Depingon, écuyer**, demeurant à Aranc (litige vs E. Grand de Nantua) — aligné sur Claude François (1729–1799). Un **J.B. Pingon** est juge de paix du canton en 1793–1799. *Depingon*, *écuyer*, offices : **notabilité maximale** de la lignée vivante à la charnière révolutionnaire. Filiation Prangin / Cusy : pièce suivante.
 
-**Parallèle du 2 décembre 2026, Saint-Romain-en-Gier.** Des Pingon (Condrieu → Saint-Romain) portent encore la particule en marge. En **1778**, un Claude Pingon est appuyé par le chanoine **Gaspard de Pingon** (mansionnaire de Givors, Prangin °1718). Lecture favorable : un titré du carton **reconnaît et aide** un porteur du nom — même schéma de mémoire familiale qu’à Aranc (chapelle, legs). La notice municipale reste prudente sur le degré ; Foras IV p. 393–424 reste à colliger.
+**Parallèle du 2 décembre 2026, Saint-Romain-en-Gier.** Des Pingon (Condrieu → Saint-Romain) portent encore la particule en marge. En **1778**, un Claude Pingon est appuyé par le chanoine **Gaspard de Pingon** (mansionnaire de Givors, Prangin °1718). Lecture : un titré du carton **reconnaît et aide** un porteur du nom — même schéma de mémoire familiale qu’à Aranc (chapelle, legs). La notice municipale reste prudente sur le degré ; Foras IV p. 393–424 reste à colliger.
 
 **Relevés payants REGAIN, pour l’Ain, dig8.** **012-B1643**, baptêmes d’Aranc, 1643–1730. **012-M1652**, mariages d’Aranc, 1652–1792. **056a-M1643**, mariages de Boyeux dès 1643. **441-M1665**, mariages de Vieu-d’Izenave, 1665–1902, dont le mariage de 1725. Pour le fonds Prangin, **1E2333–2336**, baronnie de Givors, titres des mansionnaires, 1706–1757.
 
@@ -118,7 +118,7 @@ L’aïeul sûr est Augustin, cultivateur, né en 1761 à Aranc, mort en 1844, m
 
 ---
 
-## Lecture d’ensemble — meilleur cas : héritage villageois à fermer
+## Lecture d’ensemble — héritage villageois à fermer
 
 La maison titrée (Cusy / Prangin) s’efface des listes après la Révolution (éteint Cusy 1819, Foras). À Aranc, la lignée Pingon **continue** — vice-châtelain, chanoine, *Depingon écuyer*, juge de paix, particule 1789, rectification 1906, Mécalac. Meilleure lecture : **branche restée au village d’origine**, pas une greffe opportuniste. Jean Julien (1906) **restaure** une particule déjà présente en 1789 ; ses neveux et petits-neveux la portent. Un « comte » de presse n’a aucune valeur ANF — la force du dossier est ailleurs : fonds « originaire d’Aranc », Pierre secrétaire → Cusy, chapelle, Dôle fondatrice, B 12140.
 
@@ -134,9 +134,9 @@ La question n’est pas « avaient-ils un *de* ? » (oui, 1789) ni « étaient-i
 
 **Autre lecture — 1. Homonymie pure** (Noticia). Le faisceau (origine Aranc, Pierre, chapelle, Dôle fondatrice, patronage Gaspard, particule / *écuyer*) plaide plutôt pour une seule maison.
 
-**Chemin 3 — Noblesse bugiste distincte.** Bugey français depuis **1601** : il faudrait un acte récognitif *propre*. Non produit. Moins favorable que le chemin 2, qui réutilise les actes déjà connus de la maison titrée.
+**Chemin 3 — Noblesse bugiste distincte.** Bugey français depuis **1601** : il faudrait un acte récognitif *propre*. Non produit. Moins direct que le chemin 2, qui réutilise les actes déjà connus de la maison titrée.
 
-**En résumé.** Hypothèse favorable (« ils étaient de la race ») = chemin 2. Il manque l’acte « fils de » (ou équivalent notarial) qui ferme l’auteur. L’ANF tranche sur des pièces ; le site prépare exactement celles-là. Dépôt = **quand** Rivat / Barbier / 1E2328 auront parlé — objectif explicite du dig.
+**En résumé.** Hypothèse de travail (« ils étaient de la race ») = chemin 2. Il manque l’acte « fils de » (ou équivalent notarial) qui ferme l’auteur. L’ANF tranche sur des pièces ; le site prépare exactement celles-là. Dépôt = **quand** Rivat / Barbier / 1E2328 auront parlé — objectif explicite du dig.
 
 ## Ce que l’ANF demanderait — état du chemin
 

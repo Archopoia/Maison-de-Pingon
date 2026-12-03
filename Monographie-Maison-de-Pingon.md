@@ -1,6 +1,6 @@
 # La maison de Pingon — monographie exhaustive (pro-maison)
 
-*Synthèse décembre 2026, **texte intégral restauré**. Pièces Guichenon H 97, arrêt 1779, Malte 1548–49, Foras, Treccani, Blasonario, digs Aranc. Rule: maximize information; read in favor of de Pingon; keep terrain **and** antiquity.*
+*Synthèse décembre 2026, **texte intégral restauré**. Pièces Guichenon H 97, arrêt 1779, Malte 1548–49, Foras, Treccani, Blasonario, digs Aranc. Règle : maximiser l’information sourcée ; distinguer faits, traditions et pistes ; conserver le terrain **et** l’antiquité.*
 
 Récit web : [`monographie.html`](monographie.html). Chapitres tirés de l’archive (Aix, lieux et offices, village à côté de la ligne) : [`chapitres.html`](chapitres.html).
 
@@ -48,7 +48,7 @@ Filiberto devient l’homme fort de la famille. Il fait son droit à Padoue. Il 
 
 Selon le comte de **Mareschal de Luciane**, rapporté par **Muratore**, Filiberto se met à dire qu’il descend des nobles **De Pingon d’Aix**. Or, pendant un voyage en Provence, il aurait rencontré une famille noble appelée **« De Pigono »**. Le nom sonne presque pareil. Il aurait voulu s’y raccrocher. À Aix, dit encore Mareschal, on s’appelait bien *Pigono*, pas Pingon.
 
-Guichenon la reprend. Des chevaliers de Malte la croient encore en **1779**. **Lecture privilégiée pour la maison :** cette mémoire d’ancienneté (Aix / Henry / Bermond) est portée par Filiberto et enregistrée par l’arrêt ; Poncin / La Motte en sont le socle de terrain. On conserve les deux.
+Guichenon la reprend. Des chevaliers de Malte la croient encore en **1779**. **Lecture documentée :** cette mémoire d’ancienneté (Aix / Henry / Bermond) est portée par Filiberto et enregistrée par l’arrêt ; Poncin / La Motte en sont le socle de terrain. On conserve les deux.
 
 Attention. **Pigono d’Aix n’est pas Pignone de Naples**. Ce sont deux histoires différentes. Le calembour phonétique a fait des dégâts.
 

@@ -21,7 +21,7 @@ Mirador, Preuves : https://mirador.scdi-montpellier.fr/?idmanifest=7058&mirador=
 
 Images JPEG, 100 dpi, en gris : `small/{preuves,m21,m22,gene}/`.
 
-## Verdict rapide (pro-maison)
+## Verdict rapide
 
 1. **Preuves de Malte, 1548–49.** Socle de terrain : **Pingon**, paroisse de **La Motte**, mandement de **Chambéry** ; Louys « le Maistre ».
 2. **Généalogie 27-23.** Mémoire d’ancienneté : **Aix**, Henry **1225**, Honorat, association **1566**, **Guillaume** (Bohême / Naples / Nostradame). **Conservée** sur le site (`savoy-tradition`). Aucune graphie Pignone dans 27-23.
@@ -32,5 +32,5 @@ Images JPEG, 100 dpi, en gris : `small/{preuves,m21,m22,gene}/`.
 
 - Transcriptions Folia : référencées ci-dessus (`transcriptions/` dans le store Folia d’origine — à réimporter si absentes du dépôt). Aperçus JPEG dans `pieces/guichenon/`.
 - [`Monographie-Maison-de-Pingon.md`](./Monographie-Maison-de-Pingon.md). Synthèse **exhaustive** (restaurée).
-- [`Dossier-ANF-Pingon.md`](./Dossier-ANF-Pingon.md). Chemin ANF — meilleur cas branche restée à Aranc.
-- [`AGENTS.md`](./AGENTS.md). Règle maximize + pro–de Pingon.
+- [`Dossier-ANF-Pingon.md`](./Dossier-ANF-Pingon.md). Chemin ANF — branche restée à Aranc (hypothèse de travail).
+- [`AGENTS.md`](./AGENTS.md). Conventions agents.

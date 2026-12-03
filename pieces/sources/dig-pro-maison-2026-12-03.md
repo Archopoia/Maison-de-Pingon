@@ -4,7 +4,7 @@ Firecrawl à sec (reset ~14h51 UTC). Dig via WebSearch + curl (Gallica Cloudflar
 
 ## Indices positifs retenus
 
-| Source | Contenu | Lecture favorable |
+| Source | Contenu | Lecture |
 |--------|---------|-------------------|
 | [Blasonario transalpino / subalpino](https://www.blasonariosubalpino.it/Appendices6.html) | **Pingon (de) (Pingone)** : comtes de Sallenove ; barons de Cusy ; seigneurs de Pingon, Prangin, etc. ; Emmanuel-Philibert. Armes : fasce d’or sur azur ; variante Cusy (pointes) ; écartelé 1689 ; sautoir Bologna 1589 ; devise *Soli Deo Gloria* | Confirme **Pingone = même maison** que Foras / Treccani — Pignone de Naples reste dossier parallèle (BnF DB 524) ; titres et armes alignés. **Archive complète** : [`blasonario-appendices6-pingon-2026-12-03.md`](blasonario-appendices6-pingon-2026-12-03.md) + 4 planches |
 | [Rhône médiéval — Saint-Cyr](https://www.rhone-medieval.fr/index.php?chateau=7&dept=69&page=accueil) | Dernier seigneur mansionnaire du château : **chanoine Prangins de Pingon**, 1753–1790 | Renforce la présence titrée lyonnaise (mansionnaires / Givors / Saint-Cyr) jusqu’à la Révolution |

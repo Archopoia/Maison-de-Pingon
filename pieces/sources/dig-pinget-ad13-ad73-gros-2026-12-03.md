@@ -53,7 +53,7 @@
 | Hameau **Pingon** listé sur la commune | moderne | Toponyme vivant | WP ; OSM |
 | Charte *locus / castrum / tenementum Pingon(is)* **avant 1480** | — | **Non trouvée en ligne** | Gallica / FranceArchives / savoie-archives bloqués ou vides ce cycle |
 
-**Lecture critique (pro-maison).** Le cognomen **existe en 1448** (*Pingonis*), **trente-deux ans avant** la construction datée ~1480. Deux scénarios, tous deux favorables au dossier :
+**Lecture critique.** Le cognomen **existe en 1448** (*Pingonis*), **trente-deux ans avant** la construction datée ~1480. Deux scénarios, tous deux utiles au dossier :
 
 1. Le **lieu** Pingon existait déjà ; Louis Ier y bâtit la maison-forte (Malte : né au *lieu et château*).  
 2. La **famille** s’appelait déjà Pingon (Bugey / Poncin) ; le château et le quartier prennent le nom du bâtisseur.

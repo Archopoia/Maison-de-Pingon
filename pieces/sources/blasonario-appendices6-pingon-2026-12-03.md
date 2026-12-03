@@ -32,7 +32,7 @@ Mise à jour : 3 déc. 2026 ~15h30 (Europe/Paris).
 | `blasonario-pingonc1.jpg` | — | *Inquartato, di Pingon antico e di Pingon di Cusy* | **SDF** : stemma di Jacques Sylvestre, barone di Cusy, **1689** |
 | `blasonario-pingonebologna.JPG` | — | *Inquartato in decusse d’oro e d’azzurro, alla fascia d’oro, attraversante, con il capo dei Santi Maurizio e Lazzaro* | arma di **D. Equitus Carolus Manuel d. Pingon Sabaudus**, **1589**, Archiginnasio Bologna, Imago Universitatis **n. 937** |
 
-## Lecture favorable (maison)
+## Lecture (maison)
 
 1. **Pingone = Pingon** : même entrée, mêmes titres (Cusy, Prangin, Sallenove, Pingon…) — aligné Treccani / Foras ; sépare clairement *Pignone* de Naples.  
 2. **Quatre états d’armes** d’une même maison : ancien (fasce) → Cusy (pointes) → écartelé 1689 (Jacques Sylvestre) → sautoir + chef SS. Maurice et Lazare (Charles Emmanuel, Bologna 1589).  

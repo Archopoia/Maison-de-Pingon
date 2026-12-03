@@ -20,7 +20,7 @@ Inventaire AD Rhône **1E2328** (analyse PDF fonds constitués) : vente à *nobl
 
 ## 2. Maison Givaudan — inscription **Apingon** 1798
 
-WP Aranc (patrimoine) : porte de grange, Maison Givaudan — inscription **« Apingon, l’an 6 de la R 1798 VS »**. Lecture favorable : graphie **A Pingon** / Apingon sur bâti d’Aranc un an après *Depingon écuyer* (Jacquet 1790) et neuf ans après *de pingon* (1789). **Onomastique locale**, pas une filiation. À photographier / colliger en mairie ou sur place.
+WP Aranc (patrimoine) : porte de grange, Maison Givaudan — inscription **« Apingon, l’an 6 de la R 1798 VS »**. Lecture : graphie **A Pingon** / Apingon sur bâti d’Aranc un an après *Depingon écuyer* (Jacquet 1790) et neuf ans après *de pingon* (1789). **Onomastique locale**, pas une filiation. À photographier / colliger en mairie ou sur place.
 
 ## 3. Chapelle Saint-Michel (église d’Aranc)
 
