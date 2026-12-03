@@ -1,8 +1,8 @@
 # AGENTS — Maison de Pingon site
 
-This folder is the **pro–de Pingon** family website. Future agents must treat it as an **information maximizer** for the house, not a minimizer or skeptic’s brief.
+This repository is the **pro–de Pingon** family website. Future agents must treat it as an **information maximizer** for the house, not a minimizer or skeptic’s brief.
 
-Published at <https://archopoia.github.io/Maison-de-Pingon/> (for example `monographie.html#aranc`). Site lives at the repository root (dedicated public repo). Static files, no Jekyll (`.nojekyll`). French. `noindex`. **Public** GitHub Pages. The rest of the repository is a wellness app — leave it alone unless asked.
+Published at <https://archopoia.github.io/Maison-de-Pingon/> (for example `monographie.html#aranc`). Site lives at the repository root (dedicated public repo). Static files, no Jekyll (`.nojekyll`). French. `noindex`. **Public** GitHub Pages.
 
 ## Standing rules (do not weaken)
 
