@@ -1,8 +1,8 @@
 {
-  "id": "2026-12-03-18h20-hide-methode",
-  "at": "2026-12-03T18:20:00+01:00",
-  "title": "Notes de travail hors pages publiques",
-  "summary": "Guides et captures de recherche restent sous pieces/ pour les agents, sans onglet ni section publique.",
+  "id": "2026-12-03-18h30-archive-pieces-only",
+  "at": "2026-12-03T18:30:00+01:00",
+  "title": "Archive = pièces",
+  "summary": "L’Archive publique montre la galerie des preuves. Les notes de travail restent hors pages publiques.",
   "href": "recherche.html",
   "hrefLabel": "Archive"
 }

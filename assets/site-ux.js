@@ -101,7 +101,7 @@
     toast.setAttribute("aria-label", "Dernières mises à jour");
 
     var when = formatWhen(data.at);
-    var href = data.href || "recherche.html#log";
+    var href = data.href || "recherche.html";
     var hrefLabel = data.hrefLabel || "Voir l’Archive";
     var title = data.title || "Dernières recherches";
 

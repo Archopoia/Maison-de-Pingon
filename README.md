@@ -12,7 +12,7 @@ Site statique sur la Maison de Pingon : information sourcée sur toutes les bran
 | `branches.html` | Carte des ensembles (antiquité → vivante) |
 | `arbre.html` | Canvas pan/zoom — **toutes** les lignes |
 | `personnes.html` | Annuaire ↔ `arbre.html#id` |
-| `recherche.html` | **Archive** unifiée — pièces + journal (`REGLE-ARCHIVES.md`) |
+| `recherche.html` | **Archive** — galerie pièces (public) ; journal agent-only sous `pieces/sources/archive-journal.html` |
 | `archive.html` | Alias → Archive |
 | `preuves.html` | Redirige vers Archive · Pièces |
 | `pieces/aesthetics/` | Captures héraldiques & objets |

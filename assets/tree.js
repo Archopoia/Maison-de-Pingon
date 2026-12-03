@@ -816,7 +816,7 @@
       <div class="btn-row">
         <a class="btn" href="personnes.html#${escapeHtml(p.id)}">Fiche personnes</a>
         <a class="btn btn-ghost" href="recherche.html?view=pieces">Voir les pièces</a>
-        <a class="btn btn-ghost" href="recherche.html#dossiers-membres">Archive dossiers</a>
+        <a class="btn btn-ghost" href="personnes.html">Archive dossiers</a>
         <a class="btn btn-ghost" href="monographie.html">Lire la monographie</a>
       </div>
     `;

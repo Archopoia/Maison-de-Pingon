@@ -1,11 +1,11 @@
 # Règle d’archives — Maison de Pingon (site)
 
 **Règle permanente (3 déc. 2026, Europe/Paris).**  
-`recherche.html` (nav **Archive** ; alias `archive.html`) est l’**archive vivante de TOUT** : journal searchable **et** galerie des pièces (ex-`preuves.html`). Digs, salles, nobiliaires, OCR, captures, crops, PDF, URL, mails, inventaires.
+Public `recherche.html` (nav **Archive** ; alias `archive.html`) = **galerie des pièces** seulement. Le **journal searchable** (inventaire + log daté) vit dans `pieces/sources/archive-journal.html` (**agent-only**). Digs, salles, OCR, captures, crops, PDF, URL → `pieces/` + journal agent + Pièces si visuel.
 
 ## Obligation à chaque trouvaille
 
-1. **Verser dans `recherche.html`** — mode **Journal** (section thématique + entrée de log datée Europe/Paris).  
+1. **Verser dans `pieces/sources/archive-journal.html`** — section thématique + entrée de log datée Europe/Paris (**agent-only**).  
 2. **Citer la source** : titre, auteur/éditeur, année, page/folio, cote d’archives, URL stable (Gallica ark, IA identifier, Wikisource, AD ark…).  
 3. **Conserver le support** sous `pieces/` :
    - PDF → `pieces/pdfs/` (+ cover si utile)
@@ -28,7 +28,7 @@
 
 Inspiré de [research-compendium](https://www.skills.sh/praxstack/skills-and-personas/research-compendium) (archive everything) et [auto-research-repo](https://www.skills.sh/jwd83/skills/auto-research-repo) (TOC public + evidence browser) :
 
-- Modes **Pièces** / **Journal** (chips en tête)
+- Public : galerie **Pièces** seulement. Agent journal : search + chips + `data-cat` (dans `archive-journal.html`)
 - **Recherche** live (noms, cotes, dates) — touche `/` pour focus
 - **Filtres** par catégorie (chips) + compteur `role="status"`
 - **Sommaire** collapsible + ancres `#…`
@@ -40,7 +40,8 @@ Inspiré de [research-compendium](https://www.skills.sh/praxstack/skills-and-per
 
 | Page | Rôle |
 |------|------|
-| **`recherche.html`** (nav **Archive**) | Archive unifiée : pièces + journal |
+| **`recherche.html`** (nav **Archive**) | Galerie pièces (public) |
+| **`pieces/sources/archive-journal.html`** | Journal + log (agent-only) |
 | `archive.html` | Alias → `recherche.html` |
 | `preuves.html` | Redirige vers `recherche.html?view=pieces` (liens anciens) |
 | `pieces/sources/` | Notes et extraits cités |
@@ -59,7 +60,7 @@ Tout agent / tout contributeur qui ajoute une trouvaille **met à jour `recherch
   "at": "2026-12-03T16:00:00+01:00",
   "title": "Dernière dig horaire",
   "summary": "Une ou deux phrases sur ce qui a changé. Pont 1424–1644 …",
-  "href": "recherche.html#log",
+  "href": "pieces/sources/archive-journal.html",
   "hrefLabel": "Voir dans l’Archive"
 }
 ```
@@ -67,3 +68,8 @@ Tout agent / tout contributeur qui ajoute une trouvaille **met à jour `recherch
 - `id` unique à chaque cycle (sinon le toast déjà fermé ne réapparaît pas).
 - `summary` = résumé seulement ; le détail reste dans le Journal / la note `pieces/sources/`.
 - Affiché bas-droite au refresh (`assets/site-ux.js`), fermable ; ne reste pas collé à l’écran.
+
+
+## Journal / Log (agent-only)
+
+The dated dig log and searchable inventory live in `pieces/sources/archive-journal.html` (not linked from public pages). Public `recherche.html` is **Pièces only**.
