@@ -55,19 +55,21 @@
 
 <main class="wrap" id="contenu">
  <div id="view-pieces" class="archive-view">
-<nav class="proof-tabs chip-group" aria-label="Sections preuves" role="tablist">
- <button type="button" class="chip" role="tab" aria-selected="true" aria-controls="tab-mariage" id="tabbtn-mariage" data-tab="mariage">Mariage 1789</button>
- <button type="button" class="chip" role="tab" aria-selected="false" aria-controls="tab-requete" id="tabbtn-requete" data-tab="requete">Requête 1906</button>
- <button type="button" class="chip" role="tab" aria-selected="false" aria-controls="tab-pdfs" id="tabbtn-pdfs" data-tab="pdfs">PDF</button>
- <button type="button" class="chip" role="tab" aria-selected="false" aria-controls="tab-guichenon" id="tabbtn-guichenon" data-tab="guichenon">Guichenon H 97</button>
- <button type="button" class="chip" role="tab" aria-selected="false" aria-controls="tab-armoiries" id="tabbtn-armoiries" data-tab="armoiries">Armoiries</button>
- <button type="button" class="chip" role="tab" aria-selected="false" aria-controls="tab-geneanet" id="tabbtn-geneanet" data-tab="geneanet">Geneanet 2026</button>
- <button type="button" class="chip" role="tab" aria-selected="false" aria-controls="tab-notes" id="tabbtn-notes" data-tab="notes">Notes sources</button>
- <button type="button" class="chip" role="tab" aria-selected="false" aria-controls="tab-toponymie" id="tabbtn-toponymie" data-tab="toponymie">Toponymie</button>
- </nav>
+<nav class="proof-jump chip-group" aria-label="Aller à une catégorie de pièces">
+    <a class="chip" href="#mariage">Mariage 1789</a>
+    <a class="chip" href="#requete">Requête 1906</a>
+    <a class="chip" href="#pdfs">PDF</a>
+    <a class="chip" href="#guichenon">Guichenon H 97</a>
+    <a class="chip" href="#armoiries">Armoiries</a>
+    <a class="chip" href="#geneanet">Geneanet 2026</a>
+    <a class="chip" href="#notes">Notes sources</a>
+    <a class="chip" href="#toponymie-archive">Toponymie</a>
+  </nav>
 
- <section id="tab-mariage" class="proof-panel" role="tabpanel" aria-labelledby="tabbtn-mariage">
- <h2 id="mariage-1789">Mariage Aranc, 22 juin 1789</h2>
+ <section id="tab-mariage" class="proof-panel" data-proof="mariage">
+    <span id="mariage" class="proof-anchor" tabindex="-1"></span>
+    <h2 id="mariage-1789">Mariage Aranc, 22 juin 1789</h2>
+    <div class="archive-meta"><span class="archive-cat-label">Pièces</span><a class="archive-anchor" href="#mariage">#mariage</a></div>
  <p class="note">Source : AD Ain, <strong>FRAD001_EC LOT2520</strong> (Aranc 1787–1789), vue 108/118 · inventaire <strong>2 E 126</strong> · viewer <a href="https://www.archives.ain.fr/" rel="noopener">archives.ain.fr</a>. Corps de l’acte : <em>de pingon</em> (Augustin, Claude François, Agathe). Signatures des époux : <em>pingon</em> sans particule. Père : <em>De Pingon père</em>.</p>
  <div class="gallery">
  <figure class="proof"><a href="pieces/mariage-aranc-1789-eaf50.png" target="_blank" rel="noopener"><img src="pieces/mariage-aranc-1789-eaf50.png" alt="Vue d’ensemble image 108/118" loading="lazy" /></a><figcaption>Vue d’ensemble — LOT2520 vue 108/118</figcaption></figure>
@@ -86,8 +88,10 @@
  </div>
  </section>
 
- <section id="tab-requete" class="proof-panel" role="tabpanel" aria-labelledby="tabbtn-requete" hidden>
- <h2 id="requete-1906">Requête Belley, 9 mai 1906</h2>
+ <section id="tab-requete" class="proof-panel" data-proof="requete">
+    <span id="requete" class="proof-anchor" tabindex="-1"></span>
+    <h2 id="requete-1906">Requête Belley, 9 mai 1906</h2>
+    <div class="archive-meta"><span class="archive-cat-label">Pièces</span><a class="archive-anchor" href="#requete">#requete</a></div>
  <p class="note">Jean Julien Pingon / Me Zina — rectification en « de Pingon » (art. 99 et 101 C. civ.). Source : scans locaux greffe civil Belley (sous-série <strong>3 U</strong> AD Ain) — pas d’ark public ; pièces <code>pieces/requete-belley-1906-p1.png</code> / <code>p2.png</code>.</p>
  <div class="gallery">
  <figure class="proof"><a href="pieces/requete-belley-1906-p1.png" target="_blank" rel="noopener"><img src="pieces/requete-belley-1906-p1.png" alt="Requête p.1" loading="lazy" /></a><figcaption>Requête Belley 9 V 1906 — p.1</figcaption></figure>
@@ -95,8 +99,9 @@
  </div>
  </section>
 
- <section id="tab-pdfs" class="proof-panel" role="tabpanel" aria-labelledby="tabbtn-pdfs" hidden>
- <h2 id="pdfs">PDF libres (téléchargeables)</h2>
+ <section id="tab-pdfs" class="proof-panel" data-proof="pdfs">
+    <h2 id="pdfs">PDF libres (téléchargeables)</h2>
+    <div class="archive-meta"><span class="archive-cat-label">Pièces</span><a class="archive-anchor" href="#pdfs">#pdfs</a></div>
  <p class="note">Fichiers locaux sous <code>pieces/pdfs/</code>. Les Guichenon complets restent hors dépôt (taille) — voir onglet Folia + Mirador.</p>
  <div class="gallery">
  <figure class="proof pdf-card">
@@ -132,8 +137,9 @@
  </div>
  </section>
 
- <section id="tab-guichenon" class="proof-panel" role="tabpanel" aria-labelledby="tabbtn-guichenon" hidden>
- <h2 id="guichenon">Guichenon H 97 — Folia (aperçus)</h2>
+ <section id="tab-guichenon" class="proof-panel" data-proof="guichenon">
+    <h2 id="guichenon">Guichenon H 97 — Folia (aperçus)</h2>
+    <div class="archive-meta"><span class="archive-cat-label">Pièces</span><a class="archive-anchor" href="#guichenon">#guichenon</a></div>
  <p class="note">Vignettes issues des PDF Folia (Montpellier). Dossier complet : <a href="https://mirador.scdi-montpellier.fr/?idmanifest=7058&amp;mirador=124" rel="noopener">Mirador 27-18bis</a>. Voir <a href="pieces/sources/guichenon-h97-folia-note.md">guichenon-h97-folia-note.md</a>. PDFs binaires non commités (18–29 Mo).</p>
  <h3>27-18bis — Preuves Malte Anthoine 1548–49</h3>
  <div class="gallery">
@@ -160,8 +166,9 @@
  </section>
 
 
- <section id="tab-geneanet" class="proof-panel" role="tabpanel" aria-labelledby="tabbtn-geneanet" hidden>
- <h2 id="geneanet">Pistes (Geneanet) &amp; Ain Bugey — guidance seulement</h2>
+ <section id="tab-geneanet" class="proof-panel" data-proof="geneanet">
+    <h2 id="geneanet">Pistes (Geneanet) &amp; Ain Bugey — guidance seulement</h2>
+    <div class="archive-meta"><span class="archive-cat-label">Pièces</span><a class="archive-anchor" href="#geneanet">#geneanet</a></div>
  <p class="note"><strong>Pas une source essentielle.</strong> Fiches d’arbres = orientation pour la salle, jamais la preuve. La voix du site s’appuie sur AD / BMS / notaires / arrêts. Collation : <a href="pieces/sources/geneanet-aranc-2026-12-03.md">geneanet-aranc-2026-12-03.md</a>. Les trees se contredisent.</p>
  <div class="gallery">
  <figure class="proof"><a href="pieces/geneanet/lucile1950-jean-antoine-pingon.png" target="_blank" rel="noopener"><img src="pieces/geneanet/lucile1950-jean-antoine-pingon.png" alt="lucile1950 Jean-Antoine" loading="lazy" /></a><figcaption>lucile1950 — Jean-Antoine (père Jean ; « Recteur… 1661 »)<br />Source : <a href="https://gw.geneanet.org/lucile1950" rel="noopener">gw.geneanet.org/lucile1950</a></figcaption></figure>
@@ -188,8 +195,9 @@
  </div>
  </section>
 
- <section id="tab-armoiries" class="proof-panel" role="tabpanel" aria-labelledby="tabbtn-armoiries" hidden>
- <h2 id="armoiries">Armoiries &amp; esthétique</h2>
+ <section id="tab-armoiries" class="proof-panel" data-proof="armoiries">
+    <h2 id="armoiries">Armoiries &amp; esthétique</h2>
+    <div class="archive-meta"><span class="archive-cat-label">Pièces</span><a class="archive-anchor" href="#armoiries">#armoiries</a></div>
  <p class="note">Blasonnements, objets et rattachements personnes : <a href="pieces/sources/esthetique-heraldique-2026-12-03.md">esthetique-heraldique-2026-12-03.md</a> · fiche courte : <a href="pieces/sources/armorial-blason-pingon-note.md">armorial-blason-pingon-note.md</a> · entrée Blasonario : <a href="pieces/sources/blasonario-appendices6-pingon-2026-12-03.md">blasonario-appendices6-pingon-2026-12-03.md</a>. Croiser Foras IV en salle.</p>
  <div class="gallery">
  <figure class="proof"><a href="pieces/blason-pingon.png" target="_blank" rel="noopener"><img src="pieces/blason-pingon.png" width="960" height="1056" alt="Blason famille Pingon" loading="lazy" /></a><figcaption>Blason Pingon — <em>d’azur à une fasce d’or</em> (+ pointes d’argent) · maison / Cusy<br />Source : <a href="https://commons.wikimedia.org/wiki/File:Blason_famille_Pingon.svg" rel="noopener">Commons — Blason_famille_Pingon.svg</a> (CC BY-SA)</figcaption></figure>
@@ -208,8 +216,9 @@
  <p>Ex-libris armoriés Gaspard : <a href="https://numelyo.bm-lyon.fr/f_view/BML:BML_06PRV01000RsA49219916">numelyo BML</a>. Médaille Ruspagiari : WP / Armand / <a href="https://www.numisbids.com/sale/9947/lot/535">NumisBids</a> (planche EO 1779 à scanner en HD). Note complète : <a href="pieces/sources/esthetique-heraldique-2026-12-03.md">esthetique-heraldique-2026-12-03.md</a>.</p>
  </section>
 
- <section id="tab-notes" class="proof-panel" role="tabpanel" aria-labelledby="tabbtn-notes" hidden>
- <h2 id="notes">Notes de sources</h2>
+ <section id="tab-notes" class="proof-panel" data-proof="notes">
+    <h2 id="notes">Notes de sources</h2>
+    <div class="archive-meta"><span class="archive-cat-label">Pièces</span><a class="archive-anchor" href="#notes">#notes</a></div>
  <p class="note">Fiches markdown du dig. Catalogue : <a href="pieces/sources/README.md">pieces/sources/README.md</a>.</p>
  <ul class="source-list">
  <li><a href="pieces/sources/gaspard-1e2329-2331-2377-note.md">Gaspard 1E2329 / 2331 / 2377</a></li>
@@ -243,8 +252,10 @@
  </ul>
  </section>
 
- <section id="tab-toponymie" class="proof-panel" role="tabpanel" aria-labelledby="tabbtn-toponymie" hidden>
- <h2 id="toponymie-archive">Toponymie — Pingon et parallèles</h2>
+ <section id="tab-toponymie" class="proof-panel" data-proof="toponymie">
+    <span id="toponymie" class="proof-anchor" tabindex="-1"></span>
+    <h2 id="toponymie-archive">Toponymie — Pingon et parallèles</h2>
+    <div class="archive-meta"><span class="archive-cat-label">Pièces</span><a class="archive-anchor" href="#toponymie-archive">#toponymie</a></div>
  <p class="note">Récit : <a href="chapitres.html#toponymie">chapitres.html#toponymie</a>. Digs : <a href="pieces/sources/dig-toponyme-pingon-parallele-2026-12-03.md">parallèles</a> · <a href="pieces/sources/dig-pinget-ad13-ad73-gros-2026-12-03.md">Pinget / AD13 / AD73 / Gros</a> · <a href="pieces/sources/dig-motte-pingon-toponyme-2026-12-03.md">La Motte</a> · <a href="pieces/sources/etymologie-pingon-burgonde-2026-12-03.md">étymologie</a>. Sans Foras. Mis à jour ~16h40 Europe/Paris.</p>
 
  <h3>Pingon, La Motte-Servolex (73) — ancrage</h3>
@@ -339,44 +350,62 @@
 
 <script>
 (function () {
- var panels = {
- mariage: document.getElementById("tab-mariage"),
- requete: document.getElementById("tab-requete"),
- pdfs: document.getElementById("tab-pdfs"),
- guichenon: document.getElementById("tab-guichenon"),
- armoiries: document.getElementById("tab-armoiries"),
- geneanet: document.getElementById("tab-geneanet"),
- notes: document.getElementById("tab-notes"),
- toponymie: document.getElementById("tab-toponymie")
- };
- var tabs = document.querySelectorAll(".proof-tabs [data-tab]");
+  var PROOF_HASHES = {
+    mariage: true, requete: true, pdfs: true, guichenon: true,
+    armoiries: true, geneanet: true, notes: true,
+    toponymie: true, "toponymie-archive": true,
+    "mariage-1789": true, "requete-1906": true
+  };
+  var PROOF_ALIASES = {
+    toponymie: "toponymie-archive",
+    "mariage-1789": "mariage",
+    "requete-1906": "requete"
+  };
+  var panels = {
+    mariage: document.getElementById("tab-mariage"),
+    requete: document.getElementById("tab-requete"),
+    pdfs: document.getElementById("tab-pdfs"),
+    guichenon: document.getElementById("tab-guichenon"),
+    armoiries: document.getElementById("tab-armoiries"),
+    geneanet: document.getElementById("tab-geneanet"),
+    notes: document.getElementById("tab-notes"),
+    toponymie: document.getElementById("tab-toponymie")
+  };
 
- function showProof(name) {
- if (!panels[name]) name = "mariage";
- Object.keys(panels).forEach(function (key) {
- if (!panels[key]) return;
- panels[key].hidden = key !== name;
- });
- tabs.forEach(function (btn) {
- var on = btn.getAttribute("data-tab") === name;
- btn.setAttribute("aria-selected", on ? "true" : "false");
- btn.setAttribute("aria-pressed", on ? "true" : "false");
- });
- }
+  function resolveProofTarget(name) {
+    if (!name) return null;
+    if (PROOF_ALIASES[name]) name = PROOF_ALIASES[name];
+    var el = document.getElementById(name);
+    if (el) return el;
+    if (panels[name]) return panels[name];
+    return null;
+  }
 
- tabs.forEach(function (btn) {
- btn.addEventListener("click", function () {
- var name = btn.getAttribute("data-tab");
- showProof(name);
- if (history.replaceState) {
- history.replaceState(null, "", location.pathname + "#" + name);
- }
- });
- });
+  function jumpProof(name, opts) {
+    opts = opts || {};
+    var target = resolveProofTarget(name) || panels.mariage;
+    if (!target) return;
+    if (opts.scroll !== false) {
+      window.requestAnimationFrame(function () {
+        target.scrollIntoView({ behavior: opts.instant ? "auto" : "smooth", block: "start" });
+      });
+    }
+  }
 
- var hash = (location.hash || "").slice(1);
- if (hash === "pieces-methode" || hash === "methode") hash = "mariage";
- showProof(panels[hash] ? hash : "mariage");
+  document.querySelectorAll(".proof-jump a[href^='#']").forEach(function (link) {
+    link.addEventListener("click", function () {
+      var name = (link.getAttribute("href") || "").slice(1);
+      if (history.replaceState) {
+        history.replaceState(null, "", location.pathname + location.search + "#" + name);
+      }
+    });
+  });
+
+  var hash = (location.hash || "").slice(1);
+  if (hash === "pieces-methode" || hash === "methode") hash = "mariage";
+  if (hash && (PROOF_HASHES[hash] || panels[hash] || document.getElementById(hash))) {
+    jumpProof(hash, { instant: true });
+  }
 })();
 </script>
 <script src="assets/site-ux.js" defer></script>

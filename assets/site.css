@@ -597,6 +597,7 @@ figure.proof.pdf-card figcaption strong {
   color: var(--ink);
   margin-bottom: .2rem;
 }
+.proof-jump,
 .proof-tabs {
   margin: 0 0 1.4rem;
   position: sticky;
@@ -605,8 +606,31 @@ figure.proof.pdf-card figcaption strong {
   padding: .55rem 0 .35rem;
   background: linear-gradient(180deg, rgba(238,241,247,.96), rgba(238,241,247,.88));
 }
-.proof-panel { margin-bottom: 2rem; }
+.proof-jump .chip {
+  text-decoration: none;
+}
+.proof-anchor {
+  display: block;
+  position: relative;
+  top: -6.75rem;
+  height: 0;
+  width: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+.proof-panel {
+  margin: 0 0 2.4rem;
+  padding-top: .35rem;
+  border-top: 1px solid var(--rule);
+  scroll-margin-top: 6.75rem;
+}
+.proof-panel:first-of-type { border-top: 0; padding-top: 0; }
 .proof-panel[hidden] { display: none !important; }
+.proof-panel > .archive-meta { margin-top: -.15rem; }
+.proof-panel > h2,
+.proof-panel [id] {
+  scroll-margin-top: 6.75rem;
+}
 .proof-panel h3 {
   font-family: var(--font-display);
   font-size: 1.15rem;

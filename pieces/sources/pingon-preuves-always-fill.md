@@ -3,7 +3,7 @@
 Whenever a dig produces PDFs, images, Folia crops, or source notes for Pingon:
 
 1. Copy binaries (or covers + free PDFs) under `maison-de-pingon/pieces/` (`pdfs/`, `guichenon/`, or root for act crops).
-2. Wire them into **Archive · Pièces** — `maison-de-pingon/recherche.html?view=pieces` tabs (Mariage 1789 / Requête 1906 / PDF / Guichenon / Notes). (`preuves.html` redirects there.)
+2. Wire them into **Archive · Pièces** — `maison-de-pingon/recherche.html?view=pieces` catégories séparées (Mariage 1789 / Requête 1906 / PDF / Guichenon / Notes…). (`preuves.html` redirects there.)
 3. **Figcaption Source:** every gallery image gets a link to the **original URL** (Commons, Blasonario planche, badigit, AD ark, Gallica/Books, Geneanet tree, FranceArchives, Mirador…). See `REGLE-ARCHIVES.md`.
 4. Verser aussi le dig dans **Archive · Journal** (`pieces/sources/archive-journal.html`, agent-only) + `pieces/sources/` notes + README catalog ; pièces visuelles → public `recherche.html`.
 5. Merge to `main` so GitHub Pages shows them.

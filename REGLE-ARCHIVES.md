@@ -28,7 +28,8 @@ Public `recherche.html` (nav **Archive** ; alias `archive.html`) = **galerie des
 
 Inspiré de [research-compendium](https://www.skills.sh/praxstack/skills-and-personas/research-compendium) (archive everything) et [auto-research-repo](https://www.skills.sh/jwd83/skills/auto-research-repo) (TOC public + evidence browser) :
 
-- Public : galerie **Pièces** seulement. Agent journal : search + chips + `data-cat` (dans `archive-journal.html`)
+- Public : galerie **Pièces** en **catégories séparées** (scroll + jump chips ; pas de sous-onglets qui cachent). Agent journal : search + chips + `data-cat` (dans `archive-journal.html`)
+- **Pas de stubs Personnes** dans le journal agent : fiches vivantes → `personnes.html` / `#dossiers-membres`
 - **Recherche** live (noms, cotes, dates) — touche `/` pour focus
 - **Filtres** par catégorie (chips) + compteur `role="status"`
 - **Sommaire** collapsible + ancres `#…`

@@ -1,8 +1,8 @@
 {
-  "id": "2026-12-03-18h30-archive-pieces-only",
-  "at": "2026-12-03T18:30:00+01:00",
-  "title": "Archive = pièces",
-  "summary": "L’Archive publique montre la galerie des preuves. Les notes de travail restent hors pages publiques.",
-  "href": "recherche.html",
-  "hrefLabel": "Archive"
+  "id": "2026-12-03-18h15-archive-ux",
+  "at": "2026-12-03T18:15:00+01:00",
+  "title": "Archive — catégories séparées",
+  "summary": "Pièces publiques : catégories en scroll (plus de sous-onglets). Stubs Famille Pierre/Laureline/Hugues retirés du journal agent.",
+  "href": "recherche.html#mariage",
+  "hrefLabel": "Voir les pièces"
 }
