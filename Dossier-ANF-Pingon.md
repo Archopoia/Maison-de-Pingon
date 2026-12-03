@@ -54,7 +54,7 @@ Donc **il a existé à Aranc, dès le XVe siècle, des Pingon qualifiés nobles*
 
 Pierre-Joseph Pingon naît à Lyon le 11 juin 1922. Il meurt à Veyrier-du-Lac le 13 avril 1988. Ingénieur et industriel, il est derrière les grues Pingon, derrière Transcâble, et il fonde **Mécalac**. Il est le père de Claude, de Pierre (né en janvier 1952) et de Jean (né le 7 janvier 1952 à Annecy).
 
-**Pierre (né en 1952)** est chercheur indépendant (généalogie / histoire familiale).
+**Pierre (né en 1952)** est avocat au barreau de Paris (droit fiscal ; serment 16 I 1981).
 
 **Hugues William Brenthone de Pingon**, fils de Jean, est lead game designer (OnceLost / *The Wayward Realms*) et créateur de *The Discording Tales* ; master *BIOCRACY* (Linköping, 2025). **Laureline de Pingon** est fille de Jean.
 

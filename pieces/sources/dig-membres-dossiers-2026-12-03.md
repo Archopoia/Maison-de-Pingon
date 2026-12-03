@@ -20,7 +20,7 @@ Objectif : tout ce qui est dit **ailleurs** sur des porteurs du nom (morts / viv
 - **gaspard-chanoine-lyon** — Olivier reliures, 1E2329/2331/2377, Saint-Romain-en-Gier 1778, maison canoniale Lyon (OpenEdition Alpara).
 - **pierre-joseph** — grutiers.net, kran-info PDF, Transcâble / France Neige / Mécalac (WP + BASIAS).
 - **jean-1952** — fondateur Ligue savoisienne (1995 / réactivation 2025), *Savoie française*, INA 1996 ; **≠** confusion avec Pierre °1952 (généalogiste).
-- **pierre-1952** — chercheur indépendant (généalogie / histoire familiale).
+- **pierre-1952** — avocat au barreau de Paris (droit fiscal ; serment 16 I 1981).
 - **jean-1952** — Ligue savoisienne ; père de Laureline et Hugues.
 - **laureline** — fille de Jean.
 - **hugues** — Lead GD OnceLost / Discording Tales ; master BIOCRACY 2025 ; fils de Jean.

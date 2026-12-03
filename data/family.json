@@ -1376,7 +1376,7 @@
       "sex": "M",
       "branch": "aranc",
       "occupation": "Ingénieur, industriel (grues, Transcâble, Mécalac)",
-      "summary": "Ingénieur Arts et Métiers. Père de Claude, Pierre et Jean. Bureau d’études à Annecy (1949) ; brevets de grues à tour ; production avec Tichauer / SCMB Belley ; marque Pingon reprise par Manubat (1973). Remontées : France Neige puis Transcâble (Sevrier / Annecy ; reprise Charbonnages de France ; faillite → Mécagé 1976). Fonde Mécalac (« Mécanique du Lac ») à Annecy-le-Vieux en 1974/75 ; meurt en 1988. Ne pas confondre avec son fils Pierre °1952 (généalogiste).",
+      "summary": "Ingénieur Arts et Métiers. Père de Claude, Pierre et Jean. Bureau d’études à Annecy (1949) ; brevets de grues à tour ; production avec Tichauer / SCMB Belley ; marque Pingon reprise par Manubat (1973). Remontées : France Neige puis Transcâble (Sevrier / Annecy ; reprise Charbonnages de France ; faillite → Mécagé 1976). Fonde Mécalac (« Mécanique du Lac ») à Annecy-le-Vieux en 1974/75 ; meurt en 1988. Ne pas confondre avec son fils Pierre °1952 (avocat, Barreau de Paris).",
       "tags": [
         "vivante",
         "Mécalac",
@@ -1515,12 +1515,11 @@
       "place": "",
       "sex": "M",
       "branch": "aranc",
-      "occupation": "Chercheur indépendant (généalogie / histoire familiale)",
-      "summary": "Fils de Pierre-Joseph. Chercheur indépendant (généalogie / histoire familiale).",
+      "occupation": "Avocat au barreau de Paris (droit fiscal)",
+      "summary": "Fils de Pierre-Joseph, né en janvier 1952. Avocat au barreau de Paris (serment le 16 janvier 1981) ; annuaires : droit fiscal / droit douanier ; cabinet place du Chancelier Adenauer, Paris 16e. Distinct de son frère Jean (Ligue savoisienne) et de leur père Pierre-Joseph (ingénieur / Mécalac).",
       "tags": [
         "vivante",
-        "auteur",
-        "généalogie familiale"
+        "avocat"
       ],
       "parents": [
         "pierre-joseph"
@@ -1528,9 +1527,24 @@
       "spouses": [],
       "children": [],
       "sources": [
+        "pieces/sources/dig-pierre-avocat-2026-12-03.md",
+        "pieces/sources/dig-pierre-hugues-2026-12-03.md",
         "pieces/sources/README.md"
       ],
-      "links": []
+      "links": [
+        {
+          "label": "France-Avocat — Maître Pierre de Pingon (Barreau de Paris)",
+          "url": "https://www.france-avocat.net/avocat/maitre-pierre-de-pingon/"
+        },
+        {
+          "label": "Pages Jaunes — Pierre Pingon, avocat (Paris 16e)",
+          "url": "https://www.pagesjaunes.fr/pros/08241202"
+        },
+        {
+          "label": "Consult — Maître Pierre DE PINGON, droit fiscal",
+          "url": "https://consult-legal.fr/avocats/paris/pierre-de-pingon-56711"
+        }
+      ]
     },
     {
       "id": "jean-1952",
@@ -1543,7 +1557,7 @@
       "sex": "M",
       "branch": "aranc",
       "occupation": "Écrivain / historien ; fondateur de la Ligue savoisienne (1995 ; réactivation 2025)",
-      "summary": "Fils de Pierre-Joseph, jumeau ou frère de Pierre °1952, né à Annecy le 7 janvier 1952. Fondateur de la Ligue savoisienne (1994/1995), mouvement indépendantiste savoisien ; se retire en 2005 après dix ans ; annonce la réactivation en juillet–août 2025. Auteur de « Savoie française — Histoire d’un pays annexé ». Interviews INA (1996). Porteur vivant du nom « de Pingon » — distinct du généalogiste Pierre.",
+      "summary": "Fils de Pierre-Joseph, jumeau ou frère de Pierre °1952, né à Annecy le 7 janvier 1952. Fondateur de la Ligue savoisienne (1994/1995), mouvement indépendantiste savoisien ; se retire en 2005 après dix ans ; annonce la réactivation en juillet–août 2025. Auteur de « Savoie française — Histoire d’un pays annexé ». Interviews INA (1996). Porteur vivant du nom « de Pingon » — distinct de son frère Pierre, avocat au barreau de Paris.",
       "tags": [
         "vivante"
       ],

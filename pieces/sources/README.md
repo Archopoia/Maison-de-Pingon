@@ -1,6 +1,6 @@
 # Sources PDF / articles — catalogue
 
-Mise à jour : 3 déc. 2026, ~16h (Europe/Paris) — Pingon + actes (Geneanet guidance) ; Baratonière ≈ Batonnière ; pigoz = note marginale.
+Mise à jour : 3 déc. 2026, ~17h35 (Europe/Paris) — Pierre °1952 = avocat Barreau de Paris (correction métier).
 
 ## Colligés (notes dans ce dossier)
 
@@ -38,6 +38,7 @@ Mise à jour : 3 déc. 2026, ~16h (Europe/Paris) — Pingon + actes (Geneanet gu
 | Thèse connective Bugey | Arrêt + Equessery/Germi + 1E2328 + Treccani | [`these-connective-bugey-2026-12-03.md`](these-connective-bugey-2026-12-03.md). Souche Aix ; bras Aranc → Cusy |
 | BnF Ulysse Robert (store) | manuscrits@bnf.fr | [`bnf-cabinet-titres-pingon-ulysse-robert.md`](bnf-cabinet-titres-pingon-ulysse-robert.md) |
 | Preuves always-fill | règle agent | [`pingon-preuves-always-fill.md`](pingon-preuves-always-fill.md) |
+| Pierre °1952 avocat | France-Avocat / Pages Jaunes / Consult | [`dig-pierre-avocat-2026-12-03.md`](dig-pierre-avocat-2026-12-03.md). Serment 16 I 1981 ; droit fiscal |
 | Method OCR dumps | dig méthode pont | [`method-dumps/`](method-dumps/) — 37 textes |
 | Accueil pré-fold (archive) | 2 déc. 2026 | [`archive-accueil-pre-fold-2026-12-02.html`](archive-accueil-pre-fold-2026-12-02.html) — snapshot, pas la voix du site |
 | Dig pro-maison 3 déc. 2026 | Blasonario + Saint-Cyr + EWIRANDA | [`dig-pro-maison-2026-12-03.md`](dig-pro-maison-2026-12-03.md). Pingone = Cusy/Prangin ; mansionnaire 1753–1790 |
