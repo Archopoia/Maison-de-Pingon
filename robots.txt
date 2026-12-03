@@ -3,6 +3,7 @@ Allow: /
 
 # Working notes / dumps — keep crawl light
 Disallow: /pieces/sources/method-dumps/
+Disallow: /pieces/method/
 Disallow: /pieces/sources/geneanet-dumps/
 Disallow: /pieces/sources/extraits/
 Disallow: /pieces/sources/nostredame-1614/

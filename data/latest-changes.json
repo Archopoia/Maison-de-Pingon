@@ -1,8 +1,8 @@
 {
-  "id": "2026-12-03-18h05-notes-privees",
-  "at": "2026-12-03T18:05:00+01:00",
+  "id": "2026-12-03-18h20-hide-methode",
+  "at": "2026-12-03T18:20:00+01:00",
   "title": "Notes de travail hors pages publiques",
-  "summary": "Certaines notes de recherche restent dans pieces/sources/ pour les agents, sans lien depuis le récit ni l’Archive.",
+  "summary": "Guides et captures de recherche restent sous pieces/ pour les agents, sans onglet ni section publique.",
   "href": "recherche.html",
   "hrefLabel": "Archive"
 }

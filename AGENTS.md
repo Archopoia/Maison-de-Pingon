@@ -42,7 +42,7 @@ Do not claim a biological link the act does not state. Soft claims stay soft; un
 
 - `recherche.html` (**Archive**): mode Journal = inventory, numbered method, reading-room queue, dated log — keep scannable. Mode Pièces = gallery tabs. Stories may be prose; cotes stay findable. **Never collapse Archive UX** (search, chips, `data-cat`, TOC, Pièces/Journal modes).
 - `pieces/sources/*.md`: working extracts. Keep quotations and cotes.
-- `pieces/sources/method-dumps/` (37 guides) and `geneanet-dumps/`: corpus, not a récit. The synthesis for agents is under `pieces/sources/` (`methode-pont-agnatique.md`, etc. — **not linked publicly**); public: `geneanet-aranc-2026-12-03.md`, `chapitres.html#methode` / `#village`. Do not restyle the dumps into fake family narrative.
+- `pieces/sources/method-dumps/` (37 guides) and `geneanet-dumps/`: corpus, not a récit. Method corpus is **agent-only**: `pieces/sources/method-dumps/`, `pieces/method/`, `methode-pont-agnatique.md` — never linked from public HTML. Public: `geneanet-aranc-2026-12-03.md`, `chapitres.html#village`. Do not restyle the dumps into fake family narrative.
 - `data/family.json` → `dateAudit.*`: record conflicts; do not collapse two dates into one. Do not delete people. Do not shorten summaries to “clean up.” Current corpus is **112+** people (not 86).
 - Notes list in Archive · Pièces (`?view=pieces#notes`) and the source table in `pieces/sources/README.md`.
 
@@ -51,10 +51,10 @@ Do not claim a biological link the act does not state. Soft claims stay soft; un
 | Path | Role |
 |------|------|
 | `monographie.html` | Récit (tabs Savoie / Aranc). Anchors: `#antiquite`, `#aranc`, `#mariage-1789`, `#belley-1906`, `#ecuyer-1790`, `#anf`, … Do not break the tab maps (`#aranc` opens the Aranc panel). |
-| `chapitres.html` | Récits complémentaires, liés du récit et de la nav : `#aix` (Nostredame, Memorie 1792, 1566, Pigono, Pignone, BnF), `#toponymie` (Pingon La Motte, Pigonnet/Roi René, Mollard Pingon, `#pinget`, `#archives-lieu` AD13/AD73/Gros, Arpingon, Begnins/*Binningos*, Pionneins, parallèles), `#lieux` (châtellenies, offices, Malte/Feuillets, Gaspard, Givors, Jura), `#village` (praticiens, BMS, REGAIN, XXe), `#armes-lieux`, `#methode`. |
+| `chapitres.html` | Récits complémentaires, liés du récit et de la nav : `#aix` (Nostredame, Memorie 1792, 1566, Pigono, Pignone, BnF), `#toponymie` (Pingon La Motte, Pigonnet/Roi René, Mollard Pingon, `#pinget`, `#archives-lieu` AD13/AD73/Gros, Arpingon, Begnins/*Binningos*, Pionneins, parallèles), `#lieux` (châtellenies, offices, Malte/Feuillets, Gaspard, Givors, Jura), `#village` (praticiens, BMS, REGAIN, XXe), `#armes-lieux`. |
 | `arbre.html` | Canvas pan/zoom, all lines |
 | `personnes.html` | Annuaire ↔ `arbre.html#id`. Right-hand fiche (`#people-detail`) sticks under the header while the roster scrolls — do not put `overflow: hidden` back on `.people-app` (pins the fiche to the list). |
-| `recherche.html` | **Archive** unifiée — Journal + Pièces (`?view=pieces`; tabs `geneanet`, `methode`, `armoiries`, …) |
+| `recherche.html` | **Archive** unifiée — Journal + Pièces (`?view=pieces`; tabs `geneanet`, `armoiries`, … — **no** Méthode tab) |
 | `archive.html` | Alias → `recherche.html` |
 | `preuves.html` | Redirect → `recherche.html?view=pieces` |
 | `REGLE-ARCHIVES.md` | Permanent archive rule |
@@ -90,4 +90,9 @@ Keep ANF / pont-agnatique / filiation-bridge materials under `pieces/sources/` o
 - `chaine-agnatique-etat-*.md`
 - `dig-agnatique-*.md`
 
-Do **not** surface them in public HTML (récit, Archive filters, journal wording, footers, Personnes tags, toast). Robots Disallow covers the key paths; still never link them from pages visitors see.
+Also keep research **méthode** corpus agent-only:
+- `pieces/method/` (guide / catalogue captures)
+- `pieces/sources/method-dumps/`
+- `methode-pont-agnatique.md`
+
+Do **not** surface them in public HTML (récit, Archive Méthode tab, chips, chapitres `#methode`, journal wording, toast). Robots Disallow covers the key paths; still never link them from pages visitors see.
