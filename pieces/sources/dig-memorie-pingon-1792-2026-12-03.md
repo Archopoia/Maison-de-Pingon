@@ -10,7 +10,7 @@ Giuseppe Perachino di Cigliano, *Memorie della vita, e degli scritti di Emmanuel
 - Extraits OCR (antiquité / Aix / titres) : [`extraits/memorie-pingon-1792-antiquite-ocr.txt`](extraits/memorie-pingon-1792-antiquite-ocr.txt)
 - Cité aussi par Merlotti, *Dix-septième siècle* 2009/2 (Cairn), note sur Pingone historiographe de cour (1569) — [lien](https://shs.cairn.info/revue-dix-septieme-siecle-2009-2-page-239)
 
-## Indices positifs (pro-maison)
+## Indices positifs
 
 | Passage (OCR) | Lecture |
 |---------------|---------|

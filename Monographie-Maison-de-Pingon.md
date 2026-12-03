@@ -1,4 +1,4 @@
-# La maison de Pingon — monographie exhaustive (pro-maison)
+# La maison de Pingon — monographie exhaustive
 
 *Synthèse décembre 2026, **texte intégral restauré**. Pièces Guichenon H 97, arrêt 1779, Malte 1548–49, Foras, Treccani, Blasonario, digs Aranc. Règle : maximiser l’information sourcée ; distinguer faits, traditions et pistes ; conserver le terrain **et** l’antiquité.*
 

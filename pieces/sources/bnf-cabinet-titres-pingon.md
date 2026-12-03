@@ -20,7 +20,7 @@ Mise à jour : 3 déc. 2026 (Europe/Paris). Source user store : réponse `manusc
 | Pigon / Pignon / Pignonneau / Pigoni | PO 2276 | *Français ~28760* |
 | **Pignone** | Dossiers bleus **524** | Français 30069 (Pignart–Pineton) |
 
-## Lecture pro-maison
+## Lecture
 
 - **Pingon** et **Pingone** partagent le **DB 525** — cohérent avec la forme italienne de la même maison (Filiberto / Treccani).
 - **Pignone** est coté à part (**DB 524**) — dossier parallèle à croiser, pas fusionné d’office.

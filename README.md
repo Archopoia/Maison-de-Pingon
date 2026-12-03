@@ -17,7 +17,7 @@ Site statique sur la Maison de Pingon : information sourcée sur toutes les bran
 | `preuves.html` | Redirige vers Archive · Pièces |
 | `pieces/aesthetics/` | Captures héraldiques & objets |
 | `data/family.json` | Source de vérité personnes |
-| `AGENTS.md` | **Maximize + pro-maison** (agents) |
+| `AGENTS.md` | Conventions agents |
 
 ## Live
 
