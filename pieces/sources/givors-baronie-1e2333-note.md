@@ -1,4 +1,4 @@
-# Baronnie de Givors — AD Rhône 1E2333–2336 (dig8)
+# Baronnie de Givors - AD Rhône 1E2333–2336 (dig8)
 
 Mise à jour : 2 déc. 2026 ~11h (Europe/Zurich).
 

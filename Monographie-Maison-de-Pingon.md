@@ -1,10 +1,10 @@
-# La maison de Pingon — monographie exhaustive
+# La maison de Pingon - monographie exhaustive
 
 *Synthèse décembre 2026, **texte intégral restauré**. Pièces Guichenon H 97, arrêt 1779, Malte 1548–49, Foras, Treccani, Blasonario, digs Aranc. Règle : maximiser l’information sourcée ; distinguer faits, traditions et pistes ; conserver le terrain **et** l’antiquité.*
 
 Récit web : [`monographie.html`](monographie.html). Chapitres tirés de l’archive (Aix, lieux et offices, village à côté de la ligne) : [`chapitres.html`](chapitres.html).
 
-**Deux écritures, toutes deux conservées.** (1) Preuves de Malte / La Motte / Poncin / Aranc — socle de terrain. (2) Généalogie officielle 27-23 / Filiberto / arrêt 1779 — mémoire d’ancienneté (Henry 1225, Bermond, Guillaume). Critiques Mareschal/Muratore = documentées, pas le verdict du site.
+**Deux écritures, toutes deux conservées.** (1) Preuves de Malte / La Motte / Poncin / Aranc - socle de terrain. (2) Généalogie officielle 27-23 / Filiberto / arrêt 1779 - mémoire d’ancienneté (Henry 1225, Bermond, Guillaume). Critiques Mareschal/Muratore = documentées, pas le verdict du site.
 
 ---
 
@@ -42,7 +42,7 @@ C’est le Pingon du terrain. Une maison locale, connue des voisins, présente a
 
 ---
 
-## Filiberto — gloire de la maison et mémoire d’antiquité
+## Filiberto - gloire de la maison et mémoire d’antiquité
 
 Filiberto devient l’homme fort de la famille. Il fait son droit à Padoue. Il est président du conseil de Genevois, puis conseiller d’État, référendaire, vice-chancelier de Savoie, baron de Cusy. Il écrit l’histoire de Turin et des Savoie. Il aime l’antique. Il aime aussi paraître.
 
@@ -64,7 +64,7 @@ On y trouve aussi **Guillaume de Pingon**. On le dit originaire d’Aix, grand c
 
 Puis on arrive aux gens qu’on connaît mieux. Louys II. Le château de Pingon. **Philibert, baron de Cusy**. Le contrat d’Aix de **1566**, où les Savoisiens se font associer aux héritages des « Pingons de Provence » éteints, et reprennent les armes pleines. Ensuite Bérard, Aymé, les branches d’Annecy, de Tarentaise, de Prangin, et les autres.
 
-Tout ça lit comme l’histoire officielle de la maison — **à conserver**. La partie aixoise n’est pas dans les témoignages Malte 1548–49 (qui ancrent La Motte) ; Guichenon demande une **preuve littérale** du chancelierat de Guillaume ; la réponse cite la carte en parchemin, l’inventaire de Cusy et Nostradamus. Pièces à colliger, pas à effacer du récit.
+Tout ça lit comme l’histoire officielle de la maison - **à conserver**. La partie aixoise n’est pas dans les témoignages Malte 1548–49 (qui ancrent La Motte) ; Guichenon demande une **preuve littérale** du chancelierat de Guillaume ; la réponse cite la carte en parchemin, l’inventaire de Cusy et Nostradamus. Pièces à colliger, pas à effacer du récit.
 
 ---
 
@@ -106,9 +106,9 @@ Il y a en gros **deux écritures** de la même famille.
 | Écriture | Ce qu’elle dit | Fiabilité |
 |----------|----------------|-----------|
 | Preuves de Malte, témoignages, carrière documentée | La Motte, Chambéry, le Genevois, Cusy, le service des ducs | Solide |
-| Généalogie Guichenon, récit de Filiberto, arrêt de 1779 | Aix en 1225, la Provence, Naples, Nostradamus | Mémoire de maison — **défendue**, à croiser avec Malte |
+| Généalogie Guichenon, récit de Filiberto, arrêt de 1779 | Aix en 1225, la Provence, Naples, Nostradamus | Mémoire de maison - **défendue**, à croiser avec Malte |
 
-Quand les deux se complètent, on les empile. Quand ils divergent, on les montre tous les deux — terrain en actes, antiquité en tradition de maison.
+Quand les deux se complètent, on les empile. Quand ils divergent, on les montre tous les deux - terrain en actes, antiquité en tradition de maison.
 
 ---
 
@@ -127,7 +127,7 @@ Mais pour l’essentiel, le portrait est déjà net.
 
 ## Portrait final
 
-Les **de Pingon** sont une famille savoisienne de notaires, devenus seigneurs de Pingon, à La Motte, puis barons de Cusy, très liés à la cour ducale. Leur gloire intellectuelle, c’est Filiberto. Leur force intellectuelle, c’est Filiberto et l’arbre qu’il porte. La maison assume cette mémoire d’ancienneté. Le dossier Pignone de Naples reste parallèle — onomastique ouverte, pas fusionnée ici.
+Les **de Pingon** sont une famille savoisienne de notaires, devenus seigneurs de Pingon, à La Motte, puis barons de Cusy, très liés à la cour ducale. Leur gloire intellectuelle, c’est Filiberto. Leur force intellectuelle, c’est Filiberto et l’arbre qu’il porte. La maison assume cette mémoire d’ancienneté. Le dossier Pignone de Naples reste parallèle - onomastique ouverte, pas fusionnée ici.
 
 ---
 

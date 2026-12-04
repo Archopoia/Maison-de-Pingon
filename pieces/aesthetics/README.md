@@ -1,7 +1,7 @@
-# Aesthetics — captures & rendus
+# Aesthetics - captures & rendus
 
 Dig 3 déc. 2026 ~13h (Europe/Paris). Catalogue narratif : [`../sources/esthetique-heraldique-2026-12-03.md`](../sources/esthetique-heraldique-2026-12-03.md).  
-**Chaque fichier a une URL source** (colonne ci-dessous) — à reprendre dans les figcaptions Archive · Pièces · Armoiries.
+**Chaque fichier a une URL source** (colonne ci-dessous) - à reprendre dans les figcaptions Archive · Pièces · Armoiries.
 
 | Fichier | Contenu | Source originale | Lié à |
 |---------|---------|------------------|-------|
@@ -16,7 +16,7 @@ Dig 3 déc. 2026 ~13h (Europe/Paris). Catalogue narratif : [`../sources/esthetiq
 | `casa-pingone1-torino.jpg` | Idem, autre vue | [Commons CasaPingone1](https://commons.wikimedia.org/wiki/File:CasaPingone1.JPG) | Emmanuel-Philibert |
 | `maison-pingon-annecy-1.jpg` | Maison Pingon, Annecy | [Commons](https://commons.wikimedia.org/wiki/File:Maison_Pingon_Annecy_1.jpg) · [Archi-Wiki](https://www.archi-wiki.org/Adresse:Maison_Pingon_(Annecy)) | Homonymie / urbain Annecy |
 | `maison-pingon-annecy-2.jpg` | Idem | [Commons Annecy 2](https://commons.wikimedia.org/wiki/File:Maison_Pingon_Annecy_2.jpg) | Homonymie / urbain Annecy |
-| `blasonario-pingon.JPG` | Planche Blasonario — armes antiques | [Appendices6](https://www.blasonariosubalpino.it/Appendices6.html) · [pingon.JPG](https://www.blasonariosubalpino.it/pingon.JPG) | Maison (Filiberto) |
-| `blasonario-pingonc.JPG` | Planche Blasonario — barons de Cusy | [Appendices6](https://www.blasonariosubalpino.it/Appendices6.html) · [pingonc.JPG](https://www.blasonariosubalpino.it/pingonc.JPG) | Pingon-Cusy ; Beroldus 1582 |
-| `blasonario-pingonc1.jpg` | Planche Blasonario — écartelé antique / Cusy | [Appendices6](https://www.blasonariosubalpino.it/Appendices6.html) · [pingonc1.jpg](https://www.blasonariosubalpino.it/pingonc1.jpg) | Jacques Sylvestre 1689 |
-| `blasonario-pingonebologna.JPG` | Planche Blasonario — sautoir + chef SS. M. & L. | [Appendices6](https://www.blasonariosubalpino.it/Appendices6.html) · [pingonebologna.JPG](https://www.blasonariosubalpino.it/pingonebologna.JPG) | Charles Emmanuel 1589 |
+| `blasonario-pingon.JPG` | Planche Blasonario - armes antiques | [Appendices6](https://www.blasonariosubalpino.it/Appendices6.html) · [pingon.JPG](https://www.blasonariosubalpino.it/pingon.JPG) | Maison (Filiberto) |
+| `blasonario-pingonc.JPG` | Planche Blasonario - barons de Cusy | [Appendices6](https://www.blasonariosubalpino.it/Appendices6.html) · [pingonc.JPG](https://www.blasonariosubalpino.it/pingonc.JPG) | Pingon-Cusy ; Beroldus 1582 |
+| `blasonario-pingonc1.jpg` | Planche Blasonario - écartelé antique / Cusy | [Appendices6](https://www.blasonariosubalpino.it/Appendices6.html) · [pingonc1.jpg](https://www.blasonariosubalpino.it/pingonc1.jpg) | Jacques Sylvestre 1689 |
+| `blasonario-pingonebologna.JPG` | Planche Blasonario - sautoir + chef SS. M. & L. | [Appendices6](https://www.blasonariosubalpino.it/Appendices6.html) · [pingonebologna.JPG](https://www.blasonariosubalpino.it/pingonebologna.JPG) | Charles Emmanuel 1589 |

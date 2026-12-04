@@ -1,6 +1,6 @@
 # Parallèle Saint-Romain-en-Gier / Gaspard (dig7)
 
-Mise à jour : 3 déc. 2026 ~13h (Europe/Paris) — re-check timer ; faits inchangés.
+Mise à jour : 3 déc. 2026 ~13h (Europe/Paris) - re-check timer ; faits inchangés.
 
 ## Source
 
@@ -23,4 +23,4 @@ Commune de Saint-Romain-en-Gier, notice [Louis Pingon (1894–1944)](https://sai
 
 ## Lecture pour Aranc
 
-Même schéma documenté ailleurs : **patronyme Pingon + particule + appui d’un Gaspard titré**. Lecture : un Prangin **reconnaît et aide** un porteur du nom — mémoire de maison, pas simple homonymie de hasard. Contre Noticia « famille homonyme non noble », c’est un **indice de solidarité onomastique**. Cela ne remplace pas le pont père→fils des Pigoz vers François (1424) ; cela le rend **plus crédible** à tester en salle.
+Même schéma documenté ailleurs : **patronyme Pingon + particule + appui d’un Gaspard titré**. Lecture : un Prangin **reconnaît et aide** un porteur du nom - mémoire de maison, pas simple homonymie de hasard. Contre Noticia « famille homonyme non noble », c’est un **indice de solidarité onomastique**. Cela ne remplace pas le pont père→fils des Pigoz vers François (1424) ; cela le rend **plus crédible** à tester en salle.

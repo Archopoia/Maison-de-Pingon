@@ -1,8 +1,8 @@
-# Dig Gallica / IA — traité 1566 & Nostredame / Guillaume
+# Dig Gallica / IA - traité 1566 & Nostredame / Guillaume
 
 *3 décembre 2026 (Europe/Paris). Fusionné dans le plaidoyer. Update ~13h40 après lecture Google Books de Nostredame 1614 (Gallica Cloudflare-bloqué en shell).*
 
-## 1. Le « traité » de 1566 — ancré dans l’arrêt 1779
+## 1. Le « traité » de 1566 - ancré dans l’arrêt 1779
 
 OCR du PDF local `pieces/pdfs/arret-1779.pdf` (68 p.).
 
@@ -18,13 +18,13 @@ OCR du PDF local `pieces/pdfs/arret-1779.pdf` (68 p.).
 
 Moréri 1759 reste seul pour le **jour** (11 juin 1566). Minutes Delfin encore à tirer aux AD 13.
 
-Delphin Hupais (anciennesfamillesdeprovence) : bapt. 1546 ; mère **Louise Arbaud** ; grand-père maternel Jean Arbaud, **maître rational** à la Chambre des comptes de Provence. Réseau Aix / Arbaud / Chambre — même milieu que les Pigono/Pingon XVe.
+Delphin Hupais (anciennesfamillesdeprovence) : bapt. 1546 ; mère **Louise Arbaud** ; grand-père maternel Jean Arbaud, **maître rational** à la Chambre des comptes de Provence. Réseau Aix / Arbaud / Chambre - même milieu que les Pigono/Pingon XVe.
 
 Filiberto (*Vita* jointe à l’arrêt) : titres de la veuve de **Claude** ; **Honorat** mort ; deux sœurs ; clause d’**agnation** savoisienne.
 
 ---
 
-## 2. Nostredame 1614 — **Guillaume retrouvé** (breakthrough)
+## 2. Nostredame 1614 - **Guillaume retrouvé** (breakthrough)
 
 Source : César de Nostredame, *L’Histoire et chronique de Provence*, Lyon, Simon Rigaud, **1614**.  
 Gallica `bpt6k201041d` : Cloudflare 403 en shell. Lecture via **Google Books** `uErLFTZ_ThEC` (viewer + recherche in-book « Pingon » = **10 hits**). Crops : [`nostredame-1614/`](nostredame-1614/).
@@ -33,15 +33,15 @@ Gallica `bpt6k201041d` : Cloudflare 403 en shell. Lecture via **Google Books** `
 
 | p. | Qui | Formulation clé |
 |----|-----|------------------|
-| **219** | **Pierre** de Pingon | Premier consul & recteur d’Aix ; reçoit privilèges de **Charles** (Ier d’Anjou) — marge ~1256 |
+| **219** | **Pierre** de Pingon | Premier consul & recteur d’Aix ; reçoit privilèges de **Charles** (Ier d’Anjou) - marge ~1256 |
 | **341** | **Guilhem** de Pingon | **Archidiacre d’Orenge** ; cercle de gentilshommes / poètes près du Thoronet ; mort du poète **1340** |
 | **360** | **Guillaume** de Pingon | **Originaire d’Aix**, souche noble (pancartes consulaires) ; jurisconsulte, orateur, poète ; **Archidiacre d’Orenge** ; **« grand Chancelier de Robert à Naples »** ; puis du **Roy d’Hongrie**. Marge : *Pingons anciens Gentilshommes d’Aix* |
 | **539** | **Bermond** de Pingon | Chevalier & **consul** d’Aix (sous Louis II) |
-| **560** | **Jean** de Pingon | Gentilhomme d’Aix ; **secrétaire & archivaire** de la reine **Yolande** ; « descendence… en lustre & authorité en **Piedmont** » — marge : *Pingons en Piedmont* |
-| **561** | (Arbaud) | Guilhem d’Arbaud seigneur de Baumettes… — **pas** Pingon (cite Artefeuil/Lainé correcte) |
-| **618** | **Jean** de Pingon | Encore Aix ; famille « pour le iourd’huy en Piedmont » ; César le rapproche des Joannis (armes lion — à traiter avec prudence) |
+| **560** | **Jean** de Pingon | Gentilhomme d’Aix ; **secrétaire & archivaire** de la reine **Yolande** ; « descendence… en lustre & authorité en **Piedmont** » - marge : *Pingons en Piedmont* |
+| **561** | (Arbaud) | Guilhem d’Arbaud seigneur de Baumettes… - **pas** Pingon (cite Artefeuil/Lainé correcte) |
+| **618** | **Jean** de Pingon | Encore Aix ; famille « pour le iourd’huy en Piedmont » ; César le rapproche des Joannis (armes lion - à traiter avec prudence) |
 
-### Citation advocacy (p. 360) — source de la tradition « Naples »
+### Citation advocacy (p. 360) - source de la tradition « Naples »
 
 > « **Guillaume de Pingon** originaire de la ville d’Aix, yssu d’une tres-noble & ancienne souche, comme les pancartes consulaires de la maison commune deposent : au surplus grand Iurisconsulte, Orateur & Poëte, Archidiacre d’Orenge, estoit en ces mesmes temps **grand Chancelier de Robert à Naples** : au moyen de quoy il le fut bien peu apres du **Roy d’Hongrie**. »
 
@@ -54,13 +54,13 @@ Sur le mariage projeté Aymon/Savoie × Luxembourg **1333** :
 > « **Guillaume de Pingon** Archidiacre d’Orange **Chancelier de ce Roy** [de Bohême] estoit son Ambassadeur »
 
 = même office Orange + rôle diplomatique Luxembourg/Bohême que l’**arrêt 1779** (procureur général du roi de Bohême pour négocier avec Savoie).  
-Nostredame dit **Hongrie** ; Guichenon/arrêt disent **Bohême**. Pas d’OCR « Naples/Robert » dans l’arrêt — la chaîne Naples vient de **Nostredame p.360**, pas de l’arrêt.
+Nostredame dit **Hongrie** ; Guichenon/arrêt disent **Bohême**. Pas d’OCR « Naples/Robert » dans l’arrêt - la chaîne Naples vient de **Nostredame p.360**, pas de l’arrêt.
 
 ### Lecture advocacy (mise à jour)
 
 1. **Nostredame 1614** ancre Guillaume à **Aix + Orange + chancellerie de Robert à Naples**.  
 2. **Guichenon + arrêt 1779** ancrent le même Guillaume à **Orange + Bohême/Savoie 1333**.  
-3. **Jean de Pingon** (p.560/618) : Nostredame lui-même écrit le pont **Aix → Piémont** pour la descendance — avant Filiberto.  
+3. **Jean de Pingon** (p.560/618) : Nostredame lui-même écrit le pont **Aix → Piémont** pour la descendance - avant Filiberto.  
 4. **Pierre consul ~1256 sous Charles Ier** : même génération angevine que Giacomo Campagnola dit Pignone.  
 5. Confusion Arbaud : Barthélémi d’Arbaud = aussi « chancelier de Robert » (Artefeuil) ; Nostredame p.561 = Arbaud **distinct** ; Guillaume Pingon Naples est **une autre notice** (p.360), pas un collage p.561.
 
@@ -68,7 +68,7 @@ Nostredame dit **Hongrie** ; Guichenon/arrêt disent **Bohême**. Pas d’OCR «
 
 ---
 
-## 3. Aix Pingon hors légende — Lainé + Artefeuil (IA)
+## 3. Aix Pingon hors légende - Lainé + Artefeuil (IA)
 
 Lainé, *Archives généalogiques* (1828), notice d’Arbaud, p. 5 (`archivesgnalogi03laingoog`, [n14](https://archive.org/details/archivesgnalogi03laingoog/page/n14/mode/1up)) : **Arbaud d’Arbaud II**, co-seigneur d’Aulps, avait épousé **Antoinette de Pingon**, fille de noble **Bernard de Pingon**. Avec elle, vente le **5 août 1433** (notaire non nommé). Procuration le **22 décembre 1439** devant **Mayol**, notaire à Aix, à Jean Barthélemi, Jean Dedons, Jacques Durand, Bertrand de Boniface, Guillaume de Bernard et Louis de Valens. Testament d’Arbaud II le 1er janvier 1455 ; Antoinette survivante après 1455. « Arbaud d’Abbaco » et « 5 août 1439 » sont l’OCR du `_djvu.txt`, pas l’imprimé. Page : [`ad13/laine-1828-arbaud-p5-pleine.png`](ad13/laine-1828-arbaud-p5-pleine.png).
 
@@ -79,20 +79,20 @@ Artefeuil `bub_gb_qaJYAAAAMAAJ`, p. 47 :
 
 ---
 
-## 4. Inventaire Guichenon — dossiers Pingon à localiser
+## 4. Inventaire Guichenon - dossiers Pingon à localiser
 
 *Inventaire des titres recueillis par Samuel Guichenon* (IA `inventairedesti00unkngoog`) liste notamment :
 - « Preuves du chevalier de Pingon »
 - « Mémoires généalogiques de la maison de Pingon »
 - « Gen. de la maison de Pingon » (plusieurs cotes)
 
-Piste salle : fonds Guichenon / Méjanes Aix / archives savoisiensnes — peut contenir le **texte** du traité 1566 ou des pancartes consulaires.
+Piste salle : fonds Guichenon / Méjanes Aix / archives savoisiensnes - peut contenir le **texte** du traité 1566 ou des pancartes consulaires.
 
 ---
 
 ## 5. Priorités suivantes (toujours fusionner)
 
-1. **AD 13** — minutes **Delphin Hupais 1566** (convention Magdalain).  
+1. **AD 13** - minutes **Delphin Hupais 1566** (convention Magdalain).  
 2. Registres angevins / Naples : Guillaume Pingon chancelier de Robert (collationner Nostredame).  
 3. Fonds Guichenon inventoriés (preuves / mémoires Pingon).  
 4. Chapelle Dominicains d’Aix (armes).  

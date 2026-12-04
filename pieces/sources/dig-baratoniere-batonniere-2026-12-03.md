@@ -1,4 +1,4 @@
-# Dig — Baratonière ≈ Batonnière (plateau d’Hauteville)
+# Dig - Baratonière ≈ Batonnière (plateau d’Hauteville)
 
 *3 décembre 2026 ~16h (Europe/Paris). Timer horaire. Pas Firecrawl.*
 
@@ -15,7 +15,7 @@ Aucune occurrence OSM/BAN de *Baratonière* dans le bbox Aranc. Sur le **même p
 | Ferme **La Batonnière** | Champdor-Corcelles (Corcelles) | ~8 km | [canalblog / *Écho du Plateau* juin 2007](https://corcelles.canalblog.com/archives/2007/06/24/5403599.html) |
 | **Marais de la Batonnière** (ZNIEFF I) | Brénod | ~10 km | [ZNIEFF 01130018](http://www.donnees.rhone-alpes.developpement-durable.gouv.fr/include/patnat/znieff2g/01130018.pdf) · [AgriMap](https://agri-map.fr/zone-protegee/marais-de-la-batonniere-znieff-i/) |
 
-**Lecture.** *Baratonière* = *Batonnière* avec un **-ra-** intercalé (analyse d’inventaire / graphie locale) — **hypothèse soft**, pas une identification cadastrale. L’analyse dit « audit lieu » : le pré peut être **dans le finage d’Aranc** sous un microtoponyme perdu, **ou** sur le plateau voisin (Champdor / Brénod). Les deux restent ouverts jusqu’à lecture de l’acte + cadastre / terrier.
+**Lecture.** *Baratonière* = *Batonnière* avec un **-ra-** intercalé (analyse d’inventaire / graphie locale) - **hypothèse soft**, pas une identification cadastrale. L’analyse dit « audit lieu » : le pré peut être **dans le finage d’Aranc** sous un microtoponyme perdu, **ou** sur le plateau voisin (Champdor / Brénod). Les deux restent ouverts jusqu’à lecture de l’acte + cadastre / terrier.
 
 Le plateau relie déjà Aranc à Corcelles–Champdor–Brénod (fruitière, seigneurie de Rougemont / Grenaud). Ça **ancre** la vente Benoît dans un paysage de prés humides local, **sans** dater Claude/Benoît ni fermer 1424→1644.
 

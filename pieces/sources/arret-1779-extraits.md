@@ -1,4 +1,4 @@
-# Arrêt Turin 19 janvier 1779 — extraits (OCR IA)
+# Arrêt Turin 19 janvier 1779 - extraits (OCR IA)
 
 Source colligée : Internet Archive, [`VEAE082423`](https://archive.org/details/VEAE082423). PDF texte de 68 pages (`…_text.pdf`). Édition de Turin, François-Antoine Maireisse. L’OCR est bruité. Les formes modernisées sont entre crochets.
 
@@ -42,7 +42,7 @@ OCR collationné : [`extraits/arret-1779-equessery-germi-ocr.txt`](extraits/arre
 | **29 I 1457** | donation (notaire Chapuis) | Pierre, le secrétaire, se dit fils de **Jean**. Il donne à noble **Michel de Pingon, chapelain d’Aranc** |
 | 20 III 1534 | testament de Louis II | Fils d’un autre Louis. La chaîne remonte jusqu’à Pierre, le secrétaire |
 | 1573 | preuves de noblesse de Charles | Ordre des Saints Maurice et Lazare |
-| — | *Hic vita mea* | Vie d’Emmanuel-Philibert. Généalogie et armes |
+| - | *Hic vita mea* | Vie d’Emmanuel-Philibert. Généalogie et armes |
 
 **Michel, chapelain d’Aranc en 1457**, marque une présence institutionnelle des Pingon à Aranc dès le XVe siècle, par la chapellenie. C’est parallèle à la chapelle Saint-Michel, « possession Pingon d’Aranc » (1655), et aux recteurs Pigoz de 1661, ou au praticien de 1709. Ce n’est **pas** une filiation vers Jean Pigoz. C’est un levier d’archives : nominations et comptes de chapelle.
 

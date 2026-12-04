@@ -1,4 +1,4 @@
-# Perrillat 2018 — note de collation
+# Perrillat 2018 - note de collation
 
 Laurent Perrillat, « Philibert de Pingon (1525-1582) : autobiographe et historiographe », in L. Ripart (dir.), *Écrire l’histoire, penser le pouvoir…*, LLSETI, 2018, p. 55–72.  
 PDF : [HAL hal-04916109](https://hal.science/hal-04916109/document).

@@ -1,4 +1,4 @@
-# Dig — *Memorie* Pingon 1792 (Perachino di Cigliano)
+# Dig - *Memorie* Pingon 1792 (Perachino di Cigliano)
 
 *3 décembre 2026 ~13h (Europe/Paris). Timer horaire. Pas Firecrawl.*
 
@@ -6,16 +6,16 @@
 
 Giuseppe Perachino di Cigliano, *Memorie della vita, e degli scritti di Emmanuele Filiberto di Pingon barone di Cusi*, Torino, Stamperia Reale, **1792**.
 
-- IA : [TO0E047504](https://archive.org/details/TO0E047504) — PDF + `TO0E047504_djvu.txt`
+- IA : [TO0E047504](https://archive.org/details/TO0E047504) - PDF + `TO0E047504_djvu.txt`
 - Extraits OCR (antiquité / Aix / titres) : [`extraits/memorie-pingon-1792-antiquite-ocr.txt`](extraits/memorie-pingon-1792-antiquite-ocr.txt)
-- Cité aussi par Merlotti, *Dix-septième siècle* 2009/2 (Cairn), note sur Pingone historiographe de cour (1569) — [lien](https://shs.cairn.info/revue-dix-septieme-siecle-2009-2-page-239)
+- Cité aussi par Merlotti, *Dix-septième siècle* 2009/2 (Cairn), note sur Pingone historiographe de cour (1569) - [lien](https://shs.cairn.info/revue-dix-septieme-siecle-2009-2-page-239)
 
 ## Indices positifs
 
 | Passage (OCR) | Lecture |
 |---------------|---------|
 | Castello di Pingon ; Contee di **Prangin** e Marlioz ; Signorie di Motta | Titres alignés Foras / inventaire Rhône |
-| **1255 / 1295** — Pietro Pingone « rettore » d’**Aix** ; Gioanni cavaliere | Mémoire d’antiquité aixoise (cf. Guichenon 27-23 / arrêt 1779) — **conservée** |
+| **1255 / 1295** - Pietro Pingone « rettore » d’**Aix** ; Gioanni cavaliere | Mémoire d’antiquité aixoise (cf. Guichenon 27-23 / arrêt 1779) - **conservée** |
 | Bermondo cavaliere d’Aix ; Enrico Bailivo | Même trame Henry / Bermond |
 | Artauda di Pingon, monastère Nazareth d’Aix (via Nostredame ~1369) | Relais Nostredame déjà colligé |
 | Armi : **fascia d’oro** su campo (OCR « fafeia d’ oro ») | Armes pleines d’azur à fasce d’or |

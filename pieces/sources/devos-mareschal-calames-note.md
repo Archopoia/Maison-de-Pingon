@@ -1,4 +1,4 @@
-# Devos / Mareschal / Calames — pistes titrées (salle)
+# Devos / Mareschal / Calames - pistes titrées (salle)
 
 Mise à jour : 2 déc. 2026 ~03h (Europe/Zurich).
 
@@ -27,6 +27,6 @@ Déjà listés dans `Monographie-Maison-de-Pingon.md`.
 
 **27-18bis** est un candidat fort pour les preuves de Malte, celles de 1548–49 et peut-être celles de 1737. À lire avant d’accepter Noticia.
 
-## Pierre secrétaire — ancre 1467
+## Pierre secrétaire - ancre 1467
 
 Bibliothèque municipale de Chambéry, *Missale ad usum Praedicatorum*. Note au folio 231. Le 31 août 1467, offrande d’un missel et d’un calice à la chapelle des Dominicains par Pierre de Pingon, secrétaire, conseiller d’État et chambellan de Blanche de Montferrat (Heid-Guillaume et Ritz, *Manuscrits médiévaux de Chambéry*, 1998). Cela s’accorde avec l’arrêt de 1779 et avec la cote 1E2328.

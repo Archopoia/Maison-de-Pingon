@@ -1,4 +1,4 @@
-# AD Rhône — extrait inventaire 1E2328–1E2336 (Pingon / Givors)
+# AD Rhône - extrait inventaire 1E2328–1E2336 (Pingon / Givors)
 
 Mise à jour : 2 déc. 2026 ~13h (Europe/Paris). Dig9.
 

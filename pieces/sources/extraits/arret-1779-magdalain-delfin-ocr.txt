@@ -1,4 +1,4 @@
-# Extrait OCR — Arrêt Turin 19 I 1779
+# Extrait OCR - Arrêt Turin 19 I 1779
 Source PDF local: docs/maison-de-pingon/pieces/pdfs/arret-1779.pdf
 IA: https://archive.org/details/VEAE082423
 Gallica: https://gallica.bnf.fr/ark:/12148/bpt6k1505128b

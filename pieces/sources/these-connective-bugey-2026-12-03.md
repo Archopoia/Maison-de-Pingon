@@ -1,21 +1,21 @@
-# Thèse connective — souche Aix, bras bugiste (Aranc → Cusy)
+# Thèse connective - souche Aix, bras bugiste (Aranc → Cusy)
 
 Mise à jour : 3 déc. 2026 ~15h45 (Europe/Paris).
 
-Faits sourcés. Lecture documentée : **souche aixoise** (Henry / Bermond Equessery 1332 / Louis & Peyret Germi 1337 / Guillaume) que Filiberto, Guichenon 27-23 et l’arrêt 1779 retiennent — branche `savoy-tradition` — **plus** un bras bugiste–savoisien (Aranc → Pierre → Cusy / Prangin / Dôle / Pigoz). Foras IV (Poncin) et Mareschal sont d’autres lectures, à colliger ; pas besoin de les qualifier. On assemble **tous** les indices positifs, y compris face à Noticia « homonyme non noble ». Prochaines salles : originaux 1332/1337 (AD13 / Turin) ; maillon père→fils 1424–1644 (Rivat, Barbier, 1E2328).
+Faits sourcés. Lecture documentée : **souche aixoise** (Henry / Bermond Equessery 1332 / Louis & Peyret Germi 1337 / Guillaume) que Filiberto, Guichenon 27-23 et l’arrêt 1779 retiennent - branche `savoy-tradition` - **plus** un bras bugiste–savoisien (Aranc → Pierre → Cusy / Prangin / Dôle / Pigoz). Foras IV (Poncin) et Mareschal sont d’autres lectures, à colliger ; pas besoin de les qualifier. On assemble **tous** les indices positifs, y compris face à Noticia « homonyme non noble ». Prochaines salles : originaux 1332/1337 (AD13 / Turin) ; maillon père→fils 1424–1644 (Rivat, Barbier, 1E2328).
 
 ## 1. Souche Aix + bras Bugey
 
 | Source | Ce qu’elle dit |
 |--------|----------------|
-| Arrêt 1779 + OCR | **Bermond d’Aix**, reconnaissance Equessery **23 VII 1332** ; **Alaface / Louis & Peyret**, vente Germi **9 I 1337** — souche |
-| Guichenon 27-23 + Filiberto | Origine **Pigon / Aix** (Henry 1225) — même souche |
-| Arrêt 1779 + inventaire 1E2328 | **Pierre, secrétaire ducal**, **neveu de François d’Aranc** (legs 1424) et **fils de Jean** (1457) ; Louis II remonte à ce Pierre — bras |
-| Guichenon H 97, 27-18bis | Malte Anthoine 1548–49 : château de Pingon, **La Motte / Chambéry** — ancre du bras |
-| Treccani (*Pingone, Filiberto*) | Forme italienne **Pingone** ; petite noblesse savoisienne — pas Naples |
-| Foras IV p. 403 (via Wikipédia) | Pierre notaire de Poncin 1448, « fondateur » — autre lecture, hors ligne |
+| Arrêt 1779 + OCR | **Bermond d’Aix**, reconnaissance Equessery **23 VII 1332** ; **Alaface / Louis & Peyret**, vente Germi **9 I 1337** - souche |
+| Guichenon 27-23 + Filiberto | Origine **Pigon / Aix** (Henry 1225) - même souche |
+| Arrêt 1779 + inventaire 1E2328 | **Pierre, secrétaire ducal**, **neveu de François d’Aranc** (legs 1424) et **fils de Jean** (1457) ; Louis II remonte à ce Pierre - bras |
+| Guichenon H 97, 27-18bis | Malte Anthoine 1548–49 : château de Pingon, **La Motte / Chambéry** - ancre du bras |
+| Treccani (*Pingone, Filiberto*) | Forme italienne **Pingone** ; petite noblesse savoisienne - pas Naples |
+| Foras IV p. 403 (via Wikipédia) | Pierre notaire de Poncin 1448, « fondateur » - autre lecture, hors ligne |
 
-**Lecture connective.** Aix est la souche. Le Pierre secrétaire lié à Aranc (carton + arrêt) est le nœud du bras bugiste vers Cusy. La notice Foras (Poncin) peut croiser le même homme. Aranc est le lieu que le fonds Prangin revendique comme origine **locale** du bras — pas un accident d’homonymie.
+**Lecture connective.** Aix est la souche. Le Pierre secrétaire lié à Aranc (carton + arrêt) est le nœud du bras bugiste vers Cusy. La notice Foras (Poncin) peut croiser le même homme. Aranc est le lieu que le fonds Prangin revendique comme origine **locale** du bras - pas un accident d’homonymie.
 
 Carte originaux : `ad13-equessery-1332-germi-1337-map.md`.
 
@@ -32,15 +32,15 @@ Carte originaux : `ad13-equessery-1332-germi-1337-map.md`.
 | C.F. Depingon *écuyer* 1790 ; particule 1789 | Jacquet ; LOT2520 | Style nobiliaire local documenté |
 | Patronage Gaspard ↔ Claude à Saint-Romain 1778 | Notice municipale | Un titré reconnaît / aide un Pingon du nom |
 
-## 3. Lignée vivante Pingon d’Aranc — lecture « cadette restée au village »
+## 3. Lignée vivante Pingon d’Aranc - lecture « cadette restée au village »
 
 Face à Noticia (« famille homonyme non noble »), le scénario le plus économique, si le faisceau tient, est une **branche restée à Aranc / Rougemont** après le départ de Pierre vers Chambéry et la floraison Cusy–Prangin–Dôle. Dôle est la cadette que l’arrêt suit pour François ; cela n’épuise pas tous les mâles Pingon du Bugey (Benoît fils de Claude ; Michel chapelain ; Pingon / graphie *pigoz*–*pingoz* au XVIIe).
 
-**Addendum 3 déc. 2026 ~15h30.** *Pigoz* n’est pas une autre maison — graphie BMS + alias Geneanet. Voir `pigoz-graphie-pingon-2026-12-03.md`. Relance Pingon-only : pont 1424–1644 toujours ouvert.
+**Addendum 3 déc. 2026 ~15h30.** *Pigoz* n’est pas une autre maison - graphie BMS + alias Geneanet. Voir `pigoz-graphie-pingon-2026-12-03.md`. Relance Pingon-only : pont 1424–1644 toujours ouvert.
 
 Ce que la lecture **ne remplace pas** : un contrat / testament / BMS qui dise « fils de » entre Antoine (1437) et Jean-Antoine (1644). Priorité salle : Rivat, Barbier, 1E2328 physique, Neuville imprimé.
 
-## 4. Pignone — où le placer
+## 4. Pignone - où le placer
 
 - **Pingone** = italianisation savoisienne / piémontaise de Pingon (Filiberto à Turin ; Treccani ; « Monsù Pingon »).
 - **Pigon d’Aix** = **souche** (27-23 + arrêt 1779 + Equessery/Germi). Mareschal / Foras proposent d’autres lectures.

@@ -1,4 +1,4 @@
-# Castin — *La noblesse bugiste* (Pingon indexé)
+# Castin - *La noblesse bugiste* (Pingon indexé)
 
 Mise à jour : 2 déc. 2026 ~13h (Europe/Paris). Dig9.
 

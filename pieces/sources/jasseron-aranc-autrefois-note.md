@@ -1,4 +1,4 @@
-# Jasseron / *Aranc autrefois* — piste salle (dig7)
+# Jasseron / *Aranc autrefois* - piste salle (dig7)
 
 Mise à jour : 2 déc. 2026 ~09h (Europe/Zurich).
 

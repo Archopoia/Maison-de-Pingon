@@ -1,5 +1,5 @@
-# Extraits OCR — Memorie della vita… Emmanuele Filiberto di Pingon (Torino, Stamperia Reale, 1792)
-# Source : Internet Archive TO0E047504 — https://archive.org/details/TO0E047504
+# Extraits OCR - Memorie della vita… Emmanuele Filiberto di Pingon (Torino, Stamperia Reale, 1792)
+# Source : Internet Archive TO0E047504 - https://archive.org/details/TO0E047504
 # Fichier texte : TO0E047504_djvu.txt (OCR bruyant ; lire avec l’image PDF).
 # Dig 3 déc. 2026 ~13h (Europe/Paris). Lecture pro-maison : mémoire d’antiquité aixoise + titres Cusy/Prangin.
 

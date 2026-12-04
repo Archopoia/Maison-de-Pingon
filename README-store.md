@@ -1,4 +1,4 @@
-# Guichenon H 97 — Maison de Pingon (SCDI Montpellier / Folia)
+# Guichenon H 97 - Maison de Pingon (SCDI Montpellier / Folia)
 
 Téléchargé le 1er décembre 2026 depuis Folia et IIIF (domaine public).  
 Mirador, Preuves : https://mirador.scdi-montpellier.fr/?idmanifest=7058&mirador=124
@@ -30,7 +30,7 @@ Images JPEG, 100 dpi, en gris : `small/{preuves,m21,m22,gene}/`.
 
 ## Texte / monographie
 
-- Transcriptions Folia : référencées ci-dessus (`transcriptions/` dans le store Folia d’origine — à réimporter si absentes du dépôt). Aperçus JPEG dans `pieces/guichenon/`.
+- Transcriptions Folia : référencées ci-dessus (`transcriptions/` dans le store Folia d’origine - à réimporter si absentes du dépôt). Aperçus JPEG dans `pieces/guichenon/`.
 - [`Monographie-Maison-de-Pingon.md`](./Monographie-Maison-de-Pingon.md). Synthèse **exhaustive** (restaurée).
 - - Notes ANF / filiation : `pieces/sources/dossier-anf-pingon.md` (**agent-only**, non lié depuis les pages).
 - [`AGENTS.md`](./AGENTS.md). Conventions agents.
