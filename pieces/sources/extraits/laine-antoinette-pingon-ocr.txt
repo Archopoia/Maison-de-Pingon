@@ -1,6 +1,8 @@
 # Lainé Archives généalogiques… OCR
 IA: https://archive.org/details/archivesgnalogi03laingoog
 
+Relecture du 4 décembre 2026 sur la page imprimée (notice d’Arbaud, p. 5, vue n14 ; `pieces/sources/ad13/laine-1828-arbaud-p5-pleine.png`). L’OCR ci-dessous ne fait pas foi. L’imprimé dit : Arbaud d’Arbaud, IIe du nom, avait épousé Antoinette de Pingon, fille de noble Bernard de Pingon ; vente avec elle le 5 août 1433 (notaire non nommé) ; procuration le 22 décembre 1439 devant Mayol, notaire à Aix. Le testament d’Arbaud II est du 1er janvier 1455 ; Antoinette lui survécut jusqu’après 1455. « d’Abbaco » est la lecture du `_djvu.txt` (« IV. Arbaud d'Abbaco ») ; la page dit « d’Arbaud ». « 5 août 1439 » fond le jour de la vente et l’année de la procuration.
+
   il  fit  une  vente  le  S  »"ie.''dV|^ 
 «Dût    14^,  e^   do^o^^roQi^ation   le   ss  décembre  Lw"u°bL^ 
 1439  loivant  acfe.passé  devant  Mayol,  notaire  h  Aix,  ''*°'^ 
