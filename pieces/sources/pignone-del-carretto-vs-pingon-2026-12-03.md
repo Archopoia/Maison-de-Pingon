@@ -120,7 +120,7 @@ Les deux maisons **coexistent** du XVIe au XIXe **sans** acte d’agnation crois
 
 - Colliger BnF dossiers 524/525 (Pignone vs Pingon) et Foras IV p. 393–424 en salle.
 - Actes angevins sur Giacomo Campagnola (ASN / registres Charles Ier) — solidifie Pignone, pas Pingon.
-- Mayol 5 VIII 1439 (Antoinette de Pingon × Arbaud d’Abbaco) — piste **provençale**, pas napolitaine ; cote 300 E non relevée (AD13).
+- Lainé, p. 5 : Antoinette de Pingon, fille de Bernard, épouse d’Arbaud d’Arbaud II ; vente du 5 août 1433 (notaire non nommé) et procuration du 22 décembre 1439 devant Mayol, notaire à Aix. « 5 août 1439 » et « d’Abbaco » sont l’OCR d’archive.org. Piste **provençale**. Gorse, 4 décembre 2026 : Michel Mayol, AD 13, 308 E 216, salle seulement (`ad13-gorse-2026-12-04.md`). Artefeuil, p. 47, écrit « d’Arbaud » et place Antoinette comme femme de Guillaume, une génération au-dessus.
 - Y-DNA entre porteurs Pingon vivants et collatéraux Pignone féminins/agnats éventuels — seul outil qui pourrait *encore* surprendre ; a priori faible.
 
 ---

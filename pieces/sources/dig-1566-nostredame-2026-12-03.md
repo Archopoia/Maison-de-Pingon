@@ -70,10 +70,10 @@ Nostredame dit **Hongrie** ; Guichenon/arrêt disent **Bohême**. Pas d’OCR «
 
 ## 3. Aix Pingon hors légende — Lainé + Artefeuil (IA)
 
-Lainé `archivesgnalogi03laingoog` : **Antoinette de Pingon**, fille de **Bernard** ; × Arbaud d’Abbaco ; Mayol 1439.
+Lainé, *Archives généalogiques* (1828), notice d’Arbaud, p. 5 (`archivesgnalogi03laingoog`, [n14](https://archive.org/details/archivesgnalogi03laingoog/page/n14/mode/1up)) : **Arbaud d’Arbaud II**, co-seigneur d’Aulps, avait épousé **Antoinette de Pingon**, fille de noble **Bernard de Pingon**. Avec elle, vente le **5 août 1433** (notaire non nommé). Procuration le **22 décembre 1439** devant **Mayol**, notaire à Aix, à Jean Barthélemi, Jean Dedons, Jacques Durand, Bertrand de Boniface, Guillaume de Bernard et Louis de Valens. Testament d’Arbaud II le 1er janvier 1455 ; Antoinette survivante après 1455. « Arbaud d’Abbaco » et « 5 août 1439 » sont l’OCR du `_djvu.txt`, pas l’imprimé. Page : [`ad13/laine-1828-arbaud-p5-pleine.png`](ad13/laine-1828-arbaud-p5-pleine.png).
 
-Artefeuil `bub_gb_qaJYAAAAMAAJ` :
-- « Antoinette de **Pigono ou Pingon** » × Guillaume d’Arbaud ; Nostredame fol. **561** = Arbaud 1419.
+Artefeuil `bub_gb_qaJYAAAAMAAJ`, p. 47 :
+- « Antoinette de **Pigono ou Pingon** » × **Guillaume d’Arbaud** ; leur fils est **Arbaud d’Arbaud**, coseigneur d’Aups. L’OCR le dit marié à Suzanne de Castellane le 18 août 1420, et premier consul d’Aix en 1428. Artefeuil écrit « d’Arbaud ». Il ne donne pas « d’Abbaco », et il ne cite ni Mayol, ni 1433, ni 1439. Lainé place Antoinette une génération plus bas, comme femme d’Arbaud II, et date le consulat de 1418. Les deux lectures restent ouvertes. Nostredame fol. **561** = Arbaud 1419.
 - **Catherine de Pigono**, fille de N. de Pigono, **Maître Rational** en la Chambre des Comptes de Provence × Duranty **1434**.
 - Barthélémi d’Arbaud = chancelier du roi Robert (branche Arbaud).
 

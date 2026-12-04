@@ -36,8 +36,8 @@ Même graphie double ailleurs (Arbaud synopsis ; fiches Duranti : Catherine de P
 **Lecture advocacy :** à Aix et en Haute Provence, *Pigono* et *Pingon* sont déjà traités comme **un seul nom**. La distinction Mareschal (« à Aix on disait Pigono, pas Pingon ») tombe comme objection onomastique : les nobiliaires provençaux font l’équivalence.
 
 Pistes à colliger en salle (AD 13 / Aups) pour solidifier l’exhibit :
-- Antoinette de Pigono/Pingon × Guillaume d’Arbaud (~1385–1400)
-- Mayol, 5 VIII 1439 : Antoinette de Pingon × Arbaud d’Abbaco (Lainé / Artefeuil)
+- Antoinette de Pigono/Pingon × Guillaume d’Arbaud, chez Artefeuil, p. 47 (OCR) : il en fait la mère d’Arbaud d’Arbaud. Artefeuil écrit « d’Arbaud ». Il ne donne pas « d’Abbaco », et il ne cite pas Mayol.
+- Lainé, *Archives généalogiques* (1828), p. 5 : Arbaud d’Arbaud II, époux d’Antoinette de Pingon, fille de noble Bernard. Vente avec elle le 5 août 1433 (notaire non nommé). Procuration le 22 décembre 1439 devant Mayol, notaire à Aix, à Barthélemi, Dedons, Durand, de Boniface, de Bernard et de Valens. « 5 août 1439 » et « d’Abbaco » sont l’OCR d’archive.org. Lainé et Artefeuil ne placent pas Antoinette sur la même génération.
 - Catherine de Pigono × Jacques Duranti, 7 IX 1434 (Belleguise / maintenues)
 
 ---
@@ -144,7 +144,7 @@ Donc : **prouver Pignone ↔ Pingon = prouver Pignone del Carretto ↔ Pingon.**
 |---------|----------------|-------------|
 | Pigono = Pingon en Provence | **Forte** | Nobiliaires écrivent « ou » |
 | Aix → Savoie (1566 / 1779) | **Forte−** | Arrêt + Delfin/Delphin Hupais ; minutes 1566 manquantes |
-| Aix Pingon XIIIe–XVe (Nostredame + Lainé) | **Forte** | Pierre consul ~1256 ; Bermond ; Jean Yolande→Piémont ; Antoinette 1439 |
+| Aix Pingon XIIIe–XVe (Nostredame + Lainé) | **Forte** | Pierre consul ~1256 ; Bermond ; Jean Yolande→Piémont ; Antoinette, vente 5 août 1433 et procuration Mayol 22 décembre 1439 (Lainé, p. 5) |
 | Guillaume Aix / Orange / Naples | **Forte−** | Nostredame p.360 explicite ; Orange+Bohême = Guichenon+arrêt ; chancellerie Robert encore à colliger |
 | Provence → Naples (Campagnola) | **Moyenne** | Consensus nobiliaire ; parallèle chronologique avec Pierre consul sous Charles Ier |
 | Pingon ↔ Pignone père→fils | **Non fermé** | C’est le but ; aucun acte trouvé |

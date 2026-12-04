@@ -2,7 +2,7 @@
   "meta": {
     "title": "Maison de Pingon",
     "subtitle": "Monographie familiale, Bugey et Savoie",
-    "updated": "2026-12-03",
+    "updated": "2026-12-04",
     "bridgeStatus": "best_case_aranc_root_tradition_aix_defended",
     "sources": [
       "AD Ain FRAD001_EC LOT2520 (Aranc 1787–1789)",
@@ -3438,20 +3438,24 @@
       "family": "Pingon",
       "particle": "de",
       "birth": "",
-      "death": "après 1439",
-      "place": "Provence (piste Mayol)",
+      "death": "après 1455",
+      "place": "Provence (piste Mayol, Aix)",
       "sex": "F",
       "branch": "savoy-tradition",
-      "occupation": "Citées avec Arbaud d’Abbaco (acte Mayol 5 VIII 1439)",
-      "summary": "Acte cité via Lainé et Artefeuil : Antoinette de Pingon et Arbaud d’Abbaco, notaire Mayol, 5 août 1439. Piste AD 13 (cote 300 E à relever). Présence provençale favorable à la mémoire aixoise de la maison — à colliger, pas à abandonner.",
+      "occupation": "Vente du 5 août 1433 ; procuration devant Mayol, 22 décembre 1439 (Lainé, p. 5)",
+      "summary": "Lainé, Archives généalogiques et historiques de la noblesse de France (1828), notice d’Arbaud, p. 5, écrit qu’Arbaud d’Arbaud, deuxième du nom, co-seigneur d’Aulps, avait épousé Antoinette de Pingon, fille de noble Bernard de Pingon. Avec elle il fit une vente le 5 août 1433 ; le notaire n’est pas nommé. Il donna procuration le 22 décembre 1439, suivant acte passé devant Mayol, notaire à Aix, à Jean Barthélemi, Jean Dedons, Jacques Durand, Bertrand de Boniface, Guillaume de Bernard et Louis de Valens. Il testa le 1er janvier 1455. Antoinette lui survécut jusqu’après 1455. La formule « 5 août 1439 » et le nom « Arbaud d’Abbaco » viennent de l’OCR d’archive.org : l’imprimé dit « d’Arbaud ». Artefeuil, p. 47, écrit aussi « Arbaud d’Arbaud ». Il ne donne pas « d’Abbaco », et il ne cite pas Mayol. Il place Antoinette de Pigono ou Pingon comme femme de Guillaume d’Arbaud et mère d’Arbaud d’Arbaud, alors que Lainé en fait l’épouse d’Arbaud II. Les deux notices ne se recouvrent pas génération pour génération. Olivier Gorse (AD 13, 4 décembre 2026) identifie Michel Mayol, étude 308 E, registre 308 E 216 (protocoles 1411–1445), à lire en salle. Présence provençale à colliger avec la mémoire aixoise de la maison.",
       "tags": [
         "Mayol",
+        "1433",
         "1439",
+        "1455",
         "Provence",
         "piste AD13"
       ],
       "sources": [
-        "Lainé / Artefeuil",
+        "Lainé, Archives généalogiques, 1828, p. 5 (IA archivesgnalogi03laingoog, n14)",
+        "Artefeuil, Histoire héroïque…, p. 47 (IA bub_gb_qaJYAAAAMAAJ) — autre génération",
+        "ad13-gorse-2026-12-04.md",
         "ad13-gorse-2026-12-02.md"
       ],
       "parents": [],
@@ -3768,6 +3772,10 @@
       }
     },
     "refine": {
+      "antoinette-pingon-1439": {
+        "death": "après 1455",
+        "note": "Le champ death portait « après 1439 », borne tirée de la date fondue « 5 août 1439 ». Lainé, p. 5 (image IA n14) : testament d’Arbaud II le 1er janvier 1455 ; Antoinette lui survécut jusqu’après 1455. Le champ suit cette page."
+      },
       "joseph-1649": {
         "death": "22 VI 1687",
         "note": "La fiche ne porte que l'année 1687 ; la notice (db8912) donne le jour. Même année, précision ajoutée, pas un second décès."

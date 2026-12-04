@@ -57,7 +57,7 @@ Pièces **27-22 / 27-23** et preuves Malte **27-18bis** : marge de l’arbre « 
 
 - Arrêt 1779 imprimé : libellé + dates + noms de notaires (`pieces/pdfs/arret-1779.pdf` ; OCR Commons / IA).  
 - Nostredame 1614 : Bermond consul ; Guillaume ; Pierre consul — **pas** les minutes.  
-- AD13 Gorse 2 XII 2026 : pas d’arrêt 1779 aux AD13 ; Mayol 1439 cote 300 E non relevée ; B 1356–1361 sans Pingon (`ad13-gorse-2026-12-02.md`).
+- AD13 Gorse 2 XII 2026 : pas d’arrêt 1779 aux AD13 ; cote Mayol non relevée ce jour-là (cherchée en 300 E) ; B 1356–1361 sans Pingon (`ad13-gorse-2026-12-02.md`). Gorse, 4 XII 2026 : Michel Mayol, étude 308 E, registre 308 E 216. Lainé, p. 5 : vente du 5 août 1433 (notaire non nommé) et procuration du 22 décembre 1439 devant Mayol (`ad13-gorse-2026-12-04.md`).
 
 ## Graphies à tester dans les inventaires
 
