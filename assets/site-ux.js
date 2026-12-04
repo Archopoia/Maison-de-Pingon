@@ -137,7 +137,7 @@
   }
 
   function loadLatestChanges() {
-    // Only on full page load / refresh — not injected mid-session.
+    // Only on full page load / refresh - not injected mid-session.
     if (document.readyState === "loading") {
       document.addEventListener("DOMContentLoaded", fetchAndShow);
     } else {

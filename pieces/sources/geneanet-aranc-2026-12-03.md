@@ -1,4 +1,4 @@
-# Geneanet — lignée d’Aranc (collation 3 déc. 2026, Europe/Paris)
+# Geneanet - lignée d’Aranc (collation 3 déc. 2026, Europe/Paris)
 
 Captures : `pieces/geneanet/`. Textes bruts : `geneanet-dumps/`.
 
@@ -10,7 +10,7 @@ Les fiches Geneanet **ne sont pas des actes**. Aucune des trois trees cibles n�
 |------|-------------------------|
 | Jean Pingon × ? → **Jean-Antoine** †/1666 | Père nommé ; mère inconnue |
 | Jean-Antoine × Anne Morrier Mathieu, **1644**, Boyeux-Saint-Jérôme → **Étienne** †1705 | Enfant unique listé |
-| Métier Jean-Antoine | « Laboureur, Recteur de la Chapelle en 1661, tailleur d’habits » — chapelle **non** nommée Saint-Michel sur la fiche |
+| Métier Jean-Antoine | « Laboureur, Recteur de la Chapelle en 1661, tailleur d’habits » - chapelle **non** nommée Saint-Michel sur la fiche |
 | Étienne × Jeanne Antoinette Nalliod Lange, **1666**, Izenave → **Claude** °1668 | |
 | Claude × Anne Galeroz Jasseron → **Joseph** | |
 | Claude × Anne Jasseron, **6 II 1691**, Aranc → **Alexis** °1702 | Deux unions distinctes sur la fiche |
@@ -30,7 +30,7 @@ Plafond de cette tree : **Jean Pingon**, père de Jean-Antoine. Rien avant 1644.
 - Pas de Mollie / Morrier / Étienne dans les fiches ouvertes.
 - Autres Félix / Joseph (dont × Savey 1705) : branches distinctes, non raccordées à la ligne 1644–1725.
 
-## Ain Bugey Histoire — Aranc
+## Ain Bugey Histoire - Aranc
 
 URL : [histoire-aranc](https://ain-bugey-histoire.com/ain-01/decouverte-villages-ain/histoire-village-ain/24-1-histoire-aranc).
 
@@ -40,7 +40,7 @@ Après la visite d’août **1655** : « La deuxième possession de la famille P
 - Ni « 1661 », ni « recteur » sur la page.
 - Le « Recteur de la Chapelle en 1661 » n’apparaît que sur lucile1950, sans source.
 
-Acte cité ailleurs sur la même page (note ⁷) : obsèques Grenaud, 6 IV 1736 — « me antoine pingon vicaire de Corlier Dombe » ; ark Archives de l’Ain indiqué en note.
+Acte cité ailleurs sur la même page (note ⁷) : obsèques Grenaud, 6 IV 1736 - « me antoine pingon vicaire de Corlier Dombe » ; ark Archives de l’Ain indiqué en note.
 
 ## Lecture pour le pont
 

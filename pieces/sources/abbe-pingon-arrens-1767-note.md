@@ -1,4 +1,4 @@
-# Abbé Pingon — testament 1767 (Arrens-en-Bugey)
+# Abbé Pingon - testament 1767 (Arrens-en-Bugey)
 
 Mise à jour : 3 déc. 2026 (Europe/Paris).
 
@@ -7,9 +7,9 @@ Mise à jour : 3 déc. 2026 (Europe/Paris).
 | | |
 |--|--|
 | Cote | AD Côte-d’Or **B 12140** (Parlement de Bourgogne, enregistrement des édits, **Tome LXV**) |
-| Mentions | Fol. 13 — homologation par le Conseil du **testament reçu en 1767** de l’**abbé Pingon**, qui laisse aux habitants d’**Arrens-en-Bugey** la propriété d’une maison pour y loger et entretenir un **maître d’école** |
+| Mentions | Fol. 13 - homologation par le Conseil du **testament reçu en 1767** de l’**abbé Pingon**, qui laisse aux habitants d’**Arrens-en-Bugey** la propriété d’une maison pour y loger et entretenir un **maître d’école** |
 | Notice | [FranceArchives facomponent](https://francearchives.gouv.fr/fr/facomponent/f4e278e02494d3cbae6a747d38fb59065fa8f305) |
-| Inventaire imprimé | Rossignol / Garnier, *Inventaire sommaire… Côte-d’Or, série B*, t. IV (IA `inventairesomma04rossgoog`) — OCR lit parfois « B. 11140 », erreur ; cote catalogue = **B 12140** |
+| Inventaire imprimé | Rossignol / Garnier, *Inventaire sommaire… Côte-d’Or, série B*, t. IV (IA `inventairesomma04rossgoog`) - OCR lit parfois « B. 11140 », erreur ; cote catalogue = **B 12140** |
 
 Arrens-en-Bugey = **Aranc**.
 

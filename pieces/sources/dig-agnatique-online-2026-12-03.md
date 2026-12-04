@@ -1,4 +1,4 @@
-# Dig agnatique en ligne — 3 déc. 2026 (Europe/Paris)
+# Dig agnatique en ligne - 3 déc. 2026 (Europe/Paris)
 
 Cycle lancé pour tenter de **prouver** la chaîne père→fils François d’Aranc (1424) → Jean-Antoine Pigoz (1644). **Aucun email sortant.** Automatisation : timer **horaire** `pingon-agnatic-dig` (3600 s ; ramené de 15 min le 3 déc. ~16h Europe/Paris).
 
@@ -18,20 +18,20 @@ FranceArchives + inventaire IA série B Côte-d’Or. **Aranc = Saint-Germain / 
 
 - **B 12140** : homologation testament 1767 abbé Pingon → école à Arrens-en-Bugey. Note : [`abbe-pingon-arrens-1767-note.md`](abbe-pingon-arrens-1767-note.md).
 - Sommaires Saint-Rambert `B 9811–9834` : Arans/Arant, **pas de Pingon** nommé (OCR inventaire).
-- Poncin `B 8984` (1490) : « Étienne Pinjon » — lecture douteuse, hors Aranc.
+- Poncin `B 8984` (1490) : « Étienne Pinjon » - lecture douteuse, hors Aranc.
 - Gmail : rien de nouveau sur le pont (Gorse AD13 déjà colligé). Pas d’email sortant.
 
 ## Crédits outils
 
 | Outil | État |
 |-------|------|
-| Firecrawl | Crédits épuisés — refresh ~13h51 UTC (14h51 Europe/Paris) |
-| Context.dev | 0 crédit — refill annoncé 13 déc. 2026 |
+| Firecrawl | Crédits épuisés - refresh ~13h51 UTC (14h51 Europe/Paris) |
+| Context.dev | 0 crédit - refill annoncé 13 déc. 2026 |
 | Curl / WebFetch / Gmail lecture / Drive | Utilisés |
 
 ## Trouvés / confirmés
 
-### AD Rhône — réponses Emmanuelle Giry (27 XI 2026, Gmail INBOX)
+### AD Rhône - réponses Emmanuelle Giry (27 XI 2026, Gmail INBOX)
 
 - **1E2328, 1E2339, 1E2377** communicables **en salle**. Pas d’outil inventaire supplémentaire hors site.
 - Malte **48H96/9** (François Hyacinthe Marie de Pingon) numérisé : [ark lgc4jb7s3fmx](https://archives.rhone.fr/ark:/28729/lgc4jb7s3fmx).

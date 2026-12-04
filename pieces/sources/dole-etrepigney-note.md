@@ -1,4 +1,4 @@
-# Cadette Dôle / Étrepigney — note de dig
+# Cadette Dôle / Étrepigney - note de dig
 
 Mise à jour : 2 déc. 2026 ~05h15 (Europe/Zurich).
 

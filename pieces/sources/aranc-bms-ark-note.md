@@ -1,4 +1,4 @@
-# Aranc BMS — ARK AD Ain (dig5)
+# Aranc BMS - ARK AD Ain (dig5)
 
 Mise à jour : 2 déc. 2026 ~05h15 (Europe/Zurich).
 

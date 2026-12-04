@@ -1,7 +1,7 @@
 User-agent: *
 Allow: /
 
-# Working notes / dumps — keep crawl light
+# Working notes / dumps - keep crawl light
 Disallow: /pieces/sources/method-dumps/
 Disallow: /pieces/method/
 Disallow: /pieces/sources/archive-journal.html
@@ -10,7 +10,7 @@ Disallow: /pieces/sources/geneanet-dumps/
 Disallow: /pieces/sources/extraits/
 Disallow: /pieces/sources/nostredame-1614/
 
-# Agent-only research (ANF / filiation bridge) — not for public surfacing
+# Agent-only research (ANF / filiation bridge) - not for public surfacing
 Disallow: /pieces/sources/dossier-anf-pingon.md
 Disallow: /pieces/sources/methode-pont-agnatique.md
 Disallow: /pieces/sources/chaine-agnatique-etat-2026-12-02.md

@@ -156,7 +156,7 @@
       ? `<p class="section-title">Faits datés</p><ul class="feat-list">${events
           .map(
             (e) =>
-              `<li><strong>${escapeHtml(e.label)}</strong> — ${escapeHtml(
+              `<li><strong>${escapeHtml(e.label)}</strong> - ${escapeHtml(
                 [e.date, e.place].filter(Boolean).join(" · ")
               )}${e.source ? ` <span class="muted">(${escapeHtml(e.source)})</span>` : ""}</li>`
           )

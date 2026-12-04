@@ -1,4 +1,4 @@
-# BnF Cabinet des titres — Pingon / Pigon / Pignone
+# BnF Cabinet des titres - Pingon / Pigon / Pignone
 
 Mise à jour : 3 déc. 2026 (Europe/Paris). Source user store : réponse `manuscrits@bnf.fr` du **23 nov. 2026**.
 
@@ -11,7 +11,7 @@ Mise à jour : 3 déc. 2026 (Europe/Paris). Source user store : réponse `manusc
 3. Icône `{G` = numérisé.
 4. Sinon → `reproduction@bnf.fr`.
 
-## Hits Ulysse Robert (I–P) — lus 23 XI 2026
+## Hits Ulysse Robert (I–P) - lus 23 XI 2026
 
 | Nom | Références | Cote catalogue (volume) |
 |-----|------------|-------------------------|
@@ -22,8 +22,8 @@ Mise à jour : 3 déc. 2026 (Europe/Paris). Source user store : réponse `manusc
 
 ## Lecture
 
-- **Pingon** et **Pingone** partagent le **DB 525** — cohérent avec la forme italienne de la même maison (Filiberto / Treccani).
-- **Pignone** est coté à part (**DB 524**) — dossier parallèle à croiser, pas fusionné d’office.
+- **Pingon** et **Pingone** partagent le **DB 525** - cohérent avec la forme italienne de la même maison (Filiberto / Treccani).
+- **Pignone** est coté à part (**DB 524**) - dossier parallèle à croiser, pas fusionné d’office.
 - Prochaines collations : notices Français 30070, 30726, PO 2284 / 2276 ; demander reproduction si non numérisé.
 
 ## Liens

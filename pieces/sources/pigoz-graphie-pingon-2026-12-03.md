@@ -1,4 +1,4 @@
-# Note marginale — graphie `pigoz` / `pingoz` (≠ famille)
+# Note marginale - graphie `pigoz` / `pingoz` (≠ famille)
 
 **3 déc. 2026 (Europe/Paris).**  
 La voix du site dit **Pingon**. Cette note n’est **pas** le récit de la lignée.
@@ -7,7 +7,7 @@ La voix du site dit **Pingon**. Cette note n’est **pas** le récit de la lign�
 
 - Sur BMS Aranc `LOT2471`, on lit parfois **pigoz** / **pingoz** pour des Pingon (finale locale en *-oz*).
 - Certains arbres publics empilent des alias après Pingon. Ce n’est **pas** une maison distincte et ce n’est **pas** une preuve.
-- **Geneanet n’est pas une source essentielle** — guidance optionnelle seulement.
+- **Geneanet n’est pas une source essentielle** - guidance optionnelle seulement.
 
 ## Preuve BMS (graphie)
 

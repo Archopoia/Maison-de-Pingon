@@ -1,4 +1,4 @@
-# Vieu-d’Izenave 1725 — lacune AD vs collation
+# Vieu-d’Izenave 1725 - lacune AD vs collation
 
 Mise à jour : 2 déc. 2026 ~01h (Europe/Zurich).
 

@@ -171,7 +171,7 @@ Comment et pourquoi appliquer cette méthode ?
 
 Cette méthode ne s’impose pas dans toutes les recherches généalogiques. Elle devient surtout utile lorsque les actes sont incomplets, lorsque l’on atteint la limite des registres paroissiaux conservés, ou lorsque les baptêmes, mariages et sépultures ne donnent pas encore les filiations de manière explicite. Dans ces zones d’incertitude, le généalogiste doit parfois quitter la preuve directe pour entrer dans le domaine plus délicat du faisceau d’indices.
 
-Le principe consiste à observer attentivement les personnes qui entourent une famille dans les actes : parrains, marraines, témoins de mariage, signataires, personnes dites présentes ou assistant au baptême. L’hypothèse de départ est simple : ces personnes sont rarement choisies au hasard. Le plus souvent, elles appartiennent au cercle familial proche, parfois à la parenté directe — frères, sœurs, oncles, tantes, grands-parents — ou aux familles alliées par mariage. Ce n’est pas une règle absolue : un parrain peut aussi être choisi pour son rang social, son autorité, son voisinage ou sa relation professionnelle. Mais lorsque les mêmes noms reviennent avec insistance, sur plusieurs actes et plusieurs générations, ils finissent par dessiner un réseau familial cohérent.
+Le principe consiste à observer attentivement les personnes qui entourent une famille dans les actes : parrains, marraines, témoins de mariage, signataires, personnes dites présentes ou assistant au baptême. L’hypothèse de départ est simple : ces personnes sont rarement choisies au hasard. Le plus souvent, elles appartiennent au cercle familial proche, parfois à la parenté directe - frères, sœurs, oncles, tantes, grands-parents - ou aux familles alliées par mariage. Ce n’est pas une règle absolue : un parrain peut aussi être choisi pour son rang social, son autorité, son voisinage ou sa relation professionnelle. Mais lorsque les mêmes noms reviennent avec insistance, sur plusieurs actes et plusieurs générations, ils finissent par dessiner un réseau familial cohérent.
 
 Avant d’utiliser cette méthode, il faut toutefois en mesurer les limites. Elle est beaucoup plus pertinente lorsque le patronyme étudié n’est pas trop largement répandu dans la paroisse. Si la moitié du village porte le même nom et que plusieurs branches distinctes y coexistent depuis des siècles, le risque de confusion devient considérable. L’idéal est donc de travailler sur une famille dont la souche semble relativement unique dans le lieu étudié, ou du moins sur un groupe familial suffisamment resserré pour que les rapprochements aient du sens. Dans le cas des Alleaume de Granville, cette cohérence ne se voit pas immédiatement : elle se révèle progressivement, au fil des actes, par la répétition des mêmes familles alliées et des mêmes présences autour des enfants. Les Alleaume arrivent probablement à Granville par Jacques Alleaume, unique représentant de la famille.
 
@@ -1210,7 +1210,7 @@ Pierre Alleaume, sieur de la Tour, n’est pas un personnage secondaire. Il est 
 
 Mais, dans l’état actuel du dossier, il semble moins investi que Thomas dans les fonctions publiques ou judiciaires majeures. Thomas est syndic, puis son fils Thomas devient vicomte de Granville, Charles est avocat, conseiller du roi, vicomte lui aussi. La branche de Thomas paraît concentrer davantage les charges, les titres, les alliances prestigieuses et peut-être une part importante de l’ascension sociale des Alleaume.
 
-Le mariage de Pierre avec Roberde pourrait donc avoir eu pour effet de rapprocher Pierre de cette branche la plus influente. Non pas forcément en faisant de lui l’héritier direct de Thomas — car les règles successorales restent à vérifier — mais en lui donnant accès à une part des biens, droits ou avantages transmis par la dot de Roberde, puis par les héritages familiaux.
+Le mariage de Pierre avec Roberde pourrait donc avoir eu pour effet de rapprocher Pierre de cette branche la plus influente. Non pas forcément en faisant de lui l’héritier direct de Thomas - car les règles successorales restent à vérifier - mais en lui donnant accès à une part des biens, droits ou avantages transmis par la dot de Roberde, puis par les héritages familiaux.
 
 Une descendance fragile : l’indice qui interroge
 
@@ -1254,7 +1254,7 @@ La relation est d’ailleurs réciproque. Anne Pigeon, née le 5 mai 1605 et bap
 
 Archives départementales de la Manche, 5 Mi 862, Granville, Granville-la-Victoire, Chausey, Granville, Baptêmes, Mariages, Sépultures, 1601 – 1619, 5 Mi 862, vue 40/199
 
-Ce baptême est particulièrement précieux. Il confirme par un acte contemporain que Jean Alleaume est bien fils de Jacques ; il montre aussi que, dès 1605, les deux foyers de frères Pigeon — Thomas et Marie Pannier d’une part, Jean et Claude Boudier d’autre part — se réunissent autour d’un enfant dont le parrain appartient à la fratrie Alleaume.
+Ce baptême est particulièrement précieux. Il confirme par un acte contemporain que Jean Alleaume est bien fils de Jacques ; il montre aussi que, dès 1605, les deux foyers de frères Pigeon - Thomas et Marie Pannier d’une part, Jean et Claude Boudier d’autre part - se réunissent autour d’un enfant dont le parrain appartient à la fratrie Alleaume.
 
 La branche de Thomas Alleaume, sieur de la Montagne : le centre du réseau
 
@@ -1316,11 +1316,11 @@ Un réseau qui relie cinq enfants de Jacques Alleaume aux trois frères Pigeon
 Les liens établis concernent désormais cinq enfants de Jacques Alleaume : Jean, Thomas, Pierre, Olivier et Françoise. Ils ne revêtent pas tous la même force, mais leur cohérence d’ensemble est remarquable.
 
 BRANCHE ISSUE DE JACQUES ALLEAUME	THOMAS PIGEON ET MARIE PANNIER	JEAN PIGEON ET CLAUDE BOUDIER	NICOLAS PIGEON ET JACQUELINE BOUILLET
-Jean, sieur du Port	Marie Pannier est marraine de sa fille Marie ; Jean est parrain de leur fille Anne Pigeon	Claude Boudier est marraine de cette même Anne Pigeon	—
+Jean, sieur du Port	Marie Pannier est marraine de sa fille Marie ; Jean est parrain de leur fille Anne Pigeon	Claude Boudier est marraine de cette même Anne Pigeon	-
 Thomas, sieur de la Montagne	Thomas Pigeon est parrain de Thomas le jeune	Présence de Jean et Claude en 1604 ; Jeanne et Claude Boudier marraines ; Thomas Alleaume parrain d’Anne et de Vincente Pigeon	Nicolas Pigeon, parrain signalé de Barbe
-Pierre	—	Jean Pigeon est présent au baptême de sa fille Marie	—
-Olivier	—	—	Beau-frère de Nicolas par les sœurs Bouillet
-Françoise	—	—	Denise Bouillet est marraine de Richard Le Blond ; Françoise est marraine de Gillette Pigeon
+Pierre	-	Jean Pigeon est présent au baptême de sa fille Marie	-
+Olivier	-	-	Beau-frère de Nicolas par les sœurs Bouillet
+Françoise	-	-	Denise Bouillet est marraine de Richard Le Blond ; Françoise est marraine de Gillette Pigeon
 
 Les branches de Gillette et de Roberte Alleaume ne livrent pas, pour l’instant, de relation Pigeon comparable. Cette absence doit être signalée : elle interdit de présenter le réseau comme universel à toute la descendance de Jacques.
 
@@ -1423,7 +1423,7 @@ LIRE LA SUITE
 Les pièges des généalogies anciennes : fables, omissions et falsifications
  Juillet 31, 2026   Aucun Commentaire
 
-Introduction — Quand une généalogie paraît trop parfaite Toute recherche généalogique ancienne finit un jour…
+Introduction - Quand une généalogie paraît trop parfaite Toute recherche généalogique ancienne finit un jour…
 
 LIRE LA SUITE
 Généalogie : Pourquoi nos ancêtres deviennent-ils des proches ?
@@ -1441,7 +1441,7 @@ LIRE LA SUITE
 Lire les sources anciennes : contrats, testaments, armoriaux et preuves de noblesse
  Juillet 21, 2026   Aucun Commentaire
 
-Introduction — Prouver une filiation ancienne, ce n’est pas seulement trouver un nom Remonter…
+Introduction - Prouver une filiation ancienne, ce n’est pas seulement trouver un nom Remonter…
 
 LIRE LA SUITE
 

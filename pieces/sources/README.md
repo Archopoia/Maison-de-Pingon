@@ -1,6 +1,6 @@
-# Sources PDF / articles — catalogue
+# Sources PDF / articles - catalogue
 
-Mise à jour : 4 déc. 2026, ~9h30 (Europe/Paris) — AD 13 Gorse : Michel Mayol, 308 E 216 ; acte Mayol = 22 déc. 1439.
+Mise à jour : 4 déc. 2026, ~9h30 (Europe/Paris) - AD 13 Gorse : Michel Mayol, 308 E 216 ; acte Mayol = 22 déc. 1439.
 
 ## Colligés (notes dans ce dossier)
 
@@ -32,7 +32,7 @@ Mise à jour : 4 déc. 2026, ~9h30 (Europe/Paris) — AD 13 Gorse : Michel Mayol
 | AD 13, Gorse, 2 déc. 2026 | [archives13.fr](https://www.archives13.fr/) | [`ad13-gorse-2026-12-02.md`](ad13-gorse-2026-12-02.md). B 1356–1361 sans Pingon. Ce jour-là, cote Mayol non relevée (cherchée en 300 E). La piste portait « 5 août 1439 » et « d’Abbaco », lecture OCR. Corrigé le 4 déc. : voir la note suivante. L’arrêt de 1779 n’est pas à Aix |
 | AD 13, Gorse, 4 déc. 2026 | [état sommaire PDF](https://www.archives13.fr/data/etat_sommaire_par_etude_18.pdf) · [moteur MAYOL](https://www.archives13.fr/archive/recherche/fonds/n:93?Rech_libre=MAYOL&Rech_mode=and&type=fonds) | [`ad13-gorse-2026-12-04.md`](ad13-gorse-2026-12-04.md). Michel Mayol, Aix, 1411–1445, étude **308 E** (index vue 401). Registre **308 E 216**, protocoles 1411–1445, salle seulement. Lainé p. 5 : l’acte Mayol est une **procuration du 22 déc. 1439** (vente : 5 août 1433). B 1356–1358 exhaustifs : pas de Pingon → hors Provence dans les années 1660 |
 | Dig online agnatique 3 déc. 2026 | AD Rhône + OCR 1779 | [`dig-agnatique-online-2026-12-03.md`](dig-agnatique-online-2026-12-03.md). Pont non fermé. 1E2328 salle OK. Pas de preuves Malte Antoine. |
-| Geneanet Aranc 3 déc. 2026 | lucile1950 / faust3 / dubreuil + Ain Bugey | [`geneanet-aranc-2026-12-03.md`](geneanet-aranc-2026-12-03.md) · captures `../geneanet/` — **pistes seulement** |
+| Geneanet Aranc 3 déc. 2026 | lucile1950 / faust3 / dubreuil + Ain Bugey | [`geneanet-aranc-2026-12-03.md`](geneanet-aranc-2026-12-03.md) · captures `../geneanet/` - **pistes seulement** |
 | Méthode pont XVe–XVIIe | GeneFede, Racines du temps, forums, AD Ain/21 | [`methode-pont-agnatique.md`](methode-pont-agnatique.md) · captures `../method/` |
 | Catalogues hors Geneanet 3 déc. 2026 | FranceArchives + IA inv. B Côte-d’Or | [`catalogues-hors-geneanet-2026-12-03.md`](catalogues-hors-geneanet-2026-12-03.md). Aranc → Saint-Rambert / Saint-Germain, pas Lompnès |
 | Abbé Pingon testament 1767 | AD 21 `B 12140` | [`abbe-pingon-arrens-1767-note.md`](abbe-pingon-arrens-1767-note.md). Legs école à Arrens-en-Bugey (= Aranc) |
@@ -40,10 +40,10 @@ Mise à jour : 4 déc. 2026, ~9h30 (Europe/Paris) — AD 13 Gorse : Michel Mayol
 | BnF Ulysse Robert (store) | manuscrits@bnf.fr | [`bnf-cabinet-titres-pingon-ulysse-robert.md`](bnf-cabinet-titres-pingon-ulysse-robert.md) |
 | Preuves always-fill | règle agent | [`pingon-preuves-always-fill.md`](pingon-preuves-always-fill.md) |
 | Pierre °1952 avocat | France-Avocat / Pages Jaunes / Consult | [`dig-pierre-avocat-2026-12-03.md`](dig-pierre-avocat-2026-12-03.md). Serment 16 I 1981 ; droit fiscal |
-| Method OCR dumps | dig méthode pont | [`method-dumps/`](method-dumps/) — 37 textes |
-| Accueil pré-fold (archive) | 2 déc. 2026 | [`archive-accueil-pre-fold-2026-12-02.html`](archive-accueil-pre-fold-2026-12-02.html) — snapshot, pas la voix du site |
+| Method OCR dumps | dig méthode pont | [`method-dumps/`](method-dumps/) - 37 textes |
+| Accueil pré-fold (archive) | 2 déc. 2026 | [`archive-accueil-pre-fold-2026-12-02.html`](archive-accueil-pre-fold-2026-12-02.html) - snapshot, pas la voix du site |
 | Dig pro-maison 3 déc. 2026 | Blasonario + Saint-Cyr + EWIRANDA | [`dig-pro-maison-2026-12-03.md`](dig-pro-maison-2026-12-03.md). Pingone = Cusy/Prangin ; mansionnaire 1753–1790 |
-| Antiquité Filiberto restaurée | Guichenon 27-23 + arrêt 1779 + Malte 1560 | Henry 1225, Bermond 1332, Guillaume, Rhodes — branche `savoy-tradition` dans `family.json` |
+| Antiquité Filiberto restaurée | Guichenon 27-23 + arrêt 1779 + Malte 1560 | Henry 1225, Bermond 1332, Guillaume, Rhodes - branche `savoy-tradition` dans `family.json` |
 | Dossiers membres | wikis / portraits / Mécalac / presse | [`dig-membres-dossiers-2026-12-03.md`](dig-membres-dossiers-2026-12-03.md) · media `../media/members/` · PDF `members/` |
 | Vivants Pierre / Jean / Laureline / Hugues | Discording Tales · BIOCRACY · Inforegister | [`dig-pierre-hugues-2026-12-03.md`](dig-pierre-hugues-2026-12-03.md) |
 | BnF Cabinet des titres | manuscrits@bnf.fr 23 XI 2026 | [`bnf-cabinet-titres-pingon.md`](bnf-cabinet-titres-pingon.md). PO 2284 · DB 525 Pingon/Pingone · DB 524 Pignone |
@@ -59,12 +59,12 @@ Mise à jour : 4 déc. 2026, ~9h30 (Europe/Paris) — AD 13 Gorse : Michel Mayol
 | Memorie Pingon 1792 | IA TO0E047504 | [`dig-memorie-pingon-1792-2026-12-03.md`](dig-memorie-pingon-1792-2026-12-03.md) · OCR [`extraits/memorie-pingon-1792-antiquite-ocr.txt`](extraits/memorie-pingon-1792-antiquite-ocr.txt) |
 | Dig 1566 + Nostredame | Arrêt OCR + Google Books | [`dig-1566-nostredame-2026-12-03.md`](dig-1566-nostredame-2026-12-03.md) · crops [`nostredame-1614/`](nostredame-1614/) · OCR [`extraits/`](extraits/) |
 | Esthétique / héraldique 3 déc. 2026 | Armorial, Lochieu, Dupra, médaille, Pignone, Mécalac | [`esthetique-heraldique-2026-12-03.md`](esthetique-heraldique-2026-12-03.md) · `../aesthetics/` |
-| Blasonario Appendices6 — Pingon | [blasonariosubalpino.it](https://www.blasonariosubalpino.it/Appendices6.html) | [`blasonario-appendices6-pingon-2026-12-03.md`](blasonario-appendices6-pingon-2026-12-03.md) · HTML [`extraits/blasonario-appendices6-pingon.html`](extraits/blasonario-appendices6-pingon.html) · 4 planches `../aesthetics/blasonario-*` |
+| Blasonario Appendices6 - Pingon | [blasonariosubalpino.it](https://www.blasonariosubalpino.it/Appendices6.html) | [`blasonario-appendices6-pingon-2026-12-03.md`](blasonario-appendices6-pingon-2026-12-03.md) · HTML [`extraits/blasonario-appendices6-pingon.html`](extraits/blasonario-appendices6-pingon.html) · 4 planches `../aesthetics/blasonario-*` |
 
-PDF libres + couvertures : `../pdfs/` · aperçus Folia : `../guichenon/` · blason : `../blason-pingon.png` · esthétique : `../aesthetics/` — exposés dans **Archive · Pièces** (`recherche.html?view=pieces`). Les Guichenon complets (18–29 Mo) restent hors dépôt ; Mirador / Folia.
+PDF libres + couvertures : `../pdfs/` · aperçus Folia : `../guichenon/` · blason : `../blason-pingon.png` · esthétique : `../aesthetics/` - exposés dans **Archive · Pièces** (`recherche.html?view=pieces`). Les Guichenon complets (18–29 Mo) restent hors dépôt ; Mirador / Folia.
 
 ## Encore bloqués
 
 | Item | Statut |
 |------|--------|
-| Firecrawl / Context.dev | Crédits 0 ce cycle — Firecrawl refresh ~14h51 Europe/Paris ; Context refill 13 déc. |
+| Firecrawl / Context.dev | Crédits 0 ce cycle - Firecrawl refresh ~14h51 Europe/Paris ; Context refill 13 déc. |

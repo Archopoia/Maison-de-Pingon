@@ -1,4 +1,4 @@
-# REGAIN (Ain-généalogie) — relevés payants ciblés (dig8)
+# REGAIN (Ain-généalogie) - relevés payants ciblés (dig8)
 
 Mise à jour : 2 déc. 2026 ~11h (Europe/Zurich).
 

@@ -1,4 +1,4 @@
-# Foras t. IV — cote « de Pingon » (dig7)
+# Foras t. IV - cote « de Pingon » (dig7)
 
 Mise à jour : 3 déc. 2026 ~15h45 (Europe/Paris).
 
@@ -26,4 +26,4 @@ Source de la pagination : notices de libraires (Le Beau Livre, fascicules IV/26�
 ## Suite (basse priorité)
 
 1. Colliger l’article **de Pingon** de Foras, tome IV, p. 393+ (extinction, Poncin, etc.).
-2. Priorité salle parallèle : Equessery 1332 / Germi 1337 — voir `ad13-equessery-1332-germi-1337-map.md`.
+2. Priorité salle parallèle : Equessery 1332 / Germi 1337 - voir `ad13-equessery-1332-germi-1337-map.md`.

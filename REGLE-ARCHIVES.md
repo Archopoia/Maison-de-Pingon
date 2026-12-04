@@ -1,11 +1,11 @@
-# Règle d’archives — Maison de Pingon (site)
+# Règle d’archives - Maison de Pingon (site)
 
 **Règle permanente (3 déc. 2026, Europe/Paris).**  
 Public `recherche.html` (nav **Archive** ; alias `archive.html`) = **galerie des pièces** seulement. Le **journal searchable** (inventaire + log daté) vit dans `pieces/sources/archive-journal.html` (**agent-only**). Digs, salles, OCR, captures, crops, PDF, URL → `pieces/` + journal agent + Pièces si visuel.
 
 ## Obligation à chaque trouvaille
 
-1. **Verser dans `pieces/sources/archive-journal.html`** — section thématique + entrée de log datée Europe/Paris (**agent-only**).  
+1. **Verser dans `pieces/sources/archive-journal.html`** - section thématique + entrée de log datée Europe/Paris (**agent-only**).  
 2. **Citer la source** : titre, auteur/éditeur, année, page/folio, cote d’archives, URL stable (Gallica ark, IA identifier, Wikisource, AD ark…).  
 3. **Conserver le support** sous `pieces/` :
    - PDF → `pieces/pdfs/` (+ cover si utile)
@@ -22,7 +22,7 @@ Public `recherche.html` (nav **Archive** ; alias `archive.html`) = **galerie des
 - Citations verbatim (même partielles) avec page  
 - Crops Google Books / Gallica / Mirador  
 - Identifiants IA / Gallica / AD même si le dump shell est ensuite bloqué (Cloudflare)  
-- Négatifs utiles (« aucun Pingon dans B 1356–1361 ») — ce sont aussi des archives  
+- Négatifs utiles (« aucun Pingon dans B 1356–1361 ») - ce sont aussi des archives  
 
 ## UX de `recherche.html` (Archive unifiée)
 
@@ -30,12 +30,12 @@ Inspiré de [research-compendium](https://www.skills.sh/praxstack/skills-and-per
 
 - Public : galerie **Pièces** en **catégories séparées** (scroll + jump chips ; pas de sous-onglets qui cachent). Agent journal : search + chips + `data-cat` (dans `archive-journal.html`)
 - **Pas de stubs Personnes** dans le journal agent : fiches vivantes → `personnes.html` / `#dossiers-membres`
-- **Recherche** live (noms, cotes, dates) — touche `/` pour focus
+- **Recherche** live (noms, cotes, dates) - touche `/` pour focus
 - **Filtres** par catégorie (chips) + compteur `role="status"`
 - **Sommaire** collapsible + ancres `#…`
 - Chaque section journal = bloc `data-cat` + libellé de catégorie
 - Deep-link journal : `?cat=pignone` ou `?q=1566`
-- Deep-link pièces : `?view=pieces#mariage` (etc.) — `preuves.html` redirige ici
+- Deep-link pièces : `?view=pieces#mariage` (etc.) - `preuves.html` redirige ici
 
 ## Pages du site
 
@@ -47,7 +47,7 @@ Inspiré de [research-compendium](https://www.skills.sh/praxstack/skills-and-per
 | `preuves.html` | Redirige vers `recherche.html?view=pieces` (liens anciens) |
 | `pieces/sources/` | Notes et extraits cités |
 | `monographie.html` | Récit synthétique (renvoie aux archives) |
-| `chapitres.html` | Récits complémentaires (Aix, lieux, village) — la lecture suivie de l’archive |
+| `chapitres.html` | Récits complémentaires (Aix, lieux, village) - la lecture suivie de l’archive |
 
 Tout agent / tout contributeur qui ajoute une trouvaille **met à jour `recherche.html` dans le même commit** (nouvelle `<section class="archive-block" data-cat="…">` + entrée de log ; onglet Pièces si fichier visuel).
 

@@ -39,7 +39,7 @@
     "collateral",
   ];
 
-  /* ——— Canvas pan / zoom (all lines at once) ——— */
+  /* --- Canvas pan / zoom (all lines at once) --- */
   const viewport = document.getElementById("tree-viewport");
   let view = { x: 0, y: 0, scale: 1 };
   let dragging = false;
@@ -546,7 +546,7 @@
       const box = document.createElement("div");
       box.className = "reperes";
       const h = document.createElement("h3");
-      h.textContent = "Non raccordés — par date connue";
+      h.textContent = "Non raccordés - par date connue";
       box.appendChild(h);
       const row = document.createElement("div");
       row.className = "repere-row";
@@ -586,7 +586,7 @@
         const variants = item.variants
           .map(
             (variant) =>
-              `<li><strong>${escapeHtml(variant.value)}</strong> — ${escapeHtml(variant.where)} <em>(${escapeHtml(variant.source)})</em></li>`
+              `<li><strong>${escapeHtml(variant.value)}</strong> - ${escapeHtml(variant.where)} <em>(${escapeHtml(variant.source)})</em></li>`
           )
           .join("");
         return `<section><h3>${escapeHtml(who)}</h3><p>${escapeHtml(item.question)}</p><ul>${variants}</ul></section>`;
@@ -659,11 +659,11 @@
   function factRows(p) {
     const places = placesOf(p);
     const rows = [];
-    rows.push(["Naissance", birthText(p) || "—", places.birth || "", "fiche"]);
+    rows.push(["Naissance", birthText(p) || "-", places.birth || "", "fiche"]);
     const refined = (audit().refine || {})[p.id];
     rows.push([
       "Décès",
-      deathText(p) || "—",
+      deathText(p) || "-",
       places.death || "",
       refined ? refined.note : "fiche",
     ]);
@@ -716,7 +716,7 @@
           `<p class="section-title">${escapeHtml(item.question)}</p><ul class="rel-list">${item.variants
             .map(
               (variant) =>
-                `<li><strong>${escapeHtml(variant.value)}</strong> — ${escapeHtml(variant.where)}</li>`
+                `<li><strong>${escapeHtml(variant.value)}</strong> - ${escapeHtml(variant.where)}</li>`
             )
             .join("")}</ul>`
       )
@@ -777,12 +777,12 @@
         .map((it) => {
           const label = escapeHtml(it.label || it.title || "Lien");
           const kind = it.kind ? `<span class="src-kind">${escapeHtml(it.kind)}</span>` : "";
-          const extra = [it.place, it.note].filter(Boolean).map(escapeHtml).join(" — ");
+          const extra = [it.place, it.note].filter(Boolean).map(escapeHtml).join(" - ");
           const url = hrefOf(it.url);
           const head = url
             ? `<a href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer">${label}</a>`
             : label;
-          return `<li>${kind}${head}${extra ? `<span class="link-note"> — ${extra}</span>` : ""}</li>`;
+          return `<li>${kind}${head}${extra ? `<span class="link-note"> - ${extra}</span>` : ""}</li>`;
         })
         .join("");
       return `<p class="section-title">${title}</p><ul class="source-list">${lis}</ul>`;

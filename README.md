@@ -1,6 +1,6 @@
-# Maison de Pingon — monographie familiale (GitHub Pages)
+# Maison de Pingon - monographie familiale (GitHub Pages)
 
-Site statique sur la Maison de Pingon : information sourcée sur toutes les branches, faits et traditions clairement distingués. Voir **[`AGENTS.md`](./AGENTS.md)** — règles obligatoires pour les agents futurs.
+Site statique sur la Maison de Pingon : information sourcée sur toutes les branches, faits et traditions clairement distingués. Voir **[`AGENTS.md`](./AGENTS.md)** - règles obligatoires pour les agents futurs.
 
 ## Pages
 
@@ -10,9 +10,9 @@ Site statique sur la Maison de Pingon : information sourcée sur toutes les bran
 | `monographie.html` | Récit (onglets Savoie / Aranc) |
 | `chapitres.html` | Chapitres tirés de l’archive (Aix, lieux, village) |
 | `branches.html` | Carte des ensembles (antiquité → vivante) |
-| `arbre.html` | Canvas pan/zoom — **toutes** les lignes |
+| `arbre.html` | Canvas pan/zoom - **toutes** les lignes |
 | `personnes.html` | Annuaire ↔ `arbre.html#id` |
-| `recherche.html` | **Archive** — galerie pièces (public) ; journal agent-only sous `pieces/sources/archive-journal.html` |
+| `recherche.html` | **Archive** - galerie pièces (public) ; journal agent-only sous `pieces/sources/archive-journal.html` |
 | `archive.html` | Alias → Archive |
 | `preuves.html` | Redirige vers Archive · Pièces |
 | `pieces/aesthetics/` | Captures héraldiques & objets |
@@ -24,10 +24,10 @@ Site statique sur la Maison de Pingon : information sourcée sur toutes les bran
 - https://archopoia.github.io/Maison-de-Pingon/ (dedicated public repo, Pages at root)
 - Récit · Chapitres · Arbre · Personnes · Branches · Archive
 
-**One-time:** GitHub → Settings → Pages → Deploy from a branch → `main` / (root) — same as `villa-caroline`.
+**One-time:** GitHub → Settings → Pages → Deploy from a branch → `main` / (root) - same as `villa-caroline`.
 
 SEO : `robots.txt`, `sitemap.xml`, balises Open Graph / JSON-LD sur les pages.
 
 ## État des sources (2026-12-03)
 
-**Souche aixoise** (Henry 1225 → Bermond Equessery **23 VII 1332** → Louis & Peyret Germi **9 I 1337** → … → extinction aînée 1566) telle que l’arrêt de Turin 1779 la retient ; Aranc / La Motte / Cusy–Prangin = bras bugiste–savoisien et lignée vivante. Originaux 1332/1337 : salle AD13 **30x E** + copies AST Turin / 1E2328 — carte [`pieces/sources/ad13-equessery-1332-germi-1337-map.md`](pieces/sources/ad13-equessery-1332-germi-1337-map.md). Foras IV (hors ligne) à colliger en salle. Maillon père→fils 1424–1644 = priorité salle (Rivat, 1E2328).
+**Souche aixoise** (Henry 1225 → Bermond Equessery **23 VII 1332** → Louis & Peyret Germi **9 I 1337** → … → extinction aînée 1566) telle que l’arrêt de Turin 1779 la retient ; Aranc / La Motte / Cusy–Prangin = bras bugiste–savoisien et lignée vivante. Originaux 1332/1337 : salle AD13 **30x E** + copies AST Turin / 1E2328 - carte [`pieces/sources/ad13-equessery-1332-germi-1337-map.md`](pieces/sources/ad13-equessery-1332-germi-1337-map.md). Foras IV (hors ligne) à colliger en salle. Maillon père→fils 1424–1644 = priorité salle (Rivat, 1E2328).

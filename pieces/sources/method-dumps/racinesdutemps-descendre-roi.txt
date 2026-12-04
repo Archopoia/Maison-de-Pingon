@@ -372,7 +372,7 @@ Consolider les générations proches.Relever les actes, les lieux, les professio
 Examiner les sources de chaque lien. Distinguer bien ce que l’acte affirme expressément, ce que les recoupements permettent de proposer et ce qui demeure inconnu. Chercher également les éléments qui pourraient contredire la filiation envisagée : une chronologie incompatible, un conjoint différent, une autre famille homonyme. Ces discordances doivent être expliquées. Elles peuvent conduire à abandonner une hypothèse ou, une fois résolues, à mieux comprendre pourquoi la filiation retenue est solide.
 Suivre les ascendances des épouses. Leur consacrer autant d’attention qu’aux lignées masculines, et parfois davantage lorsque leurs origines restent dans l’ombre. Chaque épouse ouvre la recherche sur d’autres familles, d’autres alliances et parfois un autre milieu social. Le mariage d’une fille cadette issue d’une famille de petite noblesse peut ainsi relier deux univers que l’on aurait spontanément imaginés éloignés. En remontant son ascendance, on découvre alors un nouvel entourage familial et, quelquefois, des sources permettant de poursuivre bien au-delà des générations déjà connues. Rechercher les contrats de mariage, les partages, les testaments, les tutelles et les dossiers familiaux susceptibles de préciser leurs origines.[10] Une sœur, un frère ou un oncle mentionné dans un acte peut fournir le lien qui manquait. Ces recherches collatérales permettent souvent de replacer une épouse dans sa famille lorsque ses propres actes restent peu explicites.
 Réexaminer les filiations anciennes. Une généalogie imprimée ou un arbre en ligne fournit une piste ; la répétition d’un renseignement dans plusieurs arbres ne constitue pas plusieurs preuves indépendantes. Les généalogies nobiliaires et les armoriaux peuvent eux aussi comporter des confusions d’homonymes, des générations omises ou des rattachements insuffisamment justifiés. Il faut rechercher les documents invoqués et vérifier qu’ils établissent bien les liens qu’on leur attribue.
-Présenter la chaîne complète avec ses sources. Le lecteur doit pouvoir comprendre comment chaque génération rejoint la précédente. Conserver les références précises — dépôt d’archives, cote, date, folio ou numéro de vue — ainsi que les passages utiles et les liens de consultation. Vous-même, lorsque vous reprendrez ces recherches plusieurs années plus tard, devez pouvoir retrouver immédiatement les appuis de votre raisonnement et distinguer les filiations établies des reconstructions argumentées ou des hypothèses encore ouvertes.
+Présenter la chaîne complète avec ses sources. Le lecteur doit pouvoir comprendre comment chaque génération rejoint la précédente. Conserver les références précises - dépôt d’archives, cote, date, folio ou numéro de vue - ainsi que les passages utiles et les liens de consultation. Vous-même, lorsque vous reprendrez ces recherches plusieurs années plus tard, devez pouvoir retrouver immédiatement les appuis de votre raisonnement et distinguer les filiations établies des reconstructions argumentées ou des hypothèses encore ouvertes.
 Peut-on en retrouver la preuve dans son ADN ?
 
 La généalogie et la génétique n’observent pas exactement la même chose. Un ancêtre généalogique est une personne reliée à nous par une chaîne de filiations. Un ancêtre génétique nous a transmis un fragment d’ADN encore présent dans notre génome.
@@ -460,7 +460,7 @@ Méthodes de rechechee et explications en généalogie :
 Lire les sources anciennes : contrats, testaments, armoriaux et preuves de noblesse
  Juillet 21, 2026   Aucun Commentaire
 
-Introduction — Prouver une filiation ancienne, ce n’est pas seulement trouver un nom Remonter…
+Introduction - Prouver une filiation ancienne, ce n’est pas seulement trouver un nom Remonter…
 
 LIRE LA SUITE
 Les registres paroissiaux en France : histoire, utilité et méthode pour les utiliser en généalogie
@@ -472,13 +472,13 @@ LIRE LA SUITE
 Les généalogistes : érudits, faussaires ou serviteurs des familles ?
  Juillet 21, 2026   Aucun Commentaire
 
-Introduction — Qui fabriquait les généalogies anciennes ? Lorsqu’une généalogie ancienne nous parvient, nous la…
+Introduction - Qui fabriquait les généalogies anciennes ? Lorsqu’une généalogie ancienne nous parvient, nous la…
 
 LIRE LA SUITE
 Prouver, hériter, se défendre : les usages sociaux de la généalogie
  Juillet 21, 2026   Aucun Commentaire
 
-Introduction — Une généalogie ancienne n’est jamais tout à fait innocente Lorsque nous consultons aujourd’hui…
+Introduction - Une généalogie ancienne n’est jamais tout à fait innocente Lorsque nous consultons aujourd’hui…
 
 LIRE LA SUITE
 Descendre d’un roi : des probabilités aux preuves généalogiques

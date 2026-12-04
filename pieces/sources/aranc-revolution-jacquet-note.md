@@ -1,4 +1,4 @@
-# Aranc Révolution — inventaire Jacquet 1990
+# Aranc Révolution - inventaire Jacquet 1990
 
 Mise à jour : 2 déc. 2026 ~07h (Europe/Zurich).
 

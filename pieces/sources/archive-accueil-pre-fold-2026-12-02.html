@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Maison de Pingon — monographie familiale</title>
+<title>Maison de Pingon - monographie familiale</title>
 <meta name="robots" content="noindex,nofollow" />
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -105,7 +105,7 @@ fetch('data/family.json')
       const death = fmt(p.death) || 'décès absent';
       const union = unions.find(u => u.partners.includes(id) && u.date);
       const wed = union ? ` × ${union.date}${union.place ? ' · ' + union.place : ''}` : '';
-      return `<li><a href="arbre.html#${id}">${name}</a> — ° ${birth}${wed} · † ${death}</li>`;
+      return `<li><a href="arbre.html#${id}">${name}</a> - ° ${birth}${wed} · † ${death}</li>`;
     }).join('');
   })
   .catch(() => {});

@@ -24,7 +24,7 @@ Commentaires de la publication :
 
 Sommaire [Masquer]
 
-Introduction — Prouver une filiation ancienne, ce n’est pas seulement trouver un nom
+Introduction - Prouver une filiation ancienne, ce n’est pas seulement trouver un nom
 Les sources primaires : le socle de la preuve
 Ce qu’un acte prouve vraiment
 Les actes de preuve de noblesse : un cas particulier
@@ -39,7 +39,7 @@ Les feudistes : techniciens des titres et des terres
 Une généalogie construite comme un dossier : l’exemple François de Brun
 Comment hiérarchiser les sources ?
 Lire un acte, c’est aussi comprendre son contexte
-Conclusion — Des sources à la preuve
+Conclusion - Des sources à la preuve
 Sources principales utilisées
 Pour aller plus loin : ressources utiles au généalogiste
 Portails généraux pour commencer une recherche
@@ -69,7 +69,7 @@ Prouver, hériter, se défendre : les usages sociaux de la généalogie
 Naissance du lignage : quand le nom, la terre et les armes fabriquent une famille
 Avant les actes : la mémoire familiale et les premières généalogies
 
-Introduction — Prouver une filiation ancienne, ce n’est pas seulement trouver un nom
+Introduction - Prouver une filiation ancienne, ce n’est pas seulement trouver un nom
 
 Remonter une filiation ancienne demande bien plus que la découverte d’un nom dans un acte. Il faut comprendre la nature du document, son contexte, son auteur, son objectif, sa valeur probatoire et ses limites. Un contrat de mariage ne dit pas la même chose qu’un testament ; un armorial ne prouve pas une filiation comme le ferait un partage successoral ; un nobiliaire peut conserver une tradition précieuse, mais aussi reprendre une reconstruction flatteuse ; un arbre collaboratif peut offrir une piste remarquable, mais ne devient une source qu’à partir du moment où l’acte qu’il invoque est retrouvé, lu et vérifié.
 
@@ -181,7 +181,7 @@ La naissance d’une culture archivistique
 
 L’un des grands tournants de l’histoire des sources se produit aux XVIIᵉ et XVIIIᵉ siècles. Les familles, les institutions religieuses, les villes, les cours souveraines et les administrations prennent progressivement conscience de la valeur et de la fragilité des titres. Les chartes, les contrats, les aveux, les dénombrements, les terriers et les anciens papiers deviennent des trésors à conserver, classer et protéger.
 
-Butaud et Piétri parlent d’une véritable naissance de l’archivistique. L’époque moderne marque un progrès considérable dans la recherche en archives : on aménage des pièces, des coffres, des armoires ; on classe les titres ; on produit des inventaires ; des professionnels — archivaires, archivistes, feudistes — interviennent pour rationaliser les fonds. Des manuels apparaissent dès le XVIᵉ siècle, puis surtout aux XVIIᵉ et XVIIIᵉ siècles. Dans ce mouvement, l’ouvrage de Dom Mabillon, De re diplomatica, publié en 1681, constitue un moment fondamental de prise de conscience critique.
+Butaud et Piétri parlent d’une véritable naissance de l’archivistique. L’époque moderne marque un progrès considérable dans la recherche en archives : on aménage des pièces, des coffres, des armoires ; on classe les titres ; on produit des inventaires ; des professionnels - archivaires, archivistes, feudistes - interviennent pour rationaliser les fonds. Des manuels apparaissent dès le XVIᵉ siècle, puis surtout aux XVIIᵉ et XVIIIᵉ siècles. Dans ce mouvement, l’ouvrage de Dom Mabillon, De re diplomatica, publié en 1681, constitue un moment fondamental de prise de conscience critique.
 
 Cette évolution change tout pour la généalogie. Les titres ne sont plus seulement conservés parce qu’ils servent à défendre un droit immédiat. Ils deviennent aussi des instruments d’histoire, de preuve et de mémoire. On apprend à les classer, à les comparer, à repérer les faux, à dater les écritures, à distinguer l’original de la copie.
 
@@ -221,7 +221,7 @@ Un contrat de mariage peut révéler une alliance sociale. Un testament peut mon
 
 C’est pourquoi la généalogie ancienne demande une lecture globale. On ne cherche pas seulement une date ou un nom : on cherche un milieu, une transmission, une cohérence.
 
-Conclusion — Des sources à la preuve
+Conclusion - Des sources à la preuve
 
 Prouver une filiation ancienne, c’est apprendre à faire parler des sources très différentes. Les actes primaires donnent les fondations : contrats, testaments, partages, ventes, hommages, aveux, reconnaissances, registres paroissiaux, jugements, fondations et titres seigneuriaux. Les sources secondaires anciennes conservent des traditions, des armoriaux, des filiations et parfois des actes disparus, mais elles doivent être vérifiées. Les sources modernes offrent un regard critique et des repères précieux. Les hypothèses contemporaines peuvent ouvrir des pistes nouvelles, à condition de les confronter aux documents.
 
@@ -242,13 +242,13 @@ Références mobilisées à travers ces travaux : Dom Mabillon, De re diplomatic
 Pour aller plus loin : ressources utiles au généalogiste
 Portails généraux pour commencer une recherche
 
-FranceArchives — Portail national des archives
+FranceArchives - Portail national des archives
 Point d’entrée très utile pour repérer des fonds, des guides de recherche, des services d’archives et des ressources dispersées dans les dépôts français. FranceArchives propose aussi des articles méthodologiques, notamment sur les archives judiciaires et les sources utiles aux généalogistes.
 
-Archives nationales — Salle des inventaires virtuelle
+Archives nationales - Salle des inventaires virtuelle
 Indispensable pour explorer les inventaires des Archives nationales, notamment lorsque la recherche dépasse les registres paroissiaux ou départementaux : fonds judiciaires, notariaux, administratifs, familles, titres, offices, etc.
 
-Méthodologie de recherche en salle de lecture virtuelle — Archives nationales
+Méthodologie de recherche en salle de lecture virtuelle - Archives nationales
 Une page utile pour apprendre à interroger les inventaires en ligne, consulter les descriptions de fonds et repérer les documents numérisés ou communicables.
 
 Annuaire des archives départementales en ligne
@@ -259,28 +259,28 @@ Actes primaires : registres, notaires, successions
 Archives départementales
 Les sites départementaux restent la base de toute recherche généalogique sérieuse : état civil, registres paroissiaux, recensements, cadastres, tables de successions, hypothèques, archives notariales, judiciaires et seigneuriales selon les départements.
 
-FamilySearch — Collections françaises
+FamilySearch - Collections françaises
 Utile pour retrouver des collections numérisées ou indexées, notamment lorsque les moteurs des archives départementales sont difficiles à interroger. FamilySearch propose de nombreuses collections françaises par département ou ancienne province.
 
-Guide pratique sur les archives notariales — Revue française de Généalogie
+Guide pratique sur les archives notariales - Revue française de Généalogie
 Utile pour comprendre l’intérêt généalogique des contrats de mariage, testaments, inventaires après décès, baux, ventes et partages.
 
 Archives judiciaires, jugements et contentieux familiaux
 
-FranceArchives — Faire une recherche dans les archives judiciaires
+FranceArchives - Faire une recherche dans les archives judiciaires
 Très utile pour rappeler que les jugements, procédures, tutelles, successions contestées, dispenses, procès civils ou criminels peuvent compléter les actes paroissiaux et notariés. FranceArchives signale notamment les registres d’audience, les plumitifs et les collections chronologiques de jugements.
 
 Armoriaux, noblesse, Cabinet des titres
 
-Gallica — Ressources généalogiques : noblesse
+Gallica - Ressources généalogiques : noblesse
 Page très utile pour orienter les recherches dans les armoriaux, le Cabinet des titres, les généalogies de familles nobles et les grands recueils imprimés. Gallica rappelle notamment que l’Armorial général de France, issu de l’édit de 1696, constitue une ressource héraldique majeure pour l’Ancien Régime.
 
-Gallica — Ressources généalogiques : généalogies
+Gallica - Ressources généalogiques : généalogies
 Accès à des arbres généalogiques, recueils de familles, ouvrages d’érudits, histoires de maisons et documents généalogiques anciens.
 
 Livres anciens, nobiliaires, sociétés savantes
 
-Gallica — Ressources généalogiques générales
+Gallica - Ressources généalogiques générales
 À utiliser pour retrouver des nobiliaires, armoriaux, bulletins de sociétés savantes, histoires locales, dictionnaires biographiques, monographies communales et recueils anciens. Gallica propose une page d’orientation vers ses principales ressources généalogiques.
 
 Aide à la recherche dans Gallica
@@ -288,16 +288,16 @@ Utile à signaler, car les recherches dans Gallica demandent souvent de varier l
 
 Arbres collaboratifs, relevés et entraide
 
-Geneanet — Bibliothèque généalogique
+Geneanet - Bibliothèque généalogique
 Ressource utile pour retrouver des ouvrages anciens, revues d’érudits, publications généalogiques, presse ancienne ou travaux numérisés. À utiliser comme piste de recherche, en revenant toujours à la source citée.
 
-Geneanet — Relevés collaboratifs
+Geneanet - Relevés collaboratifs
 Les relevés collaboratifs peuvent débloquer une branche, surtout lorsqu’ils signalent un acte difficile à retrouver. Ils doivent toutefois être contrôlés sur l’image originale de l’acte. Geneanet indique que ces relevés représentent une masse considérable de données fournies par les internautes.
 
-Filae — Archives indexées
+Filae - Archives indexées
 Utile pour repérer rapidement des actes d’état civil, registres paroissiaux, recensements, relevés associatifs ou arbres généalogiques. À utiliser comme moteur d’accès aux actes, non comme preuve autonome.
 
-FranceGenWeb — Portail et entraide
+FranceGenWeb - Portail et entraide
 Portail associatif utile pour l’entraide, les recherches locales, les relevés, les demandes aux archives et les ressources généalogiques collaboratives.
 
 Le Cabinet des titres de la Bibliothèque nationale
@@ -482,37 +482,37 @@ RECHERCHER
 Les pièges des généalogies anciennes : fables, omissions et falsifications
  Juillet 31, 2026   Aucun Commentaire
 
-Introduction — Quand une généalogie paraît trop parfaite Toute recherche généalogique ancienne finit un jour…
+Introduction - Quand une généalogie paraît trop parfaite Toute recherche généalogique ancienne finit un jour…
 
 LIRE LA SUITE
 Lire les sources anciennes : contrats, testaments, armoriaux et preuves de noblesse
  Juillet 21, 2026   Aucun Commentaire
 
-Introduction — Prouver une filiation ancienne, ce n’est pas seulement trouver un nom Remonter…
+Introduction - Prouver une filiation ancienne, ce n’est pas seulement trouver un nom Remonter…
 
 LIRE LA SUITE
 Les généalogistes : érudits, faussaires ou serviteurs des familles ?
  Juillet 21, 2026   Aucun Commentaire
 
-Introduction — Qui fabriquait les généalogies anciennes ? Lorsqu’une généalogie ancienne nous parvient, nous la…
+Introduction - Qui fabriquait les généalogies anciennes ? Lorsqu’une généalogie ancienne nous parvient, nous la…
 
 LIRE LA SUITE
 Prouver, hériter, se défendre : les usages sociaux de la généalogie
  Juillet 21, 2026   Aucun Commentaire
 
-Introduction — Une généalogie ancienne n’est jamais tout à fait innocente Lorsque nous consultons aujourd’hui…
+Introduction - Une généalogie ancienne n’est jamais tout à fait innocente Lorsque nous consultons aujourd’hui…
 
 LIRE LA SUITE
 Naissance du lignage : quand le nom, la terre et les armes fabriquent une famille
  Juillet 21, 2026   Aucun Commentaire
 
-Introduction — Une famille ne se résume pas à une suite de pères et de…
+Introduction - Une famille ne se résume pas à une suite de pères et de…
 
 LIRE LA SUITE
 Avant les actes : la mémoire familiale et les premières généalogies
  Juillet 20, 2026   Aucun Commentaire
 
-Introduction — Quand les familles se souvenaient avant d’écrire Avant d’être une affaire de registres,…
+Introduction - Quand les familles se souvenaient avant d’écrire Avant d’être une affaire de registres,…
 
 LIRE LA SUITE
 ÉTIQUETTES: COMPRENDRE LES GÉNÉALOGIES ANCIENNES

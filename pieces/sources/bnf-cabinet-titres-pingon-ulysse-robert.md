@@ -1,6 +1,6 @@
-﻿# BnF Manuscrits — orientation Pingon / Pigon (réponse 2026-11-23)
+﻿# BnF Manuscrits - orientation Pingon / Pigon (réponse 2026-11-23)
 
-Source : `manuscrits@bnf.fr` — RE: Orientation — Pingon / Pigon : Cabinet des titres & Guichenon
+Source : `manuscrits@bnf.fr` - RE: Orientation - Pingon / Pigon : Cabinet des titres & Guichenon
 
 ## Méthode BnF
 
@@ -11,7 +11,7 @@ Source : `manuscrits@bnf.fr` — RE: Orientation — Pingon / Pigon : Cabinet de
 3. Icône `{G` = numérisé (lien dans la notice)
 4. Sinon → `reproduction@bnf.fr`
 
-## Hits Ulysse Robert (lettres I–P) — lus 2026-11-23
+## Hits Ulysse Robert (lettres I–P) - lus 2026-11-23
 
 | Nom | Références | Cote catalogue (volume) |
 |-----|------------|-------------------------|

@@ -1,4 +1,4 @@
-# AD 13 / Turin — carte pour Equessery 1332 et Germi 1337
+# AD 13 / Turin - carte pour Equessery 1332 et Germi 1337
 
 **Dig 3 décembre 2026 (Europe/Paris).**  
 Objectif : **sortir les originaux** (ou copies authentiques) cités par l’arrêt de Turin du 19 janvier 1779 pour Bermond de Pingon d’Aix.
@@ -13,18 +13,18 @@ Objectif : **sortir les originaux** (ou copies authentiques) cités par l’arr�
 | 4 XI 1352 | Reconnaissance | → **Pierre**, fils/héritier de Bermond ; tuteur de Bermond & Hugues (fils de Louis) | Pierre De-Rosleto |
 | 15 XI 1391 / 6 V … | Reconnaissances | → **Hugues de Pingon d’Aix** | Pierre Sevequery |
 
-Les deux premiers sont la **clé** : si le parchemin existe, la souche aixoise de l’arrêt n’est plus une « mémoire » — c’est un acte.
+Les deux premiers sont la **clé** : si le parchemin existe, la souche aixoise de l’arrêt n’est plus une « mémoire » - c’est un acte.
 
 ## Où chercher (ordre utile)
 
-### 1. Archives d’État de Turin (AST) — **priorité copies de preuves**
+### 1. Archives d’État de Turin (AST) - **priorité copies de preuves**
 
 L’arrêt de 1779 et l’arbre Malte (rôle 6 IX 1560) annexent titres et vérifications. L’inventaire AD Rhône **1E2328** dit déjà que certains originaux concernant la maison sont à la **Chambre des comptes de Turin**, avec extraits dans le carton lyonnais.
 
 - Demander : dossier d’enregistrement blason / généalogie **Pingon**, janvier–avril 1779 ; pièces jointes aux preuves de Malte d’Antoine (1548–1560) si le même arbre y est.
 - Ce que l’on veut : **transumpt / vidimus / copie** des actes Equessery 1332 et Germi 1337 (souvent plus accessibles que le minutier aixois dispersé).
 
-### 2. AD Bouches-du-Rhône (Marseille, 18 rue Mirès) — **originaux notariaux**
+### 2. AD Bouches-du-Rhône (Marseille, 18 rue Mirès) - **originaux notariaux**
 
 Olivier Gorse (2 déc. 2026) : l’annexe d’Aix n’existe plus ; la salle est à Marseille. Les **répertoires alphabétiques en ligne** ne commencent qu’en **1361** ([notaires / n:47](https://www.archives13.fr/archive/recherche/notaire/n:47)). **1332 et 1337 sont donc hors tables numériques** : inventaire papier / IR salle + minutes.
 
@@ -45,7 +45,7 @@ Olivier Gorse (2 déc. 2026) : l’annexe d’Aix n’existe plus ; la salle est
 5. Photographier folio + couverture (cote complète).  
 6. Verser immédiatement sous `pieces/` + Archive (règle REGLE-ARCHIVES).
 
-### 3. AD Rhône — carton **1E2328**
+### 3. AD Rhône - carton **1E2328**
 
 Relire en salle la liasse « titres personnels » / copies Turin : l’analyse d’inventaire mentionne déjà des pièces dont les originaux sont à Turin. Un extrait Equessery / Germi peut y être **sans** aller à Marseille.
 
@@ -56,7 +56,7 @@ Pièces **27-22 / 27-23** et preuves Malte **27-18bis** : marge de l’arbre « 
 ## Ce que l’on a déjà (pas l’original)
 
 - Arrêt 1779 imprimé : libellé + dates + noms de notaires (`pieces/pdfs/arret-1779.pdf` ; OCR Commons / IA).  
-- Nostredame 1614 : Bermond consul ; Guillaume ; Pierre consul — **pas** les minutes.  
+- Nostredame 1614 : Bermond consul ; Guillaume ; Pierre consul - **pas** les minutes.  
 - AD13 Gorse 2 XII 2026 : pas d’arrêt 1779 aux AD13 ; cote Mayol non relevée ce jour-là (cherchée en 300 E) ; B 1356–1361 sans Pingon (`ad13-gorse-2026-12-02.md`). Gorse, 4 XII 2026 : Michel Mayol, étude 308 E, registre 308 E 216. Lainé, p. 5 : vente du 5 août 1433 (notaire non nommé) et procuration du 22 décembre 1439 devant Mayol (`ad13-gorse-2026-12-04.md`).
 
 ## Graphies à tester dans les inventaires

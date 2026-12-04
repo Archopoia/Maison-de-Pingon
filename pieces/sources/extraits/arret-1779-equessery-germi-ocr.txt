@@ -1,4 +1,4 @@
-# Arrêt Turin 19 I 1779 — Equessery 1332 + Germi 1337 (OCR)
+# Arrêt Turin 19 I 1779 - Equessery 1332 + Germi 1337 (OCR)
 
 Source : Internet Archive [`VEAE082423`](https://archive.org/details/VEAE082423), édition Turin François-Antoine Maireisse.  
 Pages ~17–18 du fascicule (OCR image → tesseract, 3 déc. 2026). OCR bruité ; formes modernisées entre crochets.

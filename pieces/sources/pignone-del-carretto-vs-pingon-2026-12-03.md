@@ -1,4 +1,4 @@
-# Pignone del Carretto ↔ de Ping(on) — enquête de connexion
+# Pignone del Carretto ↔ de Ping(on) - enquête de connexion
 
 *Note de recherche, 3 décembre 2026 (Europe/Paris). Méthodes croisées : nobiliaires napolitains, Treccani, preuves de Malte 1548–49, Guichenon H 97, Mareschal/Muratore, armoriaux, arrêt de 1779, dossier maison de Pingon.*
 
@@ -6,16 +6,16 @@
 
 **On ne prouve pas une filiation agnatique.** Les sources primaires et la critique savante séparent trois (voire quatre) objets :
 
-1. **Pignone / Pignone del Carretto** — lignage napolitain (Seggio di Montagna), titres Oriolo / Alessandria / Lupara.
-2. **de Pingon / Pingone** — maison savoisienne (Aranc → La Motte / Chambéry → Cusy → Prangin / Dôle).
-3. **De Pigono d’Aix** — famille provençale sur laquelle Filiberto aurait greffé une antiquité (thèse Mareschal).
-4. *(optionnel)* **Homonymes** Pigon / Pignon / Pingon Mathieu Pigoz — onomastique locale, hors titres napolitains.
+1. **Pignone / Pignone del Carretto** - lignage napolitain (Seggio di Montagna), titres Oriolo / Alessandria / Lupara.
+2. **de Pingon / Pingone** - maison savoisienne (Aranc → La Motte / Chambéry → Cusy → Prangin / Dôle).
+3. **De Pigono d’Aix** - famille provençale sur laquelle Filiberto aurait greffé une antiquité (thèse Mareschal).
+4. *(optionnel)* **Homonymes** Pigon / Pignon / Pingon Mathieu Pigoz - onomastique locale, hors titres napolitains.
 
 Ce que l’on **prouve**, c’est l’origine du *malentendu* (homophonie + armes proches + récit aixois/napolitain de Filiberto), pas une parenté mâle à mâle.
 
 ---
 
-## Méthode 1 — Identité onomastique et formation du double cognome
+## Méthode 1 - Identité onomastique et formation du double cognome
 
 ### Pignone del Carretto
 
@@ -41,7 +41,7 @@ Ce que l’on **prouve**, c’est l’origine du *malentendu* (homophonie + arme
 
 ---
 
-## Méthode 2 — Critique historiographique (origine inventée)
+## Méthode 2 - Critique historiographique (origine inventée)
 
 1. **Preuves de Malte d’Anthoine (1548 chapitre Lyon ; 1549 enquête Rumilly)**  
    Naissance au château de Pingon, La Motte, Chambéry. Père Louys « le Maistre ». Zéro Provence mythique. (Guichenon H 97, 27-18bis.)
@@ -62,7 +62,7 @@ Ce que l’on **prouve**, c’est l’origine du *malentendu* (homophonie + arme
 
 ---
 
-## Méthode 3 — Héraldique comparative
+## Méthode 3 - Héraldique comparative
 
 | Maison | Blasonnement | Lecture |
 |--------|--------------|---------|
@@ -74,7 +74,7 @@ Ce que l’on **prouve**, c’est l’origine du *malentendu* (homophonie + arme
 
 ---
 
-## Méthode 4 — Géographie et chronologie des pouvoirs
+## Méthode 4 - Géographie et chronologie des pouvoirs
 
 ```
 1266–1300  Campagnola→Pignone   : Anjou → Naples / Abruzzo / Nocera
@@ -93,7 +93,7 @@ Les deux maisons **coexistent** du XVIe au XIXe **sans** acte d’agnation crois
 
 ---
 
-## Méthode 5 — Ce qu’il faudrait pour *prouver* une connexion (et l’état)
+## Méthode 5 - Ce qu’il faudrait pour *prouver* une connexion (et l’état)
 
 | Type de preuve | Statut |
 |----------------|--------|
@@ -111,7 +111,7 @@ Les deux maisons **coexistent** du XVIe au XIXe **sans** acte d’agnation crois
 1. **Pignone del Carretto** = branche napolitaine des Pignone enrichie du prédicat **Del Carretto del Finale** (1580).
 2. **de Ping(on)** = maison savoisienne/bugiste documentée dès le XVe, ancrée à Pingon de La Motte au XVIe.
 3. La « connexion » traditionnelle repose sur **quatre confusions empilées** : (a) toponyme Pingon ≈ sobriquet Pignone ; (b) fasce d’or commune ; (c) greffe aixoise *Pigono* de Filiberto ; (d) fantôme « Guillaume chancelier de Naples ».
-4. **Pigono d’Aix ≠ Pignone de Naples ≠ Pingon de Savoie** — trois dossiers, trois géographies.
+4. **Pigono d’Aix ≠ Pignone de Naples ≠ Pingon de Savoie** - trois dossiers, trois géographies.
 5. Pour l’ANF / Livre d’or : invoquer Pignone del Carretto **affaiblit** un dossier Pingon (mélange de maisons).
 
 ---
@@ -119,9 +119,9 @@ Les deux maisons **coexistent** du XVIe au XIXe **sans** acte d’agnation crois
 ## Pistes encore ouvertes (qui ne changent pas le verdict actuel)
 
 - Colliger BnF dossiers 524/525 (Pignone vs Pingon) et Foras IV p. 393–424 en salle.
-- Actes angevins sur Giacomo Campagnola (ASN / registres Charles Ier) — solidifie Pignone, pas Pingon.
+- Actes angevins sur Giacomo Campagnola (ASN / registres Charles Ier) - solidifie Pignone, pas Pingon.
 - Lainé, p. 5 : Antoinette de Pingon, fille de Bernard, épouse d’Arbaud d’Arbaud II ; vente du 5 août 1433 (notaire non nommé) et procuration du 22 décembre 1439 devant Mayol, notaire à Aix. « 5 août 1439 » et « d’Abbaco » sont l’OCR d’archive.org. Piste **provençale**. Gorse, 4 décembre 2026 : Michel Mayol, AD 13, 308 E 216, salle seulement (`ad13-gorse-2026-12-04.md`). Artefeuil, p. 47, écrit « d’Arbaud » et place Antoinette comme femme de Guillaume, une génération au-dessus.
-- Y-DNA entre porteurs Pingon vivants et collatéraux Pignone féminins/agnats éventuels — seul outil qui pourrait *encore* surprendre ; a priori faible.
+- Y-DNA entre porteurs Pingon vivants et collatéraux Pignone féminins/agnats éventuels - seul outil qui pourrait *encore* surprendre ; a priori faible.
 
 ---
 
