@@ -1,6 +1,6 @@
 # Sources PDF / articles - catalogue
 
-Mise à jour : 6 déc. 2026, ~18h20 (Europe/Paris) - plaque Louis Ier / Cusy 1560 (Bourgogne = jumeau Palais de l’Isle).
+Mise à jour : 6 déc. 2026, ~18h35 (Europe/Paris) - stemma Pignone del Carretto (Naples) versé à côté de Pingon.
 
 ## Colligés (notes dans ce dossier)
 
@@ -60,6 +60,7 @@ Mise à jour : 6 déc. 2026, ~18h20 (Europe/Paris) - plaque Louis Ier / Cusy 156
 | Dig 1566 + Nostredame | Arrêt OCR + Google Books | [`dig-1566-nostredame-2026-12-03.md`](dig-1566-nostredame-2026-12-03.md) · crops [`nostredame-1614/`](nostredame-1614/) · OCR [`extraits/`](extraits/) |
 | Esthétique / héraldique 3 déc. 2026 | Armorial, Lochieu, Dupra, médaille, Pignone, Mécalac | [`esthetique-heraldique-2026-12-03.md`](esthetique-heraldique-2026-12-03.md) · `../aesthetics/` |
 | Plaque Louis Ier †1492 / Cusy 1560 (Bourgogne) | Photo familiale + jumeau Palais de l’Isle (Hadès) | [`plaque-pingon-louis-ier-1560-bourgogne.md`](plaque-pingon-louis-ier-1560-bourgogne.md) · `../aesthetics/plaque-pingon-louis-ier-1560-bourgogne.png` |
+| Stemma Pignone del Carretto (Naples) | nobili-napoletani + Heraldrys 3102 (CC BY-SA) | [`stemma-pignone-del-carretto-2026-12-06.md`](stemma-pignone-del-carretto-2026-12-06.md) · `../aesthetics/stemma-pignone*` |
 | Blasonario Appendices6 - Pingon | [blasonariosubalpino.it](https://www.blasonariosubalpino.it/Appendices6.html) | [`blasonario-appendices6-pingon-2026-12-03.md`](blasonario-appendices6-pingon-2026-12-03.md) · HTML [`extraits/blasonario-appendices6-pingon.html`](extraits/blasonario-appendices6-pingon.html) · 4 planches `../aesthetics/blasonario-*` |
 
 PDF libres + couvertures : `../pdfs/` · aperçus Folia : `../guichenon/` · blason : `../blason-pingon.png` · esthétique : `../aesthetics/` - exposés dans **Archive · Pièces** (`recherche.html?view=pieces`). Les Guichenon complets (18–29 Mo) restent hors dépôt ; Mirador / Folia.

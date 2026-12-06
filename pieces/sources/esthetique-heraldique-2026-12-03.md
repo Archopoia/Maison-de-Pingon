@@ -100,7 +100,7 @@ Exemplaires de librairie décrivent **une planche** : faces de la **médaille** 
 
 | Nom | Armes / motifs | Rapport à la maison |
 |-----|----------------|---------------------|
-| **Pignone (Naples)** | *D’azur à la fasce d’or (ou d’argent) accompagnée de cinq pigne d’or* | Même **fasce sur azur**, plus **pommes de pin** parlantes. Maison angevine / napolitaine - **homonymie / greffe littéraire**, pas pont Bugey |
+| **Pignone / Pignone del Carretto (Naples)** | *D’azur à une fasce d’or accompagnée de cinq pigne d’or, 3 en chef et 2 en pointe* | Même **fasce sur azur**, plus **pommes de pin** parlantes. Maison angevine / napolitaine - **homonymie / greffe littéraire**, pas pont Bugey. Captures : `stemma-pignone-del-carretto-heraldrys.png` · `stemma-pignone.png` · note [`stemma-pignone-del-carretto-2026-12-06.md`](stemma-pignone-del-carretto-2026-12-06.md) |
 | **Maison Pingon Annecy** | Architecture civile (pas d’écu public sur les photos Commons) | Voir tableau lieux |
 | **Aix / Filiberto** | Même fasce d’or sur azur dans le récit 1779 / Moréri ; « transport » 11 VI 1566 | Reprise des armes pleines revendiquée par Emmanuel-Philibert ; Foras propose une autre lecture |
 | **Pingone (AI dossiers)** | Traces héraldiques commerciales | Ignorer comme preuve |
