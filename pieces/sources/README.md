@@ -1,6 +1,6 @@
 # Sources PDF / articles - catalogue
 
-Mise à jour : 4 déc. 2026, ~9h30 (Europe/Paris) - AD 13 Gorse : Michel Mayol, 308 E 216 ; acte Mayol = 22 déc. 1439.
+Mise à jour : 6 déc. 2026, ~14h10 (Europe/Paris) - prose `#xxe` Laureline/Hugues + Denis/Dominique retirée du récit public, archivée.
 
 ## Colligés (notes dans ce dossier)
 
@@ -46,6 +46,7 @@ Mise à jour : 4 déc. 2026, ~9h30 (Europe/Paris) - AD 13 Gorse : Michel Mayol, 
 | Antiquité Filiberto restaurée | Guichenon 27-23 + arrêt 1779 + Malte 1560 | Henry 1225, Bermond 1332, Guillaume, Rhodes - branche `savoy-tradition` dans `family.json` |
 | Dossiers membres | wikis / portraits / Mécalac / presse | [`dig-membres-dossiers-2026-12-03.md`](dig-membres-dossiers-2026-12-03.md) · media `../media/members/` · PDF `members/` |
 | Vivants Pierre / Jean / Laureline / Hugues | Discording Tales · BIOCRACY · Inforegister | [`dig-pierre-hugues-2026-12-03.md`](dig-pierre-hugues-2026-12-03.md) |
+| Archive prose `#xxe` retirée (6 déc. 2026) | demande site : Laureline/Hugues + Denis/Dominique hors `chapitres.html` | [`archive-chapitres-xxe-vivants-retire-2026-12-06.md`](archive-chapitres-xxe-vivants-retire-2026-12-06.md) |
 | BnF Cabinet des titres | manuscrits@bnf.fr 23 XI 2026 | [`bnf-cabinet-titres-pingon.md`](bnf-cabinet-titres-pingon.md). PO 2284 · DB 525 Pingon/Pingone · DB 524 Pignone |
 | Plaidoyer Pignone ↔ Pingon | Moréri + arrêt + Nostredame | [`plaidoyer-connexion-pignone-pingon-2026-12-03.md`](plaidoyer-connexion-pignone-pingon-2026-12-03.md) |
 | Contre-dossier Pignone | Malte / Mareschal | [`pignone-del-carretto-vs-pingon-2026-12-03.md`](pignone-del-carretto-vs-pingon-2026-12-03.md) |
