@@ -72,6 +72,8 @@ Ce que l’on **prouve**, c’est l’origine du *malentendu* (homophonie + arme
 
 **Ressemblance partielle** (champ azur + fasce d’or) ; **différence décisive** (pignes). En héraldique, une brisure parlante napolitaine n’établit pas l’identité avec une fasce savoisienne nue. Hypothèse faible : emprunt ou convergence de mode ; **non** preuve d’agnation.
 
+**Planches versées (6 déc. 2026).** Rendu coloré Heraldrys 3102 (CC BY-SA 3.0) + reliefs / lastra nobili-napoletani : [`stemma-pignone-del-carretto-2026-12-06.md`](stemma-pignone-del-carretto-2026-12-06.md) · galerie [`#armoiries`](../../recherche.html?view=pieces#armoiries).
+
 ---
 
 ## Méthode 4 - Géographie et chronologie des pouvoirs

@@ -36,6 +36,13 @@ Rendu vectoriel public : Commons [`Blason_famille_Pingon.svg`](https://commons.w
 
 **Attention :** les portraits « Emmanuel-Philibert » sur POP / Hautecombe sont le **duc** de Savoie, pas le baron de Cusy.
 
+### Louis Ier de Pingon (†1492) - plaque MDLX / Palais de l’Isle
+
+| Objet | Description | Lien |
+|-------|-------------|------|
+| **Plaque épigraphique (exemplaire Bourgogne)** | D.O.M.S. ; Louis *a Pingon*, conseiller & *scutifer* d’Amédée IX & Yolande ; vécut 52 ans, † 1492 ; Philibert & Louis, barons de Cusy, posent le titre en **1560**. Sauvetage familial (village de Bourgogne, destinée « décharge »). Jumeau signalé au **Palais de l’Isle**, Annecy | Photo `plaque-pingon-louis-ier-1560-bourgogne.png` · note [`plaque-pingon-louis-ier-1560-bourgogne.md`](plaque-pingon-louis-ier-1560-bourgogne.md) · [Hadès t=6326](http://forum.hades-presse.com/viewtopic.php?t=6326) |
+| **Blasonnement sur la plaque (soft)** | Photo : azur, sautoir d’or, fasce d’or ; Hadès (jumeau) : tiercé IRHT / Cusy - **deux lectures** | Croiser photo fronton Annecy + Foras |
+
 ### Louis de Pingon × Melchionne de Luyrieu (1563) - Prangin / Lochieu
 
 | Objet | Description | Lien |
@@ -84,6 +91,7 @@ Exemplaires de librairie décrivent **une planche** : faces de la **médaille** 
 |------|--------------|-------|
 | **Casa del Pingone**, Turin (via Porta Palatina / piazza IV Marzo) | **Emmanuel-Philibert** (résidence attribuée) | Photos locales ; MuseoTorino ; WP it |
 | **Maison Pingon**, 21 rue J.-J. Rousseau, Annecy | **Homonymie / collatéral urbain prudent** | Maison médiévale reconstr. 1567 (Suchet) ; clouterie XVIIᵉ par Antoine-François *Pingon/Pignon* - **pas** l’hôtel des barons de Cusy. Photos `maison-pingon-annecy-*.jpg` |
+| **Palais de l’Isle**, Annecy (fronton / façade) | **Plaque Louis Ier / Cusy 1560** (jumeau de l’exemplaire Bourgogne) | Hadès 2020 ; photo Bourgogne versée 6 XII 2026 - **mémoire Cusy**, distincte de la clouterie rue J.-J. Rousseau |
 | **Lochieu** (Prangin) | Louis × Luyrieu | Écu sculpté (ci-dessus) |
 | **Sallenôves / Marlioz** | AVG via Malivers | Château encore debout ; Tour de César ruinée |
 | **Cusy** | Barons de Cusy | Château disparu (notices secondaires) |
@@ -92,7 +100,7 @@ Exemplaires de librairie décrivent **une planche** : faces de la **médaille** 
 
 | Nom | Armes / motifs | Rapport à la maison |
 |-----|----------------|---------------------|
-| **Pignone (Naples)** | *D’azur à la fasce d’or (ou d’argent) accompagnée de cinq pigne d’or* | Même **fasce sur azur**, plus **pommes de pin** parlantes. Maison angevine / napolitaine - **homonymie / greffe littéraire**, pas pont Bugey |
+| **Pignone / Pignone del Carretto (Naples)** | *D’azur à une fasce d’or accompagnée de cinq pigne d’or, 3 en chef et 2 en pointe* | Même **fasce sur azur**, plus **pommes de pin** parlantes. Maison angevine / napolitaine - **homonymie / greffe littéraire**, pas pont Bugey. Captures : `stemma-pignone-del-carretto-heraldrys.png` · `stemma-pignone.png` · note [`stemma-pignone-del-carretto-2026-12-06.md`](stemma-pignone-del-carretto-2026-12-06.md) |
 | **Maison Pingon Annecy** | Architecture civile (pas d’écu public sur les photos Commons) | Voir tableau lieux |
 | **Aix / Filiberto** | Même fasce d’or sur azur dans le récit 1779 / Moréri ; « transport » 11 VI 1566 | Reprise des armes pleines revendiquée par Emmanuel-Philibert ; Foras propose une autre lecture |
 | **Pingone (AI dossiers)** | Traces héraldiques commerciales | Ignorer comme preuve |

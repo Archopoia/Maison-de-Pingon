@@ -3300,24 +3300,35 @@
       "given": "Louis Ier",
       "family": "Pingon",
       "particle": "de",
-      "birth": "",
-      "death": "",
+      "birth": "~1440",
+      "death": "1492",
       "place": "La Motte-Servolex (hameau Pingon) / Chambéry",
       "sex": "M",
       "branch": "savoy",
-      "occupation": "Secrétaire ducal ; bâtisseur de la maison-forte de Pingon (~1480) ; époux de Bona de Gruet",
-      "summary": "Grand-père d’Antoine dans les preuves de Malte : Louys, époux de Bona de Gruet. Père de Louis II. Construit vers 1480 la maison-forte au lieu encore nommé Pingon (La Motte-Servolex ; Chemin Louis de Pingon). Continuité Pierre secrétaire → Louis Ier → Louis II → Filiberto / Antoine Malte.",
+      "occupation": "Secrétaire ducal ; conseiller et scutifer d’Amédée IX / Yolande ; bâtisseur de la maison-forte de Pingon (~1480) ; époux de Bona de Gruet",
+      "summary": "Grand-père d’Antoine dans les preuves de Malte : Louys, époux de Bona de Gruet. Père de Louis II. Construit vers 1480 la maison-forte au lieu encore nommé Pingon (La Motte-Servolex ; Chemin Louis de Pingon). Continuité Pierre secrétaire → Louis Ier → Louis II → Filiberto / Antoine Malte. Plaque latine MDLX (1560) : conseiller et scutifer d’Amédée IX et Yolande, mort en 1492 à 52 ans (° ~1440 soft), petit-fils de Pierre, abnepos de Bermond ; posée par Philibert et Louis, barons de Cusy. Exemplaire sauvé en Bourgogne ; jumeau signalé au Palais de l’Isle (Annecy).",
       "tags": [
         "Malte 1549",
         "La Motte",
         "maison-forte ~1480",
-        "toponyme Pingon"
+        "toponyme Pingon",
+        "plaque 1560",
+        "†1492"
       ],
       "sources": [
         "Guichenon H 97 pièce 27-18bis",
         "Arrêt 1779 (testament Louis II 1534)",
         "WP Emmanuel-Philibert / La Motte-Servolex",
-        "dig-motte-pingon-toponyme-2026-12-03.md"
+        "dig-motte-pingon-toponyme-2026-12-03.md",
+        "plaque-pingon-louis-ier-1560-bourgogne.md",
+        "forum Hadès t=6326 (jumeau Palais de l’Isle)"
+      ],
+      "media": [
+        {
+          "src": "pieces/aesthetics/plaque-pingon-louis-ier-1560-bourgogne.png",
+          "caption": "Plaque Louis Ier (†1492) / Cusy 1560 - exemplaire Bourgogne (jumeau Palais de l’Isle)",
+          "url": "http://forum.hades-presse.com/viewtopic.php?t=6326"
+        }
       ],
       "parents": [
         "pierre-ayeul-malte",
