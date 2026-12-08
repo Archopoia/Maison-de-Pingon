@@ -1,11 +1,12 @@
 # Sources PDF / articles - catalogue
 
-Mise à jour : 8 déc. 2026, ~16h15 (Europe/Paris) - pourquoi lacune 1424–1644 (pas un vide de maison).
+Mise à jour : 8 déc. 2026, ~16h40 (Europe/Paris) - brouillons reproduction Ain/Rhône/Jura (non envoyés).
 
 ## Colligés (notes dans ce dossier)
 
 | Source | Lien | Note locale |
 |--------|------|-------------|
+| Brouillons reproduction 8 XII | Gmail drafts | [`demandes-reproduction-2026-12-08.md`](demandes-reproduction-2026-12-08.md) — **pas d’envoi** |
 | Pourquoi lacune 1424–1644 | objection humaine 8 XII | [`pourquoi-lacune-1424-1644.md`](pourquoi-lacune-1424-1644.md) · récit `#lacune-1424-1644` |
 | Standing renom-maximiser | instruction humaine 8 XII 2026 | [`renom-maximiser-standing.md`](renom-maximiser-standing.md) · AGENTS règle 1 |
 | Dig AD Ain gap 1424–1644 (8 déc. 2026) | [archives.ain.fr](https://www.archives.ain.fr/) · LOT2471 [ark](https://www.archives.ain.fr/ark:/22231/vta7d28bbc748577246) | [`dig-ad-ain-gap-1424-1644-2026-12-08.md`](dig-ad-ain-gap-1424-1644-2026-12-08.md) · captures `extraits/ad-ain-2026-12-08/`. Rivat `3 E 1774–1775` + Barbier `3 E 42141` **sans digitization**. Pigoz/Pingoz = 0 au catalogue |
