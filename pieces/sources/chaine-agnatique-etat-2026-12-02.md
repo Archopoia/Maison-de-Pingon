@@ -3,6 +3,8 @@
 > Addendum **3 déc. 2026 ~11h (Europe/Paris)** : dig online complet (OCR 1779, inventaire 1E2328, mails AD Rhône, REGAIN). **Toujours aucun acte père→fils 1424–1644.** Voir `dig-agnatique-online-2026-12-03.md`.
 >
 > Addendum **8 déc. 2026 ~13h35 (Europe/Paris)** : navigateur AD Ain — Rivat `3 E 1774–1775` et Barbier `3 E 42141` **toujours sans digitization** ; BMS Aranc dès `LOT2470` (1641) ; `LOT2471` IIIF rouvert (Joseph pigoz vue 30, père non sûr). Catalogue Pigoz/Pingoz = 0. Voir `dig-ad-ain-gap-1424-1644-2026-12-08.md`. **Pont toujours ouvert.**
+>
+> Addendum **8 déc. 2026 ~16h15** : clarification humaine - la lacune n’est **pas** une maison absente au XVIe (Cusy / Malte / Filiberto / Pierre-Marie / Prangin). C’est l’absence d’acte père→fils **en ligne** entre Antoine 1424 et Jean-Antoine 1644. Voir [`pourquoi-lacune-1424-1644.md`](pourquoi-lacune-1424-1644.md).
 
 Relu sur les pièces déjà dans le dossier, plus les notices publiques atteintes ce jour. Aucune filiation nouvelle n’est posée.
 
