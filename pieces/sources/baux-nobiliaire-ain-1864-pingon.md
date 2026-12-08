@@ -13,6 +13,7 @@ Source libre, lisible à distance : [Internet Archive `bub_gb_NDQ1AAAAQAAJ`](htt
 3. **Deux branches cadettes** : l’une en Savoie, l’autre à **Aranc**, près Saint-Rambert en Bugey. « Cette dernière **subsiste encore**, mais totalement dépourvue de son lustre originel. »
 4. Branche de Savoie / possession de Prangin jusqu’en **1790** : Antoine, Hyacinthe, Aimé-Gaspard-Vincent ; messire Gaspard, comte de Lyon, etc. (maison titrée déjà colligée).
 5. **Branche d’Aranc** : fortune défaillante ; n’aurait pu continuer à vivre noblement et serait tombée en dérogeance **si elle n’eût conservé le droit de nomination** au rectorat des chapelles **Saint-Michel** et **Saint-Antoine**, fondées par ses auteurs dans l’église d’Aranc.
+   - Soft croisement : Ain Bugey Histoire (visite Neuville août 1655) dit Saint-Michel « possession » Pingon, mais attribue **Saint-Antoine** aux de Rougemont / Grenaud - pas aux Pingon. Garder Baux pour Saint-Michel + survivance ; **ne pas durcir** le patronage Saint-Antoine sans la visite imprimée / provisions.
 6. Vers 1864, cette famille est représentée par **un jeune ecclésiastique du diocèse de Belley** et par **un industriel établi à Mâcon**, tous deux portant Pingon **sans particule**, « qu’ils seront en droit de reprendre, au moyen des titres probants qu’ils possèdent ».
 
 ## Lecture pour le dossier

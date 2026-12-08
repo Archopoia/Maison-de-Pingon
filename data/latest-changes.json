@@ -1,8 +1,8 @@
 {
-  "id": "2026-12-08-13h35-ad-ain-gap",
-  "at": "2026-12-08T13:35:00+01:00",
-  "title": "AD Ain : BMS 1641+ rouverts, notaires 1644 toujours hors ligne",
-  "summary": "Relance navigateur sur les Archives de l’Ain : LOT2470–2471 et IIIF accessibles ; Rivat 3 E 1774–1775 et Barbier 3 E 42141 toujours sans vues. Le pont 1424–1644 reste une affaire de salle.",
-  "href": "recherche.html?view=pieces",
-  "hrefLabel": "Archive · Pièces"
+  "id": "2026-12-08-13h40-ad-ain-gap",
+  "at": "2026-12-08T13:40:00+01:00",
+  "title": "AD Ain : pont 1424–1644 toujours ouvert",
+  "summary": "Relance navigateur : LOT2470–2471 IIIF OK ; Rivat 3 E 1774–1775 et Barbier 3 E 42141 toujours sans vues. Aucun père de Jean-Antoine en ligne.",
+  "href": "recherche.html?view=pieces#ad-ain-gap",
+  "hrefLabel": "Archive · AD Ain gap"
 }
