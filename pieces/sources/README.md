@@ -1,6 +1,6 @@
 # Sources PDF / articles - catalogue
 
-Mise à jour : 6 déc. 2026, ~18h35 (Europe/Paris) - stemma Pignone del Carretto (Naples) versé à côté de Pingon.
+Mise à jour : 8 déc. 2026, ~13h20 (Europe/Paris) - carte archives / textes encore lisibles à distance + Baux 1864.
 
 ## Colligés (notes dans ce dossier)
 
@@ -62,6 +62,8 @@ Mise à jour : 6 déc. 2026, ~18h35 (Europe/Paris) - stemma Pignone del Carretto
 | Plaque Louis Ier †1492 / Cusy 1560 (Bourgogne) | Photo familiale + jumeau Palais de l’Isle (Hadès) | [`plaque-pingon-louis-ier-1560-bourgogne.md`](plaque-pingon-louis-ier-1560-bourgogne.md) · `../aesthetics/plaque-pingon-louis-ier-1560-bourgogne.png` |
 | Stemma Pignone del Carretto (Naples) | nobili-napoletani + Heraldrys 3102 (CC BY-SA) | [`stemma-pignone-del-carretto-2026-12-06.md`](stemma-pignone-del-carretto-2026-12-06.md) · `../aesthetics/stemma-pignone*` |
 | Blasonario Appendices6 - Pingon | [blasonariosubalpino.it](https://www.blasonariosubalpino.it/Appendices6.html) | [`blasonario-appendices6-pingon-2026-12-03.md`](blasonario-appendices6-pingon-2026-12-03.md) · HTML [`extraits/blasonario-appendices6-pingon.html`](extraits/blasonario-appendices6-pingon.html) · 4 planches `../aesthetics/blasonario-*` |
+| Dig remote archives 8 déc. 2026 | FranceArchives 285 / 32 numérisés + IA | [`dig-remote-archives-2026-12-08.md`](dig-remote-archives-2026-12-08.md). Remote-first : AVG F/7, Cultes Belley, Baux |
+| Jules Baux, *Nobiliaire de l’Ain*, 1864 | [IA bub_gb_NDQ1AAAAQAAJ](https://archive.org/details/bub_gb_NDQ1AAAAQAAJ?q=Pingon) | [`baux-nobiliaire-ain-1864-pingon.md`](baux-nobiliaire-ain-1864-pingon.md). Cadette Aranc + chapelles + ecclésiastique Belley / industriel Mâcon |
 
 PDF libres + couvertures : `../pdfs/` · aperçus Folia : `../guichenon/` · blason : `../blason-pingon.png` · esthétique : `../aesthetics/` - exposés dans **Archive · Pièces** (`recherche.html?view=pieces`). Les Guichenon complets (18–29 Mo) restent hors dépôt ; Mirador / Folia.
 
@@ -69,4 +71,6 @@ PDF libres + couvertures : `../pdfs/` · aperçus Folia : `../guichenon/` · bla
 
 | Item | Statut |
 |------|--------|
-| Firecrawl / Context.dev | Crédits 0 ce cycle - Firecrawl refresh ~14h51 Europe/Paris ; Context refill 13 déc. |
+| Foras t. IV | Absent de lapetitevachenoire (vols 1–3 + 5 présents) ; Gallica Cloudflare depuis agents |
+| Devos RS 1994/1995 | Index seulement ; pas dans IA anciens |
+| Rivat / Barbier / 1E2328 carton / Mayol 308 E 216 | Salle |
