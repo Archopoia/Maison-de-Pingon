@@ -22,8 +22,9 @@ Source libre, lisible à distance : [Internet Archive `bub_gb_NDQ1AAAAQAAJ`](htt
 - Les « titres probants » allégués en 1864 restent **non produits** ici - piste pour AN Cultes / Belley et archives familiales Mâcon, pas preuve ANF.
 - Baux place la branche savoienne « transférée » à Dôle : **formulation inverse** de l’arrêt 1779 (François d’Aranc → Dôle). Garder les deux lectures côte à côte ; ne pas fusionner.
 
-## Suite
+## Suite (état 8 déc. ~13h15)
 
-1. Croiser les fichiers Cultes AN (diocèse de Belley) : `DE PINGON, Louis` et `DE PINGON, jean Julien` - numérisés FranceArchives (dig remote 8 déc.).
-2. Identifier l’industriel de Mâcon (état civil / annuaires) - soft.
+1. **Fait.** Cultes AN croisés : [`an-cultes-belley-pingon.md`](an-cultes-belley-pingon.md). **Louis °1828** = candidat soft du clerc Belley 1864 ; **Jean-Julien °1860** exclu pour cette mention (trop jeune), mais verrouille la ligne cléricale Aranc → Belley → Vescours / Bény.
+2. Identifier l’industriel de Mâcon (état civil / annuaires) - soft, ouvert.
 3. Ne pas durcir « titres probants » tant qu’ils ne sont pas sous les yeux.
+4. Soft plié dans [`monographie.html#collateral`](../../monographie.html#collateral).

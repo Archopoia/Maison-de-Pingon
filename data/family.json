@@ -1328,10 +1328,12 @@
       "place": "Bény (curé)",
       "sex": "M",
       "branch": "aranc",
-      "occupation": "Prêtre - desservant de Vescours, puis curé de Bény (1916–1945)",
-      "summary": "Le 9 mai 1906, il obtient à Belley la rectification de son acte de naissance en « Jean Julien de Pingon ». Il est le grand-oncle de Pierre-Joseph. Il meurt DE PINGON, d’après la tombe et Geneawiki.",
+      "occupation": "Prêtre - Divonne (1887), Manziat / Asnières (1891), desservant de Vescours (1894), puis curé de Bény (1916–1945)",
+      "summary": "Né à Aranc le 19 novembre 1860 (fichier Cultes AN). Le 9 mai 1906, il obtient à Belley la rectification de son acte de naissance en « Jean Julien de Pingon ». Le fichier des ecclésiastiques (diocèse de Belley) suit sa carrière : vicaire à Divonne (1887), vicaire à Manziat puis desservant d’Asnières (1891), desservant de Vescours (1894) ; le préfet note en 1891 qu’il est « hostile au Gouvernement de la République ». Il est le grand-oncle de Pierre-Joseph. Il meurt DE PINGON en 1945, d’après la tombe et Geneawiki.",
       "tags": [
         "1906",
+        "Cultes AN",
+        "Vescours",
         "particule civile"
       ],
       "parents": [
@@ -1341,7 +1343,13 @@
       "spouses": [],
       "children": [],
       "sources": [
-        "Requête Belley 1906"
+        "Requête Belley 1906",
+        {
+          "label": "AN Cultes - DE PINGON jean Julien",
+          "url": "https://francearchives.gouv.fr/fr/facomponent/4287129cd1679bb7dc89de614ca00b46877fa24e",
+          "kind": "archive"
+        },
+        "pieces/sources/an-cultes-belley-pingon.md"
       ]
     },
     {
@@ -1989,7 +1997,7 @@
       "sex": "M",
       "branch": "savoy",
       "occupation": "Comte de Sallenôves ; seigneur de Pingon, Marlioz, Feuillan, Prangin (Lochieu) ; coseigneur de Culoz ; officier dragons",
-      "summary": "Il est le fils d’Hiacynthe et de Malyvert. Il épouse Montessus en 1773 et en 1776, puis Benoit de La Prunarède en 1802. Il meurt en 1819 à Genève. Portrait par Dupra en 1774. Foras date l’extinction de Cusy de 1819. La naissance en 1748 est privilégiée, d’après le titre de Devos en 1994, contre 1753 chez dubreuil. On l’identifie au « Gaspard Vincent de Pingon de Prangin » du dossier d’armes du 19 janvier 1779 (Mola). ABIS : La Palière passe de 1722 à Aimé-Vincent-Gaspard, puis à Cottin en 1818. La biographie de la Révolution est chez Devos, « Les tribulations d’un gentilhomme savoyard… », Revue savoisienne, 1994.",
+      "summary": "Il est le fils d’Hiacynthe et de Malyvert. Il épouse Montessus en 1773 et en 1776, puis Benoit de La Prunarède en 1802. Il meurt en 1819 à Genève. Portrait par Dupra en 1774. Foras date l’extinction de Cusy de 1819. La naissance en 1748 est privilégiée, d’après le titre de Devos en 1994, contre 1753 chez dubreuil. On l’identifie au « Gaspard Vincent de Pingon de Prangin » du dossier d’armes du 19 janvier 1779 (Mola). ABIS : La Palière passe de 1722 à Aimé-Vincent-Gaspard, puis à Cottin en 1818. La biographie de la Révolution est chez Devos, « Les tribulations d’un gentilhomme savoyard… », Revue savoisienne, 1994. Le dossier AN F/7/4835/1 (émigrés, 1791–1815, Ain) porte son nom pour une demande de radiation / main-levée de séquestre - notice et vignette versées ; pleine page SIV encore hors session.",
       "tags": [
         "1773",
         "Prangin",
@@ -2027,7 +2035,13 @@
         {
           "label": "AD Rhône fonds Pingon de Prangin 1E2328–2397",
           "kind": "archive"
-        }
+        },
+        {
+          "label": "AN F/7/4835/1 - Aimé Vincent Gaspard (émigrés)",
+          "url": "https://francearchives.gouv.fr/fr/facomponent/3458eaf113420eb9ed33f3c92c90b40de42db07e",
+          "kind": "archive"
+        },
+        "pieces/sources/an-f7-4835-avg-pingon.md"
       ],
       "media": [
         {
@@ -3755,6 +3769,37 @@
           "url": "https://www.leprogres.fr/ain/2016/05/10/les-sapeurs-pompiers-a-l-honneur",
           "kind": "news"
         }
+      ]
+    },
+    {
+      "id": "louis-1828",
+      "given": "Louis",
+      "family": "Pingon",
+      "particle": "de",
+      "birth": "1828-05-15",
+      "death": "",
+      "place": "diocèse de Belley (Cultes)",
+      "sex": "M",
+      "branch": "collateral",
+      "occupation": "Prêtre - desservant Saint-Jean-de-Thurigneux (1881), Cordieux (1883)",
+      "summary": "Fichier Cultes AN (diocèse de Belley) : né le 15 mai 1828 ; desservant de Saint-Jean-de-Thurigneux (1881) puis de Cordieux (1883). Candidat soft pour le « jeune ecclésiastique du diocèse de Belley » que Jules Baux (Nobiliaire de l’Ain, 1864) dit représenter la cadette d’Aranc - âge compatible (~36 ans en 1864) ; Jean Julien (°1860) est trop jeune pour cette mention. La filiation face à Jean-Louis (°1825 à Aranc) n’est pas établie : même génération, même diocèse, pas de père dans la notice. Ne pas fusionner.",
+      "tags": [
+        "Cultes AN",
+        "Belley",
+        "Baux 1864 soft",
+        "clergé"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "AN Cultes - DE PINGON Louis",
+          "url": "https://francearchives.gouv.fr/fr/facomponent/dfd0fb5c3651a8f7edcce27877f23ff60cd98d99",
+          "kind": "archive"
+        },
+        "pieces/sources/an-cultes-belley-pingon.md",
+        "pieces/sources/baux-nobiliaire-ain-1864-pingon.md"
       ]
     }
   ],

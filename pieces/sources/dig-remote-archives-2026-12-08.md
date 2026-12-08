@@ -1,6 +1,6 @@
 # Dig - archives et textes encore accessibles à distance (8 déc. 2026)
 
-Mise à jour : 8 déc. 2026 ~13h20 (Europe/Paris). **Aucun email sortant.**
+Mise à jour : 8 déc. 2026 ~13h15 (Europe/Paris) - lecture notices Cultes + F/7 + soft récit. **Aucun email sortant.**
 
 Cartographie des fonds / livres encore joignables **à distance** pour continuer le dossier Maison de Pingon, après les digs du 2–6 décembre. Distinction nette : **lisible maintenant** vs **catalogue seulement** vs **salle**.
 
@@ -74,10 +74,11 @@ FranceArchives « Pingon » : **285** hits - Rhône 143, AN 42, Savoie 17, Côte
 | REGAIN 012 / 056a / 441 | Payant ain-genealogie.fr |
 | Gallica (général) | Cloudflare depuis ce shell |
 
-## D. Ordre opérationnel proposé (remote-first)
+## D. Ordre opérationnel (remote-first) - état
 
-1. **Lire F/7/4835/1** (AVG émigré) + Cultes Belley Louis / Jean-Julien - images AN.
-2. Colliger Baux 1864 dans le récit Aranc (chapelles + survivance XIXe) en voix soft.
+1. **Fait (notices + thumbs).** F/7/4835/1 AVG + Cultes Louis / Jean-Julien : notes [`an-f7-4835-avg-pingon.md`](an-f7-4835-avg-pingon.md) · [`an-cultes-belley-pingon.md`](an-cultes-belley-pingon.md) · galerie `#an-cultes`. Pleine page SIV toujours 404 sans session.
+2. **Fait (soft).** Baux 1864 plié dans `monographie.html#collateral` ; Louis °1828 candidat du clerc Belley ; Jean-Julien carrière Cultes dans `#belley-1906` ; F/7 soft côté Cusy.
+3. **Ouvert.** Industriel Mâcon ; Foras IV ; pont 1424–1644 salle ; session SIV pour feuillets Cultes / F/7.
 3. Viewer humain : Aranc `LOT2497` / `LOT2502` ; Malte FMH ; éventuellement Gallica Foras IV.
 4. IA OCR suite : Mémoires Société savoisienne hits Foras+Pingon ; Almanachs royaux Gaspard.
 5. Salle (inchangé) : Rivat 1644 → 1E2328 → Foras IV → Equessery/Germi.

@@ -1,6 +1,6 @@
 # Sources PDF / articles - catalogue
 
-Mise à jour : 8 déc. 2026, ~13h20 (Europe/Paris) - carte archives / textes encore lisibles à distance + Baux 1864.
+Mise à jour : 8 déc. 2026, ~13h15 (Europe/Paris) - Cultes Belley + F/7 lus (notices/thumbs) ; Baux soft dans le récit.
 
 ## Colligés (notes dans ce dossier)
 
@@ -64,6 +64,8 @@ Mise à jour : 8 déc. 2026, ~13h20 (Europe/Paris) - carte archives / textes enc
 | Blasonario Appendices6 - Pingon | [blasonariosubalpino.it](https://www.blasonariosubalpino.it/Appendices6.html) | [`blasonario-appendices6-pingon-2026-12-03.md`](blasonario-appendices6-pingon-2026-12-03.md) · HTML [`extraits/blasonario-appendices6-pingon.html`](extraits/blasonario-appendices6-pingon.html) · 4 planches `../aesthetics/blasonario-*` |
 | Dig remote archives 8 déc. 2026 | FranceArchives 285 / 32 numérisés + IA | [`dig-remote-archives-2026-12-08.md`](dig-remote-archives-2026-12-08.md). Remote-first : AVG F/7, Cultes Belley, Baux |
 | Jules Baux, *Nobiliaire de l’Ain*, 1864 | [IA bub_gb_NDQ1AAAAQAAJ](https://archive.org/details/bub_gb_NDQ1AAAAQAAJ?q=Pingon) | [`baux-nobiliaire-ain-1864-pingon.md`](baux-nobiliaire-ain-1864-pingon.md). Cadette Aranc + chapelles + ecclésiastique Belley / industriel Mâcon |
+| AN Cultes Belley - Louis & jean Julien | [Louis](https://francearchives.gouv.fr/fr/facomponent/dfd0fb5c3651a8f7edcce27877f23ff60cd98d99) · [jean Julien](https://francearchives.gouv.fr/fr/facomponent/4287129cd1679bb7dc89de614ca00b46877fa24e) | [`an-cultes-belley-pingon.md`](an-cultes-belley-pingon.md) · thumbs `../an/cultes-*-thumb.jpg` · `#an-cultes` |
+| AN F/7/4835/1 AVG émigré | [FranceArchives](https://francearchives.gouv.fr/fr/facomponent/3458eaf113420eb9ed33f3c92c90b40de42db07e) | [`an-f7-4835-avg-pingon.md`](an-f7-4835-avg-pingon.md) · thumb `../an/avg-f7-4835-thumb.jpg` |
 
 PDF libres + couvertures : `../pdfs/` · aperçus Folia : `../guichenon/` · blason : `../blason-pingon.png` · esthétique : `../aesthetics/` - exposés dans **Archive · Pièces** (`recherche.html?view=pieces`). Les Guichenon complets (18–29 Mo) restent hors dépôt ; Mirador / Folia.
 
