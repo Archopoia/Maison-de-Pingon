@@ -1,11 +1,12 @@
 # Sources PDF / articles - catalogue
 
-Mise à jour : 8 déc. 2026, ~13h15 (Europe/Paris) - Cultes Belley + F/7 lus (notices/thumbs) ; Baux soft dans le récit.
+Mise à jour : 8 déc. 2026, ~13h35 (Europe/Paris) - Dig AD Ain (navigateur) : Rivat/Barbier toujours sans vues ; BMS Aranc dès 1641 ; pont 1424–1644 ouvert.
 
 ## Colligés (notes dans ce dossier)
 
 | Source | Lien | Note locale |
 |--------|------|-------------|
+| Dig AD Ain gap 1424–1644 (8 déc. 2026) | [archives.ain.fr](https://www.archives.ain.fr/) · LOT2471 [ark](https://www.archives.ain.fr/ark:/22231/vta7d28bbc748577246) | [`dig-ad-ain-gap-1424-1644-2026-12-08.md`](dig-ad-ain-gap-1424-1644-2026-12-08.md) · captures `extraits/ad-ain-2026-12-08/`. Rivat `3 E 1774–1775` + Barbier `3 E 42141` **sans digitization**. Pigoz/Pingoz = 0 au catalogue |
 | Equessery 1332 + Germi 1337 (carte) | Arrêt 1779 + AD13 30x E / AST | [`ad13-equessery-1332-germi-1337-map.md`](ad13-equessery-1332-germi-1337-map.md) · OCR [`extraits/arret-1779-equessery-germi-ocr.txt`](extraits/arret-1779-equessery-germi-ocr.txt). Originaux salle |
 | Arrêt Turin 19 I 1779 | [IA VEAE082423](https://archive.org/details/VEAE082423) | [`arret-1779-extraits.md`](arret-1779-extraits.md). Souche Aix + Aranc → Dôle. Michel chapelain 1457 |
 | Perrillat 2018 | [HAL hal-04916109](https://hal.science/hal-04916109/document) | [`perrillat-2018-note.md`](perrillat-2018-note.md) |
