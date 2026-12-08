@@ -2,7 +2,7 @@
   "meta": {
     "title": "Maison de Pingon",
     "subtitle": "Monographie familiale, Bugey et Savoie",
-    "updated": "2026-12-04",
+    "updated": "2026-12-08",
     "bridgeStatus": "best_case_aranc_root_tradition_aix_defended",
     "sources": [
       "AD Ain FRAD001_EC LOT2520 (Aranc 1787–1789)",
@@ -659,7 +659,7 @@
       "sex": "M",
       "branch": "savoy",
       "occupation": "Chanoine-comte de Lyon ; mansionnaire de Givors ; aumônier du roi de Sardaigne ; chamarier",
-      "summary": "Olivier le fait naître le 6 février 1718. Inventaire 1E2329 : Antoine de Pingon, son père, lui constitue une pension de 300 livres de Savoie (titre clérical, Valence). 1E2331 : certificat de noblesse du corps de la noblesse du Bugey à Belley pour l’entrée au chapitre de Lyon ; chamarier 1779 ; aumônier puis premier aumônier du roi de Sardaigne. Portrait par Giuseppe Dupra à Turin en 1774 (Commons / Sotheby’s 2024). Abbé de Saint-Sauveur-de-Blaye ; correspondance 1E2377 (1773–1790). Baronnie de Givors 1E2333–2336. En 1778 il appuie Claude Pingon, maçon, à Saint-Romain (« parenté sans certitude »). Oncle d’Aimé-Vincent-Gaspard.",
+      "summary": "Olivier le fait naître le 6 février 1718. Inventaire 1E2329 : Antoine de Pingon, son père, lui constitue une pension de 300 livres de Savoie (titre clérical, Valence). 1E2331 : certificat de noblesse du corps de la noblesse du Bugey à Belley pour l’entrée au chapitre de Lyon ; chamarier 1779 ; aumônier puis premier aumônier du roi de Sardaigne. Portrait par Giuseppe Dupra à Turin en 1774 (Commons / Sotheby’s 2024). Abbé de Saint-Sauveur-de-Blaye ; correspondance 1E2377 (1773–1790). Baronnie de Givors 1E2333–2336. En 1778 il appuie Claude Pingon, maçon, à Saint-Romain (« parenté sans certitude »). Oncle d’Aimé-Vincent-Gaspard. En 1790, avec sept autres chanoines-comtes, il s’oppose à la législation religieuse nouvelle ; on le voit encore porter des boucles d’argent à ses chaussures (OpenEdition / PUR, aristocrates calotins). Aumônier du roi de Sardaigne depuis 1769 ; passeport en règle pour la fuite.",
       "tags": [
         "1718",
         "1778",
@@ -693,6 +693,11 @@
         {
           "label": "Parallèle Saint-Romain-en-Gier (patronage 1778)",
           "url": "https://www.saintromainengier.fr/",
+          "kind": "article"
+        },
+        {
+          "label": "OpenEdition PUR - fin des chanoines-comtes (Gaspard)",
+          "url": "https://books.openedition.org/pur/129864",
           "kind": "article"
         }
       ],
@@ -1750,7 +1755,7 @@
       "sex": "M",
       "branch": "savoy",
       "occupation": "Secrétaire ducal, bourgeois de Chambéry",
-      "summary": "Secrétaire ducal, bourgeois de Chambéry ; seigneur de Pingon (La Motte). Meurt 1539. Père d’Emmanuel-Philibert et d’Antoine (Malte 1549). Vers 1522 la particule « De Pingon » s’affirme sur le lieu. Testament 20 III 1534 : la chaîne remonte jusqu’à Pierre le secrétaire (arrêt).",
+      "summary": "Secrétaire ducal, bourgeois de Chambéry ; seigneur de Pingon (La Motte). Meurt 1539. Père d’Emmanuel-Philibert, de Pierre-Marie (historiographe 1573) et d’Antoine (Malte 1549). Vers 1522 la particule « De Pingon » s’affirme sur le lieu. Testament 20 III 1534 : la chaîne remonte jusqu’à Pierre le secrétaire (arrêt).",
       "tags": [
         "historique",
         "Malte",
@@ -1766,7 +1771,8 @@
       ],
       "children": [
         "emmanuel-philibert",
-        "antoine-malte-1549"
+        "antoine-malte-1549",
+        "pierre-marie-pingon"
       ],
       "links": [
         {
@@ -1804,7 +1810,7 @@
       "sex": "F",
       "branch": "savoy",
       "occupation": "",
-      "summary": "Elle est la seconde épouse de Louis II, et la mère de Filiberto et d’Antoine, chevalier de Malte.",
+      "summary": "Elle est la seconde épouse de Louis II, et la mère de Filiberto, de Pierre-Marie et d’Antoine, chevalier de Malte.",
       "tags": [],
       "parents": [],
       "spouses": [
@@ -1812,7 +1818,8 @@
       ],
       "children": [
         "emmanuel-philibert",
-        "antoine-malte-1549"
+        "antoine-malte-1549",
+        "pierre-marie-pingon"
       ]
     },
     {
@@ -1825,8 +1832,8 @@
       "place": "Chambéry → Cusy",
       "sex": "M",
       "branch": "savoy",
-      "occupation": "Président du conseil de Genevois ; conseiller d’État ; référendaire ; vice-chancelier de Savoie ; baron de Cusy ; historien (Turin, Savoie)",
-      "summary": "« Monsù Pingon », Filiberto Pingone (Chambéry 1525 – Turin 1582). Droit à Padoue. Conseiller d’État, référendaire, historiographe ; lettres du 26 octobre 1562 comme réformateur des études de l’université de Turin ; vice-chancelier. Achète Cusy (1560) et le fief (1563) avec Louis. Écrit Augustae Taurinorum (1577), Sindon evangelica (1581) sur le Saint-Suaire, l’arbor gentilitia des Savoie, Hic vita mea ; médaille Ruspagiari (Sapienter aude). Porte la généalogie officielle (Aix 1225, Henry, Bermond) que Guichenon recopie (27-23) et que l’arrêt de 1779 et Malte croient encore. Forme italienne Pingone = même maison (Treccani, Blasonario). La Casa del Pingone à Turin lui reste attribuée par la tradition municipale (aujourd’hui boutique-hôtel). Volume Peter Lang annoncé 2026 : Emmanuel-Philibert de Pingon (1525–1582) et son temps.",
+      "occupation": "Président du conseil de Genevois ; conseiller d’État ; référendaire ; vice-chancelier de Savoie ; baron de Cusy ; historien (Turin, Savoie) ; gouverneur d’Ivrée",
+      "summary": "« Monsù Pingon », Filiberto Pingone (Chambéry 1525 – Turin 1582). Droit à Padoue. Conseiller d’État, référendaire, historiographe ; lettres du 26 octobre 1562 comme réformateur des études de l’université de Turin ; vice-chancelier ; gouverneur d’Ivrée (Perrillat / Foras). Ami du poète Marc-Claude de Buttet (Apologie de la Savoie 1554). Son frère Pierre-Marie lui succède comme historiographe le 19 janvier 1573. Achète Cusy (1560) et le fief (1563) avec Louis. Écrit Augustae Taurinorum (1577), Sindon evangelica (1581) sur le Saint-Suaire, l’arbor gentilitia des Savoie, Hic vita mea ; médaille Ruspagiari (Sapienter aude). Porte la généalogie officielle (Aix 1225, Henry, Bermond) que Guichenon recopie (27-23) et que l’arrêt de 1779 et Malte croient encore. Forme italienne Pingone = même maison (Treccani, Blasonario). La Casa del Pingone à Turin lui reste attribuée par la tradition municipale (aujourd’hui boutique-hôtel). Volume Peter Lang annoncé 2026 : Emmanuel-Philibert de Pingon (1525–1582) et son temps.",
       "tags": [
         "Cusy",
         "Malte",
@@ -1837,7 +1844,10 @@
         "Sindon",
         "tradition Aix",
         "padoue",
-        "Turin"
+        "Turin",
+        "gouverneur Ivrée",
+        "Buttet",
+        "Pierre-Marie"
       ],
       "parents": [
         "louis-ii",
@@ -1948,6 +1958,42 @@
           "url": "https://commons.wikimedia.org/wiki/File:Pingone_Emanuele_Filiberto._Sindon_Evangelica_Accesserunt_hymni_aliquot,_insignis_bulla_pontificia._Torino,_Eredi_di_Niccol%C3%B2_Bevilaqua,_1581.png",
           "kind": "portrait"
         }
+      ]
+    },
+    {
+      "id": "pierre-marie-pingon",
+      "given": "Pierre-Marie",
+      "family": "Pingon",
+      "particle": "de",
+      "birth": "v. 1530",
+      "death": "teste 1580",
+      "place": "Chambéry / Nantua / Aiguebelle",
+      "sex": "M",
+      "branch": "savoy",
+      "occupation": "Historiographe de Savoie ; protonotaire apostolique ; prévôt de Sainte-Catherine d’Aiguebelle ; prieur de Nantua ; aumônier du duc",
+      "summary": "Frère d’Emmanuel-Philibert selon Perrillat (Foras IV p. 405). Nommé historiographe de Savoie le 19 janvier 1573 en remplacement de Philibert. Protonotaire apostolique ; prévôt de Sainte-Catherine d’Aiguebelle ; prieur de Nantua ; aumônier du duc en 1572 et 1576. Aux AD Ain, H 62, le prieur Pierre-Marie accense en 1573 (Saint-Germain-de-Joux, Champfromier) - même nom, même année, sans père sur la cote. Soft : ne pas forcer l’identité H 62 = frère sans Foras relu.",
+      "tags": [
+        "historiographe",
+        "Nantua",
+        "1573",
+        "Aiguebelle",
+        "Foras soft"
+      ],
+      "parents": [
+        "louis-ii",
+        "francoise-chabeu"
+      ],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Perrillat 2018 (tableau historiographes) - Foras IV 405",
+          "url": "https://hal.science/hal-04916109/document",
+          "kind": "article"
+        },
+        "AD Ain H 62 (prieur 1573)",
+        "pieces/sources/perrillat-2018-note.md",
+        "pieces/sources/renom-maximiser-standing.md"
       ]
     },
     {

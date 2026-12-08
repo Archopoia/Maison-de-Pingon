@@ -20,6 +20,9 @@ Voir aussi : [`AGENTS.md`](../../AGENTS.md) règle 1 + Intent · [`pingon-preuve
 | Peter Lang 2026 *Emmanuel-Philibert de Pingon… et son temps* | fiche + chapitres |
 | Dupra 1774 (Gaspard °1718) | Archive `#armoiries` · fiche `gaspard-chanoine-lyon` |
 | Graphie *Pignon* Annecy (= maison urbaine) | `#voltaire-feuillasse` (soft odonyme) |
+| Pierre-Marie historiographe 19 I 1573 (+ H 62 soft) | fiche `pierre-marie-pingon` · `chapitres.html` village |
+| Filiberto : Ivrée, Buttet | monographie `#savoy` · fiche |
+| Gaspard 1790 opposition / boucles d’argent (PUR) | fiche `gaspard-chanoine-lyon` |
 
 ## Ouvert
 
