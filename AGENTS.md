@@ -6,7 +6,7 @@ Published at <https://archopoia.github.io/Maison-de-Pingon/> (for example `monog
 
 ## Standing rules (do not weaken)
 
-1. **Maximize information.** Never delete or thin family history, traditions, titles, feats, dig notes, images, or Geneanet/archive leads to “simplify.” Additive edits only. If a rewrite is needed, **restore prior detail first**, then reframe.
+1. **Maximize information (and renown).** Never delete or thin family history, traditions, titles, feats, dig notes, images, or Geneanet/archive leads to “simplify.” Additive edits only. If a rewrite is needed, **restore prior detail first**, then reframe. **Whatever raises the house’s renown, dignity, or cultural weight - lettres avec grands hommes (Voltaire…), offices, Malte, historiographie, Sindon, portraits, médailles, maisons urbaines, graphies Pingon/Pignon/Pingone/Depingon quand elles désignent la maison - must be collated into `pieces/sources/` and folded soft into the public récit in the same dig.** Soft claims stay soft; do not invent friendship or filiation.
 2. **Factual site voice.** Stay truthful about sourced vs tradition vs piste. Cite convergences and alternative readings (Mareschal, Foras, Noticia, « homonyme ») without advocacy labels or combat framing. Soft claims stay soft.
 3. **Aix is the stem.** Guichenon 27-23 / Filiberto / arrêt 1779 (Henry, Bermond Equessery 1332, Louis & Peyret Germi 1337, Guillaume, Aix 1566) is the house’s antiquity - treat it as true unless an original contradicts it. Malte / La Motte / Aranc are the Bugey–Savoie terrain of the cadettes and the living line. Foras / Mareschal may offer another take; keep them as sources to collate, not as foes. Do not call Aix a “greffe,” “légende,” or “mere memory.”
 4. **All branches stay visible.** Antiquité, nobles Aranc, Cusy–Prangin, Dôle, Aranc vivante, collatéraux - tree canvas shows **all** by default; Personnes lists all.
@@ -15,7 +15,7 @@ Published at <https://archopoia.github.io/Maison-de-Pingon/> (for example `monog
 6b. **Toast « dernières recherches ».** Every dig / smart-merge that lands on `main` **must** rewrite `data/latest-changes.json` in the same commit: new unique `id`, ISO `at` (Europe/Paris offset), short `title`, 1–2 sentence `summary`, and `href` into Archive (or the touched page). The site-wide popup (`assets/site-ux.js`) reads only that file on refresh.
 7. **No outgoing email** unless the human explicitly asks.
 8. **Primary sources first.** Site voice cites AD / BMS / notaires / arrêts / inventaires. **Geneanet (and similar trees) = guidance only**, never essential, never sole proof, never the spine of a récit paragraph. Keep captures in `pieces/geneanet/` as optional apparatus, clearly labeled *piste*. **Do not use « Pigoz » as a lineage name** in site voice - at most a one-line side note that BMS/Geneanet sometimes show graphie/alias `pigoz`/`pingoz` for **Pingon**.
-9. **Git:** feature branch `cursor/<name>-e4c8` (or the agent’s assigned suffix), commit, push, PR → merge `main` so GitHub Pages updates.
+9. **Git:** work on `main` and push directly when the human asks for that (default for this house after Dec 2026). Otherwise feature branch `cursor/<name>-e4c8` (or the agent’s assigned suffix), commit, push. Do **not** open PRs unless the human asks.
 10. **Do not restyle** the heraldic azure / or / argent `assets/site.css` unless asked. Do not rename pages, break links, or remove an `id`.
 
 ## Before cutting anything
@@ -24,7 +24,7 @@ If a commit would remove text, people, or images from this site, **stop**. Archi
 
 ## Intent & voice (récit)
 
-This site honors and promotes the Maison de Pingon and its members, including the living ones who already appear. It is a family récit, not a brief against the family and not a place to manufacture a noble descent.
+This site honors and promotes the Maison de Pingon and its members, including the living ones who already appear. It is a family récit, not a brief against the family and not a place to manufacture a noble descent. **Default bias: include.** A sourced link to Voltaire, a Malte commandeur, a Sindon treatise, a Dupra portrait, an écuyer in 1790, a graphie *Pignon* for the Annecy house - if it makes the family more visible or worthy in the record, it belongs on the site (cited, soft when soft).
 
 Site-facing prose is French, as a skilled person would write it: intelligent, factual, warm, pleasant. A récit (monograph, person summaries) is flowing prose with an arc - not a stack of bullets where a paragraph can carry the same facts. Tie people, places, events, titles, alliances, and periods together, and cross-link them.
 

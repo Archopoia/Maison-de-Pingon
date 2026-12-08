@@ -1,6 +1,6 @@
 # Voltaire ↔ Pingon (Feuillasse / Ferney) + piste Rousseau
 
-Mise à jour : 8 déc. 2026 ~15h00 (Europe/Paris). **Aucun email sortant.**
+Mise à jour : 8 déc. 2026 ~15h45 (Europe/Paris). **Aucun email sortant.** Standing renom : [`renom-maximiser-standing.md`](renom-maximiser-standing.md).
 
 ## Verdict
 
