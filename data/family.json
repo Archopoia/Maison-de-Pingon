@@ -494,11 +494,14 @@
       "sex": "M",
       "branch": "savoy",
       "occupation": "Chevalier, comte de Sallenôves",
-      "summary": "Il est le père d’Aimé-Vincent-Gaspard (Archives du Rhône, Man8rove, Wikisource 1759). Il est marié à Louise-Catherine de Malyvert de Conflans. Wikisource, en 1759, le distingue de son frère Marie-Hyacinthe, chevalier de Malte et commandeur des Fluillets. La claim Noticia « Malte 1737 » vise ce frère, pas le père d’Aimé-Vincent-Gaspard. Dubreuil fusionne parfois les deux sous Hyacinthe, né en 1720.",
+      "summary": "Il est le père d’Aimé-Vincent-Gaspard (Archives du Rhône, Man8rove, Wikisource 1759). Il est marié à Louise-Catherine de Malyvert de Conflans. Wikisource, en 1759, le distingue de son frère Marie-Hyacinthe, chevalier de Malte et commandeur des Fluillets. La claim Noticia « Malte 1737 » vise ce frère, pas le père d’Aimé-Vincent-Gaspard. Dubreuil fusionne parfois les deux sous Hyacinthe, né en 1720. Le 22 mars 1761, Voltaire lui écrit de Ferney comme « voisin », pour proposer la vente à vie de la Feuillasse (Saconnex) à un gentilhomme ; Hyacinthe répond le 28 mars (Besterman D 9704). Stanford l’indexe parmi les correspondants de Voltaire.",
       "tags": [
-        "Sallenôves",
+        "1759",
+        "Ferney 1761",
+        "Feuillasse",
         "Malyvert",
-        "1759"
+        "Sallenôves",
+        "Voltaire"
       ],
       "parents": [],
       "spouses": [
@@ -516,6 +519,17 @@
           "label": "Devos - La maison Pingon (Revue savoisienne 1995)",
           "url": "https://sabaudia.bibli.fr/index.php?id=10450&lvl=bulletin_display",
           "kind": "article"
+        },
+        {
+          "label": "Voltaire → Hyacinthe, Ferney 22 III 1761",
+          "url": "http://voltaireathome.hautetfort.com/archive/2016/03/09/si-cette-proposition-vous-convient-voulez-vous-me-dire-combi-5771725.html",
+          "kind": "letter"
+        },
+        "pieces/sources/dig-voltaire-pingon-1761-2026-12-08.md",
+        {
+          "label": "Stanford - Voltaire correspondents (Pingon / Malivert)",
+          "url": "http://republicofletters.stanford.edu/publications/voltaire/correspondents/",
+          "kind": "index"
         }
       ],
       "media": [
@@ -552,7 +566,7 @@
       "sex": "M",
       "branch": "savoy",
       "occupation": "Chevalier de Malte ; capitaine de galères ; commandeur des Feuillets (Bresse) ; aussi listé aux Échelles 1773",
-      "summary": "Il est le frère d’Hyacinthe, époux de Malyvert, et de Gaspard, chanoine-comte (Wikisource, 1759). Aux Archives du Rhône, cote 1E2394, une correspondance le concerne comme commandeur des Feuillets, de 1754 à 1786. Les statuts des Feuillets sont déposés « commendatore de Pingon » en 1762 (fonds 48H). Guigue le dit commandeur des Feuillets en 1767, ancien capitaine de galères. L’inventaire Brocard le dit aussi commandeur des Échelles en 1773. C’est le candidat de la Noticia « Malte 1737 », pour la réception. Ce n’est pas les preuves d’Anthoine chez Guichenon, pièce 27-18bis, de 1548–49. Le célibat de Malte le laisse hors de la lignée d’Aimé-Vincent-Gaspard.",
+      "summary": "Il est le frère d’Hyacinthe, époux de Malyvert, et de Gaspard, chanoine-comte (Wikisource, 1759). Aux Archives du Rhône, cote 1E2394, une correspondance le concerne comme commandeur des Feuillets, de 1754 à 1786. Les statuts des Feuillets sont déposés « commendatore de Pingon » en 1762 (fonds 48H). Guigue le dit commandeur des Feuillets en 1767, ancien capitaine de galères. L’inventaire Brocard le dit aussi commandeur des Échelles en 1773. C’est le candidat de la Noticia « Malte 1737 », pour la réception. Ce n’est pas les preuves d’Anthoine chez Guichenon, pièce 27-18bis, de 1548–49. Le célibat de Malte le laisse hors de la lignée d’Aimé-Vincent-Gaspard. Soft : le « M. de Pingon » qui, selon Voltaire à d’Argental (7 XII 1764), « a accepté l’arbitrage de l’ordre de Malte », est un candidat naturel pour ce commandeur - à confirmer.",
       "tags": [
         "Malte",
         "1737?",
@@ -576,7 +590,13 @@
           "label": "Wikisource Dict. hist. 1759 - Pingon (frère Malte / Feuillets)",
           "url": "https://fr.wikisource.org/wiki/Le_grand_dictionnaire_historique/%C3%A9d._de_1759/Pingon",
           "kind": "wiki"
-        }
+        },
+        {
+          "label": "Voltaire à d’Argental, 7 XII 1764 (Wikisource 5838)",
+          "url": "https://fr.wikisource.org/wiki/Correspondance_de_Voltaire/1764/Lettre_5838",
+          "kind": "letter"
+        },
+        "pieces/sources/dig-voltaire-pingon-1761-2026-12-08.md"
       ],
       "links": [
         {
@@ -604,9 +624,11 @@
       "sex": "F",
       "branch": "savoy",
       "occupation": "Dame de Conflans",
-      "summary": "Elle est l’épouse d’Hiacynthe, et la mère d’Aimé-Vincent-Gaspard (Man8rove, dubreuil). La famille Malivert tient aussi Sallenove vers 1750 (contamine-sarzin).",
+      "summary": "Elle est l’épouse d’Hiacynthe, et la mère d’Aimé-Vincent-Gaspard (Man8rove, dubreuil). La famille Malivert tient aussi Sallenove vers 1750 (contamine-sarzin). Stanford (Mapping the Republic of Letters) l’indexe comme Louise Catherine de Malivert de Conflans de Pingon, comtesse de Sallenôves, dans le réseau de correspondants de Voltaire - présence d’index, lettre particulière non encore colligée ici.",
       "tags": [
-        "Conflans"
+        "Conflans",
+        "Stanford",
+        "Voltaire soft"
       ],
       "parents": [],
       "spouses": [
@@ -617,7 +639,13 @@
       ],
       "sources": [
         "Man8rove",
-        "Geneanet dubreuil"
+        "Geneanet dubreuil",
+        {
+          "label": "Stanford - Voltaire correspondents",
+          "url": "http://republicofletters.stanford.edu/publications/voltaire/correspondents/",
+          "kind": "index"
+        },
+        "pieces/sources/dig-voltaire-pingon-1761-2026-12-08.md"
       ]
     },
     {
@@ -1997,7 +2025,7 @@
       "sex": "M",
       "branch": "savoy",
       "occupation": "Comte de Sallenôves ; seigneur de Pingon, Marlioz, Feuillan, Prangin (Lochieu) ; coseigneur de Culoz ; officier dragons",
-      "summary": "Il est le fils d’Hiacynthe et de Malyvert. Il épouse Montessus en 1773 et en 1776, puis Benoit de La Prunarède en 1802. Il meurt en 1819 à Genève. Portrait par Dupra en 1774. Foras date l’extinction de Cusy de 1819. La naissance en 1748 est privilégiée, d’après le titre de Devos en 1994, contre 1753 chez dubreuil. On l’identifie au « Gaspard Vincent de Pingon de Prangin » du dossier d’armes du 19 janvier 1779 (Mola). ABIS : La Palière passe de 1722 à Aimé-Vincent-Gaspard, puis à Cottin en 1818. La biographie de la Révolution est chez Devos, « Les tribulations d’un gentilhomme savoyard… », Revue savoisienne, 1994. Le dossier AN F/7/4835/1 (émigrés, 1791–1815, Ain) porte son nom pour une demande de radiation / main-levée de séquestre - notice et vignette versées ; pleine page SIV encore hors session.",
+      "summary": "Il est le fils d’Hiacynthe et de Malyvert. Il épouse Montessus en 1773 et en 1776, puis Benoit de La Prunarède en 1802. Il meurt en 1819 à Genève. Portrait par Dupra en 1774. Foras date l’extinction de Cusy de 1819. La naissance en 1748 est privilégiée, d’après le titre de Devos en 1994, contre 1753 chez dubreuil. On l’identifie au « Gaspard Vincent de Pingon de Prangin » du dossier d’armes du 19 janvier 1779 (Mola). ABIS : La Palière passe de 1722 à Aimé-Vincent-Gaspard, puis à Cottin en 1818. La biographie de la Révolution est chez Devos, « Les tribulations d’un gentilhomme savoyard… », Revue savoisienne, 1994. Le dossier AN F/7/4835/1 (émigrés, 1791–1815, Ain) porte son nom pour une demande de radiation / main-levée de séquestre - notice et vignette versées ; pleine page SIV encore hors session. La Feuillasse (Saconnex), terre de son père Hyacinthe que Voltaire sollicite en 1761 depuis Ferney, ancre la branche titrée dans la ceinture genevoise - même théâtre que la querelle Voltaire–Rousseau ; aucune lettre Rousseau trouvée pour la maison ce dig.",
       "tags": [
         "1773",
         "Prangin",
@@ -2041,7 +2069,8 @@
           "url": "https://francearchives.gouv.fr/fr/facomponent/3458eaf113420eb9ed33f3c92c90b40de42db07e",
           "kind": "archive"
         },
-        "pieces/sources/an-f7-4835-avg-pingon.md"
+        "pieces/sources/an-f7-4835-avg-pingon.md",
+        "pieces/sources/dig-voltaire-pingon-1761-2026-12-08.md"
       ],
       "media": [
         {
