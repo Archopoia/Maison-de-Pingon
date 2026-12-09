@@ -48,7 +48,7 @@ Pistes à colliger en salle (AD 13 / Aups) pour solidifier l’exhibit :
 Cadette savoisienne ; transport des armes pleines ; **Magdeleine** ; **11 juin 1566**.
 
 ### Arrêt 1779 (PDF local, OCR) - upgrade majeur
-Filiberto passe par Aix ; la ligne aînée « s’est éteinte en **Magdalain de Pingon en 1566**, comme il en résulte de l’**Acte de convention** de la même année **Delfin Notaire** » ; armes aînées vues à **Saint-Dominique d’Aix** : *d’azur à la fasce d’or*.
+Emmanuel-Philibert passe par Aix ; la ligne aînée « s’est éteinte en **Magdalain de Pingon en 1566**, comme il en résulte de l’**Acte de convention** de la même année **Delfin Notaire** » ; armes aînées vues à **Saint-Dominique d’Aix** : *d’azur à la fasce d’or*.
 
 Dans la *Vita* latine jointe : chapelle Pingon chez les Dominicains ; titres reçus de la veuve de **Claude** ; **Honorat** fils de Claude mort ; deux sœurs ; clause d’**agnation** savoisienne dans les dernières volontés.
 
@@ -107,9 +107,9 @@ p.561 = Arbaud (Baumettes), pas Pingon. Barthélémi d’Arbaud = autre « chanc
 
 ---
 
-## Exhibit F - Filiberto comme témoin intéressé (mais contemporain)
+## Exhibit F - Emmanuel-Philibert comme témoin intéressé (mais contemporain)
 
-Filiberto (1525–1582) revendique Aix / Pigon (Pithou) et opère dans les années du traité 1566.  
+Emmanuel-Philibert (1525–1582) revendique Aix / Pigon (Pithou) et opère dans les années du traité 1566.  
 **Lecture retenue :** Aix est la souche (arrêt 1779). Le traité de 1566 avec Magdeleine / Magdalain et la reprise des armes pleines sont le geste de la cadette savoisienne à l’extinction de l’aînée provençale.
 
 ---

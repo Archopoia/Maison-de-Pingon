@@ -107,7 +107,7 @@ XIe–XIIIe  Premières chartes : formes déjà romanes (*Pingon*, *Pigono*…) 
 
 > Du Ve siècle, les Burgondes plantent en Sapaudia des villae au nom de leurs clans (*-ingôs*). Sur la Côte, *Bingins* / Begnins garde le clan de *Bino*. Dans le même stock, les glossaires écrivent déjà *Boto/Poto*, *Bruno/Pruno*, *Boussens/Possens*. Un *Bingo* ou *Pingo*, passé en roman avec *-on*, donne le type *Pingon* - le nom du lieu de La Motte et le cognomen de la maison - dans le bassin même où les Pingon porteront plus tard Prangin.
 
-Stem Aix (arrêt / Filiberto) inchangé. Ici : **couleur du nom** et **terrain burgonde**, soft.
+Stem Aix (arrêt / Emmanuel-Philibert) inchangé. Ici : **couleur du nom** et **terrain burgonde**, soft.
 
 ---
 

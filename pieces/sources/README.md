@@ -8,13 +8,13 @@ Mise à jour : 9 déc. 2026, ~12h20 (Europe/Paris) - corpus Personnes = lignée 
 |--------|------|-------------|
 | Hors lignée Pierre-Joseph | inventaire 9 XII 2026 | [`personnes-hors-ligne-pj.md`](personnes-hors-ligne-pj.md) — fiches retirées du corpus public (pompiers, maires, souches parallèles) |
 | Restructuration récit chrono Aix-first | UI 9 XII 2026 | [`archive-journal.html#recit-chrono-aix-2026-12-09`](archive-journal.html#recit-chrono-aix-2026-12-09) · `monographie.html#antiquite` · toast `latest-changes.json` |
-| Voix Filiberto souche Aix + bio maison | instruction 9 XII 2026 | [`voix-filiberto-souche-aix-2026-12-09.md`](voix-filiberto-souche-aix-2026-12-09.md) · AGENTS règle 3 · fiches `#emmanuel-philibert` |
+| Voix Emmanuel-Philibert souche Aix + bio maison | instruction 9 XII 2026 | [`voix-filiberto-souche-aix-2026-12-09.md`](voix-filiberto-souche-aix-2026-12-09.md) · AGENTS règle 3 · fiches `#emmanuel-philibert` |
 | Brouillons reproduction 8 XII | Gmail drafts | [`demandes-reproduction-2026-12-08.md`](demandes-reproduction-2026-12-08.md) — **pas d’envoi** |
 | Salles Aranc XVe–XVIIe | densification 9 XII | [`salles-aranc-xve-xviie.md`](salles-aranc-xve-xviie.md) · ancre `#lacune-1424-1644` |
 | Standing renom-maximiser | instruction humaine 8 XII 2026 | [`renom-maximiser-standing.md`](renom-maximiser-standing.md) · AGENTS règle 1 |
 | Dig AD Ain gap 1424–1644 (8 déc. 2026) | [archives.ain.fr](https://www.archives.ain.fr/) · LOT2471 [ark](https://www.archives.ain.fr/ark:/22231/vta7d28bbc748577246) | [`dig-ad-ain-gap-1424-1644-2026-12-08.md`](dig-ad-ain-gap-1424-1644-2026-12-08.md) · captures `extraits/ad-ain-2026-12-08/`. Rivat `3 E 1774–1775` + Barbier `3 E 42141` **sans digitization**. Pigoz/Pingoz = 0 au catalogue |
 | Voltaire → Hyacinthe (Feuillasse) 22 III 1761 | [voltaireathome](http://voltaireathome.hautetfort.com/archive/2016/03/09/si-cette-proposition-vous-convient-voulez-vous-me-dire-combi-5771725.html) · Besterman D 9704 · [Wikisource 5838](https://fr.wikisource.org/wiki/Correspondance_de_Voltaire/1764/Lettre_5838) | [`dig-voltaire-pingon-1761-2026-12-08.md`](dig-voltaire-pingon-1761-2026-12-08.md). Rousseau = piste soft (pas de lettre) |
-| Peter Lang 2026 Filiberto | [peterlang.com/document/1561425](https://www.peterlang.com/document/1561425) | Volume annoncé *Emmanuel-Philibert de Pingon (1525–1582) et son temps* ; plié récit + fiche |
+| Peter Lang 2026 Emmanuel-Philibert | [peterlang.com/document/1561425](https://www.peterlang.com/document/1561425) | Volume annoncé *Emmanuel-Philibert de Pingon (1525–1582) et son temps* ; plié récit + fiche |
 | Equessery 1332 + Germi 1337 (carte) | Arrêt 1779 + AD13 30x E / AST | [`ad13-equessery-1332-germi-1337-map.md`](ad13-equessery-1332-germi-1337-map.md) · OCR [`extraits/arret-1779-equessery-germi-ocr.txt`](extraits/arret-1779-equessery-germi-ocr.txt). Originaux salle |
 | Arrêt Turin 19 I 1779 | [IA VEAE082423](https://archive.org/details/VEAE082423) | [`arret-1779-extraits.md`](arret-1779-extraits.md). Souche Aix + Aranc → Dôle. Michel chapelain 1457 |
 | Perrillat 2018 | [HAL hal-04916109](https://hal.science/hal-04916109/document) | [`perrillat-2018-note.md`](perrillat-2018-note.md) |
@@ -51,7 +51,7 @@ Mise à jour : 9 déc. 2026, ~12h20 (Europe/Paris) - corpus Personnes = lignée 
 | Pierre °1952 avocat | France-Avocat / Pages Jaunes / Consult | [`dig-pierre-avocat-2026-12-03.md`](dig-pierre-avocat-2026-12-03.md). Serment 16 I 1981 ; droit fiscal |
 | Method OCR dumps | dig méthode pont | [`method-dumps/`](method-dumps/) - 37 textes |
 | Dig pro-maison 3 déc. 2026 | Blasonario + Saint-Cyr + EWIRANDA | [`dig-pro-maison-2026-12-03.md`](dig-pro-maison-2026-12-03.md). Pingone = Cusy/Prangin ; mansionnaire 1753–1790 |
-| Antiquité Filiberto restaurée | Guichenon 27-23 + arrêt 1779 + Malte 1560 | Henry 1225, Bermond 1332, Guillaume, Rhodes - branche `savoy-tradition` dans `family.json` |
+| Antiquité Emmanuel-Philibert restaurée | Guichenon 27-23 + arrêt 1779 + Malte 1560 | Henry 1225, Bermond 1332, Guillaume, Rhodes - branche `savoy-tradition` dans `family.json` |
 | Dossiers membres | wikis / portraits / Mécalac / presse | [`dig-membres-dossiers-2026-12-03.md`](dig-membres-dossiers-2026-12-03.md) · media `../media/members/` · PDF `members/` |
 | Vivants Pierre / Jean / Laureline / Hugues | Discording Tales · BIOCRACY · Inforegister | [`dig-pierre-hugues-2026-12-03.md`](dig-pierre-hugues-2026-12-03.md) |
 | BnF Cabinet des titres | manuscrits@bnf.fr 23 XI 2026 | [`bnf-cabinet-titres-pingon.md`](bnf-cabinet-titres-pingon.md). PO 2284 · DB 525 Pingon/Pingone · DB 524 Pignone |

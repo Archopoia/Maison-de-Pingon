@@ -18,7 +18,7 @@ L’extraction de l’agent est déjà dans le store `/cursor/stores/self/guiche
 - Natif du **château**, ou du **lieu, de Pingon**, paroisse de **La Motte**, mandement de **Chambéry**.
 - Père Louys, « Maistre ». Grand-père Louys, époux de Bona de Gruet. Ayeul Pierre, époux de Girarde du Rovenor. Mère Françoise Chabaud, ou Chabeu.
 - Les preuves de 1548–49 sont **locales** (naissance La Motte) : elles n’ouvrent pas Equessery / Germi, et elles n’ont pas à le faire. Aucun Naples, aucun Pignone dans ce dossier.
-- La généalogie **27-23** porte Henry d’Aix (1225) et Nostradame - **souche** que Filiberto transmet et que l’arrêt 1779 confirme par titres datés. Guichenon 27-21 demande encore une preuve littérale du chancelierat de Guillaume (à colliger). Le site empile **La Motte = bras de terrain** et **Aix = souche**.
+- La généalogie **27-23** porte Henry d’Aix (1225) et Nostradame - **souche** qu’Emmanuel-Philibert transmet et que l’arrêt 1779 confirme par titres datés. Guichenon 27-21 demande encore une preuve littérale du chancelierat de Guillaume (à colliger). Le site empile **La Motte = bras de terrain** et **Aix = souche**.
 
 La « Malte **1737** » de Noticia vise **François-Marie-Hyacinthe**, des Feuillets. Elle ne vise **pas** ce dossier Anthoine de 1548–49.
 

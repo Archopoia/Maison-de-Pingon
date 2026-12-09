@@ -23,7 +23,7 @@ Giuseppe Perachino di Cigliano, *Memorie della vita, e degli scritti di Emmanuel
 
 ## Pont 1424–1644
 
-**Aucun** acte père→fils Aranc↔Pigoz dans ce volume. Utile pour la **mémoire de maison** et Filiberto, pas pour fermer la lacune BMS/notaires.
+**Aucun** acte père→fils Aranc↔Pigoz dans ce volume. Utile pour la **mémoire de maison** et Emmanuel-Philibert, pas pour fermer la lacune BMS/notaires.
 
 ## Saint-Romain (re-check)
 

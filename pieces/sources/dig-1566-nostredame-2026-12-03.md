@@ -20,7 +20,7 @@ Moréri 1759 reste seul pour le **jour** (11 juin 1566). Minutes Delfin encore �
 
 Delphin Hupais (anciennesfamillesdeprovence) : bapt. 1546 ; mère **Louise Arbaud** ; grand-père maternel Jean Arbaud, **maître rational** à la Chambre des comptes de Provence. Réseau Aix / Arbaud / Chambre - même milieu que les Pigono/Pingon XVe.
 
-Filiberto (*Vita* jointe à l’arrêt) : titres de la veuve de **Claude** ; **Honorat** mort ; deux sœurs ; clause d’**agnation** savoisienne.
+Emmanuel-Philibert (*Vita* jointe à l’arrêt) : titres de la veuve de **Claude** ; **Honorat** mort ; deux sœurs ; clause d’**agnation** savoisienne.
 
 ---
 
@@ -60,7 +60,7 @@ Nostredame dit **Hongrie** ; Guichenon/arrêt disent **Bohême**. Pas d’OCR «
 
 1. **Nostredame 1614** ancre Guillaume à **Aix + Orange + chancellerie de Robert à Naples**.  
 2. **Guichenon + arrêt 1779** ancrent le même Guillaume à **Orange + Bohême/Savoie 1333**.  
-3. **Jean de Pingon** (p.560/618) : Nostredame lui-même écrit le pont **Aix → Piémont** pour la descendance - avant Filiberto.  
+3. **Jean de Pingon** (p.560/618) : Nostredame lui-même écrit le pont **Aix → Piémont** pour la descendance - avant Emmanuel-Philibert.  
 4. **Pierre consul ~1256 sous Charles Ier** : même génération angevine que Giacomo Campagnola dit Pignone.  
 5. Confusion Arbaud : Barthélémi d’Arbaud = aussi « chancelier de Robert » (Artefeuil) ; Nostredame p.561 = Arbaud **distinct** ; Guillaume Pingon Naples est **une autre notice** (p.360), pas un collage p.561.
 

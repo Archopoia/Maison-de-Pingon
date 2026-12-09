@@ -41,7 +41,7 @@ Sans polychromie : or et argent se lisent comme surfaces planes ; l’azur n’e
 |------|------|
 | Louis seigneur de Prangin, × Melchionne 1563 | ABH ; AD Ain `25 B` (veuve 1602) |
 | Louis à Lochieu / Prangins 1574 | AD Rhône `1J 1497` |
-| Soft : même Louis co-acheteur de Cusy avec Filiberto (10 III 1560) / baron de Cusy sur la plaque 1560 | Chronologie Cusy 1560–1563 ; fratrie de Louis II ; **Foras IV encore salle** |
+| Soft : même Louis co-acheteur de Cusy avec Emmanuel-Philibert (10 III 1560) / baron de Cusy sur la plaque 1560 | Chronologie Cusy 1560–1563 ; fratrie de Louis II ; **Foras IV encore salle** |
 | Prangin (Lochieu) titre jusqu’à Aimé-Vincent-Gaspard | ABIS La Palière ; inventaire 1E2328 |
 | Luyrieu *d’or au chevron de sable* ; devise *Belle sans blasme* | État de Savoie PDF armoiries ; ABH (écu Culoz Montvéran aussi Luyrieu) |
 | Humbert Pingon fermier de Luyrieux, Poncin 1457 | Inventaire B 8968–8972 - voisinage Luyrieu / Luyrieux dès le XVe (pas le même acte) |

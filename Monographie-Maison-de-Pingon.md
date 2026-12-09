@@ -4,14 +4,14 @@
 
 Récit web : [`monographie.html#antiquite`](monographie.html#antiquite) — **spine chronologique** (Henry 1225 → bras Bugey–Savoie → vivants), sans onglets qui cachent. Chapitres : [`chapitres.html`](chapitres.html).
 
-**Une souche, un bras.** (1) Généalogie officielle 27-23 / Filiberto / arrêt 1779 - **souche aixoise** (Henry 1225, Bermond Equessery 1332, Louis & Peyret Germi 1337, Guillaume). (2) Preuves de Malte / La Motte / Aranc - ancrage de terrain de la cadette savoisienne. Les deux se complètent ; le second n’efface pas le premier. Le site public **ouvre sur (1)**.
+**Une souche, un bras.** (1) Généalogie officielle 27-23 / Emmanuel-Philibert / arrêt 1779 - **souche aixoise** (Henry 1225, Bermond Equessery 1332, Louis & Peyret Germi 1337, Guillaume). (2) Preuves de Malte / La Motte / Aranc - ancrage de terrain de la cadette savoisienne. Les deux se complètent ; le second n’efface pas le premier. Le site public **ouvre sur (1)**.
 
 ---
 
 
 ## En une phrase
 
-Les Pingon de Savoie sont la cadette de Pingon d’Aix. C’est une maison noble au service du duc, à Chambéry, dans le Genevois, à Cusy et à Prangin, ancrée à Aranc et à La Motte. Au XVIᵉ siècle, Filiberto tient et transmet la souche — Henry en 1225 — que Guichenon et l’arrêt de 1779 enregistrent avec des dates et des notaires.
+Les Pingon de Savoie sont la cadette de Pingon d’Aix. C’est une maison noble au service du duc, à Chambéry, dans le Genevois, à Cusy et à Prangin, ancrée à Aranc et à La Motte. Au XVIᵉ siècle, Emmanuel-Philibert tient et transmet la souche — Henry en 1225 — que Guichenon et l’arrêt de 1779 enregistrent avec des dates et des notaires.
 
 Les Pignone de Naples restent un dossier parallèle. On ne les fond pas dans la maison.
 
@@ -25,7 +25,7 @@ Le bras savoisien s’installe au service du duc. Au XVᵉ siècle, autour d’*
 
 Vers **1522**, Louis II, secrétaire ducal, bourgeois de Chambéry, seigneur du lieu encore nommé **Pingon** (paroisse de **La Motte**), affirme la particule sur ce château / maison-forte. Le toponyme colle au fief. Il s’inscrit dans la même maison que les titres aixois et la plaque de **1560**, qui fait de Louis Ier l’*abnepos* du chevalier Bermond.
 
-Louis II meurt en **1539**. Marié en secondes noces à Françoise de Chabeu (fille de Jean, seigneur de Feillens), il est le père, le **18 janvier 1525**, rue de la Grenaterie à Chambéry, d’**Emmanuel-Philibert** - Filiberto, « Monsù Pingon », baron de Cusy, aîné de huit - et d’Antoine (Malte) et de Pierre-Marie (historiographe 1573). Filiberto épouse Philiberte du Breul le **23 avril 1560** ; il meurt à Turin le **18 janvier 1582**.
+Louis II meurt en **1539**. Marié en secondes noces à Françoise de Chabeu (fille de Jean, seigneur de Feillens), il est le père, le **18 janvier 1525**, rue de la Grenaterie à Chambéry, d’**Emmanuel-Philibert**, « Monsù Pingon », baron de Cusy, aîné de huit - et d’Antoine (Malte) et de Pierre-Marie (historiographe 1573). Emmanuel-Philibert épouse Philiberte du Breul le **23 avril 1560** ; il meurt à Turin le **18 janvier 1582**.
 
 ---
 
@@ -45,9 +45,9 @@ C’est le **bras de terrain** : où l’on naît, où les voisins connaissent l
 
 ---
 
-## Filiberto - gloire de la maison, historiographe, source du site
+## Emmanuel-Philibert - gloire de la maison, historiographe, source du site
 
-Filiberto est l’homme fort de la famille - et **l’une des sources majeures** de ce site. Il fait son droit à Padoue (Michel de l’Hospital ; de Lucia Sensia, deux enfants naturels). Une fois établi, il épouse Philiberte du Breul (1560) : neuf enfants légitimes ; Bérold, un Emmanuel-Philibert mort en bas âge (1573) et Charles-Emmanuel portent les prénoms des souverains savoisiens (les deux derniers, parrains). Les alliances - Chevron-Villette, Verdon, Saints-Maurice-et-Lazare - l’enracinent dans la très haute noblesse du duché.
+Emmanuel-Philibert est l’homme fort de la famille - et **l’une des sources majeures** de ce site. Il fait son droit à Padoue (Michel de l’Hospital ; de Lucia Sensia, deux enfants naturels). Une fois établi, il épouse Philiberte du Breul (1560) : neuf enfants légitimes ; Bérold, un Emmanuel-Philibert mort en bas âge (1573) et Charles-Emmanuel portent les prénoms des souverains savoisiens (les deux derniers, parrains). Les alliances - Chevron-Villette, Verdon, Saints-Maurice-et-Lazare - l’enracinent dans la très haute noblesse du duché.
 
 Président du conseil de Genevois, conseiller d’État, référendaire, vice-chancelier, baron de Cusy, gouverneur d’Ivrée, réformateur de l’université de Turin. **Historiographe.** Il se détache des chroniques (Cabaret) : cite archives et monuments épigraphiques, dote l’*Augustae Taurinorum* (1577) d’un index, écrit la *Sindon evangelica* et l’*Arbor gentilitia* (1581), laisse l’autobiographie *Hic vita mea* (imprimée avec l’arrêt de 1779). Grillet loue ses talents et son érudition. À Turin, une *roba* / *antichità di monsù Pingone* désigne encore une vieillerie - son nom est passé dans le langage populaire ; Gramegna en tire un roman (*Monssu Pingon*, 1906–1978).
 
@@ -75,7 +75,7 @@ Tout ça lit comme l’histoire de la maison - **retenue**. Guichenon, dans 27-2
 
 ## Les branches qu’on suit réellement (XVIe–XVIIe)
 
-Une fois Filiberto installé à Cusy, la famille se déploie.
+Une fois Emmanuel-Philibert installé à Cusy, la famille se déploie.
 
 - **Barons de Cusy.** Philibert, puis Bérard (mort en 1624, tombeau à la Quaille), puis Aymé (mort en 1649, inhumé à Cusy, chapelle Saint-Georges, marié à Suzanne de Montmayeur), puis Jacques et les suivants.
 - **Annecy.** Antoine François, capitaine, sergent-major, mort en 1662, enterré à Saint-Dominique d’Annecy. Il a beaucoup d’enfants, dont des religieuses.
@@ -95,7 +95,7 @@ Les Pignone napolitains descendent, selon les nobiliaires, d’un Giacomo di **C
 
 Ce qui rapproche les deux dossiers tient surtout à quatre choses.
 
-1. La souche aixoise (Pigon / Pingon d’Aix), portée par Filiberto et Guichenon, et confirmée par l’arrêt.
+1. La souche aixoise (Pigon / Pingon d’Aix), portée par Emmanuel-Philibert et Guichenon, et confirmée par l’arrêt.
 2. Guillaume, archidiacre d’Orange, chancelier à Naples / Bohême - même horizon angevin.
 3. Des armes de base qui se ressemblent, azur et fasce d’or.
 4. Des noms qui se ressemblent, *Pingon*, *Pigono*, *Pignone*.
@@ -110,7 +110,7 @@ Il y a en gros **deux écritures** de la même famille, qui s’emboîtent.
 
 | Écriture | Ce qu’elle dit | Statut sur le site |
 |----------|----------------|-------------------|
-| Généalogie Guichenon 27-23, Filiberto, arrêt de 1779 | Aix en 1225, Equessery 1332, Germi 1337, Provence, Guillaume | **Souche** - retenue |
+| Généalogie Guichenon 27-23, Emmanuel-Philibert, arrêt de 1779 | Aix en 1225, Equessery 1332, Germi 1337, Provence, Guillaume | **Souche** - retenue |
 | Preuves de Malte, témoignages, carrière documentée | La Motte, Chambéry, le Genevois, Cusy, le service des ducs | **Bras de terrain** - solide |
 
 Les deux écritures s’empilent : antiquité aixoise et terrain savoisien (La Motte, Cusy, Aranc).
@@ -134,7 +134,7 @@ Le portrait de la maison est déjà net.
 
 ## Portrait final
 
-Les **de Pingon** sont une **maison noble**, cadette d’Aix, au service des ducs de Savoie : seigneurs de Pingon à La Motte, barons de Cusy, comtes de Prangin et de Sallenôves. Leur gloire intellectuelle, c’est Filiberto - historiographe, vice-chancelier, porte-voix de la souche que l’arrêt de 1779 confirme. Leur force, c’est la continuité des titres, des offices et des armes. Le dossier Pignone de Naples reste parallèle - onomastique ouverte, pas fusionnée ici.
+Les **de Pingon** sont une **maison noble**, cadette d’Aix, au service des ducs de Savoie : seigneurs de Pingon à La Motte, barons de Cusy, comtes de Prangin et de Sallenôves. Leur gloire intellectuelle, c’est Emmanuel-Philibert - historiographe, vice-chancelier, porte-voix de la souche que l’arrêt de 1779 confirme. Leur force, c’est la continuité des titres, des offices et des armes. Le dossier Pignone de Naples reste parallèle - onomastique ouverte, pas fusionnée ici.
 
 ---
 

@@ -36,9 +36,9 @@
   "branches": [
     {
       "id": "savoy-tradition",
-      "label": "Antiquité de maison (Guichenon / Filiberto)",
+      "label": "Antiquité de maison (Guichenon / Emmanuel-Philibert)",
       "color": "#a67c2a",
-      "note": "Filiberto, Guichenon et l’arrêt de Turin, en 1779, retiennent cette antiquité comme la souche. Henry d’Aix est citoyen en 1225. Bermond reconnaît Equessery le 23 juillet 1332. Louis et Peyret vendent Germi le 9 janvier 1337. Guillaume, les chevaliers de Rhodes et le bras de Malte, en 1548 et 1549, s’y rattachent. Aranc vient ensuite."
+      "note": "Emmanuel-Philibert, Guichenon et l’arrêt de Turin, en 1779, retiennent cette antiquité comme la souche. Henry d’Aix est citoyen en 1225. Bermond reconnaît Equessery le 23 juillet 1332. Louis et Peyret vendent Germi le 9 janvier 1337. Guillaume, les chevaliers de Rhodes et le bras de Malte, en 1548 et 1549, s’y rattachent. Aranc vient ensuite."
     },
     {
       "id": "aranc-medieval",
@@ -50,7 +50,7 @@
       "id": "savoy",
       "label": "Maison savoisienne Cusy–Prangin",
       "color": "#8f7328",
-      "note": "Cusy, Prangin et Sallenôves sont la maison titrée, « originaire d’Aranc » selon les Archives du Rhône. Filiberto, Malte, l’arrêt de 1779 et les armes pleines y tiennent. La continuité documentée va jusqu’en 1819."
+      "note": "Cusy, Prangin et Sallenôves sont la maison titrée, « originaire d’Aranc » selon les Archives du Rhône. Emmanuel-Philibert, Malte, l’arrêt de 1779 et les armes pleines y tiennent. La continuité documentée va jusqu’en 1819."
     },
     {
       "id": "dole",
@@ -169,7 +169,7 @@
       "sex": "M",
       "branch": "aranc-medieval",
       "occupation": "Secrétaire ducal de Savoie ; conseiller d’État ; chambellan",
-      "summary": "Selon l’arrêt de 1779, il est le fils de Jean, frère de François, et le neveu de François, en 1424 et en 1445. C’est un Pingon noble d’Aranc. Il est appelé au service ducal à Chambéry, secrétaire du duc Louis Ier de Savoie en 1448, puis conseiller et chambellan de Blanche de Montferrat.\n\nLe 29 janvier 1457, il donne à Michel, chapelain d’Aranc. Le missel dominicain de Chambéry, note au folio 231, enregistre une offrande de missel et de calice le 31 août 1467. La note est à la bibliothèque municipale de Chambéry, publiée par Heid-Guillaume. C’est le chaînon vers Louis II, Cusy et Filiberto, sous la souche aixoise.",
+      "summary": "Selon l’arrêt de 1779, il est le fils de Jean, frère de François, et le neveu de François, en 1424 et en 1445. C’est un Pingon noble d’Aranc. Il est appelé au service ducal à Chambéry, secrétaire du duc Louis Ier de Savoie en 1448, puis conseiller et chambellan de Blanche de Montferrat.\n\nLe 29 janvier 1457, il donne à Michel, chapelain d’Aranc. Le missel dominicain de Chambéry, note au folio 231, enregistre une offrande de missel et de calice le 31 août 1467. La note est à la bibliothèque municipale de Chambéry, publiée par Heid-Guillaume. C’est le chaînon vers Louis II, Cusy et Emmanuel-Philibert, sous la souche aixoise.",
       "tags": [
         "secrétaire ducal",
         "noble Aranc",
@@ -1557,7 +1557,7 @@
       ],
       "links": [
         {
-          "label": "Treccani DBI (Filiberto - père Louis II)",
+          "label": "Treccani DBI (Emmanuel-Philibert - père Louis II)",
           "url": "https://www.treccani.it/enciclopedia/filiberto-pingone_(Dizionario-Biografico)/",
           "kind": "wiki"
         }
@@ -1571,7 +1571,7 @@
       ],
       "sources": [
         {
-          "label": "Treccani DBI - Louis II, père de Filiberto",
+          "label": "Treccani DBI - Louis II, père d’Emmanuel-Philibert",
           "url": "https://www.treccani.it/enciclopedia/filiberto-pingone_(Dizionario-Biografico)/",
           "kind": "wiki"
         },
@@ -1617,7 +1617,7 @@
       "sex": "M",
       "branch": "savoy",
       "occupation": "Seigneur de Prangin et baron de Cusy, co-acheteur en 1560",
-      "summary": "Il est seigneur de Prangin. Le contrat dotal du 15 janvier 1563 l’unit à Melchionne de Luyrieu. Aux Archives du Rhône, cote 1J 1497, un Louis de Pingon apparaît à Lochieu et à Prangins en 1574. En 1602, dans la justice de Prangin, Archives de l’Ain, cote 25 B, Melchionne, fille de Pierre de Luyrieu, est dite veuve de Louis.\n\nCe Louis est le frère de Filiberto, dans la fratrie de Louis II : il achète Cusy avec Philibert le 10 mars 1560, et pose avec lui la plaque de la même année. La chronologie, Cusy, Prangin, alliance Luyrieu, se tient autour de 1563.\n\nL’écu du hangar du Colombier, à Lochieu, pierre datée 1617, inscription F · D · PINGON, est écartelé : Pingon en brisure de Cusy, et Luyrieu, chevron de sable.",
+      "summary": "Il est seigneur de Prangin. Le contrat dotal du 15 janvier 1563 l’unit à Melchionne de Luyrieu. Aux Archives du Rhône, cote 1J 1497, un Louis de Pingon apparaît à Lochieu et à Prangins en 1574. En 1602, dans la justice de Prangin, Archives de l’Ain, cote 25 B, Melchionne, fille de Pierre de Luyrieu, est dite veuve de Louis.\n\nCe Louis est le frère d’Emmanuel-Philibert, dans la fratrie de Louis II : il achète Cusy avec Philibert le 10 mars 1560, et pose avec lui la plaque de la même année. La chronologie, Cusy, Prangin, alliance Luyrieu, se tient autour de 1563.\n\nL’écu du hangar du Colombier, à Lochieu, pierre datée 1617, inscription F · D · PINGON, est écartelé : Pingon en brisure de Cusy, et Luyrieu, chevron de sable.",
       "tags": [
         "Prangin",
         "Lochieu",
@@ -1736,11 +1736,11 @@
       "sex": "M",
       "branch": "savoy",
       "occupation": "Président du conseil de Genevois ; conseiller d’État ; référendaire ; vice-chancelier de Savoie ; baron de Cusy ; historien (Turin, Savoie) ; gouverneur d’Ivrée",
-      "summary": "« Monsù Pingon », Filiberto Pingone, est l’historiographe de Savoie et l’une des voix de la maison. Il naît le 18 janvier 1525 dans la maison paternelle, rue de la Grenaterie à Chambéry, et meurt à Turin le 18 janvier 1582. Fils de Louis II, seigneur de Pingon, et de Françoise de Chabeu, fille de Jean, seigneur de Feillens, il est cadet de Pingon d’Aix et l’aîné d’une fratrie de huit.\n\nIl fait son droit à Padoue, condisciple de Michel de l’Hospital. De Lucia Sensia, il a deux enfants naturels. Le 23 avril 1560, il épouse Philiberte du Breul, gouvernante des filles de Marguerite de France. Neuf enfants légitimes naissent de cette union. Parmi eux, Jean-Bérold, né le 4 janvier 1561, un Emmanuel-Philibert mort en bas âge en 1573, et Charles-Emmanuel. Les deux derniers portent les prénoms de souverains savoisiens, qui furent leurs parrains. Charles-Emmanuel est chevalier des Saints-Maurice-et-Lazare. Marguerite épouse un Chevron-Villette, Françoise un Verdon. Les alliances touchent la très haute noblesse du duché.\n\nIl est président du conseil de Genevois, conseiller d’État, référendaire, historiographe, vice-chancelier et gouverneur d’Ivrée. Il réforme les études de Turin. Les lettres sont du 26 octobre 1562. Comme historiographe, il se détache des chroniques de Cabaret, cite les archives et l’épigraphie, et donne un index à l’Augustae Taurinorum (1577). Il écrit Sindon evangelica et Arbor gentilitia (1581). L’autobiographie Hic vita mea est imprimée en 1779 avec l’arrêt. Grillet loue ses talents et son érudition.\n\nÀ Turin, une roba ou une antichità di monsù Pingone désigne encore une vieillerie. Le nom est passé dans la langue. Luigi Gramegna en tire Monssu Pingon (1906–1978). Dans son voyage en Provence, à Aix et à Arles, il relève les traces de Pigon et de Pingon d’Aix. Guichenon recopie cette souche dans la pièce 27-23, et l’arrêt de 1779 la confirme par titres, Equessery en 1332, Germi en 1337. Le site s’appuie sur ce corpus, généalogie, Sindon, Augusta, Vita et l’arbre des princes, comme sur une source de maison. Il est l’ami de Marc-Claude de Buttet. La Casa del Pingone, à Turin, lui est attribuée. Un volume chez Peter Lang est annoncé pour 2026.",
+      "summary": "« Monsù Pingon », Emmanuel-Philibert de Pingon, est l’historiographe de Savoie et l’une des voix de la maison. Il naît le 18 janvier 1525 dans la maison paternelle, rue de la Grenaterie à Chambéry, et meurt à Turin le 18 janvier 1582. Fils de Louis II, seigneur de Pingon, et de Françoise de Chabeu, fille de Jean, seigneur de Feillens, il est cadet de Pingon d’Aix et l’aîné d’une fratrie de huit.\n\nIl fait son droit à Padoue, condisciple de Michel de l’Hospital. De Lucia Sensia, il a deux enfants naturels. Le 23 avril 1560, il épouse Philiberte du Breul, gouvernante des filles de Marguerite de France. Neuf enfants légitimes naissent de cette union. Parmi eux, Jean-Bérold, né le 4 janvier 1561, un Emmanuel-Philibert mort en bas âge en 1573, et Charles-Emmanuel. Les deux derniers portent les prénoms de souverains savoisiens, qui furent leurs parrains. Charles-Emmanuel est chevalier des Saints-Maurice-et-Lazare. Marguerite épouse un Chevron-Villette, Françoise un Verdon. Les alliances touchent la très haute noblesse du duché.\n\nIl est président du conseil de Genevois, conseiller d’État, référendaire, historiographe, vice-chancelier et gouverneur d’Ivrée. Il réforme les études de Turin. Les lettres sont du 26 octobre 1562. Comme historiographe, il se détache des chroniques de Cabaret, cite les archives et l’épigraphie, et donne un index à l’Augustae Taurinorum (1577). Il écrit Sindon evangelica et Arbor gentilitia (1581). L’autobiographie Hic vita mea est imprimée en 1779 avec l’arrêt. Grillet loue ses talents et son érudition.\n\nÀ Turin, une roba ou une antichità di monsù Pingone désigne encore une vieillerie. Le nom est passé dans la langue. Luigi Gramegna en tire Monssu Pingon (1906–1978). Dans son voyage en Provence, à Aix et à Arles, il relève les traces de Pigon et de Pingon d’Aix. Guichenon recopie cette souche dans la pièce 27-23, et l’arrêt de 1779 la confirme par titres, Equessery en 1332, Germi en 1337. Le site s’appuie sur ce corpus, généalogie, Sindon, Augusta, Vita et l’arbre des princes, comme sur une source de maison. Il est l’ami de Marc-Claude de Buttet. La Casa del Pingone, à Turin, lui est attribuée. Un volume chez Peter Lang est annoncé pour 2026.",
       "tags": [
         "Cusy",
         "Malte",
-        "Filiberto",
+        "Emmanuel-Philibert",
         "Pingone",
         "Cusy 1560",
         "vice-chancelier",
@@ -1857,12 +1857,12 @@
           "kind": "wiki"
         },
         {
-          "label": "Wikipedia IT - Filiberto Pingone",
+          "label": "Wikipedia IT - Emmanuel-Philibert de Pingon",
           "url": "https://it.wikipedia.org/wiki/Filiberto_Pingone",
           "kind": "wiki"
         },
         {
-          "label": "Treccani DBI - Pingone, Filiberto (Merlotti 2015)",
+          "label": "Treccani DBI - Emmanuel-Philibert de Pingon (Merlotti 2015)",
           "url": "https://www.treccani.it/enciclopedia/filiberto-pingone_(Dizionario-Biografico)/",
           "kind": "wiki"
         },
@@ -3022,12 +3022,12 @@
       "sex": "M",
       "branch": "savoy-tradition",
       "occupation": "Chevalier, citoyen d’Aix (1225) - tête de la généalogie officielle",
-      "summary": "Il est le premier ancêtre de la généalogie officielle, Guichenon, pièce 27-23. Henry, chevalier, citoyen d’Aix en 1225, épouse Catherine d’Oraison en 1239. C’est la tête d’arbre que Filiberto et la maison défendent. L’arrêt de 1779 et les chevaliers de Malte la tiennent encore au XVIIIe siècle.",
+      "summary": "Il est le premier ancêtre de la généalogie officielle, Guichenon, pièce 27-23. Henry, chevalier, citoyen d’Aix en 1225, épouse Catherine d’Oraison en 1239. C’est la tête d’arbre qu’Emmanuel-Philibert et la maison défendent. L’arrêt de 1779 et les chevaliers de Malte la tiennent encore au XVIIIe siècle.",
       "tags": [
         "tradition 27-23",
         "Aix",
         "1225",
-        "Filiberto",
+        "Emmanuel-Philibert",
         "Guichenon"
       ],
       "sources": [
@@ -3375,7 +3375,7 @@
       "sex": "M",
       "branch": "savoy",
       "occupation": "Secrétaire ducal ; conseiller et scutifer d’Amédée IX / Yolande ; bâtisseur de la maison-forte de Pingon (~1480) ; époux de Bona de Gruet",
-      "summary": "Les preuves de Malte le disent grand-père d’Antoine : Louys, époux de Bona de Gruet, père de Louis II. Il construit vers 1480 la maison-forte au lieu encore nommé Pingon, à La Motte-Servolex, sur le chemin qui porte encore son nom. La chaîne de la maison titrée se lit ainsi : Pierre le secrétaire, Louis Ier, Louis II, puis Filiberto et Antoine à Malte.\n\nUne plaque latine, datée MDLX, donc 1560, le nomme conseiller et scutifer d’Amédée IX et de Yolande de France, mort en 1492 à cinquante-deux ans, donc né vers 1440, petit-fils de Pierre et arrière-arrière-petit-fils de Bermond. Philibert et Louis, barons de Cusy, y posent le titre de leur aïeul. Un exemplaire a été sauvé, dit-on, d’une décharge en Bourgogne. Le jumeau est signalé au Palais de l’Isle, à Annecy.",
+      "summary": "Les preuves de Malte le disent grand-père d’Antoine : Louys, époux de Bona de Gruet, père de Louis II. Il construit vers 1480 la maison-forte au lieu encore nommé Pingon, à La Motte-Servolex, sur le chemin qui porte encore son nom. La chaîne de la maison titrée se lit ainsi : Pierre le secrétaire, Louis Ier, Louis II, puis Emmanuel-Philibert et Antoine à Malte.\n\nUne plaque latine, datée MDLX, donc 1560, le nomme conseiller et scutifer d’Amédée IX et de Yolande de France, mort en 1492 à cinquante-deux ans, donc né vers 1440, petit-fils de Pierre et arrière-arrière-petit-fils de Bermond. Philibert et Louis, barons de Cusy, y posent le titre de leur aïeul. Un exemplaire a été sauvé, dit-on, d’une décharge en Bourgogne. Le jumeau est signalé au Palais de l’Isle, à Annecy.",
       "tags": [
         "Malte 1549",
         "La Motte",
@@ -4260,7 +4260,7 @@
       {
         "id": "tradition-aix-27-23",
         "branch": "savoy-tradition",
-        "title": "Généalogie officielle (Guichenon 27-23 / Filiberto)",
+        "title": "Généalogie officielle (Guichenon 27-23 / Emmanuel-Philibert)",
         "note": "Henry d’Aix, en 1225, mène à Nicolas, puis à Bermond en 1332, et aux collatéraux Louis, Peyret et Honorat. L’arrêt de 1779 reprend cette lecture de la maison.",
         "source": "Guichenon H 97 pièce 27-23 ; arrêt Turin 1779",
         "memberIds": [

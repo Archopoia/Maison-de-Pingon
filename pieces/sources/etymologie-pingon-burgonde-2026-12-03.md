@@ -18,7 +18,7 @@
 | Source | Affirmation | Sens étymologique ? |
 |--------|-------------|---------------------|
 | Preuves Malte 1548–49 | Né au **lieu et château de Pingon**, La Motte | **Toponymique** (le nom colle au fief) |
-| Filiberto / Guichenon 27-23 / Memorie 1792 | Origine **Aix** ; Henry 1225 ; Pietro Pingone recteur ~1255 | Origine **provençale**, pas glose |
+| Emmanuel-Philibert / Guichenon 27-23 / Memorie 1792 | Origine **Aix** ; Henry 1225 ; Pietro Pingone recteur ~1255 | Origine **provençale**, pas glose |
 | Moréri 1759 (*Mém. remis par la famille*) | Cadette savoisienne de Pingon d’Aix ; traité 1566 | Idem - **pas** de « veut dire … » |
 | Pignone (Naples, dossier parallèle) | Sobriquet *Pignone* + **cinq pigne** d’or | **Parlant** : pomme de pin (provençal *pinha*) |
 
@@ -33,7 +33,7 @@
 | Henry de Pingon | **1225** | Aix (Guichenon / tradition) | Mémoire de maison ; pas Malte |
 | Pierre / Pietro Pingon(e) | ~**1255–1256** | Aix, consul / recteur (Nostredame ; Memorie) | Même horizon angevin |
 | *de Pigono* | XVe (ex. 1434) | Aix | Artefeuil / nobiliaires : *Pigono **ou** Pingon* |
-| *Pingonis / Pingonius / Pingone* | XVIe | Savoie / Turin | Latin & italien de Filiberto |
+| *Pingonis / Pingonius / Pingone* | XVIe | Savoie / Turin | Latin & italien d’Emmanuel-Philibert |
 | *Pigoz / pingoz* | 1640s | Aranc (BMS) | Sobriquet villageois FP |
 | *Pinjon* | 1490 (lecture douteuse) | Poncin B 8984 | Forme FP « pigeon » |
 | *Pingeon* | 1628 | Lyon (1E/2327) | Collatéral onomastique, pas Aranc |
@@ -67,7 +67,7 @@ Le cognomen suit le **château / lieu de Pingon** (La Motte). Étymon du **lieu-
 
 Geneanet (notice *PINGON / PINJON / Pingeon*) : francoprovençal *pinjon* = pigeon ; surnom d’éleveur ou métaphore ; variantes Pingon, Pinjon ; *Pinget* savoisien même sens.
 
-Phonétique : *pinjon* ≈ /pĩʒɔ̃/ (comme fr. *pigeon* < lat. *pipio*). Or Filiberto / Treccani / Blasonario écrivent **Pingone** avec **g** italien dur. Donc : bonne piste pour **Pigoz / Pinjon / Pingeon** locaux ; **mauvaise** pour expliquer à elle seule la forme noble latinisée.
+Phonétique : *pinjon* ≈ /pĩʒɔ̃/ (comme fr. *pigeon* < lat. *pipio*). Or Emmanuel-Philibert / Treccani / Blasonario écrivent **Pingone** avec **g** italien dur. Donc : bonne piste pour **Pigoz / Pinjon / Pingeon** locaux ; **mauvaise** pour expliquer à elle seule la forme noble latinisée.
 
 ### D. Anthroponyme germanique burgonde - **spéculatif**
 

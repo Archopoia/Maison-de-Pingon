@@ -69,7 +69,7 @@ ANTIQVO · AVI · MON[…] · TITVLVM · P · P ·
 | Louis, conseiller / scutifer d’Amédée IX & Yolande | [`louis-ier`](../../personnes.html#louis-ier) - secrétaire sous Amédée IX / régence Yolande ; maison-forte Pingon ~1480 |
 | † 1492, aet. 52 → ° ~1440 | Mort absente de `family.json` avant ce dig - **à porter soft** (épitaphe, pas BMS) |
 | Petit-fils de Pierre ; abnepos de Bermond | Chaîne Pierre secrétaire → … → Louis Ier ; souche Bermond Equessery 1332 (arrêt 1779) |
-| Philibert & Louis, barons de Cusy, 1560 | Achat Cusy **10 III 1560** (IA74002481) ; Filiberto + un Louis (frère / co-acquéreur), fils de Louis II, petits-fils de Louis Ier |
+| Philibert & Louis, barons de Cusy, 1560 | Achat Cusy **10 III 1560** (IA74002481) ; Emmanuel-Philibert + un Louis (frère / co-acquéreur), fils de Louis II, petits-fils de Louis Ier |
 | Jumeau Palais de l’Isle, Annecy | Homonymie urbaine Maison Pingon (clouterie) **distincte** ; cette plaque = **mémoire Cusy / Louis Ier**, pas la clouterie |
 
 ## Soft / ouvert

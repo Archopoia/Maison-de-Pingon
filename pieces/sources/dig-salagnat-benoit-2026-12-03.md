@@ -29,7 +29,7 @@ WP : parmi les chapelles de l’église, une **dédiée à saint Michel** (aujou
 ## 4. Hors pont (noté, non digressé)
 
 - DGFiP Poitiers (3 XII 2026) : formalités hypothécaires **avant 1956** → AD départementales (dossier Ormes/Salis, hors Bugey).
-- Thèse Corey (TCD 2023) sur Filiberto : [TARA openAccess](http://hdl.handle.net/2262/103788) - **403** depuis ce VM ; à télécharger hors egress. Contient bio + édition critique (descendance possible).
+- Thèse Corey (TCD 2023) sur Emmanuel-Philibert : [TARA openAccess](http://hdl.handle.net/2262/103788) - **403** depuis ce VM ; à télécharger hors egress. Contient bio + édition critique (descendance possible).
 - Commons : [Pro arbore… Pingone 1581](https://commons.wikimedia.org/wiki/File:Pro_arbore_serenissimorum_sabaudiae_principum.pdf) (PDF image, OCR quasi nul ici).
 
 ## État agnatique

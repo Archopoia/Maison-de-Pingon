@@ -26,7 +26,7 @@
 | Autres lectures locales | provençal *picoun* « petit pic / colline » (Mémorial d’Aix 1906) ; ou **pigeonniers** | aixendecouvertes ; monaix.fr ; Barnes |
 | Cadastre | Plan Pigonnet–Beauvalle **1828** (AD 13) cité dans le même PDF CIQ | AD BdR |
 
-**Lecture.** Trois étymons circulent pour le quartier. La tradition de voisinage qui lie **Pigonnet** à une **famille de Pigon** dès René (r. Provence 1434–1480) est **exactement** le genre de mémoire que Filiberto et l’arrêt 1779 enregistrent sous *Pigono / Pingon d’Aix*. Elle ne prouve pas l’agnation savoisienne, mais elle **ancre un toponyme aixois** sur le même radical *Pigon-* que les nobiliaires (*Pigono ou Pingon*). À colliger : terriers / notaires Aix XVe sous *Pigon / Pigono / Pigonnet* ; croiser avec Antoinette / Catherine de Pigono (XVe).
+**Lecture.** Trois étymons circulent pour le quartier. La tradition de voisinage qui lie **Pigonnet** à une **famille de Pigon** dès René (r. Provence 1434–1480) est **exactement** le genre de mémoire qu’Emmanuel-Philibert et l’arrêt 1779 enregistrent sous *Pigono / Pingon d’Aix*. Elle ne prouve pas l’agnation savoisienne, mais elle **ancre un toponyme aixois** sur le même radical *Pigon-* que les nobiliaires (*Pigono ou Pingon*). À colliger : terriers / notaires Aix XVe sous *Pigon / Pigono / Pigonnet* ; croiser avec Antoinette / Catherine de Pigono (XVe).
 
 **Phonétique.** *Pigonnet* = *Pigon* + diminutif *-et* (provençal / français) - parallèle exact de *Pingon* + *-et* → *Pinget* (patronyme savoisien, Geneanet).
 

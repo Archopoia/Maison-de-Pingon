@@ -94,6 +94,6 @@ Fenouillet range *Pingon* sous « château près de Chambéry » (2.3) - il lit 
 - Fenouillet index (Garcin) : <http://genealogie.monnet.free.fr/doc/noms/files/fenouillet.pdf> - Pinget p. 51 ; Pingon p. 74  
 - AD 74 58 J Langlet - famille Pinget Villard-sur-Boëge  
 - CIQ Pigonnet 2023 PDF ; archives13 cadastre / notaires  
-- WP Filiberto ; WP La Motte-Servolex ; WP Mollard (toponymie) → Gros p. 223  
+- WP Emmanuel-Philibert ; WP La Motte-Servolex ; WP Mollard (toponymie) → Gros p. 223  
 - Gallica Gros : ark:/12148/bd6t5347760q  
 - Observatoire Savoie - Mare du Mollard pingon (Villarembert)

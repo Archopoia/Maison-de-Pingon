@@ -22,7 +22,7 @@ Mise à jour : 3 déc. 2026 (Europe/Paris). Source user store : réponse `manusc
 
 ## Lecture
 
-- **Pingon** et **Pingone** partagent le **DB 525** - cohérent avec la forme italienne de la même maison (Filiberto / Treccani).
+- **Pingon** et **Pingone** partagent le **DB 525** - cohérent avec la forme italienne de la même maison (Emmanuel-Philibert / Treccani).
 - **Pignone** est coté à part (**DB 524**) - dossier parallèle à croiser, pas fusionné d’office.
 - Prochaines collations : notices Français 30070, 30726, PO 2284 / 2276 ; demander reproduction si non numérisé.
 

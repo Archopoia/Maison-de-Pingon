@@ -17,11 +17,11 @@ Oui, il reste du grain **en ligne**. Le levier le plus neuf pour la ligne d’Ar
 | Olivier, *Manuel… reliures armoriées*, sér. 5 | [IA `manueldelamateur05oliv`](https://archive.org/details/manueldelamateur05oliv?q=Pingon) | Carrière datée de Gaspard de Pingon de Prangin (°1718) |
 | *Revue savoisienne* 21 (1880) | [IA `RevueSavoisienne21`](https://archive.org/details/RevueSavoisienne21?q=Pingon) | Bible / Missel Pingon, Dominicains de Chambéry ; attestation de l’abbé de Pingon |
 | Arrêt Turin 1779 | IA `VEAE082423` (déjà) | Souche Aix + Aranc → Dôle |
-| *Memorie* Pingon 1792 | IA `TO0E047504` (déjà) | Antiquité Filiberto |
+| *Memorie* Pingon 1792 | IA `TO0E047504` (déjà) | Antiquité Emmanuel-Philibert |
 | Guichenon H 97 Folia | [Mirador 7058](https://mirador.scdi-montpellier.fr/?idmanifest=7058&mirador=124) (déjà) | Malte 1548–49 |
 | Nostredame 1614 | Google Books `uErLFTZ_ThEC` (déjà) | Pingon d’Aix |
 | Foras t. **1, 2, 3, 5** | [lapetitevachenoire.ovh/documents/de foras/](http://lapetitevachenoire.ovh/documents/de%20foras/) | PDF libres. **Pas de tome IV** (article Pingon manquant) |
-| Philibert imprimés 1577–1581 | IA (`ARes14110`, `bub_gb_*`, `ita-bnc-*`, …) | Œuvres de Filiberto - contexte, pas pont Aranc |
+| Philibert imprimés 1577–1581 | IA (`ARes14110`, `bub_gb_*`, `ita-bnc-*`, …) | Œuvres d’Emmanuel-Philibert - contexte, pas pont Aranc |
 
 ### FranceArchives - 32 notices **numérisées** (échantillon utile)
 

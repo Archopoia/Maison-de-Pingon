@@ -104,7 +104,7 @@ Exemplaires de librairie décrivent **une planche** : faces de la **médaille** 
 |-----|----------------|---------------------|
 | **Pignone / Pignone del Carretto (Naples)** | *D’azur à une fasce d’or accompagnée de cinq pigne d’or, 3 en chef et 2 en pointe* | Même **fasce sur azur**, plus **pommes de pin** parlantes. Maison angevine / napolitaine — parallèle armorial ; dossier distinct. Captures : `stemma-pignone-del-carretto-heraldrys.png` · `stemma-pignone.png` · note [`stemma-pignone-del-carretto-2026-12-06.md`](stemma-pignone-del-carretto-2026-12-06.md) |
 | **Maison Pingon Annecy** | Architecture civile (pas d’écu public sur les photos Commons) | Voir tableau lieux |
-| **Aix / Filiberto** | Même fasce d’or sur azur dans le récit 1779 / Moréri ; « transport » 11 VI 1566 | Reprise des armes pleines par la cadette savoisienne à l’extinction de l’aînée provençale (1566) |
+| **Aix / Emmanuel-Philibert** | Même fasce d’or sur azur dans le récit 1779 / Moréri ; « transport » 11 VI 1566 | Reprise des armes pleines par la cadette savoisienne à l’extinction de l’aînée provençale (1566) |
 | **Pingone (AI dossiers)** | Traces héraldiques commerciales | Ignorer comme preuve |
 
 ## Productions modernes (lignée Annecy - *à rattacher avec prudence*)

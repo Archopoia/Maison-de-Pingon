@@ -4,7 +4,7 @@ Mise à jour : 9 déc. 2026 (Europe/Paris). Inventaire de salle : prioriser les 
 
 ## Ce qui est déjà colligé (maison titrée)
 
-Du XVe au XVIIe, les pièces en ligne et l’arrêt portent déjà une maison dense à Aranc et en Savoie : Pierre secrétaire (neveu de François d’Aranc), Louis à La Motte, Malte 1548–49, Filiberto, Pierre-Marie 1573, Prangin 1602. La ligne villageoise d’Aranc (Jean-Antoine 1644 → vivants) porte le même nom ; plusieurs minutes utiles ne sont **pas numérisées**.
+Du XVe au XVIIe, les pièces en ligne et l’arrêt portent déjà une maison dense à Aranc et en Savoie : Pierre secrétaire (neveu de François d’Aranc), Louis à La Motte, Malte 1548–49, Emmanuel-Philibert, Pierre-Marie 1573, Prangin 1602. La ligne villageoise d’Aranc (Jean-Antoine 1644 → vivants) porte le même nom ; plusieurs minutes utiles ne sont **pas numérisées**.
 
 ## Priorité salle
 

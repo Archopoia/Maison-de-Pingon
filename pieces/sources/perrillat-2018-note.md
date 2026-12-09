@@ -9,7 +9,7 @@ Mise à jour : 9 déc. 2026 ~10h55 (Europe/Paris) - prestige / méthode / source
 
 - **Vie privée.** Padoue : deux enfants naturels de **Lucia Sensia**. Mariage **Philiberte Du Breuil** 1560 ; neuf enfants légitimes. Prénoms Bérold, Emmanuel-Philibert († bas âge **1573**), Charles-Emmanuel → souverains savoisiens (les deux derniers, parrains). Alliances Chevron, Verdon ; Charles-Emmanuel = Saints-Maurice-et-Lazare.
 - **Méthode.** Se détache des chroniques (Cabaret) ; archives + épigraphie ; cite ses sources ; index de l’*Augustae Taurinorum*. Grillet : talents et érudition. À Turin : *roba* / *antichità di monsù Pingone* = vieillerie (nom passé dans le langage populaire). Postérité : Gramegna *Monssu Pingon* (1906–1978).
-- **Voyage Provence.** Aix / Arles : traces épigraphiques de Pigon - Filiberto les transmet. **Voix site :** souche aixoise retenue (27-23 + arrêt 1779). Ne pas reprendre les verdicts qui la nient (AGENTS règle 3).
+- **Voyage Provence.** Aix / Arles : traces épigraphiques de Pigon - Emmanuel-Philibert les transmet. **Voix site :** souche aixoise retenue (27-23 + arrêt 1779). Ne pas reprendre les verdicts qui la nient (AGENTS règle 3).
 - L’autobiographie *Hic vita mea* est connue via l’**imprimé de 1779**, en annexe à l’arrêt d’armoiries, chez Maireisse.
 - Perrillat : « Des descendants … établis en **Franche-Comté** demandent … un arrêt … 19 janvier 1779 ». Les requérants principaux sont **Prangin et le chanoine de Lyon**. Dôle intervient pour **imprimer**, supplique du 10 avril 1779. Voir `arret-1779-extraits.md`.
 - Exemplaires de 1779 « faciles à trouver » (Arles, Chambéry, Grenoble, Lyon, Rouen, BnF, Arsenal).

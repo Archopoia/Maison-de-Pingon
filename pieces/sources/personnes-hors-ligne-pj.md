@@ -26,4 +26,4 @@ Inventaire des fiches retirées du corpus public Personnes / Arbre : porteurs du
 | chanoine-lagnieu | Chanoine (ne pas confondre) |
 | antoine-vicaire-1736 | fusionné dans antoine-1680 |
 
-Maison titrée (Aix, Cusy, Filiberto, Prangin, Dôle) et lignée Aranc → Pierre-Joseph conservées.
+Maison titrée (Aix, Cusy, Emmanuel-Philibert, Prangin, Dôle) et lignée Aranc → Pierre-Joseph conservées.
