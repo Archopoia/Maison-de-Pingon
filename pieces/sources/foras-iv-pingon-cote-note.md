@@ -2,7 +2,7 @@
 
 Mise à jour : 3 déc. 2026 ~15h45 (Europe/Paris).
 
-Cote bibliographique à colliger. L’arrêt de Turin 1779 (Equessery 1332 / Germi 1337) reste la lecture retenue pour la souche ; Foras IV offre une autre perspective (Poncin, extinction), à croiser quand le fascicule est sous les yeux.
+Cote bibliographique à colliger. L’arrêt de Turin 1779 (Equessery 1332 / Germi 1337) est la lecture retenue pour la souche ; Pierre y est secrétaire ducal / conseiller / chambellan, neveu de François d’Aranc. Foras IV (hors ligne) est cité via Wikipédia pour une notice Poncin 1448 et pour l’extinction Cusy 1819 - à croiser quand le fascicule est sous les yeux, sans en faire le récit d’origine du site.
 
 ## Cible bibliographique
 

@@ -1,11 +1,12 @@
 # Sources PDF / articles - catalogue
 
-Mise à jour : 8 déc. 2026, ~16h40 (Europe/Paris) - brouillons reproduction Ain/Rhône/Jura (non envoyés).
+Mise à jour : 9 déc. 2026, ~10h45 (Europe/Paris) - voix Filiberto / souche aixoise.
 
 ## Colligés (notes dans ce dossier)
 
 | Source | Lien | Note locale |
 |--------|------|-------------|
+| Voix Filiberto souche Aix | instruction 9 XII 2026 | [`voix-filiberto-souche-aix-2026-12-09.md`](voix-filiberto-souche-aix-2026-12-09.md) · récit `#antiquite` |
 | Brouillons reproduction 8 XII | Gmail drafts | [`demandes-reproduction-2026-12-08.md`](demandes-reproduction-2026-12-08.md) — **pas d’envoi** |
 | Pourquoi lacune 1424–1644 | objection humaine 8 XII | [`pourquoi-lacune-1424-1644.md`](pourquoi-lacune-1424-1644.md) · récit `#lacune-1424-1644` |
 | Standing renom-maximiser | instruction humaine 8 XII 2026 | [`renom-maximiser-standing.md`](renom-maximiser-standing.md) · AGENTS règle 1 |
