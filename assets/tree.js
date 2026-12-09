@@ -602,11 +602,32 @@
       .map((item) => {
         const who = byId[item.personId] ? displayName(byId[item.personId]) : item.personId;
         const lead = (s) => String(s || "").replace(/^(\p{Ll})/u, (ch) => ch.toLocaleUpperCase("fr"));
+        const said = {
+          "anne-jasseron|1671/1673": "La fiche garde les deux années de naissance, 1671 et 1673.",
+          "anne-jasseron|1673–1706|recherche.html": "L’archive porte 1673–1706, d’après l’arbre de Lucile.",
+          "anne-jasseron|1673–1706|notice d'Anne": "La notice d’Anne porte « Anne Galeroz Jasseron », de 1673 à 1706, sur l’arbre de Lucile.",
+          "joseph-1649|1649": "La fiche, en abrégé, donne 1649 pour la naissance.",
+          "joseph-1649|30 XI 1650": "La notice cite une fiche d’arbre en ligne, qui donne le 30 novembre 1650.",
+          "aime-vincent|1748": "La fiche retient 1748, d’après le titre de Devos en 1994 et le dossier.",
+          "aime-vincent|1753": "La notice et l’archive donnent 1753, d’après l’arbre de Dubreuil.",
+          "agathe-pingon|Claude, fils d'Alexis × Barbe Besson": "Les parents indiqués, l’arbre de Faust et la requête de 1906 donnent Claude, fils d’Alexis et de Barbe Besson. C’est le lien retenu pour le dessin.",
+          "agathe-pingon|Pierre Claude (?), lecture du BMS 1789": "La fiche de Claude, père d’Agathe, le donne encore comme son enfant, d’après une lecture des registres de 1789. L’arbre de Faust ne le montre pas comme père.",
+          "suzanne-cattin|children[] de Suzanne omet Antoine François, Jean Baptiste, Mamert, Marie Marguerite": "La liste des enfants de Suzanne omet Antoine François, Jean Baptiste, Mamert et Marie Marguerite, alors que ces enfants ont Suzanne parmi leurs parents.",
+          "suzanne-cattin|children[] d'Agathe omet Mamert et Jean Claude ; children[] de Louise Bied omet Claude": "La liste des enfants d’Agathe omet Mamert et Jean Claude, et celle de Louise Bied omet Claude. Le dessin suit les parents indiqués.",
+          "joseph-mollie|1725 = mariage 18 VI 1725 à Vieu-d’Izenave": "1725 est l’année du mariage, le 18 juin 1725 à Vieu-d’Izenave, et non une naissance.",
+          "joseph-mollie|naissance absente": "La date de naissance n’est pas remplie. 1725 date le mariage.",
+        };
         const variants = item.variants
-          .map(
-            (variant) =>
-              `<li><strong>${escapeHtml(lead(readableLabel(D.formatDate(variant.value))))}</strong>. ${escapeHtml(lead(readableLabel(variant.where)))} <em>(${escapeHtml(lead(readableLabel(variant.source)))})</em></li>`
-          )
+          .map((variant) => {
+            const key = `${item.personId}|${variant.value}`;
+            const keyWhere = `${key}|${variant.where}`;
+            const sentence = said[keyWhere] || said[key];
+            if (sentence) return `<li>${escapeHtml(sentence)}</li>`;
+            const value = lead(readableLabel(D.formatDate(variant.value)));
+            const where = lead(readableLabel(variant.where));
+            const source = lead(readableLabel(variant.source));
+            return `<li>${escapeHtml(where)} retient ${escapeHtml(value)}. ${escapeHtml(source)}.</li>`;
+          })
           .join("");
         return `<section><h3>${escapeHtml(who)}</h3><p>${escapeHtml(readableLabel(item.question))}</p><ul>${variants}</ul></section>`;
       })

@@ -69,16 +69,65 @@
     114983: "les registres de Vieu, 1721–1726",
   };
 
+  const NOTES = {
+    "Jean Pingon (plafond) : aucune date.":
+      "Jean Pingon est le plus ancien de cette ligne. Aucune date ne lui est connue.",
+    "Étienne : †1705 et mariage 1666, naissance absente. Rang face à Joseph (1649 / 1650) non fixé. Félix est l'aîné.":
+      "Étienne meurt en 1705 et se marie en 1666. Sa naissance n’est pas connue. Son rang face à Joseph, né en 1649 ou en 1650, n’est pas fixé. Félix est l’aîné.",
+    "Joseph marchand : naissance absente. Ordre face à Alexis (°17 VII 1702) non fixé.":
+      "Joseph le marchand n’a pas de date de naissance. On ne sait pas s’il est né avant ou après Alexis, né le 17 juillet 1702.",
+    "Marie Savey : naissance « vers 1677 ».":
+      "Marie Savey serait née vers 1677.",
+    "Mariage Claude × Marie Savey : seulement « après 1706 ».":
+      "Le mariage de Claude et de Marie Savey n’est daté que d’après 1706.",
+    "Mariage Joseph × Mollie, 18 VI 1725 : cité, non vu (lacune AD Vieu 1715–1727).":
+      "Le mariage de Joseph et de Mollie, le 18 juin 1725, est cité. L’acte n’a pas été revu : les Archives de l’Ain ont une lacune à Vieu de 1715 à 1727.",
+    "Claude François × Cattin : Faure parle d'environ 14 enfants ; six sont fichés. Antoine serait le 3e - l'ordre complet est donc ouvert.":
+      "Claude François et Cattin auraient eu environ quatorze enfants, selon Faure. Six sont sur les fiches. Antoine serait le troisième. L’ordre complet n’est pas connu.",
+    "Jean Marie : « an III (1er prairial) », affiché tel quel. Équivalence 20 V 1795 = conversion, pas un acte.":
+      "Jean Marie est daté de l’an III, le 1er prairial. Le 20 mai 1795 est la conversion de cette date, et non une seconde date d’acte.",
+    "Chanoine de Lagnieu : mort vers 1781. Distinct d’Augustin †1844.":
+      "Le chanoine de Lagnieu meurt vers 1781. On le distingue d’Augustin, mort en 1844.",
+    "Pierre, fils de Pierre-Joseph : « janvier 1952 » sans jour. Jean : 7 I 1952. Ordre non prouvé.":
+      "Pierre, fils de Pierre-Joseph, naît en janvier 1952, sans le jour. Jean naît le 7 janvier 1952. L’ordre entre eux n’est pas prouvé.",
+    "Claude, fils de Pierre-Joseph : naissance absente.":
+      "Claude, fils de Pierre-Joseph, n’a pas de date de naissance.",
+    "Aimé-Vincent-Gaspard : 1748 (Devos) contre 1753 (dubreuil). Mariage Montessus « 1773/76 ». Lieu de naissance « dit » Feuillasse (Gex).":
+      "Aimé-Vincent-Gaspard naît en 1748 selon Devos, et en 1753 selon l’arbre de Dubreuil. Le mariage avec Montessus est daté de 1773 ou de 1776. Le lieu de naissance est dit la Feuillasse, à Gex.",
+    "Gaspard chanoine : † « après 1790 ». Marie-Hyacinthe : † « après 1786? », naissance absente.":
+      "Gaspard, le chanoine, meurt après 1790. Marie-Hyacinthe meurt après 1786, et sa naissance n’est pas connue.",
+    "Pierre damoiseau : † « avant ~1424 ». François : † « après 1424 ».":
+      "Pierre, le damoiseau, meurt avant 1424 environ. François meurt après 1424.",
+    "Jean-Antoine : † « avant 1666 ». Mariage 1644 sans jour.":
+      "Jean-Antoine meurt avant 1666. Son mariage de 1644 n’a pas de jour.",
+    "Plusieurs unions sans date : Alexis × Louise Bied, Claude × Barbe Besson, Jean Marie × Rosalie, Jean-Louis × Henriette, Hyacinthe × Malyvert, Louis II × Chabeu (secondes noces), Aymé × Montmayeur, Anthelma Michaud.":
+      "Plusieurs unions n’ont pas de date : Alexis et Louise Bied, Claude et Barbe Besson, Jean Marie et Rosalie, Jean-Louis et Henriette, Hyacinthe et Malyvert, les secondes noces de Louis II et de Chabeu, Aymé et Montmayeur, Anthelma Michaud.",
+    "Requête 1906 (dossier) : un frère Pierre, mort en 1854, « aurait » été inscrit de Pingon. Pas de fiche - non ajouté.":
+      "La requête de 1906 dit qu’un frère Pierre, mort en 1854, aurait été inscrit de Pingon. Il n’a pas de fiche, et il n’a pas été ajouté.",
+    "Jeanne Pingon °~1725 × 1749 Lance à Falletans (Jura) : hors fiches - distincte de Jeanne °1730 Aranc × Galiar.":
+      "Jeanne Pingon, née vers 1725, épouse Lance en 1749 à Falletans, dans le Jura. Elle n’a pas de fiche. On la distingue de Jeanne, née en 1730 à Aranc, qui épouse Galiar.",
+    "Charles / Anthelme / Pie (Aranc 1730–1754) : groupe aimemarchal non raccordé à Étienne †1705 ni à Joseph marchand.":
+      "Charles, Anthelme et Pie, à Aranc entre 1730 et 1754, viennent d’un arbre en ligne. On ne les raccorde ni à Étienne, mort en 1705, ni à Joseph le marchand.",
+    "Antoine père de Gaspard (1E2329) : lien exact avec Hyacinthe / Marie-Hyacinthe non colligé.":
+      "Antoine, père de Gaspard, est dans la cote 1 E 2329. Le lien exact avec Hyacinthe ou Marie-Hyacinthe n’est pas encore établi par un acte.",
+    "Prénom de l'épouse d'Augustin côté père : le dossier cite la requête « Geneviève Suzanne Cattin » et l'acte collationné « Suzanne Geneviève Cattin ». Variante d'ordre des prénoms.":
+      "Le prénom de l’épouse d’Augustin, du côté du père, varie d’ordre. La requête dit « Geneviève Suzanne Cattin ». L’acte relu dit « Suzanne Geneviève Cattin ».",
+    "Enfants du second lit de Claude (Louis 1710, Angélique 1711, Luce 1714–1785, Félicité 1716, Charlotte 1717–1773, Denis 1719, Chrisostome 1721) : années dans la notice de Marie Savey, sans fiche propre. Affichés comme cités, pas comme personnes du graphe.":
+      "Les enfants du second lit de Claude, Louis en 1710, Angélique en 1711, Luce de 1714 à 1785, Félicité en 1716, Charlotte de 1717 à 1773, Denis en 1719 et Chrisostome en 1721, sont cités dans la notice de Marie Savey. Ils n’ont pas de fiche propre. On les montre comme cités, et non comme des personnes de l’arbre.",
+  };
+
   function speakSource(raw) {
-    let text = frenchifyRoman(String(raw ?? "").trim());
-    if (!text) return "";
+    const original = String(raw ?? "").trim();
+    if (!original) return "";
+    if (NOTES[original]) return NOTES[original];
+    let text = frenchifyRoman(original);
     const exact = {
       "Arrêt 1779 OCR / preuve Malte 1560": "Arrêt de 1779 et preuve de Malte, 1560",
       "à sourcer": "Source encore à trouver",
       dubreuil: "L’arbre de Dubreuil",
       lucile1950: "L’arbre de Lucile",
       faust3: "L’arbre de Faust",
-      Man8rove: "L’arbre de Man8rove",
+      Man8rove: "Un arbre en ligne",
       Geneanet: "Un arbre en ligne",
       "BMS AD Ain FRAD001_EC LOT2520": "Registre paroissial d’Aranc, 1787–1789, aux Archives de l’Ain",
       "tradition 27-23": "Généalogie officielle",
@@ -99,7 +148,8 @@
       .replace(/\bFaust3\b/gi, "l’arbre de Faust")
       .replace(/(?<!de )\bDubreuil\b/g, "l’arbre de Dubreuil")
       .replace(/(?<!de )\bdubreuil\b/g, "l’arbre de Dubreuil")
-      .replace(/(?<!de )\bMan8rove\b/g, "l’arbre de Man8rove");
+      .replace(/l’arbre de Man8rove/g, "un arbre en ligne")
+      .replace(/(?<!de )\bMan8rove\b/g, "un arbre en ligne");
     text = text.replace(/chez l’arbre de Lucile et l’arbre de Dubreuil/g, "dans l’arbre de Lucile et dans celui de Dubreuil");
     text = text.replace(/\bLOT(\d+)(?:\s+vue\s+(\d+))?/g, (_, num, vue) => {
       const base = LOTS[num] || "un registre des Archives de l’Ain";
@@ -126,7 +176,7 @@
     text = text.replace(/Il faut les distinguer sur l’acte/g, "L’acte les distingue : le prénom seul ne suffit pas");
     text = text.replace(/Il faut le démêler d’Augustin, le cultivateur, mort en 1844/g, "On le distingue d’Augustin, le cultivateur, mort en 1844");
     text = text.replace(/Il faut croiser les registres et les notaires d’Aranc au XVIIe siècle, pour une fusion éventuelle/g, "Les registres et les notaires d’Aranc au XVIIe siècle peuvent encore le rapprocher de la ligne, ou le laisser à part");
-    text = text.replace(/l’arbre de Man8rove et l’arbre de Dubreuil/g, "l’arbre de Man8rove et celui de Dubreuil");
+    text = text.replace(/un arbre en ligne et l’arbre de Dubreuil/g, "un arbre en ligne et celui de Dubreuil");
     text = text.replace(/°\s*(\d{1,2} \S+ \d{4})/g, "né le $1");
     text = text.replace(/°\s*((?:1\d{3}|20\d{2}))/g, "né en $1");
     text = text.replace(/†\s*(\d{4})/g, "mort en $1");
