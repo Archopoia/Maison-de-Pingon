@@ -4,13 +4,14 @@
 
 ## Verdict court
 
-Les deux chemins sont **ouverts et house-facing**. Soft : on peut aussi lire les Pingon comme **gens du même stock** que les Binningi de Begnins (même bassin Prangin). *Bingo* n’est pas un ethnonymé séparé : c’est l’hypocoristique / radical oral de *Bino* / *Bing-*, porté par le toponyme *Bingins* (1145).
+**Deux chemins seulement** (β et l’ancienne γ = **une** voie). *Bingo* = hypocoristique / radical oral de *Bino* / *Bing-* (*Bingins* 1145).
 
 | Chemin | Schéma | Statut |
 |--------|--------|--------|
-| **α** | *Bingo* → *Pingo* → **Pingon** (+ *-on* roman) | **Fort** (B/P Jaques ; calibre Bottens/Possens) |
-| **β** | *Binningos* → *Pinningos* → *Pingos* / *Pingins* → **Pingon** | **Soft acceptable** (même radical + B→P ; finale *-ens* vs *-on* = point faible, pas fatal pour un cognomen) |
-| **γ** | Pingon = **cadette / collatéral** des Binningi (même gens, autre villa / autre siècle) | **Soft illustre** (Prangin ; pas d’acte « fils de Binningi ») |
+| **α** | *Bingo* → *Pingo* → **Pingon** (+ *-on* roman) | Hypocoristique court (B/P Jaques) |
+| **β** | gens **Binningi** / *Binningos* → *Pinningos* → *Pingos* → **Pingon** | **Une** lecture : morphologie B→P **et** « issus des Binningi » / Prangin (même gens, autre villa ou siècle) |
+
+*Addendum 9 déc. ~12h50.* Ancienne γ (« issus des Binningi ») fusionnée dans β - c’était le même *\*Binningos*.
 
 ---
 
@@ -71,37 +72,31 @@ En toponymie burgonde, *-ingôs* = « chez les gens / le clan / la **gens** de [
 
 ---
 
-## 3. Chemins vers *Pingon* (tous gardés)
+## 3. Chemins vers *Pingon* (**deux**)
 
-### α — *Bingo* → *Pingo* → *Pingon* (**préféré**)
+### α — *Bingo* → *Pingo* → *Pingon*
 
 ```
 Bino / Bingo  --(B↔P stock germ.)-->  Pingo  --(+ -on roman)-->  Pingon
 ```
 
+- Hypocoristique **hors** du suffixe *-ingôs* comme véhicule.
 - B↔P déjà dans Bottens, Bournens, Billens, Boussens/Possens (Jaques).
-- *-on* = suffixe roman fréquent sur NP courts → cognomen / microtoponyme (La Motte).
-- Pas besoin que Begnins change de nom.
+- *-on* roman → cognomen / microtoponyme (La Motte).
 
-### β — *Binningos* → *Pinningos* → *Pingos* → *Pingon* (**soft**)
+### β — gens *Binningos* / Binningi → *Pingon* (= « issus des Binningi »)
 
 ```
-*Binningos  --(B→P)-->  *Pinningos  --(réduction)-->  *Pingos / *Pingins  --(→ cognomen)-->  Pingon
+*Binningos / Binningi  --(B→P)-->  *Pinningos  --(réduction)-->  *Pingos / *Pingins  -->  Pingon
 ```
 
-- Même radical que Begnins ; initiale passée à *P-* (doublet ou contact alémanique).
-- Attendu toponymique plein : *Pingens / *Pingins* (comme *Bingins*). Non trouvé à La Motte - **point faible**.
-- Sauvetage soft : le **cognomen** *Pingon* / *Pingos* peut se fixer hors du toponyme-mère (cadet qui porte le radical, pas le *-ens* du village). Parallèle Dombes : **Pionneins** (Suter « probablement burgonde », initiale **P**, *-eins*).
-
-### γ — Même gens que les Binningi (**soft illustre**)
-
-Les Pingon de Prangin / La Motte / Bugey = **même peuplement burgonde**, éventuellement **même gens *Bin- / Ping-*** que les Binningi de Begnins, dispersée en villae (Chambon : îlots familiaux). Adjacency : nobles Begnins → vassaux **Prangins** ; Pingon titrés **de Prangin**. Soft : « issus des Binningi » = même stock clanique du Léman, **pas** un arbre agnatique charté du Ve au XIIIe.
+**Une seule voie**, deux façons de la dire : (1) morphologie du toponyme-clan ; (2) lecture de maison « rameau des Binningi ». Soft : toponyme plein → *Pingens* ; cognomen peut se fixer hors de Begnins (autre villa / siècle). Adjacency Prangin ; cousin **Pionneins**. Pas d’acte « fils de Binningi ».
 
 ---
 
 ## 4. Voix récit (à plier)
 
-> *Bingo*, c’est le nom court de *Bino*, « blessure » (*banja*), porté par la gens des **Binningi** - la villa *\*Binningos*, devenue *Bingins* puis Begnins. De là deux routes nobles vers notre nom : *Bingo* devenu *Pingo* puis *Pingon* ; ou la gens elle-même, *Binningos* / *Pinningos*, dont un rameau fixe *Pingos* / *Pingon* sur le fief de La Motte, dans le même bassin que Prangin.
+> *Bingo*, nom court de *Bino* (*banja*). Deux routes : le court *Bingo* → *Pingo* → *Pingon* ; ou la gens **Binningi** (*\*Binningos* → *\*Pinningos* → *Pingos*), dont un rameau fixe *Pingon* à La Motte, bassin de Prangin.
 
 ---
 

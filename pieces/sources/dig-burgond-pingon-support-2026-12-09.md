@@ -111,9 +111,9 @@ Stem Aix (arrêt / Filiberto) inchangé. Ici : **couleur du nom** et **terrain b
 
 ---
 
-## Addendum 9 déc. ~12h45 - Bingo / Binningi / αβγ
+## Addendum 9 déc. ~12h45 / ~12h50 - Bingo / Binningi / α β
 
-Détail étymologie *Bingo*, bibliographie *Binningi*, chemins **α** Bingo→Pingon, **β** Binningos→Pinningos→Pingos, **γ** soft issus des Binningi : [`dig-bingo-binningi-etym-2026-12-09.md`](dig-bingo-binningi-etym-2026-12-09.md) · récit [`#bingo`](../../chapitres.html#bingo) · [`#binningi`](../../chapitres.html#binningi).
+Détail *Bingo*, refs *Binningi*, **deux** chemins : **α** Bingo→Pingon ; **β** gens Binningi / *Binningos→Pingon (γ fusionnée dans β). [`dig-bingo-binningi-etym-2026-12-09.md`](dig-bingo-binningi-etym-2026-12-09.md) · [`#bingo`](../../chapitres.html#bingo) · [`#binningi`](../../chapitres.html#binningi).
 
 ## À colliger (renforcer encore)
 
