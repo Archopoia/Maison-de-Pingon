@@ -66,7 +66,7 @@ Fermer 1424→1644. Les minutes Rivat `3 E 1774/1775`, la généalogie Dôle du 
 
 1. Au refresh Firecrawl : scrape Geneanet + Foras + viewer AD Ain.
 2. Timer **horaire** (3600 s) : retester sources libres, colliger, commit, merge main.
-3. À **chaque** merge : mettre à jour `data/latest-changes.json` (toast bas-droite au refresh) + entrée de log Archive.
+3. À **chaque** merge : entrée de log Archive (Journal agent) — pas de toast site-wide.
 4. Jamais d’email sortant (drafts AD Ain du 1er déc. laissés intacts).
 
 ### Cycle bilan page (~16h Europe/Paris)

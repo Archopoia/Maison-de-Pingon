@@ -1,6 +1,6 @@
 # Agent-lock — digs & cotes (hors nav publique)
 
-**Ne pas lier depuis une page publique** (`monographie.html`, `chapitres.html`, `recherche.html`, `branches.html`, `personnes.html`, `arbre.html`, pieds de page, toast).
+**Ne pas lier depuis une page publique** (`monographie.html`, `chapitres.html`, `recherche.html`, `branches.html`, `personnes.html`, `arbre.html`, pieds de page).
 
 Ce dossier tient les **chemins de salle** et les digs : cotes AD, minutes non numérisées, fascicules à ouvrir, miroirs d’anciennes notes. L’Archive publique reste les galeries **Pièces** ; le Journal agent reste sous `archive-journal.html`.
 

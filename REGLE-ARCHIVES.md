@@ -51,26 +51,6 @@ Inspiré de [research-compendium](https://www.skills.sh/praxstack/skills-and-per
 
 Tout agent / tout contributeur qui ajoute une trouvaille **met à jour `recherche.html` dans le même commit** (nouvelle `<section class="archive-block" data-cat="…">` + entrée de log ; onglet Pièces si fichier visuel).
 
-## Toast site-wide (dig / merge)
-
-À **chaque** push/merge de dig automatisé (timer horaire ou smart merge), réécrire `data/latest-changes.json` :
-
-```json
-{
-  "id": "2026-12-03-16h-exemple",
-  "at": "2026-12-03T16:00:00+01:00",
-  "title": "Dernière dig horaire",
-  "summary": "Une ou deux phrases sur ce qui a changé. Pont 1424–1644 …",
-  "href": "pieces/sources/archive-journal.html",
-  "hrefLabel": "Voir dans l’Archive"
-}
-```
-
-- `id` unique à chaque cycle (sinon le toast déjà fermé ne réapparaît pas).
-- `summary` = résumé seulement ; le détail reste dans le Journal / la note `pieces/sources/`.
-- Affiché bas-droite au refresh (`assets/site-ux.js`), fermable ; ne reste pas collé à l’écran.
-
-
 ## Journal / Log (agent-only)
 
 The dated dig log and searchable inventory live in `pieces/sources/archive-journal.html` (not linked from public pages). Public `recherche.html` is **Pièces only**.
