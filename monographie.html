@@ -1,6 +1,27 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
+<script>
+window.PingonLang = (function () {
+  var q = new URLSearchParams(location.search).get("lang");
+  var lang = q === "en" ? "en" : "fr";
+  document.documentElement.lang = lang;
+  if (lang === "en") document.documentElement.setAttribute("data-lang-loading", "en");
+  if (lang === "en") setTimeout(function () { document.documentElement.removeAttribute("data-lang-loading"); }, 4000);
+  function href(target) {
+    var u = new URL(location.href);
+    if (target === "fr") u.searchParams.delete("lang");
+    else u.searchParams.set("lang", "en");
+    return u.pathname + u.search + u.hash;
+  }
+  function go(ev, target) {
+    if (ev) ev.preventDefault();
+    location.href = href(target);
+    return false;
+  }
+  return { lang: lang, href: href, go: go };
+})();
+</script>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Maison de Pingon</title>
@@ -44,7 +65,11 @@
  <a href="branches.html">Branches</a>
  <a href="chapitres.html">Chapitres</a>
  <a href="recherche.html">Archive</a>
- </nav>
+  <span class="lang-switch" role="navigation">
+ <a data-lang="fr" hreflang="fr" lang="fr" href="" onclick="return PingonLang.go(event,'fr')" aria-current="true">FR</a>
+ <a data-lang="en" hreflang="en" lang="en" href="" onclick="return PingonLang.go(event,'en')">EN</a>
+ </span>
+</nav>
  </div>
 </header>
 
@@ -485,6 +510,7 @@
  <div class="wrap">Textes : <a href="Monographie-Maison-de-Pingon.md">monographie</a> · <a href="arbre.html">arbre</a> · <a href="personnes.html">personnes</a> · <a href="recherche.html">archive</a>.</div>
 </footer>
 
+<script src="assets/i18n.js"></script>
 <script src="assets/dates.js"></script>
 <script>
 (function () {
@@ -498,9 +524,12 @@
   requestAnimationFrame(function () { el.scrollIntoView(); });
  }
 
- fetch("data/family.json")
- .then(function (r) { return r.json(); })
- .then(function (data) {
+ Promise.all([
+  fetch("data/family.json").then(function (r) { return r.json(); }),
+  window.PingonI18n ? PingonI18n.ready : Promise.resolve()
+ ]).then(function (pair) {
+ var data = pair[0];
+ var en = window.PingonLang && PingonLang.lang === "en";
  var by = {};
  data.people.forEach(function (p) { by[p.id] = p; });
  var unions = (data.dateAudit && data.dateAudit.unions) || [];
@@ -523,22 +552,30 @@
  var p = by[id];
  if (!p) return "";
  var elle = p.sex === "F";
- var pron = elle ? "Elle" : "Il";
+ var pron = en ? (elle ? "She" : "He") : (elle ? "Elle" : "Il");
  var bits = [];
  var birth = D.whenPhrase(p.birth);
  var death = D.whenPhrase(p.death);
  var cal = data.dateAudit && data.dateAudit.calendar && data.dateAudit.calendar[id];
- if (cal && cal.gregorian && /an\s+III/i.test(p.birth || "")) birth = "le 1er prairial an III, soit " + D.whenPhrase(cal.gregorian);
- if (birth && death) bits.push(pron + " naît " + birth + " et meurt " + death);
- else if (birth) bits.push(pron + " naît " + birth);
- else if (death) bits.push(pron + " meurt " + death);
- else bits.push("Ni la naissance ni le décès ne sont datés");
+ if (cal && cal.gregorian && /an\s+III/i.test(p.birth || "")) birth = (en ? "on 1 Prairial, Year III, that is " : "le 1er prairial an III, soit ") + D.whenPhrase(cal.gregorian);
+ if (en) {
+  if (birth && death) bits.push(pron + " was born " + birth + " and died " + death);
+  else if (birth) bits.push(pron + " was born " + birth);
+  else if (death) bits.push(pron + " died " + death);
+  else bits.push("Neither the birth nor the death is dated");
+ } else {
+  if (birth && death) bits.push(pron + " naît " + birth + " et meurt " + death);
+  else if (birth) bits.push(pron + " naît " + birth);
+  else if (death) bits.push(pron + " meurt " + death);
+  else bits.push("Ni la naissance ni le décès ne sont datés");
+ }
  unions.filter(function (u) { return u.partners && u.partners.indexOf(id) !== -1 && u.date; }).forEach(function (u) {
   var otherId = (u.partners || []).filter(function (x) { return x !== id; })[0];
   var other = otherId && by[otherId] ? personName(by[otherId]) : "";
   var when = D.whenPhrase(u.date);
-  var place = u.place ? ", à " + u.place : "";
-  bits.push(other ? pron + " épouse " + other + " " + when + place : pron + " se marie " + when + place);
+  var place = u.place ? (en ? ", at " : ", à ") + u.place : "";
+  if (en) bits.push(other ? pron + " marries " + other + " " + when + place : pron + " marries " + when + place);
+  else bits.push(other ? pron + " épouse " + other + " " + when + place : pron + " se marie " + when + place);
  });
  var src = (p.sources || []).map(function (s) {
   if (s && typeof s === "object") {
@@ -548,13 +585,13 @@
   }
   return esc(D.speakSource(s));
  }).filter(Boolean).join(" · ");
- return "<li><a href=\"personnes.html#" + id + "\">" + esc(personName(p)) + "</a>. " + esc(bits.join(". ")) + ". <a href=\"arbre.html#" + id + "\">Sa place dans l’arbre</a>."
+ return "<li><a href=\"personnes.html#" + id + "\">" + esc(personName(p)) + "</a>. " + esc(bits.join(". ")) + ". <a href=\"arbre.html#" + id + "\">" + (en ? "Where this person sits on the tree" : "Sa place dans l’arbre") + "</a>."
  + (src ? "<br><small>Sources — " + src + "</small>" : "") + "</li>";
  }).join("");
  })
  .catch(function () {
  var line = document.getElementById("ligne-datee");
- if (line) line.innerHTML = "<li>Les dates n’ont pas pu être chargées.</li>";
+ if (line) line.innerHTML = "<li>" + ((window.PingonLang && PingonLang.lang === "en") ? "The dates could not be loaded." : "Les dates n’ont pas pu être chargées.") + "</li>";
  });
 })();
 </script>

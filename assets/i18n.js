@@ -1,0 +1,170 @@
+/* French is the page. English is a catalog applied when the URL says ?lang=en.
+   A missing catalog entry stays in French, so a new paragraph is visible
+   at once and the status script can name it. */
+(function () {
+  const lang = window.PingonLang && window.PingonLang.lang === "en" ? "en" : "fr";
+  let htmlMap = Object.create(null);
+  let stringMap = Object.create(null);
+  let peopleMap = Object.create(null);
+
+  function norm(s) {
+    return String(s ?? "")
+      .replace(/&amp;/g, "&")
+      .replace(/&nbsp;/g, " ")
+      .replace(/\s+/g, " ")
+      .replace(/> </g, "><")
+      .trim();
+  }
+
+  const ready =
+    lang === "en"
+      ? Promise.all([
+          fetch("locales/en/html.json").then((r) => r.json()),
+          fetch("locales/en/strings.json").then((r) => r.json()),
+          fetch("locales/en/people.json").then((r) => r.json()),
+        ])
+          .then(([html, strings, people]) => {
+            htmlMap = html || {};
+            stringMap = strings || {};
+            peopleMap = people || {};
+          })
+          .catch(() => {
+            /* catalogs missing: the French page remains */
+          })
+      : Promise.resolve();
+
+  function tr(s) {
+    if (lang !== "en" || s == null) return s;
+    const key = norm(s);
+    if (Object.prototype.hasOwnProperty.call(stringMap, key)) return stringMap[key];
+    if (Object.prototype.hasOwnProperty.call(htmlMap, key)) return htmlMap[key];
+    return s;
+  }
+
+  function person(id, field) {
+    const row = peopleMap[id];
+    return (row && row[field]) || "";
+  }
+
+  function branch(id, field) {
+    const row = (peopleMap._branches || {})[id];
+    return (row && row[field]) || "";
+  }
+
+  function group(id, field) {
+    const row = (peopleMap._groups || {})[id];
+    return (row && row[field]) || "";
+  }
+
+  const BLOCK =
+    "h1,h2,h3,h4,p,li,figcaption,button,label,td,th,summary,.skip-link,nav a,.legend span,footer .wrap,footer .wrap-wide";
+
+  function translateTree(root) {
+    if (lang !== "en" || !root) return;
+    const nodes = [...root.querySelectorAll(BLOCK)];
+    const set = new Set(nodes);
+    for (const el of nodes) {
+      if (el.closest(".lang-switch")) continue;
+      let nested = false;
+      for (const child of el.querySelectorAll(BLOCK)) {
+        if (set.has(child)) {
+          nested = true;
+          break;
+        }
+      }
+      if (nested) continue;
+      const key = norm(el.innerHTML);
+      const next = htmlMap[key] || stringMap[key];
+      if (next) el.innerHTML = next;
+    }
+    root.querySelectorAll("[placeholder],[title],[aria-label]").forEach((el) => {
+      ["placeholder", "title", "aria-label"].forEach((attr) => {
+        const value = el.getAttribute(attr);
+        if (!value) return;
+        const next = stringMap[norm(value)] || htmlMap[norm(value)];
+        if (next) el.setAttribute(attr, next);
+      });
+    });
+  }
+
+  function keepEnglishLinks(root) {
+    root.querySelectorAll("a[href]").forEach((a) => {
+      if (a.closest(".lang-switch")) return;
+      const href = a.getAttribute("href");
+      if (!href || /^(https?:|mailto:|tel:|#)/.test(href)) return;
+      let url;
+      try {
+        url = new URL(href, location.href);
+      } catch (_) {
+        return;
+      }
+      if (url.origin !== location.origin) return;
+      url.searchParams.set("lang", "en");
+      const file = url.pathname.split("/").pop();
+      a.setAttribute("href", file + url.search + url.hash);
+    });
+  }
+
+  function markSwitch() {
+    document.querySelectorAll(".lang-switch a").forEach((a) => {
+      const target = a.getAttribute("data-lang");
+      if (window.PingonLang) a.setAttribute("href", window.PingonLang.href(target));
+      if (target === lang) a.setAttribute("aria-current", "true");
+      else a.removeAttribute("aria-current");
+    });
+    const label = document.querySelector(".lang-switch");
+    if (label) label.setAttribute("aria-label", lang === "en" ? "Language" : "Langue");
+  }
+
+  function applyPage() {
+    if (lang === "en") {
+      translateTree(document);
+      keepEnglishLinks(document);
+      const title = document.querySelector("title");
+      if (title) {
+        const next = tr(title.textContent);
+        if (next) title.textContent = next;
+      }
+      document
+        .querySelectorAll(
+          'meta[name="description"], meta[property="og:description"], meta[property="og:title"], meta[name="twitter:title"], meta[name="twitter:description"]'
+        )
+        .forEach((meta) => {
+          const content = meta.getAttribute("content");
+          if (!content) return;
+          const next = tr(content);
+          if (next && next !== content) meta.setAttribute("content", next);
+        });
+      const locale = document.querySelector('meta[property="og:locale"]');
+      if (locale) locale.setAttribute("content", "en_GB");
+      document.documentElement.lang = "en";
+    }
+    markSwitch();
+    document.documentElement.removeAttribute("data-lang-loading");
+  }
+
+  function apply(root) {
+    if (lang !== "en") return;
+    translateTree(root || document);
+    keepEnglishLinks(root || document);
+  }
+
+  window.PingonI18n = {
+    lang,
+    ready,
+    tr,
+    person,
+    branch,
+    group,
+    norm,
+    apply,
+  };
+
+  function start() {
+    ready.then(applyPage).catch(() => {
+      document.documentElement.removeAttribute("data-lang-loading");
+    });
+  }
+  if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start);
+  else start();
+})();

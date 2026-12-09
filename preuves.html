@@ -11,7 +11,9 @@
 <script>
 (function () {
  var hash = location.hash || "#mariage";
- location.replace("recherche.html?view=pieces" + hash);
+ var lang = new URLSearchParams(location.search).get("lang");
+ var q = "view=pieces" + (lang === "en" ? "&lang=en" : "");
+ location.replace("recherche.html?" + q + hash);
 })();
 </script>
 </head>

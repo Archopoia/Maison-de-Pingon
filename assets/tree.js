@@ -89,8 +89,16 @@
     return data.dateAudit || {};
   }
 
+  function inEnglish() {
+    return window.PingonI18n && PingonI18n.lang === "en";
+  }
+
+  function tr(s) {
+    return window.PingonI18n ? PingonI18n.tr(s) : s;
+  }
+
   function readableLabel(s) {
-    return D.speakSource(s);
+    return tr(D.speakSource(s));
   }
 
   function escapeHtml(s) {
@@ -113,6 +121,10 @@
   }
 
   function branchOf(id) {
+    if (inEnglish()) {
+      const text = PingonI18n.branch(id, "label");
+      if (text) return text;
+    }
     return (data.branches.find((b) => b.id === id) || {}).label || id;
   }
 
@@ -283,7 +295,7 @@
       const btn = document.createElement("button");
       btn.type = "button";
       btn.className = "chip";
-      btn.textContent = b.label;
+      btn.textContent = branchOf(b.id);
       btn.setAttribute("aria-pressed", String(activeBranches.has(b.id)));
       btn.addEventListener("click", () => {
         if (activeBranches.has(b.id)) {
@@ -327,15 +339,15 @@
       .map((union) => {
         const when = union.date ? D.whenPhrase(union.date) : "";
         const who = union.otherName || "";
-        const place = union.place ? `, à ${union.place}` : "";
-        const verb = elle ? "Elle épouse" : "Il épouse";
+        const place = union.place ? (inEnglish() ? `, at ${union.place}` : `, à ${union.place}`) : "";
+        const verb = inEnglish() ? (elle ? "She marries" : "He marries") : elle ? "Elle épouse" : "Il épouse";
         const line = who
           ? `${verb} ${who}${when ? ` ${when}` : ""}${place}`
           : when
-            ? `${elle ? "Elle se marie" : "Il se marie"} ${when}${place}`
-            : "Mariage sans date";
+            ? `${inEnglish() ? (elle ? "She marries" : "He marries") : elle ? "Elle se marie" : "Il se marie"} ${when}${place}`
+            : tr("Mariage sans date");
         return `<p class="evt">${escapeHtml(line)}${
-          union.certainty === "fourchette" || union.certainty === "borne" ? " <span class=\"muted\">(date incertaine)</span>" : ""
+          union.certainty === "fourchette" || union.certainty === "borne" ? ` <span class="muted">${escapeHtml(tr("(date incertaine)"))}</span>` : ""
         }</p>`;
       })
       .join("");
@@ -348,19 +360,19 @@
     const deathExtra = places.death || "";
     const lieu =
       p.place && p.place !== birthExtra && p.place !== deathExtra
-        ? `<p class="evt lieu"><b>Lieu</b> ${escapeHtml(p.place)}</p>`
+        ? `<p class="evt lieu"><b>${escapeHtml(tr("Lieu"))}</b> ${escapeHtml(p.place)}</p>`
         : "";
 
     btn.innerHTML = `
-      <span class="year-flag" title="Repère chronologique, pas un numéro de génération">${escapeHtml(flag)}</span>
+      <span class="year-flag" title="${escapeHtml(tr("Repère chronologique, pas un numéro de génération"))}">${escapeHtml(flag)}</span>
       <p class="name">${escapeHtml(displayName(p))}</p>
-      ${eventLine("Naissance", birth || "non datée", birthExtra)}
+      ${eventLine(tr("Naissance"), birth || tr("non datée"), birthExtra)}
       ${marriageHtml}
-      ${eventLine("Décès", death || "non daté", deathExtra)}
+      ${eventLine(tr("Décès"), death || tr("non daté"), deathExtra)}
       ${lieu}
       ${eventHtml}
       <span class="tag">${escapeHtml(branchOf(p.branch))}</span>
-      ${conflicts.length ? `<span class="conflict-badge">deux dates</span>` : ""}
+      ${conflicts.length ? `<span class="conflict-badge">${escapeHtml(tr("deux dates"))}</span>` : ""}
     `;
     btn.addEventListener("click", () => selectPerson(p.id, true));
     return btn;
@@ -369,7 +381,7 @@
   function unionBridge(union) {
     const el = document.createElement("div");
     el.className = "union-bridge";
-    const when = union.date ? D.formatDate(union.date) : "sans date";
+    const when = union.date ? D.formatDate(union.date) : tr("sans date");
     el.innerHTML = `<span>${escapeHtml(when)}</span>${
       union.place ? `<small>${escapeHtml(union.place)}</small>` : ""
     }`;
@@ -498,7 +510,9 @@
     const head = document.createElement("header");
     head.className = "branch-head";
     const span = yearSpan([...roots, ...reperes, ...groups.flatMap((g) => g.memberIds.map((id) => byId[id]).filter(Boolean))]);
-    head.innerHTML = `<h2>${escapeHtml(meta.label)}</h2><p class="span">${escapeHtml(span)}</p><p class="branch-note">${escapeHtml(readableLabel(meta.note || ""))}</p>`;
+    const headLabel = (inEnglish() && PingonI18n.branch(branchId, "label")) || meta.label;
+    const headNote = (inEnglish() && PingonI18n.branch(branchId, "note")) || readableLabel(meta.note || "");
+    head.innerHTML = `<h2>${escapeHtml(headLabel)}</h2><p class="span">${escapeHtml(span)}</p><p class="branch-note">${escapeHtml(headNote)}</p>`;
     block.appendChild(head);
 
     const pool = new Set();
@@ -522,7 +536,9 @@
         wrap.className = "claimed-group";
         const title = document.createElement("p");
         title.className = "sibling-note";
-        title.textContent = `${group.title}. ${group.note}`;
+        const groupTitle = (inEnglish() && PingonI18n.group(group.id, "title")) || group.title;
+        const groupNote = (inEnglish() && PingonI18n.group(group.id, "note")) || group.note;
+        title.textContent = `${groupTitle}. ${groupNote}`;
         wrap.appendChild(title);
         const ul = document.createElement("ul");
         ul.className = "pedigree";
@@ -549,7 +565,7 @@
       const box = document.createElement("div");
       box.className = "reperes";
       const h = document.createElement("h3");
-      h.textContent = "Personnes non raccordées, rangées par la date connue";
+      h.textContent = tr("Personnes non raccordées, rangées par la date connue");
       box.appendChild(h);
       const row = document.createElement("div");
       row.className = "repere-row";
@@ -607,7 +623,7 @@
             const key = `${item.personId}|${variant.value}`;
             const keyWhere = `${key}|${variant.where}`;
             const sentence = said[keyWhere] || said[key];
-            if (sentence) return `<li>${escapeHtml(sentence)}</li>`;
+            if (sentence) return `<li>${escapeHtml(tr(sentence))}</li>`;
             const value = lead(readableLabel(D.formatDate(variant.value)));
             const where = lead(readableLabel(variant.where));
             const source = lead(readableLabel(variant.source));
@@ -620,9 +636,11 @@
     const unsure = uncertain.map((line) => `<li>${escapeHtml(readableLabel(line))}</li>`).join("");
     conflictBox.innerHTML = `
       <details>
-        <summary>Dates qui ne concordent pas. ${conflicts.length} désaccords restent en regard, et ${uncertain.length} dates sont encore à préciser.</summary>
+        <summary>${inEnglish()
+          ? `Dates that do not agree. ${conflicts.length} disagreements stay side by side, and ${uncertain.length} dates are still to be settled.`
+          : `Dates qui ne concordent pas. ${conflicts.length} désaccords restent en regard, et ${uncertain.length} dates sont encore à préciser.`}</summary>
         <div class="conflict-grid">${rows}</div>
-        <h3>Dates à préciser</h3>
+        <h3>${escapeHtml(tr("Dates à préciser"))}</h3>
         <ul>${unsure}</ul>
       </details>
     `;
@@ -653,8 +671,9 @@
 
     const intro = document.createElement("p");
     intro.className = "tree-lead";
-    intro.textContent =
-      "Les générations se lisent de haut en bas, et les aînés à gauche quand la naissance est connue. Une union sans date porte « sans date ». Les frères et sœurs sans naissance restent à part. Chaque enfant n’est dessiné qu’une fois, sous le parent de la lignée.";
+    intro.textContent = tr(
+      "Les générations se lisent de haut en bas, et les aînés à gauche quand la naissance est connue. Une union sans date porte « sans date ». Les frères et sœurs sans naissance restent à part. Chaque enfant n’est dessiné qu’une fois, sous le parent de la lignée."
+    );
     stage.appendChild(intro);
 
     BRANCH_ORDER.forEach((branchId) => {
@@ -677,25 +696,25 @@
     const count = new Set(
       [...stage.querySelectorAll(".person-card")].map((card) => card.dataset.id)
     ).size;
-    setStatus(`${count} personnes`);
+    setStatus(inEnglish() ? `${count} people` : `${count} personnes`);
     if (selectedId && byId[selectedId]) selectPerson(selectedId, false);
   }
 
   function factRows(p) {
     const places = placesOf(p);
     const rows = [];
-    rows.push(["Naissance", birthText(p) || "Non datée", places.birth || "", "La fiche"]);
+    rows.push([tr("Naissance"), birthText(p) || tr("Non datée"), places.birth || "", tr("La fiche")]);
     const refined = (audit().refine || {})[p.id];
     rows.push([
-      "Décès",
+      tr("Décès"),
       deathText(p) || "-",
       places.death || "",
-      readableLabel(refined ? refined.note : "La fiche"),
+      readableLabel(refined ? refined.note : tr("La fiche")),
     ]);
     marriagesOf(p).forEach((union) => {
       rows.push([
-        "Mariage",
-        union.date ? D.formatDate(union.date) : "Date non connue",
+        tr("Mariage"),
+        union.date ? D.formatDate(union.date) : tr("Date non connue"),
         [union.place, union.otherName].filter(Boolean).join(" · "),
         readableLabel(union.source || ""),
       ]);
@@ -704,7 +723,7 @@
       rows.push([D.speakEvent(item.label, item.date, item.place), "", "", readableLabel(item.source || "")]);
     });
     const cal = (audit().calendar || {})[p.id];
-    if (cal) rows.push(["Calendrier", D.formatDate(cal.gregorian), "", readableLabel(cal.note)]);
+    if (cal) rows.push([tr("Calendrier"), D.formatDate(cal.gregorian), "", readableLabel(cal.note)]);
     return rows;
   }
 
@@ -780,7 +799,7 @@
           return `<li>${kind}${label}</li>`;
         })
         .join("");
-      return `<p class="section-title">Sources</p><ul class="source-list">${items}</ul>`;
+      return `<p class="section-title">${escapeHtml(tr("Sources"))}</p><ul class="source-list">${items}</ul>`;
     };
 
     const mediaHtml = (media) => {
@@ -796,7 +815,7 @@
           return `<figure class="drawer-media"><img src="${src}" alt="${cap}" loading="lazy" /><figcaption>${cap}${credit ? " · " + credit : ""}${link ? " · " + link : ""}</figcaption></figure>`;
         })
         .join("");
-      return `<p class="section-title">Portraits &amp; lieux</p><div class="drawer-media-grid">${figs}</div>`;
+      return `<p class="section-title">${escapeHtml(tr("Portraits & lieux"))}</p><div class="drawer-media-grid">${figs}</div>`;
     };
 
     const linkListHtml = (items, title) => {
@@ -816,9 +835,11 @@
       return `<p class="section-title">${title}</p><ul class="source-list">${lis}</ul>`;
     };
 
+    const occupationText = inEnglish() ? PingonI18n.person(p.id, "occupation") : "";
     const occupation = p.occupation
-      ? `<p class="drawer-occupation">${escapeHtml(readableLabel(p.occupation))}</p>`
+      ? `<p class="drawer-occupation">${escapeHtml(occupationText || readableLabel(p.occupation))}</p>`
       : "";
+    const summaryText = (inEnglish() && PingonI18n.person(p.id, "summary")) || readableLabel(String(p.summary || tr("Notice à compléter.")));
 
     drawer.innerHTML = `
       <h2>${escapeHtml(displayName(p))}</h2>
@@ -826,30 +847,30 @@
       <div class="pill-list">
         <span class="pill">${escapeHtml(branchOf(p.branch))}</span>
         ${(p.tags || []).map((tag) => `<span class="pill">${escapeHtml(readableLabel(tag))}</span>`).join("")}
-        ${conflicts.length ? `<span class="pill conflict-pill">conflit</span>` : ""}
+        ${conflicts.length ? `<span class="pill conflict-pill">${escapeHtml(tr("conflit"))}</span>` : ""}
       </div>
-      <p class="section-title">Faits datés</p>
-      <table class="facts"><thead><tr><th>Fait</th><th>Date</th><th>Lieu</th><th>Source</th></tr></thead><tbody>${facts}</tbody></table>
+      <p class="section-title">${escapeHtml(tr("Faits datés"))}</p>
+      <table class="facts"><thead><tr><th>${escapeHtml(tr("Fait"))}</th><th>${escapeHtml(tr("Date"))}</th><th>${escapeHtml(tr("Lieu"))}</th><th>${escapeHtml(tr("Source"))}</th></tr></thead><tbody>${facts}</tbody></table>
       ${conflictHtml}
-      <p class="section-title">Notice</p>
-      ${readableLabel(String(p.summary || "Notice à compléter."))
+      <p class="section-title">${escapeHtml(tr("Notice"))}</p>
+      ${summaryText
         .trim()
         .split(/\n\s*\n/)
         .map((para) => `<p class="summary">${escapeHtml(para.trim())}</p>`)
         .join("")}
       ${mediaHtml(p.media)}
-      ${rel(parents, "Parents")}
-      ${rel(spouses, "Union")}
-      ${rel(children, "Enfants")}
-      ${linkListHtml(p.possessions, "Maisons &amp; possessions")}
-      ${linkListHtml(p.companies, "Entreprises")}
-      ${linkListHtml(p.links, "Articles, wikis &amp; PDF")}
+      ${rel(parents, tr("Parents"))}
+      ${rel(spouses, tr("Union"))}
+      ${rel(children, tr("Enfants"))}
+      ${linkListHtml(p.possessions, tr("Maisons & possessions"))}
+      ${linkListHtml(p.companies, tr("Entreprises"))}
+      ${linkListHtml(p.links, tr("Articles, wikis & PDF"))}
       ${sourceHtml(p.sources)}
       <div class="btn-row">
-        <a class="btn" href="personnes.html#${escapeHtml(p.id)}">Fiche personnes</a>
-        <a class="btn btn-ghost" href="recherche.html?view=pieces">Voir les pièces</a>
-        <a class="btn btn-ghost" href="personnes.html">Archive dossiers</a>
-        <a class="btn btn-ghost" href="monographie.html">Lire la monographie</a>
+        <a class="btn" href="personnes.html#${escapeHtml(p.id)}">${escapeHtml(tr("Fiche personnes"))}</a>
+        <a class="btn btn-ghost" href="recherche.html?view=pieces">${escapeHtml(tr("Voir les pièces"))}</a>
+        <a class="btn btn-ghost" href="personnes.html">${escapeHtml(tr("Archive dossiers"))}</a>
+        <a class="btn btn-ghost" href="monographie.html">${escapeHtml(tr("Lire la monographie"))}</a>
       </div>
     `;
     drawer.querySelectorAll("[data-goto]").forEach((btn) => {
@@ -891,6 +912,7 @@
   }
 
   async function init() {
+    if (window.PingonI18n) await PingonI18n.ready;
     try {
       const res = await fetch("data/family.json", { cache: "no-store" });
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
@@ -930,7 +952,7 @@
       }
     } catch (err) {
       drawer.innerHTML = `<p class="empty">Impossible de charger l’arbre (${escapeHtml(err.message)}).</p>`;
-      setStatus("Erreur de chargement");
+      setStatus(tr("Erreur de chargement"));
     }
   }
 
