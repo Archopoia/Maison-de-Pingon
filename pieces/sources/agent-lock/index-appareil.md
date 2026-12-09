@@ -2,7 +2,7 @@
 
 ## Salles & densification (XVe–XVIIe)
 
-- `../salles-aranc-xve-xviie.md` (ex-pourquoi-lacune, reframé)
+- `../salles-aranc-xve-xviie.md` (inventaire de cotes)
 - `../dig-ad-ain-gap-1424-1644-2026-12-08.md`
 - `../vieu-1725-lacune-note.md`
 - `../chaine-agnatique-etat-2026-12-02.md`
