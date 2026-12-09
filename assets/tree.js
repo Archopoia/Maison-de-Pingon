@@ -890,7 +890,11 @@
         selectPerson(hash, false);
         requestAnimationFrame(() => fitView());
       } else {
-        selectPerson("emmanuel-philibert", false);
+        // bare load: open on the Aix stem (Henry 1225), whole house still visible
+        ["henry-aix-1225", "bermond-aix-1332", "jean-1295"].forEach((id) => {
+          if (byId[id]) openAncestors(id, openIds);
+        });
+        selectPerson("henry-aix-1225", false);
       }
     } catch (err) {
       drawer.innerHTML = `<p class="empty">Impossible de charger l’arbre (${escapeHtml(err.message)}).</p>`;
@@ -899,6 +903,14 @@
   }
 
   searchInput?.addEventListener("input", () => renderTree());
+  document.getElementById("btn-focus-aix")?.addEventListener("click", () => {
+    setBranches(["savoy-tradition", "aranc-medieval", "savoy"], "henry-aix-1225");
+    ["henry-aix-1225", "bermond-aix-1332", "jean-1295", "nicolas-aix"].forEach((id) => {
+      if (byId[id]) openAncestors(id, openIds);
+    });
+    renderTree();
+    requestAnimationFrame(fitView);
+  });
   document.getElementById("btn-focus-aranc")?.addEventListener("click", () => {
     setBranches(["aranc", "collateral"], "augustin-1761");
     requestAnimationFrame(fitView);

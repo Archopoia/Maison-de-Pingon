@@ -2,9 +2,9 @@
 
 *Synthèse décembre 2026, **texte intégral restauré** (voix du 9 XII 2026). Pièces Guichenon H 97, arrêt 1779, Malte 1548–49, Treccani, Blasonario, digs Aranc. Règle : maximiser l’information sourcée ; distinguer faits, actes et pistes ; **Aix est la souche** ; Malte / La Motte / Aranc sont le bras bugiste–savoisien.*
 
-Récit web : [`monographie.html`](monographie.html). Chapitres tirés de l’archive (Aix, lieux et offices, village à côté de la ligne) : [`chapitres.html`](chapitres.html).
+Récit web : [`monographie.html#antiquite`](monographie.html#antiquite) — **spine chronologique** (Henry 1225 → bras Bugey–Savoie → vivants), sans onglets qui cachent. Chapitres : [`chapitres.html`](chapitres.html).
 
-**Une souche, un bras.** (1) Généalogie officielle 27-23 / Filiberto / arrêt 1779 - **souche aixoise** (Henry 1225, Bermond Equessery 1332, Louis & Peyret Germi 1337, Guillaume). (2) Preuves de Malte / La Motte / Aranc - ancrage de terrain de la cadette savoisienne. Les deux se complètent ; le second n’efface pas le premier.
+**Une souche, un bras.** (1) Généalogie officielle 27-23 / Filiberto / arrêt 1779 - **souche aixoise** (Henry 1225, Bermond Equessery 1332, Louis & Peyret Germi 1337, Guillaume). (2) Preuves de Malte / La Motte / Aranc - ancrage de terrain de la cadette savoisienne. Les deux se complètent ; le second n’efface pas le premier. Le site public **ouvre sur (1)**.
 
 ---
 

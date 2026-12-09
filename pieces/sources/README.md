@@ -1,11 +1,12 @@
 # Sources PDF / articles - catalogue
 
-Mise à jour : 9 déc. 2026, ~11h15 (Europe/Paris) - `#xxe` Laureline/Hugues + Denis/Dominique retirés du récit (archivés).
+Mise à jour : 9 déc. 2026, ~11h20 (Europe/Paris) - récit chronologique Aix-first (UI).
 
 ## Colligés (notes dans ce dossier)
 
 | Source | Lien | Note locale |
 |--------|------|-------------|
+| Restructuration récit chrono Aix-first | UI 9 XII 2026 | [`archive-journal.html#recit-chrono-aix-2026-12-09`](archive-journal.html#recit-chrono-aix-2026-12-09) · `monographie.html#antiquite` · toast `latest-changes.json` |
 | Voix Filiberto souche Aix + bio maison | instruction 9 XII 2026 | [`voix-filiberto-souche-aix-2026-12-09.md`](voix-filiberto-souche-aix-2026-12-09.md) · AGENTS règle 3 · fiches `#emmanuel-philibert` |
 | Brouillons reproduction 8 XII | Gmail drafts | [`demandes-reproduction-2026-12-08.md`](demandes-reproduction-2026-12-08.md) — **pas d’envoi** |
 | Salles Aranc XVe–XVIIe | densification 9 XII | [`salles-aranc-xve-xviie.md`](salles-aranc-xve-xviie.md) · ancre `#lacune-1424-1644` |

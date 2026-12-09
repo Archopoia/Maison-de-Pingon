@@ -15,10 +15,17 @@
 <meta property="og:description" content="Maison de Pingon : récit familial sourcé - souche aixoise, Aranc, Cusy–Prangin, arbre, personnes et archive des pièces." />
 <meta property="og:url" content="https://archopoia.github.io/Maison-de-Pingon/monographie.html" />
 <meta property="og:image" content="https://archopoia.github.io/Maison-de-Pingon/pieces/aesthetics/blason-pingon-commons-500.png" />
-<meta http-equiv="refresh" content="0; url=monographie.html" />
-<script>location.replace("monographie.html"+location.search+location.hash);</script>
+<meta http-equiv="refresh" content="0; url=monographie.html#antiquite" />
+<script>
+(function () {
+  var q = location.search || "";
+  var h = location.hash || "#antiquite";
+  if (!location.hash) h = "#antiquite";
+  location.replace("monographie.html" + q + h);
+})();
+</script>
 </head>
 <body>
-<p><a href="monographie.html">Maison de Pingon</a></p>
+<p><a href="monographie.html#antiquite">Maison de Pingon</a></p>
 </body>
 </html>

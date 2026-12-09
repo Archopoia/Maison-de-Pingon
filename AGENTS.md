@@ -53,9 +53,9 @@ The house line the site follows is Aix → Aranc → bras savoisien → cadette 
 
 | Path | Role |
 |------|------|
-| `monographie.html` | Récit (tabs Savoie / Aranc). Anchors: `#antiquite`, `#aranc`, `#mariage-1789`, `#belley-1906`, `#ecuyer-1790`, `#anf`, … Do not break the tab maps (`#aranc` opens the Aranc panel). |
+| `monographie.html` | Récit **chronologique** (Aix 1225 → vivants), une seule page sans panneaux qui cachent. Ancres : `#antiquite` (souche), `#medieval`, `#savoy` / `#savoie`, `#dole`, `#aranc`, `#mariage-1789`, `#belley-1906`, `#ecuyer-1790`, `#collateral`, `#connexions`, … Les hash (`#aranc`, `#antiquite`, …) **scrollent** vers la section ; ne pas les casser. Ouverture par défaut : `#antiquite`. |
 | `chapitres.html` | Récits complémentaires, liés du récit et de la nav : `#aix` (Nostredame, Memorie 1792, 1566, Pigono, Pignone, BnF), `#toponymie` (Pingon La Motte, Pigonnet/Roi René, Mollard Pingon, `#pinget`, `#archives-lieu` AD13/AD73/Gros, Arpingon, Begnins/*Binningos*, Pionneins, parallèles), `#lieux` (châtellenies, offices, Malte/Feuillets, Gaspard, Givors, Jura), `#village` (praticiens, BMS, REGAIN, XXe), `#armes-lieux`. |
-| `arbre.html` | Canvas pan/zoom, all lines |
+| `arbre.html` | Canvas pan/zoom, all lines visible by default ; Focus Aix / Aranc / Savoie ; bare load selects Henry d’Aix |
 | `personnes.html` | Annuaire ↔ `arbre.html#id`. Right-hand fiche (`#people-detail`) sticks under the header while the roster scrolls - do not put `overflow: hidden` back on `.people-app` (pins the fiche to the list). |
 | `recherche.html` | **Archive** publique = **Pièces only** (galleries). Journal / Log → `pieces/sources/archive-journal.html` (**agent-only**) |
 | `archive.html` | Alias → `recherche.html` |
