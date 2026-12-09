@@ -89,6 +89,10 @@
 3. Gamillscheg *Romania Germanica* III index *Bin-*, *Bing-*, *Pin-*, *Ping-*.
 4. DHS / Galbreath : lien seigneurial Begnins ↔ **Prangins** (dates, branches) vs titres Pingon de Prangin.
 
+## Addendum 9 déc. 2026 - lecture **soutien** (maison)
+
+Ne pas lire ce dig comme un rejet de l’origine burgonde. Il écarte seulement : (1) le faux ethnonymé « Bingingi », (2) une loi B→P *burgonde→FP* non sourcée, (3) Begnins *renommé* Pingon. **Ce qui reste, et qu’il faut porter :** hypocoristique *Bingo/*Pingo* + *-on* sur le terrain Sapaudia ; B/P déjà dans Bottens / Bournens / Billens / Possens (Jaques) ; adjacency Prangin. Dossier **pour** : [`dig-burgond-pingon-support-2026-12-09.md`](dig-burgond-pingon-support-2026-12-09.md) · récit [`chapitres.html#begnins`](../../chapitres.html#begnins).
+
 ## Sources
 
 - Henry Suter, glossaire B : Begnins / *Bingins* / *\*Binningos* - <http://henrysuter.ch/glossaires/topoB1.html>

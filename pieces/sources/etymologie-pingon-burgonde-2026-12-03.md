@@ -9,7 +9,7 @@
    - **Toponyme** *Pingon* (château / lieu, paroisse de La Motte, Chambéry) → nom de maison savoisienne (Malte 1548–49).
    - **Romance méridionale** *pinha / pinhon / pignon / Pigono / Pignone* (« pomme de pin ») - sémantique parlante côté Aix / Naples.
    - **Francoprovençal** *pinjon* (= pigeon) - étymologie Geneanet pour *Pingeon / Pingon / Pinjon* de l’Ain ; collatéraux villageois (*Pigoz*, *Pinjon*) ; **ne colle pas bien** à la latinisation savoisienne *Pingonius / Pingone* (g dur).
-3. **Burgonde est-germanique → Pingon** : **spéculatif, non sourcé**. La langue burgonde est morte vers la fin du VIe s. ; la noblesse savoisienne « issue des Burgondes » au sens médiéval = aristocratie du **royaume de Bourgogne** déjà **romane**, pas des locuteurs est-germaniques du XIIIe s.
+3. **Burgonde est-germanique → Pingon** : **soft soutenue** (9 XII 2026). Pas de charte *Bingo* - attendu après mort de la langue (fin VIe). Levier : hypocoristique *Bingo/*Pingo* + *-on* ; B↔P déjà dans le corpus *-ingôs* (Bottens/Poto, Possens…) ; géographie Sapaudia = terrain Pingon. Voir [`dig-burgond-pingon-support-2026-12-09.md`](dig-burgond-pingon-support-2026-12-09.md). Le *regnum Burgundiae* médiéval = aussi mémoire politique romane - couche parallèle, pas rivale.
 
 ---
 
