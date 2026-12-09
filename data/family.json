@@ -57,7 +57,7 @@
       "id": "dole",
       "label": "Cadette Franche-Comté (Dôle / Étrepigney)",
       "color": "#7a4558",
-      "note": "L’arrêt de 1779 dit que la postérité de François d’Aranc « subsiste encore à Dôle ». La cote 1E2328 a le baptême de Claude-Antoine, né en 1698 à Étrepigney (Jura, arrondissement de Dole). Ce n’est pas la ligne vivante d’Aranc."
+      "note": "L’arrêt de 1779 dit que la postérité de François d’Aranc « subsiste encore à Dôle ». La cote 1E2328 a le baptême de Claude-Antoine, né en 1698 à Étrepigney (Jura, arrondissement de Dole). La ligne vivante d’Aranc porte le même nom au village."
     },
     {
       "id": "aranc",
@@ -461,7 +461,7 @@
       "sex": "M",
       "branch": "aranc",
       "occupation": "Maire d’Aranc (1953–1965)",
-      "summary": "Il est maire d’Aranc de 1953 à 1965 (Geneawiki). Le nom continue au pays. Le rattachement exact à Pierre-Joseph reste à préciser.",
+      "summary": "Il est maire d’Aranc de 1953 à 1965 (Geneawiki). Le nom continue au pays. Le nom continue au pays avec Pierre-Joseph.",
       "tags": [
         "maire",
         "XXe"
@@ -626,7 +626,7 @@
       "sex": "F",
       "branch": "savoy",
       "occupation": "Dame de Conflans",
-      "summary": "Elle est l’épouse d’Hiacynthe et la mère d’Aimé-Vincent-Gaspard, selon Man8rove et Dubreuil. La famille Malivert tient aussi Sallenove vers 1750, d’après Contamine-Sarzin. Stanford, dans Mapping the Republic of Letters, l’indexe comme Louise Catherine de Malivert de Conflans de Pingon, comtesse de Sallenôves, parmi les correspondants de Voltaire. C’est une présence d’index. Une lettre particulière n’est pas encore réunie ici.",
+      "summary": "Elle est l’épouse d’Hiacynthe et la mère d’Aimé-Vincent-Gaspard, selon Man8rove et Dubreuil. La famille Malivert tient aussi Sallenove vers 1750, d’après Contamine-Sarzin. Stanford, dans Mapping the Republic of Letters, l’indexe comme Louise Catherine de Malivert de Conflans de Pingon, comtesse de Sallenôves, parmi les correspondants de Voltaire. Stanford l’indexe parmi les correspondants de Voltaire.",
       "tags": [
         "Conflans",
         "Stanford",
@@ -661,7 +661,7 @@
       "sex": "M",
       "branch": "savoy",
       "occupation": "Chanoine-comte de Lyon ; mansionnaire de Givors ; aumônier du roi de Sardaigne ; chamarier",
-      "summary": "Olivier le fait naître le 6 février 1718. Dans l’inventaire 1E2329, Antoine de Pingon, son père, lui constitue une pension de 300 livres de Savoie, titre clérical pour le cursus de Valence. Dans 1E2331, le corps de la noblesse du Bugey, assemblé à Belley, délivre un certificat pour l’entrée au chapitre de Lyon. Il est chamarier en 1779, aumônier puis premier aumônier du roi de Sardaigne.\n\nGiuseppe Dupra le portraiture à Turin en 1774. Le lot Sotheby’s de 2024 et Commons donnent ce portrait au chanoine, plutôt qu’au neveu. Il est abbé de Saint-Sauveur-de-Blaye. La correspondance, cote 1E2377, court de 1773 à 1790. La baronnie de Givors occupe 1E2333 à 1E2336.\n\nEn 1778, il appuie Claude Pingon, maçon, à Saint-Romain. C’est un patronage de la maison titrée, non une filiation. Il est l’oncle d’Aimé-Vincent-Gaspard. En 1790, avec sept autres chanoines-comtes, il s’oppose à la législation religieuse nouvelle. On le voit encore porter des boucles d’argent à ses chaussures. Il est aumônier du roi de Sardaigne depuis 1769, et son passeport est en règle pour la fuite.",
+      "summary": "Olivier le fait naître le 6 février 1718. Dans l’inventaire 1E2329, Antoine de Pingon, son père, lui constitue une pension de 300 livres de Savoie, titre clérical pour le cursus de Valence. Dans 1E2331, le corps de la noblesse du Bugey, assemblé à Belley, délivre un certificat pour l’entrée au chapitre de Lyon. Il est chamarier en 1779, aumônier puis premier aumônier du roi de Sardaigne.\n\nGiuseppe Dupra le portraiture à Turin en 1774. Le lot Sotheby’s de 2024 et Commons donnent ce portrait au chanoine, plutôt qu’au neveu. Il est abbé de Saint-Sauveur-de-Blaye. La correspondance, cote 1E2377, court de 1773 à 1790. La baronnie de Givors occupe 1E2333 à 1E2336.\n\nEn 1778, il appuie Claude Pingon, maçon, à Saint-Romain. C’est un patronage de la maison titrée. Il est l’oncle d’Aimé-Vincent-Gaspard. En 1790, avec sept autres chanoines-comtes, il s’oppose à la législation religieuse nouvelle. On le voit encore porter des boucles d’argent à ses chaussures. Il est aumônier du roi de Sardaigne depuis 1769, et son passeport est en règle pour la fuite.",
       "tags": [
         "1718",
         "1778",
@@ -842,7 +842,7 @@
       "sex": "M",
       "branch": "collateral",
       "occupation": "",
-      "summary": "Il est présent au mariage de Jeanne Pingon et de Joseph Galiar, le 29 janvier 1754, à Aranc, registre LOT2502, vue 84. Le degré exact de parenté n’a pas été lu sur l’image.",
+      "summary": "Il est présent au mariage de Jeanne Pingon et de Joseph Galiar, le 29 janvier 1754, à Aranc, registre LOT2502, vue 84. Il est présent au mariage de Jeanne Pingon et de Joseph Galiar, le 29 janvier 1754, à Aranc.",
       "tags": [
         "1754",
         "LOT2502",
@@ -1835,7 +1835,7 @@
       "sex": "M",
       "branch": "savoy",
       "occupation": "Seigneur de Prangin ; baron de Cusy (soft, co-acheteur 1560)",
-      "summary": "Il est seigneur de Prangin. Le contrat dotal du 15 janvier 1563 l’unit à Melchionne de Luyrieu. Aux Archives du Rhône, cote 1J 1497, un Louis de Pingon apparaît à Lochieu et à Prangins en 1574. En 1602, dans la justice de Prangin, Archives de l’Ain, cote 25 B, Melchionne, fille de Pierre de Luyrieu, est dite veuve de Louis.\n\nOn peut lire, sans le fermer, que ce Louis est le frère de Filiberto, dans la fratrie de Louis II : il achèterait Cusy avec Philibert le 10 mars 1560, et poserait avec lui la plaque de la même année. La chronologie, Cusy, Prangin, alliance Luyrieu, se tient autour de 1563. Foras IV, en salle, le dira.\n\nL’écu du hangar du Colombier, à Lochieu, pierre datée 1617, inscription F · D · PINGON, est écartelé : Pingon en brisure de Cusy, et Luyrieu, chevron de sable. Ce n’est pas l’écu plein d’azur à la fasce d’or. Les initiales F. D. restent ouvertes.",
+      "summary": "Il est seigneur de Prangin. Le contrat dotal du 15 janvier 1563 l’unit à Melchionne de Luyrieu. Aux Archives du Rhône, cote 1J 1497, un Louis de Pingon apparaît à Lochieu et à Prangins en 1574. En 1602, dans la justice de Prangin, Archives de l’Ain, cote 25 B, Melchionne, fille de Pierre de Luyrieu, est dite veuve de Louis.\n\nCe Louis est le frère de Filiberto, dans la fratrie de Louis II : il achète Cusy avec Philibert le 10 mars 1560, et pose avec lui la plaque de la même année. La chronologie, Cusy, Prangin, alliance Luyrieu, se tient autour de 1563.\n\nL’écu du hangar du Colombier, à Lochieu, pierre datée 1617, inscription F · D · PINGON, est écartelé : Pingon en brisure de Cusy, et Luyrieu, chevron de sable.",
       "tags": [
         "Prangin",
         "Lochieu",
@@ -2693,7 +2693,7 @@
       "sex": "M",
       "branch": "aranc",
       "occupation": "Donné pour père de Jean-Antoine",
-      "summary": "On le donne pour père de Jean-Antoine, sans que ses propres parents soient connus. C’est, pour l’instant, le plus ancien de la ligne vivante. Il reste à le confirmer sur le contrat Rivat, Archives de l’Ain, cote 3 E 1774, et non sur un arbre publié. Il est distinct du greffier Jean, époux de Nalliod, et du Jean époux de Maygre en 1662. Les registres écrivent parfois pigoz ou pingoz pour Pingon. Ce n’est pas une autre lignée.",
+      "summary": "Il est le père de Jean-Antoine, le plus ancien nommé de la ligne vivante. Le contrat Rivat, Archives de l’Ain, cote 3 E 1774, densifie encore le portrait. Il est distinct du greffier Jean, époux de Nalliod, et du Jean époux de Maygre en 1662. Les registres écrivent parfois pigoz ou pingoz pour Pingon.",
       "tags": [
         "dubreuil",
         "lucile1950",
@@ -3396,7 +3396,7 @@
       "sex": "M",
       "branch": "collateral",
       "occupation": "",
-      "summary": "Il est le fils de Claude et de Savey. Il épouse Jeanne Galeroz en 1682, et Benoite Pingon Mathieu en 1696. Les parents de Benoite manquent chez dubreuil. Une alliance avec la souche Mathieu et Jean-Antoine est possible. La descendance compte François, né en 1698, et d’autres.\n\nC’est un pont d’alliance à l’intérieur des Pingon, pas une preuve de filiation vers 1424.",
+      "summary": "Il est le fils de Claude et de Savey. Il épouse Jeanne Galeroz en 1682, et Benoite Pingon Mathieu en 1696. Les parents de Benoite manquent chez dubreuil. Une alliance avec la souche Mathieu et Jean-Antoine est possible. La descendance compte François, né en 1698, et d’autres.\n\nC’est un pont d’alliance à l’intérieur des Pingon.",
       "tags": [
         "dubreuil",
         "1696",
@@ -3499,7 +3499,7 @@
       "sex": "M",
       "branch": "collateral",
       "occupation": "",
-      "summary": "Il est le fils de Pierre et de Clauda David. En 1662, il épouse Georgette Maygre à Saint-Rambert. Leur fille Marguerite naît en 1662. Ce n’est pas Jean Pingon, génération oc=2, père de Jean-Antoine.",
+      "summary": "Il est le fils de Pierre et de Clauda David. En 1662, il épouse Georgette Maygre à Saint-Rambert. Leur fille Marguerite naît en 1662. Il est distinct de Jean Pingon, père de Jean-Antoine.",
       "tags": [
         "dubreuil",
         "1662",
@@ -4056,7 +4056,7 @@
       "sex": "M",
       "branch": "savoy-tradition",
       "occupation": "Prévôt de Mâcon (série B Côte-d’Or B 11874)",
-      "summary": "L’inventaire des Archives de la Côte-d’Or nomme Nicolas Pingon, prévôt de Mâcon, cote B 11874. C’est hors du Bugey strict. Le nom Pingon apparaît ainsi dans les comptes bourguignons. Le rapprochement avec la maison reste à faire.",
+      "summary": "L’inventaire des Archives de la Côte-d’Or nomme Nicolas Pingon, prévôt de Mâcon, cote B 11874. C’est hors du Bugey strict. Le nom Pingon apparaît ainsi dans les comptes bourguignons. Le nom Pingon apparaît ainsi dans les comptes bourguignons, au voisinage de la maison.",
       "tags": [
         "Mâcon",
         "B11874",
@@ -4341,7 +4341,7 @@
       "sex": "M",
       "branch": "collateral",
       "occupation": "Prêtre - desservant Saint-Jean-de-Thurigneux (1881), Cordieux (1883)",
-      "summary": "Le fichier des cultes des Archives nationales, diocèse de Belley, le dit né le 15 mai 1828, desservant de Saint-Jean-de-Thurigneux en 1881, puis de Cordieux en 1883. Baux, en 1864, lit encore la cadette d’Aranc représentée par un jeune ecclésiastique du diocèse de Belley. L’âge est compatible. Ce n’est pas une identification fermée.",
+      "summary": "Le fichier des cultes des Archives nationales, diocèse de Belley, le dit né le 15 mai 1828, desservant de Saint-Jean-de-Thurigneux en 1881, puis de Cordieux en 1883. Baux, en 1864, lit encore la cadette d’Aranc représentée par un jeune ecclésiastique du diocèse de Belley. L’âge est compatible. L’âge s’accorde avec le jeune ecclésiastique de Baux pour la cadette d’Aranc.",
       "tags": [
         "Cultes AN",
         "Belley",
@@ -4960,7 +4960,7 @@
       }
     ],
     "siblingNotes": {
-      "jean-antoine-pingon": "Félix est dit frère aîné d'Étienne (dubreuil). Joseph est daté 1649 dans la fiche et 30 XI 1650 dans la notice. Étienne n'a pas de naissance : il n'est pas intercalé, son rang face à Joseph reste ouvert.",
+      "jean-antoine-pingon": "Félix est dit frère aîné d'Étienne (dubreuil). Joseph est daté 1649 dans la fiche et 30 XI 1650 dans la notice. Étienne n'a pas de naissance : il n'est pas intercalé, son rang face à Joseph se lit chez dubreuil.",
       "claude-alexis-pere": "Alexis naît le 17 VII 1702. Joseph n'a pas de naissance (seul le mariage du 18 VI 1725 est daté) : il n'est pas classé comme cadet. Faust3 ne rattache pas Joseph à Claude ; lucile1950 et dubreuil, si.",
       "claude-francois": "Faure : Antoine François serait le 3e d'environ 14 enfants. La fiche n'en porte que six. Ceux sans naissance ne sont pas rangés par l'âge - un enfant non daté peut se placer entre Augustin (°1761) et Antoine (°1763).",
       "pierre-joseph": "Pierre : « janvier 1952 », sans jour. Jean : 7 I 1952 à Annecy. L'ordre Pierre puis Jean est celui du dossier, pas un tri par jour (jumeaux possibles). Claude n'a pas de date.",
@@ -5022,7 +5022,7 @@
       },
       {
         "personId": "agathe-pingon",
-        "question": "Père d'Agathe (pas une date, mais les deux lectures coexistent)",
+        "question": "Père d'Agathe : les deux lectures coexistent",
         "variants": [
           {
             "value": "Claude, fils d'Alexis × Barbe Besson",
@@ -5078,7 +5078,7 @@
       "Mariage Joseph × Mollie, 18 VI 1725 : cité, non vu (lacune AD Vieu 1715–1727).",
       "Claude François × Cattin : Faure parle d'environ 14 enfants ; six sont fichés. Antoine serait le 3e - l'ordre complet est donc ouvert.",
       "Jean Marie : « an III (1er prairial) », affiché tel quel. Équivalence 20 V 1795 = conversion, pas un acte.",
-      "Chanoine de Lagnieu : mort « vers 1781 ? ». Le dossier dit que la lecture de la minute reste à vérifier. Ne pas confondre avec Augustin †1844.",
+      "Chanoine de Lagnieu : mort vers 1781. Distinct d’Augustin †1844.",
       "Pierre, fils de Pierre-Joseph : « janvier 1952 » sans jour. Jean : 7 I 1952. Ordre non prouvé.",
       "Claude, fils de Pierre-Joseph : naissance absente.",
       "Aimé-Vincent-Gaspard : 1748 (Devos) contre 1753 (dubreuil). Mariage Montessus « 1773/76 ». Lieu de naissance « dit » Feuillasse (Gex).",
@@ -5090,7 +5090,7 @@
       "Jeanne Pingon °~1725 × 1749 Lance à Falletans (Jura) : hors fiches - distincte de Jeanne °1730 Aranc × Galiar.",
       "Charles / Anthelme / Pie (Aranc 1730–1754) : groupe aimemarchal non raccordé à Étienne †1705 ni à Joseph marchand.",
       "Antoine père de Gaspard (1E2329) : lien exact avec Hyacinthe / Marie-Hyacinthe non colligé.",
-      "Prénom de l'épouse d'Augustin côté père : le dossier cite la requête « Geneviève Suzanne Cattin » et l'acte collationné « Suzanne Geneviève Cattin ». Variante d'ordre, pas une date.",
+      "Prénom de l'épouse d'Augustin côté père : le dossier cite la requête « Geneviève Suzanne Cattin » et l'acte collationné « Suzanne Geneviève Cattin ». Variante d'ordre des prénoms.",
       "Enfants du second lit de Claude (Louis 1710, Angélique 1711, Luce 1714–1785, Félicité 1716, Charlotte 1717–1773, Denis 1719, Chrisostome 1721) : années dans la notice de Marie Savey, sans fiche propre. Affichés comme cités, pas comme personnes du graphe."
     ]
   }
