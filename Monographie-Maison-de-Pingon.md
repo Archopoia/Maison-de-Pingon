@@ -11,7 +11,9 @@ Récit web : [`monographie.html#antiquite`](monographie.html#antiquite) — **sp
 
 ## En une phrase
 
-Les Pingon de Savoie sont la **cadette** de Pingon d’Aix : maison noble au service ducal (Chambéry, Genevois, Cusy, Prangin), ancrée à **Aranc** et à **La Motte**, portée au XVIᵉ siècle par **Filiberto**, qui tient et transmet la souche (Henry 1225) que Guichenon et l’arrêt 1779 enregistrent avec dates et notaires. Les Pignone de Naples restent un dossier parallèle.
+Les Pingon de Savoie sont la cadette de Pingon d’Aix. C’est une maison noble au service du duc, à Chambéry, dans le Genevois, à Cusy et à Prangin, ancrée à Aranc et à La Motte. Au XVIᵉ siècle, Filiberto tient et transmet la souche — Henry en 1225 — que Guichenon et l’arrêt de 1779 enregistrent avec des dates et des notaires.
+
+Les Pignone de Naples restent un dossier parallèle. On ne les fond pas dans la maison.
 
 ---
 

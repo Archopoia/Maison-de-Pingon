@@ -804,7 +804,11 @@
       <table class="facts"><thead><tr><th>Fait</th><th>Date</th><th>Lieu</th><th>Source</th></tr></thead><tbody>${facts}</tbody></table>
       ${conflictHtml}
       <p class="section-title">Notice</p>
-      <p>${escapeHtml(p.summary || "Notice à compléter.")}</p>
+      ${String(p.summary || "Notice à compléter.")
+        .trim()
+        .split(/\n\s*\n/)
+        .map((para) => `<p class="summary">${escapeHtml(para.trim())}</p>`)
+        .join("")}
       ${mediaHtml(p.media)}
       ${rel(parents, "Parents")}
       ${rel(spouses, "Union")}

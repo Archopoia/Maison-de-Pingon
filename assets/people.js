@@ -33,6 +33,31 @@
       .replaceAll('"', "&quot;");
   }
 
+  function summaryHtml(text) {
+    const raw = String(text || "").trim();
+    if (!raw) return `<p class="summary">Notice à compléter.</p>`;
+    return raw
+      .split(/\n\s*\n/)
+      .map((para) => `<p class="summary">${escapeHtml(para.trim())}</p>`)
+      .join("");
+  }
+
+  function sourcesHtml(sources) {
+    if (!sources || !sources.length) return "";
+    const items = sources
+      .map((s) => {
+        if (typeof s === "string") return `<li>${escapeHtml(s)}</li>`;
+        const label = escapeHtml(s.label || s.title || "Source");
+        const url = s.url ? String(s.url) : "";
+        if (url) {
+          return `<li><a href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer">${label}</a></li>`;
+        }
+        return `<li>${label}</li>`;
+      })
+      .join("");
+    return `<p class="section-title">Sources</p><ul class="source-list">${items}</ul>`;
+  }
+
   function displayName(p) {
     if (!p) return "";
     const part = p.particle ? `${p.particle} ` : "";
@@ -176,17 +201,13 @@
         <div class="pill-list">
           ${(p.tags || []).map((tag) => `<span class="pill">${escapeHtml(tag)}</span>`).join("")}
         </div>
-        <p class="section-title">Notice / faits</p>
-        <p>${escapeHtml(p.summary || "Notice à compléter.")}</p>
+        <p class="section-title">Notice</p>
+        ${summaryHtml(p.summary)}
         ${eventHtml}
         ${rel(parents, "Parents")}
         ${rel(spouses, "Unions")}
         ${rel(children, "Enfants")}
-        ${(p.sources || []).length
-          ? `<p class="section-title">Sources</p><p class="muted">${escapeHtml(
-              p.sources.join(" · ")
-            )}</p>`
-          : ""}
+        ${sourcesHtml(p.sources)}
         <div class="btn-row">
           <a class="btn" href="arbre.html#${escapeHtml(p.id)}">Voir dans l’arbre</a>
           <a class="btn btn-ghost" href="monographie.html">Récit</a>
@@ -279,7 +300,7 @@
           <p class="muted">${escapeHtml(yearSpan(p))}${
             p.place ? ` · ${escapeHtml(p.place)}` : ""
           }</p>
-          <p class="summary">${escapeHtml(p.summary || "")}</p>
+          ${summaryHtml(p.summary)}
           ${
             events.length
               ? `<ul class="feat-list compact">${events
@@ -337,6 +358,8 @@
       byId = Object.fromEntries(data.people.map((p) => [p.id, p]));
       data.branches.forEach((b) => activeBranches.add(b.id));
       renderChips();
+      const hashId = location.hash.replace(/^#/, "");
+      if (hashId && byId[hashId]) selectedId = hashId;
       renderList();
       applyHash();
       window.addEventListener("hashchange", applyHash);
