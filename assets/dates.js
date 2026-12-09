@@ -1,7 +1,8 @@
 /* Dates de l'arbre Pingon.
-   Affiche la forme enregistrée. Ne fabrique pas de millésime.
+   L'affichage écrit le mois en français. Il ne fabrique pas de millésime
+   et ne change pas la valeur enregistrée.
    Tri : naissance connue d'abord ; sans naissance = non intercalée.
-   « an III (1er prairial) » est converti seulement pour le tri (20 V 1795). */
+   « an III (1er prairial) » est converti seulement pour le tri (20 mai 1795). */
 (function (root, factory) {
   const api = factory();
   if (typeof module !== "undefined" && module.exports) module.exports = api;
@@ -11,11 +12,20 @@
     I: 1, II: 2, III: 3, IV: 4, V: 5, VI: 6,
     VII: 7, VIII: 8, IX: 9, X: 10, XI: 11, XII: 12,
   };
-  const ROMAN_BY_MONTH = [null, "I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X", "XI", "XII"];
   const FR_MONTH = [
     null, "janvier", "février", "mars", "avril", "mai", "juin",
     "juillet", "août", "septembre", "octobre", "novembre", "décembre",
   ];
+
+  function frenchifyRoman(s) {
+    return String(s).replace(
+      /(\d{1,2})\s+(XII|XI|X|IX|VIII|VII|VI|V|IV|III|II|I)\s+(\d{4})/gi,
+      (all, day, mon, year) => {
+        const name = FR_MONTH[ROMAN[mon.toUpperCase()]];
+        return name ? `${Number(day)} ${name} ${year}` : all;
+      }
+    );
+  }
 
   function formatDate(raw) {
     if (raw == null) return "";
@@ -23,16 +33,236 @@
     if (!s) return "";
     const iso = s.match(/^(\d{4})-(\d{2})-(\d{2})$/);
     if (iso) {
-      const month = ROMAN_BY_MONTH[Number(iso[2])];
-      if (!month) return s;
-      return `${Number(iso[3])} ${month} ${iso[1]}`;
+      const name = FR_MONTH[Number(iso[2])];
+      if (!name) return s;
+      return `${Number(iso[3])} ${name} ${iso[1]}`;
     }
     const ym = s.match(/^(\d{4})-(\d{2})$/);
     if (ym) {
       const name = FR_MONTH[Number(ym[2])];
       return name ? `${name} ${ym[1]}` : s;
     }
-    return s;
+    return frenchifyRoman(s);
+  }
+
+  function whenPhrase(raw) {
+    const shown = formatDate(raw);
+    if (!shown) return "";
+    if (/^\d{1,2} /.test(shown)) return `le ${shown}`;
+    if (/^(janvier|février|mars|avril|mai|juin|juillet|août|septembre|octobre|novembre|décembre) \d{4}$/i.test(shown)) return `en ${shown}`;
+    if (/^\d{4}$/.test(shown)) return `en ${shown}`;
+    if (/^\d{4}\s*[–-]\s*\d{4}$/.test(shown)) return `de ${shown.replace(/\s*[–-]\s*/, " à ")}`;
+    if (/^\d{4}\s*\/\s*\d{4}$/.test(shown)) {
+      const parts = shown.split(/\s*\/\s*/);
+      return `en ${parts[0]} ou ${parts[1]}`;
+    }
+    if (shown.startsWith("~")) return `vers ${shown.slice(1).trim()}`;
+    return shown;
+  }
+
+  const LOTS = {
+    2520: "le registre paroissial d’Aranc, 1787–1789",
+    2502: "le registre paroissial d’Aranc",
+    2497: "le registre paroissial d’Aranc",
+    2471: "le registre d’Aranc, 1643–1650",
+    2470: "le registre d’Aranc, 1641–1643",
+    114983: "les registres de Vieu, 1721–1726",
+  };
+
+  const NOTES = {
+    "Jean Pingon (plafond) : aucune date.":
+      "Jean Pingon est le plus ancien de cette ligne. Aucune date ne lui est connue.",
+    "Étienne : †1705 et mariage 1666, naissance absente. Rang face à Joseph (1649 / 1650) non fixé. Félix est l'aîné.":
+      "Étienne meurt en 1705 et se marie en 1666. Sa naissance n’est pas connue. Son rang face à Joseph, né en 1649 ou en 1650, n’est pas fixé. Félix est l’aîné.",
+    "Joseph marchand : naissance absente. Ordre face à Alexis (°17 VII 1702) non fixé.":
+      "Joseph le marchand n’a pas de date de naissance. On ne sait pas s’il est né avant ou après Alexis, né le 17 juillet 1702.",
+    "Marie Savey : naissance « vers 1677 ».":
+      "Marie Savey serait née vers 1677.",
+    "Mariage Claude × Marie Savey : seulement « après 1706 ».":
+      "Le mariage de Claude et de Marie Savey n’est daté que d’après 1706.",
+    "Mariage Joseph × Mollie, 18 VI 1725 : cité, non vu (lacune AD Vieu 1715–1727).":
+      "Le mariage de Joseph et de Mollie, le 18 juin 1725, est cité. L’acte n’a pas été revu : les Archives de l’Ain ont une lacune à Vieu de 1715 à 1727.",
+    "Claude François × Cattin : Faure parle d'environ 14 enfants ; six sont fichés. Antoine serait le 3e - l'ordre complet est donc ouvert.":
+      "Claude François et Cattin auraient eu environ quatorze enfants, selon Faure. Six sont sur les fiches. Antoine serait le troisième. L’ordre complet n’est pas connu.",
+    "Jean Marie : « an III (1er prairial) », affiché tel quel. Équivalence 20 V 1795 = conversion, pas un acte.":
+      "Jean Marie est daté de l’an III, le 1er prairial. Le 20 mai 1795 est la conversion de cette date, et non une seconde date d’acte.",
+    "Chanoine de Lagnieu : mort vers 1781. Distinct d’Augustin †1844.":
+      "Le chanoine de Lagnieu meurt vers 1781. On le distingue d’Augustin, mort en 1844.",
+    "Pierre, fils de Pierre-Joseph : « janvier 1952 » sans jour. Jean : 7 I 1952. Ordre non prouvé.":
+      "Pierre, fils de Pierre-Joseph, naît en janvier 1952, sans le jour. Jean naît le 7 janvier 1952. L’ordre entre eux n’est pas prouvé.",
+    "Claude, fils de Pierre-Joseph : naissance absente.":
+      "Claude, fils de Pierre-Joseph, n’a pas de date de naissance.",
+    "Aimé-Vincent-Gaspard : 1748 (Devos) contre 1753 (dubreuil). Mariage Montessus « 1773/76 ». Lieu de naissance « dit » Feuillasse (Gex).":
+      "Aimé-Vincent-Gaspard naît en 1748 selon Devos, et en 1753 selon l’arbre de Dubreuil. Le mariage avec Montessus est daté de 1773 ou de 1776. Le lieu de naissance est dit la Feuillasse, à Gex.",
+    "Gaspard chanoine : † « après 1790 ». Marie-Hyacinthe : † « après 1786? », naissance absente.":
+      "Gaspard, le chanoine, meurt après 1790. Marie-Hyacinthe meurt après 1786, et sa naissance n’est pas connue.",
+    "Pierre damoiseau : † « avant ~1424 ». François : † « après 1424 ».":
+      "Pierre, le damoiseau, meurt avant 1424 environ. François meurt après 1424.",
+    "Jean-Antoine : † « avant 1666 ». Mariage 1644 sans jour.":
+      "Jean-Antoine meurt avant 1666. Son mariage de 1644 n’a pas de jour.",
+    "Plusieurs unions sans date : Alexis × Louise Bied, Claude × Barbe Besson, Jean Marie × Rosalie, Jean-Louis × Henriette, Hyacinthe × Malyvert, Louis II × Chabeu (secondes noces), Aymé × Montmayeur, Anthelma Michaud.":
+      "Plusieurs unions n’ont pas de date : Alexis et Louise Bied, Claude et Barbe Besson, Jean Marie et Rosalie, Jean-Louis et Henriette, Hyacinthe et Malyvert, les secondes noces de Louis II et de Chabeu, Aymé et Montmayeur, Anthelma Michaud.",
+    "Requête 1906 (dossier) : un frère Pierre, mort en 1854, « aurait » été inscrit de Pingon. Pas de fiche - non ajouté.":
+      "La requête de 1906 dit qu’un frère Pierre, mort en 1854, aurait été inscrit de Pingon. Il n’a pas de fiche, et il n’a pas été ajouté.",
+    "Jeanne Pingon °~1725 × 1749 Lance à Falletans (Jura) : hors fiches - distincte de Jeanne °1730 Aranc × Galiar.":
+      "Jeanne Pingon, née vers 1725, épouse Lance en 1749 à Falletans, dans le Jura. Elle n’a pas de fiche. On la distingue de Jeanne, née en 1730 à Aranc, qui épouse Galiar.",
+    "Charles / Anthelme / Pie (Aranc 1730–1754) : groupe aimemarchal non raccordé à Étienne †1705 ni à Joseph marchand.":
+      "Charles, Anthelme et Pie, à Aranc entre 1730 et 1754, viennent d’un arbre en ligne. On ne les raccorde ni à Étienne, mort en 1705, ni à Joseph le marchand.",
+    "Antoine père de Gaspard (1E2329) : lien exact avec Hyacinthe / Marie-Hyacinthe non colligé.":
+      "Antoine, père de Gaspard, est dans la cote 1 E 2329. Le lien exact avec Hyacinthe ou Marie-Hyacinthe n’est pas encore établi par un acte.",
+    "Prénom de l'épouse d'Augustin côté père : le dossier cite la requête « Geneviève Suzanne Cattin » et l'acte collationné « Suzanne Geneviève Cattin ». Variante d'ordre des prénoms.":
+      "Le prénom de l’épouse d’Augustin, du côté du père, varie d’ordre. La requête dit « Geneviève Suzanne Cattin ». L’acte relu dit « Suzanne Geneviève Cattin ».",
+    "Enfants du second lit de Claude (Louis 1710, Angélique 1711, Luce 1714–1785, Félicité 1716, Charlotte 1717–1773, Denis 1719, Chrisostome 1721) : années dans la notice de Marie Savey, sans fiche propre. Affichés comme cités, pas comme personnes du graphe.":
+      "Les enfants du second lit de Claude, Louis en 1710, Angélique en 1711, Luce de 1714 à 1785, Félicité en 1716, Charlotte de 1717 à 1773, Denis en 1719 et Chrisostome en 1721, sont cités dans la notice de Marie Savey. Ils n’ont pas de fiche propre. On les montre comme cités, et non comme des personnes de l’arbre.",
+  };
+
+  function speakSource(raw) {
+    const original = String(raw ?? "").trim();
+    if (!original) return "";
+    if (NOTES[original]) return NOTES[original];
+    let text = frenchifyRoman(original);
+    const exact = {
+      "Arrêt 1779 OCR / preuve Malte 1560": "Arrêt de 1779 et preuve de Malte, 1560",
+      "à sourcer": "Source encore à trouver",
+      dubreuil: "L’arbre de Dubreuil",
+      lucile1950: "L’arbre de Lucile",
+      faust3: "L’arbre de Faust",
+      Man8rove: "Un arbre en ligne",
+      Geneanet: "Un arbre en ligne",
+      "BMS AD Ain FRAD001_EC LOT2520": "Registre paroissial d’Aranc, 1787–1789, aux Archives de l’Ain",
+      "tradition 27-23": "Généalogie officielle",
+      "arrêt 1779": "Arrêt de 1779",
+    };
+    if (exact[text]) return exact[text];
+    text = text
+      .replace(/Geneanet lucile1950/gi, "L’arbre de Lucile, sur Geneanet")
+      .replace(/Geneanet dubreuil/gi, "L’arbre de Dubreuil, sur Geneanet")
+      .replace(/Geneanet faust3/gi, "L’arbre de Faust, sur Geneanet")
+      .replace(/Geneanet db8912/gi, "une fiche d’arbre en ligne")
+      .replace(/La chaîne Geneanet remonte/g, "Les arbres en ligne remontent")
+      .replace(/\b(?:La |la )?fiche db8912\b/g, "une fiche de cet arbre")
+      .replace(/db8912, cité/g, "une fiche d’arbre en ligne, citée")
+      .replace(/\bdb8912\b/g, "une fiche d’arbre en ligne");
+    text = text
+      .replace(/\bLucile1950\b/gi, "l’arbre de Lucile")
+      .replace(/\bFaust3\b/gi, "l’arbre de Faust")
+      .replace(/(?<!de )\bDubreuil\b/g, "l’arbre de Dubreuil")
+      .replace(/(?<!de )\bdubreuil\b/g, "l’arbre de Dubreuil")
+      .replace(/l’arbre de Man8rove/g, "un arbre en ligne")
+      .replace(/(?<!de )\bMan8rove\b/g, "un arbre en ligne");
+    text = text.replace(/chez l’arbre de Lucile et l’arbre de Dubreuil/g, "dans l’arbre de Lucile et dans celui de Dubreuil");
+    text = text.replace(/\bLOT(\d+)(?:\s+vue\s+(\d+))?/g, (_, num, vue) => {
+      const base = LOTS[num] || "un registre des Archives de l’Ain";
+      return vue ? `${base}, vue ${vue}` : base;
+    });
+    text = text.replace(/(?<!sur )Geneanet\b/g, "un arbre en ligne");
+    text = text.replace(/Pour la collation des registres/g, "Pour lire les registres");
+    text = text.replace(/lien exact avec Hyacinthe \/ Marie-Hyacinthe non colligé/g, "le lien exact avec Hyacinthe ou Marie-Hyacinthe n’est pas encore établi par un acte");
+    text = text.replace(/acte collationné/g, "acte relu");
+    text = text.replace(/non colligé/g, "n’est pas encore établi par un acte");
+    text = text.replace(/colligé/g, "rapproché de l’acte");
+    text = text.replace(/collation/g, "lecture");
+    text = text.replace(/numéro de Sosa/g, "numéro d’arbre");
+    text = text.replace(/supersédé l’arbre de Faust/g, "lecture plus ancienne");
+    text = text.replace(/lecture l’arbre de Faust - non dessiné comme père/g, "l’arbre de Faust, qui ne le montre pas comme père");
+    text = text.replace(/lecture l’arbre de Faust, fils d’Alexis/g, "l’arbre de Faust en fait le fils d’Alexis");
+    text = text.replace(/à croiser avec /g, "à rapprocher de ");
+    text = text.replace(/à croiser /g, "à comparer avec ");
+    text = text.replace(/reste à vérifier/g, "n’est pas encore relue");
+    text = text.replace(/C’est à vérifier sur les registres/g, "Les registres ne l’ont pas encore confirmé");
+    text = text.replace(/C’est à vérifier sur l’acte/g, "L’acte ne l’a pas encore confirmé");
+    text = text.replace(/est à vérifier contre cette lacune/g, "ne comblent pas ce trou");
+    text = text.replace(/Il faut privilégier les registres de mairie et le registre complémentaire/g, "Le mariage se lit dans les registres de la mairie, et dans la copie qui en a été faite");
+    text = text.replace(/Il faut les distinguer sur l’acte/g, "L’acte les distingue : le prénom seul ne suffit pas");
+    text = text.replace(/Il faut le démêler d’Augustin, le cultivateur, mort en 1844/g, "On le distingue d’Augustin, le cultivateur, mort en 1844");
+    text = text.replace(/Il faut croiser les registres et les notaires d’Aranc au XVIIe siècle, pour une fusion éventuelle/g, "Les registres et les notaires d’Aranc au XVIIe siècle peuvent encore le rapprocher de la ligne, ou le laisser à part");
+    text = text.replace(/un arbre en ligne et l’arbre de Dubreuil/g, "un arbre en ligne et celui de Dubreuil");
+    text = text.replace(/°\s*(\d{1,2} \S+ \d{4})/g, "né le $1");
+    text = text.replace(/°\s*((?:1\d{3}|20\d{2}))/g, "né en $1");
+    text = text.replace(/†\s*(\d{4})/g, "mort en $1");
+    text = text.replace(/family\.json,?\s*champ birth/gi, "la fiche, à la date de naissance");
+    text = text.replace(/champ birth vide/gi, "la date de naissance n’est pas remplie");
+    text = text.replace(/champ birth/gi, "la date de naissance");
+    text = text.replace(/Le champ death/g, "La date de décès");
+    text = text.replace(/Le champ suit/g, "La fiche suit");
+    text = text.replace(/parents\[\]/g, "les parents indiqués");
+    text = text.replace(/children\[\]/g, "la liste des enfants");
+    text = text.replace(/family\.json/gi, "la fiche");
+    text = text.replace(/recherche\.html/g, "l’archive");
+    text = text.replace(/\bfiche claude-agathe-pere\b/g, "la fiche de Claude, père d’Agathe");
+    text = text.replace(/\baimemarchal\b/gi, "un arbre en ligne");
+    text = text.replace(/personnes du graphe/g, "personnes de l’arbre");
+    text = text.replace(/affiché tel quel/g, "c’est la date de l’acte");
+    text = text.replace(/Équivalence ([^.=]+) = conversion, pas un acte/g, "Le $1 est la conversion de cette date, et non une seconde date d’acte");
+    text = text.replace(/n['’]est pas intercalé(?:e|s)?/g, "reste à part, faute de date de naissance");
+    text = text.replace(/ne sont pas intercalées/g, "restent à part, faute de date de naissance");
+    text = text.replace(/[Cc]hez l’arbre de /g, (m) => (m[0] === "C" ? "Dans l’arbre de " : "dans l’arbre de "));
+    text = text.replace(/le lien les parents indiqués/g, "le lien indiqué par les parents");
+    text = text.replace(/lecture du BMS 1789/g, "lecture des registres paroissiaux de 1789");
+    text = text.replace(/privilégié dans la fiche - acte/g, "retenu sur la fiche");
+    text = text.replace(/l’arbre de Lucile et l’arbre de Dubreuil, si/g, "L’arbre de Lucile et celui de Dubreuil le rattachent");
+    text = text.replace(/l’arbre de Faust ne rattache pas Joseph à Claude ; L’arbre de Lucile/g, "L’arbre de Faust ne rattache pas Joseph à Claude. L’arbre de Lucile");
+    text = text.replace(/pas une naissance/g, "c’est l’année du mariage");
+    text = text.replace(/ne pas lire 1725 comme une année de naissance/g, "1725 date le mariage. La naissance n’est pas connue");
+    text = text.replace(/cité, non vu/g, "on le cite. L’acte n’a pas été revu");
+    text = text.replace(/lacune AD Vieu/g, "lacune des Archives de l’Ain à Vieu");
+    text = text.replace(/fiche abrégée/g, "la fiche, en abrégé");
+    text = text.replace(/fiche, fourchette conservée/g, "La fiche garde les deux années");
+    text = text.replace(/fourchette conservée/g, "les deux années sont gardées");
+    text = text.replace(/arbres colligés/g, "arbres en ligne");
+    text = text.replace(/captures d’arbres colligés/g, "pages d’arbres en ligne");
+    text = text.replace(/\bBMS\b/g, "registres paroissiaux");
+    text = text.replace(/arrêt \/ Malte(?: 1560)?/g, "l’arrêt et la preuve de Malte, 1560");
+    text = text.replace(/\bAD Ain\b,?/g, "Archives de l’Ain,");
+    text = text.replace(/\bAD Rhône\b/g, "Archives du Rhône");
+    text = text.replace(/\bWP\b/g, "Wikipédia");
+    text = text.replace(/Wikipedia FR - /g, "Wikipédia, ");
+    text = text.replace(/Archive locale - \S+/g, "la copie conservée avec le site");
+    text = text.replace(/^Mariage ([A-Za-zÀ-ÿ'’.\- ]+?) (\d{1,2} \S+ \d{4})$/, "Mariage à $1, le $2");
+    text = text.replace(/notice \(l’arbre de ([^)]+)\)/g, "d’après l’arbre de $1");
+    text = text.replace(/l’arbre de ([A-Za-zéèêàùûôîï]+) \(notice\)/g, "l’arbre de $1");
+    text = text.replace(/l’arbre de l’arbre de /g, "l’arbre de ");
+    text = text.replace(/(^|[.!?…]\s+)(l’arbre de |un arbre en ligne|une fiche )/g, (_, lead, phrase) => {
+      return lead + phrase.charAt(0).toUpperCase() + phrase.slice(1);
+    });
+    return text;
+  }
+
+  function speakEvent(label, date, place) {
+    const when = whenPhrase(date);
+    const where = place ? `, à ${place}` : "";
+    const known = {
+      lettres: when ? `Des lettres, ${when}${where}` : `Des lettres${where}`,
+      "fils Louis & Peyret": when ? `Louis et Peyret, ses fils, ${when}` : "Louis et Peyret, ses fils",
+      "mariage Oraison": when ? `Mariage avec Catherine d’Oraison, ${when}` : "Mariage avec Catherine d’Oraison",
+      "citoyen d’Aix": when ? `Citoyen d’Aix, ${when}${where}` : `Citoyen d’Aix${where}`,
+      "cité au testament": when ? `Nommé dans le testament, ${when}${where}` : `Nommé dans le testament${where}`,
+      "obsèques Grenaud": when ? `Présent aux obsèques de Grenaud, ${when}${where}` : "Présent aux obsèques de Grenaud",
+      "présent au convoi d'Alexis": when ? `Présent au convoi d’Alexis, ${when}` : "Présent au convoi d’Alexis",
+      "juge de paix (candidat)": when
+        ? `Candidat à la charge de juge de paix, ${when}${where}`
+        : "Candidat à la charge de juge de paix",
+      "Feuillets, statuts": when ? `Statuts des Feuillets, ${when}` : "Statuts des Feuillets",
+      "commandeur Feuillets": when ? `Commandeur des Feuillets, ${when}` : "Commandeur des Feuillets",
+      "particule De Pingon": when ? `La particule « de », ${when}` : "La particule « de »",
+      "Sindon evangelica": when ? `Le traité sur le saint suaire, ${when}${where}` : "Le traité sur le saint suaire",
+      "achat Cusy": when ? `Achat de Cusy, ${when}${where}` : "Achat de Cusy",
+      "fief Cusy": when ? `Fief de Cusy, ${when}${where}` : "Fief de Cusy",
+      "donation reçue": when ? `Donation reçue, ${when}${where}` : "Donation reçue",
+      "recteur de la chapelle": when ? `Recteur de la chapelle, ${when}` : "Recteur de la chapelle",
+      "chevalier de Malte": when ? `Chevalier de Malte, ${when}` : "Chevalier de Malte",
+      naissance: when ? `Naissance, ${when}${where}` : "Naissance",
+      décès: when ? `Décès, ${when}${where}` : "Décès",
+      testament: when ? `Testament, ${when}${where}` : "Testament",
+      donation: when ? `Donation, ${when}${where}` : "Donation",
+      offrande: when ? `Offrande, ${when}${where}` : "Offrande",
+      maire: when ? `Maire, ${when}${where}` : `Maire${where}`,
+    };
+    if (known[label]) return known[label];
+    const nice = String(label || "").replace(/ & /g, " et ");
+    const cap = nice ? nice.charAt(0).toUpperCase() + nice.slice(1) : "";
+    if (!when) return `${cap}${place ? where : ""}`;
+    return `${cap}, ${when}${where}`;
   }
 
   /** Clé de tri. prec: day | month | year | range | approx | bound | republic. */
@@ -78,7 +308,7 @@
     if (mk && mk.prec !== "bound") return `× ${mk.y}`;
     const dk = birthKey(person.death);
     if (dk) return `† ${dk.y}`;
-    return "s.d.";
+    return "sans date";
   }
 
   /**
@@ -128,5 +358,5 @@
     };
   }
 
-  return { formatDate, birthKey, yearFlag, orderSiblings, ROMAN };
+  return { formatDate, whenPhrase, speakSource, speakEvent, birthKey, yearFlag, orderSiblings, ROMAN };
 });

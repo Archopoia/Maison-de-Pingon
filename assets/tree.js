@@ -89,6 +89,10 @@
     return data.dateAudit || {};
   }
 
+  function readableLabel(s) {
+    return D.speakSource(s);
+  }
+
   function escapeHtml(s) {
     return String(s ?? "")
       .replaceAll("&", "&amp;")
@@ -99,8 +103,13 @@
 
   function displayName(p) {
     if (!p) return "";
+    const given = String(p.given || "").trim();
+    const family = String(p.family || "").trim();
     const part = p.particle ? `${p.particle} ` : "";
-    return `${p.given} ${part}${p.family}`.replace(/\s+/g, " ").trim();
+    const already =
+      family && given.toLocaleLowerCase("fr").endsWith(family.toLocaleLowerCase("fr"));
+    const name = already ? given : `${given} ${part}${family}`;
+    return name.replace(/\s+/g, " ").trim();
   }
 
   function branchOf(id) {
@@ -232,7 +241,7 @@
 
   function deathText(p) {
     const refined = (audit().refine || {})[p.id];
-    if (refined && refined.death) return refined.death;
+    if (refined && refined.death) return D.formatDate(refined.death);
     return D.formatDate(p.death);
   }
 
@@ -240,13 +249,14 @@
     const recorded = D.formatDate(p.birth);
     const cal = (audit().calendar || {})[p.id];
     let text = recorded;
-    if (cal && recorded) text = `${recorded} [${cal.gregorian}]`;
+    if (cal && recorded && cal.gregorian) text = `${recorded}, soit ${D.whenPhrase(cal.gregorian)}`;
     const extras = [];
     for (const item of conflictFor(p.id)) {
       if (!/naissance/i.test(item.question)) continue;
       for (const variant of item.variants) {
-        if (!variant.value || variant.value === recorded || variant.value === p.birth) continue;
-        if (!extras.includes(variant.value)) extras.push(variant.value);
+        const shown = D.formatDate(variant.value);
+        if (!variant.value || shown === recorded || variant.value === p.birth || variant.value === recorded) continue;
+        if (!extras.includes(shown)) extras.push(shown);
       }
     }
     if (extras.length) text = `${text || "date absente"} · aussi ${extras.join(" · ")}`;
@@ -312,18 +322,26 @@
     const events = ((audit().cardEvents || {})[p.id] || []).slice(0, 3);
     const flag = D.yearFlag(p, marriages);
 
+    const elle = p.sex === "F";
     const marriageHtml = marriages
       .map((union) => {
-        const when = union.date ? union.date : "date absente";
-        const who = union.otherName || "conjoint non nommé";
-        const place = union.place || "";
-        const mark = union.certainty === "fourchette" || union.certainty === "borne" ? "× ?" : "×";
-        return eventLine(mark, when, [place, who].filter(Boolean).join(" · "));
+        const when = union.date ? D.whenPhrase(union.date) : "";
+        const who = union.otherName || "";
+        const place = union.place ? `, à ${union.place}` : "";
+        const verb = elle ? "Elle épouse" : "Il épouse";
+        const line = who
+          ? `${verb} ${who}${when ? ` ${when}` : ""}${place}`
+          : when
+            ? `${elle ? "Elle se marie" : "Il se marie"} ${when}${place}`
+            : "Mariage sans date";
+        return `<p class="evt">${escapeHtml(line)}${
+          union.certainty === "fourchette" || union.certainty === "borne" ? " <span class=\"muted\">(date incertaine)</span>" : ""
+        }</p>`;
       })
       .join("");
 
     const eventHtml = events
-      .map((item) => eventLine(item.label, item.date, item.place || ""))
+      .map((item) => `<p class="evt">${escapeHtml(D.speakEvent(item.label, item.date, item.place || ""))}</p>`)
       .join("");
 
     const birthExtra = places.birth || "";
@@ -336,13 +354,13 @@
     btn.innerHTML = `
       <span class="year-flag" title="Repère chronologique, pas un numéro de génération">${escapeHtml(flag)}</span>
       <p class="name">${escapeHtml(displayName(p))}</p>
-      ${eventLine("°", birth || "date absente", birthExtra)}
+      ${eventLine("Naissance", birth || "non datée", birthExtra)}
       ${marriageHtml}
-      ${eventLine("†", death || "date absente", deathExtra)}
+      ${eventLine("Décès", death || "non daté", deathExtra)}
       ${lieu}
       ${eventHtml}
       <span class="tag">${escapeHtml(branchOf(p.branch))}</span>
-      ${conflicts.length ? `<span class="conflict-badge">conflit</span>` : ""}
+      ${conflicts.length ? `<span class="conflict-badge">deux dates</span>` : ""}
     `;
     btn.addEventListener("click", () => selectPerson(p.id, true));
     return btn;
@@ -351,7 +369,7 @@
   function unionBridge(union) {
     const el = document.createElement("div");
     el.className = "union-bridge";
-    const when = union.date || "s.d.";
+    const when = union.date ? D.formatDate(union.date) : "sans date";
     el.innerHTML = `<span>${escapeHtml(when)}</span>${
       union.place ? `<small>${escapeHtml(union.place)}</small>` : ""
     }`;
@@ -363,8 +381,8 @@
     unions.forEach((union) => {
       (union.mentionedChildren || []).forEach((child) => {
         const bits = [child.name];
-        if (child.birth) bits.push(`° ${child.birth}`);
-        if (child.death) bits.push(`† ${child.death}`);
+        if (child.birth) bits.push(`né ${D.formatDate(child.birth)}`);
+        if (child.death) bits.push(`mort ${D.formatDate(child.death)}`);
         cited.push(bits.join(" "));
       });
     });
@@ -427,10 +445,10 @@
       li.appendChild(ul);
       const notes = [];
       if (visibleKids.some((child) => ordered.undated.has(child.id))) {
-        notes.push("Cartes en tirets : naissance absente, non intercalées parmi les datés.");
+        notes.push("Les cartes en tirets n’ont pas de date de naissance : elles ne sont pas placées entre les frères et sœurs dont l’année est connue.");
       }
       const note = (audit().siblingNotes || {})[p.id];
-      if (note) notes.push(note);
+      if (note) notes.push(readableLabel(note));
       if ([...ordered.uncertain].some((id) => visibleKids.some((child) => child.id === id))) {
         notes.push("Même mois, jour incomplet : l’ordre suit la fiche, il n’est pas prouvé par le jour.");
       }
@@ -495,7 +513,7 @@
     const head = document.createElement("header");
     head.className = "branch-head";
     const span = yearSpan([...roots, ...reperes, ...groups.flatMap((g) => g.memberIds.map((id) => byId[id]).filter(Boolean))]);
-    head.innerHTML = `<h2>${escapeHtml(meta.label)}</h2><p class="span">${escapeHtml(span)}</p><p class="branch-note">${escapeHtml(meta.note || "")}</p>`;
+    head.innerHTML = `<h2>${escapeHtml(meta.label)}</h2><p class="span">${escapeHtml(span)}</p><p class="branch-note">${escapeHtml(readableLabel(meta.note || ""))}</p>`;
     block.appendChild(head);
 
     const pool = new Set();
@@ -546,7 +564,7 @@
       const box = document.createElement("div");
       box.className = "reperes";
       const h = document.createElement("h3");
-      h.textContent = "Non raccordés - par date connue";
+      h.textContent = "Personnes non raccordées, rangées par la date connue";
       box.appendChild(h);
       const row = document.createElement("div");
       row.className = "repere-row";
@@ -583,19 +601,41 @@
     const rows = conflicts
       .map((item) => {
         const who = byId[item.personId] ? displayName(byId[item.personId]) : item.personId;
+        const lead = (s) => String(s || "").replace(/^(\p{Ll})/u, (ch) => ch.toLocaleUpperCase("fr"));
+        const said = {
+          "anne-jasseron|1671/1673": "La fiche garde les deux années de naissance, 1671 et 1673.",
+          "anne-jasseron|1673–1706|recherche.html": "L’archive porte 1673–1706, d’après l’arbre de Lucile.",
+          "anne-jasseron|1673–1706|notice d'Anne": "La notice d’Anne porte « Anne Galeroz Jasseron », de 1673 à 1706, sur l’arbre de Lucile.",
+          "joseph-1649|1649": "La fiche, en abrégé, donne 1649 pour la naissance.",
+          "joseph-1649|30 XI 1650": "La notice cite une fiche d’arbre en ligne, qui donne le 30 novembre 1650.",
+          "aime-vincent|1748": "La fiche retient 1748, d’après le titre de Devos en 1994 et le dossier.",
+          "aime-vincent|1753": "La notice et l’archive donnent 1753, d’après l’arbre de Dubreuil.",
+          "agathe-pingon|Claude, fils d'Alexis × Barbe Besson": "Les parents indiqués, l’arbre de Faust et la requête de 1906 donnent Claude, fils d’Alexis et de Barbe Besson. C’est le lien retenu pour le dessin.",
+          "agathe-pingon|Pierre Claude (?), lecture du BMS 1789": "La fiche de Claude, père d’Agathe, le donne encore comme son enfant, d’après une lecture des registres de 1789. L’arbre de Faust ne le montre pas comme père.",
+          "suzanne-cattin|children[] de Suzanne omet Antoine François, Jean Baptiste, Mamert, Marie Marguerite": "La liste des enfants de Suzanne omet Antoine François, Jean Baptiste, Mamert et Marie Marguerite, alors que ces enfants ont Suzanne parmi leurs parents.",
+          "suzanne-cattin|children[] d'Agathe omet Mamert et Jean Claude ; children[] de Louise Bied omet Claude": "La liste des enfants d’Agathe omet Mamert et Jean Claude, et celle de Louise Bied omet Claude. Le dessin suit les parents indiqués.",
+          "joseph-mollie|1725 = mariage 18 VI 1725 à Vieu-d’Izenave": "1725 est l’année du mariage, le 18 juin 1725 à Vieu-d’Izenave, et non une naissance.",
+          "joseph-mollie|naissance absente": "La date de naissance n’est pas remplie. 1725 date le mariage.",
+        };
         const variants = item.variants
-          .map(
-            (variant) =>
-              `<li><strong>${escapeHtml(variant.value)}</strong> - ${escapeHtml(variant.where)} <em>(${escapeHtml(variant.source)})</em></li>`
-          )
+          .map((variant) => {
+            const key = `${item.personId}|${variant.value}`;
+            const keyWhere = `${key}|${variant.where}`;
+            const sentence = said[keyWhere] || said[key];
+            if (sentence) return `<li>${escapeHtml(sentence)}</li>`;
+            const value = lead(readableLabel(D.formatDate(variant.value)));
+            const where = lead(readableLabel(variant.where));
+            const source = lead(readableLabel(variant.source));
+            return `<li>${escapeHtml(where)} retient ${escapeHtml(value)}. ${escapeHtml(source)}.</li>`;
+          })
           .join("");
-        return `<section><h3>${escapeHtml(who)}</h3><p>${escapeHtml(item.question)}</p><ul>${variants}</ul></section>`;
+        return `<section><h3>${escapeHtml(who)}</h3><p>${escapeHtml(readableLabel(item.question))}</p><ul>${variants}</ul></section>`;
       })
       .join("");
-    const unsure = uncertain.map((line) => `<li>${escapeHtml(line)}</li>`).join("");
+    const unsure = uncertain.map((line) => `<li>${escapeHtml(readableLabel(line))}</li>`).join("");
     conflictBox.innerHTML = `
       <details>
-        <summary>Dates collationnées (${conflicts.length} lectures doubles, ${uncertain.length} dates à préciser)</summary>
+        <summary>Dates qui ne concordent pas. ${conflicts.length} désaccords restent en regard, et ${uncertain.length} dates sont encore à préciser.</summary>
         <div class="conflict-grid">${rows}</div>
         <h3>Dates à préciser</h3>
         <ul>${unsure}</ul>
@@ -629,7 +669,7 @@
     const intro = document.createElement("p");
     intro.className = "tree-lead";
     intro.textContent =
-      "Générations de haut en bas, aînés à gauche quand la naissance est connue. « s.d. » = sans date. Les fratries sans naissance ne sont pas intercalées. Les enfants ne sont dessinés qu’une fois, sous le parent de la lignée.";
+      "Les générations se lisent de haut en bas, et les aînés à gauche quand la naissance est connue. Une union sans date porte « sans date ». Les frères et sœurs sans naissance restent à part. Chaque enfant n’est dessiné qu’une fois, sous le parent de la lignée.";
     stage.appendChild(intro);
 
     BRANCH_ORDER.forEach((branchId) => {
@@ -659,27 +699,27 @@
   function factRows(p) {
     const places = placesOf(p);
     const rows = [];
-    rows.push(["Naissance", birthText(p) || "-", places.birth || "", "fiche"]);
+    rows.push(["Naissance", birthText(p) || "Non datée", places.birth || "", "La fiche"]);
     const refined = (audit().refine || {})[p.id];
     rows.push([
       "Décès",
       deathText(p) || "-",
       places.death || "",
-      refined ? refined.note : "fiche",
+      readableLabel(refined ? refined.note : "La fiche"),
     ]);
     marriagesOf(p).forEach((union) => {
       rows.push([
         "Mariage",
-        union.date || "date absente",
+        union.date ? D.formatDate(union.date) : "Date non connue",
         [union.place, union.otherName].filter(Boolean).join(" · "),
-        union.source || "",
+        readableLabel(union.source || ""),
       ]);
     });
     ((audit().cardEvents || {})[p.id] || []).forEach((item) => {
-      rows.push([item.label, item.date, item.place || "", item.source || ""]);
+      rows.push([D.speakEvent(item.label, item.date, item.place), "", "", readableLabel(item.source || "")]);
     });
     const cal = (audit().calendar || {})[p.id];
-    if (cal) rows.push(["Calendrier", cal.gregorian, "", cal.note]);
+    if (cal) rows.push(["Calendrier", D.formatDate(cal.gregorian), "", readableLabel(cal.note)]);
     return rows;
   }
 
@@ -713,10 +753,10 @@
     const conflictHtml = conflicts
       .map(
         (item) =>
-          `<p class="section-title">${escapeHtml(item.question)}</p><ul class="rel-list">${item.variants
+          `<p class="section-title">${escapeHtml(readableLabel(item.question))}</p><ul class="rel-list">${item.variants
             .map(
               (variant) =>
-                `<li><strong>${escapeHtml(variant.value)}</strong> - ${escapeHtml(variant.where)}</li>`
+                `<li><strong>${escapeHtml(readableLabel(D.formatDate(variant.value)))}</strong>. ${escapeHtml(readableLabel(variant.where))}</li>`
             )
             .join("")}</ul>`
       )
@@ -738,12 +778,15 @@
       return url;
     };
 
+    const leadCap = (text) =>
+      String(text || "").replace(/^(\p{Ll})/u, (ch) => ch.toLocaleUpperCase("fr"));
+
     const sourceHtml = (sources) => {
       if (!sources || !sources.length) return "";
       const items = sources
         .map((s) => {
-          if (typeof s === "string") return `<li>${escapeHtml(s)}</li>`;
-          const label = escapeHtml(s.label || s.title || "Source");
+          if (typeof s === "string") return `<li>${escapeHtml(leadCap(readableLabel(s)))}</li>`;
+          const label = escapeHtml(leadCap(readableLabel(s.label || s.title || "Source")));
           const kind = s.kind ? `<span class="src-kind">${escapeHtml(s.kind)}</span>` : "";
           const url = hrefOf(s.url);
           if (url) {
@@ -775,7 +818,7 @@
       if (!items || !items.length) return "";
       const lis = items
         .map((it) => {
-          const label = escapeHtml(it.label || it.title || "Lien");
+          const label = escapeHtml(readableLabel(it.label || it.title || "Lien"));
           const kind = it.kind ? `<span class="src-kind">${escapeHtml(it.kind)}</span>` : "";
           const extra = [it.place, it.note].filter(Boolean).map(escapeHtml).join(" - ");
           const url = hrefOf(it.url);
@@ -789,7 +832,7 @@
     };
 
     const occupation = p.occupation
-      ? `<p class="drawer-occupation">${escapeHtml(p.occupation)}</p>`
+      ? `<p class="drawer-occupation">${escapeHtml(readableLabel(p.occupation))}</p>`
       : "";
 
     drawer.innerHTML = `
@@ -797,14 +840,14 @@
       ${occupation}
       <div class="pill-list">
         <span class="pill">${escapeHtml(branchOf(p.branch))}</span>
-        ${(p.tags || []).map((tag) => `<span class="pill">${escapeHtml(tag)}</span>`).join("")}
+        ${(p.tags || []).map((tag) => `<span class="pill">${escapeHtml(readableLabel(tag))}</span>`).join("")}
         ${conflicts.length ? `<span class="pill conflict-pill">conflit</span>` : ""}
       </div>
       <p class="section-title">Faits datés</p>
       <table class="facts"><thead><tr><th>Fait</th><th>Date</th><th>Lieu</th><th>Source</th></tr></thead><tbody>${facts}</tbody></table>
       ${conflictHtml}
       <p class="section-title">Notice</p>
-      ${String(p.summary || "Notice à compléter.")
+      ${readableLabel(String(p.summary || "Notice à compléter."))
         .trim()
         .split(/\n\s*\n/)
         .map((para) => `<p class="summary">${escapeHtml(para.trim())}</p>`)

@@ -25,6 +25,10 @@
     "collateral",
   ];
 
+  function readableLabel(s) {
+    return D.speakSource(s);
+  }
+
   function escapeHtml(s) {
     return String(s ?? "")
       .replaceAll("&", "&amp;")
@@ -34,7 +38,7 @@
   }
 
   function summaryHtml(text) {
-    const raw = String(text || "").trim();
+    const raw = D.speakSource(String(text || "")).trim();
     if (!raw) return `<p class="summary">Notice à compléter.</p>`;
     return raw
       .split(/\n\s*\n/)
@@ -43,12 +47,16 @@
   }
 
   function cardLead(text) {
-    const raw = String(text || "").trim();
+    const raw = D.speakSource(String(text || "")).trim();
     if (!raw) return `<p class="summary">Notice à compléter.</p>`;
     const first = raw.split(/\n\s*\n/)[0].trim();
     const end = first.search(/[.!?…](?=\s|$)/);
     const sentence = end === -1 ? first : first.slice(0, end + 1);
     return `<p class="summary">${escapeHtml(sentence.trim())}</p>`;
+  }
+
+  function leadCap(text) {
+    return String(text || "").replace(/^(\p{Ll})/u, (ch) => ch.toLocaleUpperCase("fr"));
   }
 
   function sourcesHtml(sources) {
@@ -60,10 +68,10 @@
             ? "Arrêt de 1779 et preuve de Malte, 1560"
             : s === "à sourcer"
               ? "Source encore à trouver"
-              : s;
+              : leadCap(readableLabel(s));
           return `<li>${escapeHtml(shown)}</li>`;
         }
-        const label = escapeHtml(s.label || s.title || "Source");
+        const label = escapeHtml(leadCap(readableLabel(s.label || s.title || "Source")));
         const url = s.url ? String(s.url) : "";
         if (url) {
           return `<li><a href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer">${label}</a></li>`;
@@ -76,8 +84,13 @@
 
   function displayName(p) {
     if (!p) return "";
+    const given = String(p.given || "").trim();
+    const family = String(p.family || "").trim();
     const part = p.particle ? `${p.particle} ` : "";
-    return `${p.given} ${part}${p.family}`.replace(/\s+/g, " ").trim();
+    const already =
+      family && given.toLocaleLowerCase("fr").endsWith(family.toLocaleLowerCase("fr"));
+    const name = already ? given : `${given} ${part}${family}`;
+    return name.replace(/\s+/g, " ").trim();
   }
 
   function branchMeta(id) {
@@ -93,7 +106,7 @@
   }
 
   function featHeadline(p) {
-    if (p.occupation) return p.occupation;
+    if (p.occupation) return D.speakSource(p.occupation);
     const tags = p.tags || [];
     const roleish = tags.find((t) =>
       /maire|chanoine|recteur|écuyer|Malte|baron|comte|secrétaire|chapelain|vice|praticien|greffier|prêtre|ingénieur|industriel|chevalier|noble|marchand|cultivateur|laboureur|vicaire|juge/i.test(
@@ -197,9 +210,9 @@
       ? `<p class="section-title">Faits datés</p><ul class="feat-list">${events
           .map(
             (e) =>
-              `<li><strong>${escapeHtml(e.label)}</strong> - ${escapeHtml(
-                [e.date, e.place].filter(Boolean).join(" · ")
-              )}${e.source ? ` <span class="muted">(${escapeHtml(e.source)})</span>` : ""}</li>`
+              `<li>${escapeHtml(D.speakEvent(e.label, e.date, e.place))}${
+                e.source ? ` <span class="muted">(${escapeHtml(readableLabel(e.source))})</span>` : ""
+              }</li>`
           )
           .join("")}</ul>`
       : "";
@@ -215,7 +228,7 @@
           places.death ? ` · † ${escapeHtml(places.death)}` : ""
         }</p>
         <div class="pill-list">
-          ${(p.tags || []).map((tag) => `<span class="pill">${escapeHtml(tag)}</span>`).join("")}
+          ${(p.tags || []).map((tag) => `<span class="pill">${escapeHtml(readableLabel(tag))}</span>`).join("")}
         </div>
         <p class="section-title">Notice</p>
         ${summaryHtml(p.summary)}
@@ -296,7 +309,7 @@
       section.style.setProperty("--accent", meta.color);
       section.innerHTML = `<header class="roster-branch-head"><h2>${escapeHtml(
         meta.label
-      )}</h2><p>${escapeHtml(meta.note || "")}</p></header>`;
+      )}</h2><p>${escapeHtml(readableLabel(meta.note || ""))}</p></header>`;
 
       const grid = document.createElement("div");
       grid.className = "roster-grid";
@@ -323,9 +336,7 @@
                   .slice(0, 3)
                   .map(
                     (e) =>
-                      `<li><strong>${escapeHtml(e.label)}</strong> ${escapeHtml(
-                        [e.date, e.place].filter(Boolean).join(" · ")
-                      )}</li>`
+                      `<li>${escapeHtml(D.speakEvent(e.label, e.date, e.place))}</li>`
                   )
                   .join("")}</ul>`
               : ""
@@ -333,7 +344,7 @@
           <div class="pill-list">
             ${(p.tags || [])
               .slice(0, 5)
-              .map((tag) => `<span class="pill">${escapeHtml(tag)}</span>`)
+              .map((tag) => `<span class="pill">${escapeHtml(readableLabel(tag))}</span>`)
               .join("")}
           </div>
           <span class="roster-card-link muted">Fiche complète →</span>
@@ -389,7 +400,7 @@
       });
     })
     .catch((err) => {
-      listEl.innerHTML = `<p class="note">Impossible de charger <code>data/family.json</code> (${escapeHtml(
+      listEl.innerHTML = `<p class="note">Impossible de charger les notices (${escapeHtml(
         err.message
       )}).</p>`;
     });
