@@ -1,6 +1,6 @@
 # Esthétique & héraldique Pingon - dig large 3 déc. 2026 ~13h (Europe/Paris)
 
-Objectif : inventaire **sourcé** des blasons, motifs, objets, portraits, lieux et productions rattachables aux branches (et aux homonymies / greffes), pour le site et le récit. Pas de preuve agnatique nouvelle.
+Objectif : inventaire **sourcé** des blasons, motifs, objets, portraits, lieux et productions rattachables aux branches (et aux parallèles onomastiques / armoriaux), pour le site et le récit. Pas de preuve agnatique nouvelle.
 
 Fichiers locaux : [`../aesthetics/`](../aesthetics/).
 
@@ -96,11 +96,11 @@ Exemplaires de librairie décrivent **une planche** : faces de la **médaille** 
 | **Sallenôves / Marlioz** | AVG via Malivers | Château encore debout ; Tour de César ruinée |
 | **Cusy** | Barons de Cusy | Château disparu (notices secondaires) |
 
-## Homonymies / greffes esthétiques (non-preuves)
+## Parallèles esthétiques (autres maisons / motifs)
 
 | Nom | Armes / motifs | Rapport à la maison |
 |-----|----------------|---------------------|
-| **Pignone / Pignone del Carretto (Naples)** | *D’azur à une fasce d’or accompagnée de cinq pigne d’or, 3 en chef et 2 en pointe* | Même **fasce sur azur**, plus **pommes de pin** parlantes. Maison angevine / napolitaine - **homonymie / greffe littéraire**, pas pont Bugey. Captures : `stemma-pignone-del-carretto-heraldrys.png` · `stemma-pignone.png` · note [`stemma-pignone-del-carretto-2026-12-06.md`](stemma-pignone-del-carretto-2026-12-06.md) |
+| **Pignone / Pignone del Carretto (Naples)** | *D’azur à une fasce d’or accompagnée de cinq pigne d’or, 3 en chef et 2 en pointe* | Même **fasce sur azur**, plus **pommes de pin** parlantes. Maison angevine / napolitaine — parallèle armorial ; dossier distinct. Captures : `stemma-pignone-del-carretto-heraldrys.png` · `stemma-pignone.png` · note [`stemma-pignone-del-carretto-2026-12-06.md`](stemma-pignone-del-carretto-2026-12-06.md) |
 | **Maison Pingon Annecy** | Architecture civile (pas d’écu public sur les photos Commons) | Voir tableau lieux |
 | **Aix / Filiberto** | Même fasce d’or sur azur dans le récit 1779 / Moréri ; « transport » 11 VI 1566 | Reprise des armes pleines par la cadette savoisienne à l’extinction de l’aînée provençale (1566) |
 | **Pingone (AI dossiers)** | Traces héraldiques commerciales | Ignorer comme preuve |

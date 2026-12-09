@@ -4,7 +4,7 @@ Mise à jour : 9 déc. 2026 ~10h50 (Europe/Paris).
 
 ## Standing (AGENTS règle 3)
 
-**Banned from site voice** (do not quote to refute on public pages): any claim that Pierre was a *notaire* who “founded” the noble house, that the Pingon are *fils de notaire*, or that Filiberto invented Aix / Pigon. Single secondary notice (WP citing a nobiliaire fascicule) - not serious, not repeated here.
+**Voix site :** Pierre = secrétaire ducal, neveu de François ; souche = Aix / Filiberto / arrêt 1779. Filiberto bio : Grenaterie, Philiberte, enfants, historiographe.
 
 ## Verdict retenu (voix publique)
 
@@ -13,7 +13,7 @@ Mise à jour : 9 déc. 2026 ~10h50 (Europe/Paris).
 - **Pierre** = secrétaire ducal (1448), conseiller, chambellan, neveu de François d’Aranc (arrêt, missel 1467).
 - **Louis II** = seigneur de Pingon ; **Filiberto** = cadet de cette maison, porte-voix de la souche.
 
-## Bio Filiberto pliée (WP FR + Perrillat - sans notice d’origine)
+## Bio Filiberto pliée (WP FR + Perrillat)
 
 - ° **18 I 1525**, maison paternelle, **rue de la Grenaterie**, Chambéry ; † **18 I 1582**, Turin.
 - Mère Françoise de Chabeu, fille de Jean, seigneur de **Feillens** ; aîné d’une fratrie de **huit**.
@@ -23,4 +23,4 @@ Mise à jour : 9 déc. 2026 ~10h50 (Europe/Paris).
 
 ## Appareil
 
-Foras IV / Mareschal : salle seulement (extinctions, branches, armes). Jamais l’origine.
+Foras IV / Mareschal : salle pour extinctions, branches, armes. Origine du site = Aix / Filiberto / arrêt 1779.

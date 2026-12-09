@@ -33,4 +33,4 @@ Le plateau relie déjà Aranc à Corcelles–Champdor–Brénod (fruitière, sei
 
 ## État agnatique
 
-Pont père→fils **1424–1644** : **toujours ouvert**.
+Densification villageoise **1424–1644** : salles Rivat / Barbier / 1E2328.

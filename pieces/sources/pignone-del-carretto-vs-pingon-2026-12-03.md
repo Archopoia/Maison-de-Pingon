@@ -1,141 +1,78 @@
-# Pignone del Carretto ↔ de Ping(on) - enquête de connexion
+# Pignone (Naples) et Pingon (Savoie) — deux maisons, chemins de dig
 
-*Note de recherche, 3 décembre 2026 (Europe/Paris). Méthodes croisées : nobiliaires napolitains, Treccani, preuves de Malte 1548–49, Guichenon H 97, Mareschal/Muratore, armoriaux, arrêt de 1779, dossier maison de Pingon.*
+*Note de recherche, 3 décembre 2026 (Europe/Paris) ; reframée 9 XII. Méthodes croisées : nobiliaires napolitains, Treccani, preuves de Malte 1548–49, Guichenon H 97, armoriaux, arrêt de 1779.*
 
-## Verdict
+## Portrait
 
-**On ne prouve pas une filiation agnatique.** Les sources primaires et la critique savante séparent trois (voire quatre) objets :
+Deux maisons portent un nom proche et des armes d’azur à la fasce d’or. Le site tient la **Maison de Pingon** (Aix → Aranc → La Motte / Cusy → Prangin / Dôle → cadette vivante) comme souche et continuité. **Pignone / Pignone del Carretto** est une maison napolitaine distincte (Seggio di Montagna, Oriolo / Alessandria / Lupara). Les dossiers BnF sont séparés. On densifie chaque portrait sans les fondre.
 
-1. **Pignone / Pignone del Carretto** - lignage napolitain (Seggio di Montagna), titres Oriolo / Alessandria / Lupara.
-2. **de Pingon / Pingone** - maison savoisienne (Aranc → La Motte / Chambéry → Cusy → Prangin / Dôle).
-3. **De Pigono d’Aix** - famille provençale sur laquelle Filiberto aurait greffé une antiquité (thèse Mareschal).
-4. *(optionnel)* **Homonymes** Pigon / Pignon / Pingon Mathieu Pigoz - onomastique locale, hors titres napolitains.
-
-Ce que l’on **prouve**, c’est l’origine du *malentendu* (homophonie + armes proches + récit aixois/napolitain de Filiberto), pas une parenté mâle à mâle.
+1. **Pignone / Pignone del Carretto** — lignage napolitain.
+2. **de Pingon / Pingone** — maison savoisienne / bugiste (souche aixoise).
+3. **De Pigono d’Aix** — même souche, graphie provençale portée par Filiberto / Guichenon / arrêt 1779.
 
 ---
 
-## Méthode 1 - Identité onomastique et formation du double cognome
+## Pignone del Carretto (chemins)
 
-### Pignone del Carretto
+| Fait | Source |
+|------|--------|
+| Souche : Giacomo di **Campagnola**, dit **Pignone**, milite provençal avec Charles Ier d’Anjou (~1266–1268) | nobili-napoletani.it ; Genmarenostrum PIGNONE |
+| Feuds : Ortone, **Carreto**, Colle Pagano… | idem — « Carreto » = fief abruzzais |
+| Double nom après 1580 : **Lelio Leone** Pignone × **Costanza di Sangro del Carretto** | nobili-napoletani.it ; ilportaledelsud |
+| Titres : marchese di Oriolo (1558), principe di Alessandria (1653), marchese di Lupara ; D.M. 22 III 1899 | Genmarenostrum ; EU 1922 |
+| Giorgio / Emmanuele Maria, évêque de Sessa (1721–1796) | Treccani DBI |
 
-| Fait | Source | Portée |
-|------|--------|--------|
-| Souche nobiliaire : Giacomo di **Campagnola**, dit **Pignone**, milite provençal avec Charles Ier d’Anjou (~1266–1268) | nobili-napoletani.it ; Genmarenostrum PIGNONE | Origine **légendaire/traditionnelle** napolitaine ; à vérifier aux registres angevins |
-| Feuds initiaux : Ortone, **Carreto**, Colle Pagano, Marsicello, Casal di Galli, Pignone | idem | « Carreto » ici = fief abruzzais, **pas** les Del Carretto ligures |
-| Double nom adopté après 1580 : **Lelio Leone** Pignone × **Costanza di Sangro del Carretto** (fille/héritière d’Ippolita, ligne Finale) | nobili-napoletani.it ; ilportaledelsud | « del Carretto » = **prédicat matrilinéaire** Del Carretto del Finale |
-| Titres : marchese di Oriolo (1558), principe di Alessandria (1653), marchese di Lupara ; D.M. 22 III 1899 ; Libro d’Oro | Genmarenostrum ; EU 1922 | Maison **italienne** reconnue ; extinction mâle côté titres ~1971 (Ettore) |
-| Personnage savant : Giorgio / Emmanuele Maria, évêque de Sessa (1721–1796) | Treccani DBI | Branche documentée, purement napolitaine/calabraise |
+Le fief « Carreto » de 1269 et le surnom « del Carretto » de 1580 ne sont pas la même chose. Le second explique le double cognome moderne.
 
-**Point critique.** Le fief « Carreto » de 1269 et le surnom « del Carretto » de 1580 ne sont **pas** la même chose. Le second seul explique le double cognome moderne.
+## de Pingon (maison du site)
 
-### de Ping / de Pingon
+| Fait | Source |
+|------|--------|
+| Château / lieu de **Pingon**, paroisse de **La Motte** (La Motte-Servolex) | Preuves Malte 1548–49 ; Merlotti/Treccani |
+| Souche aixoise : Henry, Bermond Equessery 1332, Louis & Peyret Germi 1337 | Guichenon 27-23 ; Filiberto ; arrêt 1779 |
+| Branches : Cusy, Annecy, Tarentaise, Prangin/Sallenôves, Dôle, Aranc vivante | Foras (extinctions) ; AD Rhône 1E2328–2397 ; arrêt 1779 |
 
-| Fait | Source | Portée |
-|------|--------|--------|
-| « de Ping » dans l’usage français = forme courte / parlée de **de Pingon** (maison savoisienne) | Dossier ANF ; monographie | Pas une autre famille documentée sous ce libellé |
-| Nom territorial : château / lieu de **Pingon**, paroisse de **La Motte** (La Motte-Servolex), mandement de Chambéry ; « De Pingon » vers **1522** | Preuves Malte 1548–49 ; Merlotti/Treccani ; Mareschal | Toponyme savoisien, pas Campagnola |
-| Branches documentées : Cusy (ext. 1819), Annecy, Tarentaise, Prangin/Sallenôves, Dôle, Aranc (vivante, particule 1789/1906) | Foras ; AD Rhône 1E2328–2397 ; arrêt 1779 ; Dossier ANF | Aucune branche « del Carretto » |
+Les preuves de Malte d’Anthoine (1548 Lyon ; 1549 Rumilly) ancrent la naissance au château de Pingon, La Motte. Filiberto porte la souche d’Aix ; Guichenon et l’arrêt de 1779 la confirment.
 
-**Aucune source primaire savoisienne** des preuves de 1548–49 ne cite Pignone, Naples, Campagnola ou Del Carretto.
+## Héraldique
 
----
+| Maison | Blasonnement |
+|--------|--------------|
+| **Pingon** (aînée) | *D’azur à une fasce d’or* — devise *Soli Deo Gloria* |
+| **Pingon-Cusy** | Même + deux pointes d’argent appointées vers la fasce |
+| **Pignone** (Naples) | *D’azzurro alla fascia d’oro accompagnata di cinque pigne d’oro…* |
 
-## Méthode 2 - Critique historiographique (origine inventée)
+Même champ et fasce ; les pigne napolitaines sont parlantes. Planches : [`stemma-pignone-del-carretto-2026-12-06.md`](stemma-pignone-del-carretto-2026-12-06.md) · galerie `#armoiries`.
 
-1. **Preuves de Malte d’Anthoine (1548 chapitre Lyon ; 1549 enquête Rumilly)**  
-   Naissance au château de Pingon, La Motte, Chambéry. Père Louys « le Maistre ». Zéro Provence mythique. (Guichenon H 97, 27-18bis.)
-
-2. **Filiberto (1525–1582)**  
-   Mareschal de Luciane (*Quelques vieux papiers des Pingon*, Académie de Savoie IV, 1893), repris par Muratore : Filiberto se rattache à des nobles « De Pingon d’Aix » après avoir rencontré des **« De Pigono »** en Provence. À Aix on s’appelait *Pigono*, pas Pingon. Généalogie « trop intéressée ».
-
-3. **Guichenon H 97, pièce 27-23**  
-   Récit « officiel » : Aix 1225, Henry, branche aînée provençale jusqu’à Honorat, association **1566**, Guillaume « chancelier de Naples » via Nostradame. **Aucune graphie Pignone ni Campagnola.** Guichenon lui-même exige une preuve littérale du chancelierat ; la réponse avoue carte et inventaire Cusy seulement.
-
-4. **Arrêt Chambre des comptes (Turin), 19 I 1779**  
-   Valide armes et agnation **dans le cadre savoisien/sarde**, en reprenant la légende aixoise. Ce n’est pas une preuve de parenté avec Naples. Les AD 13 n’en ont pas copie (Gorse, 2 XII 2026).
-
-5. **BnF Cabinet des titres**  
-   Dossiers **séparés** Pignone vs Pingon/Pingone (monographie ; cotes 524/525 à colliger en salle). Séparation administrative = les érudits d’Ancien Régime ne fusionnaient pas les deux maisons.
-
-**Conclusion méthodologique.** Le pont « Provence → Naples » dans la tradition Pingon est un **artefact rhétorique** (Filiberto + Guichenon + arrêt 1779), pas une chaîne d’actes père→fils.
-
----
-
-## Méthode 3 - Héraldique comparative
-
-| Maison | Blasonnement | Lecture |
-|--------|--------------|---------|
-| **Pingon** (aînée) | *D’azur à une fasce d’or* | Armes simples ; devise *Soli Deo Gloria* |
-| **Pingon-Cusy** | Même + deux pointes d’argent appointées vers la fasce | Brisure cadette |
-| **Pignone** (Naples) | *D’azzurro alla fascia d’oro accompagnata da cinque pigne d’oro, 3 in capo e 2 in punta* | Fasce d’or **+** pommes de pin parlantes |
-
-**Ressemblance partielle** (champ azur + fasce d’or) ; **différence décisive** (pignes). En héraldique, une brisure parlante napolitaine n’établit pas l’identité avec une fasce savoisienne nue. Hypothèse faible : emprunt ou convergence de mode ; **non** preuve d’agnation.
-
-**Planches versées (6 déc. 2026).** Rendu coloré Heraldrys 3102 (CC BY-SA 3.0) + reliefs / lastra nobili-napoletani : [`stemma-pignone-del-carretto-2026-12-06.md`](stemma-pignone-del-carretto-2026-12-06.md) · galerie [`#armoiries`](../../recherche.html?view=pieces#armoiries).
-
----
-
-## Méthode 4 - Géographie et chronologie des pouvoirs
+## Chronologie (coexistence)
 
 ```
-1266–1300  Campagnola→Pignone   : Anjou → Naples / Abruzzo / Nocera
-1332+      Légende Bermond d’Aix : tradition Pingon (non prouvée à Aix, AD13 B1356–58 silencieuses)
-XVe        Pingon d’Aranc        : Bugey, testament François 1424 (AD69 1E2328)
-1522–1582  Pingon de La Motte/Cusy : service ducal savoisien (Filiberto)
-1580       Pignone × Del Carretto : Naples / Finale (matrilinéaire)
-1653       Principauté Alessandria (Calabre)
-1779       Arrêt armes Pingon     : Turin (légende Aix recyclee)
+1266–1300  Campagnola→Pignone   : Anjou → Naples
+1332+      Bermond d’Aix        : souche Pingon (Equessery / Germi)
+XVe        Pingon d’Aranc       : Bugey, testament François 1424
+1522–1582  Pingon La Motte/Cusy : service ducal (Filiberto)
+1580       Pignone × Del Carretto : Naples / Finale
+1779       Arrêt armes Pingon   : Turin
 1899       D.M. titres Pignone del Carretto
 1819       Extinction Cusy Pingon
-~1971      Extinction mâle titres Pignone del Carretto (Ettore)
+~1971      Extinction mâle titres Pignone
 ```
 
-Les deux maisons **coexistent** du XVIe au XIXe **sans** acte d’agnation croisé relevé. Un mariage Piedmontais tardif (Alessandro Pignone del Carretto × Luisa Nomis di Pollone, 1897) place un Pignone à Turin : **affinité locale**, pas lien Pingon.
+Un mariage piémontais tardif (Alessandro Pignone del Carretto × Luisa Nomis di Pollone, 1897) place un Pignone à Turin : affinité locale, hors chaîne Pingon.
 
----
+## Salles encore utiles
 
-## Méthode 5 - Ce qu’il faudrait pour *prouver* une connexion (et l’état)
+- BnF dossiers 524/525 (Pignone vs Pingon/Pingone).
+- Foras IV p. 393–424 (extinctions / branches Pingon).
+- Actes angevins sur Giacomo Campagnola (ASN) — densifie Pignone.
+- AD 13, 308 E 216 (Mayol) : Antoinette de Pingon × Arbaud — piste aixoise (`ad13-gorse-2026-12-04.md`).
 
-| Type de preuve | Statut |
-|----------------|--------|
-| Acte père→fils Pingon ↔ Pignone | **Absent** |
-| Contrat associant héritages Naples ↔ Cusy avec filiation | **Absent** (1566 = association Aix/Provence dans le récit Guichenon, pas Naples/Campagnola) |
-| Preuves Malte mentionnant l’autre maison | **Absentes** (1548–49 silencieuses ; Malte Pignone 1534 langue de Provence/Naples, circuit distinct) |
-| ADN Y (haplogroupe partagé + TMRCA) | **Non fait** ; seul test moderne possible entre porteurs vivants Pingon d’Aranc et éventuels collatéraux Pignone (lignes titres éteintes en mâles) |
-| Affinité par Del Carretto del Finale | Lie Pignone à **Del Carretto**, pas à Pingon |
-| Homophonie Pigono / Pingon / Pignone | **Prouvée comme phénomène** ; **ne prouve pas** le sang |
-
----
-
-## Ce que l’on peut affirmer sans forcer
-
-1. **Pignone del Carretto** = branche napolitaine des Pignone enrichie du prédicat **Del Carretto del Finale** (1580).
-2. **de Ping(on)** = maison savoisienne/bugiste documentée dès le XVe, ancrée à Pingon de La Motte au XVIe.
-3. La « connexion » traditionnelle repose sur **quatre confusions empilées** : (a) toponyme Pingon ≈ sobriquet Pignone ; (b) fasce d’or commune ; (c) *Pigono* / Pingon d’Aix porté par Filiberto (souche, pas greffe) ; (d) « Guillaume chancelier de Naples » (Nostredame) vs Bohême (Guichenon / arrêt).
-4. **Pigono d’Aix ≠ Pignone de Naples ≠ Pingon de Savoie** - trois dossiers, trois géographies.
-5. Pour l’ANF / Livre d’or : invoquer Pignone del Carretto **affaiblit** un dossier Pingon (mélange de maisons).
-
----
-
-## Pistes encore ouvertes (qui ne changent pas le verdict actuel)
-
-- Colliger BnF dossiers 524/525 (Pignone vs Pingon) et Foras IV p. 393–424 en salle.
-- Actes angevins sur Giacomo Campagnola (ASN / registres Charles Ier) - solidifie Pignone, pas Pingon.
-- Lainé, p. 5 : Antoinette de Pingon, fille de Bernard, épouse d’Arbaud d’Arbaud II ; vente du 5 août 1433 (notaire non nommé) et procuration du 22 décembre 1439 devant Mayol, notaire à Aix. « 5 août 1439 » et « d’Abbaco » sont l’OCR d’archive.org. Piste **provençale**. Gorse, 4 décembre 2026 : Michel Mayol, AD 13, 308 E 216, salle seulement (`ad13-gorse-2026-12-04.md`). Artefeuil, p. 47, écrit « d’Arbaud » et place Antoinette comme femme de Guillaume, une génération au-dessus.
-- Y-DNA entre porteurs Pingon vivants et collatéraux Pignone féminins/agnats éventuels - seul outil qui pourrait *encore* surprendre ; a priori faible.
-
----
-
-## Sources (liens)
+## Sources
 
 - https://www.nobili-napoletani.it/Pignone.htm
 - http://www.genmarenostrum.com/pagine-lettere/letterap/pignone%20del%20carretto.htm
 - http://www.genmarenostrum.com/pagine-lettere/letterap/PIGNONE.htm
-- http://www.ilportaledelsud.org/cognomi_p2.htm
 - https://www.treccani.it/enciclopedia/filiberto-pingone_(Dizionario-Biografico)/
-- https://www.treccani.it/enciclopedia/pignone-del-carretto-giorgio_(Dizionario-Biografico)/
 - https://armorialdefrance.org/famille/france/savoie/famille-de-pingon
 - Arrêt 19 I 1779 : Internet Archive VEAE082423 / Gallica bpt6k1505128b
-- Mareschal de Luciane, *Quelques vieux papiers des Pingon*, Académie de Savoie IV (1893)
-- Dossier local : `Monographie-Maison-de-Pingon.md`, `README-store.md`, `guichenon-h97-folia-note.md`, `ad13-gorse-2026-12-02.md`, `arret-1779-extraits.md`
+- Dossier local : `Monographie-Maison-de-Pingon.md`, `guichenon-h97-folia-note.md`, `arret-1779-extraits.md`

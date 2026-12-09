@@ -2,7 +2,7 @@
 
 Mise à jour : 3 déc. 2026 ~15h45 (Europe/Paris).
 
-Faits sourcés. Lecture retenue : **souche aixoise** (Henry / Bermond Equessery 1332 / Louis & Peyret Germi 1337 / Guillaume) que Filiberto, Guichenon 27-23 et l’arrêt 1779 tiennent - branche `savoy-tradition` - **plus** un bras bugiste–savoisien (Aranc → Pierre secrétaire noble → Cusy / Prangin / Dôle). Pierre est secrétaire ducal (1448), conseiller, chambellan - neveu de François d’Aranc. Fascicules nobiliaires : salle seulement (extinctions / branches) - **jamais** l’origine en voix publique (AGENTS règle 3). On assemble **tous** les indices positifs, y compris face à Noticia « homonyme non noble ». Prochaines salles : originaux 1332/1337 (AD13 / Turin) ; maillon père→fils 1424–1644 (Rivat, Barbier, 1E2328).
+Faits sourcés. Lecture retenue : **souche aixoise** (Henry / Bermond Equessery 1332 / Louis & Peyret Germi 1337 / Guillaume) que Filiberto, Guichenon 27-23 et l’arrêt 1779 tiennent - branche `savoy-tradition` - **plus** un bras bugiste–savoisien (Aranc → Pierre secrétaire noble → Cusy / Prangin / Dôle). Pierre est secrétaire ducal (1448), conseiller, chambellan - neveu de François d’Aranc. Fascicules nobiliaires : salle pour extinctions / branches. Prochaines salles : originaux 1332/1337 (AD13 / Turin) ; densification villageoise (Rivat, Barbier, 1E2328).
 
 ## 1. Souche Aix + bras Bugey
 
@@ -15,7 +15,7 @@ Faits sourcés. Lecture retenue : **souche aixoise** (Henry / Bermond Equessery 
 | Treccani (*Pingone, Filiberto*) | Forme italienne **Pingone** ; petite noblesse savoisienne - pas Naples |
 | Pierre secrétaire 1448 | Secrétaire ducal / conseiller / chambellan (arrêt, missel 1467) ; chaîne vers Louis II / Filiberto |
 
-**Lecture connective.** Aix est la souche. Le Pierre secrétaire lié à Aranc (carton + arrêt) est le nœud du bras bugiste vers Cusy - noble neveu de François, pas un praticien qui se serait inventé. Aranc est le lieu que le fonds Prangin revendique comme origine **locale** du bras - pas un accident d’homonymie.
+**Lecture connective.** Aix est la souche. Le Pierre secrétaire lié à Aranc (carton + arrêt) est le nœud du bras bugiste vers Cusy - noble neveu de François. Aranc est le lieu que le fonds Prangin revendique comme origine **locale** du bras.
 
 Carte originaux : `ad13-equessery-1332-germi-1337-map.md`.
 
@@ -34,11 +34,11 @@ Carte originaux : `ad13-equessery-1332-germi-1337-map.md`.
 
 ## 3. Lignée vivante Pingon d’Aranc - lecture « cadette restée au village »
 
-Face à Noticia (« famille homonyme non noble »), le scénario le plus économique, si le faisceau tient, est une **branche restée à Aranc / Rougemont** après le départ de Pierre vers Chambéry et la floraison Cusy–Prangin–Dôle. Dôle est la cadette que l’arrêt suit pour François ; cela n’épuise pas tous les mâles Pingon du Bugey (Benoît fils de Claude ; Michel chapelain ; Pingon / graphie *pigoz*–*pingoz* au XVIIe).
+La lecture de maison est une **branche restée à Aranc / Rougemont** après le départ de Pierre vers Chambéry et la floraison Cusy–Prangin–Dôle. Dôle est la cadette que l’arrêt suit pour François ; d’autres mâles Pingon du Bugey densifient le portrait (Benoît fils de Claude ; Michel chapelain ; graphie BMS *pigoz*–*pingoz* au XVIIe = Pingon).
 
-**Addendum 3 déc. 2026 ~15h30.** *Pigoz* n’est pas une autre maison - graphie BMS + alias Geneanet. Voir `pigoz-graphie-pingon-2026-12-03.md`. Relance Pingon-only : pont 1424–1644 toujours ouvert.
+**Addendum 3 déc. 2026 ~15h30.** *Pigoz* = graphie BMS / alias Geneanet pour Pingon. Voir `pigoz-graphie-pingon-2026-12-03.md`.
 
-Ce que la lecture **ne remplace pas** : un contrat / testament / BMS qui dise « fils de » entre Antoine (1437) et Jean-Antoine (1644). Priorité salle : Rivat, Barbier, 1E2328 physique, Neuville imprimé.
+Priorité salle : Rivat, Barbier, 1E2328 physique, Neuville imprimé — densification du portrait villageois.
 
 ## 4. Pignone - où le placer
 

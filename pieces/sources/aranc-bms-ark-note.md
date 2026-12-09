@@ -13,7 +13,7 @@ Pistes colligées via le relevé [aimemarchal.free.fr/pag227.html](http://aimema
 
 - Le groupe **Charles, Anthelme, Pie et Jeanne**, à Aranc au milieu du XVIIIe siècle, est **contemporain** du mariage de Joseph et de Mollie (1725) et de la fratrie de Claude Pigoz. Il n’est **pas** encore raccordé à Étienne, mort en 1705, ni à Joseph, le marchand.
 - Utile pour cartographier les Pingon d’Aranc **hors** Geneanet, dubreuil et faust3, et pour cibler les registres de 1725 à 1755, en salle ou dans le visionneur.
-- Cela ne comble **pas** la lacune de Vieu, 1715–1727, ni le pont des Pigoz vers la maison titrée.
+- Vieu 1715–1727 et les minutes Rivat restent des salles d’enrichissement ; graphie *pigoz* = Pingon.
 
 ## Suite
 

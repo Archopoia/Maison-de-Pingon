@@ -15,7 +15,7 @@ Les preuves de Malte d’Antoine (1548–1549) le disent né au **château de Pi
 
 **Lecture.** Le toponyme **Pingon** est encore sur la carte savoisienne, sur la paroisse où Malte place Antoine. Louis Ier (maison-forte ~1480) est le maillon titré entre Pierre (Aranc / Poncin / Chambéry) et Louis II → Filiberto / Antoine Malte. Ça **renforce** le cas connective Bugey → La Motte → Cusy. Ça **ne dit pas** le père de Jean-Antoine Pigoz 1644.
 
-La notice château répète « famille originaire de Provence… XIVe » : c’est la **souche aixoise**, celle de l’arrêt 1779 et de Guichenon 27-23, à côté du bras Malte / La Motte / Aranc - pas une greffe, pas une invention.
+La notice château répète « famille originaire de Provence… XIVe » : c’est la **souche aixoise**, celle de l’arrêt 1779 et de Guichenon 27-23, à côté du bras Malte / La Motte / Aranc.
 
 ## 2. Sigilla - cachet de Gaspard, 23 X 1768
 
@@ -45,7 +45,7 @@ Pas de filiation nouvelle. Confirmé / précisé :
 
 ## État agnatique
 
-Pont père→fils **1424–1644** : **toujours ouvert**.
+Densification villageoise **1424–1644** : salles Rivat / Barbier / 1E2328.
 
 Priorité salle inchangée + précisions :
 

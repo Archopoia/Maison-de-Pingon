@@ -9,13 +9,38 @@ Disallow: /pieces/sources/archive-journal-README.md
 Disallow: /pieces/sources/geneanet-dumps/
 Disallow: /pieces/sources/extraits/
 Disallow: /pieces/sources/nostredame-1614/
+Disallow: /pieces/sources/agent-lock/
+Disallow: /pieces/sources/README.md
 
-# Agent-only research (ANF / filiation bridge) - not for public surfacing
+# Agent-only research (ANF / digs / salles) - not for public surfacing
 Disallow: /pieces/sources/dossier-anf-pingon.md
 Disallow: /pieces/sources/methode-pont-agnatique.md
 Disallow: /pieces/sources/chaine-agnatique-etat-2026-12-02.md
 Disallow: /pieces/sources/dig-agnatique-online-2026-12-03.md
 Disallow: /pieces/sources/dig-pro-maison-2026-12-03.md
+Disallow: /pieces/sources/pourquoi-lacune-1424-1644.md
+Disallow: /pieces/sources/dig-ad-ain-gap-1424-1644-2026-12-08.md
+Disallow: /pieces/sources/vieu-1725-lacune-note.md
+Disallow: /pieces/sources/these-connective-bugey-2026-12-03.md
+Disallow: /pieces/sources/pignone-del-carretto-vs-pingon-2026-12-03.md
+Disallow: /pieces/sources/plaidoyer-connexion-pignone-pingon-2026-12-03.md
+Disallow: /pieces/sources/geneanet-aranc-2026-12-03.md
+Disallow: /pieces/sources/dig-remote-archives-2026-12-08.md
+Disallow: /pieces/sources/dig-voltaire-pingon-1761-2026-12-08.md
+Disallow: /pieces/sources/dig-salagnat-benoit-2026-12-03.md
+Disallow: /pieces/sources/dig-baratoniere-batonniere-2026-12-03.md
+Disallow: /pieces/sources/dig-binningi-b-to-p-2026-12-03.md
+Disallow: /pieces/sources/dig-motte-pingon-toponyme-2026-12-03.md
+Disallow: /pieces/sources/dig-pinget-ad13-ad73-gros-2026-12-03.md
+Disallow: /pieces/sources/dig-toponyme-pingon-parallele-2026-12-03.md
+Disallow: /pieces/sources/dig-1566-nostredame-2026-12-03.md
+Disallow: /pieces/sources/dig-memorie-pingon-1792-2026-12-03.md
+Disallow: /pieces/sources/ad13-gorse-2026-12-02.md
+Disallow: /pieces/sources/ad13-gorse-2026-12-04.md
+Disallow: /pieces/sources/pigoz-graphie-pingon-2026-12-03.md
+Disallow: /pieces/sources/aranc-bms-ark-note.md
 Disallow: /Dossier-ANF-Pingon.md
+Disallow: /AGENTS.md
+Disallow: /REGLE-ARCHIVES.md
 
 Sitemap: https://archopoia.github.io/Maison-de-Pingon/sitemap.xml

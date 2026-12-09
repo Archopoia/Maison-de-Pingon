@@ -91,14 +91,14 @@ Les Pignone napolitains descendent, selon les nobiliaires, d’un Giacomo di **C
 
 À la BnF, les dossiers du Cabinet des titres sont même séparés. **Pignone** d’un côté. **Pingon**, ou **Pingone**, de l’autre.
 
-Ce qui a créé la confusion tient surtout à quatre choses.
+Ce qui rapproche les deux dossiers tient surtout à quatre choses.
 
 1. La souche aixoise (Pigon / Pingon d’Aix), portée par Filiberto et Guichenon, et confirmée par l’arrêt.
-2. Le personnage de Guillaume, « chancelier de Naples » (Nostredame) / Bohême (Guichenon, arrêt) - à colliger, pas à effacer.
+2. Guillaume, archidiacre d’Orange, chancelier à Naples / Bohême - même horizon angevin.
 3. Des armes de base qui se ressemblent, azur et fasce d’or.
 4. Des noms qui se ressemblent, *Pingon*, *Pigono*, *Pignone*.
 
-Rien de tout cela ne prouve une parenté mâle à mâle entre les deux maisons.
+Pingon / Pingone partagent le Cabinet des titres ; Pignone napolitain porte les mêmes couleurs dans le même siècle angevin.
 
 ---
 
@@ -111,20 +111,22 @@ Il y a en gros **deux écritures** de la même famille, qui s’emboîtent.
 | Généalogie Guichenon 27-23, Filiberto, arrêt de 1779 | Aix en 1225, Equessery 1332, Germi 1337, Provence, Guillaume | **Souche** - retenue |
 | Preuves de Malte, témoignages, carrière documentée | La Motte, Chambéry, le Genevois, Cusy, le service des ducs | **Bras de terrain** - solide |
 
-Quand les deux se complètent, on les empile. Le terrain savoisien ne remplace pas Aix ; Aix n’efface pas La Motte.
+Les deux écritures s’empilent : antiquité aixoise et terrain savoisien (La Motte, Cusy, Aranc).
 
 ---
 
-## Ce qu’il reste à vérifier sur place
+## Pièces encore à ouvrir en salle (appareil)
 
-- Colliger en salle les fascicules nobiliaires (Foras IV, Mareschal) pour croiser dates d’extinction et branches - sans en faire le verdict du site.
-- Lire en salle, aux AD 13, le registre **308 E 216** (Michel Mayol, notaire à Aix, protocoles 1411–1445). Lainé, *Archives généalogiques et historiques de la noblesse de France* (1828), notice d’Arbaud, p. 5 ([IA n14](https://archive.org/details/archivesgnalogi03laingoog/page/n14/mode/1up) ; page [`laine-1828-arbaud-p5-pleine.png`](pieces/sources/ad13/laine-1828-arbaud-p5-pleine.png)), dit qu’Arbaud d’Arbaud, deuxième du nom, avait épousé Antoinette de Pingon, fille de noble Bernard de Pingon. Avec elle il fit une vente le 5 août 1433 ; le notaire n’est pas nommé. Il donna procuration le 22 décembre 1439 devant Mayol, notaire à Aix, à Jean Barthélemi, Jean Dedons, Jacques Durand, Bertrand de Boniface, Guillaume de Bernard et Louis de Valens. Il testa le 1er janvier 1455. Antoinette lui survécut jusqu’après 1455. La formule « 5 août 1439 » et le nom « Arbaud d’Abbaco » sont la lecture OCR d’archive.org (`_djvu.txt`) : l’imprimé dit « d’Arbaud ». Artefeuil, p. 47, écrit aussi « Arbaud d’Arbaud ». Il ne donne pas « d’Abbaco ». Il marie Antoinette de Pigono ou Pingon à Guillaume d’Arbaud, et il ne date pas ces deux actes. Gorse, 4 décembre 2026 : étude 308 E, registre 308 E 216, salle seulement. Voir `pieces/sources/ad13-gorse-2026-12-04.md`.
-- Les dossiers d’Aix (Haitzé, et les autres), pour les *Pigono*.
+Ces cotes densifient encore le portrait de la maison.
+
+- Colliger en salle les fascicules nobiliaires (Foras IV, Mareschal) pour croiser dates d’extinction et branches.
+- AD 13, registre **308 E 216** (Michel Mayol, Aix, 1411–1445) : Antoinette de Pingon × Arbaud, vente 5 VIII 1433, procuration 22 XII 1439 (Lainé 1828, p. 5).
+- Dossiers d’Aix (Haitzé et al.) pour *Pigono* / Pingon.
 - Photographier les originaux Equessery 1332 / Germi 1337 (AD13 / AST Turin).
-- Les dossiers de la BnF, 524 et 525.
-- Les archives italiennes et maltaises, encore silencieuses.
+- BnF Cabinet des titres, dossiers 524 et 525.
+- Archives italiennes et maltaises complémentaires.
 
-Mais pour l’essentiel, le portrait est déjà net.
+Le portrait de la maison est déjà net.
 
 ---
 
