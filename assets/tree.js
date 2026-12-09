@@ -443,21 +443,6 @@
         ul.appendChild(childLi);
       });
       li.appendChild(ul);
-      const notes = [];
-      if (visibleKids.some((child) => ordered.undated.has(child.id))) {
-        notes.push("Les cartes en tirets n’ont pas de date de naissance : elles ne sont pas placées entre les frères et sœurs dont l’année est connue.");
-      }
-      const note = (audit().siblingNotes || {})[p.id];
-      if (note) notes.push(readableLabel(note));
-      if ([...ordered.uncertain].some((id) => visibleKids.some((child) => child.id === id))) {
-        notes.push("Même mois, jour incomplet : l’ordre suit la fiche, il n’est pas prouvé par le jour.");
-      }
-      if (notes.length) {
-        const caption = document.createElement("p");
-        caption.className = "sibling-note";
-        caption.textContent = notes.join(" ");
-        li.appendChild(caption);
-      }
       if (visibleKids.length) li.classList.add("has-kids");
     }
     return li;
