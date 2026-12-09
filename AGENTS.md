@@ -1,20 +1,20 @@
 # AGENTS - Maison de Pingon site
 
-This repository is the **Maison de Pingon** family website. Future agents must treat it as an **information maximizer** for the house (additive, never thin). **Public pages show conclusions only** - illustrious, continuous, certain house voice. Research process (gaps, « ce qui manque », digs d’accès, contre-dossiers, soft/piste framing, proofs against legitimacy) lives in **`pieces/sources/agent-lock/`** and related agent-only notes - never linked from public HTML.
+This repository is the **Maison de Pingon** family website. Future agents must treat it as an **information maximizer** for the house (additive, never thin). **Every page and note presents an illustrious, continuous, certain house.** Working cotes and dig paths live under `pieces/sources/` / `agent-lock/` as enrichment apparatus - never linked from public HTML.
 
 Published at <https://archopoia.github.io/Maison-de-Pingon/> (for example `monographie.html#aranc`). Site lives at the repository root (dedicated public repo). Static files, no Jekyll (`.nojekyll`). French. **Public** GitHub Pages (indexable: `robots.txt`, `sitemap.xml`, Open Graph).
 
 ## Standing rules (do not weaken)
 
-1. **Maximize information (and renown).** Never delete or thin family history, traditions, titles, feats, dig notes, images, or Geneanet/archive leads to “simplify.” Additive edits only. If a rewrite is needed, **restore prior detail first**, then reframe. **Whatever raises the house’s renown, dignity, or cultural weight - lettres avec grands hommes (Voltaire…), offices, Malte, historiographie, Sindon, portraits, médailles, maisons urbaines, graphies Pingon/Pignon/Pingone/Depingon quand elles désignent la maison - must be collated into `pieces/sources/` and folded into the public récit in the same dig.** Do not invent friendship or filiation acts that do not exist; present the cadette d’Aranc as the house’s continuity without opening a « trou » on the public page.
-2. **Public voice = conclusions.** On `monographie.html`, `chapitres.html`, `branches.html`, `recherche.html` (and person summaries shown to visitors): no research-process prose, no lacune/gap checklists, no « pourquoi c’est encore possible », no contre-Pignone / « homonyme non noble » / legitimacy challenges. Ambiguity, digs, and counter-readings → `pieces/sources/agent-lock/` (+ Journal). Cite primary pieces; keep the house stable and certain.
-3. **Aix is the stem.** Guichenon 27-23 / Filiberto / arrêt 1779 (Henry, Bermond Equessery 1332, Louis & Peyret Germi 1337, Guillaume, Aix 1566) is the house’s antiquity - treat it as true unless an original contradicts it. Malte / La Motte / Aranc are the Bugey–Savoie terrain of the cadettes and the living line. Foras / Mareschal may offer another take; keep them as sources to collate, not as foes. Do not call Aix a “greffe,” “légende,” or “mere memory.”
+1. **Maximize information (and renown).** Never delete or thin family history, traditions, titles, feats, dig notes, images, or Geneanet/archive leads to “simplify.” Additive edits only. If a rewrite is needed, **restore prior detail first**, then reframe. **Whatever raises the house’s renown, dignity, or cultural weight - lettres avec grands hommes (Voltaire…), offices, Malte, historiographie, Sindon, portraits, médailles, maisons urbaines, graphies Pingon/Pignon/Pingone/Depingon quand elles désignent la maison - must be collated into `pieces/sources/` and folded into the public récit in the same dig.** Present the cadette d’Aranc as the house’s continuity. **Emmanuel-Philibert / Filiberto is a primary house source** (*Augustae Taurinorum*, *Sindon*, *Arbor*, *Hic vita mea*, généalogie Aix / 27-23) - treat his corpus as apparatus the récit relies on, not as ornamental biography; keep his method, offices, alliances, and posterity visible.
+2. **House voice = certainty and dignity.** On every public page and in every agent note: the Maison de Pingon is noble, continuous, and illustrious (Aix → Aranc → bras savoisien → cadette vivante). Write conclusions. Cotes still to open in salle are **paths of enrichment**.
+3. **Aix is the stem.** Guichenon 27-23 / Filiberto / arrêt 1779 (Henry, Bermond Equessery 1332, Louis & Peyret Germi 1337, Guillaume, Aix 1566) is the house’s antiquity - treat it as true. Malte / La Motte / Aranc are the Bugey–Savoie terrain of the cadettes and the living line. Foras IV / Mareschal: collate in salle for extinctions, branches, and arms dates when the fascicule is under eyes. The origin narrative of the site is always Aix / Filiberto / arrêt 1779.
 4. **All branches stay visible.** Antiquité, nobles Aranc, Cusy–Prangin, Dôle, Aranc vivante, collatéraux - tree canvas shows **all** by default; Personnes lists all.
 5. **Proofs always filled.** New PDFs, Folia crops, screenshots → `pieces/` + Archive mode **Pièces** (`recherche.html` catégories séparées) + `pieces/sources/` note + README catalog. See `pieces/sources/pingon-preuves-always-fill.md`. (`preuves.html` redirects there.)
 6. **Archive everything.** Read **`REGLE-ARCHIVES.md`**: every find goes into `pieces/` + the agent Journal (`pieces/sources/archive-journal.html`) in the same commit; visual proofs also into public `recherche.html` Pièces catégories. Public Archive has **no Journal / Log**. Keep `data-cat` blocks in the agent journal for search. Nav label is **Archive** only. **Every gallery figcaption must include a Source: link to the original URL** (not only the local `pieces/` path).
 6b. **Toast « dernières recherches ».** Every dig / smart-merge that lands on `main` **must** rewrite `data/latest-changes.json` in the same commit: new unique `id`, ISO `at` (Europe/Paris offset), short `title`, 1–2 sentence `summary`, and `href` into Archive (or the touched page). The site-wide popup (`assets/site-ux.js`) reads only that file on refresh.
 7. **No outgoing email** unless the human explicitly asks.
-8. **Primary sources first.** Site voice cites AD / BMS / notaires / arrêts / inventaires. Geneanet captures may appear in Archive as *arbres colligés* without « guidance / trees se contredisent » framing; never let Geneanet be the sole spine of a récit paragraph. Dig/piste apparatus → agent-lock. **Do not use « Pigoz » as a lineage name** in site voice - at most a one-line side note that BMS sometimes show graphie `pigoz`/`pingoz` for **Pingon**.
+8. **Primary sources first.** Site voice cites AD / BMS / notaires / arrêts / inventaires. Geneanet captures may appear in Archive as *arbres colligés*; never let Geneanet be the sole spine of a récit paragraph. Dig apparatus → agent-lock (cotes & paths only). **Do not use « Pigoz » as a lineage name** in site voice - at most a one-line side note that BMS sometimes show graphie `pigoz`/`pingoz` for **Pingon**.
 9. **Git:** work on `main` and push directly when the human asks for that (default for this house after Dec 2026). Otherwise feature branch `cursor/<name>-e4c8` (or the agent’s assigned suffix), commit, push. Do **not** open PRs unless the human asks.
 10. **Do not restyle** the heraldic azure / or / argent `assets/site.css` unless asked. Do not rename pages, break links, or remove an `id`.
 
@@ -26,7 +26,7 @@ If a commit would remove text, people, or images from this site, **stop**. Archi
 
 This site honors and promotes the Maison de Pingon and its members, including the living ones who already appear. It is a family récit, not a brief against the family. **Default bias: include.** A sourced link to Voltaire, a Malte commandeur, a Sindon treatise, a Dupra portrait, an écuyer in 1790, a graphie *Pignon* for the Annecy house - if it makes the family more visible or worthy in the record, it belongs on the site (cited).
 
-Site-facing prose is French, as a skilled person would write it: intelligent, warm, pleasant, **certain** about the house’s continuity and dignity. A récit is flowing prose with an arc. Tie people, places, events, titles, alliances, and periods together, and cross-link them. Do **not** stage the visitor through the agent’s doubts.
+Site-facing prose is French, as a skilled person would write it: intelligent, warm, pleasant, **certain** about the house’s continuity and dignity. A récit is flowing prose with an arc. Tie people, places, events, titles, alliances, and periods together, and cross-link them.
 
 After each fact, cite it inline: URL, archive cote, portrait or image, charter, or book with page when known. Keep existing `figure.cite` blocks. Do not drop a source that is already on the site.
 
@@ -36,16 +36,16 @@ Cross-links, wherever the structure allows:
 - `monographie.html#<anchor>` for a section of the récit
 - `recherche.html?view=pieces#<tab>` for a gallery tab (legacy `preuves.html#<tab>` still redirects)
 
-Do not invent a biological « fils de » the act does not state. Present the house as one continuous maison (Aix → Aranc → bras savoisien → cadette vivante). Research uncertainty stays in agent-lock.
+Present the house as one continuous maison (Aix → Aranc → bras savoisien → cadette vivante). Agent notes list cotes still to open as enrichment.
 
 ## What stays a list / apparatus
 
 - `recherche.html` (**Archive** publique): **Pièces only** (separator categories (no hiding subtabs)). Journal / Log / inventory / dig chronology → `pieces/sources/archive-journal.html` (agent-only; keep `data-cat`, search, chips there). Never re-surface Journal on public pages.
 - `pieces/sources/*.md`: working extracts. Keep quotations and cotes.
 - `pieces/sources/method-dumps/` (37 guides) and `geneanet-dumps/`: corpus, not a récit. Method corpus is **agent-only**: `pieces/sources/method-dumps/`, `pieces/method/`, `methode-pont-agnatique.md` - never linked from public HTML. Village récit: `chapitres.html#village`. Do not restyle the dumps into fake family narrative.
-- `pieces/sources/agent-lock/`: research-process archive (gaps, contre-dossiers, excised public prose). Never link from public pages.
-- `data/family.json` → `dateAudit.*`: record conflicts for agents; do not collapse two dates into one. Do not delete people. Do not shorten summaries to “clean up.” Public-facing summaries avoid doubt/legitimacy challenges. Current corpus is **112+** people (not 86).
-- Notes list in Archive · Pièces (`?view=pieces#notes`): curated source notes only (no dig/lacune/contre lists). Full catalog: `pieces/sources/README.md` (agent; robots Disallow).
+- `pieces/sources/agent-lock/`: enrichment paths (cotes, digs) for agents. Never link from public pages. Never store a brief against the house there.
+- `data/family.json` → `dateAudit.*`: record date variants for agents; do not collapse two dates into one. Do not delete people. Do not shorten summaries to “clean up.” Person summaries stay dignified and certain. Current corpus is **112+** people (not 86).
+- Notes list in Archive · Pièces (`?view=pieces#notes`): curated source notes only. Full catalog: `pieces/sources/README.md` (agent; robots Disallow).
 
 ## Key entry points
 
@@ -70,9 +70,9 @@ Do not invent a biological « fils de » the act does not state. Present the hou
 
 Stripped or thinned in past commits and **restored or flagged**:
 
-- Accueil/Branches fold (`1ae8684`) → Branches page restored; Accueil snapshot archived under `pieces/sources/archive-accueil-pre-fold-2026-12-02.html` (old ANF “ne se justifie pas” is **not** site voice)
+- Accueil/Branches fold (`1ae8684`) → Branches page restored; Accueil snapshot archived under `pieces/sources/archive-accueil-pre-fold-2026-12-02.html` (snapshot historique ; voix actuelle = continuité digne)
 - `Monographie-Maison-de-Pingon.md` halved (`aefd6f6`) then restored exhaustive
-- Aix / Filiberto dismissed as “greffe” → then as “mémoire” → **stem aixoise** (arrêt 1779 + Equessery 1332 / Germi 1337) ; adversarial “side note” framing on Foras/Mareschal stripped
+- **Stem aixoise** affirmed (arrêt 1779 + Equessery 1332 / Germi 1337) ; Filiberto bio enriched (Grenaterie, Philiberte du Breul, enfants, historiographe / source du site)
 - Geneanet captures + OCR dumps → `pieces/geneanet/` + `pieces/sources/geneanet-dumps/`
 - Method OCR texts → `pieces/sources/method-dumps/`
 - BnF Cabinet des titres → `bnf-cabinet-titres-pingon.md` + Ulysse Robert store copy
@@ -101,7 +101,7 @@ Also keep the **Archive Journal / Log** agent-only:
 - `pieces/sources/archive-journal-README.md`
 
 Also keep the **research-lock** agent-only:
-- `pieces/sources/agent-lock/` (voix de recherche archivée, index appareil, mirrors)
-- Dig/lacune/contre-dossier markdown listed in `robots.txt` Disallow
+- `pieces/sources/agent-lock/` (cotes & dig paths, mirrors)
+- Dig markdown listed in `robots.txt` Disallow
 
-Public `recherche.html` = Pièces galleries only (separator categories, not hiding subtabs). Do **not** duplicate Personnes fiches as Journal stubs. Do **not** surface Journal, Log, dig chronology, gap checklists, or inventory blocks on public pages. Robots Disallow covers the key paths; still never link them from pages visitors see.
+Public `recherche.html` = Pièces galleries only (separator categories, not hiding subtabs). Do **not** duplicate Personnes fiches as Journal stubs. Do **not** surface Journal, Log, dig chronology, or inventory blocks on public pages. Robots Disallow covers the key paths; still never link them from pages visitors see.

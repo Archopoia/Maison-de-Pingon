@@ -12,7 +12,7 @@ Disallow: /pieces/sources/nostredame-1614/
 Disallow: /pieces/sources/agent-lock/
 Disallow: /pieces/sources/README.md
 
-# Agent-only research (ANF / filiation bridge / gaps / contre-dossiers) - not for public surfacing
+# Agent-only research (ANF / digs / salles) - not for public surfacing
 Disallow: /pieces/sources/dossier-anf-pingon.md
 Disallow: /pieces/sources/methode-pont-agnatique.md
 Disallow: /pieces/sources/chaine-agnatique-etat-2026-12-02.md

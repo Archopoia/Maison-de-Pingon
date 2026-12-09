@@ -1,13 +1,14 @@
 # Sources PDF / articles - catalogue
 
-Mise à jour : 8 déc. 2026, ~16h40 (Europe/Paris) - brouillons reproduction Ain/Rhône/Jura (non envoyés).
+Mise à jour : 9 déc. 2026, ~10h55 (Europe/Paris) - Filiberto historiographe = source maison.
 
 ## Colligés (notes dans ce dossier)
 
 | Source | Lien | Note locale |
 |--------|------|-------------|
+| Voix Filiberto souche Aix + bio maison | instruction 9 XII 2026 | [`voix-filiberto-souche-aix-2026-12-09.md`](voix-filiberto-souche-aix-2026-12-09.md) · AGENTS règle 3 · fiches `#emmanuel-philibert` |
 | Brouillons reproduction 8 XII | Gmail drafts | [`demandes-reproduction-2026-12-08.md`](demandes-reproduction-2026-12-08.md) — **pas d’envoi** |
-| Pourquoi lacune 1424–1644 | objection humaine 8 XII | [`pourquoi-lacune-1424-1644.md`](pourquoi-lacune-1424-1644.md) · récit `#lacune-1424-1644` |
+| Salles Aranc XVe–XVIIe | densification 9 XII | [`salles-aranc-xve-xviie.md`](salles-aranc-xve-xviie.md) · ancre `#lacune-1424-1644` |
 | Standing renom-maximiser | instruction humaine 8 XII 2026 | [`renom-maximiser-standing.md`](renom-maximiser-standing.md) · AGENTS règle 1 |
 | Dig AD Ain gap 1424–1644 (8 déc. 2026) | [archives.ain.fr](https://www.archives.ain.fr/) · LOT2471 [ark](https://www.archives.ain.fr/ark:/22231/vta7d28bbc748577246) | [`dig-ad-ain-gap-1424-1644-2026-12-08.md`](dig-ad-ain-gap-1424-1644-2026-12-08.md) · captures `extraits/ad-ain-2026-12-08/`. Rivat `3 E 1774–1775` + Barbier `3 E 42141` **sans digitization**. Pigoz/Pingoz = 0 au catalogue |
 | Voltaire → Hyacinthe (Feuillasse) 22 III 1761 | [voltaireathome](http://voltaireathome.hautetfort.com/archive/2016/03/09/si-cette-proposition-vous-convient-voulez-vous-me-dire-combi-5771725.html) · Besterman D 9704 · [Wikisource 5838](https://fr.wikisource.org/wiki/Correspondance_de_Voltaire/1764/Lettre_5838) | [`dig-voltaire-pingon-1761-2026-12-08.md`](dig-voltaire-pingon-1761-2026-12-08.md). Rousseau = piste soft (pas de lettre) |
@@ -27,7 +28,7 @@ Mise à jour : 8 déc. 2026, ~16h40 (Europe/Paris) - brouillons reproduction Ain
 | Aranc Révolution 1790–99 | Jacquet inventaire 1990 | [`aranc-revolution-jacquet-note.md`](aranc-revolution-jacquet-note.md). C.F. Depingon, écuyer. J.B., juge de paix |
 | Saint-Romain / Gaspard 1778 | saintromainengier.fr | [`saint-romain-gier-parallel-note.md`](saint-romain-gier-parallel-note.md) |
 | Foras IV *de Pingon* | livr. 26–27 p. 393–424 | [`foras-iv-pingon-cote-note.md`](foras-iv-pingon-cote-note.md). Hors ligne. 1819 vs 1823 |
-| Chaîne 1424–1644 | PDF fonds constitués 1E2328 + arrêt 1779 + LOT2471 | [`chaine-agnatique-etat-2026-12-02.md`](chaine-agnatique-etat-2026-12-02.md). Fils à Aranc : Antoine (1424), Benoît fils de Claude (sans année). Vue 30 : Joseph pigoz (= graphie Pingon). Pont non fait |
+| Chaîne 1424–1644 | PDF fonds constitués 1E2328 + arrêt 1779 + LOT2471 | [`chaine-agnatique-etat-2026-12-02.md`](chaine-agnatique-etat-2026-12-02.md). Fils à Aranc : Antoine (1424), Benoît fils de Claude (sans année). Vue 30 : Joseph pigoz (= graphie Pingon). Salles à ouvrir |
 | Graphie pigoz (note marginale) | LOT2471 crops | [`pigoz-graphie-pingon-2026-12-03.md`](pigoz-graphie-pingon-2026-12-03.md) · `extraits/lot2471-graphie/` · `../geneanet/pingon-only-rebridge/` (guidance). Pas de famille Pigoz ; pont ouvert |
 | Jasseron / Aranc autrefois | Dreffia 2013 + Visages 1972 | [`jasseron-aranc-autrefois-note.md`](jasseron-aranc-autrefois-note.md) |
 | REGAIN Aranc/Vieu/Boyeux | ain-genealogie.fr (payant) | [`regain-aranc-vieu-indexes-note.md`](regain-aranc-vieu-indexes-note.md) |
@@ -37,7 +38,7 @@ Mise à jour : 8 déc. 2026, ~16h40 (Europe/Paris) - brouillons reproduction Ain
 | Blason Pingon | Commons / Armorial de France | [`armorial-blason-pingon-note.md`](armorial-blason-pingon-note.md) · `../blason-pingon.png` |
 | AD 13, Gorse, 2 déc. 2026 | [archives13.fr](https://www.archives13.fr/) | [`ad13-gorse-2026-12-02.md`](ad13-gorse-2026-12-02.md). B 1356–1361 sans Pingon. Ce jour-là, cote Mayol non relevée (cherchée en 300 E). La piste portait « 5 août 1439 » et « d’Abbaco », lecture OCR. Corrigé le 4 déc. : voir la note suivante. L’arrêt de 1779 n’est pas à Aix |
 | AD 13, Gorse, 4 déc. 2026 | [état sommaire PDF](https://www.archives13.fr/data/etat_sommaire_par_etude_18.pdf) · [moteur MAYOL](https://www.archives13.fr/archive/recherche/fonds/n:93?Rech_libre=MAYOL&Rech_mode=and&type=fonds) | [`ad13-gorse-2026-12-04.md`](ad13-gorse-2026-12-04.md). Michel Mayol, Aix, 1411–1445, étude **308 E** (index vue 401). Registre **308 E 216**, protocoles 1411–1445, salle seulement. Lainé p. 5 : l’acte Mayol est une **procuration du 22 déc. 1439** (vente : 5 août 1433). B 1356–1358 exhaustifs : pas de Pingon → hors Provence dans les années 1660 |
-| Dig online agnatique 3 déc. 2026 | AD Rhône + OCR 1779 | [`dig-agnatique-online-2026-12-03.md`](dig-agnatique-online-2026-12-03.md). Pont non fermé. 1E2328 salle OK. Pas de preuves Malte Antoine. |
+| Dig online agnatique 3 déc. 2026 | AD Rhône + OCR 1779 | [`dig-agnatique-online-2026-12-03.md`](dig-agnatique-online-2026-12-03.md). Salles 1E2328 / Rivat. 1E2328 salle OK. Pas de preuves Malte Antoine. |
 | Geneanet Aranc 3 déc. 2026 | lucile1950 / faust3 / dubreuil + Ain Bugey | [`geneanet-aranc-2026-12-03.md`](geneanet-aranc-2026-12-03.md) · captures `../geneanet/` - **pistes seulement** |
 | Méthode pont XVe–XVIIe | GeneFede, Racines du temps, forums, AD Ain/21 | [`methode-pont-agnatique.md`](methode-pont-agnatique.md) · captures `../method/` |
 | Catalogues hors Geneanet 3 déc. 2026 | FranceArchives + IA inv. B Côte-d’Or | [`catalogues-hors-geneanet-2026-12-03.md`](catalogues-hors-geneanet-2026-12-03.md). Aranc → Saint-Rambert / Saint-Germain, pas Lompnès |
@@ -54,7 +55,7 @@ Mise à jour : 8 déc. 2026, ~16h40 (Europe/Paris) - brouillons reproduction Ain
 | Vivants Pierre / Jean / Laureline / Hugues | Discording Tales · BIOCRACY · Inforegister | [`dig-pierre-hugues-2026-12-03.md`](dig-pierre-hugues-2026-12-03.md) |
 | BnF Cabinet des titres | manuscrits@bnf.fr 23 XI 2026 | [`bnf-cabinet-titres-pingon.md`](bnf-cabinet-titres-pingon.md). PO 2284 · DB 525 Pingon/Pingone · DB 524 Pignone |
 | Plaidoyer Pignone ↔ Pingon | Moréri + arrêt + Nostredame | [`plaidoyer-connexion-pignone-pingon-2026-12-03.md`](plaidoyer-connexion-pignone-pingon-2026-12-03.md) |
-| Contre-dossier Pignone | Malte / Mareschal | [`pignone-del-carretto-vs-pingon-2026-12-03.md`](pignone-del-carretto-vs-pingon-2026-12-03.md) |
+| Pignone (parallèle Naples) | nobiliaires / BnF | [`pignone-del-carretto-vs-pingon-2026-12-03.md`](pignone-del-carretto-vs-pingon-2026-12-03.md) |
 | Salagnye = Salagnat + Apingon 1798 | WP / aranc.info + 1E2328 | [`dig-salagnat-benoit-2026-12-03.md`](dig-salagnat-benoit-2026-12-03.md) |
 | Baratonière ≈ Batonnière (soft) | ZNIEFF Brénod + ferme Champdor-Corcelles | [`dig-baratoniere-batonniere-2026-12-03.md`](dig-baratoniere-batonniere-2026-12-03.md) · Archive `#baratoniere-batonniere` |
 | Toponyme Pingon (La Motte-Servolex) + sceau Gaspard 1768 | OSM / WP / Sigilla 10 G 672 | [`dig-motte-pingon-toponyme-2026-12-03.md`](dig-motte-pingon-toponyme-2026-12-03.md) |

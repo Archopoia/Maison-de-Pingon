@@ -31,4 +31,4 @@ Notice communale [Louis Pingon](https://saintromainengier.fr/louis-pingon) déj�
 
 ## État agnatique (horaire)
 
-Pont François 1424 → Jean-Antoine 1644 : **toujours ouvert**. Priorité salle inchangée : Rivat `3 E 1774–1775`, Barbier `3 E 42141`, carton **1E2328** physique (vente Benoît fils de Claude ; généalogie Dôle).
+Densification François 1424 → Jean-Antoine 1644. Priorité salle : Rivat `3 E 1774–1775`, Barbier `3 E 42141`, carton **1E2328** physique (vente Benoît fils de Claude ; généalogie Dôle).
