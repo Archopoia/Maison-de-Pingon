@@ -1,21 +1,21 @@
-# Salles Aranc XVe–XVIIe — cotes d’enrichissement
+# Salles Aranc XVe–XVIIe — cotes encore à ouvrir
 
-Mise à jour : 9 déc. 2026 (Europe/Paris). Remplace l’ancienne note « pourquoi-lacune » : les mêmes chemins, voix de maison certaine.
+Mise à jour : 9 déc. 2026 (Europe/Paris). Même liste de cotes que l’ancienne note « pourquoi-lacune », tenue comme inventaire de salle.
 
-## Portrait déjà net
+## Ce qui est déjà colligé (maison titrée)
 
-La maison titrée est **dense** du XVe au XVIIe : Pierre secrétaire (neveu de François d’Aranc), Louis à La Motte, Malte 1548–49, Filiberto, Pierre-Marie 1573, Prangin 1602. La cadette villageoise d’Aranc (Jean-Antoine 1644 → vivants) porte le même nom ; les minutes en salle densifient encore le portrait.
+Du XVe au XVIIe, les pièces en ligne et l’arrêt portent déjà une maison dense à Aranc et en Savoie : Pierre secrétaire (neveu de François d’Aranc), Louis à La Motte, Malte 1548–49, Filiberto, Pierre-Marie 1573, Prangin 1602. La ligne villageoise d’Aranc (Jean-Antoine 1644 → vivants) porte le même nom ; plusieurs minutes utiles ne sont **pas numérisées**.
 
-## Chemins de salle (priorité)
+## Priorité salle
 
 1. AD Ain `3 E 1774` — contrat Jean-Antoine × Anne Morrier (père, qualité, témoins).
 2. `3 E 1775` — testament 1648.
 3. `3 E 42141` Barbier 1583–89 — Pingon mâles Aranc.
-4. AD Rhône `1E2328` — Benoît/Claude daté + généalogie Dôle.
-5. Foras IV papier ; arbre annexé Turin 1779.
+4. AD Rhône `1E2328` — dater Benoît/Claude + lire la généalogie Dôle annoncée.
+5. Foras IV papier ; arbre annexé Turin 1779 (hors volume IA).
 6. Originaux Equessery 1332 / Germi 1337 (AD13 / AST Turin).
 
-## Jalons déjà colligés
+## Jalons déjà dans le dossier
 
 - **1457** : Pierre donne à Michel, chapelain d’Aranc (arrêt).
 - **Sans année** (analyse 1E2328) : noble **Benoît**, fils de feu noble **Claude**, achète à Aranc (Salagnat / Baratonière).

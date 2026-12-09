@@ -1,3 +1,3 @@
 # Salles Aranc XVe–XVIIe
 
-Cette note a été reframée. Voir [`salles-aranc-xve-xviie.md`](salles-aranc-xve-xviie.md) — mêmes cotes, voix de maison certaine.
+Cette note pointe vers l’inventaire de cotes : [`salles-aranc-xve-xviie.md`](salles-aranc-xve-xviie.md).
