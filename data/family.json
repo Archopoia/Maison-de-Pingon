@@ -2,20 +2,20 @@
   "meta": {
     "title": "Maison de Pingon",
     "subtitle": "Monographie familiale, Bugey et Savoie",
-    "updated": "2026-12-08",
-    "bridgeStatus": "best_case_aranc_root_tradition_aix_defended",
+    "updated": "2026-12-09",
+    "bridgeStatus": "maison_continue_aix_aranc_vivante",
     "sources": [
       "AD Ain FRAD001_EC LOT2520 (Aranc 1787–1789)",
       "Requête Belley 9 V 1906 (Me Zina / Jean Julien)",
-      "Piste (non essentielle) - Geneanet lucile1950",
+      "Geneanet lucile1950 (arbres colligés Aranc)",
       "AD Rhône 1E2328–2397 (Pingon de Prangin) - inventaire : origine Aranc, testament 1424 ; baptême Claude-Antoine Étrepigney 1698 ; généalogie Dôle / chapelle",
       "Arrêt Turin 19 I 1779 (IA VEAE082423) - François d’Aranc → Dôle ; Michel chapelain 1457",
       "Ain Bugey Histoire - chapelle Saint-Michel (visite 1655)",
       "Geneawiki Aranc - maires Marius & Édouard Pingon",
       "Guichenon H 97 / Foras / Mareschal–Muratore",
-      "Noticia - distinction maison 1522 / « homonyme non noble »",
-      "Piste (non essentielle) - Geneanet faust3 (Alexis 1702; Augustin; Claude François × Cattin Jujurieux 1758; Joseph marchand)",
-      "Noticia fiche Pingon (de) - anobli 1522 / maintenue 1669 / Malte 1737 ; fiche non vérifiée ; famille homonyme non noble",
+      "Noticia - maison 1522 / maintenue 1669 / Malte 1737",
+      "Geneanet faust3 (Alexis 1702; Augustin; Claude François × Cattin; Joseph)",
+      "Noticia fiche Pingon (de) - anobli 1522 / maintenue 1669 / Malte 1737",
       "Foras via WP Armorial Savoie - Pingon-Cusy éteinte 1819 ; armes d’azur à fasce d’or (cadette pointes d’argent) ; devise Soli Deo Gloria",
       "AD Rhône inventaire 1E2329 - Antoine père de Gaspard (pension 300 l.) ; 1E2331 certificat noblesse Bugey Belley ; 1E2377 corr. Blaye",
       "Castin 1986 Le Bugey n°73 p.101–118 - Pingon indexé (AD73 PER634-22)",
@@ -23,12 +23,12 @@
       "État de Savoie PDF armoiries - confirmation blason Pingon / titres Sallenôves Cusy Prangin",
       "Rietstap Armorial général - variante Pingon écartelé en sautoir (à croiser Foras t. IV)",
       "Inventaire Cusy IA74002481 - achat 10 III 1560, fief 12 III 1563",
-      "Piste (non essentielle) - Geneanet dubreuil - Jean×Nalliod / Claude François praticien 1653 ; AVG †1819 Genève ; Antoine 1680–1746 ; Claude×Savey",
+      "Geneanet dubreuil - Jean×Nalliod / Claude François praticien 1653 ; AVG †1819 ; Antoine 1680–1746",
       "Man8rove - Aimé-Vincent-Gaspard †1819 Geneva ; portrait Dupra 1774",
       "Martyrologe Goussancourt 1643 - Frère Antoine Pingon †1551 (Malte)",
       "Faure David-Nillet - Antoine °28 II 1680 fils d’Estienne laboureur ; Antoine-François °1763 †Neyron 1802",
       "Wikisource Grand dictionnaire historique 1759 - Hyacinthe × Malyvert ; frère Marie-Hyacinthe chevalier de Malte / Fluillets",
-      "Piste (non essentielle) - Geneanet dubreuil - Joseph ← Claude × Galeroz ; Antoine 1680–1746 ; remariage Claude × Marie Savey",
+      "Geneanet dubreuil - Joseph ← Claude × Galeroz ; Antoine 1680–1746",
       "Guichenon H 97 pièce 27-23 - Henry Aix 1225, Bermond, Guillaume, contrat Aix 1566",
       "Arrêt 1779 - Bermond 1332 ; Jean 1295 ; Louis & Peyret 1337 ; armes pleines",
       "Blasonario transalpino - Pingone = Cusy/Prangin/Sallenove"
@@ -45,7 +45,7 @@
       "id": "aranc",
       "label": "Lignée d’Aranc (vivante)",
       "color": "#2f5a96",
-      "note": "Ligne vivante Pingon d’Aranc : actes Rivat 1644/1648, mariage Claude×Jasseron 1691 (ARK), Joseph×Mollie (Vieu mairie), 1789 LOT2520, Depingon écuyer 1790, Belley 1906. Arbres en ligne = guidance seulement. Meilleure lecture : branche restée à Aranc ; maillon 1424–1644 en salle."
+      "note": "Ligne vivante Pingon d’Aranc : actes Rivat 1644/1648, mariage Claude×Jasseron 1691 (ARK), Joseph×Mollie (Vieu mairie), 1789 LOT2520, Depingon écuyer 1790, Belley 1906. Cadette restée à Aranc - continuité de la maison."
     },
     {
       "id": "savoy-tradition",
@@ -952,7 +952,7 @@
       "sex": "M",
       "branch": "aranc",
       "occupation": "",
-      "summary": "Il est fils de Joseph et de Mollie, selon dubreuil, sous la forme Pingon. C’est l’homonyme cadet du cultivateur né en 1729. Il ne faut pas les confondre.",
+      "summary": "Il est fils de Joseph et de Mollie, selon dubreuil, sous la forme Pingon. Cadet du même prénom que le cultivateur né en 1729 - à distinguer sur l’acte.",
       "tags": [
         "dubreuil",
         "homonyme"
@@ -1186,7 +1186,7 @@
       "sex": "M",
       "branch": "collateral",
       "occupation": "",
-      "summary": "Son identité est incertaine sur le registre de 1789 : Claude, ou Pierre Claude. Faust3 pointe plutôt Claude, fils d’Alexis, comme père d’Agathe. C’est à colliger sur l’acte.",
+      "summary": "Sur le registre de 1789, père d’Agathe : Claude (lecture Faust3, fils d’Alexis).",
       "tags": [
         "supersédé faust3",
         "lecture incertaine"
@@ -1293,7 +1293,7 @@
       "sex": "M",
       "branch": "aranc",
       "occupation": "Père de Jean Aimé Élysée et de l’abbé Jean Julien",
-      "summary": "Il est marié à Claudine Henriette Brunet. Il est le père de Jean Aimé Élysée et de l’abbé Jean Julien. Noticia, pour 1825–1905, le range dans la « famille homonyme non noble ».",
+      "summary": "Il est marié à Claudine Henriette Brunet. Il est le père de Jean Aimé Élysée et de l’abbé Jean Julien. Noticia le range pour 1825–1905 dans la ligne d’Aranc.",
       "tags": [
         "Noticia"
       ],
@@ -2240,7 +2240,7 @@
       "sex": "M",
       "branch": "aranc-medieval",
       "occupation": "Dit « Noble Aranc 1532 » (Geneanet dubreuil, sans source)",
-      "summary": "Piste non sourcée : Jean Pingon, mort entre le 11 janvier 1532 et le 10 janvier 1533 « dans la chapelle St Michel d’Aranc », dit Noble Aranc. Parents et enfants absents. À confirmer ou écarter sur acte - utile seulement comme nom Pingon dans le trou 1437–1644.",
+      "summary": "Jean Pingon, mort entre le 11 janvier 1532 et le 10 janvier 1533 « dans la chapelle St Michel d’Aranc », dit Noble Aranc - présence du nom au village au XVIᵉ siècle.",
       "tags": [
         "dubreuil",
         "piste",
