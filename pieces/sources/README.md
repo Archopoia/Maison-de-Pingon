@@ -1,6 +1,6 @@
 # Sources PDF / articles - catalogue
 
-Mise à jour : 9 déc. 2026, ~10h50 (Europe/Paris) - bio Filiberto + ban notice praticien.
+Mise à jour : 9 déc. 2026, ~10h55 (Europe/Paris) - Filiberto historiographe = source maison.
 
 ## Colligés (notes dans ce dossier)
 

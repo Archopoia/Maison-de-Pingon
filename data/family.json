@@ -1837,7 +1837,7 @@
       "sex": "M",
       "branch": "savoy",
       "occupation": "Président du conseil de Genevois ; conseiller d’État ; référendaire ; vice-chancelier de Savoie ; baron de Cusy ; historien (Turin, Savoie) ; gouverneur d’Ivrée",
-      "summary": "« Monsù Pingon », Filiberto Pingone. Né le 18 janvier 1525 dans la maison paternelle, rue de la Grenaterie à Chambéry ; mort à Turin le 18 janvier 1582. Fils de Louis II, seigneur de Pingon, et de Françoise de Chabeu (fille de Jean, seigneur de Feillens) - cadet de la maison noble de Pingon d’Aix. Aîné d’une fratrie de huit (quatre garçons, quatre filles). Droit à Padoue ; condisciple de Michel de l’Hospital. Conseiller d’État, référendaire, historiographe ; lettres du 26 octobre 1562 comme réformateur des études de l’université de Turin ; vice-chancelier ; gouverneur d’Ivrée. Épouse le 23 avril 1560 Philiberte du Breul (fille de Bertrand, seigneur de L’Isle et de La Bastie-sur-Cerdon, maître d’hôtel du duc Charles III ; gouvernante des filles de Marguerite de France) - neuf enfants, six vivants. Achète Cusy (1560) et le fief (1563) avec Louis. Ami du poète Marc-Claude de Buttet. Son frère Pierre-Marie lui succède comme historiographe le 19 janvier 1573. Écrit Augustae Taurinorum (1577), Sindon evangelica (1581), l’arbor gentilitia des Savoie, Hic vita mea ; médaille Ruspagiari (Sapienter aude). Correspondance avec Michel de l’Hospital ; collectionneur de médailles romaines. Transmet la souche aixoise (Henry 1225, Bermond Equessery 1332) que Guichenon recopie (27-23) et que l’arrêt de 1779 confirme. Forme italienne Pingone = même maison (Treccani, Blasonario). Casa del Pingone à Turin. Volume Peter Lang annoncé 2026.",
+      "summary": "« Monsù Pingon », Filiberto Pingone - historiographe de Savoie et porte-voix de la maison. Né le 18 janvier 1525, maison paternelle, rue de la Grenaterie à Chambéry ; mort à Turin le 18 janvier 1582. Fils de Louis II, seigneur de Pingon, et de Françoise de Chabeu (fille de Jean, seigneur de Feillens) - cadet de Pingon d’Aix. Aîné d’une fratrie de huit. Droit à Padoue (condisciple de Michel de l’Hospital) : de Lucia Sensia, deux enfants naturels. Épouse le 23 avril 1560 Philiberte du Breul (gouvernante des filles de Marguerite de France) - neuf enfants légitimes ; parmi eux Bérold / Jean-Bérold (°4 I 1561), un Emmanuel-Philibert mort en bas âge (1573), Charles-Emmanuel (prénoms des souverains savoisiens - les deux derniers parrains), Marguerite × Chevron-Villette, Françoise × Verdon : alliances dans la très haute noblesse du duché ; Charles-Emmanuel chevalier des Saints-Maurice-et-Lazare. Président du conseil de Genevois, conseiller d’État, référendaire, historiographe, vice-chancelier, gouverneur d’Ivrée ; réformateur des études de Turin (lettres 26 X 1562). Pionnier de l’historiographie savoyarde : se détache des chroniques (Cabaret), cite archives et épigraphie, dote l’Augustae Taurinorum (1577) d’un index ; Sindon evangelica et Arbor gentilitia (1581) ; autobiographie Hic vita mea (imprimée 1779 avec l’arrêt). Grillet loue ses talents et son érudition. À Turin, une roba / antichità di monsù Pingone désigne encore une vieillerie - son nom est passé dans le langage populaire ; postérité littéraire : Gramegna, Monssu Pingon (1906–1978). Voyage en Provence (Aix, Arles) : il relève les traces de Pigon / Pingon d’Aix qu’il transmet - souche que Guichenon 27-23 recopie et que l’arrêt de 1779 confirme par titres (Equessery 1332, Germi 1337). Corpus de maison : le site s’appuie sur lui comme source - généalogie, Sindon, Augusta, Vita, arbre des princes - voix d’historiographe, pas simple curiosité. Ami de Marc-Claude de Buttet ; Casa del Pingone à Turin. Volume Peter Lang annoncé 2026.",
       "tags": [
         "Cusy",
         "Malte",
@@ -1855,7 +1855,14 @@
         "Grenaterie",
         "Philiberte du Breul",
         "18 I 1525",
-        "L’Hospital"
+        "L’Hospital",
+        "historiographe",
+        "Lucia Sensia",
+        "Grillet",
+        "Gramegna",
+        "source maison",
+        "épigraphie",
+        "Augustae Taurinorum"
       ],
       "parents": [
         "louis-ii",
@@ -1866,6 +1873,7 @@
       ],
       "children": [
         "berard",
+        "emmanuel-philibert-fils-1573",
         "marguerite-pingon-1562",
         "claudine-lucrece-pingon",
         "francoise-pingon-verdon",
@@ -1986,6 +1994,63 @@
       ]
     },
     {
+      "id": "emmanuel-philibert-fils-1573",
+      "given": "Emmanuel-Philibert",
+      "family": "Pingon",
+      "particle": "de",
+      "birth": "",
+      "death": "1573",
+      "place": "Savoie",
+      "sex": "M",
+      "branch": "savoy",
+      "occupation": "Fils d’Emmanuel-Philibert ; mort en bas âge (1573)",
+      "summary": "Fils légitime d’Emmanuel-Philibert et de Philiberte du Breul. Porte le prénom du duc Emmanuel-Philibert, parrain. Mort en bas âge en 1573 (Perrillat).",
+      "tags": [
+        "1573",
+        "parrain ducal",
+        "bas âge"
+      ],
+      "parents": [
+        "emmanuel-philibert",
+        "philiberte-du-breul"
+      ],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Perrillat 2018 (vie privée / prénoms)",
+          "url": "https://hal.science/hal-04916109/document",
+          "kind": "article"
+        }
+      ]
+    },
+    {
+      "id": "lucia-sensia",
+      "given": "Lucia",
+      "family": "Sensia",
+      "birth": "",
+      "death": "",
+      "place": "Padoue",
+      "sex": "F",
+      "branch": "savoy",
+      "occupation": "Compagne de jeunesse d’Emmanuel-Philibert à Padoue",
+      "summary": "À Padoue, pendant les études d’Emmanuel-Philibert : deux enfants naturels (Perrillat 2018). Les prénoms des enfants ne sont pas versés ici.",
+      "tags": [
+        "Padoue",
+        "soft"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Perrillat 2018",
+          "url": "https://hal.science/hal-04916109/document",
+          "kind": "article"
+        }
+      ]
+    },
+    {
       "id": "pierre-marie-pingon",
       "given": "Pierre-Marie",
       "family": "Pingon",
@@ -2032,7 +2097,7 @@
       "sex": "M",
       "branch": "savoy",
       "occupation": "Baron de Cusy ; seigneur du Crest, de Montfort, de Bonvillaret et de La Cueille",
-      "summary": "Aîné d’Emmanuel-Philibert et de Philiberte du Breul. Né à Cusy le 4 janvier 1561. Baron de Cusy, seigneur du Crest, de Montfort, de Bonvillaret et de La Cueille. Épouse le 30 avril 1585 Charlotte de Vautravers (fille de Philibert de Vautravers, chevalier, et de Jeanne de Seyssel-La Chambre). De cette union : Aimé (°1592) × Suzanne de Montmayeur, et Philiberte, qui épouse en 1603 Louis de Sales, seigneur de La Tuille - mariage béni par saint François de Sales. Tombeau à la Quaille (†1624).",
+      "summary": "Aîné d’Emmanuel-Philibert et de Philiberte du Breul. Né à Cusy le 4 janvier 1561. Baron de Cusy, seigneur du Crest, de Montfort, de Bonvillaret et de La Cueille. Épouse le 30 avril 1585 Charlotte de Vautravers (fille de Philibert de Vautravers, chevalier, et de Jeanne de Seyssel-La Chambre). De cette union : Aimé (°1592) × Suzanne de Montmayeur, et Philiberte, qui épouse en 1603 Louis de Sales, seigneur de La Tuille - mariage béni par saint François de Sales. Tombeau à la Quaille (†1624). Les alliances de la fratrie (Chevron-Villette, Verdon, Saints-Maurice-et-Lazare pour Charles-Emmanuel) enracinent le lignage dans la très haute noblesse du duché.",
       "tags": [
         "Cusy",
         "1561",
@@ -2314,6 +2379,7 @@
       ],
       "children": [
         "berard",
+        "emmanuel-philibert-fils-1573",
         "marguerite-pingon-1562",
         "claudine-lucrece-pingon",
         "francoise-pingon-verdon",

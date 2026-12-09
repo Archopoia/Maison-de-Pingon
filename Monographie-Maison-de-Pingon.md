@@ -43,11 +43,15 @@ C’est le **bras de terrain** : où l’on naît, où les voisins connaissent l
 
 ---
 
-## Filiberto - gloire de la maison et porte-voix de la souche
+## Filiberto - gloire de la maison, historiographe, source du site
 
-Filiberto devient l’homme fort de la famille. Il fait son droit à Padoue. Il est président du conseil de Genevois, puis conseiller d’État, référendaire, vice-chancelier de Savoie, baron de Cusy, gouverneur d’Ivrée. Il écrit l’histoire de Turin et des Savoie, la *Sindon evangelica*, l’arbre des princes. Il aime l’antique. Il porte aussi, dans la généalogie qu’il laisse, la **souche aixoise** - Henry, Bermond, Guillaume - que Guichenon recopie (27-23) et que l’arrêt de **1779** confirme par titres datés.
+Filiberto est l’homme fort de la famille - et **l’une des sources majeures** de ce site. Il fait son droit à Padoue (Michel de l’Hospital ; de Lucia Sensia, deux enfants naturels). Une fois établi, il épouse Philiberte du Breul (1560) : neuf enfants légitimes ; Bérold, un Emmanuel-Philibert mort en bas âge (1573) et Charles-Emmanuel portent les prénoms des souverains savoisiens (les deux derniers, parrains). Les alliances - Chevron-Villette, Verdon, Saints-Maurice-et-Lazare - l’enracinent dans la très haute noblesse du duché.
 
-Ce n’est pas un récit collé après coup sur une lignée de praticiens. C’est la même maison : cadette savoisienne de Pingon d’Aix, armes d’azur à la fasce d’or, reprise des armes pleines en 1566 à l’extinction de l’aînée provençale. Nostredame, dès 1614, place déjà la descendance « en Piedmont ». Perachino, en 1792, aligne Aix, Prangin, Marlioz, la Motta et la fasce d’or.
+Président du conseil de Genevois, conseiller d’État, référendaire, vice-chancelier, baron de Cusy, gouverneur d’Ivrée, réformateur de l’université de Turin. **Historiographe.** Il se détache des chroniques (Cabaret) : cite archives et monuments épigraphiques, dote l’*Augustae Taurinorum* (1577) d’un index, écrit la *Sindon evangelica* et l’*Arbor gentilitia* (1581), laisse l’autobiographie *Hic vita mea* (imprimée avec l’arrêt de 1779). Grillet loue ses talents et son érudition. À Turin, une *roba* / *antichità di monsù Pingone* désigne encore une vieillerie - son nom est passé dans le langage populaire ; Gramegna en tire un roman (*Monssu Pingon*, 1906–1978).
+
+Dans son voyage en Provence (Aix, Arles), il relève les traces de Pigon / Pingon d’Aix. Il transmet cette **souche** - Henry, Bermond, Guillaume - que Guichenon recopie (27-23) et que l’arrêt de **1779** confirme par titres datés (Equessery 1332, Germi 1337). Le site le lit comme **voix de maison et instrument de travail** : généalogie, Sindon, Augusta, Vita, arbre - pas comme une note marginale.
+
+Cadette savoisienne de Pingon d’Aix, armes d’azur à la fasce d’or, reprise des armes pleines en 1566. Nostredame (1614) place déjà la descendance « en Piedmont ». Perachino (1792) aligne Aix, Prangin, Marlioz, la Motta et la fasce d’or.
 
 Attention. **Pigono / Pingon d’Aix n’est pas Pignone de Naples**. Ce sont deux histoires différentes. Le calembour phonétique a fait des dégâts.
 

@@ -13,13 +13,13 @@ Mise à jour : 9 déc. 2026 ~10h50 (Europe/Paris).
 - **Pierre** = secrétaire ducal (1448), conseiller, chambellan, neveu de François d’Aranc (arrêt, missel 1467).
 - **Louis II** = seigneur de Pingon ; **Filiberto** = cadet de cette maison, porte-voix de la souche.
 
-## Bio Filiberto pliée (WP FR - faits retenus, sans la notice d’origine)
+## Bio Filiberto pliée (WP FR + Perrillat - sans notice d’origine)
 
 - ° **18 I 1525**, maison paternelle, **rue de la Grenaterie**, Chambéry ; † **18 I 1582**, Turin.
 - Mère Françoise de Chabeu, fille de Jean, seigneur de **Feillens** ; aîné d’une fratrie de **huit**.
-- × **23 IV 1560** Philiberte du Breul (gouvernante des filles de Marguerite de France) ; six enfants vivants : Jean-Bérold (°4 I 1561), Marguerite (°8 XI 1562 × Chevron-Villette), Claudine-Lucrèce, Françoise × Verdon, Charles-Emmanuel (SML), Louis-Ange (Premeysel).
-- Petite-fille Philiberte × Louis de Sales 1603 (bénédiction François de Sales).
-- Padoue / Michel de l’Hospital ; médaille *Sapienter aude* ; historiographe.
+- Padoue : Lucia Sensia (deux enfants naturels) ; Michel de l’Hospital.
+- × **23 IV 1560** Philiberte du Breul ; neuf légitimes : Jean-Bérold (°4 I 1561), Emmanuel-Philibert †1573, Marguerite × Chevron-Villette, Claudine-Lucrèce, Françoise × Verdon, Charles-Emmanuel (SML), Louis-Ange. Prénoms ducaux / parrains. Petite-fille Philiberte × Sales 1603 (François de Sales).
+- **Historiographe / source du site** : méthode (Cabaret → archives + épigraphie + index) ; *Augustae Taurinorum*, *Sindon*, *Arbor*, *Hic vita mea* ; Grillet ; *monsù Pingone* ; Gramegna. Voyage Aix/Arles → souche transmise, confirmée 1779.
 
 ## Appareil
 
