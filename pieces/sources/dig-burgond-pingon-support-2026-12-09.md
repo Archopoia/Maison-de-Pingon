@@ -111,6 +111,10 @@ Stem Aix (arrêt / Filiberto) inchangé. Ici : **couleur du nom** et **terrain b
 
 ---
 
+## Addendum 9 déc. ~12h45 / ~12h50 - Bingo / Binningi / α β
+
+Détail *Bingo*, refs *Binningi*, **deux** chemins : **α** Bingo→Pingon ; **β** gens Binningi / *Binningos→Pingon (γ fusionnée dans β). [`dig-bingo-binningi-etym-2026-12-09.md`](dig-bingo-binningi-etym-2026-12-09.md) · [`#bingo`](../../chapitres.html#bingo) · [`#binningi`](../../chapitres.html#binningi).
+
 ## À colliger (renforcer encore)
 
 1. Förstemann / Gamillscheg III index *Bin-*, *Bing-*, *Pin-*, *Ping-* - attestation NP.
