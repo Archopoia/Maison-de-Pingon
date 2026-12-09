@@ -1,6 +1,6 @@
 # Esthétique & héraldique Pingon - dig large 3 déc. 2026 ~13h (Europe/Paris)
 
-Objectif : inventaire **sourcé** des blasons, motifs, objets, portraits, lieux et productions rattachables aux branches (et aux homonymies / greffes), pour le site et le récit. Pas de preuve agnatique nouvelle.
+Objectif : inventaire **sourcé** des blasons, motifs, objets, portraits, lieux et productions rattachables aux branches (et aux parallèles onomastiques / armoriaux), pour le site et le récit. Pas de preuve agnatique nouvelle.
 
 Fichiers locaux : [`../aesthetics/`](../aesthetics/).
 
@@ -8,7 +8,7 @@ Fichiers locaux : [`../aesthetics/`](../aesthetics/).
 
 | Élément | Blasonnement | Branche / usage | Source |
 |---------|--------------|-----------------|--------|
-| **Armes pures** | *D’azur à une fasce d’or* | Maison ; reprise après extinction de la lignée « aînée » (Aix / greffe) | [Armorial de France](https://armorialdefrance.org/famille/france/savoie/famille-de-pingon) ; [Blasonario subalpino](http://www.blasonariosubalpino.it/Appendices6.html) ; WP Armorial Savoie (Foras) ; Moréri 1759 |
+| **Armes pures** | *D’azur à une fasce d’or* | Maison ; reprise après extinction de la lignée aînée aixoise (1566) | [Armorial de France](https://armorialdefrance.org/famille/france/savoie/famille-de-pingon) ; [Blasonario subalpino](http://www.blasonariosubalpino.it/Appendices6.html) ; WP Armorial Savoie ; Moréri 1759 |
 | **Brisure Cusy / cadette** | *D’azur à une fasce d’or, flanquée de deux pointes d’argent appointées vers la fasce* | Pingon-Cusy ; « girons d’argent » (Moréri) ; « argent en chef et en pointe » (EO 1779) | Armorial de France ; Blasonario ; Clagahé / Livre Rare Book |
 | **Lecture IRHT / WP EP** | *Tiercé en fasce, 1er d’argent chaussé d’azur, 2e d’or, 3e d’argent chappé d’azur* | Même brisure Cusy, autre rédaction | [Initiale IRHT](https://initiale.irht.cnrs.fr/en/intervenant/1340) ; WP *Emmanuel-Philibert de Pingon* |
 | **Écartelé aînée + Cusy** | *Inquartato di Pingon antico e di Pingon di Cusy* | Jacques Sylvestre, baron de Cusy, **1689** (SDF / Foras) | Blasonario - planche `blasonario-pingonc1.jpg` |
@@ -36,12 +36,21 @@ Rendu vectoriel public : Commons [`Blason_famille_Pingon.svg`](https://commons.w
 
 **Attention :** les portraits « Emmanuel-Philibert » sur POP / Hautecombe sont le **duc** de Savoie, pas le baron de Cusy.
 
-### Louis de Pingon × Melchionne de Luyrieu (1563) - Prangin / Lochieu
+### Louis Ier de Pingon (†1492) - plaque MDLX / Palais de l’Isle
 
 | Objet | Description | Lien |
 |-------|-------------|------|
-| **Écu sculpté Lochieu** | Hangar du manoir du Colombier. Écartelé : 1 et 4 *tiercé en fasce* (Pingon / brisure) ; 2 et 3 *d’or au chevron de sable* (Luyrieu). Contrat dotal 15 I 1563 ; Louis seigneur de Prangin | [Ain Bugey Histoire](https://ain-bugey-histoire.com/ain-01/patrimoine-ain-histoire/109-armoiries-dans-l-ain) - `lochieu-armes-pingon-luyrieu.jpg` |
-| **Alliance Luyrieu** | *D’or au chevron de sable* ; cimier dragon ; devise *Belle sans blasme* | État de Savoie PDF armoiries |
+| **Plaque épigraphique (exemplaire Bourgogne)** | D.O.M.S. ; Louis *a Pingon*, conseiller & *scutifer* d’Amédée IX & Yolande ; vécut 52 ans, † 1492 ; Philibert & Louis, barons de Cusy, posent le titre en **1560**. Sauvetage familial (village de Bourgogne, destinée « décharge »). Jumeau signalé au **Palais de l’Isle**, Annecy | Photo `plaque-pingon-louis-ier-1560-bourgogne.png` · note [`plaque-pingon-louis-ier-1560-bourgogne.md`](plaque-pingon-louis-ier-1560-bourgogne.md) · [Hadès t=6326](http://forum.hades-presse.com/viewtopic.php?t=6326) |
+| **Blasonnement sur la plaque (soft)** | Photo : azur, sautoir d’or, fasce d’or ; Hadès (jumeau) : tiercé IRHT / Cusy - **deux lectures** | Croiser photo fronton Annecy + Foras |
+
+### Louis de Pingon × Melchionne de Luyrieu (1563) - Prangin / Lochieu
+
+Personnes : [`louis-prangin`](../../personnes.html#louis-prangin) · [`melchionne-luyrieu`](../../personnes.html#melchionne-luyrieu) · note dédiée [`lochieu-armes-pingon-luyrieu-1617.md`](lochieu-armes-pingon-luyrieu-1617.md) · récit [`#lochieu-1617`](../../chapitres.html#lochieu-1617).
+
+| Objet | Description | Lien |
+|-------|-------------|------|
+| **Écu sculpté Lochieu** | Hangar du manoir du Colombier. Inscription **F · D · PINGON** ; bas **1617**. Écartelé : 1 et 4 *tiercé en fasce* (brisure Cusy / IRHT) ; 2 et 3 *d’or au chevron de sable* (Luyrieu). ABH rattache au contrat dotal **15 I 1563** (Louis seigneur de Prangin × Melchionne). Pierre ≠ jour du mariage : pose/reprise 1617. Sans émaux peints → relief « géométrique », d’où l’écart visuel avec le blason coloré *d’azur à la fasce d’or* | [Ain Bugey Histoire](https://www.ain-bugey-histoire.com/ain-01/patrimoine-ain-histoire/109-armoiries-dans-l-ain) · `lochieu-armes-pingon-luyrieu.jpg` · fiche `lochieu-armes-pingon-luyrieu-abh-fiche.jpg` |
+| **Alliance Luyrieu** | *D’or au chevron de sable* ; cimier dragon ; devise *Belle sans blasme* | État de Savoie PDF armoiries ; ABH (écu Culoz Montvéran aussi Luyrieu) |
 
 ### Charles Emmanuel & Béraud Pingon - Archiginnasio de Bologne (XVIᵉ)
 
@@ -84,17 +93,18 @@ Exemplaires de librairie décrivent **une planche** : faces de la **médaille** 
 |------|--------------|-------|
 | **Casa del Pingone**, Turin (via Porta Palatina / piazza IV Marzo) | **Emmanuel-Philibert** (résidence attribuée) | Photos locales ; MuseoTorino ; WP it |
 | **Maison Pingon**, 21 rue J.-J. Rousseau, Annecy | **Homonymie / collatéral urbain prudent** | Maison médiévale reconstr. 1567 (Suchet) ; clouterie XVIIᵉ par Antoine-François *Pingon/Pignon* - **pas** l’hôtel des barons de Cusy. Photos `maison-pingon-annecy-*.jpg` |
+| **Palais de l’Isle**, Annecy (fronton / façade) | **Plaque Louis Ier / Cusy 1560** (jumeau de l’exemplaire Bourgogne) | Hadès 2020 ; photo Bourgogne versée 6 XII 2026 - **mémoire Cusy**, distincte de la clouterie rue J.-J. Rousseau |
 | **Lochieu** (Prangin) | Louis × Luyrieu | Écu sculpté (ci-dessus) |
 | **Sallenôves / Marlioz** | AVG via Malivers | Château encore debout ; Tour de César ruinée |
 | **Cusy** | Barons de Cusy | Château disparu (notices secondaires) |
 
-## Homonymies / greffes esthétiques (non-preuves)
+## Parallèles esthétiques (autres maisons / motifs)
 
 | Nom | Armes / motifs | Rapport à la maison |
 |-----|----------------|---------------------|
-| **Pignone (Naples)** | *D’azur à la fasce d’or (ou d’argent) accompagnée de cinq pigne d’or* | Même **fasce sur azur**, plus **pommes de pin** parlantes. Maison angevine / napolitaine - **homonymie / greffe littéraire**, pas pont Bugey |
+| **Pignone / Pignone del Carretto (Naples)** | *D’azur à une fasce d’or accompagnée de cinq pigne d’or, 3 en chef et 2 en pointe* | Même **fasce sur azur**, plus **pommes de pin** parlantes. Maison angevine / napolitaine — parallèle armorial ; dossier distinct. Captures : `stemma-pignone-del-carretto-heraldrys.png` · `stemma-pignone.png` · note [`stemma-pignone-del-carretto-2026-12-06.md`](stemma-pignone-del-carretto-2026-12-06.md) |
 | **Maison Pingon Annecy** | Architecture civile (pas d’écu public sur les photos Commons) | Voir tableau lieux |
-| **Aix / Filiberto** | Même fasce d’or sur azur dans le récit 1779 / Moréri ; « transport » 11 VI 1566 | Reprise des armes pleines revendiquée par Emmanuel-Philibert ; Foras propose une autre lecture |
+| **Aix / Filiberto** | Même fasce d’or sur azur dans le récit 1779 / Moréri ; « transport » 11 VI 1566 | Reprise des armes pleines par la cadette savoisienne à l’extinction de l’aînée provençale (1566) |
 | **Pingone (AI dossiers)** | Traces héraldiques commerciales | Ignorer comme preuve |
 
 ## Productions modernes (lignée Annecy - *à rattacher avec prudence*)

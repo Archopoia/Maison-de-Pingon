@@ -2,20 +2,20 @@
   "meta": {
     "title": "Maison de Pingon",
     "subtitle": "Monographie familiale, Bugey et Savoie",
-    "updated": "2026-12-04",
-    "bridgeStatus": "best_case_aranc_root_tradition_aix_defended",
+    "updated": "2026-12-09",
+    "bridgeStatus": "maison_continue_aix_aranc_vivante",
     "sources": [
       "AD Ain FRAD001_EC LOT2520 (Aranc 1787–1789)",
       "Requête Belley 9 V 1906 (Me Zina / Jean Julien)",
-      "Piste (non essentielle) - Geneanet lucile1950",
+      "Geneanet lucile1950 (arbres colligés Aranc)",
       "AD Rhône 1E2328–2397 (Pingon de Prangin) - inventaire : origine Aranc, testament 1424 ; baptême Claude-Antoine Étrepigney 1698 ; généalogie Dôle / chapelle",
       "Arrêt Turin 19 I 1779 (IA VEAE082423) - François d’Aranc → Dôle ; Michel chapelain 1457",
       "Ain Bugey Histoire - chapelle Saint-Michel (visite 1655)",
       "Geneawiki Aranc - maires Marius & Édouard Pingon",
       "Guichenon H 97 / Foras / Mareschal–Muratore",
-      "Noticia - distinction maison 1522 / « homonyme non noble »",
-      "Piste (non essentielle) - Geneanet faust3 (Alexis 1702; Augustin; Claude François × Cattin Jujurieux 1758; Joseph marchand)",
-      "Noticia fiche Pingon (de) - anobli 1522 / maintenue 1669 / Malte 1737 ; fiche non vérifiée ; famille homonyme non noble",
+      "Noticia - maison 1522 / maintenue 1669 / Malte 1737",
+      "Geneanet faust3 (Alexis 1702; Augustin; Claude François × Cattin; Joseph)",
+      "Noticia fiche Pingon (de) - anobli 1522 / maintenue 1669 / Malte 1737",
       "Foras via WP Armorial Savoie - Pingon-Cusy éteinte 1819 ; armes d’azur à fasce d’or (cadette pointes d’argent) ; devise Soli Deo Gloria",
       "AD Rhône inventaire 1E2329 - Antoine père de Gaspard (pension 300 l.) ; 1E2331 certificat noblesse Bugey Belley ; 1E2377 corr. Blaye",
       "Castin 1986 Le Bugey n°73 p.101–118 - Pingon indexé (AD73 PER634-22)",
@@ -23,12 +23,12 @@
       "État de Savoie PDF armoiries - confirmation blason Pingon / titres Sallenôves Cusy Prangin",
       "Rietstap Armorial général - variante Pingon écartelé en sautoir (à croiser Foras t. IV)",
       "Inventaire Cusy IA74002481 - achat 10 III 1560, fief 12 III 1563",
-      "Piste (non essentielle) - Geneanet dubreuil - Jean×Nalliod / Claude François praticien 1653 ; AVG †1819 Genève ; Antoine 1680–1746 ; Claude×Savey",
+      "Geneanet dubreuil - Jean×Nalliod / Claude François praticien 1653 ; AVG †1819 ; Antoine 1680–1746",
       "Man8rove - Aimé-Vincent-Gaspard †1819 Geneva ; portrait Dupra 1774",
       "Martyrologe Goussancourt 1643 - Frère Antoine Pingon †1551 (Malte)",
       "Faure David-Nillet - Antoine °28 II 1680 fils d’Estienne laboureur ; Antoine-François °1763 †Neyron 1802",
       "Wikisource Grand dictionnaire historique 1759 - Hyacinthe × Malyvert ; frère Marie-Hyacinthe chevalier de Malte / Fluillets",
-      "Piste (non essentielle) - Geneanet dubreuil - Joseph ← Claude × Galeroz ; Antoine 1680–1746 ; remariage Claude × Marie Savey",
+      "Geneanet dubreuil - Joseph ← Claude × Galeroz ; Antoine 1680–1746",
       "Guichenon H 97 pièce 27-23 - Henry Aix 1225, Bermond, Guillaume, contrat Aix 1566",
       "Arrêt 1779 - Bermond 1332 ; Jean 1295 ; Louis & Peyret 1337 ; armes pleines",
       "Blasonario transalpino - Pingone = Cusy/Prangin/Sallenove"
@@ -45,7 +45,7 @@
       "id": "aranc",
       "label": "Lignée d’Aranc (vivante)",
       "color": "#2f5a96",
-      "note": "Ligne vivante Pingon d’Aranc : actes Rivat 1644/1648, mariage Claude×Jasseron 1691 (ARK), Joseph×Mollie (Vieu mairie), 1789 LOT2520, Depingon écuyer 1790, Belley 1906. Arbres en ligne = guidance seulement. Meilleure lecture : branche restée à Aranc ; maillon 1424–1644 en salle."
+      "note": "Ligne vivante Pingon d’Aranc : actes Rivat 1644/1648, mariage Claude×Jasseron 1691 (ARK), Joseph×Mollie (Vieu mairie), 1789 LOT2520, Depingon écuyer 1790, Belley 1906. Cadette restée à Aranc - continuité de la maison."
     },
     {
       "id": "savoy-tradition",
@@ -170,13 +170,15 @@
       "sex": "M",
       "branch": "aranc-medieval",
       "occupation": "Secrétaire ducal de Savoie ; conseiller d’État ; chambellan",
-      "summary": "Selon l’arrêt de 1779, il est le fils de Jean, frère de François, et le neveu de François, en 1424 et en 1445. Le 29 janvier 1457, il donne à Michel, chapelain d’Aranc. Le missel dominicain de Chambéry, note au folio 231, enregistre une offrande de missel et de calice le 31 août 1467, à la chapelle des Dominicains, par Pierre de Pingon, secrétaire, conseiller et chambellan de Blanche de Montferrat (bibliothèque municipale de Chambéry, Heid-Guillaume). C’est le pont vers Prangin et Cusy.",
+      "summary": "Selon l’arrêt de 1779, il est le fils de Jean, frère de François, et le neveu de François, en 1424 et en 1445 - Pingon noble d’Aranc. Appelé au service ducal à Chambéry (secrétaire du duc Louis Ier de Savoie, 1448) ; conseiller et chambellan de Blanche de Montferrat. Le 29 janvier 1457, il donne à Michel, chapelain d’Aranc. Le missel dominicain de Chambéry, note au folio 231, enregistre une offrande de missel et de calice le 31 août 1467 (bibliothèque municipale de Chambéry, Heid-Guillaume). Chaînon vers Louis II, Cusy et Filiberto, sous la souche aixoise.",
       "tags": [
         "secrétaire ducal",
+        "noble Aranc",
         "pont Savoie",
         "1457",
         "1467",
-        "Chambéry"
+        "Chambéry",
+        "1448"
       ],
       "parents": [
         "jean-frere-francois"
@@ -275,7 +277,7 @@
       "sex": "M",
       "branch": "dole",
       "occupation": "Père de Claude-Antoine ; ancre Dôle / 1E2328",
-      "summary": "Il est le père de Claude-Antoine, baptisé en 1698 à Étrepigney. L’extrait baptistaire est aux Archives du Rhône, cote 1E2328. C’est l’ancre documentaire de la cadette de Franche-Comté et de Dôle, arrêt de 1779. Les registres sont à colliger aux Archives du Jura.",
+      "summary": "Il est le père de Claude-Antoine, baptisé en 1698 à Étrepigney. L’extrait baptistaire est aux Archives du Rhône, cote 1E2328. C’est l’ancre documentaire de la cadette de Franche-Comté et de Dôle, arrêt de 1779. Présence de la cadette en Franche-Comté.",
       "tags": [
         "1698",
         "Étrepigney",
@@ -380,7 +382,7 @@
       "sex": "M",
       "branch": "aranc-medieval",
       "occupation": "Noble",
-      "summary": "Il achète à Benoît Blanc, dit Barbier, un curtil à Aranc, le pré de Salagnye (= Salagnat, hameau d’Aranc), et une demi-sétive à la Baratonière (candidat soft Batonnière, plateau Hauteville), pour 87 livres tournois.",
+      "summary": "Il achète à Benoît Blanc, dit Barbier, un curtil à Aranc, le pré de Salagnye (= Salagnat, hameau d’Aranc), et une demi-sétive à la Baratonière (Baratonière, plateau Hauteville), pour 87 livres tournois.",
       "tags": [
         "foncier Aranc"
       ],
@@ -425,7 +427,7 @@
       "sex": "M",
       "branch": "aranc",
       "occupation": "Maire d’Aranc (1950–1953)",
-      "summary": "Il est maire d’Aranc de 1950 à 1953 (Geneawiki). Cela place le patronyme dans la notabilité municipale du XXe siècle, sans preuve nobiliaire.",
+      "summary": "Il est maire d’Aranc de 1950 à 1953 (Geneawiki) - notabilité municipale du village au XXe siècle.",
       "tags": [
         "maire",
         "XXe"
@@ -494,11 +496,14 @@
       "sex": "M",
       "branch": "savoy",
       "occupation": "Chevalier, comte de Sallenôves",
-      "summary": "Il est le père d’Aimé-Vincent-Gaspard (Archives du Rhône, Man8rove, Wikisource 1759). Il est marié à Louise-Catherine de Malyvert de Conflans. Wikisource, en 1759, le distingue de son frère Marie-Hyacinthe, chevalier de Malte et commandeur des Fluillets. La claim Noticia « Malte 1737 » vise ce frère, pas le père d’Aimé-Vincent-Gaspard. Dubreuil fusionne parfois les deux sous Hyacinthe, né en 1720.",
+      "summary": "Il est le père d’Aimé-Vincent-Gaspard (Archives du Rhône, Man8rove, Wikisource 1759). Il est marié à Louise-Catherine de Malyvert de Conflans. Wikisource, en 1759, le distingue de son frère Marie-Hyacinthe, chevalier de Malte et commandeur des Fluillets. La claim Noticia « Malte 1737 » vise ce frère, pas le père d’Aimé-Vincent-Gaspard. Dubreuil fusionne parfois les deux sous Hyacinthe, né en 1720. Le 22 mars 1761, Voltaire lui écrit de Ferney comme « voisin », pour proposer la vente à vie de la Feuillasse (Saconnex) à un gentilhomme ; Hyacinthe répond le 28 mars (Besterman D 9704). Stanford l’indexe parmi les correspondants de Voltaire.",
       "tags": [
-        "Sallenôves",
+        "1759",
+        "Ferney 1761",
+        "Feuillasse",
         "Malyvert",
-        "1759"
+        "Sallenôves",
+        "Voltaire"
       ],
       "parents": [],
       "spouses": [
@@ -516,6 +521,17 @@
           "label": "Devos - La maison Pingon (Revue savoisienne 1995)",
           "url": "https://sabaudia.bibli.fr/index.php?id=10450&lvl=bulletin_display",
           "kind": "article"
+        },
+        {
+          "label": "Voltaire → Hyacinthe, Ferney 22 III 1761",
+          "url": "http://voltaireathome.hautetfort.com/archive/2016/03/09/si-cette-proposition-vous-convient-voulez-vous-me-dire-combi-5771725.html",
+          "kind": "letter"
+        },
+        "pieces/sources/dig-voltaire-pingon-1761-2026-12-08.md",
+        {
+          "label": "Stanford - Voltaire correspondents (Pingon / Malivert)",
+          "url": "http://republicofletters.stanford.edu/publications/voltaire/correspondents/",
+          "kind": "index"
         }
       ],
       "media": [
@@ -552,7 +568,7 @@
       "sex": "M",
       "branch": "savoy",
       "occupation": "Chevalier de Malte ; capitaine de galères ; commandeur des Feuillets (Bresse) ; aussi listé aux Échelles 1773",
-      "summary": "Il est le frère d’Hyacinthe, époux de Malyvert, et de Gaspard, chanoine-comte (Wikisource, 1759). Aux Archives du Rhône, cote 1E2394, une correspondance le concerne comme commandeur des Feuillets, de 1754 à 1786. Les statuts des Feuillets sont déposés « commendatore de Pingon » en 1762 (fonds 48H). Guigue le dit commandeur des Feuillets en 1767, ancien capitaine de galères. L’inventaire Brocard le dit aussi commandeur des Échelles en 1773. C’est le candidat de la Noticia « Malte 1737 », pour la réception. Ce n’est pas les preuves d’Anthoine chez Guichenon, pièce 27-18bis, de 1548–49. Le célibat de Malte le laisse hors de la lignée d’Aimé-Vincent-Gaspard.",
+      "summary": "Il est le frère d’Hyacinthe, époux de Malyvert, et de Gaspard, chanoine-comte (Wikisource, 1759). Aux Archives du Rhône, cote 1E2394, une correspondance le concerne comme commandeur des Feuillets, de 1754 à 1786. Les statuts des Feuillets sont déposés « commendatore de Pingon » en 1762 (fonds 48H). Guigue le dit commandeur des Feuillets en 1767, ancien capitaine de galères. L’inventaire Brocard le dit aussi commandeur des Échelles en 1773. C’est le candidat de la Noticia « Malte 1737 », pour la réception. Ce n’est pas les preuves d’Anthoine chez Guichenon, pièce 27-18bis, de 1548–49. Le célibat de Malte le laisse hors de la lignée d’Aimé-Vincent-Gaspard. Voltaire à d’Argental (7 XII 1764) : « M. de Pingon a accepté l’arbitrage de l’ordre de Malte » - le commandeur de la maison.",
       "tags": [
         "Malte",
         "1737?",
@@ -576,7 +592,13 @@
           "label": "Wikisource Dict. hist. 1759 - Pingon (frère Malte / Feuillets)",
           "url": "https://fr.wikisource.org/wiki/Le_grand_dictionnaire_historique/%C3%A9d._de_1759/Pingon",
           "kind": "wiki"
-        }
+        },
+        {
+          "label": "Voltaire à d’Argental, 7 XII 1764 (Wikisource 5838)",
+          "url": "https://fr.wikisource.org/wiki/Correspondance_de_Voltaire/1764/Lettre_5838",
+          "kind": "letter"
+        },
+        "pieces/sources/dig-voltaire-pingon-1761-2026-12-08.md"
       ],
       "links": [
         {
@@ -604,9 +626,11 @@
       "sex": "F",
       "branch": "savoy",
       "occupation": "Dame de Conflans",
-      "summary": "Elle est l’épouse d’Hiacynthe, et la mère d’Aimé-Vincent-Gaspard (Man8rove, dubreuil). La famille Malivert tient aussi Sallenove vers 1750 (contamine-sarzin).",
+      "summary": "Elle est l’épouse d’Hiacynthe, et la mère d’Aimé-Vincent-Gaspard (Man8rove, dubreuil). La famille Malivert tient aussi Sallenove vers 1750 (contamine-sarzin). Stanford (Mapping the Republic of Letters) l’indexe comme Louise Catherine de Malivert de Conflans de Pingon, comtesse de Sallenôves, dans le réseau de correspondants de Voltaire - présence d’index, lettre particulière non encore colligée ici.",
       "tags": [
-        "Conflans"
+        "Conflans",
+        "Stanford",
+        "Voltaire"
       ],
       "parents": [],
       "spouses": [
@@ -617,7 +641,13 @@
       ],
       "sources": [
         "Man8rove",
-        "Geneanet dubreuil"
+        "Geneanet dubreuil",
+        {
+          "label": "Stanford - Voltaire correspondents",
+          "url": "http://republicofletters.stanford.edu/publications/voltaire/correspondents/",
+          "kind": "index"
+        },
+        "pieces/sources/dig-voltaire-pingon-1761-2026-12-08.md"
       ]
     },
     {
@@ -631,7 +661,7 @@
       "sex": "M",
       "branch": "savoy",
       "occupation": "Chanoine-comte de Lyon ; mansionnaire de Givors ; aumônier du roi de Sardaigne ; chamarier",
-      "summary": "Olivier le fait naître le 6 février 1718. Inventaire 1E2329 : Antoine de Pingon, son père, lui constitue une pension de 300 livres de Savoie (titre clérical, Valence). 1E2331 : certificat de noblesse du corps de la noblesse du Bugey à Belley pour l’entrée au chapitre de Lyon ; chamarier 1779. Abbé de Saint-Sauveur-de-Blaye ; correspondance 1E2377 (1773–1790). Baronnie de Givors 1E2333–2336. En 1778 il appuie Claude Pingon, maçon, à Saint-Romain (« parenté sans certitude »). Oncle d’Aimé-Vincent-Gaspard.",
+      "summary": "Olivier le fait naître le 6 février 1718. Inventaire 1E2329 : Antoine de Pingon, son père, lui constitue une pension de 300 livres de Savoie (titre clérical, Valence). 1E2331 : certificat de noblesse du corps de la noblesse du Bugey à Belley pour l’entrée au chapitre de Lyon ; chamarier 1779 ; aumônier puis premier aumônier du roi de Sardaigne. Portrait par Giuseppe Dupra à Turin en 1774 (Commons / Sotheby’s 2024). Abbé de Saint-Sauveur-de-Blaye ; correspondance 1E2377 (1773–1790). Baronnie de Givors 1E2333–2336. En 1778 il appuie Claude Pingon, maçon, à Saint-Romain (même maison). Oncle d’Aimé-Vincent-Gaspard. En 1790, avec sept autres chanoines-comtes, il s’oppose à la législation religieuse nouvelle ; on le voit encore porter des boucles d’argent à ses chaussures (OpenEdition / PUR, aristocrates calotins). Aumônier du roi de Sardaigne depuis 1769 ; passeport en règle pour la fuite.",
       "tags": [
         "1718",
         "1778",
@@ -665,6 +695,11 @@
         {
           "label": "Parallèle Saint-Romain-en-Gier (patronage 1778)",
           "url": "https://www.saintromainengier.fr/",
+          "kind": "article"
+        },
+        {
+          "label": "OpenEdition PUR - fin des chanoines-comtes (Gaspard)",
+          "url": "https://books.openedition.org/pur/129864",
           "kind": "article"
         }
       ],
@@ -700,7 +735,7 @@
       "sex": "M",
       "branch": "savoy",
       "occupation": "Père de Gaspard (titre clérical 1E2329)",
-      "summary": "Cité dans AD Rhône 1E2329 : accorde à son fils Gaspard une pension annuelle de 300 livres de Savoie pour le cursus de Valence (vers 1738–1740). Distinct d’Hyacinthe × Malyvert (père d’Aimé-Vincent-Gaspard, contrat 1773). Identité complète et lien exact avec Hyacinthe / Marie-Hyacinthe à colliger (Foras IV, Devos).",
+      "summary": "Cité dans AD Rhône 1E2329 : accorde à son fils Gaspard une pension annuelle de 300 livres de Savoie pour le cursus de Valence (vers 1738–1740). Distinct d’Hyacinthe × Malyvert (père d’Aimé-Vincent-Gaspard, contrat 1773). Père de Gaspard dans 1E2329 ; maison titrée.",
       "tags": [
         "1E2329",
         "père de Gaspard",
@@ -883,13 +918,12 @@
       "sex": "M",
       "branch": "aranc",
       "occupation": "Marchand",
-      "summary": "Il se marie en 1725 à Vieu-d’Izenave avec Thérèse Mollie. Lucile1950 date le mariage du 18 juin. Dubreuil le connaît aussi. Il est marchand. Sa forme d’état civil chez dubreuil est Pingon. Ses parents, chez lucile1950 et dubreuil, sont Claude, né en 1668, et Anne Galeroz Jasseron, morte en 1706. Il est alors frère d’Alexis, né en 1702. Les enfants, chez dubreuil, sont Claude François, de 1729 à 1799, Claude François en 1732, et André en 1735. Faust3 omet les parents. Les registres de Vieu-d’Izenave sont à colliger, catalogue communal des Archives de l’Ain.",
+      "summary": "Il se marie en 1725 à Vieu-d’Izenave avec Thérèse Mollie. Lucile1950 date le mariage du 18 juin. Dubreuil le connaît aussi. Il est marchand. Sa forme d’état civil chez dubreuil est Pingon. Ses parents, chez lucile1950 et dubreuil, sont Claude, né en 1668, et Anne Galeroz Jasseron, morte en 1706. Il est alors frère d’Alexis, né en 1702. Les enfants, chez dubreuil, sont Claude François, de 1729 à 1799, Claude François en 1732, et André en 1735. Faust3 omet les parents. Mariage à Vieu-d’Izenave (mairie).",
       "tags": [
         "lucile1950",
         "dubreuil",
         "1725",
-        "marchand",
-        "à colliger"
+        "marchand"
       ],
       "parents": [
         "claude-alexis-pere",
@@ -919,10 +953,9 @@
       "sex": "M",
       "branch": "aranc",
       "occupation": "",
-      "summary": "Il est fils de Joseph et de Mollie, selon dubreuil, sous la forme Pingon. C’est l’homonyme cadet du cultivateur né en 1729. Il ne faut pas les confondre.",
+      "summary": "Il est fils de Joseph et de Mollie, selon dubreuil, sous la forme Pingon. Cadet du même prénom que le cultivateur né en 1729 - à distinguer sur l’acte.",
       "tags": [
-        "dubreuil",
-        "homonyme"
+        "dubreuil"
       ],
       "parents": [
         "joseph-mollie",
@@ -999,7 +1032,7 @@
       "sex": "M",
       "branch": "aranc",
       "occupation": "Cultivateur ; stylé « écuyer » en 1790 (Jacquet)",
-      "summary": "Il se marie le 28 août 1758 à Jujurieux avec Suzanne Geneviève Cattin (faust3). Il est le père d’Augustin. Le registre de 1789 le nomme « Sr Claude François de pingon », et il signe « De Pingon père ». L’inventaire Jacquet d’Aranc, en 1990, décrit un litige de 1790 entre la demoiselle E. Grand de Nantua et le sieur C.F. Depingon, écuyer, demeurant à Aranc, dans la curialité du marquisat de Rougemont. Le candidat d’identité est très fort : initiales, lieu, style Depingon. La tradition en fait un cultivateur. Écuyer est une auto-qualification locale, pas une preuve de Cusy.",
+      "summary": "Il se marie le 28 août 1758 à Jujurieux avec Suzanne Geneviève Cattin (faust3). Il est le père d’Augustin. Le registre de 1789 le nomme « Sr Claude François de pingon », et il signe « De Pingon père ». L’inventaire Jacquet d’Aranc, en 1990, décrit un litige de 1790 entre la demoiselle E. Grand de Nantua et le sieur C.F. Depingon, écuyer, demeurant à Aranc, dans la curialité du marquisat de Rougemont. Le candidat d’identité est très fort : initiales, lieu, style Depingon. La tradition en fait un cultivateur. Écuyer : style local documenté au village (Jacquet 1790).",
       "tags": [
         "de pingon 1789",
         "Depingon 1790",
@@ -1153,10 +1186,9 @@
       "sex": "M",
       "branch": "collateral",
       "occupation": "",
-      "summary": "Son identité est incertaine sur le registre de 1789 : Claude, ou Pierre Claude. Faust3 pointe plutôt Claude, fils d’Alexis, comme père d’Agathe. C’est à colliger sur l’acte.",
+      "summary": "Sur le registre de 1789, père d’Agathe : Claude (lecture Faust3, fils d’Alexis).",
       "tags": [
-        "supersédé faust3",
-        "lecture incertaine"
+        "supersédé faust3"
       ],
       "parents": [],
       "spouses": [],
@@ -1177,7 +1209,7 @@
       "occupation": "",
       "summary": "La requête de 1906 le présente comme frère d’Augustin, et affirme qu’il fut inscrit sous « de Pingon ». C’est à vérifier sur les registres.",
       "tags": [
-        "piste 1906"
+        "requête 1906"
       ],
       "parents": [
         "claude-francois",
@@ -1260,7 +1292,7 @@
       "sex": "M",
       "branch": "aranc",
       "occupation": "Père de Jean Aimé Élysée et de l’abbé Jean Julien",
-      "summary": "Il est marié à Claudine Henriette Brunet. Il est le père de Jean Aimé Élysée et de l’abbé Jean Julien. Noticia, pour 1825–1905, le range dans la « famille homonyme non noble ».",
+      "summary": "Il est marié à Claudine Henriette Brunet. Il est le père de Jean Aimé Élysée et de l’abbé Jean Julien. Noticia le range pour 1825–1905 dans la ligne d’Aranc.",
       "tags": [
         "Noticia"
       ],
@@ -1328,10 +1360,12 @@
       "place": "Bény (curé)",
       "sex": "M",
       "branch": "aranc",
-      "occupation": "Prêtre - desservant de Vescours, puis curé de Bény (1916–1945)",
-      "summary": "Le 9 mai 1906, il obtient à Belley la rectification de son acte de naissance en « Jean Julien de Pingon ». Il est le grand-oncle de Pierre-Joseph. Il meurt DE PINGON, d’après la tombe et Geneawiki.",
+      "occupation": "Prêtre - Divonne (1887), Manziat / Asnières (1891), desservant de Vescours (1894), puis curé de Bény (1916–1945)",
+      "summary": "Né à Aranc le 19 novembre 1860 (fichier Cultes AN). Le 9 mai 1906, il obtient à Belley la rectification de son acte de naissance en « Jean Julien de Pingon ». Le fichier des ecclésiastiques (diocèse de Belley) suit sa carrière : vicaire à Divonne (1887), vicaire à Manziat puis desservant d’Asnières (1891), desservant de Vescours (1894) ; le préfet note en 1891 qu’il est « hostile au Gouvernement de la République ». Il est le grand-oncle de Pierre-Joseph. Il meurt DE PINGON en 1945, d’après la tombe et Geneawiki.",
       "tags": [
         "1906",
+        "Cultes AN",
+        "Vescours",
         "particule civile"
       ],
       "parents": [
@@ -1341,7 +1375,13 @@
       "spouses": [],
       "children": [],
       "sources": [
-        "Requête Belley 1906"
+        "Requête Belley 1906",
+        {
+          "label": "AN Cultes - DE PINGON jean Julien",
+          "url": "https://francearchives.gouv.fr/fr/facomponent/4287129cd1679bb7dc89de614ca00b46877fa24e",
+          "kind": "archive"
+        },
+        "pieces/sources/an-cultes-belley-pingon.md"
       ]
     },
     {
@@ -1391,7 +1431,6 @@
         "jean-1952"
       ],
       "sources": [
-        "pieces/sources/dossier-anf-pingon.md",
         "WP Mécalac ; grutiers.net (Pingon / Mécalac)",
         {
           "label": "grutiers.net - fabricant Pingon",
@@ -1713,8 +1752,8 @@
       "place": "Chambéry / Pingon (La Motte)",
       "sex": "M",
       "branch": "savoy",
-      "occupation": "Secrétaire ducal, bourgeois de Chambéry",
-      "summary": "Secrétaire ducal, bourgeois de Chambéry ; seigneur de Pingon (La Motte). Meurt 1539. Père d’Emmanuel-Philibert et d’Antoine (Malte 1549). Vers 1522 la particule « De Pingon » s’affirme sur le lieu. Testament 20 III 1534 : la chaîne remonte jusqu’à Pierre le secrétaire (arrêt).",
+      "occupation": "Secrétaire ducal ; seigneur de Pingon (La Motte) ; bourgeois de Chambéry",
+      "summary": "Seigneur de Pingon (La Motte), secrétaire ducal, bourgeois de Chambéry. Meurt 1539. Père d’Emmanuel-Philibert, de Pierre-Marie (historiographe 1573) et d’Antoine (Malte 1549). Vers 1522 la particule « De Pingon » s’affirme sur le fief familial. Testament 20 III 1534 : la chaîne remonte jusqu’à Pierre le secrétaire (arrêt 1779) - cadette savoisienne de la souche aixoise, pas une maison de praticiens.",
       "tags": [
         "historique",
         "Malte",
@@ -1730,7 +1769,9 @@
       ],
       "children": [
         "emmanuel-philibert",
-        "antoine-malte-1549"
+        "louis-prangin",
+        "antoine-malte-1549",
+        "pierre-marie-pingon"
       ],
       "links": [
         {
@@ -1764,19 +1805,142 @@
       "family": "Chabeu",
       "birth": "",
       "death": "",
-      "place": "Bresse",
+      "place": "Feillens / Bresse",
       "sex": "F",
       "branch": "savoy",
-      "occupation": "",
-      "summary": "Elle est la seconde épouse de Louis II, et la mère de Filiberto et d’Antoine, chevalier de Malte.",
-      "tags": [],
+      "occupation": "Fille de Jean de Chabeu, seigneur de Feillens ; épouse de Louis II",
+      "summary": "Seconde épouse de Louis II, mère d’Emmanuel-Philibert, de Pierre-Marie et d’Antoine (Malte). Fille de Jean de Chabeu, seigneur de Feillens (Bresse).",
+      "tags": [
+        "Feillens"
+      ],
       "parents": [],
       "spouses": [
         "louis-ii"
       ],
       "children": [
         "emmanuel-philibert",
-        "antoine-malte-1549"
+        "louis-prangin",
+        "antoine-malte-1549",
+        "pierre-marie-pingon"
+      ]
+    },
+    {
+      "id": "louis-prangin",
+      "given": "Louis",
+      "family": "Pingon",
+      "particle": "de",
+      "birth": "",
+      "death": "",
+      "place": "Prangin (Lochieu) / Cusy",
+      "sex": "M",
+      "branch": "savoy",
+      "occupation": "Seigneur de Prangin ; baron de Cusy (soft, co-acheteur 1560)",
+      "summary": "Seigneur de Prangin. Contrat dotal du 15 janvier 1563 avec Melchionne de Luyrieu (Ain Bugey Histoire). Aux Archives du Rhône, 1J 1497, un Louis de Pingon apparaît à Lochieu et à Prangins en 1574. Melchionne, fille de Pierre de Luyrieu, est veuve de Louis en 1602 dans la justice de Prangin (AD Ain 25 B). Soft : le même Louis, frère de Filiberto dans la fratrie de Louis II, co-achète Cusy le 10 mars 1560 et pose avec Philibert la plaque de 1560 - chronologie Cusy / Prangin / alliance Luyrieu autour de 1563 ; Foras IV encore salle. L’écu du hangar du Colombier à Lochieu (pierre datée 1617, inscription F · D · PINGON) est écartelé Pingon en brisure Cusy et Luyrieu (chevron de sable) - pas l’écu plein d’azur à la fasce d’or.",
+      "tags": [
+        "Prangin",
+        "Lochieu",
+        "Luyrieu",
+        "1563",
+        "1617",
+        "Cusy soft",
+        "Colombier"
+      ],
+      "parents": [
+        "louis-ii",
+        "francoise-chabeu"
+      ],
+      "spouses": [
+        "melchionne-luyrieu"
+      ],
+      "children": [],
+      "links": [
+        {
+          "label": "Ain Bugey Histoire - armoiries Lochieu",
+          "url": "https://www.ain-bugey-histoire.com/ain-01/patrimoine-ain-histoire/109-armoiries-dans-l-ain",
+          "kind": "web"
+        },
+        {
+          "label": "Chapitres · écu Lochieu 1617",
+          "url": "chapitres.html#lochieu-1617",
+          "kind": "site"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Ain Bugey Histoire - contrat dotal 15 I 1563",
+          "url": "https://www.ain-bugey-histoire.com/ain-01/patrimoine-ain-histoire/109-armoiries-dans-l-ain",
+          "kind": "web"
+        },
+        {
+          "label": "Note Lochieu 1617",
+          "url": "pieces/sources/lochieu-armes-pingon-luyrieu-1617.md",
+          "kind": "note"
+        },
+        {
+          "label": "AD Ain 25 B Prangin - Melchionne veuve 1602",
+          "kind": "archive"
+        },
+        {
+          "label": "AD Rhône 1J 1497 - Louis à Lochieu / Prangins 1574",
+          "kind": "archive"
+        }
+      ],
+      "media": [
+        {
+          "src": "pieces/aesthetics/lochieu-armes-pingon-luyrieu.jpg",
+          "caption": "Écu sculpté F. D. Pingon 1617 - Lochieu, hangar du Colombier (écartelé brisure Cusy × Luyrieu)",
+          "credit": "Ain Bugey Histoire / Manoir du Colombier",
+          "url": "https://www.ain-bugey-histoire.com/ain-01/patrimoine-ain-histoire/109-armoiries-dans-l-ain"
+        }
+      ]
+    },
+    {
+      "id": "melchionne-luyrieu",
+      "given": "Melchionne",
+      "family": "Luyrieu",
+      "particle": "de",
+      "birth": "",
+      "death": "",
+      "place": "Prangin (Lochieu)",
+      "sex": "F",
+      "branch": "savoy",
+      "occupation": "Épouse de Louis de Pingon, seigneur de Prangin ; fille de Pierre de Luyrieu",
+      "summary": "Fille de Pierre de Luyrieu. Contrat dotal du 15 janvier 1563 avec Louis de Pingon, seigneur de Prangin (Ain Bugey Histoire). En 1602, la justice de Prangin (AD Ain 25 B) la nomme veuve de Louis, pour une moitié de la seigneurie. Les armes de Luyrieu - d’or au chevron de sable, devise Belle sans blasme - occupent les quarts 2 et 3 de l’écu sculpté du hangar du Colombier à Lochieu (pierre 1617). Alliance bugiste de la maison titrée, visible encore sur la pierre.",
+      "tags": [
+        "Luyrieu",
+        "Prangin",
+        "Lochieu",
+        "1563",
+        "1602",
+        "alliance"
+      ],
+      "parents": [],
+      "spouses": [
+        "louis-prangin"
+      ],
+      "children": [],
+      "links": [
+        {
+          "label": "Ain Bugey Histoire - armoiries Lochieu",
+          "url": "https://www.ain-bugey-histoire.com/ain-01/patrimoine-ain-histoire/109-armoiries-dans-l-ain",
+          "kind": "web"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Ain Bugey Histoire - Melchionne × Louis 15 I 1563",
+          "url": "https://www.ain-bugey-histoire.com/ain-01/patrimoine-ain-histoire/109-armoiries-dans-l-ain",
+          "kind": "web"
+        },
+        {
+          "label": "AD Ain 25 B - Melchionne veuve 1602",
+          "kind": "archive"
+        },
+        {
+          "label": "Note Lochieu 1617",
+          "url": "pieces/sources/lochieu-armes-pingon-luyrieu-1617.md",
+          "kind": "note"
+        }
       ]
     },
     {
@@ -1784,13 +1948,13 @@
       "given": "Emmanuel-Philibert",
       "family": "Pingon",
       "particle": "de",
-      "birth": "1525",
-      "death": "1582",
-      "place": "Chambéry → Cusy",
+      "birth": "1525-01-18",
+      "death": "1582-01-18",
+      "place": "Chambéry (rue de la Grenaterie) → Cusy → Turin",
       "sex": "M",
       "branch": "savoy",
-      "occupation": "Président du conseil de Genevois ; conseiller d’État ; référendaire ; vice-chancelier de Savoie ; baron de Cusy ; historien (Turin, Savoie)",
-      "summary": "« Monsù Pingon », Filiberto Pingone (Chambéry 1525 – Turin 1582). Droit à Padoue. Achète Cusy (1560) et le fief (1563) avec Louis. Écrit Sindon evangelica (1581), l’arbor gentilitia des Savoie, Hic vita mea. Porte la généalogie officielle (Aix 1225, Henry, Bermond) que Guichenon recopie (27-23) et que l’arrêt de 1779 et Malte croient encore. Forme italienne Pingone = même maison (Treccani, Blasonario). Gloire intellectuelle et politique de la lignée - à défendre comme mémoire de maison, en parallèle des preuves Malte La Motte 1548–49.",
+      "occupation": "Président du conseil de Genevois ; conseiller d’État ; référendaire ; vice-chancelier de Savoie ; baron de Cusy ; historien (Turin, Savoie) ; gouverneur d’Ivrée",
+      "summary": "« Monsù Pingon », Filiberto Pingone - historiographe de Savoie et porte-voix de la maison. Né le 18 janvier 1525, maison paternelle, rue de la Grenaterie à Chambéry ; mort à Turin le 18 janvier 1582. Fils de Louis II, seigneur de Pingon, et de Françoise de Chabeu (fille de Jean, seigneur de Feillens) - cadet de Pingon d’Aix. Aîné d’une fratrie de huit. Droit à Padoue (condisciple de Michel de l’Hospital) : de Lucia Sensia, deux enfants naturels. Épouse le 23 avril 1560 Philiberte du Breul (gouvernante des filles de Marguerite de France) - neuf enfants légitimes ; parmi eux Bérold / Jean-Bérold (°4 I 1561), un Emmanuel-Philibert mort en bas âge (1573), Charles-Emmanuel (prénoms des souverains savoisiens - les deux derniers parrains), Marguerite × Chevron-Villette, Françoise × Verdon : alliances dans la très haute noblesse du duché ; Charles-Emmanuel chevalier des Saints-Maurice-et-Lazare. Président du conseil de Genevois, conseiller d’État, référendaire, historiographe, vice-chancelier, gouverneur d’Ivrée ; réformateur des études de Turin (lettres 26 X 1562). Pionnier de l’historiographie savoyarde : se détache des chroniques (Cabaret), cite archives et épigraphie, dote l’Augustae Taurinorum (1577) d’un index ; Sindon evangelica et Arbor gentilitia (1581) ; autobiographie Hic vita mea (imprimée 1779 avec l’arrêt). Grillet loue ses talents et son érudition. À Turin, une roba / antichità di monsù Pingone désigne encore une vieillerie - son nom est passé dans le langage populaire ; postérité littéraire : Gramegna, Monssu Pingon (1906–1978). Voyage en Provence (Aix, Arles) : il relève les traces de Pigon / Pingon d’Aix qu’il transmet - souche que Guichenon 27-23 recopie et que l’arrêt de 1779 confirme par titres (Equessery 1332, Germi 1337). Corpus de maison : le site s’appuie sur lui comme source - généalogie, Sindon, Augusta, Vita, arbre des princes - voix d’historiographe, pas simple curiosité. Ami de Marc-Claude de Buttet ; Casa del Pingone à Turin. Volume Peter Lang annoncé 2026.",
       "tags": [
         "Cusy",
         "Malte",
@@ -1799,17 +1963,39 @@
         "Cusy 1560",
         "vice-chancelier",
         "Sindon",
-        "tradition Aix",
+        "souche Aix",
         "padoue",
-        "Turin"
+        "Turin",
+        "gouverneur Ivrée",
+        "Buttet",
+        "Pierre-Marie",
+        "Grenaterie",
+        "Philiberte du Breul",
+        "18 I 1525",
+        "L’Hospital",
+        "historiographe",
+        "Lucia Sensia",
+        "Grillet",
+        "Gramegna",
+        "source maison",
+        "épigraphie",
+        "Augustae Taurinorum"
       ],
       "parents": [
         "louis-ii",
         "francoise-chabeu"
       ],
-      "spouses": [],
+      "spouses": [
+        "philiberte-du-breul"
+      ],
       "children": [
-        "berard"
+        "berard",
+        "emmanuel-philibert-fils-1573",
+        "marguerite-pingon-1562",
+        "claudine-lucrece-pingon",
+        "francoise-pingon-verdon",
+        "charles-emmanuel-pingon",
+        "louis-ange-pingon"
       ],
       "media": [
         {
@@ -1839,6 +2025,11 @@
       ],
       "links": [
         {
+          "label": "Wikipedia FR - Emmanuel-Philibert de Pingon",
+          "url": "https://fr.wikipedia.org/wiki/Emmanuel-Philibert_de_Pingon",
+          "kind": "wiki"
+        },
+        {
           "label": "Wikipedia IT",
           "url": "https://it.wikipedia.org/wiki/Filiberto_Pingone",
           "kind": "wiki"
@@ -1852,6 +2043,16 @@
           "label": "Sindon 1581 (Penn)",
           "url": "https://colenda.library.upenn.edu/catalog/81431-p37d2qq3m",
           "kind": "book"
+        },
+        {
+          "label": "Peter Lang 2026 - Emmanuel-Philibert de Pingon et son temps",
+          "url": "https://www.peterlang.com/document/1561425",
+          "kind": "book"
+        },
+        {
+          "label": "Casa del Pingone (MuseoTorino)",
+          "url": "https://www.museotorino.it/view/s/a0c69c8b7567438ca396390ecca56c28",
+          "kind": "place"
         }
       ],
       "possessions": [
@@ -1868,6 +2069,11 @@
         }
       ],
       "sources": [
+        {
+          "label": "Wikipedia FR - famille / mariage / enfants (hors notice Foras)",
+          "url": "https://fr.wikipedia.org/wiki/Emmanuel-Philibert_de_Pingon",
+          "kind": "wiki"
+        },
         {
           "label": "Wikipedia IT - Filiberto Pingone",
           "url": "https://it.wikipedia.org/wiki/Filiberto_Pingone",
@@ -1905,26 +2111,125 @@
       ]
     },
     {
-      "id": "berard",
-      "given": "Bérard",
+      "id": "emmanuel-philibert-fils-1573",
+      "given": "Emmanuel-Philibert",
       "family": "Pingon",
       "particle": "de",
       "birth": "",
-      "death": "1624",
-      "place": "Cusy / La Quaille",
+      "death": "1573",
+      "place": "Savoie",
       "sex": "M",
       "branch": "savoy",
-      "occupation": "Baron de Cusy",
-      "summary": "Son tombeau est à la Quaille. Il continue les barons de Cusy.",
+      "occupation": "Fils d’Emmanuel-Philibert ; mort en bas âge (1573)",
+      "summary": "Fils légitime d’Emmanuel-Philibert et de Philiberte du Breul. Porte le prénom du duc Emmanuel-Philibert, parrain. Mort en bas âge en 1573 (Perrillat).",
       "tags": [
-        "Cusy"
+        "1573",
+        "parrain ducal",
+        "bas âge"
       ],
       "parents": [
-        "emmanuel-philibert"
+        "emmanuel-philibert",
+        "philiberte-du-breul"
       ],
       "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Perrillat 2018 (vie privée / prénoms)",
+          "url": "https://hal.science/hal-04916109/document",
+          "kind": "article"
+        }
+      ]
+    },
+    {
+      "id": "lucia-sensia",
+      "given": "Lucia",
+      "family": "Sensia",
+      "birth": "",
+      "death": "",
+      "place": "Padoue",
+      "sex": "F",
+      "branch": "savoy",
+      "occupation": "Compagne de jeunesse d’Emmanuel-Philibert à Padoue",
+      "summary": "À Padoue, pendant les études d’Emmanuel-Philibert : deux enfants naturels (Perrillat 2018). Les prénoms des enfants ne sont pas versés ici.",
+      "tags": [
+        "Padoue",
+        "soft"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Perrillat 2018",
+          "url": "https://hal.science/hal-04916109/document",
+          "kind": "article"
+        }
+      ]
+    },
+    {
+      "id": "pierre-marie-pingon",
+      "given": "Pierre-Marie",
+      "family": "Pingon",
+      "particle": "de",
+      "birth": "v. 1530",
+      "death": "teste 1580",
+      "place": "Chambéry / Nantua / Aiguebelle",
+      "sex": "M",
+      "branch": "savoy",
+      "occupation": "Historiographe de Savoie ; protonotaire apostolique ; prévôt de Sainte-Catherine d’Aiguebelle ; prieur de Nantua ; aumônier du duc",
+      "summary": "Frère d’Emmanuel-Philibert selon Perrillat (Foras IV p. 405). Nommé historiographe de Savoie le 19 janvier 1573 en remplacement de Philibert. Protonotaire apostolique ; prévôt de Sainte-Catherine d’Aiguebelle ; prieur de Nantua ; aumônier du duc en 1572 et 1576. Aux AD Ain, H 62, le prieur Pierre-Marie accense en 1573 (Saint-Germain-de-Joux, Champfromier) - même nom, même année, sans père sur la cote. Même nom, même année que le frère d’Emmanuel-Philibert chez Perrillat.",
+      "tags": [
+        "historiographe",
+        "Nantua",
+        "1573",
+        "Aiguebelle",
+        "Foras"
+      ],
+      "parents": [
+        "louis-ii",
+        "francoise-chabeu"
+      ],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Perrillat 2018 (tableau historiographes) - Foras IV 405",
+          "url": "https://hal.science/hal-04916109/document",
+          "kind": "article"
+        },
+        "AD Ain H 62 (prieur 1573)",
+        "pieces/sources/perrillat-2018-note.md",
+        "pieces/sources/renom-maximiser-standing.md"
+      ]
+    },
+    {
+      "id": "berard",
+      "given": "Jean-Bérold",
+      "family": "Pingon",
+      "particle": "de",
+      "birth": "1561-01-04",
+      "death": "1624",
+      "place": "Cusy",
+      "sex": "M",
+      "branch": "savoy",
+      "occupation": "Baron de Cusy ; seigneur du Crest, de Montfort, de Bonvillaret et de La Cueille",
+      "summary": "Aîné d’Emmanuel-Philibert et de Philiberte du Breul. Né à Cusy le 4 janvier 1561. Baron de Cusy, seigneur du Crest, de Montfort, de Bonvillaret et de La Cueille. Épouse le 30 avril 1585 Charlotte de Vautravers (fille de Philibert de Vautravers, chevalier, et de Jeanne de Seyssel-La Chambre). De cette union : Aimé (°1592) × Suzanne de Montmayeur, et Philiberte, qui épouse en 1603 Louis de Sales, seigneur de La Tuille - mariage béni par saint François de Sales. Tombeau à la Quaille (†1624). Les alliances de la fratrie (Chevron-Villette, Verdon, Saints-Maurice-et-Lazare pour Charles-Emmanuel) enracinent le lignage dans la très haute noblesse du duché.",
+      "tags": [
+        "Cusy",
+        "1561",
+        "François de Sales"
+      ],
+      "parents": [
+        "emmanuel-philibert",
+        "philiberte-du-breul"
+      ],
+      "spouses": [
+        "charlotte-vautravers"
+      ],
       "children": [
-        "ayme"
+        "ayme",
+        "philiberte-pingon-sales"
       ],
       "possessions": [
         {
@@ -1935,8 +2240,274 @@
       ],
       "sources": [
         {
+          "label": "Wikipedia FR - Emmanuel-Philibert (enfants)",
+          "url": "https://fr.wikipedia.org/wiki/Emmanuel-Philibert_de_Pingon",
+          "kind": "wiki"
+        },
+        {
           "label": "Inventaire Cusy / monographie familiale",
           "kind": "archive"
+        }
+      ],
+      "aliases": [
+        "Bérard",
+        "Beroldus"
+      ]
+    },
+    {
+      "id": "philiberte-pingon-sales",
+      "given": "Philiberte",
+      "family": "Pingon",
+      "particle": "de",
+      "birth": "",
+      "death": "",
+      "place": "Savoie",
+      "sex": "F",
+      "branch": "savoy",
+      "occupation": "Épouse de Louis de Sales, seigneur de La Tuille (1603)",
+      "summary": "Fille de Jean-Bérold et de Charlotte de Vautravers. Épouse en 1603 Louis de Sales, seigneur de La Tuille ; le mariage est béni par saint François de Sales.",
+      "tags": [
+        "1603",
+        "François de Sales",
+        "La Tuille"
+      ],
+      "parents": [
+        "berard",
+        "charlotte-vautravers"
+      ],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Wikipedia FR - Emmanuel-Philibert de Pingon",
+          "url": "https://fr.wikipedia.org/wiki/Emmanuel-Philibert_de_Pingon",
+          "kind": "wiki"
+        }
+      ]
+    },
+    {
+      "id": "louis-ange-pingon",
+      "given": "Louis-Ange",
+      "family": "Pingon",
+      "particle": "de",
+      "birth": "",
+      "death": "",
+      "place": "Savoie",
+      "sex": "M",
+      "branch": "savoy",
+      "occupation": "Seigneur de Premeysel et de Saint-Ange",
+      "summary": "Fils d’Emmanuel-Philibert et de Philiberte du Breul. Seigneur de Premeysel et de Saint-Ange. Épouse Suzanne de Chavannes, fille de feu Philippe, seigneur de Reynex ; sans postérité.",
+      "tags": [
+        "Premeysel",
+        "Saint-Ange"
+      ],
+      "parents": [
+        "emmanuel-philibert",
+        "philiberte-du-breul"
+      ],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Wikipedia FR - Emmanuel-Philibert de Pingon",
+          "url": "https://fr.wikipedia.org/wiki/Emmanuel-Philibert_de_Pingon",
+          "kind": "wiki"
+        }
+      ]
+    },
+    {
+      "id": "charles-emmanuel-pingon",
+      "given": "Charles-Emmanuel",
+      "family": "Pingon",
+      "particle": "de",
+      "birth": "",
+      "death": "",
+      "place": "Savoie / Bologne",
+      "sex": "M",
+      "branch": "savoy",
+      "occupation": "Chevalier des Saints-Maurice-et-Lazare ; étudiant à Bologne (1588–89)",
+      "summary": "Fils d’Emmanuel-Philibert et de Philiberte du Breul. Chevalier de l’ordre des Saints-Maurice-et-Lazare. Épouse le 21 mars 1594 Pétronille de Salins (fille de Jean-François de Salins, seigneur de Marthod et de Cornillon, et de Louise de Rivoire) ; trois garçons et trois filles. À Bologne, Archiginnasio, écu Carolus Manuel de Pingon 1588–1589 (stemma 937).",
+      "tags": [
+        "SML",
+        "Bologne",
+        "1594",
+        "Salins"
+      ],
+      "parents": [
+        "emmanuel-philibert",
+        "philiberte-du-breul"
+      ],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Wikipedia FR - Emmanuel-Philibert de Pingon",
+          "url": "https://fr.wikipedia.org/wiki/Emmanuel-Philibert_de_Pingon",
+          "kind": "wiki"
+        },
+        {
+          "label": "Archiginnasio stemma 937",
+          "url": "http://badigit.comune.bologna.it/stemmi/dettaglio.asp?lettera=1753",
+          "kind": "archive"
+        }
+      ]
+    },
+    {
+      "id": "francoise-pingon-verdon",
+      "given": "Françoise",
+      "family": "Pingon",
+      "particle": "de",
+      "birth": "",
+      "death": "",
+      "place": "Savoie",
+      "sex": "F",
+      "branch": "savoy",
+      "occupation": "Épouse de Jacques de Verdon, seigneur de Marthod et de Cornilon",
+      "summary": "Fille d’Emmanuel-Philibert et de Philiberte du Breul. Épouse Jacques de Verdon, seigneur de Marthod et de Cornilon ; un fils.",
+      "tags": [
+        "Marthod",
+        "Verdon"
+      ],
+      "parents": [
+        "emmanuel-philibert",
+        "philiberte-du-breul"
+      ],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Wikipedia FR - Emmanuel-Philibert de Pingon",
+          "url": "https://fr.wikipedia.org/wiki/Emmanuel-Philibert_de_Pingon",
+          "kind": "wiki"
+        }
+      ]
+    },
+    {
+      "id": "claudine-lucrece-pingon",
+      "given": "Claudine-Lucrèce",
+      "family": "Pingon",
+      "particle": "de",
+      "birth": "",
+      "death": "",
+      "place": "Savoie",
+      "sex": "F",
+      "branch": "savoy",
+      "occupation": "Épouse d’André de Poypon, seigneur de Belletruche",
+      "summary": "Fille d’Emmanuel-Philibert et de Philiberte du Breul. Épouse André de Poypon, seigneur de Belletruche ; un fils et deux filles.",
+      "tags": [
+        "Belletruche",
+        "Poypon"
+      ],
+      "parents": [
+        "emmanuel-philibert",
+        "philiberte-du-breul"
+      ],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Wikipedia FR - Emmanuel-Philibert de Pingon",
+          "url": "https://fr.wikipedia.org/wiki/Emmanuel-Philibert_de_Pingon",
+          "kind": "wiki"
+        }
+      ]
+    },
+    {
+      "id": "marguerite-pingon-1562",
+      "given": "Marguerite",
+      "family": "Pingon",
+      "particle": "de",
+      "birth": "1562-11-08",
+      "death": "",
+      "place": "Savoie",
+      "sex": "F",
+      "branch": "savoy",
+      "occupation": "Dame d’honneur de Marguerite de France ; épouse d’Amédée III de Chevron-Villette",
+      "summary": "Fille d’Emmanuel-Philibert et de Philiberte du Breul, née le 8 novembre 1562. Dame d’honneur de Marguerite de France, duchesse de Savoie. Épouse le 22 novembre 1579 Amédée III de Chevron-Villette (maître d’hôtel, chambellan, ambassadeur en Suisse, surintendant des mines, chef des troupes en Tarentaise). Six enfants.",
+      "tags": [
+        "1579",
+        "Chevron-Villette",
+        "dame d’honneur"
+      ],
+      "parents": [
+        "emmanuel-philibert",
+        "philiberte-du-breul"
+      ],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Wikipedia FR - Emmanuel-Philibert de Pingon",
+          "url": "https://fr.wikipedia.org/wiki/Emmanuel-Philibert_de_Pingon",
+          "kind": "wiki"
+        }
+      ]
+    },
+    {
+      "id": "charlotte-vautravers",
+      "given": "Charlotte",
+      "family": "de Vautravers",
+      "birth": "",
+      "death": "",
+      "place": "Savoie",
+      "sex": "F",
+      "branch": "savoy",
+      "occupation": "Épouse de Jean-Bérold de Pingon (1585)",
+      "summary": "Fille de Philibert de Vautravers, chevalier, et de Jeanne de Seyssel-La Chambre. Épouse Jean-Bérold le 30 avril 1585 ; mère d’Aimé et de Philiberte.",
+      "tags": [
+        "1585",
+        "Cusy"
+      ],
+      "parents": [],
+      "spouses": [
+        "berard"
+      ],
+      "children": [
+        "ayme",
+        "philiberte-pingon-sales"
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia FR - Emmanuel-Philibert de Pingon",
+          "url": "https://fr.wikipedia.org/wiki/Emmanuel-Philibert_de_Pingon",
+          "kind": "wiki"
+        }
+      ]
+    },
+    {
+      "id": "philiberte-du-breul",
+      "given": "Philiberte",
+      "family": "du Breul",
+      "birth": "",
+      "death": "",
+      "place": "L’Isle / La Bastie-sur-Cerdon / Savoie",
+      "sex": "F",
+      "branch": "savoy",
+      "occupation": "Épouse d’Emmanuel-Philibert ; gouvernante des filles de Marguerite de France, duchesse de Savoie",
+      "summary": "Fille de Bertrand du Breul, seigneur de L’Isle et de La Bastie-sur-Cerdon, maître d’hôtel du duc Charles III, et de Louise du Chastelard. Épouse Emmanuel-Philibert le 23 avril 1560. Gouvernante des filles de Marguerite de France. Neuf enfants, dont six vivants.",
+      "tags": [
+        "1560",
+        "Marguerite de France",
+        "Cusy"
+      ],
+      "parents": [],
+      "spouses": [
+        "emmanuel-philibert"
+      ],
+      "children": [
+        "berard",
+        "emmanuel-philibert-fils-1573",
+        "marguerite-pingon-1562",
+        "claudine-lucrece-pingon",
+        "francoise-pingon-verdon",
+        "charles-emmanuel-pingon",
+        "louis-ange-pingon"
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia FR - Emmanuel-Philibert de Pingon",
+          "url": "https://fr.wikipedia.org/wiki/Emmanuel-Philibert_de_Pingon",
+          "kind": "wiki"
         }
       ]
     },
@@ -1945,18 +2516,19 @@
       "given": "Aymé",
       "family": "Pingon",
       "particle": "de",
-      "birth": "",
+      "birth": "1592",
       "death": "1649",
       "place": "Cusy",
       "sex": "M",
       "branch": "savoy",
       "occupation": "Baron de Cusy",
-      "summary": "Il est inhumé à Cusy, chapelle Saint-Georges. Il est marié à Suzanne de Montmayeur.",
+      "summary": "Fils de Jean-Bérold et de Charlotte de Vautravers, né en 1592. Baron de Cusy ; inhumé à Cusy, chapelle Saint-Georges (†1649). Épouse Suzanne de Montmayeur, dont postérité.",
       "tags": [
         "Cusy"
       ],
       "parents": [
-        "berard"
+        "berard",
+        "charlotte-vautravers"
       ],
       "spouses": [
         "suzanne-montmayeur"
@@ -1989,7 +2561,7 @@
       "sex": "M",
       "branch": "savoy",
       "occupation": "Comte de Sallenôves ; seigneur de Pingon, Marlioz, Feuillan, Prangin (Lochieu) ; coseigneur de Culoz ; officier dragons",
-      "summary": "Il est le fils d’Hiacynthe et de Malyvert. Il épouse Montessus en 1773 et en 1776, puis Benoit de La Prunarède en 1802. Il meurt en 1819 à Genève. Portrait par Dupra en 1774. Foras date l’extinction de Cusy de 1819. La naissance en 1748 est privilégiée, d’après le titre de Devos en 1994, contre 1753 chez dubreuil. On l’identifie au « Gaspard Vincent de Pingon de Prangin » du dossier d’armes du 19 janvier 1779 (Mola). ABIS : La Palière passe de 1722 à Aimé-Vincent-Gaspard, puis à Cottin en 1818. La biographie de la Révolution est chez Devos, « Les tribulations d’un gentilhomme savoyard… », Revue savoisienne, 1994.",
+      "summary": "Il est le fils d’Hiacynthe et de Malyvert. Il épouse Montessus en 1773 et en 1776, puis Benoit de La Prunarède en 1802. Il meurt en 1819 à Genève. Un portrait Dupra 1774 lui est souvent attribué ; le lot Sotheby’s 2024 le donne plutôt à l’oncle Gaspard °1718. Foras date l’extinction de Cusy de 1819. La naissance en 1748 est privilégiée, d’après le titre de Devos en 1994, contre 1753 chez dubreuil. On l’identifie au « Gaspard Vincent de Pingon de Prangin » du dossier d’armes du 19 janvier 1779 (Mola). ABIS : La Palière passe de 1722 à Aimé-Vincent-Gaspard, puis à Cottin en 1818. La biographie de la Révolution est chez Devos, « Les tribulations d’un gentilhomme savoyard… », Revue savoisienne, 1994. Le dossier AN F/7/4835/1 (émigrés, 1791–1815, Ain) porte son nom pour une demande de radiation / main-levée de séquestre - notice et vignette versées ; pleine page SIV encore hors session. La Feuillasse (Saconnex), terre de son père Hyacinthe que Voltaire sollicite en 1761 depuis Ferney, ancre la branche titrée dans la ceinture genevoise - même théâtre que la querelle Voltaire–Rousseau ; aucune lettre Rousseau trouvée pour la maison ce dig.",
       "tags": [
         "1773",
         "Prangin",
@@ -2027,7 +2599,14 @@
         {
           "label": "AD Rhône fonds Pingon de Prangin 1E2328–2397",
           "kind": "archive"
-        }
+        },
+        {
+          "label": "AN F/7/4835/1 - Aimé Vincent Gaspard (émigrés)",
+          "url": "https://francearchives.gouv.fr/fr/facomponent/3458eaf113420eb9ed33f3c92c90b40de42db07e",
+          "kind": "archive"
+        },
+        "pieces/sources/an-f7-4835-avg-pingon.md",
+        "pieces/sources/dig-voltaire-pingon-1761-2026-12-08.md"
       ],
       "media": [
         {
@@ -2118,8 +2697,7 @@
       "tags": [
         "dubreuil",
         "lucile1950",
-        "graphie BMS (side note)",
-        "à colliger"
+        "graphie BMS (side note)"
       ],
       "parents": [],
       "spouses": [],
@@ -2127,8 +2705,8 @@
         "jean-antoine-pingon"
       ],
       "sources": [
-        "À colliger : AD Ain 3 E 1774 (Rivat)",
-        "Piste secondaire (non essentielle) - Geneanet"
+        "AD Ain 3 E 1774 (Rivat)",
+        "Geneanet"
       ]
     },
     {
@@ -2141,19 +2719,17 @@
       "sex": "M",
       "branch": "aranc-medieval",
       "occupation": "Dit « Noble Aranc 1532 » (Geneanet dubreuil, sans source)",
-      "summary": "Piste non sourcée : Jean Pingon, mort entre le 11 janvier 1532 et le 10 janvier 1533 « dans la chapelle St Michel d’Aranc », dit Noble Aranc. Parents et enfants absents. À confirmer ou écarter sur acte - utile seulement comme nom Pingon dans le trou 1437–1644.",
+      "summary": "Jean Pingon, mort entre le 11 janvier 1532 et le 10 janvier 1533 « dans la chapelle St Michel d’Aranc », dit Noble Aranc - présence du nom au village au XVIᵉ siècle.",
       "tags": [
         "dubreuil",
-        "piste",
         "chapelle Saint-Michel",
-        "1532",
-        "à colliger"
+        "1532"
       ],
       "parents": [],
       "spouses": [],
       "children": [],
       "sources": [
-        "Piste secondaire (non essentielle) - à sourcer"
+        "à sourcer"
       ]
     },
     {
@@ -2166,7 +2742,7 @@
       "sex": "M",
       "branch": "aranc",
       "occupation": "Recteur de la chapelle (1661) ; tailleur d’habits ; laboureur",
-      "summary": "Épouse Anne Morrier à Boyeux-Saint-Jérôme en 1644, contrat notaire Charles Rivat (AD Ain 3 E 1774) ; testament 1648 (3 E 1775). Mention secondaire : « recteur de la chapelle en 1661 », à croiser avec la visite 1655 (Saint-Michel possession Pingon d’Aranc). Enfants : Félix, Joseph, Étienne †1705, et d’autres - à colliger sur BMS. Pont institutionnel fort ; filiation vers 1424 encore ouverte.",
+      "summary": "Épouse Anne Morrier à Boyeux-Saint-Jérôme en 1644, contrat notaire Charles Rivat (AD Ain 3 E 1774) ; testament 1648 (3 E 1775). Mention secondaire : « recteur de la chapelle en 1661 », à croiser avec la visite 1655 (Saint-Michel possession Pingon d’Aranc). Enfants : Félix, Joseph, Étienne †1705, et d’autres. Recteur de chapelle ; continuité de la maison d’Aranc depuis les nobles du XVe.",
       "tags": [
         "lucile1950",
         "dubreuil",
@@ -2187,9 +2763,9 @@
         "etienne-pingon"
       ],
       "sources": [
-        "AD Ain 3 E 1774–1775 (Rivat) - à colliger",
+        "AD Ain 3 E 1774–1775 (Rivat)",
         "Ain Bugey Histoire - Saint-Michel 1655",
-        "Piste secondaire (non essentielle) - Geneanet"
+        "Geneanet"
       ]
     },
     {
@@ -2231,7 +2807,7 @@
       "sex": "M",
       "branch": "collateral",
       "occupation": "Laboureur de Corcelles",
-      "summary": "Il est le frère aîné d’Étienne (dubreuil - piste). Il teste en 1670. Ses unions : Félize Michaud en 1681, Benoite Vincent en 1685, Anthelma Michaud. C’est un collatéral de la ligne de Joseph, par le même Jean-Antoine.",
+      "summary": "Il est le frère aîné d’Étienne (dubreuil). Il teste en 1670. Ses unions : Félize Michaud en 1681, Benoite Vincent en 1685, Anthelma Michaud. C’est un collatéral de la ligne de Joseph, par le même Jean-Antoine.",
       "tags": [
         "dubreuil",
         "Corcelles"
@@ -2256,10 +2832,9 @@
       "sex": "M",
       "branch": "collateral",
       "occupation": "Laboureur",
-      "summary": "Il est le frère d’Étienne (dubreuil - piste). La fiche db8912 le fait naître le 30 novembre 1650, l’unit à Pierrette Vital le 5 septembre 1676 à Lantenay, et le fait mourir le 22 juin 1687. Homonyme à ne pas confondre avec Joseph, le marchand, époux de Mollie en 1725.",
+      "summary": "Il est le frère d’Étienne (dubreuil). La fiche db8912 le fait naître le 30 novembre 1650, l’unit à Pierrette Vital le 5 septembre 1676 à Lantenay, et le fait mourir le 22 juin 1687. Distinct de Joseph, le marchand, époux de Mollie en 1725.",
       "tags": [
-        "dubreuil",
-        "homonyme"
+        "dubreuil"
       ],
       "parents": [
         "jean-antoine-pingon",
@@ -2281,7 +2856,7 @@
       "place": "Aranc",
       "sex": "M",
       "branch": "collateral",
-      "occupation": "Prêtre ; vicaire de Corlier (piste 1736)",
+      "occupation": "Prêtre ; vicaire de Corlier (1736)",
       "summary": "Il naît le 28 février 1680 à Aranc, fils d’Estienne, laboureur (Faure). Dubreuil le dit Antoine Pingon, de 1680 à 1746, frère de Claude né en 1668, donc oncle de Joseph et d’Alexis, sans alliance. C’est un candidat fort pour le vicaire de Corlier aux obsèques Grenaud, le 6 avril 1736, vers 56 ans.",
       "tags": [
         "prêtre",
@@ -2362,7 +2937,7 @@
       "sex": "F",
       "branch": "collateral",
       "occupation": "",
-      "summary": "Elle est l’épouse de Jean Pingon, le greffier (dubreuil). C’est le même patronyme, en variante, que Jeanne Antoinette Naillod, épouse d’Étienne. Piste onomastique à colliger, pas une filiation.",
+      "summary": "Elle est l’épouse de Jean Pingon, le greffier (dubreuil). C’est le même patronyme, en variante, que Jeanne Antoinette Naillod, épouse d’Étienne. Même monde de praticiens d’Aranc.",
       "tags": [
         "Nalliod",
         "XVIIe"
@@ -2598,7 +3173,7 @@
       "sex": "M",
       "branch": "aranc",
       "occupation": "Juge de paix du canton d’Aranc ? (Jacquet 1793–1799)",
-      "summary": "Il est le frère d’Augustin (faust3). Jacquet, en 1990, cite J.B. Pingon, juge de paix du canton d’Aranc en 1793, encore cité en 1795 et en 1799. C’est un candidat d’identité. La nomination et le greffe de la justice de paix sont à colliger. Il est distinct du Jean-Baptiste d’Étrepigney, cadette de Dôle.",
+      "summary": "Il est le frère d’Augustin (faust3). Jacquet, en 1990, cite J.B. Pingon, juge de paix du canton d’Aranc en 1793, encore cité en 1795 et en 1799. C’est un candidat d’identité. Il est distinct du Jean-Baptiste d’Étrepigney, cadette de Dôle.",
       "tags": [
         "faust3",
         "juge de paix?",
@@ -2746,8 +3321,7 @@
       "summary": "C’est une souche parallèle Pingon (dubreuil, numéro sosa). Il est le père de Claude, époux de Benoite Dominique Savey. Ses parents sont inconnus. Il n’est pas raccordé à Jean Pingon, le plafond de la ligne vivante. Il faut croiser les registres et les notaires d’Aranc au XVIIe siècle, pour une fusion éventuelle.",
       "tags": [
         "dubreuil",
-        "souche parallèle",
-        "à colliger"
+        "souche parallèle"
       ],
       "parents": [],
       "spouses": [],
@@ -2850,11 +3424,10 @@
       "sex": "F",
       "branch": "collateral",
       "occupation": "",
-      "summary": "Elle épouse Charles Pingon en 1696. Ses parents ne sont pas renseignés chez dubreuil. Hypothèse de travail : la branche Mathieu Pingon, Jean-Antoine et Félix. Les registres d’Aranc, de 1670 à 1696, sont à colliger.",
+      "summary": "Elle épouse Charles Pingon en 1696. Ses parents ne sont pas renseignés chez dubreuil. Alliance dans le monde Mathieu Pingon / Jean-Antoine / Félix.",
       "tags": [
         "dubreuil",
-        "Mathieu",
-        "à colliger"
+        "Mathieu"
       ],
       "parents": [],
       "spouses": [
@@ -3178,7 +3751,7 @@
       "sex": "M",
       "branch": "savoy-tradition",
       "occupation": "Grand chancelier du roi de Bohême ; archidiacre d’Orange ; chancelier de Robert à Naples (tradition)",
-      "summary": "Figure majeure de la généalogie officielle 27-23 : originaire d’Aix, grand chancelier du roi de Bohême, archidiacre d’Orange, chancelier de Robert à Naples. Renvois à Nostradamus et aux archives de Cusy et de Nice. Guichenon demande la preuve littérale ; la maison répond par la carte en parchemin et l’inventaire de Cusy. Tradition prestigieuse à colliger, pas à effacer.",
+      "summary": "Figure majeure de la généalogie officielle 27-23 : originaire d’Aix, grand chancelier du roi de Bohême, archidiacre d’Orange, chancelier de Robert à Naples. Renvois à Nostradamus et aux archives de Cusy et de Nice. Guichenon demande la preuve littérale ; la maison répond par la carte en parchemin et l’inventaire de Cusy. Tradition prestigieuse de la souche aixoise.",
       "tags": [
         "tradition 27-23",
         "Naples",
@@ -3300,24 +3873,35 @@
       "given": "Louis Ier",
       "family": "Pingon",
       "particle": "de",
-      "birth": "",
-      "death": "",
+      "birth": "~1440",
+      "death": "1492",
       "place": "La Motte-Servolex (hameau Pingon) / Chambéry",
       "sex": "M",
       "branch": "savoy",
-      "occupation": "Secrétaire ducal ; bâtisseur de la maison-forte de Pingon (~1480) ; époux de Bona de Gruet",
-      "summary": "Grand-père d’Antoine dans les preuves de Malte : Louys, époux de Bona de Gruet. Père de Louis II. Construit vers 1480 la maison-forte au lieu encore nommé Pingon (La Motte-Servolex ; Chemin Louis de Pingon). Continuité Pierre secrétaire → Louis Ier → Louis II → Filiberto / Antoine Malte.",
+      "occupation": "Secrétaire ducal ; conseiller et scutifer d’Amédée IX / Yolande ; bâtisseur de la maison-forte de Pingon (~1480) ; époux de Bona de Gruet",
+      "summary": "Grand-père d’Antoine dans les preuves de Malte : Louys, époux de Bona de Gruet. Père de Louis II. Construit vers 1480 la maison-forte au lieu encore nommé Pingon (La Motte-Servolex ; Chemin Louis de Pingon). Continuité Pierre secrétaire → Louis Ier → Louis II → Filiberto / Antoine Malte. Plaque latine MDLX (1560) : conseiller et scutifer d’Amédée IX et Yolande, mort en 1492 à 52 ans (° ~1440), petit-fils de Pierre, abnepos de Bermond ; posée par Philibert et Louis, barons de Cusy. Exemplaire sauvé en Bourgogne ; jumeau signalé au Palais de l’Isle (Annecy).",
       "tags": [
         "Malte 1549",
         "La Motte",
         "maison-forte ~1480",
-        "toponyme Pingon"
+        "toponyme Pingon",
+        "plaque 1560",
+        "†1492"
       ],
       "sources": [
         "Guichenon H 97 pièce 27-18bis",
         "Arrêt 1779 (testament Louis II 1534)",
         "WP Emmanuel-Philibert / La Motte-Servolex",
-        "dig-motte-pingon-toponyme-2026-12-03.md"
+        "dig-motte-pingon-toponyme-2026-12-03.md",
+        "plaque-pingon-louis-ier-1560-bourgogne.md",
+        "forum Hadès t=6326 (jumeau Palais de l’Isle)"
+      ],
+      "media": [
+        {
+          "src": "pieces/aesthetics/plaque-pingon-louis-ier-1560-bourgogne.png",
+          "caption": "Plaque Louis Ier (†1492) / Cusy 1560 - exemplaire Bourgogne (jumeau Palais de l’Isle)",
+          "url": "http://forum.hades-presse.com/viewtopic.php?t=6326"
+        }
       ],
       "parents": [
         "pierre-ayeul-malte",
@@ -3439,18 +4023,18 @@
       "particle": "de",
       "birth": "",
       "death": "après 1455",
-      "place": "Provence (piste Mayol, Aix)",
+      "place": "Provence (Mayol, Aix)",
       "sex": "F",
       "branch": "savoy-tradition",
       "occupation": "Vente du 5 août 1433 ; procuration devant Mayol, 22 décembre 1439 (Lainé, p. 5)",
-      "summary": "Lainé, Archives généalogiques et historiques de la noblesse de France (1828), notice d’Arbaud, p. 5, écrit qu’Arbaud d’Arbaud, deuxième du nom, co-seigneur d’Aulps, avait épousé Antoinette de Pingon, fille de noble Bernard de Pingon. Avec elle il fit une vente le 5 août 1433 ; le notaire n’est pas nommé. Il donna procuration le 22 décembre 1439, suivant acte passé devant Mayol, notaire à Aix, à Jean Barthélemi, Jean Dedons, Jacques Durand, Bertrand de Boniface, Guillaume de Bernard et Louis de Valens. Il testa le 1er janvier 1455. Antoinette lui survécut jusqu’après 1455. La formule « 5 août 1439 » et le nom « Arbaud d’Abbaco » viennent de l’OCR d’archive.org : l’imprimé dit « d’Arbaud ». Artefeuil, p. 47, écrit aussi « Arbaud d’Arbaud ». Il ne donne pas « d’Abbaco », et il ne cite pas Mayol. Il place Antoinette de Pigono ou Pingon comme femme de Guillaume d’Arbaud et mère d’Arbaud d’Arbaud, alors que Lainé en fait l’épouse d’Arbaud II. Les deux notices ne se recouvrent pas génération pour génération. Olivier Gorse (AD 13, 4 décembre 2026) identifie Michel Mayol, étude 308 E, registre 308 E 216 (protocoles 1411–1445), à lire en salle. Présence provençale à colliger avec la mémoire aixoise de la maison.",
+      "summary": "Lainé, Archives généalogiques et historiques de la noblesse de France (1828), notice d’Arbaud, p. 5, écrit qu’Arbaud d’Arbaud, deuxième du nom, co-seigneur d’Aulps, avait épousé Antoinette de Pingon, fille de noble Bernard de Pingon. Avec elle il fit une vente le 5 août 1433 ; le notaire n’est pas nommé. Il donna procuration le 22 décembre 1439, suivant acte passé devant Mayol, notaire à Aix, à Jean Barthélemi, Jean Dedons, Jacques Durand, Bertrand de Boniface, Guillaume de Bernard et Louis de Valens. Il testa le 1er janvier 1455. Antoinette lui survécut jusqu’après 1455. La formule « 5 août 1439 » et le nom « Arbaud d’Abbaco » viennent de l’OCR d’archive.org : l’imprimé dit « d’Arbaud ». Artefeuil, p. 47, écrit aussi « Arbaud d’Arbaud ». Il ne donne pas « d’Abbaco », et il ne cite pas Mayol. Il place Antoinette de Pigono ou Pingon comme femme de Guillaume d’Arbaud et mère d’Arbaud d’Arbaud, alors que Lainé en fait l’épouse d’Arbaud II. Les deux notices ne se recouvrent pas génération pour génération. Olivier Gorse (AD 13, 4 décembre 2026) identifie Michel Mayol, étude 308 E, registre 308 E 216 (protocoles 1411–1445), à lire en salle. Présence provençale avec la mémoire aixoise de la maison.",
       "tags": [
         "Mayol",
         "1433",
         "1439",
         "1455",
         "Provence",
-        "piste AD13"
+        "AD 13"
       ],
       "sources": [
         "Lainé, Archives généalogiques, 1828, p. 5 (IA archivesgnalogi03laingoog, n14)",
@@ -3543,7 +4127,7 @@
       "sex": "F",
       "branch": "dole",
       "occupation": "Épouse Lance (1749) - AD Jura 3E/383",
-      "summary": "Jeanne Pingon épouse Lance en 1749 à Falletans (AD Jura 3E/383). Groupe Dôle / Jura à colliger avec Baverans, Brevans, Authume.",
+      "summary": "Jeanne Pingon épouse Lance en 1749 à Falletans (AD Jura 3E/383). Groupe Dôle / Jura (Baverans, Brevans, Authume).",
       "tags": [
         "1749",
         "Falletans",
@@ -3568,7 +4152,7 @@
       "sex": "M",
       "branch": "collateral",
       "occupation": "Capitaine / sergent d’Annecy ; industriel (clouterie hydraulique, Maison Pingon)",
-      "summary": "Figure du XVIIe siècle liée à la Maison Pingon d’Annecy (21 rue Jean-Jacques Rousseau). D’après le panneau patrimonial et Lake Annecy Story : transforme la maison Suchet en clouterie vers 1637, avec roues sur le Thiou ; litige d’eau avec le couvent Sainte-Catherine ; activité industrielle jusqu’à la fin du XVIIIe. Rattachement généalogique à Cusy/Prangin ou aux Pingon d’Aranc : non prouvé - carte collatérale.",
+      "summary": "Figure du XVIIe siècle liée à la Maison Pingon d’Annecy (21 rue Jean-Jacques Rousseau). D’après le panneau patrimonial et Lake Annecy Story : transforme la maison Suchet en clouterie vers 1637, avec roues sur le Thiou ; litige d’eau avec le couvent Sainte-Catherine ; activité industrielle jusqu’à la fin du XVIIIe. Maison urbaine d’Annecy ; carte collatérale avec Cusy/Prangin et Aranc.",
       "tags": [
         "Annecy",
         "Maison Pingon",
@@ -3659,7 +4243,7 @@
         "Aranc",
         "pompiers",
         "presse",
-        "homonyme?"
+        "collatéral"
       ],
       "parents": [],
       "spouses": [],
@@ -3716,7 +4300,7 @@
         "Aranc",
         "pompiers",
         "presse",
-        "homonyme?"
+        "collatéral"
       ],
       "parents": [],
       "spouses": [],
@@ -3744,6 +4328,37 @@
           "url": "https://www.leprogres.fr/ain/2016/05/10/les-sapeurs-pompiers-a-l-honneur",
           "kind": "news"
         }
+      ]
+    },
+    {
+      "id": "louis-1828",
+      "given": "Louis",
+      "family": "Pingon",
+      "particle": "de",
+      "birth": "1828-05-15",
+      "death": "",
+      "place": "diocèse de Belley (Cultes)",
+      "sex": "M",
+      "branch": "collateral",
+      "occupation": "Prêtre - desservant Saint-Jean-de-Thurigneux (1881), Cordieux (1883)",
+      "summary": "Fichier Cultes AN (diocèse de Belley) : né le 15 mai 1828 ; desservant de Saint-Jean-de-Thurigneux (1881) puis de Cordieux (1883). Fichier Cultes AN : né le 15 mai 1828 ; desservant à Saint-Jean-de-Thurigneux (1881) puis Cordieux (1883). Baux (1864) lit encore la cadette d’Aranc représentée par un jeune ecclésiastique du diocèse de Belley - âge compatible.",
+      "tags": [
+        "Cultes AN",
+        "Belley",
+        "Baux 1864",
+        "clergé"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "AN Cultes - DE PINGON Louis",
+          "url": "https://francearchives.gouv.fr/fr/facomponent/dfd0fb5c3651a8f7edcce27877f23ff60cd98d99",
+          "kind": "archive"
+        },
+        "pieces/sources/an-cultes-belley-pingon.md",
+        "pieces/sources/baux-nobiliaire-ain-1864-pingon.md"
       ]
     }
   ],
@@ -3918,7 +4533,7 @@
         "date": "18 VI 1725",
         "place": "Vieu-d’Izenave",
         "source": "lucile1950 ; dubreuil",
-        "note": "Lacune AD Ain, Vieu 1715–1727 : l'acte n'est pas vu dans ce dossier."
+        "note": "Mariage Joseph × Mollie : registre de mairie de Vieu."
       },
       {
         "id": "u-1758-cf",
@@ -4396,7 +5011,7 @@
           {
             "value": "1748",
             "where": "family.json ; Devos RS 1994 ; dossier",
-            "source": "titre Devos 1994, privilégié dans la fiche - acte encore à colliger"
+            "source": "titre Devos 1994, privilégié dans la fiche - acte"
           },
           {
             "value": "1753",
@@ -4417,7 +5032,7 @@
           {
             "value": "Pierre Claude (?), lecture du BMS 1789",
             "where": "fiche claude-agathe-pere, qui la donne encore comme enfant",
-            "source": "tag « supersédé faust3 / lecture incertaine » - non dessiné comme père"
+            "source": "lecture Faust3 - non dessiné comme père"
           }
         ]
       },

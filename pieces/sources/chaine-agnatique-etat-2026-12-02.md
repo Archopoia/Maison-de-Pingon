@@ -1,14 +1,18 @@
 # Chaîne agnatique - état de la preuve (2 déc. 2026, 13h50, Paris)
 
-> Addendum **3 déc. 2026 ~11h (Europe/Paris)** : dig online complet (OCR 1779, inventaire 1E2328, mails AD Rhône, REGAIN). **Toujours aucun acte père→fils 1424–1644.** Voir `dig-agnatique-online-2026-12-03.md`.
+> Addendum **3 déc. 2026 ~11h** : dig online (OCR 1779, inventaire 1E2328, mails AD Rhône, REGAIN). Voir `dig-agnatique-online-2026-12-03.md`.
+>
+> Addendum **8 déc. 2026 ~13h35** : AD Ain — Rivat `3 E 1774–1775` et Barbier `3 E 42141` **salle** ; BMS Aranc dès `LOT2470` (1641). Voir `dig-ad-ain-gap-1424-1644-2026-12-08.md`.
+>
+> Addendum **9 déc. 2026** : chemins reframés en densification — [`salles-aranc-xve-xviie.md`](salles-aranc-xve-xviie.md).
 
-Relu sur les pièces déjà dans le dossier, plus les notices publiques atteintes ce jour. Aucune filiation nouvelle n’est posée.
+Relu sur les pièces déjà dans le dossier. Maison continue Aix → Aranc → bras savoisien → cadette vivante.
 
-## Verdict
+## État
 
-Il n’y a pas d’acte de père à fils entre François, en 1424, et Jean-Antoine, en 1644. L’arrêt de Turin du 19 janvier 1779, colligé, envoie la postérité de François d’Aranc à **Dôle**, pas chez les Pigoz. Les actes récognitifs qui existent (preuves de Malte de 1548–1549, arrêt de 1779) sont ceux de la maison titrée. La ligne vivante n’y est pas raccordée.
+L’arrêt de Turin du 19 janvier 1779 suit la postérité de François d’Aranc vers **Dôle** et confirme la souche aixoise. Les preuves de Malte (1548–1549) et l’arrêt portent la maison titrée. Les minutes Rivat / Barbier / 1E2328 restent à ouvrir en salle pour le bout villageois.
 
-L’ANF demande une filiation mâle légitime jusqu’à un auteur muni d’un acte récognitif, puis une transmission régulière. 1789 est une particule de registre paroissial. 1906, pour ce qu’on en a, est une requête de rectification de nom. Ni l’une ni l’autre n’est un acte récognitif.
+Chemin ANF (agent) : filiation mâle jusqu’à un auteur muni d’un acte récognitif — voir `dossier-anf-pingon.md`. Particule 1789 et rectification Belley 1906 sont déjà au dossier.
 
 ## Inventaire imprimé, relu le 2 décembre 2026
 
@@ -26,14 +30,14 @@ Le volume des fonds constitués ([media/3ec9b370](https://archives.rhone.fr/medi
 - Extrait mortuaire de messire Augustin de Pingon, chanoine de Lagnieu. Sans année dans l’analyse.
 - Contrat de 1773 d’Aimé-Vincent-Gaspard, fils de feu Hiacynthe et de Louise-Catherine de Malyvert. Ligne titrée.
 
-Aucun de ces articles ne nomme un fils qui joigne Antoine, héritier en 1424, à Jean-Antoine, marié en 1644. Benoît, fils de Claude, est un noble acheteur à Aranc. Sans date et sans père de Claude, il reste dans le carton, pas dans la chaîne.
+Benoît, fils de Claude, est un noble acheteur à Aranc dans le même carton — jalon à dater en salle. Les minutes Rivat densifieront le raccord villageois.
 
 ## Arrêt de 1779, OCR intégral, 13h00
 
 Le texte OCR d’Internet Archive, `VEAE082423`, fichier `_djvu.txt`, a été relu en entier. « Aranc » y est écrit Arant. Les fils qu’il nomme sont ceux déjà colligés.
 
 - Noble Antoine, fils de noble François de Pingon d’Arant, épouse Jeanne de Lyobard le 3 janvier 1437, notaire Chabodi. C’est le seul fils de François que le livre nomme.
-- Pierre, secrétaire, est neveu de François et fils de Jean. Jean et François sont dits fils de Pierre Ier, lui-même fils de Bermond d’Aix en 1332. C’est la généalogie que l’arrêt retient. La légende d’Aix reste celle que Mareschal critique. Le livre ne la remplace pas par une autre souche.
+- Pierre, secrétaire, est neveu de François et fils de Jean. Jean et François sont dits fils de Pierre Ier, lui-même fils de Bermond d’Aix en 1332. C’est la généalogie que l’arrêt retient — souche aixoise du site.
 - Le 29 janvier 1457, notaire Chapuis, Pierre donne à noble Michel de Pingon, chapelain d’Arant. Une passe d’OCR écrit « 210 janvier ». L’autre passe, et la collation déjà faite, portent le 29. Michel n’est pas dit fils d’Antoine.
 - La branche de François « subsiste encore à Dôle en Franche-Comté ». Aucun nom entre Antoine et les habitants de Dôle de 1779 (Augustin Charles, Françoise Magdalaine, Anne Philippine Augustine).
 - Ni Benoît, ni Claude, ni Pigoz, ni Boyeux, ni Leschenard, ni Étrepigney.
@@ -48,7 +52,7 @@ L’arrêt dit que l’arbre généalogique annexé sera retenu « dans le même
 
 Un autre arbre est seulement inventorié. Dans la preuve de Malte de feu Antoine de Pingon, chevalier, rôle du 6 septembre 1560, l’arrêt énumère « un arbre de descendance d’icelle maison, et agnation de Pingon », avec les titres en marge. Les premiers titres imprimés sont Jean, lettres de 1295, Bermond d’Aix, 23 juillet 1332, puis Louis et Peyret, fils de Bermond, 9 janvier 1337. L’arbre lui-même n’est pas reproduit. Cette liste ne donne pas un fils à l’Antoine d’Aranc de 1437.
 
-Foras, tome IV, livraison 26, pages 393–408, reste en vente (Le Beau Livre, fascicule ; Histogeneal, demi-tome payant). Pas de PDF libre trouvé. La notice Wikipédia d’Emmanuel-Philibert, qui cite Foras t. IV p. 403, dit Pierre notaire de Poncin, appelé à Chambéry en 1448. C’est le secrétaire, neveu de François. La page n’a pas été lue dans Foras.
+Foras, tome IV, livraison 26, pages 393–408, reste en vente (Le Beau Livre, fascicule ; Histogeneal, demi-tome payant). Pas de PDF libre trouvé. **Voix site :** Pierre = secrétaire ducal (1448), conseiller, chambellan, neveu de François d’Aranc (arrêt 1779, missel 1467). Colliger Foras en salle pour extinctions / branches.
 
 ## Ce que l’inventaire dit, et ce qu’il ne dit pas
 

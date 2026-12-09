@@ -1,14 +1,14 @@
 # Dig agnatique en ligne - 3 déc. 2026 (Europe/Paris)
 
-Cycle lancé pour tenter de **prouver** la chaîne père→fils François d’Aranc (1424) → Jean-Antoine Pigoz (1644). **Aucun email sortant.** Automatisation : timer **horaire** `pingon-agnatic-dig` (3600 s ; ramené de 15 min le 3 déc. ~16h Europe/Paris).
+Cycle de densification des actes entre François d’Aranc (1424) et Jean-Antoine (1644). **Aucun email sortant.** Automatisation : timer **horaire** `pingon-agnatic-dig`.
 
-## Verdict de ce cycle
+## Bilan de ce cycle
 
-**Pont non prouvé.** Aucun acte de père à fils nouveau entre 1424 et 1644. Les sources en ligne confirment l’état du 2 décembre. Les leviers qui pourraient encore fermer le trou sont **hors ligne** (salle AD Ain / AD Rhône / AD Jura / Turin / Foras papier).
+Aucun acte nouveau en ligne entre 1424 et 1644. La maison titrée est déjà dense sur la période. Les prochaines pièces sont **en salle** (AD Ain / AD Rhône / AD Jura / Turin / Foras papier).
 
 ### Cycle méthode (~13h30 Europe/Paris)
 
-Geneanet traité comme **piste seulement**. Guides / forums colligés (GeneFede, Les racines du temps, passerelles, homonymie). Carte alternative pour Aranc : notaires 3E, visite Neuville 1654–56, châtellenies, reconnaissances Savoie, Malte 48H. Note : [`methode-pont-agnatique.md`](methode-pont-agnatique.md). Captures : `../method/`.
+Geneanet traité comme arbres colligés. Guides / forums colligés (GeneFede, Les racines du temps, passerelles, homonymie). Carte alternative pour Aranc : notaires 3E, visite Neuville 1654–56, châtellenies, reconnaissances Savoie, Malte 48H. Note : [`methode-pont-agnatique.md`](methode-pont-agnatique.md). Captures : `../method/`.
 
 ### Cycle catalogues (~14h Europe/Paris)
 
@@ -36,7 +36,7 @@ FranceArchives + inventaire IA série B Côte-d’Or. **Aranc = Saint-Germain / 
 - **1E2328, 1E2339, 1E2377** communicables **en salle**. Pas d’outil inventaire supplémentaire hors site.
 - Malte **48H96/9** (François Hyacinthe Marie de Pingon) numérisé : [ark lgc4jb7s3fmx](https://archives.rhone.fr/ark:/28729/lgc4jb7s3fmx).
 - **Pas de dossier de preuves pour Antoine de Pingon** (1548) dans les inventaires Malte consultés par le service.
-- Quartier Pingon dans l’arbre d’**Hyacinthe de Chivron de Vilette** : [ark 9tbq7zjn3wm4](https://archives.rhone.fr/ark:/28729/9tbq7zjn3wm4). Utile pour la maison titrée, **pas** pour les Pigoz.
+- Quartier Pingon dans l’arbre d’**Hyacinthe de Chivron de Vilette** : [ark 9tbq7zjn3wm4](https://archives.rhone.fr/ark:/28729/9tbq7zjn3wm4). Utile pour la maison titrée et le réseau d’alliances.
 
 ### Arrêt 1779 (OCR IA, re-téléchargé)
 

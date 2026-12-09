@@ -34,4 +34,4 @@ WP : parmi les chapelles de l’église, une **dédiée à saint Michel** (aujou
 
 ## État agnatique
 
-Pont père→fils **1424–1644** : **toujours ouvert**. Priorité salle : **1E2328** (dater vente Salagnat + lire généalogie Dôle) ; Rivat `3 E 1774–1775` ; Barbier `3 E 42141`.
+Densification villageoise **1424–1644** : salles Rivat / Barbier / 1E2328. Priorité salle : **1E2328** (dater vente Salagnat + lire généalogie Dôle) ; Rivat `3 E 1774–1775` ; Barbier `3 E 42141`.

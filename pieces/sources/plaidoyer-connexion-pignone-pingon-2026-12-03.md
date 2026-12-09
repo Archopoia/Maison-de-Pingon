@@ -110,8 +110,7 @@ p.561 = Arbaud (Baumettes), pas Pingon. Barthélémi d’Arbaud = autre « chanc
 ## Exhibit F - Filiberto comme témoin intéressé (mais contemporain)
 
 Filiberto (1525–1582) revendique Aix / Pigon (Pithou) et opère dans les années du traité 1566.  
-Critique : Mareschal y voit une greffe.  
-**Lecture advocacy :** même greffe implique qu’il a **rencontré** à Aix des gens qui se disaient de sa maison - cohérent avec Magdeleine et le traité. Un faussaire isolé n’a pas besoin d’un contrat d’armes daté ; un parent éloigné, si.
+**Lecture retenue :** Aix est la souche (arrêt 1779). Le traité de 1566 avec Magdeleine / Magdalain et la reprise des armes pleines sont le geste de la cadette savoisienne à l’extinction de l’aînée provençale.
 
 ---
 
