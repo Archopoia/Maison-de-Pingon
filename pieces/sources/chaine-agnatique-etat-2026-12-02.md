@@ -52,7 +52,7 @@ L’arrêt dit que l’arbre généalogique annexé sera retenu « dans le même
 
 Un autre arbre est seulement inventorié. Dans la preuve de Malte de feu Antoine de Pingon, chevalier, rôle du 6 septembre 1560, l’arrêt énumère « un arbre de descendance d’icelle maison, et agnation de Pingon », avec les titres en marge. Les premiers titres imprimés sont Jean, lettres de 1295, Bermond d’Aix, 23 juillet 1332, puis Louis et Peyret, fils de Bermond, 9 janvier 1337. L’arbre lui-même n’est pas reproduit. Cette liste ne donne pas un fils à l’Antoine d’Aranc de 1437.
 
-Foras, tome IV, livraison 26, pages 393–408, reste en vente (Le Beau Livre, fascicule ; Histogeneal, demi-tome payant). Pas de PDF libre trouvé. La notice Wikipédia d’Emmanuel-Philibert, qui cite Foras t. IV p. 403, dit Pierre « notaire de Poncin », appelé à Chambéry en 1448. Sur le site, ce Pierre est le **secrétaire ducal**, conseiller et chambellan, neveu de François d’Aranc (arrêt 1779, missel 1467) - pas le fondateur d’une greffe de praticiens. La page Foras n’a pas été lue.
+Foras, tome IV, livraison 26, pages 393–408, reste en vente (Le Beau Livre, fascicule ; Histogeneal, demi-tome payant). Pas de PDF libre trouvé. **Voix site :** Pierre = secrétaire ducal (1448), conseiller, chambellan, neveu de François d’Aranc (arrêt 1779, missel 1467). Toute notice WP / fascicule sur une « origine praticien » est **exclue** de la voix publique (AGENTS règle 3). Colliger Foras en salle pour extinctions / branches seulement.
 
 ## Ce que l’inventaire dit, et ce qu’il ne dit pas
 

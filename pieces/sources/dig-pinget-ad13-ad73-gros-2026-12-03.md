@@ -48,7 +48,7 @@
 
 | Attestation | Date | Nature | Source |
 |-------------|------|--------|--------|
-| Pierre **Pingonis**, secrétaire ducal à Chambéry (notice WP via Foras : « Poncin 1448 ») | **1448** | **Personne** (latin) | Arrêt / missel 1467 : secrétaire, conseiller, chambellan ; WP à croiser |
+| Pierre **Pingonis**, secrétaire ducal à Chambéry | **1448** | **Personne** (latin) | Arrêt / missel 1467 : secrétaire, conseiller, chambellan |
 | Maison-forte / château de Pingon, La Motte | ~**1480** | **Bâti** par Louis Ier | Notices château ; WP La Motte-Servolex |
 | Hameau **Pingon** listé sur la commune | moderne | Toponyme vivant | WP ; OSM |
 | Charte *locus / castrum / tenementum Pingon(is)* **avant 1480** | - | **Non trouvée en ligne** | Gallica / FranceArchives / savoie-archives bloqués ou vides ce cycle |

@@ -11,7 +11,7 @@ Les preuves de Malte d’Antoine (1548–1549) le disent né au **château de Pi
 | Quartier OSM | `place=neighbourhood` nommé **Pingon**, La Motte-Servolex (73290) | [Nominatim](https://nominatim.openstreetmap.org/ui/search.html?q=Pingon+La+Motte-Servolex) - display_name « Pingon, La Motte-Servolex… » |
 | Voie | **Chemin Louis de Pingon** (plusieurs ways OSM dans le même quartier) | Nominatim / Societe.com adresses 170–978 |
 | Maison-forte | Château de Pingon, plan régulier, quatre tours ; bâti vers **1480** par **Louis Ier de Pingon** ; famille jusqu’à ~1820 / La Prunarède / séminaire / Buttet-Boigne | [chateau-fort-manoir](http://www.chateau-fort-manoir-chateau.eu/chateaux-savoie-chateau-a-la-motte-servolex-chateau-pingon.html) ; [WP La Motte-Servolex](https://fr.wikipedia.org/wiki/La_Motte-Servolex) (hameau listé) ; [patrimoines.savoie.fr](https://patrimoines.savoie.fr/web/psp_43228/chateau-de-pingon-/-la-motte-servolex) |
-| Généalogie | Louis Ier = secrétaire d’Amédée IX / régence Yolande ; petit-fils de Pierre (secrétaire ducal ; WP reprend une notice Poncin 1448) | [WP Emmanuel-Philibert](https://fr.wikipedia.org/wiki/Emmanuel-Philibert_de_Pingon) |
+| Généalogie | Louis Ier = secrétaire d’Amédée IX / régence Yolande ; petit-fils de Pierre (secrétaire ducal 1448) | [WP Emmanuel-Philibert](https://fr.wikipedia.org/wiki/Emmanuel-Philibert_de_Pingon) (bio ; origine Foras exclue - AGENTS 3) |
 
 **Lecture.** Le toponyme **Pingon** est encore sur la carte savoisienne, sur la paroisse où Malte place Antoine. Louis Ier (maison-forte ~1480) est le maillon titré entre Pierre (Aranc / Poncin / Chambéry) et Louis II → Filiberto / Antoine Malte. Ça **renforce** le cas connective Bugey → La Motte → Cusy. Ça **ne dit pas** le père de Jean-Antoine Pigoz 1644.
 

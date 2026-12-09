@@ -170,14 +170,15 @@
       "sex": "M",
       "branch": "aranc-medieval",
       "occupation": "Secrétaire ducal de Savoie ; conseiller d’État ; chambellan",
-      "summary": "Selon l’arrêt de 1779, il est le fils de Jean, frère de François, et le neveu de François, en 1424 et en 1445 - Pingon noble d’Aranc, pas un praticien de village. Le 29 janvier 1457, il donne à Michel, chapelain d’Aranc. Le missel dominicain de Chambéry, note au folio 231, enregistre une offrande de missel et de calice le 31 août 1467, à la chapelle des Dominicains, par Pierre de Pingon, secrétaire, conseiller et chambellan de Blanche de Montferrat (bibliothèque municipale de Chambéry, Heid-Guillaume). Chaînon vers Louis II, Cusy et Filiberto, sous la souche aixoise.",
+      "summary": "Selon l’arrêt de 1779, il est le fils de Jean, frère de François, et le neveu de François, en 1424 et en 1445 - Pingon noble d’Aranc. Appelé au service ducal à Chambéry (secrétaire du duc Louis Ier de Savoie, 1448) ; conseiller et chambellan de Blanche de Montferrat. Le 29 janvier 1457, il donne à Michel, chapelain d’Aranc. Le missel dominicain de Chambéry, note au folio 231, enregistre une offrande de missel et de calice le 31 août 1467 (bibliothèque municipale de Chambéry, Heid-Guillaume). Chaînon vers Louis II, Cusy et Filiberto, sous la souche aixoise.",
       "tags": [
         "secrétaire ducal",
         "noble Aranc",
         "pont Savoie",
         "1457",
         "1467",
-        "Chambéry"
+        "Chambéry",
+        "1448"
       ],
       "parents": [
         "jean-frere-francois"
@@ -1807,12 +1808,14 @@
       "family": "Chabeu",
       "birth": "",
       "death": "",
-      "place": "Bresse",
+      "place": "Feillens / Bresse",
       "sex": "F",
       "branch": "savoy",
-      "occupation": "",
-      "summary": "Elle est la seconde épouse de Louis II, et la mère de Filiberto, de Pierre-Marie et d’Antoine, chevalier de Malte.",
-      "tags": [],
+      "occupation": "Fille de Jean de Chabeu, seigneur de Feillens ; épouse de Louis II",
+      "summary": "Seconde épouse de Louis II, mère d’Emmanuel-Philibert, de Pierre-Marie et d’Antoine (Malte). Fille de Jean de Chabeu, seigneur de Feillens (Bresse).",
+      "tags": [
+        "Feillens"
+      ],
       "parents": [],
       "spouses": [
         "louis-ii"
@@ -1828,13 +1831,13 @@
       "given": "Emmanuel-Philibert",
       "family": "Pingon",
       "particle": "de",
-      "birth": "1525",
-      "death": "1582",
-      "place": "Chambéry → Cusy",
+      "birth": "1525-01-18",
+      "death": "1582-01-18",
+      "place": "Chambéry (rue de la Grenaterie) → Cusy → Turin",
       "sex": "M",
       "branch": "savoy",
       "occupation": "Président du conseil de Genevois ; conseiller d’État ; référendaire ; vice-chancelier de Savoie ; baron de Cusy ; historien (Turin, Savoie) ; gouverneur d’Ivrée",
-      "summary": "« Monsù Pingon », Filiberto Pingone (Chambéry 1525 – Turin 1582), fils de Louis II, seigneur de Pingon, et de Françoise de Chabeu - cadet de la maison noble de Pingon d’Aix. Droit à Padoue. Conseiller d’État, référendaire, historiographe ; lettres du 26 octobre 1562 comme réformateur des études de l’université de Turin ; vice-chancelier ; gouverneur d’Ivrée (Perrillat). Ami du poète Marc-Claude de Buttet (Apologie de la Savoie 1554). Son frère Pierre-Marie lui succède comme historiographe le 19 janvier 1573. Achète Cusy (1560) et le fief (1563) avec Louis. Écrit Augustae Taurinorum (1577), Sindon evangelica (1581) sur le Saint-Suaire, l’arbor gentilitia des Savoie, Hic vita mea ; médaille Ruspagiari (Sapienter aude). Transmet la souche aixoise (Henry 1225, Bermond Equessery 1332) que Guichenon recopie (27-23) et que l’arrêt de 1779 confirme par titres. Forme italienne Pingone = même maison (Treccani, Blasonario). La Casa del Pingone à Turin lui reste attribuée par la tradition municipale (aujourd’hui boutique-hôtel). Volume Peter Lang annoncé 2026 : Emmanuel-Philibert de Pingon (1525–1582) et son temps.",
+      "summary": "« Monsù Pingon », Filiberto Pingone. Né le 18 janvier 1525 dans la maison paternelle, rue de la Grenaterie à Chambéry ; mort à Turin le 18 janvier 1582. Fils de Louis II, seigneur de Pingon, et de Françoise de Chabeu (fille de Jean, seigneur de Feillens) - cadet de la maison noble de Pingon d’Aix. Aîné d’une fratrie de huit (quatre garçons, quatre filles). Droit à Padoue ; condisciple de Michel de l’Hospital. Conseiller d’État, référendaire, historiographe ; lettres du 26 octobre 1562 comme réformateur des études de l’université de Turin ; vice-chancelier ; gouverneur d’Ivrée. Épouse le 23 avril 1560 Philiberte du Breul (fille de Bertrand, seigneur de L’Isle et de La Bastie-sur-Cerdon, maître d’hôtel du duc Charles III ; gouvernante des filles de Marguerite de France) - neuf enfants, six vivants. Achète Cusy (1560) et le fief (1563) avec Louis. Ami du poète Marc-Claude de Buttet. Son frère Pierre-Marie lui succède comme historiographe le 19 janvier 1573. Écrit Augustae Taurinorum (1577), Sindon evangelica (1581), l’arbor gentilitia des Savoie, Hic vita mea ; médaille Ruspagiari (Sapienter aude). Correspondance avec Michel de l’Hospital ; collectionneur de médailles romaines. Transmet la souche aixoise (Henry 1225, Bermond Equessery 1332) que Guichenon recopie (27-23) et que l’arrêt de 1779 confirme. Forme italienne Pingone = même maison (Treccani, Blasonario). Casa del Pingone à Turin. Volume Peter Lang annoncé 2026.",
       "tags": [
         "Cusy",
         "Malte",
@@ -1848,15 +1851,26 @@
         "Turin",
         "gouverneur Ivrée",
         "Buttet",
-        "Pierre-Marie"
+        "Pierre-Marie",
+        "Grenaterie",
+        "Philiberte du Breul",
+        "18 I 1525",
+        "L’Hospital"
       ],
       "parents": [
         "louis-ii",
         "francoise-chabeu"
       ],
-      "spouses": [],
+      "spouses": [
+        "philiberte-du-breul"
+      ],
       "children": [
-        "berard"
+        "berard",
+        "marguerite-pingon-1562",
+        "claudine-lucrece-pingon",
+        "francoise-pingon-verdon",
+        "charles-emmanuel-pingon",
+        "louis-ange-pingon"
       ],
       "media": [
         {
@@ -1885,6 +1899,11 @@
         }
       ],
       "links": [
+        {
+          "label": "Wikipedia FR - Emmanuel-Philibert de Pingon",
+          "url": "https://fr.wikipedia.org/wiki/Emmanuel-Philibert_de_Pingon",
+          "kind": "wiki"
+        },
         {
           "label": "Wikipedia IT",
           "url": "https://it.wikipedia.org/wiki/Filiberto_Pingone",
@@ -1925,6 +1944,11 @@
         }
       ],
       "sources": [
+        {
+          "label": "Wikipedia FR - famille / mariage / enfants (hors notice Foras)",
+          "url": "https://fr.wikipedia.org/wiki/Emmanuel-Philibert_de_Pingon",
+          "kind": "wiki"
+        },
         {
           "label": "Wikipedia IT - Filiberto Pingone",
           "url": "https://it.wikipedia.org/wiki/Filiberto_Pingone",
@@ -1999,25 +2023,31 @@
     },
     {
       "id": "berard",
-      "given": "Bérard",
+      "given": "Jean-Bérold",
       "family": "Pingon",
       "particle": "de",
-      "birth": "",
+      "birth": "1561-01-04",
       "death": "1624",
-      "place": "Cusy / La Quaille",
+      "place": "Cusy",
       "sex": "M",
       "branch": "savoy",
-      "occupation": "Baron de Cusy",
-      "summary": "Son tombeau est à la Quaille. Il continue les barons de Cusy.",
+      "occupation": "Baron de Cusy ; seigneur du Crest, de Montfort, de Bonvillaret et de La Cueille",
+      "summary": "Aîné d’Emmanuel-Philibert et de Philiberte du Breul. Né à Cusy le 4 janvier 1561. Baron de Cusy, seigneur du Crest, de Montfort, de Bonvillaret et de La Cueille. Épouse le 30 avril 1585 Charlotte de Vautravers (fille de Philibert de Vautravers, chevalier, et de Jeanne de Seyssel-La Chambre). De cette union : Aimé (°1592) × Suzanne de Montmayeur, et Philiberte, qui épouse en 1603 Louis de Sales, seigneur de La Tuille - mariage béni par saint François de Sales. Tombeau à la Quaille (†1624).",
       "tags": [
-        "Cusy"
+        "Cusy",
+        "1561",
+        "François de Sales"
       ],
       "parents": [
-        "emmanuel-philibert"
+        "emmanuel-philibert",
+        "philiberte-du-breul"
       ],
-      "spouses": [],
+      "spouses": [
+        "charlotte-vautravers"
+      ],
       "children": [
-        "ayme"
+        "ayme",
+        "philiberte-pingon-sales"
       ],
       "possessions": [
         {
@@ -2028,8 +2058,273 @@
       ],
       "sources": [
         {
+          "label": "Wikipedia FR - Emmanuel-Philibert (enfants)",
+          "url": "https://fr.wikipedia.org/wiki/Emmanuel-Philibert_de_Pingon",
+          "kind": "wiki"
+        },
+        {
           "label": "Inventaire Cusy / monographie familiale",
           "kind": "archive"
+        }
+      ],
+      "aliases": [
+        "Bérard",
+        "Beroldus"
+      ]
+    },
+    {
+      "id": "philiberte-pingon-sales",
+      "given": "Philiberte",
+      "family": "Pingon",
+      "particle": "de",
+      "birth": "",
+      "death": "",
+      "place": "Savoie",
+      "sex": "F",
+      "branch": "savoy",
+      "occupation": "Épouse de Louis de Sales, seigneur de La Tuille (1603)",
+      "summary": "Fille de Jean-Bérold et de Charlotte de Vautravers. Épouse en 1603 Louis de Sales, seigneur de La Tuille ; le mariage est béni par saint François de Sales.",
+      "tags": [
+        "1603",
+        "François de Sales",
+        "La Tuille"
+      ],
+      "parents": [
+        "berard",
+        "charlotte-vautravers"
+      ],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Wikipedia FR - Emmanuel-Philibert de Pingon",
+          "url": "https://fr.wikipedia.org/wiki/Emmanuel-Philibert_de_Pingon",
+          "kind": "wiki"
+        }
+      ]
+    },
+    {
+      "id": "louis-ange-pingon",
+      "given": "Louis-Ange",
+      "family": "Pingon",
+      "particle": "de",
+      "birth": "",
+      "death": "",
+      "place": "Savoie",
+      "sex": "M",
+      "branch": "savoy",
+      "occupation": "Seigneur de Premeysel et de Saint-Ange",
+      "summary": "Fils d’Emmanuel-Philibert et de Philiberte du Breul. Seigneur de Premeysel et de Saint-Ange. Épouse Suzanne de Chavannes, fille de feu Philippe, seigneur de Reynex ; sans postérité.",
+      "tags": [
+        "Premeysel",
+        "Saint-Ange"
+      ],
+      "parents": [
+        "emmanuel-philibert",
+        "philiberte-du-breul"
+      ],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Wikipedia FR - Emmanuel-Philibert de Pingon",
+          "url": "https://fr.wikipedia.org/wiki/Emmanuel-Philibert_de_Pingon",
+          "kind": "wiki"
+        }
+      ]
+    },
+    {
+      "id": "charles-emmanuel-pingon",
+      "given": "Charles-Emmanuel",
+      "family": "Pingon",
+      "particle": "de",
+      "birth": "",
+      "death": "",
+      "place": "Savoie / Bologne",
+      "sex": "M",
+      "branch": "savoy",
+      "occupation": "Chevalier des Saints-Maurice-et-Lazare ; étudiant à Bologne (1588–89)",
+      "summary": "Fils d’Emmanuel-Philibert et de Philiberte du Breul. Chevalier de l’ordre des Saints-Maurice-et-Lazare. Épouse le 21 mars 1594 Pétronille de Salins (fille de Jean-François de Salins, seigneur de Marthod et de Cornillon, et de Louise de Rivoire) ; trois garçons et trois filles. À Bologne, Archiginnasio, écu Carolus Manuel de Pingon 1588–1589 (stemma 937).",
+      "tags": [
+        "SML",
+        "Bologne",
+        "1594",
+        "Salins"
+      ],
+      "parents": [
+        "emmanuel-philibert",
+        "philiberte-du-breul"
+      ],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Wikipedia FR - Emmanuel-Philibert de Pingon",
+          "url": "https://fr.wikipedia.org/wiki/Emmanuel-Philibert_de_Pingon",
+          "kind": "wiki"
+        },
+        {
+          "label": "Archiginnasio stemma 937",
+          "url": "http://badigit.comune.bologna.it/stemmi/dettaglio.asp?lettera=1753",
+          "kind": "archive"
+        }
+      ]
+    },
+    {
+      "id": "francoise-pingon-verdon",
+      "given": "Françoise",
+      "family": "Pingon",
+      "particle": "de",
+      "birth": "",
+      "death": "",
+      "place": "Savoie",
+      "sex": "F",
+      "branch": "savoy",
+      "occupation": "Épouse de Jacques de Verdon, seigneur de Marthod et de Cornilon",
+      "summary": "Fille d’Emmanuel-Philibert et de Philiberte du Breul. Épouse Jacques de Verdon, seigneur de Marthod et de Cornilon ; un fils.",
+      "tags": [
+        "Marthod",
+        "Verdon"
+      ],
+      "parents": [
+        "emmanuel-philibert",
+        "philiberte-du-breul"
+      ],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Wikipedia FR - Emmanuel-Philibert de Pingon",
+          "url": "https://fr.wikipedia.org/wiki/Emmanuel-Philibert_de_Pingon",
+          "kind": "wiki"
+        }
+      ]
+    },
+    {
+      "id": "claudine-lucrece-pingon",
+      "given": "Claudine-Lucrèce",
+      "family": "Pingon",
+      "particle": "de",
+      "birth": "",
+      "death": "",
+      "place": "Savoie",
+      "sex": "F",
+      "branch": "savoy",
+      "occupation": "Épouse d’André de Poypon, seigneur de Belletruche",
+      "summary": "Fille d’Emmanuel-Philibert et de Philiberte du Breul. Épouse André de Poypon, seigneur de Belletruche ; un fils et deux filles.",
+      "tags": [
+        "Belletruche",
+        "Poypon"
+      ],
+      "parents": [
+        "emmanuel-philibert",
+        "philiberte-du-breul"
+      ],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Wikipedia FR - Emmanuel-Philibert de Pingon",
+          "url": "https://fr.wikipedia.org/wiki/Emmanuel-Philibert_de_Pingon",
+          "kind": "wiki"
+        }
+      ]
+    },
+    {
+      "id": "marguerite-pingon-1562",
+      "given": "Marguerite",
+      "family": "Pingon",
+      "particle": "de",
+      "birth": "1562-11-08",
+      "death": "",
+      "place": "Savoie",
+      "sex": "F",
+      "branch": "savoy",
+      "occupation": "Dame d’honneur de Marguerite de France ; épouse d’Amédée III de Chevron-Villette",
+      "summary": "Fille d’Emmanuel-Philibert et de Philiberte du Breul, née le 8 novembre 1562. Dame d’honneur de Marguerite de France, duchesse de Savoie. Épouse le 22 novembre 1579 Amédée III de Chevron-Villette (maître d’hôtel, chambellan, ambassadeur en Suisse, surintendant des mines, chef des troupes en Tarentaise). Six enfants.",
+      "tags": [
+        "1579",
+        "Chevron-Villette",
+        "dame d’honneur"
+      ],
+      "parents": [
+        "emmanuel-philibert",
+        "philiberte-du-breul"
+      ],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Wikipedia FR - Emmanuel-Philibert de Pingon",
+          "url": "https://fr.wikipedia.org/wiki/Emmanuel-Philibert_de_Pingon",
+          "kind": "wiki"
+        }
+      ]
+    },
+    {
+      "id": "charlotte-vautravers",
+      "given": "Charlotte",
+      "family": "de Vautravers",
+      "birth": "",
+      "death": "",
+      "place": "Savoie",
+      "sex": "F",
+      "branch": "savoy",
+      "occupation": "Épouse de Jean-Bérold de Pingon (1585)",
+      "summary": "Fille de Philibert de Vautravers, chevalier, et de Jeanne de Seyssel-La Chambre. Épouse Jean-Bérold le 30 avril 1585 ; mère d’Aimé et de Philiberte.",
+      "tags": [
+        "1585",
+        "Cusy"
+      ],
+      "parents": [],
+      "spouses": [
+        "berard"
+      ],
+      "children": [
+        "ayme",
+        "philiberte-pingon-sales"
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia FR - Emmanuel-Philibert de Pingon",
+          "url": "https://fr.wikipedia.org/wiki/Emmanuel-Philibert_de_Pingon",
+          "kind": "wiki"
+        }
+      ]
+    },
+    {
+      "id": "philiberte-du-breul",
+      "given": "Philiberte",
+      "family": "du Breul",
+      "birth": "",
+      "death": "",
+      "place": "L’Isle / La Bastie-sur-Cerdon / Savoie",
+      "sex": "F",
+      "branch": "savoy",
+      "occupation": "Épouse d’Emmanuel-Philibert ; gouvernante des filles de Marguerite de France, duchesse de Savoie",
+      "summary": "Fille de Bertrand du Breul, seigneur de L’Isle et de La Bastie-sur-Cerdon, maître d’hôtel du duc Charles III, et de Louise du Chastelard. Épouse Emmanuel-Philibert le 23 avril 1560. Gouvernante des filles de Marguerite de France. Neuf enfants, dont six vivants.",
+      "tags": [
+        "1560",
+        "Marguerite de France",
+        "Cusy"
+      ],
+      "parents": [],
+      "spouses": [
+        "emmanuel-philibert"
+      ],
+      "children": [
+        "berard",
+        "marguerite-pingon-1562",
+        "claudine-lucrece-pingon",
+        "francoise-pingon-verdon",
+        "charles-emmanuel-pingon",
+        "louis-ange-pingon"
+      ],
+      "sources": [
+        {
+          "label": "Wikipedia FR - Emmanuel-Philibert de Pingon",
+          "url": "https://fr.wikipedia.org/wiki/Emmanuel-Philibert_de_Pingon",
+          "kind": "wiki"
         }
       ]
     },
@@ -2038,18 +2333,19 @@
       "given": "Aymé",
       "family": "Pingon",
       "particle": "de",
-      "birth": "",
+      "birth": "1592",
       "death": "1649",
       "place": "Cusy",
       "sex": "M",
       "branch": "savoy",
       "occupation": "Baron de Cusy",
-      "summary": "Il est inhumé à Cusy, chapelle Saint-Georges. Il est marié à Suzanne de Montmayeur.",
+      "summary": "Fils de Jean-Bérold et de Charlotte de Vautravers, né en 1592. Baron de Cusy ; inhumé à Cusy, chapelle Saint-Georges (†1649). Épouse Suzanne de Montmayeur, dont postérité.",
       "tags": [
         "Cusy"
       ],
       "parents": [
-        "berard"
+        "berard",
+        "charlotte-vautravers"
       ],
       "spouses": [
         "suzanne-montmayeur"

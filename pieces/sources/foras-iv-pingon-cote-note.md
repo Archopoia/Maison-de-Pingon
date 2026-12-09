@@ -2,7 +2,7 @@
 
 Mise à jour : 3 déc. 2026 ~15h45 (Europe/Paris).
 
-Cote bibliographique à colliger. L’arrêt de Turin 1779 (Equessery 1332 / Germi 1337) est la lecture retenue pour la souche ; Pierre y est secrétaire ducal / conseiller / chambellan, neveu de François d’Aranc. Foras IV (hors ligne) est cité via Wikipédia pour une notice Poncin 1448 et pour l’extinction Cusy 1819 - à croiser quand le fascicule est sous les yeux, sans en faire le récit d’origine du site.
+Cote bibliographique à colliger **pour extinctions / branches / armes seulement**. L’arrêt de Turin 1779 (Equessery 1332 / Germi 1337) est la lecture retenue pour la souche ; Pierre y est secrétaire ducal / conseiller / chambellan, neveu de François d’Aranc. **Ne pas** reprendre en voix publique quelque notice d’« origine » que le fascicule (ou WP) pourrait porter - standing AGENTS règle 3 / `voix-filiberto-souche-aix-2026-12-09.md`. Extinction Cusy **1819** (via WP Armorial) reste à croiser avec Brocard **1823** quand le fascicule est sous les yeux.
 
 ## Cible bibliographique
 

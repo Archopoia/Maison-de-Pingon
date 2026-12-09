@@ -112,7 +112,7 @@ Les deux maisons **coexistent** du XVIe au XIXe **sans** acte d’agnation crois
 
 1. **Pignone del Carretto** = branche napolitaine des Pignone enrichie du prédicat **Del Carretto del Finale** (1580).
 2. **de Ping(on)** = maison savoisienne/bugiste documentée dès le XVe, ancrée à Pingon de La Motte au XVIe.
-3. La « connexion » traditionnelle repose sur **quatre confusions empilées** : (a) toponyme Pingon ≈ sobriquet Pignone ; (b) fasce d’or commune ; (c) greffe aixoise *Pigono* de Filiberto ; (d) fantôme « Guillaume chancelier de Naples ».
+3. La « connexion » traditionnelle repose sur **quatre confusions empilées** : (a) toponyme Pingon ≈ sobriquet Pignone ; (b) fasce d’or commune ; (c) *Pigono* / Pingon d’Aix porté par Filiberto (souche, pas greffe) ; (d) « Guillaume chancelier de Naples » (Nostredame) vs Bohême (Guichenon / arrêt).
 4. **Pigono d’Aix ≠ Pignone de Naples ≠ Pingon de Savoie** - trois dossiers, trois géographies.
 5. Pour l’ANF / Livre d’or : invoquer Pignone del Carretto **affaiblit** un dossier Pingon (mélange de maisons).
 

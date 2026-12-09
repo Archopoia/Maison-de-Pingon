@@ -23,7 +23,7 @@ Le bras savoisien s’installe au service du duc. Au XVᵉ siècle, autour d’*
 
 Vers **1522**, Louis II, secrétaire ducal, bourgeois de Chambéry, seigneur du lieu encore nommé **Pingon** (paroisse de **La Motte**), affirme la particule sur ce château / maison-forte. Le toponyme colle au fief. Il s’inscrit dans la même maison que les titres aixois et la plaque de **1560**, qui fait de Louis Ier l’*abnepos* du chevalier Bermond.
 
-Louis II meurt en **1539**. Marié en secondes noces à Françoise de Chabeu, il est le père, à Chambéry en **1525**, d’**Emmanuel-Philibert** - Filiberto, « Monsù Pingon », baron de Cusy - et d’Antoine (Malte) et de Pierre-Marie (historiographe 1573).
+Louis II meurt en **1539**. Marié en secondes noces à Françoise de Chabeu (fille de Jean, seigneur de Feillens), il est le père, le **18 janvier 1525**, rue de la Grenaterie à Chambéry, d’**Emmanuel-Philibert** - Filiberto, « Monsù Pingon », baron de Cusy, aîné de huit - et d’Antoine (Malte) et de Pierre-Marie (historiographe 1573). Filiberto épouse Philiberte du Breul le **23 avril 1560** ; il meurt à Turin le **18 janvier 1582**.
 
 ---
 

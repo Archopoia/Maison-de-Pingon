@@ -8,7 +8,7 @@ Fichiers locaux : [`../aesthetics/`](../aesthetics/).
 
 | Élément | Blasonnement | Branche / usage | Source |
 |---------|--------------|-----------------|--------|
-| **Armes pures** | *D’azur à une fasce d’or* | Maison ; reprise après extinction de la lignée « aînée » (Aix / greffe) | [Armorial de France](https://armorialdefrance.org/famille/france/savoie/famille-de-pingon) ; [Blasonario subalpino](http://www.blasonariosubalpino.it/Appendices6.html) ; WP Armorial Savoie (Foras) ; Moréri 1759 |
+| **Armes pures** | *D’azur à une fasce d’or* | Maison ; reprise après extinction de la lignée aînée aixoise (1566) | [Armorial de France](https://armorialdefrance.org/famille/france/savoie/famille-de-pingon) ; [Blasonario subalpino](http://www.blasonariosubalpino.it/Appendices6.html) ; WP Armorial Savoie ; Moréri 1759 |
 | **Brisure Cusy / cadette** | *D’azur à une fasce d’or, flanquée de deux pointes d’argent appointées vers la fasce* | Pingon-Cusy ; « girons d’argent » (Moréri) ; « argent en chef et en pointe » (EO 1779) | Armorial de France ; Blasonario ; Clagahé / Livre Rare Book |
 | **Lecture IRHT / WP EP** | *Tiercé en fasce, 1er d’argent chaussé d’azur, 2e d’or, 3e d’argent chappé d’azur* | Même brisure Cusy, autre rédaction | [Initiale IRHT](https://initiale.irht.cnrs.fr/en/intervenant/1340) ; WP *Emmanuel-Philibert de Pingon* |
 | **Écartelé aînée + Cusy** | *Inquartato di Pingon antico e di Pingon di Cusy* | Jacques Sylvestre, baron de Cusy, **1689** (SDF / Foras) | Blasonario - planche `blasonario-pingonc1.jpg` |

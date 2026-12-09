@@ -2,7 +2,7 @@
 
 Mise à jour : 3 déc. 2026 ~15h45 (Europe/Paris).
 
-Faits sourcés. Lecture retenue : **souche aixoise** (Henry / Bermond Equessery 1332 / Louis & Peyret Germi 1337 / Guillaume) que Filiberto, Guichenon 27-23 et l’arrêt 1779 tiennent - branche `savoy-tradition` - **plus** un bras bugiste–savoisien (Aranc → Pierre secrétaire noble → Cusy / Prangin / Dôle). Pierre est secrétaire ducal, conseiller, chambellan - neveu de François d’Aranc - pas le « fondateur notaire » d’une greffe. Fascicules nobiliaires (Foras IV, Mareschal) à colliger en salle pour dates d’extinction, sans en faire le verdict. On assemble **tous** les indices positifs, y compris face à Noticia « homonyme non noble ». Prochaines salles : originaux 1332/1337 (AD13 / Turin) ; maillon père→fils 1424–1644 (Rivat, Barbier, 1E2328).
+Faits sourcés. Lecture retenue : **souche aixoise** (Henry / Bermond Equessery 1332 / Louis & Peyret Germi 1337 / Guillaume) que Filiberto, Guichenon 27-23 et l’arrêt 1779 tiennent - branche `savoy-tradition` - **plus** un bras bugiste–savoisien (Aranc → Pierre secrétaire noble → Cusy / Prangin / Dôle). Pierre est secrétaire ducal (1448), conseiller, chambellan - neveu de François d’Aranc. Fascicules nobiliaires : salle seulement (extinctions / branches) - **jamais** l’origine en voix publique (AGENTS règle 3). On assemble **tous** les indices positifs, y compris face à Noticia « homonyme non noble ». Prochaines salles : originaux 1332/1337 (AD13 / Turin) ; maillon père→fils 1424–1644 (Rivat, Barbier, 1E2328).
 
 ## 1. Souche Aix + bras Bugey
 
@@ -13,7 +13,7 @@ Faits sourcés. Lecture retenue : **souche aixoise** (Henry / Bermond Equessery 
 | Arrêt 1779 + inventaire 1E2328 | **Pierre, secrétaire ducal**, **neveu de François d’Aranc** (legs 1424) et **fils de Jean** (1457) ; Louis II remonte à ce Pierre - bras |
 | Guichenon H 97, 27-18bis | Malte Anthoine 1548–49 : château de Pingon, **La Motte / Chambéry** - ancre du bras |
 | Treccani (*Pingone, Filiberto*) | Forme italienne **Pingone** ; petite noblesse savoisienne - pas Naples |
-| Foras IV p. 403 (via Wikipédia) | Notice hors ligne (Poncin 1448) - à colliger ; le site retient Pierre **secrétaire / conseiller / chambellan** (arrêt, missel 1467) |
+| Pierre secrétaire 1448 | Secrétaire ducal / conseiller / chambellan (arrêt, missel 1467) ; chaîne vers Louis II / Filiberto |
 
 **Lecture connective.** Aix est la souche. Le Pierre secrétaire lié à Aranc (carton + arrêt) est le nœud du bras bugiste vers Cusy - noble neveu de François, pas un praticien qui se serait inventé. Aranc est le lieu que le fonds Prangin revendique comme origine **locale** du bras - pas un accident d’homonymie.
 
