@@ -8,7 +8,8 @@ Dig 3 déc. 2026 ~13h (Europe/Paris). Catalogue narratif : [`../sources/esthetiq
 | `Blason_famille_Pingon.svg` | Écu Commons (fasce d’or sur azur, pointes d’argent) | [Commons](https://commons.wikimedia.org/wiki/File:Blason_famille_Pingon.svg) CC BY-SA | Maison / Cusy |
 | `blason-pingon-commons-500.png` | Rendu 500px | idem | Maison |
 | `blason-pingon-armorialdefrance-500.png` | Aperçu Armorial de France (page OG) | [armorialdefrance.org](https://armorialdefrance.org/famille/france/savoie/famille-de-pingon) | Maison |
-| `lochieu-armes-pingon-luyrieu.jpg` | Écu Louis × Luyrieu, hangar Lochieu | [Ain Bugey Histoire](https://ain-bugey-histoire.com/ain-01/patrimoine-ain-histoire/109-armoiries-dans-l-ain) | Louis de Pingon / Prangin |
+| `lochieu-armes-pingon-luyrieu.jpg` | Écu F. D. Pingon 1617, hangar Lochieu (écartelé Cusy brisure × Luyrieu) | [Ain Bugey Histoire](https://www.ain-bugey-histoire.com/ain-01/patrimoine-ain-histoire/109-armoiries-dans-l-ain) | [`louis-prangin`](../../personnes.html#louis-prangin) · Melchionne |
+| `lochieu-armes-pingon-luyrieu-abh-fiche.jpg` | Fiche ABH (texte + photo) | idem | Note [`lochieu-armes-pingon-luyrieu-1617.md`](../sources/lochieu-armes-pingon-luyrieu-1617.md) |
 | `dupra-gaspard-pingon-commons-960.png` | Portrait Giuseppe Dupra, Turin 1774 | [Commons](https://commons.wikimedia.org/wiki/File:Portrait_of_Gaspard_de_Pingon_de_Prangin_(by_Giuseppe_Dupra).png) · [Sotheby’s](https://www.sothebys.com/en/buy/auction/2024/st-sulpice-lecrin-dun-collectionneur/portrait-of-gaspard-de-pingon-de-prangin-1718-17) | Gaspard °1718 |
 | `archiginnasio-charles-emanuel-pingon-937.jpg` | Stemma Bologna 1588–89 | [badigit 1753](http://badigit.comune.bologna.it/stemmi/dettaglio.asp?lettera=1753) | Charles Emmanuel de Pingon |
 | `archiginnasio-beraud-pingon-688.jpg` | Stemma Bologna 1581–82 | [badigit 2747](http://badigit.comune.bologna.it/stemmi/dettaglio.asp?lettera=2747) | Béraud / Beroldus Pingon |
