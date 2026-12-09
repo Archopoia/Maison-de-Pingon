@@ -1,11 +1,12 @@
 # Sources PDF / articles - catalogue
 
-Mise à jour : 9 déc. 2026, ~11h20 (Europe/Paris) - récit chronologique Aix-first (UI).
+Mise à jour : 9 déc. 2026, ~12h20 (Europe/Paris) - corpus Personnes = lignée Pierre-Joseph + maison titrée.
 
 ## Colligés (notes dans ce dossier)
 
 | Source | Lien | Note locale |
 |--------|------|-------------|
+| Hors lignée Pierre-Joseph | inventaire 9 XII 2026 | [`personnes-hors-ligne-pj.md`](personnes-hors-ligne-pj.md) — fiches retirées du corpus public (pompiers, maires, souches parallèles) |
 | Restructuration récit chrono Aix-first | UI 9 XII 2026 | [`archive-journal.html#recit-chrono-aix-2026-12-09`](archive-journal.html#recit-chrono-aix-2026-12-09) · `monographie.html#antiquite` · toast `latest-changes.json` |
 | Voix Filiberto souche Aix + bio maison | instruction 9 XII 2026 | [`voix-filiberto-souche-aix-2026-12-09.md`](voix-filiberto-souche-aix-2026-12-09.md) · AGENTS règle 3 · fiches `#emmanuel-philibert` |
 | Brouillons reproduction 8 XII | Gmail drafts | [`demandes-reproduction-2026-12-08.md`](demandes-reproduction-2026-12-08.md) — **pas d’envoi** |
