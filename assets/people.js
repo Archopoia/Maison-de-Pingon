@@ -25,8 +25,32 @@
     "collateral",
   ];
 
+  function inEnglish() {
+    return window.PingonI18n && PingonI18n.lang === "en";
+  }
+
+  function tr(s) {
+    return window.PingonI18n ? PingonI18n.tr(s) : s;
+  }
+
   function readableLabel(s) {
-    return D.speakSource(s);
+    return tr(D.speakSource(s));
+  }
+
+  function branchLabel(meta) {
+    if (inEnglish()) {
+      const text = PingonI18n.branch(meta.id, "label");
+      if (text) return text;
+    }
+    return meta.label;
+  }
+
+  function branchNote(meta) {
+    if (inEnglish()) {
+      const text = PingonI18n.branch(meta.id, "note");
+      if (text) return text;
+    }
+    return readableLabel(meta.note || "");
   }
 
   function escapeHtml(s) {
@@ -37,18 +61,20 @@
       .replaceAll('"', "&quot;");
   }
 
-  function summaryHtml(text) {
-    const raw = D.speakSource(String(text || "")).trim();
-    if (!raw) return `<p class="summary">Notice à compléter.</p>`;
+  function summaryHtml(person) {
+    const english = inEnglish() ? PingonI18n.person(person.id, "summary") : "";
+    const raw = (english || D.speakSource(String(person.summary || ""))).trim();
+    if (!raw) return `<p class="summary">${escapeHtml(tr("Notice à compléter."))}</p>`;
     return raw
       .split(/\n\s*\n/)
       .map((para) => `<p class="summary">${escapeHtml(para.trim())}</p>`)
       .join("");
   }
 
-  function cardLead(text) {
-    const raw = D.speakSource(String(text || "")).trim();
-    if (!raw) return `<p class="summary">Notice à compléter.</p>`;
+  function cardLead(person) {
+    const english = inEnglish() ? PingonI18n.person(person.id, "summary") : "";
+    const raw = (english || D.speakSource(String(person.summary || ""))).trim();
+    if (!raw) return `<p class="summary">${escapeHtml(tr("Notice à compléter."))}</p>`;
     const first = raw.split(/\n\s*\n/)[0].trim();
     const end = first.search(/[.!?…](?=\s|$)/);
     const sentence = end === -1 ? first : first.slice(0, end + 1);
@@ -79,7 +105,7 @@
         return `<li>${label}</li>`;
       })
       .join("");
-    return `<p class="section-title">Sources</p><ul class="source-list">${items}</ul>`;
+    return `<p class="section-title">${escapeHtml(tr("Sources"))}</p><ul class="source-list">${items}</ul>`;
   }
 
   function displayName(p) {
@@ -106,19 +132,31 @@
   }
 
   function featHeadline(p) {
-    if (p.occupation) return D.speakSource(p.occupation);
+    if (p.occupation) {
+      if (inEnglish()) {
+        const text = PingonI18n.person(p.id, "occupation");
+        if (text) return text;
+      }
+      return D.speakSource(p.occupation);
+    }
     const tags = p.tags || [];
     const roleish = tags.find((t) =>
       /maire|chanoine|recteur|écuyer|Malte|baron|comte|secrétaire|chapelain|vice|praticien|greffier|prêtre|ingénieur|industriel|chevalier|noble|marchand|cultivateur|laboureur|vicaire|juge/i.test(
         t
       )
     );
-    return roleish || "Fiche familiale";
+    return roleish || tr("Fiche familiale");
   }
 
   function yearSpan(p) {
     const b = D.formatDate(p.birth);
     const d = D.formatDate(p.death);
+    if (inEnglish()) {
+      if (b && d) return `born ${b} · died ${d}`;
+      if (b) return `born ${b}`;
+      if (d) return `died ${d}`;
+      return "Dates unknown";
+    }
     if (b && d) return `° ${b} · † ${d}`;
     if (b) return `° ${b}`;
     if (d) return `† ${d}`;
@@ -138,7 +176,7 @@
         const btn = document.createElement("button");
         btn.type = "button";
         btn.className = "chip";
-        btn.textContent = b.label;
+        btn.textContent = branchLabel(b);
         btn.setAttribute("aria-pressed", String(activeBranches.has(b.id)));
         btn.style.setProperty("--chip-accent", b.color || "#5a675f");
         btn.addEventListener("click", () => {
@@ -201,13 +239,13 @@
               (x) =>
                 `<li><a href="#${escapeHtml(x.id)}" data-goto="${escapeHtml(x.id)}">${escapeHtml(
                   displayName(x)
-                )}</a> · <a class="quiet-link" href="arbre.html#${escapeHtml(x.id)}">arbre</a></li>`
+                )}</a> · <a class="quiet-link" href="arbre.html#${escapeHtml(x.id)}">${escapeHtml(tr("arbre"))}</a></li>`
             )
             .join("")}</ul>`
         : "";
 
     const eventHtml = events.length
-      ? `<p class="section-title">Faits datés</p><ul class="feat-list">${events
+      ? `<p class="section-title">${escapeHtml(tr("Faits datés"))}</p><ul class="feat-list">${events
           .map(
             (e) =>
               `<li>${escapeHtml(D.speakEvent(e.label, e.date, e.place))}${
@@ -219,28 +257,28 @@
 
     detailEl.innerHTML = `
       <article class="roster-detail" style="--accent:${escapeHtml(meta.color)}">
-        <p class="kicker">${escapeHtml(meta.label)}</p>
+        <p class="kicker">${escapeHtml(branchLabel(meta))}</p>
         <h2>${escapeHtml(displayName(p))}</h2>
         <p class="feat-headline">${escapeHtml(featHeadline(p))}</p>
         <p class="muted">${escapeHtml(yearSpan(p))}${
           p.place ? ` · ${escapeHtml(p.place)}` : ""
-        }${places.birth ? ` · né(e) ${escapeHtml(places.birth)}` : ""}${
+        }${places.birth ? ` · ${escapeHtml(inEnglish() ? "born" : "né(e)")} ${escapeHtml(places.birth)}` : ""}${
           places.death ? ` · † ${escapeHtml(places.death)}` : ""
         }</p>
         <div class="pill-list">
           ${(p.tags || []).map((tag) => `<span class="pill">${escapeHtml(readableLabel(tag))}</span>`).join("")}
         </div>
-        <p class="section-title">Notice</p>
-        ${summaryHtml(p.summary)}
+        <p class="section-title">${escapeHtml(tr("Notice"))}</p>
+        ${summaryHtml(p)}
         ${eventHtml}
-        ${rel(parents, "Parents")}
-        ${rel(spouses, "Unions")}
-        ${rel(children, "Enfants")}
+        ${rel(parents, tr("Parents"))}
+        ${rel(spouses, tr("Unions"))}
+        ${rel(children, tr("Enfants"))}
         ${sourcesHtml(p.sources)}
         <div class="btn-row">
-          <a class="btn" href="arbre.html#${escapeHtml(p.id)}">Voir dans l’arbre</a>
-          <a class="btn btn-ghost" href="monographie.html">Récit</a>
-          <a class="btn btn-ghost" href="recherche.html?view=pieces">Archive · Pièces</a>
+          <a class="btn" href="arbre.html#${escapeHtml(p.id)}">${escapeHtml(tr("Voir dans l’arbre"))}</a>
+          <a class="btn btn-ghost" href="monographie.html">${escapeHtml(tr("Récit"))}</a>
+          <a class="btn btn-ghost" href="recherche.html?view=pieces">${escapeHtml(tr("Archive · Pièces"))}</a>
         </div>
       </article>
     `;
@@ -308,8 +346,8 @@
       section.className = "roster-branch";
       section.style.setProperty("--accent", meta.color);
       section.innerHTML = `<header class="roster-branch-head"><h2>${escapeHtml(
-        meta.label
-      )}</h2><p>${escapeHtml(readableLabel(meta.note || ""))}</p></header>`;
+        branchLabel(meta)
+      )}</h2><p>${escapeHtml(branchNote(meta))}</p></header>`;
 
       const grid = document.createElement("div");
       grid.className = "roster-grid";
@@ -329,7 +367,7 @@
           <p class="muted">${escapeHtml(yearSpan(p))}${
             p.place ? ` · ${escapeHtml(p.place)}` : ""
           }</p>
-          ${cardLead(p.summary)}
+          ${cardLead(p)}
           ${
             events.length
               ? `<ul class="feat-list compact">${events
@@ -357,7 +395,11 @@
       listEl.appendChild(section);
     });
 
-    setStatus(`${shown} / ${data.people.length} personnes`);
+    setStatus(
+      inEnglish()
+        ? `${shown} / ${data.people.length} people`
+        : `${shown} / ${data.people.length} personnes`
+    );
     if (selectedId && byId[selectedId] && activeBranches.has(byId[selectedId].branch)) {
       selectPerson(selectedId, false);
     } else if (!selectedId && shown) {
@@ -378,7 +420,8 @@
     }
   }
 
-  fetch("data/family.json")
+  const boot = window.PingonI18n ? PingonI18n.ready : Promise.resolve();
+  boot.then(() => fetch("data/family.json"))
     .then((r) => r.json())
     .then((json) => {
       data = json;
@@ -400,7 +443,7 @@
       });
     })
     .catch((err) => {
-      listEl.innerHTML = `<p class="note">Impossible de charger les notices (${escapeHtml(
+      listEl.innerHTML = `<p class="note">${escapeHtml(tr("Impossible de charger les notices"))} (${escapeHtml(
         err.message
       )}).</p>`;
     });

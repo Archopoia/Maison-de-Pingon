@@ -76,9 +76,23 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
   color: var(--ink);
 }
 .brand small { display: block; font-weight: 450; color: var(--muted); font-size: .72rem; }
-.nav { display: flex; flex-wrap: wrap; gap: .85rem; font-family: var(--font-ui); font-size: .92rem; }
+.nav { display: flex; flex-wrap: wrap; align-items: center; gap: .85rem; font-family: var(--font-ui); font-size: .92rem; }
 .nav a { text-decoration: none; color: var(--muted); }
 .nav a[aria-current="page"], .nav a:hover { color: var(--azure-deep); }
+.lang-switch {
+  display: inline-flex;
+  align-items: center;
+  gap: .1rem;
+  margin-left: .35rem;
+  padding-left: .55rem;
+  border-left: 1px solid var(--rule);
+  font-family: var(--font-ui);
+  font-size: .78rem;
+  letter-spacing: .04em;
+}
+.lang-switch a { padding: .05rem .28rem; }
+.lang-switch a[aria-current="true"] { color: var(--azure-deep); }
+html[data-lang-loading="en"] body { visibility: hidden; }
 
 .hero {
   padding: 2.8rem 0 2rem;

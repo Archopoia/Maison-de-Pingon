@@ -16,12 +16,24 @@
     null, "janvier", "février", "mars", "avril", "mai", "juin",
     "juillet", "août", "septembre", "octobre", "novembre", "décembre",
   ];
+  const EN_MONTH = [
+    null, "January", "February", "March", "April", "May", "June",
+    "July", "August", "September", "October", "November", "December",
+  ];
+
+  function inEnglish() {
+    return window.PingonI18n && PingonI18n.lang === "en";
+  }
+
+  function months() {
+    return inEnglish() ? EN_MONTH : FR_MONTH;
+  }
 
   function frenchifyRoman(s) {
     return String(s).replace(
       /(\d{1,2})\s+(XII|XI|X|IX|VIII|VII|VI|V|IV|III|II|I)\s+(\d{4})/gi,
       (all, day, mon, year) => {
-        const name = FR_MONTH[ROMAN[mon.toUpperCase()]];
+        const name = months()[ROMAN[mon.toUpperCase()]];
         return name ? `${Number(day)} ${name} ${year}` : all;
       }
     );
@@ -33,30 +45,45 @@
     if (!s) return "";
     const iso = s.match(/^(\d{4})-(\d{2})-(\d{2})$/);
     if (iso) {
-      const name = FR_MONTH[Number(iso[2])];
+      const name = months()[Number(iso[2])];
       if (!name) return s;
       return `${Number(iso[3])} ${name} ${iso[1]}`;
     }
     const ym = s.match(/^(\d{4})-(\d{2})$/);
     if (ym) {
-      const name = FR_MONTH[Number(ym[2])];
+      const name = months()[Number(ym[2])];
       return name ? `${name} ${ym[1]}` : s;
     }
-    return frenchifyRoman(s);
+    return glossBounds(frenchifyRoman(s));
+  }
+
+  function glossBounds(s) {
+    if (!inEnglish()) return s;
+    return String(s)
+      .replace(/\baprès\b/gi, "after")
+      .replace(/\bapres\b/gi, "after")
+      .replace(/\bavant\b/gi, "before")
+      .replace(/\bvers\b/gi, "about")
+      .replace(/\benviron\b/gi, "about");
   }
 
   function whenPhrase(raw) {
     const shown = formatDate(raw);
     if (!shown) return "";
-    if (/^\d{1,2} /.test(shown)) return `le ${shown}`;
-    if (/^(janvier|février|mars|avril|mai|juin|juillet|août|septembre|octobre|novembre|décembre) \d{4}$/i.test(shown)) return `en ${shown}`;
-    if (/^\d{4}$/.test(shown)) return `en ${shown}`;
-    if (/^\d{4}\s*[–-]\s*\d{4}$/.test(shown)) return `de ${shown.replace(/\s*[–-]\s*/, " à ")}`;
+    const en = inEnglish();
+    if (/^\d{1,2} /.test(shown)) return en ? `on ${shown}` : `le ${shown}`;
+    if (/^(janvier|février|mars|avril|mai|juin|juillet|août|septembre|octobre|novembre|décembre|January|February|March|April|May|June|July|August|September|October|November|December) \d{4}$/i.test(shown)) return en ? `in ${shown}` : `en ${shown}`;
+    if (/^\d{4}$/.test(shown)) return en ? `in ${shown}` : `en ${shown}`;
+    if (/^\d{4}\s*[–-]\s*\d{4}$/.test(shown)) {
+      return en
+        ? `from ${shown.replace(/\s*[–-]\s*/, " to ")}`
+        : `de ${shown.replace(/\s*[–-]\s*/, " à ")}`;
+    }
     if (/^\d{4}\s*\/\s*\d{4}$/.test(shown)) {
       const parts = shown.split(/\s*\/\s*/);
-      return `en ${parts[0]} ou ${parts[1]}`;
+      return en ? `in ${parts[0]} or ${parts[1]}` : `en ${parts[0]} ou ${parts[1]}`;
     }
-    if (shown.startsWith("~")) return `vers ${shown.slice(1).trim()}`;
+    if (shown.startsWith("~")) return en ? `about ${shown.slice(1).trim()}` : `vers ${shown.slice(1).trim()}`;
     return shown;
   }
 
@@ -225,13 +252,42 @@
     text = text.replace(/(^|[.!?…]\s+)(l’arbre de |un arbre en ligne|une fiche )/g, (_, lead, phrase) => {
       return lead + phrase.charAt(0).toUpperCase() + phrase.slice(1);
     });
-    return text;
+    return window.PingonI18n ? PingonI18n.tr(text) : text;
   }
 
   function speakEvent(label, date, place) {
     const when = whenPhrase(date);
-    const where = place ? `, à ${place}` : "";
-    const known = {
+    const en = inEnglish();
+    const where = place ? (en ? `, at ${place}` : `, à ${place}`) : "";
+    const known = en
+      ? {
+          lettres: when ? `Letters, ${when}${where}` : `Letters${where}`,
+          "fils Louis & Peyret": when ? `Louis and Peyret, his sons, ${when}` : "Louis and Peyret, his sons",
+          "mariage Oraison": when ? `Marriage to Catherine d’Oraison, ${when}` : "Marriage to Catherine d’Oraison",
+          "citoyen d’Aix": when ? `Citizen of Aix, ${when}${where}` : `Citizen of Aix${where}`,
+          "cité au testament": when ? `Named in the will, ${when}${where}` : `Named in the will${where}`,
+          "obsèques Grenaud": when ? `Present at Grenaud’s funeral, ${when}${where}` : "Present at Grenaud’s funeral",
+          "présent au convoi d'Alexis": when ? `Present at Alexis’s funeral procession, ${when}` : "Present at Alexis’s funeral procession",
+          "juge de paix (candidat)": when
+            ? `Candidate for the office of justice of the peace, ${when}${where}`
+            : "Candidate for the office of justice of the peace",
+          "Feuillets, statuts": when ? `Statutes of the Feuillets, ${when}` : "Statutes of the Feuillets",
+          "commandeur Feuillets": when ? `Commander of the Feuillets, ${when}` : "Commander of the Feuillets",
+          "particule De Pingon": when ? `The particle “de”, ${when}` : "The particle “de”",
+          "Sindon evangelica": when ? `The treatise on the Holy Shroud, ${when}${where}` : "The treatise on the Holy Shroud",
+          "achat Cusy": when ? `Purchase of Cusy, ${when}${where}` : "Purchase of Cusy",
+          "fief Cusy": when ? `Fief of Cusy, ${when}${where}` : "Fief of Cusy",
+          "donation reçue": when ? `Gift received, ${when}${where}` : "Gift received",
+          "recteur de la chapelle": when ? `Rector of the chapel, ${when}` : "Rector of the chapel",
+          "chevalier de Malte": when ? `Knight of Malta, ${when}` : "Knight of Malta",
+          naissance: when ? `Birth, ${when}${where}` : "Birth",
+          décès: when ? `Death, ${when}${where}` : "Death",
+          testament: when ? `Will, ${when}${where}` : "Will",
+          donation: when ? `Gift, ${when}${where}` : "Gift",
+          offrande: when ? `Offering, ${when}${where}` : "Offering",
+          maire: when ? `Mayor, ${when}${where}` : `Mayor${where}`,
+        }
+      : {
       lettres: when ? `Des lettres, ${when}${where}` : `Des lettres${where}`,
       "fils Louis & Peyret": when ? `Louis et Peyret, ses fils, ${when}` : "Louis et Peyret, ses fils",
       "mariage Oraison": when ? `Mariage avec Catherine d’Oraison, ${when}` : "Mariage avec Catherine d’Oraison",
@@ -259,10 +315,10 @@
       maire: when ? `Maire, ${when}${where}` : `Maire${where}`,
     };
     if (known[label]) return known[label];
-    const nice = String(label || "").replace(/ & /g, " et ");
+    const nice = String(label || "").replace(/ & /g, en ? " and " : " et ");
     const cap = nice ? nice.charAt(0).toUpperCase() + nice.slice(1) : "";
-    if (!when) return `${cap}${place ? where : ""}`;
-    return `${cap}, ${when}${where}`;
+    const phrase = !when ? `${cap}${place ? where : ""}` : `${cap}, ${when}${where}`;
+    return window.PingonI18n ? PingonI18n.tr(phrase) : phrase;
   }
 
   /** Clé de tri. prec: day | month | year | range | approx | bound | republic. */
