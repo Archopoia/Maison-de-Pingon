@@ -1,7 +1,8 @@
 /* Dates de l'arbre Pingon.
-   Affiche la forme enregistrée. Ne fabrique pas de millésime.
+   L'affichage écrit le mois en français. Il ne fabrique pas de millésime
+   et ne change pas la valeur enregistrée.
    Tri : naissance connue d'abord ; sans naissance = non intercalée.
-   « an III (1er prairial) » est converti seulement pour le tri (20 V 1795). */
+   « an III (1er prairial) » est converti seulement pour le tri (20 mai 1795). */
 (function (root, factory) {
   const api = factory();
   if (typeof module !== "undefined" && module.exports) module.exports = api;
@@ -11,11 +12,20 @@
     I: 1, II: 2, III: 3, IV: 4, V: 5, VI: 6,
     VII: 7, VIII: 8, IX: 9, X: 10, XI: 11, XII: 12,
   };
-  const ROMAN_BY_MONTH = [null, "I", "II", "III", "IV", "V", "VI", "VII", "VIII", "IX", "X", "XI", "XII"];
   const FR_MONTH = [
     null, "janvier", "février", "mars", "avril", "mai", "juin",
     "juillet", "août", "septembre", "octobre", "novembre", "décembre",
   ];
+
+  function frenchifyRoman(s) {
+    return String(s).replace(
+      /(\d{1,2})\s+(XII|XI|X|IX|VIII|VII|VI|V|IV|III|II|I)\s+(\d{4})/gi,
+      (all, day, mon, year) => {
+        const name = FR_MONTH[ROMAN[mon.toUpperCase()]];
+        return name ? `${Number(day)} ${name} ${year}` : all;
+      }
+    );
+  }
 
   function formatDate(raw) {
     if (raw == null) return "";
@@ -23,16 +33,186 @@
     if (!s) return "";
     const iso = s.match(/^(\d{4})-(\d{2})-(\d{2})$/);
     if (iso) {
-      const month = ROMAN_BY_MONTH[Number(iso[2])];
-      if (!month) return s;
-      return `${Number(iso[3])} ${month} ${iso[1]}`;
+      const name = FR_MONTH[Number(iso[2])];
+      if (!name) return s;
+      return `${Number(iso[3])} ${name} ${iso[1]}`;
     }
     const ym = s.match(/^(\d{4})-(\d{2})$/);
     if (ym) {
       const name = FR_MONTH[Number(ym[2])];
       return name ? `${name} ${ym[1]}` : s;
     }
-    return s;
+    return frenchifyRoman(s);
+  }
+
+  function whenPhrase(raw) {
+    const shown = formatDate(raw);
+    if (!shown) return "";
+    if (/^\d{1,2} /.test(shown)) return `le ${shown}`;
+    if (/^(janvier|février|mars|avril|mai|juin|juillet|août|septembre|octobre|novembre|décembre) \d{4}$/i.test(shown)) return `en ${shown}`;
+    if (/^\d{4}$/.test(shown)) return `en ${shown}`;
+    if (/^\d{4}\s*[–-]\s*\d{4}$/.test(shown)) return `de ${shown.replace(/\s*[–-]\s*/, " à ")}`;
+    if (/^\d{4}\s*\/\s*\d{4}$/.test(shown)) {
+      const parts = shown.split(/\s*\/\s*/);
+      return `en ${parts[0]} ou ${parts[1]}`;
+    }
+    if (shown.startsWith("~")) return `vers ${shown.slice(1).trim()}`;
+    return shown;
+  }
+
+  const LOTS = {
+    2520: "le registre paroissial d’Aranc, 1787–1789",
+    2502: "le registre paroissial d’Aranc",
+    2497: "le registre paroissial d’Aranc",
+    2471: "le registre d’Aranc, 1643–1650",
+    2470: "le registre d’Aranc, 1641–1643",
+    114983: "les registres de Vieu, 1721–1726",
+  };
+
+  function speakSource(raw) {
+    let text = frenchifyRoman(String(raw ?? "").trim());
+    if (!text) return "";
+    const exact = {
+      "Arrêt 1779 OCR / preuve Malte 1560": "Arrêt de 1779 et preuve de Malte, 1560",
+      "à sourcer": "Source encore à trouver",
+      dubreuil: "L’arbre de Dubreuil",
+      lucile1950: "L’arbre de Lucile",
+      faust3: "L’arbre de Faust",
+      Man8rove: "L’arbre de Man8rove",
+      Geneanet: "Un arbre en ligne",
+      "BMS AD Ain FRAD001_EC LOT2520": "Registre paroissial d’Aranc, 1787–1789, aux Archives de l’Ain",
+      "tradition 27-23": "Généalogie officielle",
+      "arrêt 1779": "Arrêt de 1779",
+    };
+    if (exact[text]) return exact[text];
+    text = text
+      .replace(/Geneanet lucile1950/gi, "L’arbre de Lucile, sur Geneanet")
+      .replace(/Geneanet dubreuil/gi, "L’arbre de Dubreuil, sur Geneanet")
+      .replace(/Geneanet faust3/gi, "L’arbre de Faust, sur Geneanet")
+      .replace(/Geneanet db8912/gi, "une fiche d’arbre en ligne")
+      .replace(/La chaîne Geneanet remonte/g, "Les arbres en ligne remontent")
+      .replace(/\b(?:La |la )?fiche db8912\b/g, "une fiche de cet arbre")
+      .replace(/db8912, cité/g, "une fiche d’arbre en ligne, citée")
+      .replace(/\bdb8912\b/g, "une fiche d’arbre en ligne");
+    text = text
+      .replace(/\bLucile1950\b/gi, "l’arbre de Lucile")
+      .replace(/\bFaust3\b/gi, "l’arbre de Faust")
+      .replace(/(?<!de )\bDubreuil\b/g, "l’arbre de Dubreuil")
+      .replace(/(?<!de )\bdubreuil\b/g, "l’arbre de Dubreuil")
+      .replace(/(?<!de )\bMan8rove\b/g, "l’arbre de Man8rove");
+    text = text.replace(/chez l’arbre de Lucile et l’arbre de Dubreuil/g, "dans l’arbre de Lucile et dans celui de Dubreuil");
+    text = text.replace(/\bLOT(\d+)(?:\s+vue\s+(\d+))?/g, (_, num, vue) => {
+      const base = LOTS[num] || "un registre des Archives de l’Ain";
+      return vue ? `${base}, vue ${vue}` : base;
+    });
+    text = text.replace(/(?<!sur )Geneanet\b/g, "un arbre en ligne");
+    text = text.replace(/Pour la collation des registres/g, "Pour lire les registres");
+    text = text.replace(/lien exact avec Hyacinthe \/ Marie-Hyacinthe non colligé/g, "le lien exact avec Hyacinthe ou Marie-Hyacinthe n’est pas encore établi par un acte");
+    text = text.replace(/acte collationné/g, "acte relu");
+    text = text.replace(/non colligé/g, "n’est pas encore établi par un acte");
+    text = text.replace(/colligé/g, "rapproché de l’acte");
+    text = text.replace(/collation/g, "lecture");
+    text = text.replace(/numéro de Sosa/g, "numéro d’arbre");
+    text = text.replace(/supersédé l’arbre de Faust/g, "lecture plus ancienne");
+    text = text.replace(/lecture l’arbre de Faust - non dessiné comme père/g, "l’arbre de Faust, qui ne le montre pas comme père");
+    text = text.replace(/lecture l’arbre de Faust, fils d’Alexis/g, "l’arbre de Faust en fait le fils d’Alexis");
+    text = text.replace(/à croiser avec /g, "à rapprocher de ");
+    text = text.replace(/à croiser /g, "à comparer avec ");
+    text = text.replace(/reste à vérifier/g, "n’est pas encore relue");
+    text = text.replace(/C’est à vérifier sur les registres/g, "Les registres ne l’ont pas encore confirmé");
+    text = text.replace(/C’est à vérifier sur l’acte/g, "L’acte ne l’a pas encore confirmé");
+    text = text.replace(/est à vérifier contre cette lacune/g, "ne comblent pas ce trou");
+    text = text.replace(/Il faut privilégier les registres de mairie et le registre complémentaire/g, "Le mariage se lit dans les registres de la mairie, et dans la copie qui en a été faite");
+    text = text.replace(/Il faut les distinguer sur l’acte/g, "L’acte les distingue : le prénom seul ne suffit pas");
+    text = text.replace(/Il faut le démêler d’Augustin, le cultivateur, mort en 1844/g, "On le distingue d’Augustin, le cultivateur, mort en 1844");
+    text = text.replace(/Il faut croiser les registres et les notaires d’Aranc au XVIIe siècle, pour une fusion éventuelle/g, "Les registres et les notaires d’Aranc au XVIIe siècle peuvent encore le rapprocher de la ligne, ou le laisser à part");
+    text = text.replace(/l’arbre de Man8rove et l’arbre de Dubreuil/g, "l’arbre de Man8rove et celui de Dubreuil");
+    text = text.replace(/°\s*(\d{1,2} \S+ \d{4})/g, "né le $1");
+    text = text.replace(/°\s*((?:1\d{3}|20\d{2}))/g, "né en $1");
+    text = text.replace(/†\s*(\d{4})/g, "mort en $1");
+    text = text.replace(/family\.json,?\s*champ birth/gi, "la fiche, à la date de naissance");
+    text = text.replace(/champ birth vide/gi, "la date de naissance n’est pas remplie");
+    text = text.replace(/champ birth/gi, "la date de naissance");
+    text = text.replace(/Le champ death/g, "La date de décès");
+    text = text.replace(/Le champ suit/g, "La fiche suit");
+    text = text.replace(/parents\[\]/g, "les parents indiqués");
+    text = text.replace(/children\[\]/g, "la liste des enfants");
+    text = text.replace(/family\.json/gi, "la fiche");
+    text = text.replace(/recherche\.html/g, "l’archive");
+    text = text.replace(/\bfiche claude-agathe-pere\b/g, "la fiche de Claude, père d’Agathe");
+    text = text.replace(/\baimemarchal\b/gi, "un arbre en ligne");
+    text = text.replace(/personnes du graphe/g, "personnes de l’arbre");
+    text = text.replace(/affiché tel quel/g, "c’est la date de l’acte");
+    text = text.replace(/Équivalence ([^.=]+) = conversion, pas un acte/g, "Le $1 est la conversion de cette date, et non une seconde date d’acte");
+    text = text.replace(/n['’]est pas intercalé(?:e|s)?/g, "reste à part, faute de date de naissance");
+    text = text.replace(/ne sont pas intercalées/g, "restent à part, faute de date de naissance");
+    text = text.replace(/[Cc]hez l’arbre de /g, (m) => (m[0] === "C" ? "Dans l’arbre de " : "dans l’arbre de "));
+    text = text.replace(/le lien les parents indiqués/g, "le lien indiqué par les parents");
+    text = text.replace(/lecture du BMS 1789/g, "lecture des registres paroissiaux de 1789");
+    text = text.replace(/privilégié dans la fiche - acte/g, "retenu sur la fiche");
+    text = text.replace(/l’arbre de Lucile et l’arbre de Dubreuil, si/g, "L’arbre de Lucile et celui de Dubreuil le rattachent");
+    text = text.replace(/l’arbre de Faust ne rattache pas Joseph à Claude ; L’arbre de Lucile/g, "L’arbre de Faust ne rattache pas Joseph à Claude. L’arbre de Lucile");
+    text = text.replace(/pas une naissance/g, "c’est l’année du mariage");
+    text = text.replace(/ne pas lire 1725 comme une année de naissance/g, "1725 date le mariage. La naissance n’est pas connue");
+    text = text.replace(/cité, non vu/g, "on le cite. L’acte n’a pas été revu");
+    text = text.replace(/lacune AD Vieu/g, "lacune des Archives de l’Ain à Vieu");
+    text = text.replace(/fiche abrégée/g, "la fiche, en abrégé");
+    text = text.replace(/fiche, fourchette conservée/g, "La fiche garde les deux années");
+    text = text.replace(/fourchette conservée/g, "les deux années sont gardées");
+    text = text.replace(/arbres colligés/g, "arbres en ligne");
+    text = text.replace(/captures d’arbres colligés/g, "pages d’arbres en ligne");
+    text = text.replace(/\bBMS\b/g, "registres paroissiaux");
+    text = text.replace(/arrêt \/ Malte(?: 1560)?/g, "l’arrêt et la preuve de Malte, 1560");
+    text = text.replace(/\bAD Ain\b,?/g, "Archives de l’Ain,");
+    text = text.replace(/\bAD Rhône\b/g, "Archives du Rhône");
+    text = text.replace(/\bWP\b/g, "Wikipédia");
+    text = text.replace(/Wikipedia FR - /g, "Wikipédia, ");
+    text = text.replace(/Archive locale - \S+/g, "la copie conservée avec le site");
+    text = text.replace(/^Mariage ([A-Za-zÀ-ÿ'’.\- ]+?) (\d{1,2} \S+ \d{4})$/, "Mariage à $1, le $2");
+    text = text.replace(/notice \(l’arbre de ([^)]+)\)/g, "d’après l’arbre de $1");
+    text = text.replace(/l’arbre de ([A-Za-zéèêàùûôîï]+) \(notice\)/g, "l’arbre de $1");
+    text = text.replace(/l’arbre de l’arbre de /g, "l’arbre de ");
+    text = text.replace(/(^|[.!?…]\s+)(l’arbre de |un arbre en ligne|une fiche )/g, (_, lead, phrase) => {
+      return lead + phrase.charAt(0).toUpperCase() + phrase.slice(1);
+    });
+    return text;
+  }
+
+  function speakEvent(label, date, place) {
+    const when = whenPhrase(date);
+    const where = place ? `, à ${place}` : "";
+    const known = {
+      lettres: when ? `Des lettres, ${when}${where}` : `Des lettres${where}`,
+      "fils Louis & Peyret": when ? `Louis et Peyret, ses fils, ${when}` : "Louis et Peyret, ses fils",
+      "mariage Oraison": when ? `Mariage avec Catherine d’Oraison, ${when}` : "Mariage avec Catherine d’Oraison",
+      "citoyen d’Aix": when ? `Citoyen d’Aix, ${when}${where}` : `Citoyen d’Aix${where}`,
+      "cité au testament": when ? `Nommé dans le testament, ${when}${where}` : `Nommé dans le testament${where}`,
+      "obsèques Grenaud": when ? `Présent aux obsèques de Grenaud, ${when}${where}` : "Présent aux obsèques de Grenaud",
+      "présent au convoi d'Alexis": when ? `Présent au convoi d’Alexis, ${when}` : "Présent au convoi d’Alexis",
+      "juge de paix (candidat)": when
+        ? `Candidat à la charge de juge de paix, ${when}${where}`
+        : "Candidat à la charge de juge de paix",
+      "Feuillets, statuts": when ? `Statuts des Feuillets, ${when}` : "Statuts des Feuillets",
+      "commandeur Feuillets": when ? `Commandeur des Feuillets, ${when}` : "Commandeur des Feuillets",
+      "particule De Pingon": when ? `La particule « de », ${when}` : "La particule « de »",
+      "Sindon evangelica": when ? `Le traité sur le saint suaire, ${when}${where}` : "Le traité sur le saint suaire",
+      "achat Cusy": when ? `Achat de Cusy, ${when}${where}` : "Achat de Cusy",
+      "fief Cusy": when ? `Fief de Cusy, ${when}${where}` : "Fief de Cusy",
+      "donation reçue": when ? `Donation reçue, ${when}${where}` : "Donation reçue",
+      "recteur de la chapelle": when ? `Recteur de la chapelle, ${when}` : "Recteur de la chapelle",
+      "chevalier de Malte": when ? `Chevalier de Malte, ${when}` : "Chevalier de Malte",
+      naissance: when ? `Naissance, ${when}${where}` : "Naissance",
+      décès: when ? `Décès, ${when}${where}` : "Décès",
+      testament: when ? `Testament, ${when}${where}` : "Testament",
+      donation: when ? `Donation, ${when}${where}` : "Donation",
+      offrande: when ? `Offrande, ${when}${where}` : "Offrande",
+      maire: when ? `Maire, ${when}${where}` : `Maire${where}`,
+    };
+    if (known[label]) return known[label];
+    const nice = String(label || "").replace(/ & /g, " et ");
+    const cap = nice ? nice.charAt(0).toUpperCase() + nice.slice(1) : "";
+    if (!when) return `${cap}${place ? where : ""}`;
+    return `${cap}, ${when}${where}`;
   }
 
   /** Clé de tri. prec: day | month | year | range | approx | bound | republic. */
@@ -78,7 +258,7 @@
     if (mk && mk.prec !== "bound") return `× ${mk.y}`;
     const dk = birthKey(person.death);
     if (dk) return `† ${dk.y}`;
-    return "s.d.";
+    return "sans date";
   }
 
   /**
@@ -128,5 +308,5 @@
     };
   }
 
-  return { formatDate, birthKey, yearFlag, orderSiblings, ROMAN };
+  return { formatDate, whenPhrase, speakSource, speakEvent, birthKey, yearFlag, orderSiblings, ROMAN };
 });

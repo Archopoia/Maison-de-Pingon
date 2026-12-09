@@ -1116,6 +1116,7 @@ main > h3,
   line-height: 1.15;
 }
 .roster-detail .feat-headline { font-size: .95rem; margin-bottom: .35rem; }
+.roster-detail .source-list { columns: 1; max-width: none; }
 
 @media (max-width: 800px) {
   .person-card { width: 100%; }

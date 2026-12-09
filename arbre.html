@@ -49,7 +49,7 @@
 <section class="hero">
  <div class="wrap-wide">
  <h1>Toute la maison, d’un seul regard</h1>
- <p class="lede">De Henry d’Aix, en 1225, aux vivants : l’antiquité, les nobles d’Aranc, Cusy et Prangin, Dôle, la ligne vivante et les collatéraux. Toutes les branches sont dessinées. L’ouverture est sur la souche. Focus Aix, Aranc ou Savoie resserre le regard. On déplace la carte en la saisissant, et la molette règle le zoom. Chaque fiche renvoie à <a href="personnes.html">Personnes</a>.</p>
+ <p class="lede">De Henry d’Aix, en 1225, aux vivants : l’antiquité, les nobles d’Aranc, Cusy et Prangin, Dôle, la ligne vivante et les collatéraux. Toutes les branches sont dessinées. L’ouverture est sur la souche. Les boutons Aix, Aranc et Savoie resserrent le regard sur une branche. On déplace la carte en la saisissant, et la molette règle le zoom. Chaque fiche renvoie à l’<a href="personnes.html">annuaire</a>.</p>
  <div class="legend" aria-hidden="true">
  <span><i style="background:#a67c2a"></i>Antiquité (Aix / Filiberto)</span>
  <span><i style="background:#1e3d6e"></i>Nobles Aranc XVe</span>
@@ -66,9 +66,9 @@
  <label for="tree-search">Rechercher</label>
  <input id="tree-search" type="search" placeholder="Filiberto, Henry, Bermond, Augustin…" autocomplete="off" />
  <div id="branch-chips" class="chip-group" aria-label="Branches"></div>
- <button type="button" class="btn btn-ghost" id="btn-focus-aix">Focus Aix</button>
- <button type="button" class="btn btn-ghost" id="btn-focus-aranc">Focus Aranc</button>
- <button type="button" class="btn btn-ghost" id="btn-focus-savoy">Focus Savoie</button>
+ <button type="button" class="btn btn-ghost" id="btn-focus-aix">Voir Aix</button>
+ <button type="button" class="btn btn-ghost" id="btn-focus-aranc">Voir Aranc</button>
+ <button type="button" class="btn btn-ghost" id="btn-focus-savoy">Voir la Savoie</button>
  <button type="button" class="btn btn-ghost" id="btn-all">Tout</button>
  <button type="button" class="btn btn-ghost" id="btn-line">Ligne directe</button>
  <button type="button" class="btn btn-ghost" id="btn-expand">Tout déplier</button>
@@ -93,14 +93,14 @@
 
  <div id="date-conflicts" class="date-conflicts"></div>
  <p class="note" style="margin-top:1.2rem">
- Les dates sont celles des pièces. Quand deux lectures existent, elles restent côte à côte plus bas, sans qu’on en choisisse une. Toute la maison est dessinée. Un lien <code>#id</code> ouvre la personne.
+ Les dates sont celles des pièces. Quand deux lectures existent, elles restent côte à côte plus bas, sans qu’on en choisisse une. Toute la maison est dessinée. L’adresse d’une personne ouvre sa fiche.
  <a href="https://www.skills.sh/phillips-jon/note-taking-skills/family-history-notes">Comment tenir les dates d’une famille</a>.
  <a href="https://www.skills.sh/zebbern/claude-code-guide/timeline-builder">Comment ranger les générations</a>.
  </p>
 </main>
 
 <footer class="site-footer">
- <div class="wrap-wide">Données : <code>data/family.json</code>. Sources : Archives de l’Ain, requête de 1906, fonds du Rhône, arrêt 1779.</div>
+ <div class="wrap-wide">Sources : Archives de l’Ain, requête de 1906, fonds du Rhône, arrêt de 1779.</div>
 </footer>
 <script src="assets/dates.js" defer></script>
 <script src="assets/tree.js" defer></script>
