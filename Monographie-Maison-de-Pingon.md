@@ -21,7 +21,7 @@ Les Pignone de Naples restent un dossier parallèle. On ne les fond pas dans la 
 
 La maison commence à **Aix**. Henry, chevalier, citoyen d’Aix en **1225** ; Bermond, reconnaissance Equessery **23 VII 1332** ; Louis et Peyret, vente Germi **9 I 1337** ; Guillaume, archidiacre d’Orange, chancelier (Bohême / Naples selon les écritures) ; extinction de l’aînée provençale en **1566**, reprise des armes pleines par les Savoisiens. C’est la souche que l’arrêt de Turin du **19 janvier 1779** retient encore.
 
-Le bras savoisien s’installe au service du duc. Au XVᵉ siècle, autour d’**Aranc** et de **Poncin**, on lit déjà des Pingon **nobles** : François damoiseau, Antoine, Pierre **secrétaire ducal**, conseiller, chambellan - neveu de François, chaînon que l’arrêt et le carton 1E2328 font remonter jusqu’à Louis II. Ce n’est pas une famille de praticiens de village qui se serait inventé un blason : c’est la lignée titrée, déjà *noble* dans les actes, qui sert à Chambéry.
+Le bras savoisien s’installe au service du duc. Au XVᵉ siècle, autour d’**Aranc** et de **Poncin**, on lit déjà des Pingon **nobles** : François damoiseau, Antoine, Pierre **secrétaire ducal**, conseiller, chambellan - neveu de François, chaînon que l’arrêt et le carton 1E2328 font remonter jusqu’à Louis II. C’est la lignée titrée, déjà *noble* dans les actes, qui sert à Chambéry.
 
 Vers **1522**, Louis II, secrétaire ducal, bourgeois de Chambéry, seigneur du lieu encore nommé **Pingon** (paroisse de **La Motte**), affirme la particule sur ce château / maison-forte. Le toponyme colle au fief. Il s’inscrit dans la même maison que les titres aixois et la plaque de **1560**, qui fait de Louis Ier l’*abnepos* du chevalier Bermond.
 
