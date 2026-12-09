@@ -42,11 +42,27 @@
       .join("");
   }
 
+  function cardLead(text) {
+    const raw = String(text || "").trim();
+    if (!raw) return `<p class="summary">Notice à compléter.</p>`;
+    const first = raw.split(/\n\s*\n/)[0].trim();
+    const end = first.search(/[.!?…](?=\s|$)/);
+    const sentence = end === -1 ? first : first.slice(0, end + 1);
+    return `<p class="summary">${escapeHtml(sentence.trim())}</p>`;
+  }
+
   function sourcesHtml(sources) {
     if (!sources || !sources.length) return "";
     const items = sources
       .map((s) => {
-        if (typeof s === "string") return `<li>${escapeHtml(s)}</li>`;
+        if (typeof s === "string") {
+          const shown = s === "Arrêt 1779 OCR / preuve Malte 1560"
+            ? "Arrêt de 1779 et preuve de Malte, 1560"
+            : s === "à sourcer"
+              ? "Source encore à trouver"
+              : s;
+          return `<li>${escapeHtml(shown)}</li>`;
+        }
         const label = escapeHtml(s.label || s.title || "Source");
         const url = s.url ? String(s.url) : "";
         if (url) {
@@ -93,7 +109,7 @@
     if (b && d) return `° ${b} · † ${d}`;
     if (b) return `° ${b}`;
     if (d) return `† ${d}`;
-    return "dates à colliger";
+    return "Dates non connues";
   }
 
   function setStatus(msg) {
@@ -300,7 +316,7 @@
           <p class="muted">${escapeHtml(yearSpan(p))}${
             p.place ? ` · ${escapeHtml(p.place)}` : ""
           }</p>
-          ${summaryHtml(p.summary)}
+          ${cardLead(p.summary)}
           ${
             events.length
               ? `<ul class="feat-list compact">${events

@@ -642,12 +642,15 @@ figure.proof img {
   display: block;
 }
 figure.proof figcaption {
-  padding: .7rem .8rem;
+  padding: .75rem .85rem .85rem;
   font-size: .84rem;
+  line-height: 1.5;
   color: var(--muted);
   border-top: 1px solid var(--rule);
   background: var(--panel);
   font-family: var(--font-ui);
+  text-align: left;
+  hyphens: manual;
 }
 figure.proof.pdf-card figcaption strong {
   display: block;
@@ -1079,10 +1082,7 @@ main > h3,
   margin: .15rem 0 0;
   color: var(--muted);
   font-size: .84rem;
-  display: -webkit-box;
-  -webkit-line-clamp: 4;
-  -webkit-box-orient: vertical;
-  overflow: hidden;
+  line-height: 1.45;
 }
 .roster-card-link {
   margin-top: auto;
