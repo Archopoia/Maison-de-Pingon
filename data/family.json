@@ -1769,6 +1769,7 @@
       ],
       "children": [
         "emmanuel-philibert",
+        "louis-prangin",
         "antoine-malte-1549",
         "pierre-marie-pingon"
       ],
@@ -1818,8 +1819,128 @@
       ],
       "children": [
         "emmanuel-philibert",
+        "louis-prangin",
         "antoine-malte-1549",
         "pierre-marie-pingon"
+      ]
+    },
+    {
+      "id": "louis-prangin",
+      "given": "Louis",
+      "family": "Pingon",
+      "particle": "de",
+      "birth": "",
+      "death": "",
+      "place": "Prangin (Lochieu) / Cusy",
+      "sex": "M",
+      "branch": "savoy",
+      "occupation": "Seigneur de Prangin ; baron de Cusy (soft, co-acheteur 1560)",
+      "summary": "Seigneur de Prangin. Contrat dotal du 15 janvier 1563 avec Melchionne de Luyrieu (Ain Bugey Histoire). Aux Archives du Rhône, 1J 1497, un Louis de Pingon apparaît à Lochieu et à Prangins en 1574. Melchionne, fille de Pierre de Luyrieu, est veuve de Louis en 1602 dans la justice de Prangin (AD Ain 25 B). Soft : le même Louis, frère de Filiberto dans la fratrie de Louis II, co-achète Cusy le 10 mars 1560 et pose avec Philibert la plaque de 1560 - chronologie Cusy / Prangin / alliance Luyrieu autour de 1563 ; Foras IV encore salle. L’écu du hangar du Colombier à Lochieu (pierre datée 1617, inscription F · D · PINGON) est écartelé Pingon en brisure Cusy et Luyrieu (chevron de sable) - pas l’écu plein d’azur à la fasce d’or.",
+      "tags": [
+        "Prangin",
+        "Lochieu",
+        "Luyrieu",
+        "1563",
+        "1617",
+        "Cusy soft",
+        "Colombier"
+      ],
+      "parents": [
+        "louis-ii",
+        "francoise-chabeu"
+      ],
+      "spouses": [
+        "melchionne-luyrieu"
+      ],
+      "children": [],
+      "links": [
+        {
+          "label": "Ain Bugey Histoire - armoiries Lochieu",
+          "url": "https://www.ain-bugey-histoire.com/ain-01/patrimoine-ain-histoire/109-armoiries-dans-l-ain",
+          "kind": "web"
+        },
+        {
+          "label": "Chapitres · écu Lochieu 1617",
+          "url": "chapitres.html#lochieu-1617",
+          "kind": "site"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Ain Bugey Histoire - contrat dotal 15 I 1563",
+          "url": "https://www.ain-bugey-histoire.com/ain-01/patrimoine-ain-histoire/109-armoiries-dans-l-ain",
+          "kind": "web"
+        },
+        {
+          "label": "Note Lochieu 1617",
+          "url": "pieces/sources/lochieu-armes-pingon-luyrieu-1617.md",
+          "kind": "note"
+        },
+        {
+          "label": "AD Ain 25 B Prangin - Melchionne veuve 1602",
+          "kind": "archive"
+        },
+        {
+          "label": "AD Rhône 1J 1497 - Louis à Lochieu / Prangins 1574",
+          "kind": "archive"
+        }
+      ],
+      "media": [
+        {
+          "src": "pieces/aesthetics/lochieu-armes-pingon-luyrieu.jpg",
+          "caption": "Écu sculpté F. D. Pingon 1617 - Lochieu, hangar du Colombier (écartelé brisure Cusy × Luyrieu)",
+          "credit": "Ain Bugey Histoire / Manoir du Colombier",
+          "url": "https://www.ain-bugey-histoire.com/ain-01/patrimoine-ain-histoire/109-armoiries-dans-l-ain"
+        }
+      ]
+    },
+    {
+      "id": "melchionne-luyrieu",
+      "given": "Melchionne",
+      "family": "Luyrieu",
+      "particle": "de",
+      "birth": "",
+      "death": "",
+      "place": "Prangin (Lochieu)",
+      "sex": "F",
+      "branch": "savoy",
+      "occupation": "Épouse de Louis de Pingon, seigneur de Prangin ; fille de Pierre de Luyrieu",
+      "summary": "Fille de Pierre de Luyrieu. Contrat dotal du 15 janvier 1563 avec Louis de Pingon, seigneur de Prangin (Ain Bugey Histoire). En 1602, la justice de Prangin (AD Ain 25 B) la nomme veuve de Louis, pour une moitié de la seigneurie. Les armes de Luyrieu - d’or au chevron de sable, devise Belle sans blasme - occupent les quarts 2 et 3 de l’écu sculpté du hangar du Colombier à Lochieu (pierre 1617). Alliance bugiste de la maison titrée, visible encore sur la pierre.",
+      "tags": [
+        "Luyrieu",
+        "Prangin",
+        "Lochieu",
+        "1563",
+        "1602",
+        "alliance"
+      ],
+      "parents": [],
+      "spouses": [
+        "louis-prangin"
+      ],
+      "children": [],
+      "links": [
+        {
+          "label": "Ain Bugey Histoire - armoiries Lochieu",
+          "url": "https://www.ain-bugey-histoire.com/ain-01/patrimoine-ain-histoire/109-armoiries-dans-l-ain",
+          "kind": "web"
+        }
+      ],
+      "sources": [
+        {
+          "label": "Ain Bugey Histoire - Melchionne × Louis 15 I 1563",
+          "url": "https://www.ain-bugey-histoire.com/ain-01/patrimoine-ain-histoire/109-armoiries-dans-l-ain",
+          "kind": "web"
+        },
+        {
+          "label": "AD Ain 25 B - Melchionne veuve 1602",
+          "kind": "archive"
+        },
+        {
+          "label": "Note Lochieu 1617",
+          "url": "pieces/sources/lochieu-armes-pingon-luyrieu-1617.md",
+          "kind": "note"
+        }
       ]
     },
     {

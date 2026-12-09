@@ -13,7 +13,7 @@ Mise à jour : 3 déc. 2026 ~13h (Europe/Paris). Dig esthétique.
 ## Autres formulations utiles
 
 - **IRHT / WP** (écu « Cusy ») : *tiercé en fasce, le 1er d’argent chaussé d’azur, le 2e d’or, le 3e d’argent chappé d’azur* - même lecture géométrique que fasce + pointes.
-- **Lochieu** (Louis × Luyrieu 1563) : écartelé Pingon (tiercé) / Luyrieu (*d’or au chevron de sable*) - photo `../aesthetics/lochieu-armes-pingon-luyrieu.jpg`.
+- **Lochieu** (Louis × Luyrieu 1563 ; pierre **1617**, *F · D · PINGON*) : écartelé Pingon **brisure Cusy** (tiercé chaussé/chappé) / Luyrieu (*d’or au chevron de sable*) - **pas** l’écu plein azur/fasce d’or. Photo `../aesthetics/lochieu-armes-pingon-luyrieu.jpg` · fiche ABH `../aesthetics/lochieu-armes-pingon-luyrieu-abh-fiche.jpg` · note [`lochieu-armes-pingon-luyrieu-1617.md`](lochieu-armes-pingon-luyrieu-1617.md).
 - **Bologne Archiginnasio** : sautoir + fasce (Charles Emmanuel 1588–89 + chef SS. Maurice et Lazare ; Béraud 1581–82).
 - **Médaille Ruspagiari** (~1571–74, Emmanuel-Philibert) : devise personnelle *Sapienter aude* - pas l’écu.
 - **Pignone (Naples)** : fasce + cinq pigne - homonymie / greffe, pas Bugey.
