@@ -1,13 +1,13 @@
 # AGENTS - Maison de Pingon site
 
-This repository is the **Maison de Pingon** family website. Future agents treat it as an **information maximizer** for the house (additive, never thin). Public pages carry the family récit from primary and house sources. Working digs, cote inventories, and ANF / method notes live under `pieces/sources/` (and `agent-lock/` when useful) - linked from the agent Journal, not from visitor-facing nav.
+This repository is the **Maison de Pingon** family website. Agents and the research apparatus work **for the house**: gather, collate, and present evidence of its nobility, continuity, offices, alliances, and cultural weight - **honestly and fairly** (primary sources first, soft claims soft, no invented acts). Additive, never thin. Public pages carry the family récit from those sources. Working digs, cote inventories, and ANF / method notes live under `pieces/sources/` (and `agent-lock/` when useful) - linked from the agent Journal, not from visitor-facing nav.
 
 Published at <https://archopoia.github.io/Maison-de-Pingon/> (for example `monographie.html#aranc`). Site lives at the repository root (dedicated public repo). Static files, no Jekyll (`.nojekyll`). French. **Public** GitHub Pages (indexable: `robots.txt`, `sitemap.xml`, Open Graph).
 
 ## Standing rules (do not weaken)
 
-1. **Maximize information (and renown).** Never delete or thin family history, traditions, titles, feats, dig notes, images, or Geneanet/archive leads to “simplify.” Additive edits only. If a rewrite is needed, **restore prior detail first**, then reframe. **Whatever raises the house’s renown, dignity, or cultural weight - lettres avec grands hommes (Voltaire…), offices, Malte, historiographie, Sindon, portraits, médailles, maisons urbaines, graphies Pingon/Pignon/Pingone/Depingon quand elles désignent la maison - must be collated into `pieces/sources/` and folded into the public récit in the same dig.** Soft claims stay soft; do not invent friendship or filiation. **Emmanuel-Philibert / Filiberto is a primary house source** (*Augustae Taurinorum*, *Sindon*, *Arbor*, *Hic vita mea*, généalogie Aix / 27-23) - treat his corpus as apparatus the récit relies on, not as ornamental biography; keep his method, offices, alliances, and posterity visible.
-2. **Factual site voice.** Stay truthful about sourced vs tradition vs cote still to open. Cite convergences (arrêt, Guichenon, Malte, BMS, inventaires) and parallel readings when they exist, without advocacy labels or combat framing. Soft claims stay soft. Public pages prefer flowing conclusions with citations; process checklists and dig chronology belong in agent notes / Journal, not in the visitor récit.
+1. **Prove and show the house (honestly).** Digs and notes aim to **document and strengthen** the record of the Maison de Pingon: nobility, stem, titles, feats, alliances, offices, portraits, Malte, historiographie, lettres (Voltaire…), graphies Pingon/Pignon/Pingone/Depingon when they name the house. Prefer leads that densify that record; fold finds into `pieces/sources/` and the public récit in the same dig. Never delete or thin to “simplify.” Additive only - restore prior detail before any rewrite. Soft claims stay soft; do not invent friendship or filiation. **Emmanuel-Philibert / Filiberto is a primary house source** (*Augustae Taurinorum*, *Sindon*, *Arbor*, *Hic vita mea*, généalogie Aix / 27-23) - treat his corpus as apparatus the récit relies on, not as ornamental biography.
+2. **Fair voice = sourced, warm, house-facing.** This is a family site, not a brief against the family and not a marketing paste. Stay truthful about sourced vs tradition vs cote still to open. Cite acts (arrêt, Guichenon, Malte, BMS, inventaires); when parallels exist (other houses, other fascicules), collate them as apparatus without turning the récit into a quarrel. Soft claims stay soft. Public pages: flowing conclusions with citations. Dig checklists and salle inventories: agent notes / Journal.
 3. **Aix is the stem.** Guichenon 27-23 / Filiberto / arrêt 1779 (Henry, Bermond Equessery 1332, Louis & Peyret Germi 1337, Guillaume, Aix 1566) is the house’s antiquity as those sources state it - treat it as the retained stem unless an original contradicts it. Malte / La Motte / Aranc are the Bugey–Savoie terrain of the cadettes and the living line. Foras IV / Mareschal: collate in salle for extinctions, branches, and arms dates when the fascicule is under eyes. Origin narrative on the site follows Aix / Filiberto / arrêt 1779.
 4. **All branches stay visible.** Antiquité, nobles Aranc, Cusy–Prangin, Dôle, Aranc vivante, collatéraux - tree canvas shows **all** by default; Personnes lists all.
 5. **Proofs always filled.** New PDFs, Folia crops, screenshots → `pieces/` + Archive mode **Pièces** (`recherche.html` catégories séparées) + `pieces/sources/` note + README catalog. See `pieces/sources/pingon-preuves-always-fill.md`. (`preuves.html` redirects there.)
@@ -24,7 +24,9 @@ If a commit would remove text, people, or images from this site, **stop**. Archi
 
 ## Intent & voice (récit)
 
-This site honors the Maison de Pingon and its members, including the living ones who already appear. It is a family récit grounded in acts and house historiography. **Default: include** sourced material that belongs to the house record. A letter of Voltaire, a Malte commandeur, a Sindon treatise, a Dupra portrait, an écuyer in 1790, a graphie *Pignon* for the Annecy house - if it is sourced and concerns the house, it belongs on the site (cited). Soft claims stay soft; do not invent a biological « fils de » the act does not state.
+This is a **family website**. Its purpose is to honor the Maison de Pingon and to make its nobility, continuity, and illustriousness visible in the record - by **finding and citing real pieces**, not by inventing them. Agents and apparatus share that aim: dig toward proofs (acts, inventaires, Malte, arrêt, portraits, offices); write so a fair reader sees a sourced house, not a managed claim.
+
+**Default: include.** A letter of Voltaire, a Malte commandeur, a Sindon treatise, a Dupra portrait, an écuyer in 1790, a graphie *Pignon* for the Annecy house - if it is sourced and concerns the house, it belongs on the site (cited). Soft claims stay soft; do not invent a biological « fils de » the act does not state.
 
 Site-facing prose is French, as a skilled person would write it: intelligent, warm, pleasant, factual. A récit is flowing prose with an arc. Tie people, places, events, titles, alliances, and periods together, and cross-link them. Prefer conclusions with citations over research-process staging on public pages.
 
@@ -36,15 +38,15 @@ Cross-links, wherever the structure allows:
 - `monographie.html#<anchor>` for a section of the récit
 - `recherche.html?view=pieces#<tab>` for a gallery tab (legacy `preuves.html#<tab>` still redirects)
 
-The house line the site follows is Aix → Aranc → bras savoisien → cadette vivante, as held by the arrêt, Guichenon, Malte, and the Aranc / Belley acts. Agent notes list cotes still to open (not digitized, salle only) as ordinary archival work.
+The house line the site follows is Aix → Aranc → bras savoisien → cadette vivante, as held by the arrêt, Guichenon, Malte, and the Aranc / Belley acts. Agent notes list cotes still to open (not digitized, salle only) so the next dig can strengthen that line with primary pieces.
 
 ## What stays a list / apparatus
 
 - `recherche.html` (**Archive** publique): **Pièces only** (separator categories (no hiding subtabs)). Journal / Log / inventory / dig chronology → `pieces/sources/archive-journal.html` (agent-only; keep `data-cat`, search, chips there). Never re-surface Journal on public pages.
 - `pieces/sources/*.md`: working extracts. Keep quotations and cotes. Say plainly what is online, what is salle-only, what an inventaire names without year.
 - `pieces/sources/method-dumps/` (37 guides) and `geneanet-dumps/`: corpus, not a récit. Method corpus is **agent-only**: `pieces/sources/method-dumps/`, `pieces/method/`, `methode-pont-agnatique.md` - never linked from public HTML. Village récit: `chapitres.html#village`. Do not restyle the dumps into fake family narrative.
-- `pieces/sources/agent-lock/`: dig mirrors and cote maps for agents. Not linked from public pages (public Archive = pièces; récit = conclusions). Notes stay factual inventories.
-- `data/family.json` → `dateAudit.*`: record date variants for agents; do not collapse two dates into one. Do not delete people. Do not shorten summaries to “clean up.” Person summaries stay factual and cited. Current corpus is **112+** people (not 86).
+- `pieces/sources/agent-lock/`: dig mirrors and cote maps for agents. Not linked from public pages (public Archive = pièces; récit = conclusions). Notes inventory cotes and prioritize digs that can strengthen the house record.
+- `data/family.json` → `dateAudit.*`: record date variants for agents; do not collapse two dates into one. Do not delete people. Do not shorten summaries to “clean up.” Person summaries stay factual, cited, and house-facing. Current corpus is **112+** people (not 86).
 - Notes list in Archive · Pièces (`?view=pieces#notes`): curated source notes. Full catalog: `pieces/sources/README.md` (agent; robots Disallow).
 
 ## Key entry points

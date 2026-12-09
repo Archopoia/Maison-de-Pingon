@@ -10,4 +10,4 @@ Voir : [`../salles-aranc-xve-xviie.md`](../salles-aranc-xve-xviie.md) · [`../di
 
 ## Lecture retenue
 
-Cadette restée à Aranc sous la souche aixoise : chapelle, écuyer 1790, Belley 1906, vivants. Objectifs de salle : Rivat, Barbier, 1E2328.
+Cadette restée à Aranc sous la souche aixoise : chapelle, écuyer 1790, Belley 1906, vivants. Objectifs de salle (Rivat, Barbier, 1E2328) : trouver les actes qui documentent cette continuité.
