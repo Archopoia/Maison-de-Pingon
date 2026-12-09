@@ -13,6 +13,7 @@ from __future__ import annotations
 
 import hashlib
 import json
+import re
 import sys
 from html.parser import HTMLParser
 from pathlib import Path
@@ -336,6 +337,91 @@ def simple_units(path: Path):
     return out
 
 
+# Account handles and ordinals the English page must not show.
+# URLs are stripped first, so a Geneanet link may keep faust3.
+LEAK = re.compile(
+    r"Lucile1950|\bFaust3\b|\bfaust3\b|Man8rove|\bdb8912\b|aimemarchal|"
+    r"\bLOT\d+\b|I<sup>st</sup>|Louis Ist|Fiche complète|The record an ",
+    re.I,
+)
+UI_KEYS = [
+    "Fiche complète →",
+    "Déplier",
+    "Replier",
+    "enfant",
+    "enfants",
+    "Cités dans la notice, sans fiche",
+    "né",
+    "mort",
+    "date absente",
+    "aussi",
+    "soit",
+    "sans millésime",
+    "Axe chronologique",
+    "Impossible de charger l’arbre",
+    "sans date",
+    "marchand",
+    "L’arbre de Lucile, sur Geneanet",
+    "L’arbre de Dubreuil, sur Geneanet",
+    "L’arbre de Faust, sur Geneanet",
+    "Un arbre en ligne",
+    "Année de naissance d'Anne (Galeroz) Jasseron",
+    "Naissance de Joseph, frère d'Étienne",
+    "Naissance d'Aimé-Vincent-Gaspard",
+    "Père d'Agathe : les deux lectures coexistent",
+    "Listes d'enfants incomplètes côté épouse",
+    "Le dossier écrit « Joseph (1725) »",
+]
+JS_PHRASES = [
+    "Fiche complète →",
+    "Cités dans la notice, sans fiche",
+    "Déplier",
+    "Replier",
+    "sans millésime",
+    "Axe chronologique",
+    "Impossible de charger l’arbre",
+    "date absente",
+]
+
+
+def strip_urls(text: str) -> str:
+    return re.sub(r"https?://[^\s\"'<>]+", "", text)
+
+
+def walk_english(obj, where, found):
+    if isinstance(obj, dict):
+        for key, value in obj.items():
+            walk_english(value, f"{where} {key}", found)
+    elif isinstance(obj, list):
+        for value in obj:
+            walk_english(value, where, found)
+    elif isinstance(obj, str):
+        hit = LEAK.search(strip_urls(obj))
+        if hit:
+            found.append(f"en {where}: {hit.group(0)}")
+
+
+def rendered_gaps(strings_en, html_en, people_en):
+    gaps = []
+    catalog = strings_en | html_en
+    for key in UI_KEYS:
+        if key not in catalog:
+            gaps.append(f"ui {key}")
+    for name in ("assets/people.js", "assets/tree.js", "assets/dates.js"):
+        text = (ROOT / name).read_text(encoding="utf-8")
+        bare = re.sub(r"""tr\(\s*(['"])(?:\\.|(?!\1).)*\1\s*\)""", "", text)
+        for phrase in JS_PHRASES:
+            if phrase in bare:
+                gaps.append(f"js {name}: {phrase}")
+    tree = (ROOT / "assets/tree.js").read_text(encoding="utf-8")
+    if "tr(flag)" not in tree:
+        gaps.append("js assets/tree.js: year flag not passed through tr()")
+    walk_english(people_en, "people", gaps)
+    walk_english(html_en, "html", gaps)
+    walk_english(strings_en, "strings", gaps)
+    return gaps
+
+
 def load_json(path: Path):
     if not path.exists():
         return {}
@@ -395,6 +481,8 @@ def main():
                 missing.append(key)
             elif hashes.get(key) and hashes.get(key) != sha(group.get(field) or ""):
                 stale.append(key)
+
+    missing.extend(rendered_gaps(strings_en, html_en, people_en))
 
     if dump:
         dump.write_text(json.dumps(dumped, ensure_ascii=False, indent=2), encoding="utf-8")

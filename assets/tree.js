@@ -261,7 +261,7 @@
     const recorded = D.formatDate(p.birth);
     const cal = (audit().calendar || {})[p.id];
     let text = recorded;
-    if (cal && recorded && cal.gregorian) text = `${recorded}, soit ${D.whenPhrase(cal.gregorian)}`;
+    if (cal && recorded && cal.gregorian) text = `${recorded}, ${tr("soit")} ${D.whenPhrase(cal.gregorian)}`;
     const extras = [];
     for (const item of conflictFor(p.id)) {
       if (!/naissance/i.test(item.question)) continue;
@@ -271,7 +271,7 @@
         if (!extras.includes(shown)) extras.push(shown);
       }
     }
-    if (extras.length) text = `${text || "date absente"} · aussi ${extras.join(" · ")}`;
+    if (extras.length) text = `${text || tr("date absente")} · ${tr("aussi")} ${extras.join(" · ")}`;
     return text;
   }
 
@@ -281,7 +281,7 @@
       const y = personYear(p);
       if (y) years.push(y);
     });
-    if (!years.length) return "sans millésime";
+    if (!years.length) return tr("sans millésime");
     const min = Math.min(...years);
     const max = Math.max(...years);
     return min === max ? String(min) : `${min}–${max}`;
@@ -364,7 +364,7 @@
         : "";
 
     btn.innerHTML = `
-      <span class="year-flag" title="${escapeHtml(tr("Repère chronologique, pas un numéro de génération"))}">${escapeHtml(flag)}</span>
+      <span class="year-flag" title="${escapeHtml(tr("Repère chronologique, pas un numéro de génération"))}">${escapeHtml(tr(flag))}</span>
       <p class="name">${escapeHtml(displayName(p))}</p>
       ${eventLine(tr("Naissance"), birth || tr("non datée"), birthExtra)}
       ${marriageHtml}
@@ -393,15 +393,15 @@
     unions.forEach((union) => {
       (union.mentionedChildren || []).forEach((child) => {
         const bits = [child.name];
-        if (child.birth) bits.push(`né ${D.formatDate(child.birth)}`);
-        if (child.death) bits.push(`mort ${D.formatDate(child.death)}`);
+        if (child.birth) bits.push(`${tr("né")} ${D.formatDate(child.birth)}`);
+        if (child.death) bits.push(`${tr("mort")} ${D.formatDate(child.death)}`);
         cited.push(bits.join(" "));
       });
     });
     if (!cited.length) return null;
     const p = document.createElement("p");
     p.className = "cited";
-    p.textContent = `Cités dans la notice, sans fiche : ${cited.join(" · ")}`;
+    p.textContent = `${tr("Cités dans la notice, sans fiche")} : ${cited.join(" · ")}`;
     return p;
   }
 
@@ -436,7 +436,9 @@
       twig.className = "twig";
       twig.setAttribute("aria-expanded", String(!collapsed));
       const n = visibleKids.length;
-      twig.textContent = collapsed ? `Déplier ${n} enfant${n > 1 ? "s" : ""}` : `Replier ${n}`;
+      twig.textContent = collapsed
+        ? `${tr("Déplier")} ${n} ${n > 1 ? tr("enfants") : tr("enfant")}`
+        : `${tr("Replier")} ${n}`;
       twig.addEventListener("click", () => {
         if (openIds.has(p.id)) openIds.delete(p.id);
         else openIds.add(p.id);
@@ -484,11 +486,11 @@
     if (!unique.length) return null;
     const nav = document.createElement("div");
     nav.className = "time-axis";
-    nav.setAttribute("aria-label", "Axe chronologique");
+    nav.setAttribute("aria-label", tr("Axe chronologique"));
     unique.forEach((tick) => {
       const btn = document.createElement("button");
       btn.type = "button";
-      btn.innerHTML = `<time>${escapeHtml(tick.label)}</time><span>${escapeHtml(tick.name)}</span>`;
+      btn.innerHTML = `<time>${escapeHtml(tr(tick.label))}</time><span>${escapeHtml(tick.name)}</span>`;
       btn.addEventListener("click", () => {
         const card = stage.querySelector(`.person-card[data-id="${tick.id}"][data-role="primary"]`)
           || stage.querySelector(`.person-card[data-id="${tick.id}"]`);
@@ -951,7 +953,7 @@
         selectPerson("henry-aix-1225", false);
       }
     } catch (err) {
-      drawer.innerHTML = `<p class="empty">Impossible de charger l’arbre (${escapeHtml(err.message)}).</p>`;
+      drawer.innerHTML = `<p class="empty">${escapeHtml(tr("Impossible de charger l’arbre"))} (${escapeHtml(err.message)}).</p>`;
       setStatus(tr("Erreur de chargement"));
     }
   }

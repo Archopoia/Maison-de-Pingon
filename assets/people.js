@@ -91,9 +91,9 @@
       .map((s) => {
         if (typeof s === "string") {
           const shown = s === "Arrêt 1779 OCR / preuve Malte 1560"
-            ? "Arrêt de 1779 et preuve de Malte, 1560"
+            ? tr("Arrêt de 1779 et preuve de Malte, 1560")
             : s === "à sourcer"
-              ? "Source encore à trouver"
+              ? tr("Source encore à trouver")
               : leadCap(readableLabel(s));
           return `<li>${escapeHtml(shown)}</li>`;
         }
@@ -385,7 +385,7 @@
               .map((tag) => `<span class="pill">${escapeHtml(readableLabel(tag))}</span>`)
               .join("")}
           </div>
-          <span class="roster-card-link muted">Fiche complète →</span>
+          <span class="roster-card-link muted">${escapeHtml(tr("Fiche complète →"))}</span>
         `;
         btn.addEventListener("click", () => selectPerson(p.id, false));
         grid.appendChild(btn);

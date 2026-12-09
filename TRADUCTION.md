@@ -13,6 +13,8 @@ Pas de second jeu de pages, pas de générateur. GitHub Pages sert les fichiers 
 5. Une phrase affichée par le script (arbre, dates) : la clé française va dans `locales/en/strings.json`.
 6. Relancer le script. `missing 0` et `stale 0`.
 
+Le script signale aussi ce que la page anglaise montrerait encore en français ou en nom de compte : `Lucile1950`, `Faust3`, `Man8rove`, un `LOT` brut, `I<sup>st</sup>` pour Louis Ier, et une phrase d’interface écrite dans `assets/people.js` ou `assets/tree.js` sans passer par `tr()`. Une ligne de source qui est un titre ou une cote reste en français.
+
 Si le français d’une notice change, le script dit `stale` : la traduction anglaise a été faite sur l’ancien texte. On la réécrit, et on met à jour l’empreinte dans `locales/en/hashes.json` (le script de statut compare le français courant).
 
 Ce qui n’est pas une page publique reste en français : les notes de `pieces/sources/`, le journal d’agent, les extraits OCR. Le site n’en affiche que le lien.

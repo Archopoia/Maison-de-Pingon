@@ -64,6 +64,7 @@
       .replace(/\bapres\b/gi, "after")
       .replace(/\bavant\b/gi, "before")
       .replace(/\bvers\b/gi, "about")
+      .replace(/\bv\.\s*/gi, "about ")
       .replace(/\benviron\b/gi, "about");
   }
 
@@ -358,7 +359,7 @@
     const k = birthKey(person.birth);
     if (k && k.prec === "republic") return "an III";
     if (k && k.prec === "range") return `${k.y}/${String(k.y2).slice(2)}`;
-    if (k && k.prec === "approx") return `v. ${k.y}`;
+    if (k && k.prec === "approx") return inEnglish() ? `c. ${k.y}` : `v. ${k.y}`;
     if (k && k.prec !== "bound") return String(k.y);
     const mk = (marriages || []).map((item) => birthKey(item.date)).find(Boolean);
     if (mk && mk.prec !== "bound") return `× ${mk.y}`;
