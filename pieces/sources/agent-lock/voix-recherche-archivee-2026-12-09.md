@@ -22,6 +22,14 @@ Voir aussi : [`../pourquoi-lacune-1424-1644.md`](../pourquoi-lacune-1424-1644.md
 - Chapitres hero : « Rien ici ne comble la lacune de 1424 à 1644. »
 - Figcaptions research : « Claude n’y est fils de personne. Benoît n’y est père de personne. » ; « candidat soft » ; « hypthèse de la requête ».
 
+## Ex-`Monographie-Maison-de-Pingon.md` (retrait public 9 XII)
+
+> 1. Le récit aixois inventé par Filiberto…  
+> 2. Le personnage légendaire de Guillaume…  
+> Rien de tout cela ne prouve une parenté mâle…
+
+Remplacé sur le fichier public par une lecture de souche / rapprochement onomastique. Checklist « Ce qu’il reste à vérifier sur place » reframée en « Pièces encore à ouvrir en salle ».
+
 ## Lecture de travail (agents seulement)
 
 Meilleure lecture de maison pour le **public** : cadette restée à Aranc, continuité de la maison titrée, chapelle, écuyer 1790, Belley 1906, vivants. Le pont notarial père→fils 1424→1644 reste un **objectif de salle** (Rivat, Barbier, 1E2328), pas un doute à afficher.

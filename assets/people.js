@@ -177,7 +177,7 @@
           ${(p.tags || []).map((tag) => `<span class="pill">${escapeHtml(tag)}</span>`).join("")}
         </div>
         <p class="section-title">Notice / faits</p>
-        <p>${escapeHtml(p.summary || "Pas encore de notice.")}</p>
+        <p>${escapeHtml(p.summary || "Notice à compléter.")}</p>
         ${eventHtml}
         ${rel(parents, "Parents")}
         ${rel(spouses, "Unions")}

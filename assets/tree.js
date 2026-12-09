@@ -595,9 +595,9 @@
     const unsure = uncertain.map((line) => `<li>${escapeHtml(line)}</li>`).join("");
     conflictBox.innerHTML = `
       <details>
-        <summary>Conflits de dates et points à vérifier (${conflicts.length} conflits, ${uncertain.length} incertitudes)</summary>
+        <summary>Dates collationnées (${conflicts.length} lectures doubles, ${uncertain.length} dates à préciser)</summary>
         <div class="conflict-grid">${rows}</div>
-        <h3>Incertain, absent, ou non classé</h3>
+        <h3>Dates à préciser</h3>
         <ul>${unsure}</ul>
       </details>
     `;
@@ -804,7 +804,7 @@
       <table class="facts"><thead><tr><th>Fait</th><th>Date</th><th>Lieu</th><th>Source</th></tr></thead><tbody>${facts}</tbody></table>
       ${conflictHtml}
       <p class="section-title">Notice</p>
-      <p>${escapeHtml(p.summary || "Pas encore de notice.")}</p>
+      <p>${escapeHtml(p.summary || "Notice à compléter.")}</p>
       ${mediaHtml(p.media)}
       ${rel(parents, "Parents")}
       ${rel(spouses, "Union")}
