@@ -1,6 +1,6 @@
 # Salles Aranc XVe–XVIIe — cotes encore à ouvrir
 
-Mise à jour : 9 déc. 2026 (Europe/Paris). Même liste de cotes que l’ancienne note « pourquoi-lacune », tenue comme inventaire de salle.
+Mise à jour : 9 déc. 2026 (Europe/Paris). Inventaire de salle : prioriser les minutes qui peuvent **documenter** la continuité Aranc ↔ maison titrée.
 
 ## Ce qui est déjà colligé (maison titrée)
 
