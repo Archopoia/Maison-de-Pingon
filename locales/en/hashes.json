@@ -731,7 +731,7 @@
   "pierre-marie-pingon.occupation": "b0044eead89f0893",
   "berard.summary": "bfaac0cdf54c9c46",
   "berard.occupation": "3d2774218f0ccf80",
-  "philiberte-pingon-sales.summary": "8062f7cfcda0fc65",
+  "philiberte-pingon-sales.summary": "62c01a56b3c76fb9",
   "philiberte-pingon-sales.occupation": "562d0ac1dcff79a9",
   "louis-ange-pingon.summary": "8961df0ea1a8a94a",
   "louis-ange-pingon.occupation": "c35ffeff7de3f038",
@@ -849,5 +849,17 @@
   "group.tradition-aix-27-23.title": "c9bf946aa38dde9f",
   "group.tradition-aix-27-23.note": "d5f07b5f458784d4",
   "group.chevaliers-rhodes.title": "4504cf2e37ea88e2",
-  "group.chevaliers-rhodes.note": "0b0a94d24464f818"
+  "group.chevaliers-rhodes.note": "0b0a94d24464f818",
+  "Allinges": "aeb95f3f71239edc",
+  "La notice des Allinges, dans Foras, tome I, suit la maison de Coudrée, ses châteaux du Chablais et les preuves de Malte de Louis-Hyacinthe d’Allinges, reçues en 1717. Le nom de Pingon n’y est pas. Les armes sont de gueules à la croix d’or, devise <em>Sans varier</em>. Celles de la maison restent d’azur à la fasce d’or.": "9440c64f244b02e5",
+  "<a href=\"https://gallica.bnf.fr/ark:/12148/bpt6k65800471/f59.item\">Foras, Armorial, t. I, vue 59, preuves de 1717</a> · <a href=\"https://gallica.bnf.fr/ark:/12148/bpt6k65800471/f72.item\">vue 72, Archives du Rhône, H 191</a>": "b17f84221c8652ed",
+  "Le château de Pingon, à La Motte-Servolex, reste dans la maison jusqu’à l’héritière de La Prunarède, vers 1820. Les La Prunarède le vendent en 1841 au grand séminaire de Chambéry, qui le revend en 1854 à la comtesse de Buttet de Tresserve, née de Boigne. La phrase qui fait tenir un château aux marquis d’Allinges-Coudrée jusqu’en 1843, mort de Joseph-Prosper, vise Larringes, dans le Chablais.": "48beacf8f4fd905a",
+  "<a href=\"http://www.chateau-fort-manoir-chateau.eu/chateaux-savoie-chateau-a-la-motte-servolex-chateau-pingon.html\">notice du château de Pingon</a> · <a href=\"https://www.mes-ballades.com/74/chateaux-manoirs-et-ruines-de-la-haute-savoie-74-en-region-auvergne-rhone-alpes-en-france.htm\">Larringes et les marquis d’Allinges-Coudrée</a>": "8896cd5bfa97b0b9",
+  "En 1554, Philibert Pingon dresse l’arbre des Montfalcon, sur parchemin. Il est aux Archives de la Haute-Savoie, cote 1 J 124. Des Montfalcon ont été châtelains d’Allinges-Neuf et de Thonon entre 1490 et 1515, d’après l’abbé Gonthier. Le parchemin n’a pas été lu : on ne sait pas encore s’il nomme Allinges.": "cb2c2de6333f0eec",
+  "<a href=\"https://francearchives.gouv.fr/facomponent/04dcd08a0c232c591602a89febc3b2c4a743fd41\">FranceArchives, 1 J 124, 1554</a> · <a href=\"https://fr.wikipedia.org/wiki/Famille_de_Montfalcon\">Famille de Montfalcon</a> · <a href=\"https://gallica.bnf.fr/ark:/12148/bpt6k6576971c\">Gonthier, Les Châteaux et la chapelle des Allinges, 1881</a>": "41589c6e9ecbf66a",
+  "<a href=\"personnes.html#philiberte-pingon-sales\">Philiberte</a>, fille de Jean-Bérold, épouse en 1603 Louis de Sales, seigneur de La Tuille. Saint François de Sales bénit le mariage. Le 9 septembre 1594, le même saint quitte Annecy pour la forteresse d’Allinges, au début de la mission du Chablais. Ravier et Henry-Coüannier le disent. Un livret de l’Académie salésienne le fait rester jusqu’en mars 1595, du côté de la chapelle du château neuf. Aucun acte ne place Philiberte, ni un autre Pingon, dans la seigneurie.": "b1d50b0d36158dd3",
+  "<a href=\"https://fr.wikipedia.org/wiki/Emmanuel-Philibert_de_Pingon\">Wikipédia, mariage de Philiberte, 1603</a> · <a href=\"https://fr.wikipedia.org/wiki/François_de_Sales\">Wikipédia, François de Sales, 9 septembre 1594</a> · <a href=\"https://en.centrejean23.com/tourism/sales-anglais.pdf\">Christian Regat, Académie salésienne</a>": "6f2f603fb3153818",
+  "Foras, à l’article Arestel, prend les preuves de Malte de Louis-Hyacinthe d’Allinges et celles de François-Hyacinthe de Pingon pour blasonner les Arestel. Les secondes ajoutent une étoile d’or au canton. Elles sont aux Archives du Rhône, H 196. Le commandeur des Feuillets s’appelle, dans les cartons, François-Marie-Hyacinthe. H 196 dira si c’est le même homme. Le dossier n’est pas ouvert.": "1987ef36bddfd09e",
+  "<a href=\"https://gallica.bnf.fr/ark:/12148/bpt6k65800471/f102.item\">Foras, t. I, vue 102, article Arestel, H 196</a> · <a href=\"personnes.html#marie-hyacinthe-malte\">François-Marie-Hyacinthe</a>": "ad2bc2a8ee3fa74b",
+  "Sa fille <a href=\"personnes.html#philiberte-pingon-sales\">Philiberte</a> épouse en 1603 Louis de Sales, seigneur de La Tuille. Saint François de Sales bénit le mariage. Le 9 septembre 1594, le même saint quitte Annecy pour la forteresse d’Allinges. Le chapitre <a href=\"#allinges\">Allinges</a> sépare cette mission de toute terre de la maison.": "420822ac24286c36"
 }

@@ -12,6 +12,9 @@ Disallow: /pieces/sources/nostredame-1614/
 Disallow: /pieces/sources/agent-lock/
 Disallow: /pieces/sources/README.md
 
+# Dig Allinges (working file; the public chapter is chapitres.html#allinges)
+Disallow: /research/
+
 # Agent-only research (ANF / digs / salles) - not for public surfacing
 Disallow: /pieces/sources/dossier-anf-pingon.md
 Disallow: /pieces/sources/methode-pont-agnatique.md
