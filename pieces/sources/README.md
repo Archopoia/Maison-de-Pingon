@@ -6,6 +6,7 @@ Mise à jour : 9 déc. 2026, ~12h20 (Europe/Paris) - corpus Personnes = lignée 
 
 | Source | Lien | Note locale |
 |--------|------|-------------|
+| Arbre continu, grades de preuve, 14 XII 2026 | `data/family.json` `parentLinks` + `bridges` | [`arbre-liens-preuve-2026-12-14.md`](arbre-liens-preuve-2026-12-14.md). Jalons, pas des personnes. Lacune 1437–1644 en pointillé. |
 | Arbres Geneanet, Cusy et Genève, 14 XII 2026 | rsylvie74, dubreuil, patrickscellie, blancpaf, hhorus, patjack01 | [`geneanet-cusy-geneve-2026-12-14.md`](geneanet-cusy-geneve-2026-12-14.md). Labalme, Philiberte 1571, fils d’Aymé, dates d’Aimé-Vincent en regard. Hypothèses à vérifier : 18 avril 1582, Hugues II 1456, Arestel de Malte, Jean-Baptiste de Mâcon sans raccord. |
 | Allinges / Chablais, 12 XII 2026 | Foras t. I Gallica ; AD74 1 J 124 ; AD Rhône H 191 / H 196 | [`../../research/allinges/findings.md`](../../research/allinges/findings.md) · récit [`chapitres.html#allinges`](../../chapitres.html#allinges). Pas de seigneurie ni de mariage. |
 | Preuves de Malte, 14 XII 2026 | Guigue 1895, H 94 et H 96 ; inventaire 48H94 / 48H96/09 | Même relevé, § 6. Quartiers de François-Hyacinthe-Marie : Montfalcon oui, Allinges non. 1 J 124 non numérisé. |

@@ -2,7 +2,7 @@
   "meta": {
     "title": "Maison de Pingon",
     "subtitle": "De la souche aixoise (1225) à la lignée vivante — Bugey et Savoie",
-    "updated": "2026-12-09",
+    "updated": "2026-12-14",
     "bridgeStatus": "aix_stem_chronological_spine",
     "sources": [
       "AD Ain FRAD001_EC LOT2520 (Aranc 1787–1789)",
@@ -31,6 +31,33 @@
       "Guichenon H 97 pièce 27-23 - Henry Aix 1225, Bermond, Guillaume, contrat Aix 1566",
       "Arrêt 1779 - Bermond 1332 ; Jean 1295 ; Louis & Peyret 1337 ; armes pleines",
       "Blasonario transalpino - Pingone = Cusy/Prangin/Sallenove"
+    ],
+    "linkStatuses": [
+      {
+        "id": "acte",
+        "label": "Acte",
+        "draw": "solid"
+      },
+      {
+        "id": "arrêt-officiel",
+        "label": "Arrêt ou preuve officielle",
+        "draw": "dashed"
+      },
+      {
+        "id": "tradition",
+        "label": "Tradition de maison",
+        "draw": "dashed"
+      },
+      {
+        "id": "geneanet-probable",
+        "label": "Arbre colligé, probable",
+        "draw": "dashed"
+      },
+      {
+        "id": "non-prouvé",
+        "label": "Non prouvé",
+        "draw": "dotted"
+      }
     ]
   },
   "branches": [
@@ -101,6 +128,13 @@
       ],
       "sources": [
         "AD Rhône 1E2328"
+      ],
+      "parentLinks": [
+        {
+          "id": "bermond-aix-1332",
+          "status": "arrêt-officiel",
+          "source": "Arrêt de Turin, 19 janvier 1779 : Pierre Ier, fils de Bermond. La plaque de 1560 (Louis, abnepos du chevalier Bermond) laisse au moins une génération non nommée"
+        }
       ]
     },
     {
@@ -128,6 +162,13 @@
       ],
       "sources": [
         "AD Rhône 1E2328"
+      ],
+      "parentLinks": [
+        {
+          "id": "pierre-damoiseau",
+          "status": "acte",
+          "source": "Inventaire AD Rhône 1E2328 : testament de 1424, François de Pingon d’Aranc, fils de Pierre, damoiseau"
+        }
       ]
     },
     {
@@ -156,6 +197,13 @@
       "sources": [
         "AD Rhône 1E2328",
         "Arrêt Turin 19 I 1779"
+      ],
+      "parentLinks": [
+        {
+          "id": "pierre-damoiseau",
+          "status": "acte",
+          "source": "Inventaire 1E2328, testament de 1424 : Jean, frère de François ; l’arrêt de 1779 le dit fils de Pierre Ier"
+        }
       ]
     },
     {
@@ -188,6 +236,13 @@
         "AD Rhône 1E2328",
         "Arrêt Turin 19 I 1779",
         "BM Chambéry Missale Praedicatorum / Heid-Guillaume 1998"
+      ],
+      "parentLinks": [
+        {
+          "id": "jean-frere-francois",
+          "status": "arrêt-officiel",
+          "source": "Arrêt de 1779 : donation du 29 janvier 1457, Pierre se dit fils de Jean ; le testament de 1424 le dit neveu de François"
+        }
       ]
     },
     {
@@ -216,6 +271,13 @@
       "sources": [
         "AD Rhône 1E2328",
         "Arrêt Turin 19 I 1779"
+      ],
+      "parentLinks": [
+        {
+          "id": "francois-1424",
+          "status": "acte",
+          "source": "Inventaire 1E2328, testament de 1424 : Antoine, fils et héritier universel ; contrat de mariage du 3 janvier 1437 cité par l’arrêt"
+        }
       ]
     },
     {
@@ -239,7 +301,8 @@
       "children": [],
       "sources": [
         "Arrêt Turin 19 I 1779"
-      ]
+      ],
+      "parentLinks": []
     },
     {
       "id": "michel-chapelain-1457",
@@ -263,7 +326,8 @@
       "children": [],
       "sources": [
         "Arrêt Turin 19 I 1779"
-      ]
+      ],
+      "parentLinks": []
     },
     {
       "id": "jean-baptiste-etrepigney",
@@ -292,7 +356,8 @@
       ],
       "sources": [
         "AD Rhône 1E2328 inventaire"
-      ]
+      ],
+      "parentLinks": []
     },
     {
       "id": "francoise-leschenard",
@@ -317,7 +382,8 @@
       ],
       "sources": [
         "AD Rhône 1E2328 inventaire"
-      ]
+      ],
+      "parentLinks": []
     },
     {
       "id": "claude-antoine-1698",
@@ -344,6 +410,18 @@
       "children": [],
       "sources": [
         "AD Rhône 1E2328 inventaire"
+      ],
+      "parentLinks": [
+        {
+          "id": "jean-baptiste-etrepigney",
+          "status": "acte",
+          "source": "Inventaire 1E2328 : extrait baptistaire, 1698, Étrepigney, Claude-Antoine fils de Jean-Baptiste de Pingon"
+        },
+        {
+          "id": "francoise-leschenard",
+          "status": "acte",
+          "source": "Inventaire 1E2328 : même extrait, mère Françoise Leschenard"
+        }
       ]
     },
     {
@@ -368,7 +446,8 @@
       ],
       "sources": [
         "AD Rhône 1E2328"
-      ]
+      ],
+      "parentLinks": []
     },
     {
       "id": "benoit-aranc",
@@ -392,6 +471,13 @@
       "children": [],
       "sources": [
         "AD Rhône 1E2328"
+      ],
+      "parentLinks": [
+        {
+          "id": "claude-benoit-pere",
+          "status": "acte",
+          "source": "Inventaire 1E2328 : vente à noble Benoît de Pingon, fils de feu noble Claude. Année absente de l’analyse"
+        }
       ]
     },
     {
@@ -464,7 +550,8 @@
           "place": "Sallenôves",
           "note": "Titre porté par Hiacynthe puis Aimé-Vincent-Gaspard."
         }
-      ]
+      ],
+      "parentLinks": []
     },
     {
       "id": "marie-hyacinthe-malte",
@@ -522,7 +609,8 @@
           "place": "Bresse",
           "note": "Correspondance AD Rhône 1E2394 (1754–1786)."
         }
-      ]
+      ],
+      "parentLinks": []
     },
     {
       "id": "louise-malyvert",
@@ -557,7 +645,8 @@
           "kind": "index"
         },
         "pieces/sources/dig-voltaire-pingon-1761-2026-12-08.md"
-      ]
+      ],
+      "parentLinks": []
     },
     {
       "id": "gaspard-chanoine-lyon",
@@ -631,6 +720,13 @@
           "place": "Givors",
           "note": "Titres 1E2333–2336 (1706–1757)."
         }
+      ],
+      "parentLinks": [
+        {
+          "id": "antoine-pere-gaspard",
+          "status": "acte",
+          "source": "Inventaire AD Rhône 1E2329 : Antoine de Pingon constitue une pension à son fils Gaspard"
+        }
       ]
     },
     {
@@ -657,7 +753,8 @@
       ],
       "sources": [
         "AD Rhône inventaire 1E2329"
-      ]
+      ],
+      "parentLinks": []
     },
     {
       "id": "alexis-1702",
@@ -690,6 +787,18 @@
         "Geneanet faust3",
         "Geneanet lucile1950",
         "TFDN"
+      ],
+      "parentLinks": [
+        {
+          "id": "claude-alexis-pere",
+          "status": "geneanet-probable",
+          "source": "Arbres Faust et Lucile : Alexis, né le 17 juillet 1702, fils de Claude"
+        },
+        {
+          "id": "anne-jasseron",
+          "status": "geneanet-probable",
+          "source": "Mêmes arbres : fils d’Anne Jasseron"
+        }
       ]
     },
     {
@@ -709,7 +818,22 @@
         "louise-bied"
       ],
       "spouses": [],
-      "children": []
+      "children": [],
+      "parentLinks": [
+        {
+          "id": "alexis-1702",
+          "status": "tradition",
+          "source": "Faure David-Nillet : Paul, fils d’Alexis, présent au convoi de 1764. Pas d’acte de naissance versé"
+        },
+        {
+          "id": "louise-bied",
+          "status": "geneanet-probable",
+          "source": "Fiche et arbre Faust : mère Louise Bied Chartron"
+        }
+      ],
+      "sources": [
+        "Faure David-Nillet (convoi d’Alexis, 1764)"
+      ]
     },
     {
       "id": "joseph-mollie",
@@ -744,6 +868,18 @@
         "Geneanet lucile1950",
         "Geneanet dubreuil",
         "Geneanet faust3"
+      ],
+      "parentLinks": [
+        {
+          "id": "claude-alexis-pere",
+          "status": "geneanet-probable",
+          "source": "Arbres Lucile et Dubreuil. L’arbre de Faust ne rattache pas Joseph à Claude"
+        },
+        {
+          "id": "anne-jasseron",
+          "status": "geneanet-probable",
+          "source": "Arbres Lucile et Dubreuil : mère Anne Galeroz Jasseron. Faust ne le rattache pas"
+        }
       ]
     },
     {
@@ -768,6 +904,18 @@
       "children": [],
       "sources": [
         "Geneanet dubreuil"
+      ],
+      "parentLinks": [
+        {
+          "id": "joseph-mollie",
+          "status": "geneanet-probable",
+          "source": "Arbre Dubreuil : fils de Joseph et de Mollie. Homonyme du cultivateur né en 1729"
+        },
+        {
+          "id": "therese-mollie",
+          "status": "geneanet-probable",
+          "source": "Arbre Dubreuil : fils de Thérèse Mollie"
+        }
       ]
     },
     {
@@ -792,6 +940,18 @@
       "children": [],
       "sources": [
         "Geneanet dubreuil"
+      ],
+      "parentLinks": [
+        {
+          "id": "joseph-mollie",
+          "status": "geneanet-probable",
+          "source": "Arbre Dubreuil : André, fils de Joseph"
+        },
+        {
+          "id": "therese-mollie",
+          "status": "geneanet-probable",
+          "source": "Arbre Dubreuil : fils de Thérèse Mollie"
+        }
       ]
     },
     {
@@ -822,7 +982,8 @@
       "sources": [
         "Geneanet lucile1950",
         "Geneanet dubreuil"
-      ]
+      ],
+      "parentLinks": []
     },
     {
       "id": "claude-francois",
@@ -862,6 +1023,18 @@
         "Geneanet faust3",
         "Faure David-Nillet (14 enfants)",
         "Jacquet inventaire Aranc 1990 (C.F. Depingon écuyer)"
+      ],
+      "parentLinks": [
+        {
+          "id": "joseph-mollie",
+          "status": "geneanet-probable",
+          "source": "Arbre Dubreuil : Claude François, 1729-1799, fils de Joseph. L’acte de 1789 le nomme comme père d’Augustin, pas comme fils de Joseph"
+        },
+        {
+          "id": "therese-mollie",
+          "status": "geneanet-probable",
+          "source": "Arbre Dubreuil : fils de Thérèse Mollie. Le mariage de 1725 à Vieu est cité, l’acte n’a pas été revu"
+        }
       ]
     },
     {
@@ -888,6 +1061,18 @@
       "sources": [
         "Faure David-Nillet",
         "AD Ain (acte Neyron cité)"
+      ],
+      "parentLinks": [
+        {
+          "id": "claude-francois",
+          "status": "tradition",
+          "source": "Faure David-Nillet : 3e d’environ quatorze enfants de Claude François et de Cattin. L’acte de naissance n’est pas versé"
+        },
+        {
+          "id": "suzanne-cattin",
+          "status": "tradition",
+          "source": "Faure David-Nillet : mère Cattin. L’acte de 1789 nomme Suzanne Geneviève Cattin comme mère d’Augustin, pas d’Antoine François"
+        }
       ]
     },
     {
@@ -911,6 +1096,10 @@
       "children": [
         "augustin-1761",
         "joseph-marie-1787"
+      ],
+      "parentLinks": [],
+      "sources": [
+        "Mariage Aranc 22 VI 1789 (AD Ain LOT2520)"
       ]
     },
     {
@@ -944,6 +1133,18 @@
         "LOT2520 vue 108",
         "Requête 1906",
         "Geneanet faust3"
+      ],
+      "parentLinks": [
+        {
+          "id": "claude-francois",
+          "status": "acte",
+          "source": "Mariage d’Aranc, 22 juin 1789, AD Ain LOT2520 : parents « Sr Claude François de pingon »"
+        },
+        {
+          "id": "suzanne-cattin",
+          "status": "acte",
+          "source": "Même acte : « damoiselle Suzanne Geneviève Cattin »"
+        }
       ]
     },
     {
@@ -977,6 +1178,18 @@
       "sources": [
         "Geneanet faust3",
         "LOT2520 vue 108"
+      ],
+      "parentLinks": [
+        {
+          "id": "claude-fils-alexis",
+          "status": "geneanet-probable",
+          "source": "Arbre Faust. L’acte de 1789 (LOT2520) nomme un père Claude ; la lecture « Pierre » reste ouverte"
+        },
+        {
+          "id": "barbe-besson",
+          "status": "geneanet-probable",
+          "source": "Arbre Faust et lecture de la requête de 1906 (« Besson »), non confirmée lettre à lettre sur le registre"
+        }
       ]
     },
     {
@@ -997,6 +1210,10 @@
       "spouses": [],
       "children": [
         "agathe-pingon"
+      ],
+      "parentLinks": [],
+      "sources": [
+        "AD Ain LOT2520 vue 108 (lecture du père : Claude)"
       ]
     },
     {
@@ -1019,7 +1236,22 @@
         "suzanne-cattin"
       ],
       "spouses": [],
-      "children": []
+      "children": [],
+      "parentLinks": [
+        {
+          "id": "claude-francois",
+          "status": "tradition",
+          "source": "Requête de Belley, 9 mai 1906 : frère d’Augustin, « aurait » été inscrit de Pingon. Les parents sont ceux de la fiche ; le baptême de 1787 n’est pas ouvert"
+        },
+        {
+          "id": "suzanne-cattin",
+          "status": "tradition",
+          "source": "Même requête, même limite : frère d’Augustin, mère non relue sur le registre"
+        }
+      ],
+      "sources": [
+        "Requête Belley 9 V 1906"
+      ]
     },
     {
       "id": "jean-marie",
@@ -1042,6 +1274,22 @@
       ],
       "children": [
         "jean-louis"
+      ],
+      "parentLinks": [
+        {
+          "id": "augustin-1761",
+          "status": "acte",
+          "source": "Requête de Belley, 9 mai 1906 : Jean Marie, fils d’Augustin et d’Agathe, né le 1er prairial an III. Noticia, fiche Pingon (de)"
+        },
+        {
+          "id": "agathe-pingon",
+          "status": "acte",
+          "source": "Même requête : mère Agathe"
+        }
+      ],
+      "sources": [
+        "Requête Belley 9 V 1906",
+        "Noticia fiche Pingon (de)"
       ]
     },
     {
@@ -1062,6 +1310,10 @@
       ],
       "children": [
         "jean-louis"
+      ],
+      "parentLinks": [],
+      "sources": [
+        "Requête Belley 9 V 1906"
       ]
     },
     {
@@ -1088,6 +1340,22 @@
       "children": [
         "jean-aime",
         "jean-julien"
+      ],
+      "parentLinks": [
+        {
+          "id": "jean-marie",
+          "status": "acte",
+          "source": "Requête de 1906 : Jean-Louis, né à Aranc le 25 janvier 1825, fils de Jean Marie. Noticia : 1825-1905"
+        },
+        {
+          "id": "rosalie-bulliod",
+          "status": "acte",
+          "source": "Requête de 1906 : mère Rosalie Bulliod"
+        }
+      ],
+      "sources": [
+        "Requête Belley 9 V 1906",
+        "Noticia fiche Pingon (de)"
       ]
     },
     {
@@ -1109,6 +1377,10 @@
       "children": [
         "jean-aime",
         "jean-julien"
+      ],
+      "parentLinks": [],
+      "sources": [
+        "Requête Belley 9 V 1906"
       ]
     },
     {
@@ -1130,6 +1402,22 @@
       "spouses": [],
       "children": [
         "clement"
+      ],
+      "parentLinks": [
+        {
+          "id": "jean-louis",
+          "status": "acte",
+          "source": "Noticia, fiche Pingon (de) : Jean-Aimé-Élysée, 1854, dans la ligne de Jean-Louis. Requête de 1906 pour la fratrie de Jean-Julien"
+        },
+        {
+          "id": "henriette-brunet",
+          "status": "acte",
+          "source": "Noticia et requête de 1906 : Claudine Henriette Brunet, mère de Jean-Julien et, dans la même ligne, de Jean-Aimé"
+        }
+      ],
+      "sources": [
+        "Noticia fiche Pingon (de)",
+        "Requête Belley 9 V 1906"
       ]
     },
     {
@@ -1164,6 +1452,18 @@
           "kind": "archive"
         },
         "pieces/sources/an-cultes-belley-pingon.md"
+      ],
+      "parentLinks": [
+        {
+          "id": "jean-louis",
+          "status": "acte",
+          "source": "Requête de Belley, 9 mai 1906, et fichier des cultes (AN) : Jean Julien, né à Aranc le 19 novembre 1860, fils de Jean-Louis"
+        },
+        {
+          "id": "henriette-brunet",
+          "status": "acte",
+          "source": "Même requête : mère Henriette Brunet"
+        }
       ]
     },
     {
@@ -1184,6 +1484,13 @@
       "spouses": [],
       "children": [
         "pierre-joseph"
+      ],
+      "parentLinks": [
+        {
+          "id": "jean-aime",
+          "status": "non-prouvé",
+          "source": "La fiche le dit fils de Jean-Aimé. Ni la Noticia ni la requête de 1906 ne le nomment. Aucun acte n’est versé"
+        }
       ]
     },
     {
@@ -1302,6 +1609,13 @@
           "note": "Fondée 1974/75 ; terrain 03 I 1975 (BASIAS).",
           "url": "https://fr.wikipedia.org/wiki/Mecalac"
         }
+      ],
+      "parentLinks": [
+        {
+          "id": "clement",
+          "status": "non-prouvé",
+          "source": "La fiche le dit fils de Clément. Aucun acte d’état civil n’est versé au dossier"
+        }
       ]
     },
     {
@@ -1323,7 +1637,14 @@
         "pierre-joseph"
       ],
       "spouses": [],
-      "children": []
+      "children": [],
+      "parentLinks": [
+        {
+          "id": "pierre-joseph",
+          "status": "non-prouvé",
+          "source": "Fiche familiale : fils de Pierre-Joseph. Aucun acte versé"
+        }
+      ]
     },
     {
       "id": "pierre-1952",
@@ -1363,6 +1684,13 @@
         {
           "label": "Consult - Maître Pierre DE PINGON, droit fiscal",
           "url": "https://consult-legal.fr/avocats/paris/pierre-de-pingon-56711"
+        }
+      ],
+      "parentLinks": [
+        {
+          "id": "pierre-joseph",
+          "status": "non-prouvé",
+          "source": "Fiche familiale : fils de Pierre-Joseph, janvier 1952. Les annuaires professionnels ne nomment pas le père"
         }
       ]
     },
@@ -1432,6 +1760,13 @@
           "url": "https://mediaclip.ina.fr/fr/grc9603308287-la-ligue-savoisienne.html",
           "kind": "news"
         }
+      ],
+      "parentLinks": [
+        {
+          "id": "pierre-joseph",
+          "status": "non-prouvé",
+          "source": "Fiche familiale : fils de Pierre-Joseph, né à Annecy le 7 janvier 1952. Les sources de carrière ne nomment pas le père"
+        }
       ]
     },
     {
@@ -1455,7 +1790,14 @@
       "spouses": [],
       "children": [],
       "links": [],
-      "sources": []
+      "sources": [],
+      "parentLinks": [
+        {
+          "id": "jean-1952",
+          "status": "non-prouvé",
+          "source": "Fiche familiale : fille de Jean. Aucun acte versé"
+        }
+      ]
     },
     {
       "id": "hugues",
@@ -1522,6 +1864,13 @@
           "url": "https://www.uppsatser.se/om/Hugues+de+Pingon/",
           "kind": "wiki"
         }
+      ],
+      "parentLinks": [
+        {
+          "id": "jean-1952",
+          "status": "non-prouvé",
+          "source": "Fiche familiale : fils de Jean, né le 17 mars 1996. Les pages professionnelles ne sont pas un acte de naissance"
+        }
       ]
     },
     {
@@ -1579,6 +1928,18 @@
           "label": "Maison forte de Pingon (La Motte / Chambéry) - arrêt 1779 / monographie",
           "kind": "house"
         }
+      ],
+      "parentLinks": [
+        {
+          "id": "louis-ier",
+          "status": "arrêt-officiel",
+          "source": "Arrêt de 1779, testament de Louis II du 20 mars 1534 : fils d’un autre Louis ; preuves de Malte 27-18bis"
+        },
+        {
+          "id": "bona-gruet",
+          "status": "tradition",
+          "source": "Preuves de Malte, Guichenon 27-18bis : Bona de Gruet, épouse de Louis Ier"
+        }
       ]
     },
     {
@@ -1604,6 +1965,10 @@
         "louis-prangin",
         "antoine-malte-1549",
         "pierre-marie-pingon"
+      ],
+      "parentLinks": [],
+      "sources": [
+        "Treccani DBI (mère d’Emmanuel-Philibert)"
       ]
     },
     {
@@ -1674,6 +2039,18 @@
           "credit": "Ain Bugey Histoire / Manoir du Colombier",
           "url": "https://www.ain-bugey-histoire.com/ain-01/patrimoine-ain-histoire/109-armoiries-dans-l-ain"
         }
+      ],
+      "parentLinks": [
+        {
+          "id": "louis-ii",
+          "status": "tradition",
+          "source": "Treccani DBI et la notice de maison : Louis, fils de Louis II et de Françoise de Chabeu"
+        },
+        {
+          "id": "francoise-chabeu",
+          "status": "tradition",
+          "source": "Treccani DBI : Françoise de Chabeu, mère des enfants du second lit de Louis II"
+        }
       ]
     },
     {
@@ -1723,7 +2100,8 @@
           "url": "pieces/sources/lochieu-armes-pingon-luyrieu-1617.md",
           "kind": "note"
         }
-      ]
+      ],
+      "parentLinks": []
     },
     {
       "id": "emmanuel-philibert",
@@ -1890,6 +2268,18 @@
           "url": "https://commons.wikimedia.org/wiki/File:Pingone_Emanuele_Filiberto._Sindon_Evangelica_Accesserunt_hymni_aliquot,_insignis_bulla_pontificia._Torino,_Eredi_di_Niccol%C3%B2_Bevilaqua,_1581.png",
           "kind": "portrait"
         }
+      ],
+      "parentLinks": [
+        {
+          "id": "louis-ii",
+          "status": "tradition",
+          "source": "Treccani DBI : Emmanuel-Philibert, fils de Louis II"
+        },
+        {
+          "id": "francoise-chabeu",
+          "status": "tradition",
+          "source": "Treccani DBI et Wikipédia : fils de Françoise de Chabeu"
+        }
       ]
     },
     {
@@ -1921,6 +2311,18 @@
           "url": "https://hal.science/hal-04916109/document",
           "kind": "article"
         }
+      ],
+      "parentLinks": [
+        {
+          "id": "emmanuel-philibert",
+          "status": "tradition",
+          "source": "Wikipédia (enfants d’Emmanuel-Philibert et de Philiberte du Breul)"
+        },
+        {
+          "id": "philiberte-du-breul",
+          "status": "tradition",
+          "source": "Wikipédia : Philiberte du Breul, épouse le 23 avril 1560"
+        }
       ]
     },
     {
@@ -1946,7 +2348,8 @@
           "url": "https://hal.science/hal-04916109/document",
           "kind": "article"
         }
-      ]
+      ],
+      "parentLinks": []
     },
     {
       "id": "pierre-marie-pingon",
@@ -1982,6 +2385,18 @@
         "AD Ain H 62 (prieur 1573)",
         "pieces/sources/perrillat-2018-note.md",
         "pieces/sources/renom-maximiser-standing.md"
+      ],
+      "parentLinks": [
+        {
+          "id": "louis-ii",
+          "status": "tradition",
+          "source": "Treccani DBI : Pierre-Marie, fils de Louis II"
+        },
+        {
+          "id": "francoise-chabeu",
+          "status": "tradition",
+          "source": "Treccani DBI : même fratrie, mère Françoise de Chabeu"
+        }
       ]
     },
     {
@@ -2033,6 +2448,18 @@
       "aliases": [
         "Bérard",
         "Beroldus"
+      ],
+      "parentLinks": [
+        {
+          "id": "emmanuel-philibert",
+          "status": "tradition",
+          "source": "Wikipédia : Jean-Bérold, né à Cusy le 4 janvier 1561, fils d’Emmanuel-Philibert"
+        },
+        {
+          "id": "philiberte-du-breul",
+          "status": "tradition",
+          "source": "Wikipédia : fils de Philiberte du Breul"
+        }
       ]
     },
     {
@@ -2064,6 +2491,18 @@
           "url": "https://fr.wikipedia.org/wiki/Emmanuel-Philibert_de_Pingon",
           "kind": "wiki"
         }
+      ],
+      "parentLinks": [
+        {
+          "id": "berard",
+          "status": "tradition",
+          "source": "Wikipédia : Philiberte, fille de Jean-Bérold, épouse Louis de Sales en 1603"
+        },
+        {
+          "id": "charlotte-vautravers",
+          "status": "tradition",
+          "source": "Wikipédia : fille de Charlotte de Vautravers"
+        }
       ]
     },
     {
@@ -2093,6 +2532,18 @@
           "label": "Wikipedia FR - Emmanuel-Philibert de Pingon",
           "url": "https://fr.wikipedia.org/wiki/Emmanuel-Philibert_de_Pingon",
           "kind": "wiki"
+        }
+      ],
+      "parentLinks": [
+        {
+          "id": "emmanuel-philibert",
+          "status": "tradition",
+          "source": "Wikipédia : Louis-Ange, fils d’Emmanuel-Philibert"
+        },
+        {
+          "id": "philiberte-du-breul",
+          "status": "tradition",
+          "source": "Wikipédia : fils de Philiberte du Breul"
         }
       ]
     },
@@ -2131,6 +2582,18 @@
           "url": "http://badigit.comune.bologna.it/stemmi/dettaglio.asp?lettera=1753",
           "kind": "archive"
         }
+      ],
+      "parentLinks": [
+        {
+          "id": "emmanuel-philibert",
+          "status": "tradition",
+          "source": "Wikipédia : Charles-Emmanuel, fils d’Emmanuel-Philibert"
+        },
+        {
+          "id": "philiberte-du-breul",
+          "status": "tradition",
+          "source": "Wikipédia : fils de Philiberte du Breul"
+        }
       ]
     },
     {
@@ -2161,6 +2624,18 @@
           "url": "https://fr.wikipedia.org/wiki/Emmanuel-Philibert_de_Pingon",
           "kind": "wiki"
         }
+      ],
+      "parentLinks": [
+        {
+          "id": "emmanuel-philibert",
+          "status": "tradition",
+          "source": "Wikipédia : Françoise, fille d’Emmanuel-Philibert"
+        },
+        {
+          "id": "philiberte-du-breul",
+          "status": "tradition",
+          "source": "Wikipédia : fille de Philiberte du Breul"
+        }
       ]
     },
     {
@@ -2190,6 +2665,18 @@
           "label": "Wikipedia FR - Emmanuel-Philibert de Pingon",
           "url": "https://fr.wikipedia.org/wiki/Emmanuel-Philibert_de_Pingon",
           "kind": "wiki"
+        }
+      ],
+      "parentLinks": [
+        {
+          "id": "emmanuel-philibert",
+          "status": "tradition",
+          "source": "Wikipédia : Claudine-Lucrèce, fille d’Emmanuel-Philibert"
+        },
+        {
+          "id": "philiberte-du-breul",
+          "status": "tradition",
+          "source": "Wikipédia : fille de Philiberte du Breul"
         }
       ]
     },
@@ -2222,6 +2709,18 @@
           "url": "https://fr.wikipedia.org/wiki/Emmanuel-Philibert_de_Pingon",
           "kind": "wiki"
         }
+      ],
+      "parentLinks": [
+        {
+          "id": "emmanuel-philibert",
+          "status": "tradition",
+          "source": "Wikipédia : Marguerite, née le 8 novembre 1562, fille d’Emmanuel-Philibert"
+        },
+        {
+          "id": "philiberte-du-breul",
+          "status": "tradition",
+          "source": "Wikipédia : fille de Philiberte du Breul"
+        }
       ]
     },
     {
@@ -2253,7 +2752,8 @@
           "url": "https://fr.wikipedia.org/wiki/Emmanuel-Philibert_de_Pingon",
           "kind": "wiki"
         }
-      ]
+      ],
+      "parentLinks": []
     },
     {
       "id": "philiberte-du-breul",
@@ -2290,7 +2790,8 @@
           "url": "https://fr.wikipedia.org/wiki/Emmanuel-Philibert_de_Pingon",
           "kind": "wiki"
         }
-      ]
+      ],
+      "parentLinks": []
     },
     {
       "id": "ayme",
@@ -2328,6 +2829,18 @@
         {
           "label": "Inventaire Cusy / monographie familiale",
           "kind": "archive"
+        }
+      ],
+      "parentLinks": [
+        {
+          "id": "berard",
+          "status": "tradition",
+          "source": "Notice de maison et Wikipédia : Aymé, né en 1592, fils de Jean-Bérold"
+        },
+        {
+          "id": "charlotte-vautravers",
+          "status": "tradition",
+          "source": "Wikipédia : fils de Charlotte de Vautravers"
         }
       ]
     },
@@ -2426,6 +2939,18 @@
           "note": "ABIS Belley 2014 - bail 1779, Cottin 1818 autour de l’extinction.",
           "url": "http://abisbelley.blogspot.com/2014/08/a-propos-de-la-tuilerie-de-la-paliere.html"
         }
+      ],
+      "parentLinks": [
+        {
+          "id": "hiacynthe-sallenoves",
+          "status": "acte",
+          "source": "Inventaire 1E2328 : contrat de 1773, Aimé-Vincent-Gaspard, fils de feu Hiacynthe"
+        },
+        {
+          "id": "louise-malyvert",
+          "status": "acte",
+          "source": "Inventaire 1E2328 : même contrat, fils de Louise-Catherine de Malyvert"
+        }
       ]
     },
     {
@@ -2462,6 +2987,18 @@
         "Geneanet dubreuil",
         "Geneanet faust3",
         "Faure David-Nillet (Antoine 1680)"
+      ],
+      "parentLinks": [
+        {
+          "id": "jean-antoine-pingon",
+          "status": "geneanet-probable",
+          "source": "Arbres Lucile, Dubreuil et Faust. Les registres paroissiaux qui nommeraient le père manquent encore au dossier"
+        },
+        {
+          "id": "anne-morrier",
+          "status": "geneanet-probable",
+          "source": "Mêmes arbres : Anne Morrier, mère d’Étienne. Mariage de 1644 au contrat Rivat, non lu"
+        }
       ]
     },
     {
@@ -2488,7 +3025,8 @@
       "sources": [
         "AD Ain 3 E 1774 (Rivat)",
         "Geneanet"
-      ]
+      ],
+      "parentLinks": []
     },
     {
       "id": "jean-pingon-1532",
@@ -2511,7 +3049,8 @@
       "children": [],
       "sources": [
         "à sourcer"
-      ]
+      ],
+      "parentLinks": []
     },
     {
       "id": "jean-antoine-pingon",
@@ -2547,6 +3086,13 @@
         "AD Ain 3 E 1774–1775 (Rivat)",
         "Ain Bugey Histoire - Saint-Michel 1655",
         "Geneanet"
+      ],
+      "parentLinks": [
+        {
+          "id": "jean-pigoz",
+          "status": "geneanet-probable",
+          "source": "Arbres colligés Lucile et Dubreuil : Jean, père de Jean-Antoine. Le contrat Rivat (AD Ain 3 E 1774) n’est pas lu et ne ferme pas ce père"
+        }
       ]
     },
     {
@@ -2576,7 +3122,8 @@
       "sources": [
         "Geneanet lucile1950",
         "Geneanet dubreuil"
-      ]
+      ],
+      "parentLinks": []
     },
     {
       "id": "felix-pigoz",
@@ -2601,6 +3148,18 @@
       "children": [],
       "sources": [
         "Geneanet dubreuil"
+      ],
+      "parentLinks": [
+        {
+          "id": "jean-antoine-pingon",
+          "status": "geneanet-probable",
+          "source": "Arbre Dubreuil : Félix, fils de Jean-Antoine"
+        },
+        {
+          "id": "anne-morrier",
+          "status": "geneanet-probable",
+          "source": "Arbre Dubreuil : fils d’Anne Morrier"
+        }
       ]
     },
     {
@@ -2626,6 +3185,18 @@
       "sources": [
         "Geneanet dubreuil",
         "Geneanet db8912"
+      ],
+      "parentLinks": [
+        {
+          "id": "jean-antoine-pingon",
+          "status": "geneanet-probable",
+          "source": "Arbre Dubreuil : Joseph, frère d’Étienne, fils de Jean-Antoine"
+        },
+        {
+          "id": "anne-morrier",
+          "status": "geneanet-probable",
+          "source": "Arbre Dubreuil : fils d’Anne Morrier"
+        }
       ]
     },
     {
@@ -2657,6 +3228,18 @@
         "Faure David-Nillet",
         "Geneanet dubreuil",
         "ain-bugey-histoire (vicaire 1736)"
+      ],
+      "parentLinks": [
+        {
+          "id": "etienne-pingon",
+          "status": "tradition",
+          "source": "Faure David-Nillet : Antoine, né le 28 février 1680 à Aranc, fils d’Estienne, laboureur. Compilation, pas le registre versé"
+        },
+        {
+          "id": "jeanne-naillod",
+          "status": "geneanet-probable",
+          "source": "Arbre Dubreuil : frère de Claude, donc fils de Nalliod. Faure nomme le père, pas la mère"
+        }
       ]
     },
     {
@@ -2681,7 +3264,8 @@
       "children": [],
       "sources": [
         "Geneanet dubreuil"
-      ]
+      ],
+      "parentLinks": []
     },
     {
       "id": "antoine-malte-1549",
@@ -2725,6 +3309,18 @@
           "url": "https://www.treccani.it/enciclopedia/filiberto-pingone_(Dizionario-Biografico)/",
           "kind": "wiki"
         }
+      ],
+      "parentLinks": [
+        {
+          "id": "louis-ii",
+          "status": "tradition",
+          "source": "Preuves de Malte, 1548-1549, et Treccani : Antoine, fils de Louis II"
+        },
+        {
+          "id": "francoise-chabeu",
+          "status": "tradition",
+          "source": "Preuves de Malte et Treccani : mère Françoise de Chabeu"
+        }
       ]
     },
     {
@@ -2752,7 +3348,8 @@
       "sources": [
         "Geneanet lucile1950",
         "Geneanet faust3"
-      ]
+      ],
+      "parentLinks": []
     },
     {
       "id": "claude-alexis-pere",
@@ -2787,6 +3384,18 @@
         "Geneanet lucile1950",
         "Geneanet dubreuil",
         "Geneanet faust3"
+      ],
+      "parentLinks": [
+        {
+          "id": "etienne-pingon",
+          "status": "geneanet-probable",
+          "source": "Arbres Lucile et Dubreuil : Claude, né en 1668, fils d’Étienne"
+        },
+        {
+          "id": "jeanne-naillod",
+          "status": "geneanet-probable",
+          "source": "Mêmes arbres : fils de Jeanne Antoinette Nalliod"
+        }
       ]
     },
     {
@@ -2815,7 +3424,8 @@
       "sources": [
         "Geneanet lucile1950",
         "Geneanet faust3"
-      ]
+      ],
+      "parentLinks": []
     },
     {
       "id": "louise-bied",
@@ -2838,7 +3448,8 @@
       ],
       "sources": [
         "Geneanet faust3"
-      ]
+      ],
+      "parentLinks": []
     },
     {
       "id": "claude-fils-alexis",
@@ -2864,6 +3475,18 @@
       ],
       "sources": [
         "Geneanet faust3"
+      ],
+      "parentLinks": [
+        {
+          "id": "alexis-1702",
+          "status": "geneanet-probable",
+          "source": "Arbre Faust : Claude, fils d’Alexis et de Louise Bied, père d’Agathe"
+        },
+        {
+          "id": "louise-bied",
+          "status": "geneanet-probable",
+          "source": "Arbre Faust : fils de Louise Bied"
+        }
       ]
     },
     {
@@ -2891,6 +3514,18 @@
       "sources": [
         "Geneanet faust3",
         "Jacquet inventaire Aranc 1990"
+      ],
+      "parentLinks": [
+        {
+          "id": "claude-francois",
+          "status": "geneanet-probable",
+          "source": "Arbre Faust : frère d’Augustin. Jacquet (1990) cite un J. B. Pingon, juge de paix, comme candidat d’identité, pas comme une filiation"
+        },
+        {
+          "id": "suzanne-cattin",
+          "status": "geneanet-probable",
+          "source": "Arbre Faust : même fratrie"
+        }
       ]
     },
     {
@@ -2915,6 +3550,18 @@
       "children": [],
       "sources": [
         "Geneanet faust3"
+      ],
+      "parentLinks": [
+        {
+          "id": "claude-francois",
+          "status": "geneanet-probable",
+          "source": "Arbre Faust : frère d’Augustin"
+        },
+        {
+          "id": "suzanne-cattin",
+          "status": "geneanet-probable",
+          "source": "Arbre Faust : même fratrie"
+        }
       ]
     },
     {
@@ -2939,6 +3586,18 @@
       "children": [],
       "sources": [
         "Geneanet faust3"
+      ],
+      "parentLinks": [
+        {
+          "id": "claude-francois",
+          "status": "geneanet-probable",
+          "source": "Arbre Faust : sœur d’Augustin"
+        },
+        {
+          "id": "suzanne-cattin",
+          "status": "geneanet-probable",
+          "source": "Arbre Faust : même fratrie"
+        }
       ]
     },
     {
@@ -2961,6 +3620,18 @@
       "children": [],
       "sources": [
         "Geneanet faust3"
+      ],
+      "parentLinks": [
+        {
+          "id": "augustin-1761",
+          "status": "geneanet-probable",
+          "source": "Arbre Faust : Mamert, fils d’Augustin et d’Agathe. Absent de la requête de 1906"
+        },
+        {
+          "id": "agathe-pingon",
+          "status": "geneanet-probable",
+          "source": "Arbre Faust : fils d’Agathe"
+        }
       ]
     },
     {
@@ -2983,6 +3654,18 @@
       "children": [],
       "sources": [
         "Geneanet faust3"
+      ],
+      "parentLinks": [
+        {
+          "id": "augustin-1761",
+          "status": "geneanet-probable",
+          "source": "Arbre Faust : Jean Claude, fils d’Augustin"
+        },
+        {
+          "id": "agathe-pingon",
+          "status": "geneanet-probable",
+          "source": "Arbre Faust : fils d’Agathe"
+        }
       ]
     },
     {
@@ -3009,7 +3692,8 @@
       "sources": [
         "Geneanet faust3",
         "Requête 1906"
-      ]
+      ],
+      "parentLinks": []
     },
     {
       "id": "henry-aix-1225",
@@ -3040,7 +3724,8 @@
       "children": [
         "nicolas-aix"
       ],
-      "parents": []
+      "parents": [],
+      "parentLinks": []
     },
     {
       "id": "catherine-oraison",
@@ -3067,7 +3752,8 @@
       "children": [
         "nicolas-aix"
       ],
-      "parents": []
+      "parents": [],
+      "parentLinks": []
     },
     {
       "id": "nicolas-aix",
@@ -3095,6 +3781,18 @@
       "spouses": [],
       "children": [
         "bermond-aix-1332"
+      ],
+      "parentLinks": [
+        {
+          "id": "henry-aix-1225",
+          "status": "tradition",
+          "source": "Guichenon H 97, pièce 27-23 (Henry, citoyen d’Aix en 1225, père de Nicolas)"
+        },
+        {
+          "id": "catherine-oraison",
+          "status": "tradition",
+          "source": "Guichenon H 97, pièce 27-23 (Catherine d’Oraison, épouse en 1239)"
+        }
       ]
     },
     {
@@ -3130,6 +3828,13 @@
         "louis-fils-bermond",
         "peyret-fils-bermond",
         "honorat-provence"
+      ],
+      "parentLinks": [
+        {
+          "id": "nicolas-aix",
+          "status": "tradition",
+          "source": "Guichenon H 97, pièce 27-23 (Nicolas entre Henry et Bermond)"
+        }
       ]
     },
     {
@@ -3156,7 +3861,14 @@
         "bermond-aix-1332"
       ],
       "spouses": [],
-      "children": []
+      "children": [],
+      "parentLinks": [
+        {
+          "id": "bermond-aix-1332",
+          "status": "arrêt-officiel",
+          "source": "Arrêt de 1779, citant la vente Germi du 9 janvier 1337 : Louis, fils de Bermond. L’original n’est pas en ligne"
+        }
+      ]
     },
     {
       "id": "peyret-fils-bermond",
@@ -3182,7 +3894,14 @@
         "bermond-aix-1332"
       ],
       "spouses": [],
-      "children": []
+      "children": [],
+      "parentLinks": [
+        {
+          "id": "bermond-aix-1332",
+          "status": "arrêt-officiel",
+          "source": "Arrêt de 1779, citant la vente Germi du 9 janvier 1337 : Peyret, fils de Bermond. L’original n’est pas en ligne"
+        }
+      ]
     },
     {
       "id": "honorat-provence",
@@ -3210,7 +3929,14 @@
         "bermond-aix-1332"
       ],
       "spouses": [],
-      "children": []
+      "children": [],
+      "parentLinks": [
+        {
+          "id": "bermond-aix-1332",
+          "status": "tradition",
+          "source": "Guichenon H 97, pièce 27-23 (Honorat, branche provençale, mort sans enfants)"
+        }
+      ]
     },
     {
       "id": "jean-1295",
@@ -3234,7 +3960,8 @@
       ],
       "parents": [],
       "spouses": [],
-      "children": []
+      "children": [],
+      "parentLinks": []
     },
     {
       "id": "guillaume-pingon",
@@ -3259,7 +3986,8 @@
       ],
       "parents": [],
       "spouses": [],
-      "children": []
+      "children": [],
+      "parentLinks": []
     },
     {
       "id": "amad-rhodes-1463",
@@ -3284,7 +4012,8 @@
       ],
       "parents": [],
       "spouses": [],
-      "children": []
+      "children": [],
+      "parentLinks": []
     },
     {
       "id": "nicol-malte-tradition",
@@ -3308,7 +4037,8 @@
       ],
       "parents": [],
       "spouses": [],
-      "children": []
+      "children": [],
+      "parentLinks": []
     },
     {
       "id": "pierre-ayeul-malte",
@@ -3336,7 +4066,8 @@
       "children": [
         "louis-ier"
       ],
-      "parents": []
+      "parents": [],
+      "parentLinks": []
     },
     {
       "id": "girarde-rovenor",
@@ -3362,7 +4093,8 @@
       "children": [
         "louis-ier"
       ],
-      "parents": []
+      "parents": [],
+      "parentLinks": []
     },
     {
       "id": "louis-ier",
@@ -3408,6 +4140,18 @@
       ],
       "children": [
         "louis-ii"
+      ],
+      "parentLinks": [
+        {
+          "id": "pierre-ayeul-malte",
+          "status": "tradition",
+          "source": "Guichenon H 97, pièce 27-18bis (preuves de Malte, 1548-1549) : aïeul Pierre. Ce n’est pas le secrétaire d’Aranc ; la fiche ne ferme pas l’identification"
+        },
+        {
+          "id": "girarde-rovenor",
+          "status": "tradition",
+          "source": "Guichenon H 97, pièce 27-18bis : Girarde du Rovenor, épouse de cet aïeul Pierre"
+        }
       ]
     },
     {
@@ -3434,7 +4178,8 @@
       "children": [
         "louis-ii"
       ],
-      "parents": []
+      "parents": [],
+      "parentLinks": []
     },
     {
       "id": "suzanne-montmayeur",
@@ -3459,7 +4204,8 @@
         "ayme"
       ],
       "children": [],
-      "parents": []
+      "parents": [],
+      "parentLinks": []
     },
     {
       "id": "jacques-sylvestre-cusy",
@@ -3486,7 +4232,14 @@
         "ayme"
       ],
       "spouses": [],
-      "children": []
+      "children": [],
+      "parentLinks": [
+        {
+          "id": "ayme",
+          "status": "tradition",
+          "source": "Fiche : fils d’Aymé, baron de Cusy. Blasonario (écartelé, 1689) et Foras sont cités pour le titre ; Foras n’est pas lu. Aucun acte de filiation n’est versé"
+        }
+      ]
     },
     {
       "id": "antoine-francois-annecy",
@@ -3510,7 +4263,8 @@
       ],
       "parents": [],
       "spouses": [],
-      "children": []
+      "children": [],
+      "parentLinks": []
     },
     {
       "id": "antoinette-pingon-1439",
@@ -3540,7 +4294,8 @@
       ],
       "parents": [],
       "spouses": [],
-      "children": []
+      "children": [],
+      "parentLinks": []
     },
     {
       "id": "nicolas-pingon-macon",
@@ -3563,7 +4318,8 @@
       ],
       "parents": [],
       "spouses": [],
-      "children": []
+      "children": [],
+      "parentLinks": []
     },
     {
       "id": "claude-saint-romain-1778",
@@ -3588,7 +4344,8 @@
       ],
       "parents": [],
       "spouses": [],
-      "children": []
+      "children": [],
+      "parentLinks": []
     },
     {
       "id": "charlotte-pingon-dole-1700",
@@ -3611,7 +4368,8 @@
       ],
       "parents": [],
       "spouses": [],
-      "children": []
+      "children": [],
+      "parentLinks": []
     },
     {
       "id": "jeanne-pingon-falletans-1749",
@@ -3635,7 +4393,8 @@
       ],
       "parents": [],
       "spouses": [],
-      "children": []
+      "children": [],
+      "parentLinks": []
     },
     {
       "id": "antoine-francois-annecy-clouterie",
@@ -3720,7 +4479,8 @@
           "note": "Reconstruite 1567 (Suchet) ; clouterie XVIIe ; contrefort 1686.",
           "url": "https://www.tourisme-annecy.net/maison-pingon.html"
         }
-      ]
+      ],
+      "parentLinks": []
     },
     {
       "id": "louis-1828",
@@ -3751,7 +4511,8 @@
         },
         "pieces/sources/an-cultes-belley-pingon.md",
         "pieces/sources/baux-nobiliaire-ain-1864-pingon.md"
-      ]
+      ],
+      "parentLinks": []
     }
   ],
   "focusLine": [
@@ -4495,5 +5256,51 @@
       "Prénom de l'épouse d'Augustin côté père : le dossier cite la requête « Geneviève Suzanne Cattin » et l'acte collationné « Suzanne Geneviève Cattin ». Variante d'ordre des prénoms.",
       "Enfants du second lit de Claude (Louis 1710, Angélique 1711, Luce 1714–1785, Félicité 1716, Charlotte 1717–1773, Denis 1719, Chrisostome 1721) : années dans la notice de Marie Savey, sans fiche propre. Affichés comme cités, pas comme personnes du graphe."
     ]
-  }
+  },
+  "bridges": [
+    {
+      "id": "pont-bermond-pierre",
+      "kind": "generation",
+      "label": "Génération(s) inconnue(s)",
+      "from": "bermond-aix-1332",
+      "to": "pierre-damoiseau",
+      "insert": true,
+      "status": "arrêt-officiel",
+      "layoutYear": 1368,
+      "source": "L’arrêt de 1779 dit Pierre Ier fils de Bermond d’Aix. La plaque de 1560 appelle Louis Ier arrière-arrière-petit-fils du chevalier Bermond et petit-fils de Pierre : une génération au moins n’y est pas nommée. Ce jalon n’est pas une personne."
+    },
+    {
+      "id": "pont-pierre-louis",
+      "kind": "generation",
+      "label": "Génération(s) inconnue(s)",
+      "from": "pierre-secretaire",
+      "to": "louis-ier",
+      "insert": false,
+      "status": "arrêt-officiel",
+      "layoutYear": 1428,
+      "source": "Le testament de Louis II (20 mars 1534), selon l’arrêt de 1779, remonte jusqu’à Pierre le secrétaire. La plaque de 1560 dit Louis Ier petit-fils de Pierre. Le Pierre aïeul des preuves de Malte, époux de Girarde du Rovenor, reste un autre homme : la fiche ne confond pas les deux."
+    },
+    {
+      "id": "pont-1437-1644",
+      "kind": "gap",
+      "label": "Générations inconnues, 1437–1644",
+      "from": "francois-1424",
+      "to": "jean-pigoz",
+      "insert": false,
+      "status": "non-prouvé",
+      "layoutYear": 1540,
+      "source": "Aucun acte ne joint François d’Aranc, ni Antoine son fils (contrat du 3 janvier 1437), à Jean, que les seuls arbres colligés donnent pour père de Jean-Antoine. La lacune reste ouverte. L’arrêt de 1779 place la postérité de François à Dôle, pas dans la lignée restée à Aranc."
+    },
+    {
+      "id": "pont-dole",
+      "kind": "claimant",
+      "label": "Générations inconnues vers Dôle",
+      "from": "francois-1424",
+      "to": "jean-baptiste-etrepigney",
+      "insert": false,
+      "status": "arrêt-officiel",
+      "layoutYear": 1560,
+      "source": "L’arrêt de 1779 dit que la postérité de François subsiste à Dôle. Il ne nomme personne entre Antoine et les Pingon de Dôle du XVIIIe siècle. Jean-Baptiste est le père nommé au baptême de Claude-Antoine à Étrepigney en 1698 (inventaire 1E2328). L’arrêt ne l’identifie pas."
+    }
+  ]
 }
