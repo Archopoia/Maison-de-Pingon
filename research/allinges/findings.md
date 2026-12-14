@@ -106,3 +106,111 @@ Coûts : pas de devis demandé. Les reproductions AD sont sur tarif du service (
 ## 4. Ce qui a été versé au site
 
 `chapitres.html#allinges` : Foras (pas de Pingon dans la notice ; H 191 / H 196 pour les Arestel), chaîne du château de Pingon distincte de Larringes, arbre Montfalcon 1 J 124, mission de 1594 et mariage de 1603 sans présence dans la seigneurie. Fiche `philiberte-pingon-sales` : la forteresse, et l’absence d’acte. Pas de personne ajoutée à l’arbre : aucun père, aucune épouse, aucun fief nouveau.
+
+## 5. Second tour, 14 décembre 2026 — Burgondes, Rodolphiens, Arbor, toponymie
+
+Ne reprend pas les §§ 1 à 4. Livres de Pingon lus sur les exemplaires Internet Archive (OCR Google Books), pas sur un collationné. Une graphie très abîmée a pu passer. Les chaînes cherchées : `Aling`, `Alling`, `Chablas`, `Burgund`, `Berold`.
+
+### 5.1 Ce que Pingon imprime sur Bérold, la Bourgogne et le Chablais — documenté (ces deux exemplaires)
+
+| Livre | Exemplaire | Ce qui y est |
+|--|--|--|
+| *Inclytorum Saxoniae Sabaudiaeque principum arbor gentilitia*, Turin, héritiers de Nicolò Bevilacqua, 1581 | [IA `bub_gb_NhIteNbmImMC`](https://archive.org/details/bub_gb_NhIteNbmImMC) | Article **Beroldus**, fils de Hugues duc de Saxe, aussi Geroldus ou Birtoid, marquis de Saxe lu sur des monnaies, né à Magdebourg, neveu d’Otton III. Envoyé quand Boson, roi d’Arles, et les Genevois pressent l’empereur. Rodolphe, roi de Bourgogne, le fait prorex du royaume d’Arles après la mort de Boson sans enfants. Il refuse la fable : exile par l’oncle Otton, et meurtre de la fille d’un comte de Mont surprise en adultère. Ces comtes de Mont, écrit-il, n’existaient pas en ce temps. **Humbertus**, fils, né en Saxe. À la mort de Rodolphe sans héritier, il remet à Conrad une part du royaume de Bourgogne, avec la Savoie. Le même article lui donne les Chablaisiens (*Chablasios*), Agaune, et les églises de Sion. Les princes suivants portent *dux Chablasii*. |
+| *Augusta Taurinorum*, 1577, tel que le site le date déjà | [IA `bub_gb_wCS9sGpHP2QC`](https://archive.org/details/bub_gb_wCS9sGpHP2QC), pages de titre courant 30–32 | Même Bérold. **1013** : il est auprès d’Henri contre Arduin. **1014** : prince de Savoie et de Maurienne, avec Humbert, qui épouse Adélaïde. Après l’extinction du royaume de Bourgogne ou d’Arles au dernier Rodolphe, Humbert est dit comte de Savoie et de Maurienne. **1027** : Conrad le laisse administrateur à Turin et lui donne les sceptres comtaux de Savoie et de Maurienne. Le titre *dux Chablasii* revient plus loin dans les annales, pour les princes. |
+
+**Allinges.** Zéro dans les deux OCR, sous `Aling` / `Alling`. Le Chablais de ces livres est un pays et un titre ducal, pas la seigneurie d’Allinges, pas un château, pas un fief Pingon.
+
+**La maison.** Ces pages donnent Bérold aux ducs. Elles ne le donnent pas aux Pingon. La souche retenue reste Aix. Le prénom Jean-Bérold est déjà sur le site comme prénom des souverains. Les années de l’*Arbor* (naissance, mort) sont trop cassées par l’OCR pour être recopiées. Celles de l’*Augusta*, en `Anno Christi`, se lisent.
+
+**La légende courante, à côté.** [Wikipédia, Maison de Savoie](https://fr.wikipedia.org/wiki/Maison_de_Savoie) résume une origine saxonne fabriquée par Cabaret, puis un Bérold exilé pour avoir tué la femme de l’empereur. L’*Arbor* raconte un autre récit, et il écarte nommément la fable de l’exil et du meurtre de la fille du comte de Mont. On ne fait pas dire à Pingon la version de l’encyclopédie.
+
+**Sindon evangelica.** Non rouverte ce tour.
+
+### 5.2 Le lieu et le lignage d’Allinges avant les châteaux — secondaire (chapitre de 2025 lu ; actes non rouverts)
+
+Laurent D’Agostino et Christophe Guffond (dir.), *Les châteaux des Allinges (Haute-Savoie)*, Lyon, Alpara / MOM Éditions, 2025, [chapitre 2](https://books.openedition.org/alpara/8816), [doi:10.4000/152oy](https://doi.org/10.4000/152oy). Le nom Pingon : **zéro** dans ce chapitre.
+
+| Fait | Confiance | Source dans le chapitre |
+|--|--|--|
+| Fin Xe ou début XIe : Burchard, archevêque de Lyon et abbé de Saint-Maurice, précaire à Vuibold, deux manses *in Alingo* et une vigne près de l’église | secondaire | Lullin et Le Fort, *Régeste genevois*, 1866, p. 48 |
+| 1011 : Rodolphe, roi de Bourgogne, donne un fief à *Auctanis* (Ottans, près de Martigny) | secondaire | Payot 2001, cité au fil du texte. Le titre complet de Payot n’est pas dans l’extrait lu |
+| L’acte ne porte pas le nom d’Allinges. Foras l’attribue à Roscelin | secondaire, et la réserve est dans la note | Note 7 : archives de Saint-Maurice, **CHA 1/1/005**. « L’acte ne porte pas le nom d’Allinges, qui est attribué à Roscelin par Foras. » |
+| Foras, 1863, p. 24–27, rassemble les premières mentions sans toujours dire d’où viennent les actes : Richard, 909, échange avec Conrad roi de Bourgogne (villa *Magalosis*, non localisée) ; Richard, 984, échange avec Saint-Maurice ; Aymon, 998, qualifié seigneur d’Allinges | secondaire, avec l’avertissement du chapitre | Foras 1863 : 24–27, via le chapitre. Les pages 24–27 n’ont pas été refeuilletées ici (le tour du 12 décembre a lu la notice à partir de la vue 58) |
+| 1073 : testament d’Aymon III au château d’Allinges, sépulture dans l’église. Première mention d’un château dans ce dossier | secondaire | même dossier Foras, repris par le chapitre |
+| Les deux châteaux ne sont clairement attestés comme deux sites qu’au milieu du XIIIe siècle | secondaire | chapitre, § 2.2.2 |
+| Armes | déjà au § 1.2 | gueules, croix d’or. Pas d’écartelé Pingon |
+
+Le fief de 1011 est en Valais, à Ottans. Ce n’est pas une donation du château d’Allinges, et le nom de la famille est une attribution de Foras, pas le mot de l’acte.
+
+Biens anciens du lignage, selon le même chapitre : Valais (Saint-Maurice, Salvan) et rive sud du Léman (Bellerive). Origine valaisanne tenue pour plausible, pas fermée.
+
+### 5.3 Chantiers burgondes et rodolphiens — hypothèse des guides
+
+| Affirmation des notices | Ce qui la porte | Ce que le chapitre de 2025 en fait |
+|--|--|--|
+| Château-Neuf édifié au Xe siècle par Rodolphe II, restauré par Rodolphe III | [Wikipédia, Château d’Allinges-Neuf](https://fr.wikipedia.org/wiki/Ch%C3%A2teau_d%27Allinges-Neuf) ; pages de visite (tourisme Haute-Savoie, chateau-fort-manoir, castles.nl) | **Zéro** occurrence de « Rodolphe II » ou « Rodolphe III ». Le seul Rodolphe du chapitre est le donateur de 1011, pour Ottans. La note 1 de la page Wikipédia du château neuf ne cite qu’une mention de château en **1073** (D’Agostino, Chevalier, Guffond, 2012, p. 75). Elle ne dit pas que Rodolphe a bâti. |
+| Château-Vieux fortifié par les Burgondes au VIe siècle | [Wikipédia, Château d’Allinges-Vieux](https://fr.wikipedia.org/wiki/Ch%C3%A2teau_d%27Allinges-Vieux), note « 2014, p. 72 » (vraisemblablement Guffond, D’Agostino, Ceci, *Mémoires* de l’Académie chablaisienne, LXXIII, 2014, p. 69–131). Le PDF 2014 n’a pas été ouvert | Le mot « Burgondes » comme bâtisseurs : **zéro** dans le chapitre 2. Le chapitre dit : « Les hypothèses évoquées par plusieurs générations d’historiens sont nombreuses et peu étayées. » Question laissée ouverte : y avait-il une résidence avant l’an mil, et lequel des deux sites est le premier. |
+| Abbaye de Saint-Maurice fondée par le roi burgonde Sigismond en 515, biens sur la rive sud du Léman | chapitre, § 2.2, d’après Andenmatten, Ripart et al., 2015 | Cadre. Pas un château d’Allinges au VIe siècle, pas un Pingon |
+
+**Lecture.** Le royaume burgonde de 443–534 et le royaume rodolphien de 888–1032 sont le pays où le nom et, plus tard, le lignage d’Allinges paraissent. Un château donné par Rodolphe III, ou levé par les Burgondes au VIe siècle, n’est pas un fait lu dans le chapitre de 2025.
+
+### 5.4 Toponymie — attesté, reconstruit, hypothèse
+
+**Attesté** (formes, pas le sens). Henry Suter, [glossaire A, article Aleins, Alinges, Allinges](http://henrysuter.ch/glossaires/topoA1.html), page lue le 14 décembre 2026 :
+
+- *in Alingo*, 979–1046 (fourchette, pas une charte datée au jour)
+- *Alingis*, 1138
+- *decanatus Allinges*, 1196
+- *Alingis*, 1210
+- *Cura de Alingio*, vers 1344
+- *Alinges* en 1793 : cette forme est sur [Wikipédia, Allinges](https://fr.wikipedia.org/wiki/Allinges), qui renvoie à Suter. Elle n’est pas dans la fenêtre de l’article Suter lue ici.
+
+Suter groupe aussi : Aleins (Dombes) ; Les Allinges, maison forte à Saint-Quentin-Fallavier (Isère), *fortalicium de Alingiis* au XIVe siècle ; un château d’Allinges à Bourg-Saint-Pierre (Valais), « probablement par transfert » ; Les Alinges au Petit-Bornand ; chemin des Allinges à Chêne-Bourg.
+
+**Reconstruit** (Suter, qui dit « selon Perrenot »). Primitif *\*Alingum*, « chez les Alingi », nom *Alo*, hypocoristique d’*Alethius*, *Alaricus*, *Alamar*, burgonde *\*alls* / germanique *\*alla*, « tout ». **Hypothèse alternative dans le même article** : prénom latin *Alanus*, ethnonyme Alain.
+
+**Autre lecture, imprimée, contestée par le chapitre de 2025.** Gonthier, 1881, p. 8–9, cité par le chapitre : *allinge*, pacage de tous (*all* + *inge* / *ange*), et noyau au hameau de Château-Vieux. Charles Marteaux, 1921, p. 123 : *allianicus*, d’un *Allianus* hypothétique. Le chapitre : « L’étymologie même d’Allinges oppose les auteurs. » Les travaux d’Hubert Bessat, consultés par les auteurs, « n’ont pas apporté d’information complémentaire ». L’archéologie du volume place le centre ancien à l’église actuelle, le long de la route, pas sur la colline des châteaux. Les sépultures du haut Moyen Âge sont au chef-lieu, au Martelet, à Mâcheron, à La Fortune (Barthélemy et al., 1999, p. 100–103, via le chapitre).
+
+**Gros.** [Wikipédia, Allinges](https://fr.wikipedia.org/wiki/Allinges) renvoie la formule *\*Alingum* à Adolphe Gros, *Dictionnaire étymologique des noms de lieu de la Savoie*, La Fontaine de Siloé, 1935 (réimpr. 2004), et à Théophile Perrenot, *La toponymie burgonde*, 1942, **p. 191**. Ni la page de Gros (Google Books `JV-hg4Ul-iEC`, feuillet non ouvert) ni la page 191 de Perrenot n’ont été lues. Suter, lui, attribue la reconstruction à Perrenot et ne cite pas Gros dans l’article lu.
+
+**Jaccard.** Pas de renvoi Jaccard dans l’article Suter sur Allinges. L’*Essai de toponymie* n’a pas été ouvert. Allinges (Haute-Savoie) est hors du cœur « Suisse romande » de Jaccard. **Négatif de consultation, pas une étymologie.**
+
+**Kristol, Dictionnaire toponymique des communes suisses.** Pas d’article trouvé en ligne pour la commune haut-savoyarde : le DTS porte sur les communes suisses. Le château d’Allinges de Bourg-Saint-Pierre est le seul homonyme suisse noté par Suter, et il le dit probablement transféré. **DTS non ouvert.**
+
+**Homonyme valdôtain.** Joseph-Gabriel Rivolin, « Annecy, la Vallée d’Aoste et le royaume des Burgondes », *Nos Alpes*, 22 novembre 2025, reprenant *Le Flambeau*, 2025, n° 3 : [nosalpes.eu](https://nosalpes.eu/fr/2025/11/22/annecy-la-vallee-daoste-et-le-royaume-des-burgondes/). Il appelle « burgonde » un toponyme Allinges de Gressan (lieu-dit, aujourd’hui La Borettaz) et une maison forte d’Aoste. Ce n’est pas la commune du Chablais. Pas de dictionnaire étymologique cité pour ce nom-là. **Hypothèse d’un autre lieu. On ne les fond pas.**
+
+**Pingon.** Le site a déjà, au chapitre Begnins, la reconstruction *\*Binningos* (Perrenot via Suter) et le suffixe *\*-ingos*. Allinges entre dans la même couche de glossaires. Aucune charte ne fait d’un Pingon un Alingi, ni l’inverse. **Hypothèse de forme. Parenté de maison : non lue.**
+
+### 5.5 Alliances, offices, quartiers — rien de neuf sur la maison
+
+Le chapitre de 2025, les deux livres de Pingon, et l’article de Suter ne donnent pas un fief, une rente, un office de châtelain, un mariage, une sépulture ou un quartier d’armes Pingon à Allinges. Les listes de châtelains déjà copiées le 12 décembre (Gonthier, Payraud, via la notice du château neuf) restent sans Pingon. H 191 et H 196 restent non ouverts : c’est toujours là que des quartiers d’alliance se verraient.
+
+### 5.6 Vides de ce tour
+
+- *Sindon evangelica* : non lue au mot Allinges / Chablais / Burgundio.
+- MGH, *Regesta comitum Sabaudiae* : non ouverts. Le cadre 1032 (fin du royaume, Humbert) est celui que Pingon écrit et que la notice « Maison de Savoie » résume. Pas une pièce nouvelle.
+- Gros 1935, article Allinges : page non ouverte.
+- Perrenot 1942, p. 191 : non ouverte (le site le disait déjà pour Begnins).
+- Jaccard ; Kristol DTS : non ouverts, champ peu adapté à la commune 74.
+- Régeste genevois, p. 48, et archives de Saint-Maurice, CHA 1/1/005 : cités, pas photographiés.
+- Foras t. I, p. 24–27 (début de la notice, actes 909–1073) : non refeuilletées.
+- Payot 2001 : titre non relevé dans le chapitre.
+- Académie chablaisienne, t. LXXIII, 2014, p. 72 (la note du « VIe siècle ») : PDF non ouvert. [Notice du tome](https://www.academie-chablaisienne.com/publication/memoires-et-documents-publies-par-lacademie-chablaisienne-tome-73/).
+- Gonthier 1881, p. 8–9 : cité par le chapitre de 2025 ; le livre Gallica reste en 403, comme le 12 décembre.
+
+### 5.7 Pistes qui restent, dans l’ordre
+
+Celles du § 3 tiennent toujours (1 J 124, H 196, H 191, Foras IV, mappes, tabellion, comptes SA 14715–14987). S’y ajoutent :
+
+| Priorité | Où | Quoi |
+|--|--|--|
+| A | Archives de l’abbaye de Saint-Maurice, **CHA 1/1/005** | Lire l’acte de 1011. Dire le nom du bénéficiaire, le lieu *Auctanis*, et confirmer l’absence du mot Allinges. |
+| B | Lullin et Le Fort, *Régeste genevois*, 1866, **p. 48** | La précaire *in Alingo*. Date fine, ou fourchette 979–1046 seulement. |
+| C | Foras t. I, **p. 24–27** (pas seulement les vues 58 et suivantes) | Les actes de 909, 984, 998, 1073, avec la cote que Foras tait ou donne. |
+| D | Gros 1935, s.v. Allinges ; Perrenot 1942, p. 191 | Fermer ou non la reconstruction *\*Alingum* sur la page, pas seulement via Suter. |
+| E | *Mémoires* de l’Académie chablaisienne, LXXIII, 2014, p. 69–131, en particulier p. 72 | Voir si le « VIe siècle burgonde » est une hypothèse des archéologues ou une reprise de Gonthier. |
+| F | *Sindon evangelica* | Même contrôle que l’*Arbor* et l’*Augusta* : Allinges, Chablais, Burgundio. |
+
+### 5.8 Ce qui a été versé au site
+
+`chapitres.html#allinges` : formes *in Alingo*, les deux étymologies imprimées et le *\*Alingum* de Suter, le fief d’Ottans avec la réserve CHA 1/1/005, le testament de 1073, le refus de prendre les chantiers de Rodolphe II / III et du VIe siècle pour des faits, l’*Arbor* et l’*Augusta* (Bérold des ducs, Chablais, Allinges absent). `chapitres.html#hypotheses-lieu` : une phrase, suffixe parallèle, pas une parenté. `chapitres.html#filiberto-historiographe` : la tige saxonne des ducs, renvoyée au chapitre Allinges. Pas de personne, pas de lien père-fils, pas d’armes nouvelles.

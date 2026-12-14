@@ -7,6 +7,7 @@ Mise à jour : 9 déc. 2026, ~12h20 (Europe/Paris) - corpus Personnes = lignée 
 | Source | Lien | Note locale |
 |--------|------|-------------|
 | Allinges / Chablais, 12 XII 2026 | Foras t. I Gallica ; AD74 1 J 124 ; AD Rhône H 191 / H 196 | [`../../research/allinges/findings.md`](../../research/allinges/findings.md) · récit [`chapitres.html#allinges`](../../chapitres.html#allinges). Pas de seigneurie ni de mariage. |
+| Allinges, Burgondes, Arbor, 14 XII 2026 | Suter ; D’Agostino et Guffond 2025 ; Arbor 1581 et Augusta 1577 (IA) | Même relevé, § 5. *in Alingo*, fief d’Ottans 1011 (CHA 1/1/005, le nom n’y est pas), château nommé en 1073. Bérold de Saxe est la tige des ducs. Allinges absent des deux livres. |
 | Hors lignée Pierre-Joseph | inventaire 9 XII 2026 | [`personnes-hors-ligne-pj.md`](personnes-hors-ligne-pj.md) — fiches retirées du corpus public (pompiers, maires, souches parallèles) |
 | Restructuration récit chrono Aix-first | UI 9 XII 2026 | [`archive-journal.html#recit-chrono-aix-2026-12-09`](archive-journal.html#recit-chrono-aix-2026-12-09) · `monographie.html#antiquite` · toast `latest-changes.json` |
 | Voix Emmanuel-Philibert souche Aix + bio maison | instruction 9 XII 2026 | [`voix-filiberto-souche-aix-2026-12-09.md`](voix-filiberto-souche-aix-2026-12-09.md) · AGENTS règle 3 · fiches `#emmanuel-philibert` |
