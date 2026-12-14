@@ -151,15 +151,18 @@
   function yearSpan(p) {
     const b = D.formatDate(p.birth);
     const d = D.formatDate(p.death);
+    const anchor = p.dateDisplay ? D.glossFlag(p.dateDisplay) : "";
     if (inEnglish()) {
       if (b && d) return `born ${b} · died ${d}`;
       if (b) return `born ${b}`;
       if (d) return `died ${d}`;
+      if (anchor) return anchor;
       return "Dates unknown";
     }
     if (b && d) return `° ${b} · † ${d}`;
     if (b) return `° ${b}`;
     if (d) return `† ${d}`;
+    if (anchor) return anchor;
     return "Dates non connues";
   }
 

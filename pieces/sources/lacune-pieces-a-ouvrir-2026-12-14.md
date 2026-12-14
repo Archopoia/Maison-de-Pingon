@@ -2,12 +2,43 @@
 
 Priorité pour densifier 1424–1644, sans fermer la lacune tant que le père n’est pas nommé.
 
+## Troisième passage, les quatre ponts (14 décembre 2026)
+
+| Pont | Grade tenu | Ouvert | Non ouvert |
+|---|---|---|---|
+| A, Claude et Benoît | possible | Inventaire 1E2328 (année absente). Guichenon, *Bresse et Bugey*, scan : pas ces deux noms. Baux, OCR : chapelles, pas Claude ni Benoît. Dénombrements de Prangin : maison titrée | Original 1E2328. Rivat. Barbier |
+| B, Humbert et Amédée | possible | Sommaire Côte-d’Or, série B, **tome III** (le scan `inventairesomma02` ; une note disait tome II). B 8968–8970, puis Veyssie. Liste des officiers, MDSSHA t. 32 : successeur Pierre Veyssie, 1459, aucun Pingon jusqu’à Étienne Clerc, 1530–1533. Testament de Conzié, résumé : pas de femme ni d’enfant du notaire. Chapelle Bollomier dans B 8968, pas Saint-Michel | Originaux B 8968–8972. Minutes d’Amédée. Feuillets de Turin |
+| C, chapelle | faible | Récit 1655 (Ain Bugey Histoire). Baux, les deux chapelles. Jacquet 1990, texte : chapelle 2, autrefois Saint-Michel, lue avec le chœur. Compte de 1457 : Bollomier | Visite imprimée de Neuville. Série G de Lyon. Fondation |
+| D, autre souche | faible | Même liste, même Guichenon, même tome 32 (Cusy, pas une autre maison). Notice vaudoise 1453, *Pierre de Pongin* : autre nom, non versé | Foras IV. Matricules. Terrier d’Aranc. Y |
+
+Personne ajoutée : aucune. Parents inchangés. Grades inchangés. Le compte reste 112.
+
+## Second passage, mêmes formes latines (14 décembre 2026, suite)
+
+| Pièce | Ouverte ? | Ce qu’elle a donné |
+|---|---|---|
+| Gremaud, Vallais, t. VIII, p. 339, [MDR39_02](https://www.shsr.ch/mdr/MDR39_02.html) | Oui, la transcription HTML. Pas le parchemin | 31 août 1446, Sion, Majorie. *Humbertus Pingonis de Poncino*, diocèse de Lyon, habitant de Chambéry, clerc, souscrit. Index : notaire. Même Humbert, hypothèse probable. Pas un père nouveau |
+| Index du t. VII, Pignet Petrus, p. 183 | Oui, l’index | Autre nom. Pas versé |
+| Internet Archive, recherche `text:Pingonis`, `Pingonius`, `Pingonium`, `de Pingonis`, `Pingonet`, `Pingoz`, `Pigoz` | Le moteur a répondu 0. Les notices de titre répondent pour *Pingonii* et *Pingonio* | Ce sont les livres de Philibert (*Arbor*, *Sindon*, *Pro arbore*, *Augusta*). Pas une personne nouvelle. Le plein texte OCR n’est pas dans cet index |
+| Persée, requête Pingonis | La page s’est ouverte. Le facette dit 63 documents. Les notices n’ont pas été lues : elles sont dans le script | Rien versé |
+| Gallica SRU | 403 | Foras IV toujours non lu |
+| Google Books API | 429 | Non lu |
+| MDZ (digitale-sammlungen), requête Pingonius | Mur Anubis | Non lu |
+| FranceArchives, requête Pingonis | Réponse de 242 octets, sans notice | Non lu |
+| Calames 27-23 | Connexion coupée | Déjà colligé. Pas de lecture nouvelle |
+| Matricules de Turin, Pavie, Bologne, Avignon, Montpellier, Bâle, Paris | Registres non ouverts | Aucun étudiant nouveau |
+| Feuillets Prot. 77, 76, 104, 105, 142 | Toujours sans image | Inchangé |
+| Visionneuse AD Ain, Rivat, Barbier, 1E2328 original, B 8968 originaux | Non | Inchangé |
+| B 11874, Nicolas Pingon, prévôt de Mâcon | L’année du rôle n’a pas été retrouvée en ligne | La fiche reste sans millésime |
+
+Personne ajoutée : aucune. Le compte reste 112. Le repère de date sur l’arbre est un affichage : les champs naissance, décès, identifiants et parents ne sont pas réécrits.
+
 ## Atteint ce jour
 
 | Pièce | Ce qu’elle a donné |
 |---|---|
 | Répertoire de Turin, lettre P | Jean, Pierre, Antoine, Humbert, note de 1520. Feuillets non ouverts |
-| Côte-d’Or, inventaire t. II, B 8968–8972 | Humbert, receveur 1457–1459, puis noble fermier de Luyrieux |
+| Côte-d’Or, inventaire série B, tome III (scan parfois dit t. II), B 8968–8972 | Humbert, receveur 1457–1459, puis noble fermier de Luyrieux. Successeur : Pierre Veyssie |
 | MDSSHA t. 32 | Même Humbert ; Amédée, notaire à Poncin, 1er mars 1494 |
 | MDSSHA t. 33 | Symond Pingonis, 15–16 mars 1465, parenté inconnue |
 | Guichenon, Bresse et Bugey | Louis II, petit-fils de Pierre et de Gérarde de Boulte |

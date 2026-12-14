@@ -277,6 +277,10 @@
       const y = yearOfRaw(item.date);
       if (y) years.push(y);
     });
+    if (!years.length && p.layoutYear) {
+      const y = Number(p.layoutYear);
+      if (y) years.push(y);
+    }
     return years.length ? Math.min(...years) : null;
   }
 
@@ -674,7 +678,7 @@
       const person = byId[id];
       const bridge = bridgeById[id];
       const hay = person
-        ? `${displayName(person)} ${person.summary || ""} ${person.birth || ""} ${person.death || ""}`.toLowerCase()
+        ? `${displayName(person)} ${person.summary || ""} ${person.birth || ""} ${person.death || ""} ${person.dateDisplay || ""}`.toLowerCase()
         : `${bridge.label} ${bridge.source}`.toLowerCase();
       return !hay.includes(query);
     }
@@ -866,7 +870,12 @@
   function factRows(p) {
     const places = placesOf(p);
     const rows = [];
-    rows.push([tr("Naissance"), birthText(p) || tr("Non datée"), places.birth || "", tr("La fiche")]);
+    const anchor = p.dateDisplay ? D.glossFlag(p.dateDisplay) : "";
+    if (!birthText(p) && anchor) {
+      rows.push([tr("Repère"), anchor, "", p.dateNote || ""]);
+    } else {
+      rows.push([tr("Naissance"), birthText(p) || tr("Non datée"), places.birth || "", tr("La fiche")]);
+    }
     const refined = (audit().refine || {})[p.id];
     rows.push([
       tr("Décès"),
