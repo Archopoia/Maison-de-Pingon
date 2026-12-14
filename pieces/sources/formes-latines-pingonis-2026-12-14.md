@@ -70,4 +70,6 @@ Le relevé est [`round3-catalogues-2026-12-14.md`](round3-catalogues-2026-12-14.
 | Guido Pingonis | prieur de Villard-Sallet, 23 mars 1494 | Extrait. Prénom dans l’OCR | Hors corpus |
 | Odduardus Pingonis | châtelain, Morand, p. 542 | Extrait. Pas d’année | Hors corpus |
 | Amedeus Pingonis, fils de feu Donatus | Saint-Félix, vers 1515 | Extrait | Hors corpus |
-| Pingonis, syndic | Compte de Chambéry, 1458–1459 | Extrait. Prénom non lu | Pas une fiche. Détail : [`round4-guichenon-curlando-2026-12-14.md`](round4-guichenon-curlando-2026-12-14.md) |
+ | Pingonis, syndic | Compte de Chambéry, 1458–1459 | Extrait. Prénom non lu | Pas une fiche. Détail : [`round4-guichenon-curlando-2026-12-14.md`](round4-guichenon-curlando-2026-12-14.md) |
+| Pingonia | H 97, 27-22, ff. 170r–v, ode funèbre | Image lue | Claudine-Philiberte. Pas une autre maison |
+| Beroldus Pingonius | H 97, 27-23, f. 189r, épitaphe | Image lue | Bérold, baron de Cusy. Pas un homme nouveau |

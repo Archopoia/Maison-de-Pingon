@@ -148,4 +148,19 @@ L’arrêt, 3 janvier 1437 : Antoine, fils de François d’Arant. Curlando : Pi
 
 ### Correction
 
-Le frère Antoine tué en 1551 est le frère de Philibert, fils de Louis II, branche de La Motte. La Vie, dans l’arrêt, le dit. Ce n’est pas une pièce pour Aranc. L’extrait « da Poncin » de 1911 ne l’y met pas.
+Le frère Antoine tué en 1551 est le frère de Philibert, fils de Louis II, branche de La Motte. La Vie, dans l’arrêt, le dit. Ce n’est pas une pièce pour Aranc. L’extrait « da Poncin » de 1911 ne l’y met pas. Le mémoire de 1660 ne dit pas 1551 : il le dit reçu en 1548, preuve du 18 avril 1549, enseveli à Saint-Dominique de Chambéry. La fiche garde 1551.
+
+## Manuscrits Guichenon, transcription (14 décembre 2026)
+
+Les images sont lues. 27-23 est le mémoire de la maison de Cusy, vers 1660, envoyé à Guichenon. 27-21 est le questionnaire signé à Bourg le 10 juillet 1663 et la réponse. 27-22 est des poèmes funèbres. 16-428 est l’arbre d’une page du référendaire. Transcription : [`guichenon-h97-transcription-2026-12-14.md`](guichenon-h97-transcription-2026-12-14.md).
+
+Grades après cette lecture, et pourquoi.
+
+- **A, faible** (était possible). La vente de Benoît dans 1E2328 reste, sans année. Le feuillet 196v nomme Provence, Cusy, Moûtiers, Annecy, La Motte et Prengin. Ni Aranc, ni Claude, ni Benoît. Le silence n’est pas une preuve contraire. Il suffit à ne plus dire possible.
+- **B, faible** (était possible). Le feuillet 182 dit qu’Humbert, fils de Jean, épouse Magdelaine de la Balme en 1452 et « n’eut qu’une fille nommée Janette », mariée en 1488. Pas de notaire Amédée. L’office de Poncin n’est pas dit. Un mémoire noble et tardif peut avoir ignoré une ligne de notaires. Amédée de 1494 reste au dossier. Le trait n’est pas effacé. Il n’est plus une lecture possible de l’écriture de la maison.
+- **C, faible**, et encore affaibli. Aucune chapelle d’Aranc. Les chapelles nommées sont Saint-Dominique à Chambéry, Saint-Pierre-Martyr à Aix, Saint-Georges à Cusy, La Motte. La visite de 1655 et Baux restent, et ils ne disent pas la même chose de Saint-Antoine.
+- **D, possible** (était faible). Le même silence est le contenu de D : en 1660 et en 1663, la maison titrée ne compte pas de branche d’Aranc. Ce n’est pas un père nommé, et ce n’est pas une filiation fermée. Aucun trait n’est dessiné.
+
+Aix est soutenue, en propres mots, par le feuillet 175 (Henry, chevalier et citoyen d’Aix, 1225), le feuillet 177v (Bermond, consul d’Aix), et 16-428 (« Pierre de Pingon venu de Provence »). La famille dit que le chancelierat de Guillaume n’a d’autre preuve qu’une carte en parchemin et l’inventaire de Cusy. On le cite. On n’en retire pas la souche.
+
+Christophle, Jeanne Bolomier et Adriane sont versés, grade mémoire familial vers 1660. Symond n’a pas de fils dans ce mémoire. Jean, fils d’Édouard et de N. de Bonivard, est nommé et n’est le père de personne.

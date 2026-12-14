@@ -1,6 +1,8 @@
 # Quatrième relevé (14 décembre 2026, autre machine)
 
-Ouvert, extrait, ou résumé de moteur : le statut de chaque pièce est celui du relevé. Rien n’a été rouvert ici. Aucune fiche nouvelle. Aucun parent réécrit. Corpus **112**. Grades tenus : A possible, B possible, C faible, D faible. Aix reste la souche du récit.
+Les feuillets ont été lus ensuite. La transcription et les grades finaux sont dans [`guichenon-h97-transcription-2026-12-14.md`](guichenon-h97-transcription-2026-12-14.md). Ce qui suit est l’état de ce relevé-ci, avant cette lecture : notice Calames seulement, grades encore tenus.
+
+Ouvert, extrait, ou résumé de moteur : le statut de chaque pièce est celui du relevé. Rien n’a été rouvert ici. Aucune fiche nouvelle. Aucun parent réécrit. Corpus **112**. Grades tenus à ce stade : A possible, B possible, C faible, D faible. Aix reste la souche du récit.
 
 ## Priorité : Guichenon, H 97, volume 27
 
