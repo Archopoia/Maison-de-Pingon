@@ -22,7 +22,7 @@ Rien, dans ce qui a été lu, ne fait d’un Pingon le seigneur, le châtelain, 
 | Ark cité | [archives.hautesavoie.fr/ark:/67033/a011400141702aYFdrg](https://archives.hautesavoie.fr/ark:/67033/a011400141702aYFdrg) — le 12 décembre 2026 le visualiseur répond « Identifiant Ark inconnu ». La notice FranceArchives, elle, est en ligne. |
 | Rappel | [Wikipédia, Famille de Montfalcon](https://fr.wikipedia.org/wiki/Famille_de_Montfalcon) |
 
-Philibert Pingon naît en 1525. En 1554 il a vingt-neuf ans. Le catalogue lui attribue l’arbre. Le parchemin n’a pas été déroulé : on ne sait pas s’il nomme Allinges, un château, ou seulement la filiation Montfalcon.
+Philibert Pingon naît en 1525. En 1554 il a vingt-neuf ans. Le catalogue lui attribue l’arbre. Le parchemin n’a pas été déroulé : on ne sait pas s’il nomme Allinges, un château, ou seulement la filiation Montfalcon. Le contrôle du 14 décembre 2026 est au § 6 : toujours pas d’image, ark toujours mort.
 
 **Secondaire, à côté.** La même page Wikipédia, d’après l’abbé Jean-François Gonthier, *Les Châteaux et la chapelle des Allinges*, Annecy, impr. J. Niérat, 1881, 136 p. ([Gallica bpt6k6576971c](https://gallica.bnf.fr/ark:/12148/bpt6k6576971c), renvoi de la note à [f123](https://gallica.bnf.fr/ark:/12148/bpt6k6576971c/f123.item)), fait des Montfalcon des châtelains d’**Allinges-Neuf-Thonon** et de la maison forte de Bonnant à plusieurs reprises entre 1490 et 1515. Les comptes de châtellenies sont renvoyés aux Archives de la Savoie. Gallica a répondu 403 : le livre n’a pas été relu. Une des fourchettes imprimées sur Wikipédia (« 1414-1515 ») a l’air d’un glissement pour 1514 : on ne la reprend pas comme date.
 
@@ -39,7 +39,7 @@ Amédée de Foras, *Armorial et nobiliaire de l’ancien duché de Savoie*, t. I
 
 **Documenté.** Les deux maisons ont des preuves de Malte aux Archives du Rhône, et Foras s’en sert pour les armes des Arestel. Ce n’est pas une alliance Pingon–Allinges. L’étoile ajoutée est une brisure Arestel lue dans le dossier Pingon, pas les armes d’Allinges (croix d’or) ni celles de Pingon (fasce d’or).
 
-**Hypothèse.** François-Hyacinthe de Pingon et le commandeur des Feuillets **François-Marie-Hyacinthe** (cartons 1E2394, 48H ; Moréri imprime Marie-Hyacinthe) peuvent être le même homme. H 196 n’a pas été ouvert. On ne ferme pas.
+**Hypothèse, fermée sur le nom au § 6.** François-Hyacinthe de Pingon et le commandeur des Feuillets **François-Marie-Hyacinthe** (cartons 1E2394, 48H ; Moréri imprime Marie-Hyacinthe) peuvent être le même homme. Guigue, 1895, imprime **François-Hyacinthe-Marie** au registre H 96. Le jeu de prénoms est le même. Le jour de la réception, non.
 
 La notice Allinges elle-même, de la vue 58 jusqu’à l’article Arestel, a été cherchée au mot Pingon / Pignon / Cusy : **aucun**. Compey y paraît comme témoin de listes (Jean de Compey, 1410 ; seigneur de Thorens), pas comme un Pingon. Blonay : zéro dans cet intervalle. « Sales » y est Jean de Sales, châtelain en 1442, et une chronique de 1563 : pas le mariage de 1603.
 
@@ -183,7 +183,7 @@ Suter groupe aussi : Aleins (Dombes) ; Les Allinges, maison forte à Saint-Quent
 
 ### 5.5 Alliances, offices, quartiers — rien de neuf sur la maison
 
-Le chapitre de 2025, les deux livres de Pingon, et l’article de Suter ne donnent pas un fief, une rente, un office de châtelain, un mariage, une sépulture ou un quartier d’armes Pingon à Allinges. Les listes de châtelains déjà copiées le 12 décembre (Gonthier, Payraud, via la notice du château neuf) restent sans Pingon. H 191 et H 196 restent non ouverts : c’est toujours là que des quartiers d’alliance se verraient.
+Le chapitre de 2025, les deux livres de Pingon, et l’article de Suter ne donnent pas un fief, une rente, un office de châtelain, un mariage, une sépulture ou un quartier d’armes Pingon à Allinges. Les listes de châtelains déjà copiées le 12 décembre (Gonthier, Payraud, via la notice du château neuf) restent sans Pingon. Les quartiers de Malte, ouverts au § 6 dans Guigue, ne nomment pas Allinges du côté Pingon, ni Pingon du côté Allinges.
 
 ### 5.6 Vides de ce tour
 
@@ -214,3 +214,66 @@ Celles du § 3 tiennent toujours (1 J 124, H 196, H 191, Foras IV, mappes, tabel
 ### 5.8 Ce qui a été versé au site
 
 `chapitres.html#allinges` : formes *in Alingo*, les deux étymologies imprimées et le *\*Alingum* de Suter, le fief d’Ottans avec la réserve CHA 1/1/005, le testament de 1073, le refus de prendre les chantiers de Rodolphe II / III et du VIe siècle pour des faits, l’*Arbor* et l’*Augusta* (Bérold des ducs, Chablais, Allinges absent). `chapitres.html#hypotheses-lieu` : une phrase, suffixe parallèle, pas une parenté. `chapitres.html#filiberto-historiographe` : la tige saxonne des ducs, renvoyée au chapitre Allinges. Pas de personne, pas de lien père-fils, pas d’armes nouvelles.
+
+Le récit public a été resserré ensuite : chartes et étymologie restent ici. Le § 6 est le tour du 14 décembre sur 1 J 124 et les preuves de Malte.
+
+## 6. 1 J 124 et les preuves de Malte — 14 décembre 2026
+
+Les images des registres n’ont pas été ouvertes ici. Le réseau de cette machine coupe le TLS vers `archives.rhone.fr` (`SSL_ERROR_SYSCALL`). Un relais a renvoyé le JPEG de 48H96/09 en binaire corrompu. Ce qui suit est l’inventaire imprimé et l’inventaire en ligne, pas une transcription de la main.
+
+### 6.1 AD74, 1 J 124 — documenté (la notice), le parchemin non lu
+
+Notice relue : [FranceArchives](https://francearchives.gouv.fr/facomponent/04dcd08a0c232c591602a89febc3b2c4a743fd41).
+
+| | |
+|--|--|
+| Titre | Famille de Montfalcon : arbre généalogique dressé par Philibert Pingon |
+| Dates | 1554–1554 |
+| Cote | 1 J 124 |
+| Étendue | un parchemin. Pas d’autre dimension |
+| Personnes | Pingon, Philibert ; Montfalcon (famille de) |
+| Instrument | [1 J, pièces isolées d’origine privée, art. 1–3330](https://francearchives.gouv.fr/findingaid/8ce1a91de1acc1775cf535a616c28f70e4fc5a0c) |
+| Sur le site du dépôt | [notice dans le fonds 1 J](https://archives.hautesavoie.fr/archives/archives/fonds/FRAD074_000000348/lineaire/FRAD074_000000222/open:all/n:253/view:all/page:3?pagination=50) |
+| Numérisation | non. L’ark [a011400141702aYFdrg](https://archives.hautesavoie.fr/ark:/67033/a011400141702aYFdrg) répond encore « Identifiant Ark inconnu » |
+| Communicabilité | la notice ne porte pas de restriction. C’est une pièce de la série J, origine privée : le demander au moment de la réservation |
+
+Aucune édition n’a été trouvée qui transcrive ce parchemin. Butaud et Piétri, *Les enjeux de la généalogie*, citent l’*Arbor* de 1581, pas 1 J 124. Gonthier 1881 n’a pas été rouvert (Gallica 403 au tour du 12 décembre). Mémoires de l’Académie salésienne et de l’Académie chablaisienne : pas de hit sur cette cote.
+
+**Pour l’obtenir, sans que ce dig ait rien demandé au dépôt.**
+
+- Salle : Archives départementales de la Haute-Savoie, 37 bis avenue de la Plaine, 74000 Annecy. Tél. 04 50 33 20 80. [archives.hautesavoie.fr](https://archives.hautesavoie.fr/). Horaires lus sur Service-Public (page modifiée le 11 mars 2026) : lundi 9 h–17 h, mardi 10 h–17 h, mercredi–vendredi 9 h–17 h.
+- Fermeture exceptionnelle, [actualité du dépôt](https://archives.hautesavoie.fr/actualites/bonnes-fetes-de-fin-d-annee-fermeture-exceptionnelle-180) : du 21 au 27 décembre 2026. Hors ces dates, horaires habituels.
+- Réservation : [formulaire](https://archives.hautesavoie.fr/wform/wform/fill/Resa_documents/n:262), préinscription [espace personnel](https://archives.hautesavoie.fr/espace-perso/index/n:315).
+- Reproduction : la page [par correspondance](https://archives.hautesavoie.fr/n/par-correspondance/n:90) ne liste que des actes administratifs (notaires, divorce, hypothèques, succession, enfants placés, matricules, ICPE). Pas de tarif trouvé pour un parchemin généalogique. La question de tarif se pose au formulaire général, [question](https://archives.hautesavoie.fr/wform/wform/fill/general_question/n:274). Elle n’a pas été envoyée.
+- Demande précise : réserver **tout** le parchemin, cote **1 J 124**, « Famille de Montfalcon : arbre généalogique dressé par Philibert Pingon », 1554. Faire dire s’il nomme Allinges, un château, des armes, ou seulement la filiation Montfalcon.
+
+### 6.2 Preuves de Malte — documenté par Guigue 1895 et par l’inventaire en ligne
+
+Georges Guigue, *Inventaire-sommaire des Archives départementales antérieures à 1790. Rhône. Archives ecclésiastiques. Série H. Tome premier, H 1 à H 702. Ordre de Malte. Langue d’Auvergne*, Lyon, 1895. Texte lu sur [Internet Archive, inventairesomma00rhgoog](https://archive.org/details/inventairesomma00rhgoog) (OCR Google, sale sur les chiffres de folios ; les noms recoupés sur l’inventaire propre). L’inventaire en ligne reprend ces analyses et les recote 48H : [PDF](https://archives.rhone.fr/media/cfcbe585-edef-4f4c-8eca-7ebbc221d4df.pdf), notice du fonds [ark 57vzpcrsh8nm](https://archives.rhone.fr/ark:/28729/57vzpcrsh8nm). Auteurs du PDF : Guigue, Faure, Lacour ; reprise par Isabelle Flattot et Juliette Curien-Mangel.
+
+Foras, en 1863, écrit **H. 191** et **H. 196**. Guigue, en 1895, ne donne pas d’article H. 191. Son article **H. 196** est un portefeuille de 1725, « 55 pièces papier ; 9 cachets », lettres au receveur de Caissac. Ce n’est pas les preuves. Les deux hommes que Foras nomme sont dans les registres **H. 94** et **H. 96**, aujourd’hui 48H94 et 48H96. Aucune table de concordance n’a été lue qui égale les numéros de 1863 à ceux de 1895. L’identification est le nom, le dépôt, et la nature de la pièce.
+
+**François-Hyacinthe-Marie de Pingon. Documenté.**
+
+- Guigue, article **H. 96**. Registre in-folio, papier, 530 feuillets (6 arbres sur parchemin, 4 sur papier), 246 cachets. Dates lues 1730–1738 (l’OCR imprime « 19SA-t94S »). Preuves : « François-Hyacinthe-Marie de Pingon (f° 371) ». Blasons, f° 408 : « de Pingon, de Salins, de Polloud, de Rigaud, de Menon, de Buffevant, Alleman, de Michallon, Darestel, d’Hôtel, de Montfalcon, de Puthod, de Beaumont, d’Yvonne, de Bergier, de Prévieux ». L’OCR écrit Henon, Beaumout, Préviens : le PDF propre a Menon, Beaumont, Previeux.
+- Inventaire actuel, **48H96/01**, 530 images : « François Hyacinthe Marie de Pingon (fol. 371) ». Arbre extrait **48H96/09**, deux images, 1730–1738. Notice [ark lgc4jb7s3fmx](https://archives.rhone.fr/ark:/28729/lgc4jb7s3fmx) : « Quartiers : Pingon (de), Salins (de), Polloud (de), Rigaud (de), Menon (de), Buffevant (de), Alleman, Michallon (de), Darestel, Hotel (d'), Montfalcon (de), Puthod (de), Beaumont (de), Yvonne (d'), Bergier (de), Previeux (de). »
+- **Allinges n’est pas dans la liste.** Montfalcon y est. Darestel et Hôtel y sont : c’est le quartier Arestel dont Foras tire l’étoile d’or, pas une alliance Allinges. Le degré du Montfalcon n’est pas écrit. On n’invente pas le mariage.
+- Le prénom est celui du commandeur des Feuillets. Le registre couvre 1730–1738, fenêtre de la Noticia « 1737 ». Le folio n’a pas été lu : le jour reste celui de la Noticia, soft.
+- Même registre, autre fait déjà connu, pas Allinges : Hyacinte de Chivron de Vilette, f° 636, blasons f° 662, quartier « de Pingon ».
+
+**Louis-Hyacinthe d’Alinge. Documenté. Pas de Pingon.**
+
+- Guigue, article **H. 94**. Registre in-folio, 788 feuillets, 1710–1718. « Louis Hyacinthe d'Alinge » après Chivron (f° 636) et avant Beaumont (f° 711). Le folio de la preuve est illisible dans l’OCR (« P ôSi »). L’inventaire propre dit **fol. 664**, article **48H94/18**, deux images. Blasons chez Guigue, f° 710 : d’Alinge, Colombier, Araucour, Ludre, Varax, Verboz, Veillet, Vigniol, Baillaud, La Chambre de Seyssel, Amboise, La Roche Audry, Condor, Grammont Marcorsay, Joux, puis deux lectures douteuses dans l’OCR (Grammont Vesey, Cise), Deschamps, La Barmondière, Trolliet, La Coste, Fabry, du Noyer, Moudry, Messimy, Balland, Dufour, Darestel, Dupont, Coysia, Perraton, Gaudinon, Cavet. Le PDF propre omet les deux lectures douteuses et donne la même liste autrement. **Pingon n’y est pas.** Darestel y est.
+- Actes capitulaires, série que l’inventaire en ligne place en 48H127–48H135. Guigue : 12 novembre 1717, « preuves de Louis-Hyacinthe d'Alinge » ; 1er février 1718, f° 78, les mêmes preuves. Le numéro d’article est cassé dans l’OCR (« H. «9 »), dates à partir du 1er juin 1706. On ne le devine pas.
+- *Histoire des chevaliers hospitaliers de Saint-Jean de Jérusalem…*, [IA bub_gb_L18OAAAAQAAJ](https://archive.org/details/bub_gb_L18OAAAAQAAJ), p. 174 de cette numérisation : « 1718. Louis-Hyacinthe d'Alinge ; le 5 juin : de gueules à la croix d'or. Savoye. » Armes déjà connues. L’auteur n’a pas été tiré au propre de la page de titre. Antoine du Pignon, 3 décembre 1549, y est aussi : c’est l’entrée déjà sur le site, pas François-Hyacinthe.
+
+**Ce qui n’a pas été lu.**
+
+- Les images. 48H96/01 a 530 vues, 48H96/09 en a 2, 48H94/02 en a 400, 48H94/18 en a 2. Recherche officielle par nom : [formulaire](https://archives.rhone.fr/search/form/b604a068-1fb3-457d-a141-a9d4210568b2). L’ark d’Allinges (48H94/18) n’a pas été isolé.
+- Léopold Niepce, *Le Grand-Prieuré d’Auvergne*, Lyon, 1883 : non ouvert. Ce n’est pas Frédéric Neige, *Huit quartiers de l’ordre de Malte au grand prieuré d’Auvergne*, 1989, ni Éric Thiou, *Dictionnaire… langue d’Auvergne, 1665–1790*, 2002. Geneawiki les cite comme relevés des seize quartiers. Ni l’un ni l’autre n’a été ouvert. Pas de « de Vaulx » qui transcrive ces deux pièces. Pierre-François Allemand de Vaux est un autre chevalier du même registre H. 94, folio 218.
+
+**Salle, si le visualiseur ne suffit pas.** Les pièces sont numérisées : la page [Reproduction et réutilisation](https://archives.rhone.fr/page/reproduction-et-reutilisation) autorise le téléchargement de ce qui est déjà en ligne. Les originaux numérisés ne se communiquent plus en salle. Adresse lue sur la notice 48H96/09 et sur [Horaires et accès](https://archives.rhone.fr/page/horaires-et-acces) : 34 rue du Général Mouton-Duvernet, 69003 Lyon, 04 72 35 35 00, archives@rhone.fr. La page des horaires, au 14 décembre, n’a rendu que l’adresse. La Ville de Lyon imprime : lundi 13 h–17 h, mardi–vendredi 8 h 30–17 h, jeudi jusqu’à 18 h hors vacances scolaires ([lyon.fr](https://www.lyon.fr/lieu/archives/archives-departementales-et-metropolitaines)). Le guide 2022 du dépôt ([guide](https://archives.rhone.fr/document/guide-des-archives-2022)) dit mardi–vendredi 8 h 30–17 h, jeudi jusqu’à 18 h de septembre à juin, dernière commande avant 16 h, et ne parle pas du lundi. Vérifier le jour même. Pas de tarif de reproduction à distance pour ce fonds : si l’image n’est pas en ligne, le dépôt ne numérise pas à la demande hors pièce administrative ; on photographie en salle, sans flash. Ici les images sont annoncées en ligne. Rien n’a été demandé au dépôt.
+
+### 6.3 Ce qui passe au récit
+
+`chapitres.html#allinges` : les quartiers de 48H94 ne nomment pas Pingon ; ceux de 48H96/09 nomment Montfalcon, pas Allinges ; le prénom est celui du commandeur ; H 196 de Guigue n’est pas la cote de Foras. Fiche `marie-hyacinthe-malte` : le même relevé de quartiers. 1 J 124 reste « non lu » sur la page. Pas de père, pas d’épouse, pas de degré Montfalcon.
