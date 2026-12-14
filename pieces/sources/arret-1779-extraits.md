@@ -67,3 +67,13 @@ Pistes collatérales, qui ne sont pas une filiation. Charlotte PINGON est confir
 - Pistes. Registres des Archives du Jura à Étrepigney, en 1698. État civil de Dole pour Augustin Charles, en 1779. Archives de la chapellenie d’Aranc et de Michel, en 1457. Lire en salle la « généalogie Dôle » de la cote 1E2328.
 - Olivier Gorse, AD 13, 2 décembre 2026. Les AD 13 n’ont pas cet arrêt. En 1779 la famille n’était plus du ressort de la Cour des comptes d’Aix. L’exemplaire en vente est l’original remis au destinataire, ou une copie reliée faite ensuite. Les actes provençaux qu’il cite, avec date et notaire, sont la seule suite à Marseille. Voir `ad13-gorse-2026-12-02.md`.
 - Fascicules nobiliaires (Foras IV, Mareschal) hors ligne : à colliger pour extinctions / branches ; l’arrêt reste le verdict du site pour la souche.
+
+## Actes cités entre 1424 et 1644 (relecture du 14 décembre)
+
+Pour le Bugey, l’imprimé ne cite que trois actes : mariage du 3 janvier 1437, notaire Chabodi, Antoine fils de François d’Arant ; vente du 7 décembre 1445, notaire Billoeti, Pierre neveu de François ; donation du 29 janvier 1457, notaire Chapuis, à Michel, chapelain d’Arant, Pierre se disant fils de Jean. Le certificat des émoluments, 17 décembre 1443 à 1444, est le secrétaire à Chambéry. Ensuite, branche de Savoie : testament de Louis II, 20 mars 1534 ; preuves d’Antoine, juin 1548 ; preuves de Charles, 1573. Pas de Poncin, pas d’Humbert, pas d’Amédée, pas de Claude, pas de Benoît, pas de chapelle d’Aranc nommée. Le testament de 1424 et la vente de Benoît sont dans 1E2328.
+
+La Vie, dans le même livre, dit Antoine frère de Philibert, chevalier de Rhodes, mort à Malte. Branche de La Motte. Pas une pièce pour Aranc.
+
+## Ms Coste 1178
+
+Catalogue général des manuscrits, t. 30, Lyon, 1900, p. 983. Ms Coste 1178 (17413, 17415, 17416), 1779–1782 : copies et pièces réunies pour l’arrêt. « Famille originaire d’Aix en Provence » y est le titre de l’arrêt, pas un titre médiéval distinct. La souche du récit reste Aix. La note de titres de Curlando, à l’intérieur du dossier, est une autre pièce : elle est imprimée par Révérend du Mesnil, p. 518, et les registres de Turin qu’elle résume n’ont pas été ouverts.

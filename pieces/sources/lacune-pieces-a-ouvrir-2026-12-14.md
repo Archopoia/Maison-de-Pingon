@@ -2,6 +2,13 @@
 
 Priorité pour densifier 1424–1644, sans fermer la lacune tant que le père n’est pas nommé.
 
+## En tête : les cahiers de Guichenon
+
+1. **Lire en entier** Foli@, Montpellier, BIU médecine, H 97, volume 27. Notice Calames ouverte : [27-23, Généalogie de la Maison de Pingon](https://calames.abes.fr/pub/ms/Calames-20192121722531924), feuillets 174 à 204. Voisin, résumé de notice seulement : [27-22, Mémoires généalogiques](https://calames.abes.fr/pub/ms/Calames-20192121722531923), feuillets 170 à 173. Guichenon meurt en 1664 : ce n’est pas le dossier copié pour l’arrêt de 1779. Des vues partielles de 27-23 sont déjà au site. Le cahier entier ne l’est pas. La souche du récit reste Aix. Détail : [`round4-guichenon-curlando-2026-12-14.md`](round4-guichenon-curlando-2026-12-14.md).
+2. Image de l’armorial, p. 518 (le texte de page est lu ; l’image ne l’est pas), et les registres de Turin derrière la note de Curlando. Le catalogue Coste dit 1453–1511 ; l’armorial imprime 1433–1458.
+3. Original Coste 18413, le prénom du notaire. Minutes d’Amédée. Rivat 3 E 1774–1775. Barbier 3 E 42141. Berthet 3 E 6840 et Billion 3 E 6848, cités, non numérisés, dates non dites.
+4. Visite imprimée de Neuville, 1654–1656. Foras, tome IV. Pages 19, 64, 65 et 389–390 du *Parlamento sabaudo*. Les 59 volumes HathiTrust « Pingonis », hors la page 518.
+
 ## Catalogues, autre machine (14 décembre 2026)
 
 Le détail est dans [`round3-catalogues-2026-12-14.md`](round3-catalogues-2026-12-14.md). Grades tenus. Aucune fiche. Corpus 112.

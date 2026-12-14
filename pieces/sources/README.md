@@ -42,6 +42,7 @@ Mise à jour : 9 déc. 2026, ~12h20 (Europe/Paris) - corpus Personnes = lignée 
 | Ponts A–D, second passage | sommaire B tome III, MDSSHA 32, Guichenon, Baux, Jacquet 1990 | [`ponts-aranc-hypotheses-2026-12-14.md`](ponts-aranc-hypotheses-2026-12-14.md). Grades tenus. Pierre de Pongin, 1453, non versé |
 | Formes Pingonis / Pingonius / Pingonio | Gremaud 1446, catalogues | [`formes-latines-pingonis-2026-12-14.md`](formes-latines-pingonis-2026-12-14.md). Humbertus Pingonis, 31 août 1446, lu. Pas de personne nouvelle |
 | Catalogues, autre machine | HPM, Coste, Genève, Guigue, index CGA | [`round3-catalogues-2026-12-14.md`](round3-catalogues-2026-12-14.md). Grades tenus. Corpus 112. Aix inchangée |
+| Guichenon 27-23 et Curlando | Calames, armorial p. 518, Baux p. 73 | [`round4-guichenon-curlando-2026-12-14.md`](round4-guichenon-curlando-2026-12-14.md). Cahiers en tête de la liste. Grades tenus. Antoine 1551 = La Motte |
 | Pièces à ouvrir | salles et portails | [`lacune-pieces-a-ouvrir-2026-12-14.md`](lacune-pieces-a-ouvrir-2026-12-14.md) |
 | Foras / Piccone, atelier | hors récit | [`debat-foras-piccone-2026-12-14.md`](debat-foras-piccone-2026-12-14.md). Ne change pas Aix |
 | Graphie pigoz (note marginale) | LOT2471 crops | [`pigoz-graphie-pingon-2026-12-03.md`](pigoz-graphie-pingon-2026-12-03.md). Trois lectures. Surnom ou graphie de Pingon. Pas une autre maison |

@@ -48,4 +48,5 @@ Détail ouvert / extrait : [`round3-catalogues-2026-12-14.md`](round3-catalogues
 | Benoist « Pigoz dit Joutin » × Clauda Lacrade, Aranc | même fenêtre, index | Pas versé. « Joutin » à vérifier |
 | Cinq couples d’Aranc sous PIGOZ et PINGON | index, fenêtres | Graphie. Pas des fiches |
 | Claude « Janin dit Pigoz », Béligneux | fenêtre 1575–1625, index | Surnom, ailleurs dans l’Ain |
-| Recteur Pingon de la chapelle Saint-Claude, Aranc | 1791, extrait | Sans prénom |
+| Recteur Pingon de la chapelle Saint-Claude, Aranc | 1791, extrait | Sans prénom. Le récit de 1655 fait de Saint-Claude une fondation Savey. Qu’il tienne le bénéfice d’une autre famille est une inférence |
+| Syndic Pingonis, compte de Chambéry | 23 novembre 1458 – 23 novembre 1459, extrait | Prénom non lu. Même homme que le syndic du Parlamento sabaudo : non prouvé |

@@ -127,3 +127,25 @@ Cinq couples d’Aranc sont indexés à la fois PIGOZ et PINGON. Cela renforce l
 ### Portails qui n’ont pas livré la page, au premier essai d’ici
 
 FranceArchives, requête Pingon Poncin : redirection, pas de notice. Gallica : 403. Geneanet, index Pigoz 1400–1700 : mur. La page publique d’Ain-Généalogie, lettre P des relevés de notaires : ouverte, sans Poncin ni Pingon dans le tableau. Les index payants du CGA n’ont pas été achetés. Les visionneuses de l’Ain, les originaux de Dijon et les feuillets de Turin restent en salle.
+
+## Quatrième relevé (14 décembre 2026, autre machine)
+
+Détail : [`round4-guichenon-curlando-2026-12-14.md`](round4-guichenon-curlando-2026-12-14.md). Grades inchangés. Aucune fiche. Aucun parent. Aix inchangée.
+
+### Pourquoi les grades ne bougent pas
+
+Pont A, toujours possible. Baux, p. 73, page relue, dit la branche d’Aranc dépourvue de son lustre, et le droit de nomination à Saint-Michel et à Saint-Antoine comme ce qui l’aurait gardée de la dérogeance. C’est un auteur de 1864. Il ne nomme ni Claude, ni Benoît, ni un père. La liste de Curlando ne les nomme pas non plus.
+
+Pont B, toujours possible. Curlando, imprimé p. 518, dit Pierre « de Poncin en Bresse », secrétaire, et noble Humbert, receveur de Poncin et de Cerdon. Les années 1448 et 1458 sont appariées par l’ordre des lignes. Le catalogue Coste borne la même note à 1453–1511. Mugnier, 1893, extrait, redit le testament de Conzié de 1493–1494. Aucun fils. Le notaire de 1485 n’a toujours pas de prénom. On ne passe pas à probable.
+
+Pont C, toujours faible. Le récit de la visite de 1655 sépare les vocables : Saint-Michel aux Pingon, Saint-Claude aux Savey, Saint-Antoine aux Rougemont. Baux met Saint-Antoine aux auteurs Pingon. Le conflit reste. Aucune présentation n’est lue. L’arrêt ne nomme pas de chapelle d’Aranc.
+
+Pont D, toujours faible. Pas de souche nouvelle. Le syndic Pingonis de 1458–1459 n’a pas de prénom lu. Ms Coste 1178 est le dossier de l’arrêt, pas une autre maison.
+
+### Les deux Antoine
+
+L’arrêt, 3 janvier 1437 : Antoine, fils de François d’Arant. Curlando : Pierre et Antoine, fils de Jean, lettres de notaire, puis un noble Antoine, commissaire du Bugey. Le répertoire de Turin a déjà les fils notaires en 1433 et le commissaire de Bâgé en 1449, mort avant 1451. Lecture probable : le commissaire de la liste est ce notaire. L’époux de Jeanne de Lyobard reste le fils de François. Les fiches ne sont pas fondues. Ce n’est pas une filiation à travers la lacune.
+
+### Correction
+
+Le frère Antoine tué en 1551 est le frère de Philibert, fils de Louis II, branche de La Motte. La Vie, dans l’arrêt, le dit. Ce n’est pas une pièce pour Aranc. L’extrait « da Poncin » de 1911 ne l’y met pas.

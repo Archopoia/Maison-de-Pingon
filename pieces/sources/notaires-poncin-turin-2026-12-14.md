@@ -74,6 +74,12 @@ Détail : [`round3-catalogues-2026-12-14.md`](round3-catalogues-2026-12-14.md). 
 - 11 février 1465, HPM t. II col. 579, texte ouvert. Simondus Pingonis de Poncieto, procureur fiscal. Même homme que Symond de mars : hypothèse probable. Poncieto = Poncin : inférence.
 - 1442, Mémoires de Genève t. 22, texte ouvert. Pierre Pingon, notaire de Chambéry. Même secrétaire : hypothèse probable.
 
+## Note de Curlando, armorial p. 518 (14 décembre 2026)
+
+Texte de page ouvert ailleurs : [HathiTrust, seq. 538](https://babel.hathitrust.org/cgi/pt?id=mdp.39015025953632&seq=538&view=plaintext). Image non vue. Cinq titres, cinq années, appariés par l’ordre. « 4433 » se lit 1433. Pierre et Antoine, fils de Jean, lettres de notaire. Pierre, vice-secrétaire, 1445. Noble Antoine, commissaire du Bugey, 1448. Pierre, de Poncin en Bresse, secrétaire, 1448. Noble Humbert, receveur de Poncin et de Cerdon, 1458. Le catalogue Coste dit que la note couvre 1453–1511. Le désaccord reste.
+
+Le commissaire est, lecture probable, l’Antoine du répertoire, mort avant 1451, pas l’Antoine fils de François en 1437. Pierre « de Poncin » est le mot de Curlando. Mugnier, 1893, extrait, redit Amédée de Pingon, notaire à Poncin, pour le testament de 1493–1494.
+
 ## Ce qui n’a pas été lu
 
 Les feuillets eux-mêmes. Un PDF « Sigot » cité dans le rapport de recherche n’a pas été identifié. L’IRHT (initiale.irht.cnrs.fr, intervenant 1344) a été ouvert sur une coquille sans le texte : une mort de Pierre en 1502 n’est pas retenue comme date de fiche.

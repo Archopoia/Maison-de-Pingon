@@ -1,6 +1,8 @@
 # Guichenon H 97 - Folia Montpellier (colligé)
 
-Mise à jour : 2 déc. 2026 ~05h (Europe/Zurich).
+Mise à jour : 2 déc. 2026 ~05h (Europe/Zurich). Notice Calames relue le 14 décembre 2026, autre machine.
+
+La notice [27-23](https://calames.abes.fr/pub/ms/Calames-20192121722531924) est ouverte : généalogie, 31 feuillets numérotés 174 à 204, H 97, volume 27, numérisation annoncée sur Foli@. La notice voisine 27-22, « Mémoires généalogiques », feuillets 170 à 173, n’a pas rouvert : titre et feuillets viennent du résumé. Une ligne plus bas de ce fichier appelle le manifeste 7063 des épitaphes. Les deux descriptions restent tant que les feuillets ne sont pas lus. Ces cahiers sont dans les papiers de Guichenon, mort en 1664. Ils ne sont pas la liasse Coste 1178, copiée pour l’arrêt en 1779–1782. Des vues partielles de 27-23 sont déjà au site. Le cahier entier est la priorité. La souche du récit reste Aix.
 
 L’extraction de l’agent est déjà dans le store `/cursor/stores/self/guichenon-h97/` (PDF et transcriptions, 1er décembre 2026). Volume Gallica : [bpt6k1557055w](https://gallica.bnf.fr/ark:/12148/bpt6k1557055w). Corpus Folia : [corpus_guichenon](https://folia.scdi-montpellier.fr/corpus/corpus_guichenon?corpus=guichenon).
 
