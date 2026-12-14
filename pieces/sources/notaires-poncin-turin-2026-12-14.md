@@ -65,6 +65,15 @@ L’original n’a pas été ouvert. Le grade de la présence est celui d’un a
 
 Le tome VII du même recueil indexe « Pignet, Petrus », page 183. Ce n’est pas Pingon. Il n’est pas versé.
 
+## Relevés d’une autre machine (14 décembre 2026)
+
+Détail : [`round3-catalogues-2026-12-14.md`](round3-catalogues-2026-12-14.md). Pas rouverts ici.
+
+- 1er mars 1485, Coste n° 18413, catalogue ouvert. Signé « Pingonis, notaire ». Pierre d’Avrillac et sa mère Marie. Pas de prénom. Hypothèse possible : Amédée. Original au fonds Coste, BM Lyon.
+- Bulletin de l’Ain, 1927, extrait. Amédée Pingon et Pierre Gillet, bourgeois de Poncin, notaires publics. Copie du 10 août 1550. Pierre Gillet n’est pas versé.
+- 11 février 1465, HPM t. II col. 579, texte ouvert. Simondus Pingonis de Poncieto, procureur fiscal. Même homme que Symond de mars : hypothèse probable. Poncieto = Poncin : inférence.
+- 1442, Mémoires de Genève t. 22, texte ouvert. Pierre Pingon, notaire de Chambéry. Même secrétaire : hypothèse probable.
+
 ## Ce qui n’a pas été lu
 
 Les feuillets eux-mêmes. Un PDF « Sigot » cité dans le rapport de recherche n’a pas été identifié. L’IRHT (initiale.irht.cnrs.fr, intervenant 1344) a été ouvert sur une coquille sans le texte : une mort de Pierre en 1502 n’est pas retenue comme date de fiche.

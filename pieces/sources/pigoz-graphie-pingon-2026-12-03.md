@@ -33,3 +33,21 @@ Le mot n’est pas une autre maison. Trois façons de le lire, de la plus vraise
 3. **Autre patronyme.** La plus faible. Rien, dans les actes lus, ne sépare une maison Pigoz d’une maison Pingon à Aranc.
 
 Le récit dit la première. Il ne crée pas de fiche « Pigoz ».
+
+## Index du CGA, 14 décembre 2026
+
+Index gratuit de Geneanet pour le Centre généalogique de l’Ain. Fenêtres de cinquante ans. Les dates exactes sont payantes, et n’ont pas été ouvertes. Aucun compte créé. Ce n’est pas un acte, et ce n’est pas le spine d’un paragraphe du récit.
+
+Entre 1400 et 1700, l’index compte 377 PIGOZ et 985 PINGON. Cinq couples d’Aranc y sont sous les deux graphies :
+
+| PIGOZ | PINGON |
+|---|---|
+| François × Anne Gallayros | François × Anne Gallayon |
+| Charles × Jeanne Gallaron | Charle × Jeanne Galeyron / Galeyroz |
+| Marie × François Bozon | Marie × Bozon |
+| Françoise × Anthelme Mathieu | Françoise × Antelme Mathieu |
+| Charlotte × Pierre Galeyroz | Charlotte × Galleroz |
+
+Cela renforce la lecture 1. Cela n’élève pas une maison Pigoz.
+
+À part, et hors du noble Benoît de la vente 1E2328 : un décès « PINGON Benoist » à Argis, fenêtre 1625–1675, et « PIGOZ DIT JOUTIN Benoist » × Clauda Lacrade à Aranc, même fenêtre. « Joutin » peut être une mauvaise lecture de Jantin. À Béligneux, « Janin dit Pigoz » Claude, fenêtre 1575–1625 : pigoz y est un surnom, ailleurs dans l’Ain. Aucune de ces lignes n’est versée au corpus.

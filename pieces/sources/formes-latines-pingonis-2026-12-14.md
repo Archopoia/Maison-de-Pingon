@@ -57,3 +57,16 @@ Le répertoire de Turin, lettre P, était déjà lu. Les feuillets Prot. 77 f. 4
 ## Repères de date
 
 Cinquante-cinq fiches qui s’affichaient « sans date » portent maintenant un repère (`dateDisplay`, `dateNote`, `layoutYear`). Naissance, décès, identifiants et parents ne sont pas réécrits. Trois fiches restent sans millésime, parce qu’aucune année ne les touche : Claude, père de Benoît (la vente 1E2328 n’a pas d’année), Benoît lui-même, et Nicolas Pingon, prévôt de Mâcon (B 11874, année non retrouvée).
+
+## Formes lues ensuite, autre machine
+
+Le relevé est [`round3-catalogues-2026-12-14.md`](round3-catalogues-2026-12-14.md). Rien n’a été rouvert ici.
+
+| Forme | Où | Ouvert là-bas ? | Grade |
+|---|---|---|---|
+| Simondus Pingonis de Poncieto | HPM t. II, col. 579, 11 février 1465 | Oui, le texte | Même Symond : hypothèse probable. Poncieto = Poncin : inférence |
+| Pingonis, notaire | Coste n° 18413, 1er mars 1485 | Oui, le catalogue | Sans prénom. Pas une fiche |
+| Pierre Pingon, notaire de Chambéry | Mémoires de Genève, t. 22, 1442 | Oui, le texte | Même secrétaire : hypothèse probable |
+| Guido Pingonis | prieur de Villard-Sallet, 23 mars 1494 | Extrait. Prénom dans l’OCR | Hors corpus |
+| Odduardus Pingonis | châtelain, Morand, p. 542 | Extrait. Pas d’année | Hors corpus |
+| Amedeus Pingonis, fils de feu Donatus | Saint-Félix, vers 1515 | Extrait | Hors corpus |

@@ -2,6 +2,16 @@
 
 Priorité pour densifier 1424–1644, sans fermer la lacune tant que le père n’est pas nommé.
 
+## Catalogues, autre machine (14 décembre 2026)
+
+Le détail est dans [`round3-catalogues-2026-12-14.md`](round3-catalogues-2026-12-14.md). Grades tenus. Aucune fiche. Corpus 112.
+
+Ouverts là-bas, pas rouverts ici : HPM t. II col. 579 (Simondus de Poncieto, 11 février 1465) ; Coste n° 18413 (1er mars 1485, « Pingonis, notaire », sans prénom) ; Mémoires de Genève t. 22 (Pierre Pingon, notaire de Chambéry, 1442) ; arrêt 1779, IA et Gallica ; Guigue 1873 p. 953 (Salagnat) ; notice FranceArchives de 1E2328 ; martyrologe d’Antoine, 1551.
+
+Extraits seulement : Amédée et Pierre Gillet, bourgeois de Poncin ; chapelle Saint-Martin du secrétaire ; chapelle Saint-Claude, recteur sans prénom, 1791 ; Guido, prieur de Villard-Sallet, 23 mars 1494 ; Odduardus, châtelain, sans année ; Amédée fils de feu Donat, Saint-Félix, vers 1515 ; cinq couples d’Aranc sous PIGOZ et PINGON ; Benoist 1625–1675, qui n’est pas le noble acheteur.
+
+Encore fermé, et prioritaire : original Coste 18413 (le prénom) ; minutes d’Amédée ; Rivat ; Barbier ; visite de Neuville ; Foras t. IV ; Révérend du Mesnil, article Pingon ; Calames 27-23, le détail des feuillets ; matricules de Turin, Pavie, Bologne, Avignon, Bâle.
+
 ## Troisième passage, les quatre ponts (14 décembre 2026)
 
 | Pont | Grade tenu | Ouvert | Non ouvert |

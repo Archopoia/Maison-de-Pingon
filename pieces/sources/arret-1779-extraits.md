@@ -1,6 +1,6 @@
 # Arrêt Turin 19 janvier 1779 - extraits (OCR IA)
 
-Source colligée : Internet Archive, [`VEAE082423`](https://archive.org/details/VEAE082423). PDF texte de 68 pages (`…_text.pdf`). Édition de Turin, François-Antoine Maireisse. L’OCR est bruité. Les formes modernisées sont entre crochets.
+Source colligée : Internet Archive, [`VEAE082423`](https://archive.org/details/VEAE082423), et le même imprimé sur Gallica, [`bpt6k1505128b`](https://gallica.bnf.fr/ark:/12148/bpt6k1505128b). PDF texte de 68 pages (`…_text.pdf`). Édition de Turin, François-Antoine Maireisse. L’OCR est bruité. Les formes modernisées sont entre crochets. Le texte entier a été rouvert le 14 décembre 2026 sur une autre machine : contrat du 7 décembre 1445, notaire Billoeti ; certificat des émoluments du conseil, 1443–1444 ; donation du 29 janvier 1457, notaire Chapuis.
 
 ## Dispositif (19 I 1779)
 

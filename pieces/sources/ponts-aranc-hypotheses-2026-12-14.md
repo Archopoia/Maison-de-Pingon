@@ -90,6 +90,40 @@ Pistes. Foras, tome IV, toujours non ouvert (Gallica bloque, et le miroir libre 
 
 Grade. Faible. Aucun trait n’est dessiné.
 
-### Portails qui n’ont pas livré la page
+## Relevé des catalogues (14 décembre 2026, autre machine)
+
+Les grades ne changent pas. Aucune fiche nouvelle. Aucun parent réécrit. Le détail ouvert / extrait est dans [`round3-catalogues-2026-12-14.md`](round3-catalogues-2026-12-14.md). Aix reste la souche du récit. Les auteurs qui font partir la maison d’un notaire de Poncin sont cités comme leur avis, pas comme une correction.
+
+### Pont A, toujours possible
+
+Guigue, *Topographie historique de l’Ain*, 1873, p. 953, page ouverte : Salagnye est Salagnat, hameau d’Aranc, ancienne paroisse de Saliniac. La vente de Benoît, fils de Claude, est donc dans le finage. L’année manque toujours. L’index Geneanet, extrait seulement, a un Benoist Pingon mort dans la fenêtre 1625–1675 à Argis, et un « Pigoz dit Joutin » Benoist à Aranc, même fenêtre. Ce ne sont pas le noble acheteur : fenêtres de cinquante ans, actes non ouverts, pas de père. Ils ne sont pas versés au corpus.
+
+### Pont B, toujours possible
+
+Trois faits densifient l’étude de Poncin, pas la file jusqu’à Jean-Antoine.
+
+- Le 1er mars 1485, un parchemin Coste, n° 18413, catalogue ouvert : Pierre d’Avrillac donne à sa mère Marie. Signé « Pingonis, notaire ». Pas de prénom. L’original est au fonds Coste de la Bibliothèque municipale de Lyon. Hypothèse possible que ce soit Amédée, huit ans avant 1493. Pas une identité.
+- Un bulletin de l’Ain, 1927, extrait seulement : « Reçu par Amédée Pingon et Pierre Gillet, bourgeois de Poncin, notaires publics », copie du 10 août 1550 au profit de Jeanne de Bolomier. Pierre Gillet n’est pas de la maison. La copie n’est pas la vie d’Amédée.
+- Le 11 février 1465, *Historiae Patriae Monumenta*, t. II, col. 579, texte ouvert : « Simondo Pingonis de Poncieto ducali procuratore fiscali cismontano », serment de Turin. Même nom, même office, même année que Symondus Pingonis, ultramontain, à Chambéry les 15 et 16 mars : hypothèse probable, le même homme. Lire Poncieto comme Poncin est une inférence. Le texte ne le dit pas. Hypothèse possible, pas un père.
+
+L’office de receveur passe toujours à Pierre Veyssie en 1459. Aucun fils d’Humbert, aucun enfant d’Amédée. Le pont reste possible.
+
+### Pont C, toujours faible comme filiation
+
+Trois chapelles, à ne pas fondre.
+
+- Michel, chapelain d’Aranc, donation du 29 janvier 1457, notaire Chapuis. L’arrêt imprimé, rouvert, le dit. Ce n’est pas un père.
+- La chapelle Saint-Michel dans l’église d’Aranc, dont un livre de 1997, extrait, dit que les Pingon le furent. Possession en 1655. Pas une présentation lue.
+- La chapelle Saint-Claude, même église : l’inventaire de la série L de l’Ain, extrait, nomme un Pingon recteur, sans prénom, en 1791. Autre vocable, autre siècle.
+
+À part, le missel des Dominicains de Chambéry, extrait de Heid-Guillaume 1998 : Petrus Pingonis, bourgeois, offre un missel et un calice d’argent aux vitraux de sa chapelle fondée à la louange de Dieu et de saint Martin. C’est la chapelle du secrétaire, à Chambéry, pas Saint-Michel d’Aranc. L’habitude de fonder une chapelle est un usage de la maison. Ce n’est pas une file de pères.
+
+### Pont D, toujours faible
+
+Hors corpus, parce qu’aucun raccord n’est lu : Guido Pingonis, prieur bénédictin de Villard-Sallet, entré à Santo Spirito le 23 mars 1494 (le prénom vient de l’OCR des *Fonti*, le reste est un extrait) ; Odduardus Pingonis, châtelain, extrait de Morand, *Les Bauges*, p. 542, sans année ; Amédée Pingonis, fils de feu Donat, de Saint-Félix en Albanais, tisserand, bourgeois de Genève vers 1515, extrait du *Livre des Bourgeois*. Le dictionnaire féodal de 1911, extrait, écrit « Pingon (da Poncin) » pour un chevalier de Malte. Le frère Antoine tué en 1551 est déjà la fiche du fils de Louis II. L’extrait ne le déplace pas.
+
+Cinq couples d’Aranc sont indexés à la fois PIGOZ et PINGON. Cela renforce la lecture « pigoz est Pingon ». Cela n’élève pas une autre souche.
+
+### Portails qui n’ont pas livré la page, au premier essai d’ici
 
 FranceArchives, requête Pingon Poncin : redirection, pas de notice. Gallica : 403. Geneanet, index Pigoz 1400–1700 : mur. La page publique d’Ain-Généalogie, lettre P des relevés de notaires : ouverte, sans Poncin ni Pingon dans le tableau. Les index payants du CGA n’ont pas été achetés. Les visionneuses de l’Ain, les originaux de Dijon et les feuillets de Turin restent en salle.
