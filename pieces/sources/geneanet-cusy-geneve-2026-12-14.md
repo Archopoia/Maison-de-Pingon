@@ -12,12 +12,22 @@ Arbres colligés. Ils ne remplacent pas Perrillat, l’arrêt, Foras, ni les act
 - Antoine, père du chanoine Gaspard : l’arbre [hhorus](https://gw.geneanet.org/hhorus?lang=en&n=de+pingon&p=antoine) le fait naître en 1674 à Lochieu et épouser Gabrielle-Madeleine d’Arestel. Olivier disait déjà « fils d’Antoine et d’Arestel ». **Pas de raccord** entre cet Antoine et Jacques-Sylvestre ou Claude-Eugène.
 - Aimé-Vincent-Gaspard : l’arbre [patjack01](https://gw.geneanet.org/patjack01?lang=en&n=de+pingon&p=aime+vincent+gaspard) donne le 26 octobre 1750 à Meyrin (Mategnin) et le 9 avril 1820 à Genève, le 11 mars 1773 à Rully avec Marie-Catherine Bernard de Montessus, le 30 octobre 1802 à Montpellier avec Marie-Susanne-Henriette Benoist de La Prunarède, et une sœur Jeanne-Reine, 1744–1800. 1748 (Devos) et 1753 (Dubreuil), 1819 et 1823, restent en regard. Hyacinthe reste 1720–1773 sur la fiche ; l’arbre dit vers 1714–1770, non substitué.
 
-## Non retenu
+## Au récit, comme hypothèse
+
+Le corps dit « une lecture » et « c’est à vérifier ». Aucune de ces lignes ne remplace un acte.
+
+- Mort d’Emmanuel-Philibert au 18 avril 1582, en regard du 18 janvier. Baron de Cusy et seigneur de Premeyzel en 1566 : le titre de baron est déjà sur la médaille. Claudine-Lucrèce et Marie, 1567, sans fiche.
+- Louis II vers 1482. Louis Ier mort en 1482, en regard de la plaque (1492). Bona de Gruet est déjà l’épouse des preuves de Malte, pas une trouvaille d’arbre. Jean de Chabeu, 1447–1494.
+- Hugues II, 1456, époux d’une Des Grans. [ghisdiem](https://gw.geneanet.org/ghisdiem?lang=en&n=de+pingon&p=hugues), [dubreuil](https://gw.geneanet.org/dubreuil?lang=en&n=de+pingon&p=hugues). Absent de l’arrêt et de Guichenon 27-23. Ne ferme pas 1424–1644.
+- Jean-François-Dominique, naissance 1617, à côté de la mort en 1641. Arbre [gcolin74](https://gw.geneanet.org/gcolin74?lang=en&n=de+pingon&p=ayme), avec blancpaf.
+- Hyacinthe vers 1714–1770, en regard de 1720–1773.
+- Gabrielle-Madeleine d’Arestel et le losange au taureau de l’arbre 48H96/09 : même nom, pas le même acte.
+- Jean-Marie d’Aranc, mort portée en 1848 (arbre pubpb). Augustin 1761–1844, Rosalie Bulliod et Jean-Louis 1825–1905 étaient déjà aux fiches.
+- Henry × Catherine d’Oraison, 1239 : déjà la tête, pièce 27-23. [ghisdiem](https://gw.geneanet.org/ghisdiem?lang=en&n=de+pingon&p=henry) répète, sans rien ajouter.
+- Aucun mariage Pingon–Montfalcon, Pingon–de Sales nouveau, ou Pingon–Allinges. Philiberte × Louis de Sales, 1603, reste l’alliance de Sales.
+- Jean-Baptiste Pingon, 1870–1951, Mâcon : piste sans raccord, hors corpus. Pierre-Joseph (1922–1988) reste où le récit le tient, dans la lignée d’Aranc. Ces arbres n’ouvrent pas de pont vers Hugues ni vers Jean.
+
+## Pas de fiche
 
 - Antoine de Malte né en 1525 et mort en 1552. Le récit le fait mourir en 1551, et Emmanuel-Philibert est l’aîné de la fratrie.
-- Hugues II de Pingon, 1456, époux d’une Des Grans (arbres ghisdiem, dubreuil). Absent de l’arrêt et de Guichenon 27-23. Pas de fiche.
-- Henry × Catherine d’Oraison, 1239 : déjà la tête du récit. Rien à ajouter.
-- Marie, 1567, fille d’Emmanuel-Philibert : nommée sur les arbres, pas une fiche nouvelle.
-- Louis III, vers 1507, et Humberte-Philiberte, morte en 1613 : mêmes arbres, pas de fiche.
-- Jean-Marie d’Aranc mort en 1848 (arbre pubpb). La fiche a déjà Rosalie Bulliod, Augustin 1761–1844, Jean-Louis 1825–1905. La mort de 1848 n’est pas versée au récit.
-- Pierre-Joseph de Mécalac et Jean-Baptiste de Mâcon : laissés où le site les a. Aucun pont vers la maison titrée, ni vers Hugues ou Jean.
+- Louis III, vers 1507, et Humberte-Philiberte, morte en 1613.

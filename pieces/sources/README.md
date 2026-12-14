@@ -6,7 +6,7 @@ Mise à jour : 9 déc. 2026, ~12h20 (Europe/Paris) - corpus Personnes = lignée 
 
 | Source | Lien | Note locale |
 |--------|------|-------------|
-| Arbres Geneanet, Cusy et Genève, 14 XII 2026 | rsylvie74, dubreuil, patrickscellie, blancpaf, hhorus, patjack01 | [`geneanet-cusy-geneve-2026-12-14.md`](geneanet-cusy-geneve-2026-12-14.md). Labalme, Philiberte 1571, fils d’Aymé, dates d’Aimé-Vincent en regard. Pas de raccord Cusy–Antoine, pas de vivant. |
+| Arbres Geneanet, Cusy et Genève, 14 XII 2026 | rsylvie74, dubreuil, patrickscellie, blancpaf, hhorus, patjack01 | [`geneanet-cusy-geneve-2026-12-14.md`](geneanet-cusy-geneve-2026-12-14.md). Labalme, Philiberte 1571, fils d’Aymé, dates d’Aimé-Vincent en regard. Hypothèses à vérifier : 18 avril 1582, Hugues II 1456, Arestel de Malte, Jean-Baptiste de Mâcon sans raccord. |
 | Allinges / Chablais, 12 XII 2026 | Foras t. I Gallica ; AD74 1 J 124 ; AD Rhône H 191 / H 196 | [`../../research/allinges/findings.md`](../../research/allinges/findings.md) · récit [`chapitres.html#allinges`](../../chapitres.html#allinges). Pas de seigneurie ni de mariage. |
 | Allinges, Burgondes, Arbor, 14 XII 2026 | Suter ; D’Agostino et Guffond 2025 ; Arbor 1581 et Augusta 1577 (IA) | Même relevé, § 5 (chartes, *in Alingo*, Ottans 1011, château 1073, guides). Le récit public ne garde que le silence des deux livres, l’absence de fief, et les cotes Pingon. |
 | Hors lignée Pierre-Joseph | inventaire 9 XII 2026 | [`personnes-hors-ligne-pj.md`](personnes-hors-ligne-pj.md) — fiches retirées du corpus public (pompiers, maires, souches parallèles) |
