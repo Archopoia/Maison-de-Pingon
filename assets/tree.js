@@ -27,6 +27,7 @@
     tradition: { dash: "3 4.5", color: "#a67c2a", width: 1.85, label: "" },
     "geneanet-probable": { dash: "7 4", color: "#3d6b8a", width: 1.85, label: "" },
     "non-prouvé": { dash: "1.2 4.5", color: "#7a4558", width: 1.85, label: "non prouvé" },
+    hypothèse: { dash: "9 3 2 3", color: "#1f6b4a", width: 1.95, label: "" },
   };
 
   const STATUS_LABEL = {
@@ -35,6 +36,7 @@
     tradition: "Tradition",
     "geneanet-probable": "Arbre colligé",
     "non-prouvé": "Non prouvé",
+    hypothèse: "Hypothèse",
   };
 
   const SPINE = [
@@ -348,12 +350,19 @@
     });
   }
 
+  function bridgeVisible(bridge) {
+    if (bridge.float) return true;
+    const from = byId[bridge.from];
+    const to = byId[bridge.to];
+    return !!(from && to && visible(from) && visible(to));
+  }
+
   function buildModel() {
-    const bridges = (data.bridges || []).filter((bridge) => {
-      const from = byId[bridge.from];
-      const to = byId[bridge.to];
-      return from && to && visible(from) && visible(to);
-    });
+    const all = (data.bridges || []).filter(bridgeVisible);
+    const cards = all.filter((bridge) => !bridge.edge && !bridge.float);
+    const hypothesisEdges = all.filter((bridge) => bridge.edge);
+    const floats = all.filter((bridge) => bridge.float);
+    const bridges = [...cards, ...floats];
     const bridgeIds = new Set(bridges.map((bridge) => bridge.id));
     bridgeById = Object.fromEntries(bridges.map((bridge) => [bridge.id, bridge]));
 
@@ -367,7 +376,7 @@
         layoutParent[person.id] = inserted.id;
         return;
       }
-      const claim = bridges.find((bridge) => !bridge.insert && bridge.to === person.id);
+      const claim = cards.find((bridge) => !bridge.insert && !bridge.reach && bridge.to === person.id);
       const father = agnaticParentId(person);
       if (claim && father) {
         const recorded = byId[father];
@@ -381,8 +390,14 @@
       }
       layoutParent[person.id] = claim ? claim.id : null;
     });
-    bridges.forEach((bridge) => {
+    cards.forEach((bridge) => {
       layoutParent[bridge.id] = bridge.from;
+    });
+    floats.forEach((bridge) => {
+      layoutParent[bridge.id] = null;
+    });
+    hypothesisEdges.forEach((bridge) => {
+      if (!layoutParent[bridge.to]) layoutParent[bridge.to] = bridge.from;
     });
 
     const kids = {};
@@ -429,7 +444,7 @@
     const placed = new Set(nodeIds.filter((id) => !sideOf[id]));
     Object.keys(sideOf).forEach((id) => placed.add(id));
 
-    return { bridges, layoutParent, kids, sideOf, placed, spouseOnly };
+    return { bridges, hypothesisEdges, layoutParent, kids, sideOf, placed, spouseOnly };
   }
 
   function nodeHeight(id, spouseOnly) {
@@ -597,31 +612,49 @@
 
   function edgeList(model) {
     const edges = [];
-    const push = (from, to, status, source, kind) => {
+    const push = (from, to, status, source, kind, edgeLabel) => {
       if (!geom[from] || !geom[to]) return;
-      edges.push({ from, to, status, source, kind });
+      const key = `${from}|${to}|${kind}`;
+      if (edges.some((edge) => `${edge.from}|${edge.to}|${edge.kind}` === key)) return;
+      edges.push({ from, to, status, source, kind, edgeLabel: edgeLabel || "" });
     };
+    const hypothesisOf = (from, to) =>
+      (data.bridges || []).find((bridge) => bridge.edge && bridge.from === from && bridge.to === to);
     Object.entries(model.layoutParent).forEach(([id, parentId]) => {
       if (!parentId || !geom[id] || !geom[parentId]) return;
       if (bridgeById[id]) {
         const bridge = bridgeById[id];
-        push(parentId, id, bridge.status, bridge.source, "bridge");
+        push(parentId, id, bridge.status, bridge.source, "bridge", bridge.edgeLabel);
         return;
       }
       if (bridgeById[parentId]) {
         const bridge = bridgeById[parentId];
-        push(parentId, id, bridge.status, bridge.source, "bridge");
+        push(parentId, id, bridge.status, bridge.source, "bridge", bridge.edgeLabel);
+        return;
+      }
+      const hinted = hypothesisOf(parentId, id);
+      if (hinted) {
+        push(parentId, id, hinted.status, hinted.source, "hypothesis", hinted.edgeLabel);
         return;
       }
       const person = byId[id];
       const link = evidenceLink(person, parentId);
-      push(parentId, id, link.status, link.source, "parent");
+      push(parentId, id, link.status, link.source, "parent", link.edgeLabel);
     });
     Object.entries(model.sideOf).forEach(([id, childId]) => {
       const child = byId[childId];
       if (!child) return;
       const link = evidenceLink(child, id);
-      push(id, childId, link.status, link.source, "side");
+      push(id, childId, link.status, link.source, "side", link.edgeLabel);
+    });
+    (data.bridges || []).forEach((bridge) => {
+      if (bridge.edge) {
+        push(bridge.from, bridge.to, bridge.status, bridge.source, "hypothesis", bridge.edgeLabel);
+        return;
+      }
+      if (bridge.reach && geom[bridge.id] && geom[bridge.to]) {
+        push(bridge.id, bridge.to, bridge.status, bridge.source, "hypothesis", bridge.edgeLabel);
+      }
     });
     const seenUnion = new Set();
     data.people.filter(visible).forEach((person) => {
@@ -673,7 +706,10 @@
     btn.dataset.id = bridge.id;
     btn.dataset.status = bridge.status;
     btn.dataset.kind = bridge.kind;
-    btn.innerHTML = `<span class="bridge-kicker">${escapeHtml(tr("Jalon, pas une personne"))}</span><span class="name">${escapeHtml(bridge.label)}</span>`;
+    const kicker = bridge.float || bridge.kind === "hypothèse"
+      ? "Hypothèse, pas un acte"
+      : "Jalon, pas une personne";
+    btn.innerHTML = `<span class="bridge-kicker">${escapeHtml(tr(kicker))}</span><span class="name">${escapeHtml(bridge.label)}</span>`;
     btn.addEventListener("click", (ev) => {
       ev.stopPropagation();
       selectPerson(bridge.id, true);
@@ -738,10 +774,12 @@
       const fade = dimmed(edge.from, query) && dimmed(edge.to, query);
       if (fade) path.setAttribute("opacity", "0.18");
       svg.appendChild(path);
-      if (edge.kind !== "union" && statusDraw(edge.status).label && x2 - x1 > 36) {
+      const caption = edge.edgeLabel || statusDraw(edge.status).label;
+      if (edge.kind !== "union" && caption && x2 - x1 > 36) {
         const lx = (x1 + x2) / 2;
         let ly = (y1 + y2) / 2 - 7;
-        const boxAt = (yy) => ({ x: lx - 28, y: yy - 10, w: 56, h: 12 });
+        const half = Math.max(28, caption.length * 3.4);
+        const boxAt = (yy) => ({ x: lx - half, y: yy - 10, w: half * 2, h: 12 });
         const tight = (a, b) => a.x < b.x + b.w + 2 && a.x + a.w + 2 > b.x && a.y < b.y + b.h + 2 && a.y + a.h + 2 > b.y;
         const hits = (box) =>
           labelBoxes.some((other) => tight(other, box)) ||
@@ -762,7 +800,7 @@
         label.setAttribute("y", String(ly));
         label.setAttribute("class", "edge-label");
         if (fade) label.setAttribute("opacity", "0.25");
-        label.textContent = tr(statusDraw(edge.status).label);
+        label.textContent = tr(caption);
         svg.appendChild(label);
       }
     });
@@ -774,7 +812,7 @@
       note.style.left = "16px";
       note.style.top = `${bandTop - 92}px`;
       note.textContent = tr(
-        "Sans trait vers le tronc. La lignée de Cusy s’arrête, dans les fiches, à Jacques Sylvestre. Hyacinthe et Aimé-Vincent, et Antoine père de Gaspard, ne sont pas raccordés aux barons. Le dictionnaire de 1759 les dit frères, Hyacinthe, Gaspard et Marie-Hyacinthe, sans qu’un père soit versé. Benoît fils de Claude, Michel, Jean mort en 1532, Jean de 1295 et les autres fiches isolées restent sur la même échelle, à l’écart du trait."
+        "Sans trait vers le tronc. La lignée de Cusy s’arrête, dans les fiches, à Jacques Sylvestre. Hyacinthe et Aimé-Vincent, et Antoine père de Gaspard, ne sont pas raccordés aux barons. Le dictionnaire de 1759 les dit frères, Hyacinthe, Gaspard et Marie-Hyacinthe, sans qu’un père soit versé. Symond Pingonis, en 1465, la fiche de l’aïeul Pierre des preuves de Malte, et le pont D restent à l’écart : aucune pièce ne les fait fils de quelqu’un du tronc. Jean de 1295 et les autres fiches isolées sont sur la même échelle."
       );
       stage.appendChild(note);
     }
@@ -924,13 +962,17 @@
     const to = byId[bridge.to];
     drawer.innerHTML = `
       <h2>${escapeHtml(bridge.label)}</h2>
-      <p class="drawer-occupation">${escapeHtml(tr("Ce jalon n’est pas une personne. Il marque des générations que les pièces ne nomment pas."))}</p>
+      <p class="drawer-occupation">${escapeHtml(tr(bridge.float
+        ? "Cette carte n’est pas une personne, et ce n’est pas une filiation. C’est une hypothèse."
+        : bridge.kind === "hypothèse"
+          ? "Ce jalon n’est pas une personne. Le trait est une hypothèse, pas un acte."
+          : "Ce jalon n’est pas une personne. Il marque des générations que les pièces ne nomment pas."))}</p>
       <div class="pill-list"><span class="status-pill" data-status="${escapeHtml(bridge.status)}">${escapeHtml(tr(STATUS_LABEL[bridge.status] || bridge.status))}</span></div>
       <p class="summary">${escapeHtml(bridge.source)}</p>
-      <p class="section-title">${escapeHtml(tr("De"))}</p>
-      <ul class="rel-list"><li><button type="button" data-goto="${escapeHtml(bridge.from)}">${escapeHtml(from ? displayName(from) : bridge.from)}</button></li></ul>
-      <p class="section-title">${escapeHtml(tr("Vers"))}</p>
-      <ul class="rel-list"><li><button type="button" data-goto="${escapeHtml(bridge.to)}">${escapeHtml(to ? displayName(to) : bridge.to)}</button></li></ul>
+      ${bridge.from ? `<p class="section-title">${escapeHtml(tr("De"))}</p>
+      <ul class="rel-list"><li><button type="button" data-goto="${escapeHtml(bridge.from)}">${escapeHtml(from ? displayName(from) : bridge.from)}</button></li></ul>` : ""}
+      ${bridge.to ? `<p class="section-title">${escapeHtml(tr("Vers"))}</p>
+      <ul class="rel-list"><li><button type="button" data-goto="${escapeHtml(bridge.to)}">${escapeHtml(to ? displayName(to) : bridge.to)}</button></li></ul>` : ""}
     `;
     drawer.querySelectorAll("[data-goto]").forEach((btn) => {
       btn.addEventListener("click", () => {
@@ -1033,6 +1075,19 @@
         .join("");
       return `<p class="section-title">${title}</p><ul class="source-list">${lis}</ul>`;
     };
+    const hyps = (data.bridges || [])
+      .filter((bridge) => bridge.from === p.id || bridge.to === p.id || bridge.near === p.id)
+      .map((bridge) => {
+        const otherId = bridge.from === p.id ? bridge.to : bridge.to === p.id ? bridge.from : bridge.id;
+        const other = byId[otherId] || bridgeById[otherId];
+        const name = other && other.given ? displayName(other) : (other && other.label) || bridge.label;
+        return {
+          id: other && other.given ? otherId : bridge.id,
+          name: `${bridge.edgeLabel ? `${bridge.edgeLabel} · ` : ""}${name}`,
+          status: bridge.status,
+          source: bridge.source,
+        };
+      });
     const spouseHtml = spouses.length
       ? `<p class="section-title">${tr("Union")}</p><ul class="rel-list">${spouses
           .map((person) => `<li><button type="button" data-goto="${person.id}">${escapeHtml(displayName(person))}</button></li>`)
@@ -1067,6 +1122,7 @@
       ${relEvidence(parents, tr("Parents"), true)}
       ${spouseHtml}
       ${relEvidence(children, tr("Enfants"), false)}
+      ${relEvidence(hyps, tr("Hypothèses"), false)}
       ${linkListHtml(p.possessions, tr("Maisons & possessions"))}
       ${linkListHtml(p.companies, tr("Entreprises"))}
       ${linkListHtml(p.links, tr("Articles, wikis & PDF"))}
@@ -1115,13 +1171,11 @@
       activeBranches = new Set(data.branches.map((b) => b.id));
       renderChips();
       renderConflicts();
-      renderTree();
       const hash = location.hash.replace(/^#/, "");
-      const openId = hash && (byId[hash] || (data.bridges || []).some((bridge) => bridge.id === hash)) ? hash : "henry-aix-1225";
-      requestAnimationFrame(() => {
-        selectPerson(openId, false);
-        panTo(openId, 0.86);
-      });
+      const hashed = hash && (byId[hash] || (data.bridges || []).some((bridge) => bridge.id === hash));
+      selectedId = hashed ? hash : "henry-aix-1225";
+      renderTree();
+      requestAnimationFrame(() => panTo(selectedId, 0.55));
       window.PingonTree = {
         panTo,
         fit: () => fitIds(null, 0.95),
