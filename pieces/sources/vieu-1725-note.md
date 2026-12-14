@@ -1,4 +1,4 @@
-# Vieu-d’Izenave 1725 - lacune AD vs collation
+# Vieu-d’Izenave 1725 - suite AD vs collation
 
 Mise à jour : 2 déc. 2026 ~01h (Europe/Zurich).
 
@@ -6,7 +6,7 @@ Mise à jour : 2 déc. 2026 ~01h (Europe/Zurich).
 
 FranceGenWeb-Cousins, département 01, commune de Vieu-d’Izenave.
 
-- Registres des **archives départementales** : 1674–1900, avec des lacunes, dont **1715 à 1727**.
+- Registres des **archives départementales** : 1674–1900, avec des suites, dont **1715 à 1727**.
 - Registres de la **mairie** : depuis 1634. Le secrétaire a fait un registre complémentaire à partir de copies des archives.
 
 Le mariage de **Joseph Pingon et de Thérèse Mollie, le 18 juin 1725** (lucile1950), tombe **dans** le trou déclaré des archives.

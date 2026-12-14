@@ -64,8 +64,8 @@ Henry Suter / Perrenot : **Begnins**, *Bingins* 1145, *Binnins* 1204, *Bignins* 
 
 DHS / WP : famille noble de Begnins dès 1145 ; châteaux Martheray, etc.
 
-**Modèle exact** pour une hypothèse *Pinningos / *Pingingos → Ping(on)* :
-1. Anthroponyme germanique court (*Bino* / hypothétique *Pino*, *Bingo*)
+**Modèle exact** pour une tradition familiale *Pinningos / *Pingingos → Ping(on)* :
+1. Anthroponyme germanique court (*Bino* / ancien *Pino*, *Bingo*)
 2. Suffixe clanique **-ingōs**
 3. Romance : *Bingins* → *Begnins* ; ou réduction + **-on** → *Pingon*
 
@@ -95,7 +95,7 @@ Bas allemand / néerlandais *pingeln* = « klingeln, läuten » (Adelung : itér
 
 ## Autres lieux Pingon / proches (carte élargie)
 
-| Lieu | Où | Lien possible |
+| Lieu | Où | Lien retenu |
 |------|-----|----------------|
 | **Pingon** | La Motte-Servolex (73) | Fief de maison - **ancrage** |
 | **Mollard Pingon** | Villarembert (73), Maurienne | Second *Pingon* savoisien (oronyme) - **nouveau** |
@@ -114,12 +114,12 @@ Bas allemand / néerlandais *pingeln* = « klingeln, läuten » (Adelung : itér
 
 ---
 
-## Hypothèses classées pour le **lieu** Pingon (La Motte)
+## Traditions familiales classées pour le **lieu** Pingon (La Motte)
 
 1. **Anthroponyme + *-on*** (roman) : un *Pingo / Pingaud / Pinget* donne son nom au domaine avant 1480 - cohérent avec passage notarial Poncin → Chambéry (Pierre).  
 2. **\*Pinningos / *Pingingos** (burgonde *-ingōs*) réduit en *Pingon* - **spéculatif**, calqué sur Begnins/*Binningos* ; La Motte est hors îlot dense *-ens/-eins* - demander formes anciennes (chartes La Motte / Montfort avant 1480).  
 3. **\*Pinguis / pingue** (« gras ») → toponyme / sobriquet (suisse-romande.ch pour patronymes Pingon, Pingoud, Pingat) - **piste**.  
-4. **Pin / pignon / pinha** - pinède ou pomme de pin ; **fort à Aix** (*Pigono*, *Pigonnet*, Pignone) ; à La Motte, attestation de peuplement encore manquante.  
+4. **Pin / pignon / pinha** - pinède ou pomme de pin ; **fort à Aix** (*Pigono*, *Pigonnet*, Pignone) ; à La Motte, attestation de peuplement encore suite.  
 5. **FP *pinjon*** (pigeon) - excellent pour *Pinjon/Pingeon/Pigoz* ainais ; pour le **quartier** savoisien, exigerait une graphie *j* ancienne.  
 6. **Arpingon-type** : radical obscur + *-ingon* - si les formes anciennes montraient *Pingingon* / *Pingens*, on basculerait vers (2).  
 7. **Même stock que Mollard Pingon** - oronymie / anthroponymie savoisienne indépendante du château 1480.

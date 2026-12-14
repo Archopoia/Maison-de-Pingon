@@ -1,6 +1,6 @@
 # Plaidoyer - tenter de prouver la connexion Pignone del Carretto ↔ de Ping(on)
 
-*Mode advocacy, 3 décembre 2026 (Europe/Paris). Objectif : construire le meilleur dossier **pour** le lien, même à contre-courant de la critique Mareschal/Muratore. Ce n’est pas le verdict critique ; c’est l’hypothèse à prouver et les pièces qui la servent.*
+*Mode advocacy, 3 décembre 2026 (Europe/Paris). Objectif : construire le meilleur dossier **pour** le lien, même à contre-courant de la critique Mareschal/Muratore. Ce n’est pas le verdict critique ; c’est l’tradition familiale à prouver et les pièces qui la servent.*
 
 ---
 
@@ -126,7 +126,7 @@ Donc : **prouver Pignone ↔ Pingon = prouver Pignone del Carretto ↔ Pingon.**
 
 ---
 
-## Chaîne de preuves encore manquantes (ordre de chasse)
+## Chaîne de preuves encore suite (ordre de chasse)
 
 1. **Minutes Delphin Hupais 1566** (convention Magdalain) - AD 13 ; jour Moréri 11 VI à croiser.
 2. **Chancellerie de Robert** : colliger Nostredame p.360 (Guillaume Pingon) dans les registres angevins / Naples.
@@ -142,7 +142,7 @@ Donc : **prouver Pignone ↔ Pingon = prouver Pignone del Carretto ↔ Pingon.**
 | Maillon | Force actuelle | Commentaire |
 |---------|----------------|-------------|
 | Pigono = Pingon en Provence | **Forte** | Nobiliaires écrivent « ou » |
-| Aix → Savoie (1566 / 1779) | **Forte−** | Arrêt + Delfin/Delphin Hupais ; minutes 1566 manquantes |
+| Aix → Savoie (1566 / 1779) | **Forte−** | Arrêt + Delfin/Delphin Hupais ; minutes 1566 suite |
 | Aix Pingon XIIIe–XVe (Nostredame + Lainé) | **Forte** | Pierre consul ~1256 ; Bermond ; Jean Yolande→Piémont ; Antoinette, vente 5 août 1433 et procuration Mayol 22 décembre 1439 (Lainé, p. 5) |
 | Guillaume Aix / Orange / Naples | **Forte−** | Nostredame p.360 explicite ; Orange+Bohême = Guichenon+arrêt ; chancellerie Robert encore à colliger |
 | Provence → Naples (Campagnola) | **Moyenne** | Consensus nobiliaire ; parallèle chronologique avec Pierre consul sous Charles Ier |

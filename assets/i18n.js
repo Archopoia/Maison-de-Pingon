@@ -1,5 +1,5 @@
 /* French is the page. English is a catalog applied when the URL says ?lang=en.
-   A missing catalog entry stays in French, so a new paragraph is visible
+   A catalog entry that is not listed stays in French, so a new paragraph is visible
    at once and the status script can name it. */
 (function () {
   const lang = window.PingonLang && window.PingonLang.lang === "en" ? "en" : "fr";
@@ -29,7 +29,7 @@
             peopleMap = people || {};
           })
           .catch(() => {
-            /* catalogs missing: the French page remains */
+            /* catalogs not loaded: the French page remains */
           })
       : Promise.resolve();
 

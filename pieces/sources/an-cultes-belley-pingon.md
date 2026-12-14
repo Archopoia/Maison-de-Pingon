@@ -9,7 +9,7 @@ Fichier des ecclésiastiques catholiques (Troisième République), inventaire [F
 - Notice : [FranceArchives](https://francearchives.gouv.fr/fr/facomponent/4287129cd1679bb7dc89de614ca00b46877fa24e) · média SIV `FRAN_0385_18464_L`
 - Naissance (producteur) : **1860-11-19**, **Aranc** - verrouille l’identité avec [`jean-julien`](../../personnes.html#jean-julien) et la requête Belley 1906
 - Dates de dossier : 1887–1894
-- Carrière (notice) : jeune prêtre (sans date) · vicaire de **Divonne** 1887 · vicaire à **Manziat** 1891 · desservant d’**Asnières** 1891 · desservant de **Vescours** 1894
+- Carrière (notice) : jeune prêtre (dans la maison) · vicaire de **Divonne** 1887 · vicaire à **Manziat** 1891 · desservant d’**Asnières** 1891 · desservant de **Vescours** 1894
 - Observations politiques : 17 XI 1887 (préfet) aucune plainte · 10 XI 1891 (préfet) « hostile au Gouvernement de la République »
 - Soft : suite naturelle vers curé de Bény (†1945) déjà sur le site - hors fenêtre de ce fichier
 

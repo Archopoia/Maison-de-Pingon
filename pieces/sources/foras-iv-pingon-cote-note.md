@@ -19,7 +19,7 @@ Source de la pagination : notices de libraires (Le Beau Livre, fascicules IV/26�
 
 - Gallica : les tomes **1** et **3** sont repérés ; Heraldys annonce aussi le **tome 4**. L’accès Gallica reste Cloudflare-bloqué depuis les agents (8 déc. 2026).
 - **14 décembre 2026.** Wikipédia cite les tomes 1, 2, 3 et 6 sur Gallica. Le tome 4 n’a pas été obtenu (SRU 403). Les pages 393 et suivantes ne sont pas lues. L’avis de Foras sur une origine de notaire, et la discussion Piccone 2014, sont dans [`debat-foras-piccone-2026-12-14.md`](debat-foras-piccone-2026-12-14.md). Ils ne changent pas la souche d’Aix.
-- Miroir libre [lapetitevachenoire.ovh/documents/de foras/](http://lapetitevachenoire.ovh/documents/de%20foras/) : PDF des tomes **1, 2, 3, 5-1, 5-2**. **Pas de tome IV** (article Pingon toujours manquant).
+- Miroir libre [lapetitevachenoire.ovh/documents/de foras/](http://lapetitevachenoire.ovh/documents/de%20foras/) : PDF des tomes **1, 2, 3, 5-1, 5-2**. **Pas de tome IV** (article Pingon toujours suite).
 - La notice Wikipédia d’Emmanuel-Philibert cite Foras, t. IV, **p. 403, 404, 406–407 et 411**, pour la généalogie du XVIe siècle. Ces pages n’ont pas été lues. Elles ne datent pas une extinction.
 - L’extinction de Cusy en **1819** est citée par l’armorial de Savoie sur Wikipédia, et par Devos, comme venant de Foras. La page n’est pas donnée, et le fascicule n’est pas sous les yeux.
 - Conflit, non tranché. Rhône Médiéval, d’après Michèle Brocard, *Châteaux et maisons fortes savoyards*, fait mourir Amédée-Gaspard en **1823** et léguer Sallenôves et Marlioz à Eugène de La Prunarède, beau-frère. Ce n’est pas Foras. 1819 et 1823 restent côte à côte.

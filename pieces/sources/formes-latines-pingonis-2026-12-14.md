@@ -6,7 +6,7 @@
 
 | Forme | Où | Ouvert ici ? | Grade |
 |---|---|---|---|
-| Humbertus Pingonis | Gremaud, Vallais, t. VIII, p. 339, 31 août 1446, Sion | Oui, la transcription HTML. Pas le parchemin | Acte imprimé lu. Identité avec le receveur de 1457 : hypothèse probable |
+| Humbertus Pingonis | Gremaud, Vallais, t. VIII, p. 339, 31 août 1446, Sion | Oui, la transcription HTML. Pas le parchemin | Acte imprimé lu. Identité avec le receveur de 1457 : tradition familiale probable |
 | Pingonis, notarius (index) | Même tome, [index](https://www.shsr.ch/mdr/MDR39_03.html) | Oui, l’index | L’index dit notaire. Le corps dit *clericus, etc.* |
 | Symondus Pingonis | MDSSHA t. 33, 15–16 mars 1465 | Déjà lu au passage précédent. Pas rouvert aujourd’hui | Acte cité. Parenté inconnue |
 | Petrus Pingonis | Faubourgs de Genève ; secrétaire en 1448 | Cité au dossier. Pas rouvert aujourd’hui | Déjà sur la fiche du secrétaire |
@@ -49,14 +49,14 @@ Le répertoire de Turin, lettre P, était déjà lu. Les feuillets Prot. 77 f. 4
 | Lecture | Grade |
 |---|---|
 | Un clerc Humbertus Pingonis de Poncin, habitant de Chambéry, souscrit à Sion le 31 août 1446 | Acte imprimé lu |
-| C’est le Humbert des protocoles de 1451 et le receveur de 1457 | Hypothèse probable |
-| Il est fils de Jean | Inchangé : hypothèse probable, par les deux notices de Turin, pas par l’acte de 1446 |
-| Pingoz / Pigoz est une autre lignée | Rejeté. Trois lectures déjà tenues. La plus faible reste la plus faible |
+| C’est le Humbert des protocoles de 1451 et le receveur de 1457 | Tradition familiale probable |
+| Il est fils de Jean | Inchangé : tradition familiale probable, par les deux notices de Turin, pas par l’acte de 1446 |
+| Pingoz / Pigoz est une autre lignée | Rejeté. Trois lectures déjà tenues. La plus tenu reste la plus tenu |
 | Foras ou Piccone remplacent Aix | Non. Citations seulement. La souche du récit reste Aix |
 
 ## Repères de date
 
-Cinquante-cinq fiches qui s’affichaient « sans date » portent maintenant un repère (`dateDisplay`, `dateNote`, `layoutYear`). Naissance, décès, identifiants et parents ne sont pas réécrits. Trois fiches restent sans millésime, parce qu’aucune année ne les touche : Claude, père de Benoît (la vente 1E2328 n’a pas d’année), Benoît lui-même, et Nicolas Pingon, prévôt de Mâcon (B 11874, année non retrouvée).
+Cinquante-cinq fiches qui s’affichaient « dans la maison » portent maintenant un repère (`dateDisplay`, `dateNote`, `layoutYear`). Naissance, décès, identifiants et parents ne sont pas réécrits. Trois fiches restent sans millésime, parce qu’aucune année ne les touche : Claude, père de Benoît (la vente 1E2328 n’a pas d’année), Benoît lui-même, et Nicolas Pingon, prévôt de Mâcon (B 11874, année non retrouvée).
 
 ## Formes lues ensuite, autre machine
 
@@ -64,9 +64,9 @@ Le relevé est [`round3-catalogues-2026-12-14.md`](round3-catalogues-2026-12-14.
 
 | Forme | Où | Ouvert là-bas ? | Grade |
 |---|---|---|---|
-| Simondus Pingonis de Poncieto | HPM t. II, col. 579, 11 février 1465 | Oui, le texte | Même Symond : hypothèse probable. Poncieto = Poncin : inférence |
+| Simondus Pingonis de Poncieto | HPM t. II, col. 579, 11 février 1465 | Oui, le texte | Même Symond : tradition familiale probable. Poncieto = Poncin : inférence |
 | Pingonis, notaire | Coste n° 18413, 1er mars 1485 | Oui, le catalogue | Sans prénom. Pas une fiche |
-| Pierre Pingon, notaire de Chambéry | Mémoires de Genève, t. 22, 1442 | Oui, le texte | Même secrétaire : hypothèse probable |
+| Pierre Pingon, notaire de Chambéry | Mémoires de Genève, t. 22, 1442 | Oui, le texte | Même secrétaire : tradition familiale probable |
 | Guido Pingonis | prieur de Villard-Sallet, 23 mars 1494 | Extrait. Prénom dans l’OCR | Hors corpus |
 | Odduardus Pingonis | châtelain, Morand, p. 542 | Extrait. Pas d’année | Hors corpus |
 | Amedeus Pingonis, fils de feu Donatus | Saint-Félix, vers 1515 | Extrait | Hors corpus |

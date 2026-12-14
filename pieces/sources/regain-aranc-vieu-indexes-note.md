@@ -11,7 +11,7 @@ Catalogue [ain-genealogie.fr/releves.php](https://www.ain-genealogie.fr/releves.
 | **012-B1643** | **Aranc** | ° | **1643–1730** | Baptêmes d’Étienne, de Claude né en 1668, de **Joseph** (avant 1725) et d’Alexis né en 1702 |
 | **012-M1652** | **Aranc** | X | **1652–1792** | Mariage de Claude et de Jasseron en **1691**. Alliances Pigoz |
 | **056a-M1643** | **Boyeux-Saint-Jérôme** | X | **1643–1829** | Couvre le contrat de mariage de **Jean-Antoine et de Morrier en 1644** (même année que Rivat, cote `3 E 1774`) |
-| **441-M1665** | **Vieu-d’Izenave** | X | **1665–1902** | Mariage de **Joseph et de Mollie, le 18 juin 1725**, malgré la lacune des archives de 1715 à 1727. Le relevé REGAIN peut avoir colligé un registre de **mairie**, ou une autre collection |
+| **441-M1665** | **Vieu-d’Izenave** | X | **1665–1902** | Mariage de **Joseph et de Mollie, le 18 juin 1725**, malgré la suite des archives de 1715 à 1727. Le relevé REGAIN peut avoir colligé un registre de **mairie**, ou une autre collection |
 
 ## Secondaire
 

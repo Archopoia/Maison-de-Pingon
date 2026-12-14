@@ -2,7 +2,7 @@
 
 > Addendum **3 déc. 2026 ~11h** : dig online (OCR 1779, inventaire 1E2328, mails AD Rhône, REGAIN). Voir `dig-agnatique-online-2026-12-03.md`.
 >
-> Addendum **8 déc. 2026 ~13h35** : AD Ain — Rivat `3 E 1774–1775` et Barbier `3 E 42141` **salle** ; BMS Aranc dès `LOT2470` (1641). Voir `dig-ad-ain-gap-1424-1644-2026-12-08.md`.
+> Addendum **8 déc. 2026 ~13h35** : AD Ain — Rivat `3 E 1774–1775` et Barbier `3 E 42141` **salle** ; BMS Aranc dès `LOT2470` (1641). Voir `dig-ad-ain-aranc-1424-1644-2026-12-08.md`.
 >
 > Inventaire salle : [`salles-aranc-xve-xviie.md`](salles-aranc-xve-xviie.md).
 
@@ -44,11 +44,11 @@ Le texte OCR d’Internet Archive, `VEAE082423`, fichier `_djvu.txt`, a été re
 
 Les « Humbert » du même OCR sont Humbert de Grey, commandeur, Humbert Chabeu, et Humbert dans une discussion sur l’an mil. Pas un Humbert Pingon dans l’arrêt.
 
-**Correction du 14 décembre 2026.** La phrase qui écartait Humbert mélangeait deux registres. B 8240 est bien la comptabilité des sires de Thoire-Villars, et Humbert y est le sire. Les comptes de Poncin sont un autre article : B 8968, B 8969 et B 8970, 1457–1459, honnête personne Humbert Pingon, secrétaire ducal, receveur et cellérier, lettres du 22 septembre 1457. Il est rétabli. Le détail est dans [`notaires-poncin-turin-2026-12-14.md`](notaires-poncin-turin-2026-12-14.md). La filiation qui le ferait père d’un Pingon d’Aranc n’est pas fermée : c’est le pont B, hypothèse possible.
+**Correction du 14 décembre 2026.** La phrase qui écartait Humbert mélangeait deux registres. B 8240 est bien la comptabilité des sires de Thoire-Villars, et Humbert y est le sire. Les comptes de Poncin sont un autre article : B 8968, B 8969 et B 8970, 1457–1459, honnête personne Humbert Pingon, secrétaire ducal, receveur et cellérier, lettres du 22 septembre 1457. Il est rétabli. Le détail est dans [`notaires-poncin-turin-2026-12-14.md`](notaires-poncin-turin-2026-12-14.md). La filiation qui le ferait père d’un Pingon d’Aranc n’est pas fermée : c’est le pont B, tradition familiale retenu.
 
 L’arbre dépliant annoncé par le libraire (58 pages, un feuillet d’errata, un arbre, une planche) n’est pas transcrit par l’OCR. Le texte dit que la généalogie « résulte » des contrats cités. Il ne donne pas les enfants d’Antoine.
 
-Les 68 scans JP2 d’Internet Archive (`VEAE082423`, `_jp2.zip`) ont été ouverts. Aucune page n’est un arbre de noms. La planche montre deux médailles et deux écus, légendés « branche aînée » et « branche cadette ». La légende parle d’une médaille chez Gaspard de Pingon. Elle ne nomme pas un fils d’Antoine d’Aranc.
+Les 68 scans JP2 d’Internet Archive (`VEAE082423`, `_jp2.zip`) ont été ouverts. Aucune page n’est un arbre de noms. La planche montre deux médailles et deux écus, légendés « branche aînée » et « branche cadette ». La légende parle d’une médaille chez Gaspard de Pingon. Elle retient un fils d’Antoine d’Aranc.
 
 L’arrêt dit que l’arbre généalogique annexé sera retenu « dans le même registre », ou enregistré au choix des requérants (pages du texte OCR 12 et 62). Ce feuillet n’est pas dans le volume numérisé. Il est à demander au registre de l’arrêt, Chambre des comptes de Turin, 19 janvier 1779.
 
@@ -93,16 +93,16 @@ Lu à l’écran, pas dans les minutes.
 | Cote | Ce qu’on en attend | Ce que ça ne peut pas faire |
 |------|--------------------|-----------------------------|
 | AD Ain `FRAD001_EC LOT2470` | Ouvert. 2 vues trop pâles. Aucun nom assuré. | Une seconde lecture en salle peut encore y trouver un nom. |
-| AD Ain `FRAD001_EC LOT2471` | Ouvert, 38 vues. « Joseph pigoz » à la vue 30. Pas de père lu. | Le sobriquet est au village en 1649. Il ne nomme pas le père de Jean-Antoine, ni un fils d’Antoine de 1437. |
+| AD Ain `FRAD001_EC LOT2471` | Ouvert, 38 vues. « Joseph pigoz » à la vue 30. Pas de père lu. | Le sobriquet est au village en 1649. Il retient le père de Jean-Antoine, ni un fils d’Antoine de 1437. |
 | AD Ain `3 E 1774` | Minutes de Charles Rivat, Boyeux-Saint-Jérôme, 1644–1646. Notice en ligne, **pas de visionneuse**. Contrat de mariage de Jean-Antoine et d’Anne Morrier. Qualité, père, témoins, chapelle, noblesse éventuelle. | Relier Jean-Antoine à François de 1424. Salle seulement. |
 | AD Ain `3 E 1775` | Même notaire, 1647–1649. Testament de 1648. Notice seule. | Idem. Salle seulement. |
 | AD Ain `3 E 1648-1680` | Filet. Dubreuil Claude-Joseph. | Idem. |
 | Donation 29 I 1457, notaire Chapuis | Déjà citée par l’arrêt. Pierre, fils de Jean, donne à Michel de Pingon, chapelain d’Aranc. | La chapellenie n’est pas une agnation. |
 | Contrat 3 I 1437, notaire Chabodi | Antoine, fils de François d’Aranc, épouse Jeanne de Lyobard. | C’est la maison titrée, côté Dôle ensuite. |
-| Registre de l’arrêt, Turin, 19 I 1779 | L’arbre généalogique annexé, retenu « dans le même registre ». Absent du volume numérisé. | Tant qu’il n’est pas lu, il ne nomme personne. Salle ou reproduction. |
+| Registre de l’arrêt, Turin, 19 I 1779 | L’arbre généalogique annexé, retenu « dans le même registre ». Absent du volume numérisé. | Tant qu’il n’est pas lu, il retient personne. Salle ou reproduction. |
 | Rôle de Malte, 6 IX 1560 | Arbre de descendance de la maison, titres en marge à partir de Jean, 1295. Non reproduit dans l’arrêt. | La liste imprimée ne donne pas un fils à Antoine d’Aranc. |
 
-Même office, pas même sang. Visite pastorale d’août 1655 : chapelle Saint-Michel, « possession de la famille PINGON d’Aranc ». Dubreuil note Jean-Antoine recteur en 1661, et le praticien Claude François recteur en 1709. Ces mentions orientent les nominations. Elles ne sont pas l’acte de nomination, et elles ne nomment pas le père de Jean Pigoz.
+Même office, pas même sang. Visite pastorale d’août 1655 : chapelle Saint-Michel, « possession de la famille PINGON d’Aranc ». Dubreuil note Jean-Antoine recteur en 1661, et le praticien Claude François recteur en 1709. Ces mentions orientent les nominations. Elles ne sont pas l’acte de nomination, et elles retiennent le père de Jean Pigoz.
 
 ## Registres d’Aranc, 1641–1650, lus le 2 décembre à 13h50
 
@@ -112,7 +112,7 @@ Même office, pas même sang. Visite pastorale d’août 1655 : chapelle Saint-M
 
 La seule graphie que deux lectures de la même capture accordent est à la **vue 30/38** : un baptême où l’enfant est écrit **Joseph pigoz**. Le parrain et la marraine sont sur la ligne. Leurs noms ne s’accordent pas d’une lecture à l’autre. La date non plus : l’une lit le 28 mars 1649, l’autre le 16 mai. Une note en marge peut se lire « Antoyne pigoz ». Elle n’est pas rattachée comme père. Les parents de l’enfant ne sont pas lus.
 
-Ailleurs, « Benoit pingoz » et « Anthoyne pingoz » apparaissent en position de parrain ou de témoin, sur des vues pâles (notamment 4 et 28). Ce n’est pas une filiation. À la vue 9, une marraine est lue « fille de Claude pingoz ». Claude y est le père de la marraine, pas celui de l’enfant. À la vue 27, une ligne douteuse se lit « fils de Claude (?)ingoy ». La première lettre manque. On ne la rattache pas au noble Claude de l’inventaire, ni à Jean-Antoine. « Joseph Garay de Pougnenon », vue 35, se lit aussi bien comme un lieu. Ce n’est pas un Pingon assuré.
+Ailleurs, « Benoit pingoz » et « Anthoyne pingoz » apparaissent en position de parrain ou de témoin, sur des vues pâles (notamment 4 et 28). Ce n’est pas une filiation. À la vue 9, une marraine est lue « fille de Claude pingoz ». Claude y est le père de la marraine, pas celui de l’enfant. À la vue 27, une ligne douteuse se lit « fils de Claude (?)ingoy ». La première lettre suite. On ne la rattache pas au noble Claude de l’inventaire, ni à Jean-Antoine. « Joseph Garay de Pougnenon », vue 35, se lit aussi bien comme un lieu. Ce n’est pas un Pingon assuré.
 
 Les vues 12 à 21 et 25–26 ont été lues de moins près. Une seconde passe peut encore y trouver un nom. Ce que ces feuillets montrent déjà : le sobriquet **pigoz** est dans le registre d’Aranc à la fin des années 1640, au moment du mariage de Jean-Antoine à Boyeux (1644). Ils ne disent pas qui est son père.
 
@@ -122,7 +122,7 @@ Les vues 12 à 21 et 25–26 ont été lues de moins près. Une seconde passe pe
 
 **Foras, tome IV.** Non lu. Livraison 26, pages 393–408, ouvre l’article *de Pingon* (notice Le Beau Livre, fascicule de 1900). Livraison 27, pages 409–424, le continue. La notice Wikipédia d’Emmanuel-Philibert cite Foras, t. IV, p. 403, 404, 406–407 et 411, pour le XVIe siècle, pas pour une extinction. L’armorial de Savoie sur Wikipédia dit la branche Pingon-Cusy éteinte en **1819**, en renvoyant à Foras sans la page. Rhône Médiéval, d’après Brocard, *Châteaux et maisons fortes savoyards*, fait mourir Amédée-Gaspard de Pingon en **1823** et passer Sallenôves et Marlioz à Eugène de La Prunarède, son beau-frère. 1819 et 1823 ne sont pas conciliés ici. Cusy, Prangin et Sallenôves sont des titres d’une même ligne mâle, pas trois extinctions agnatiques distinctes. Tant que le fascicule n’est pas sous les yeux, Foras ne date rien.
 
-**Acte de 1789, parents d’Agathe.** Relecture des mêmes vues, FRAD001_EC LOT2520, vue 108/118. Le père se lit « feu Sr […] Claude ». Le mot avant Claude ne se laisse pas fixer : *Pierre* reste l’hypothèse déjà mise entre crochets, pas une lecture. La mère est « de Barbe », puis un patronyme pâle. « Besson » est la lecture de la requête de 1906. Elle n’est pas confirmée lettre à lettre sur le registre.
+**Acte de 1789, parents d’Agathe.** Relecture des mêmes vues, FRAD001_EC LOT2520, vue 108/118. Le père se lit « feu Sr […] Claude ». Le mot avant Claude ne se laisse pas fixer : *Pierre* reste l’tradition familiale déjà mise entre crochets, pas une lecture. La mère est « de Barbe », puis un patronyme pâle. « Besson » est la lecture de la requête de 1906. Elle n’est pas confirmée lettre à lettre sur le registre.
 
 **Joseph Marie et Pierre.** Non vus. La requête affirme que Joseph Marie, né le 3 avril 1787, et Pierre, mort en 1854 à Bourg, ont été inscrits « de Pingon ». Le baptême de 1787 est dans le même lot que le mariage, sur une vue antérieure à 108. Le décès de 1854 est à l’état civil de Bourg-en-Bresse. Aucun des deux n’a été ouvert.
 
@@ -142,4 +142,4 @@ Le « château de Pingon, paroisse de La Motte » des preuves Malte 1548–49 co
 
 ### Addendum 3 déc. 2026 ~16h - Baratonière ≈ Batonnière (soft)
 
-Candidat plateau : ferme **La Batonnière** (Champdor-Corcelles, ~8 km) + **Marais de la Batonnière** (ZNIEFF Brénod, ~10 km). Graphie inventaire *Baratonière* ↔ *Batonnière* (+ *-ra-*) = **hypothèse soft** ; finage exact en salle. Note : [`dig-baratoniere-batonniere-2026-12-03.md`](dig-baratoniere-batonniere-2026-12-03.md).
+Candidat plateau : ferme **La Batonnière** (Champdor-Corcelles, ~8 km) + **Marais de la Batonnière** (ZNIEFF Brénod, ~10 km). Graphie inventaire *Baratonière* ↔ *Batonnière* (+ *-ra-*) = **tradition familiale soft** ; finage exact en salle. Note : [`dig-baratoniere-batonniere-2026-12-03.md`](dig-baratoniere-batonniere-2026-12-03.md).

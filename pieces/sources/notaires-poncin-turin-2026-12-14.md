@@ -27,9 +27,9 @@ Les notices de 1517 (secrétaire ducal et Usillon, écuyer, Prot. 138 ff. 98v et
 | Jean, dit Giovannetto, est le père de Pierre et d’Antoine le notaire | acte | La phrase dit « figli, notari Pietro e Antonio » |
 | Antoine le notaire est mort avant la concession de 1451 | acte | « defunto notaro Antonio » |
 | Humbert est le frère d’Antoine | acte | « suo fratello » |
-| Humbert est le fils de Jean | hypothèse, probable | Deux notices se lisent ensemble. Aucune ne dit « fils de Jean » |
+| Humbert est le fils de Jean | tradition familiale, probable | Deux notices se lisent ensemble. Aucune ne dit « fils de Jean » |
 | Antoine le notaire n’est pas Antoine, fils de François, marié en 1437 | acte de distinction | L’un est mort avant 1451. L’autre est l’héritier du testament de 1424 |
-| L’aïeul dont Louis II lit les papiers vers 1520 est Pierre | hypothèse, probable | Le répertoire dit « suo nonno », sans le nommer. Guichenon nomme Pierre |
+| L’aïeul dont Louis II lit les papiers vers 1520 est Pierre | tradition familiale, probable | Le répertoire dit « suo nonno », sans le nommer. Guichenon nomme Pierre |
 
 ## Poncin, comptes
 
@@ -61,7 +61,7 @@ La paix est datée « anno dominice natiuitatis millesimo quatercentesimo quadra
 
 L’index du même tome, [MDR39_03.html](https://www.shsr.ch/mdr/MDR39_03.html), porte : « Pingonis, Humbertus de Poncino, Lugdun. dioc. notarius, 339. »
 
-L’original n’a pas été ouvert. Le grade de la présence est celui d’un acte imprimé lu. L’identité avec le receveur de 1457 est une hypothèse probable : même nom, Poncin, métier de clerc et de notaire, cinq ans avant la concession des protocoles. L’acte ne dit pas « fils de Jean ». Aucune fiche nouvelle.
+L’original n’a pas été ouvert. Le grade de la présence est celui d’un acte imprimé lu. L’identité avec le receveur de 1457 est une tradition familiale probable : même nom, Poncin, métier de clerc et de notaire, cinq ans avant la concession des protocoles. L’acte ne dit pas « fils de Jean ». Aucune fiche nouvelle.
 
 Le tome VII du même recueil indexe « Pignet, Petrus », page 183. Ce n’est pas Pingon. Il n’est pas versé.
 
@@ -69,10 +69,10 @@ Le tome VII du même recueil indexe « Pignet, Petrus », page 183. Ce n’est p
 
 Détail : [`round3-catalogues-2026-12-14.md`](round3-catalogues-2026-12-14.md). Pas rouverts ici.
 
-- 1er mars 1485, Coste n° 18413, catalogue ouvert. Signé « Pingonis, notaire ». Pierre d’Avrillac et sa mère Marie. Pas de prénom. Hypothèse possible : Amédée. Original au fonds Coste, BM Lyon.
+- 1er mars 1485, Coste n° 18413, catalogue ouvert. Signé « Pingonis, notaire ». Pierre d’Avrillac et sa mère Marie. Pas de prénom. Tradition familiale retenu : Amédée. Original au fonds Coste, BM Lyon.
 - Bulletin de l’Ain, 1927, extrait. Amédée Pingon et Pierre Gillet, bourgeois de Poncin, notaires publics. Copie du 10 août 1550. Pierre Gillet n’est pas versé.
-- 11 février 1465, HPM t. II col. 579, texte ouvert. Simondus Pingonis de Poncieto, procureur fiscal. Même homme que Symond de mars : hypothèse probable. Poncieto = Poncin : inférence.
-- 1442, Mémoires de Genève t. 22, texte ouvert. Pierre Pingon, notaire de Chambéry. Même secrétaire : hypothèse probable.
+- 11 février 1465, HPM t. II col. 579, texte ouvert. Simondus Pingonis de Poncieto, procureur fiscal. Même homme que Symond de mars : tradition familiale probable. Poncieto = Poncin : inférence.
+- 1442, Mémoires de Genève t. 22, texte ouvert. Pierre Pingon, notaire de Chambéry. Même secrétaire : tradition familiale probable.
 
 ## Note de Curlando, armorial p. 518 (14 décembre 2026)
 

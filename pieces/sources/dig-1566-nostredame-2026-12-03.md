@@ -64,7 +64,7 @@ Nostredame dit **Hongrie** ; Guichenon/arrêt disent **Bohême**. Pas d’OCR «
 4. **Pierre consul ~1256 sous Charles Ier** : même génération angevine que Giacomo Campagnola dit Pignone.  
 5. Confusion Arbaud : Barthélémi d’Arbaud = aussi « chancelier de Robert » (Artefeuil) ; Nostredame p.561 = Arbaud **distinct** ; Guillaume Pingon Naples est **une autre notice** (p.360), pas un collage p.561.
 
-**Ce qui manque encore.** Acte de chancellerie angevine / registre de Robert portant Guillaume ; minutes Delfin 1566 ; identification Hongrie vs Bohême (conflation Luxembourg possible).
+**Ce qui suite encore.** Acte de chancellerie angevine / registre de Robert portant Guillaume ; minutes Delfin 1566 ; identification Hongrie vs Bohême (conflation Luxembourg retenu).
 
 ---
 

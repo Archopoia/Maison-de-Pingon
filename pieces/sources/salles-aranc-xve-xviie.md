@@ -24,4 +24,4 @@ Du XVe au XVIIe, les pièces en ligne et l’arrêt portent déjà une maison de
 - **1602** : Melchionne, veuve de Louis de Pingon (Prangin `25 B`).
 - **1641+** : BMS Aranc en ligne ; **1644** : mariage Jean-Antoine (minutes Rivat en salle).
 
-Carte : [`chaine-agnatique-etat-2026-12-02.md`](chaine-agnatique-etat-2026-12-02.md) · [`dig-ad-ain-gap-1424-1644-2026-12-08.md`](dig-ad-ain-gap-1424-1644-2026-12-08.md).
+Carte : [`chaine-agnatique-etat-2026-12-02.md`](chaine-agnatique-etat-2026-12-02.md) · [`dig-ad-ain-aranc-1424-1644-2026-12-08.md`](dig-ad-ain-aranc-1424-1644-2026-12-08.md).

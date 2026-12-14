@@ -1,4 +1,4 @@
-# Méthode - combler une lacune XVe–XVIIe (pont agnatique)
+# Méthode - combler une suite XVe–XVIIe (pont agnatique)
 
 Mise à jour : 3 déc. 2026 (Europe/Paris).  
 Captures des guides et forums : `pieces/method/`.
@@ -25,7 +25,7 @@ Avant **1667** (ordonnance de Saint-Germain), le double registre paroissial n’
 - **Homonymie seigneuriale** : parrains nobles n’impliquent pas la parenté (ffoucart, forum Geneanet).
 - **Cohérence seigneuriale** : transmission de terre ou prénom récurrent suggère ; seule une mention explicite, ou un faisceau d’actes, prouve (Les racines du temps).
 - **Cabinet des titres / preuves anciennes** : la noblesse de l’impétrant était vérifiée ; les ancêtres pouvaient être « trafiqués » (même forum).
-- Une filiation faible au raccord roture ↔ noblesse aux XVIe–XVIIe doit être **vérifiée en premier**, pas acceptée parce qu’elle ferme l’arbre.
+- Une filiation tenu au raccord roture ↔ noblesse aux XVIe–XVIIe doit être **vérifiée en premier**, pas acceptée parce qu’elle ferme l’arbre.
 
 ## Carte des sources pour Aranc / Bugey (hors arbres)
 
@@ -36,7 +36,7 @@ Avant **1667** (ordonnance de Saint-Germain), le double registre paroissial n’
    Aranc relevait de Lyon. Les guides diocésains (Cattin) signalent registres de provisions de chapelles et visites pastorales. La visite Bugey **1654–1656** (Camille de Neuville) est publiée (Amis des archives de l’Ain, 2001). C’est la source probable de la phrase « possession de la famille PINGON d’Aranc » pour Saint-Michel. Une provision de 1661 pourrait nommer le titulaire et le patron - sans établir à elle seule le père de Jean-Antoine.
 
 3. **Comptes de châtellenie savoisiens - AD Côte-d’Or**  
-   Les comptes du Bugey sont hors Ain. **Correction de carte (3 déc. 2026)** : Aranc n’est pas sous Lompnès. L’inventaire Garnier/Rossignol (IA) place **Arant / Rougemont / Corlier / Izenave** dans la seigneurie de La Vallée acquise par Savoie, comptes de **Saint-Germain** (`B 9627`, 1409–13) et mentions dans les comptes de **Saint-Rambert** (`B 9811`, `B 9816`, `B 9833–9834`, XVe). Lompnès (`B 8207–8239`) a des rôles de feux (1435–1451) utiles en Bugey, mais **pas** comme châtellenie d’Aranc. Poncin `B 8968–8970` (1457–1459) nomme Humbert Pingon, secrétaire ducal, receveur. **Correction du 14 décembre 2026** : ce n’est pas le sire de Thoire-Villars du registre B 8240. Humbert est rétabli. Sa filiation à Jean est une hypothèse probable, pas un acte. Présence à Poncin = ancrage, pas encore une filiation vers Aranc.
+   Les comptes du Bugey sont hors Ain. **Correction de carte (3 déc. 2026)** : Aranc n’est pas sous Lompnès. L’inventaire Garnier/Rossignol (IA) place **Arant / Rougemont / Corlier / Izenave** dans la seigneurie de La Vallée acquise par Savoie, comptes de **Saint-Germain** (`B 9627`, 1409–13) et mentions dans les comptes de **Saint-Rambert** (`B 9811`, `B 9816`, `B 9833–9834`, XVe). Lompnès (`B 8207–8239`) a des rôles de feux (1435–1451) utiles en Bugey, mais **pas** comme châtellenie d’Aranc. Poncin `B 8968–8970` (1457–1459) nomme Humbert Pingon, secrétaire ducal, receveur. **Correction du 14 décembre 2026** : ce n’est pas le sire de Thoire-Villars du registre B 8240. Humbert est rétabli. Sa filiation à Jean est une tradition familiale probable, pas un acte. Présence à Poncin = ancrage, pas encore une filiation vers Aranc.
 
 4. **Reconnaissances de fief / terriers (Fonds de Savoie, AD Côte-d’Or ; terriers AD Ain)**  
    Les reconnaissances savoisiensnes (XIVe–XVIe) identifient souvent la provenance du bien. Un terrier peut énumérer les détenteurs successifs. Enchaîner des tenements Pingon à Aranc / Rougemont / Salagnat reste une piste de **continuité**, à croiser avec des actes « fils de ».
@@ -48,7 +48,7 @@ Avant **1667** (ordonnance de Saint-Germain), le double registre paroissial n’
    Procédure type : contrats de mariage et titres avec parents. Utile si un Pingon d’Aranc y figure. Pour Antoine 1548, le service a indiqué l’absence de dossier dans les inventaires consultés ; FMH et Chivron concernent la maison titrée.
 
 7. **Justices seigneuriales (25 B, curialité de Rougemont)**  
-   Inventaires après décès, tutelles, litiges (ex. 1790 Depingon écuyer). Filiation possible en incidental.
+   Inventaires après décès, tutelles, litiges (ex. 1790 Depingon écuyer). Filiation retenu en incidental.
 
 8. **Y-DNA (option)**  
    Teste une agnation commune entre une ligne mâle documentée de la maison titrée (si un descendant collatéral existe) et la ligne vivante. Ne date pas l’ancêtre commun et ne remplace pas les actes.
@@ -60,11 +60,11 @@ Avant **1667** (ordonnance de Saint-Germain), le double registre paroissial n’
 3. En parallèle, lire la **chapellenie** (visite 1655 imprimée + provisions Lyon) et la **généalogie Dôle** du carton - pour savoir si les Pigoz sont même candidats, ou si Dôle occupe déjà la cadette.  
 4. Puis seulement : comptes **Saint-Germain / Saint-Rambert / Rougemont** (AD Côte-d’Or), reconnaissances / terriers, pour des Pingon mâles datés entre Antoine (1437) et 1644.  
 5. Visite Neuville 1654–1656 : volume imprimé aux Amis des archives de l’Ain (Sofa Ain, cote `24.1 CAT`) - pas de PDF libre.  
-6. Tout raccord roture ↔ noblesse reste une **hypothèse argumentée** jusqu’à un acte « fils de » ou un faisceau explicite.
+6. Tout raccord roture ↔ noblesse reste une **tradition familiale argumentée** jusqu’à un acte « fils de » ou un faisceau explicite.
 
 ## Références ouvertes
 
-- [GeneFede / FFG - actes manquants](https://www.genefede.eu/actes-manquants-genealogie-causes-solutions/)  
+- [GeneFede / FFG - actes suite](https://www.genefede.eu/actes-suite-genealogie-causes-solutions/)  
 - [Les racines du temps - lire les sources anciennes](https://www.lesracinesdutemps.fr/lire-les-sources-anciennes-contrats-testaments-armoriaux-et-preuves-de-noblesse/)  
 - [Les racines du temps - raccord à une famille ancienne](https://www.lesracinesdutemps.fr/descendre-dun-roi-des-probabilites-aux-preuves/) (voir aussi articles connexes du même site)  
 - Forum Geneanet, fils sur homonymie / noms médiévaux (captures `pieces/method/geneanet-forum-*.png`)  

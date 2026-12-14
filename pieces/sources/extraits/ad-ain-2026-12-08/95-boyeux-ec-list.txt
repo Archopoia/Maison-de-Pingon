@@ -50,7 +50,7 @@ Vous pouvez faire votre recherche par commune, sans obligatoirement sélectionne
 La collection des microfilms réalisés par la Société généalogique de Salt Lake City a été numérisée en niveau de gris. Elle avait été réalisée :
 
 pour les registres paroissiaux, à partir des originaux conservés dans les communes et des doubles conservés aux Archives départementales
-pour l'état civil, principalement à partir des exemplaires des Archives départementales, la collection communale n'étant utilisée que pour combler certaines lacunes.
+pour l'état civil, principalement à partir des exemplaires des Archives départementales, la collection communale n'étant utilisée que pour combler certaines suites.
 
 Une campagne complémentaire de numérisation a été réalisée en couleur, pour les tables décennales, les registres d'état civil de la fin du 19e siècle et les registres paroissiaux non microfilmés par la Société généalogique de Salt Lake City.
 

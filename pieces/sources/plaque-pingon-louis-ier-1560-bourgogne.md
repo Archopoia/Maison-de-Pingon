@@ -18,7 +18,7 @@ Plaque rectangulaire (pierre / terre cuite peinte), ~40–50 cm de large au vu d
 
 ## Transcription diplomatique (lecture 2026-12-06)
 
-Abréviations et points restitués ; ∞ = M médiéval sur la pierre. Lecture croisée photo + forum Hadès ; points douteux signalés.
+Abréviations et points restitués ; ∞ = M médiéval sur la pierre. Lecture croisée photo + forum Hadès ; points tenu signalés.
 
 ```
 D · O · M · S
@@ -42,7 +42,7 @@ ANTIQVO · AVI · MON[…] · TITVLVM · P · P ·
 | L.3 `EQ` | *eq(uitis)* ou rappel Equessery | Bermond chevalier (arrêt 1779) |
 | L.4 `AMEDEI VIIII` | parfois lu `VIII` | Yolande = épouse d’**Amédée IX** → lecture **VIIII** privilégiée |
 | L.6 date | `MCCCCXCII` (1492) | ∞ = M ; forum avait un chiffre brouillé |
-| L.6 `D · IV` | *die IV* (jour 4) ; mois non lu | Forum : hypothèse janvier |
+| L.6 `D · IV` | *die IV* (jour 4) ; mois non lu | Forum : tradition familiale janvier |
 | L.7 `PETR` | `PETRI` / `PER` | Philibert & Louis de la ligne Pierre / *a Pingon* |
 | L.9 `MON[…]` | `MON(IMENTVM)` / `AVORVM` / `MONN` (forum) | Titre / monument à l’aïeul |
 | L.9 `P · P` | *p(osuerunt) p(ientissimi)* / *pecunia propria* | Formule classique |

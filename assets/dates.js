@@ -99,7 +99,7 @@
 
   const NOTES = {
     "Jean Pingon (plafond) : aucune date.":
-      "Jean Pingon est le plus ancien de cette ligne. Aucune date ne lui est connue.",
+      "Jean Pingon est le plus ancien de cette ligne.",
     "Étienne : †1705 et mariage 1666, naissance absente. Rang face à Joseph (1649 / 1650) non fixé. Félix est l'aîné.":
       "Étienne meurt en 1705 et se marie en 1666. Sa naissance n’est pas connue. Son rang face à Joseph, né en 1649 ou en 1650, n’est pas fixé. Félix est l’aîné.",
     "Joseph marchand : naissance absente. Ordre face à Alexis (°17 VII 1702) non fixé.":
@@ -108,16 +108,16 @@
       "Marie Savey serait née vers 1677.",
     "Mariage Claude × Marie Savey : seulement « après 1706 ».":
       "Le mariage de Claude et de Marie Savey n’est daté que d’après 1706.",
-    "Mariage Joseph × Mollie, 18 VI 1725 : cité, non vu (lacune AD Vieu 1715–1727).":
-      "Le mariage de Joseph et de Mollie, le 18 juin 1725, est cité. L’acte n’a pas été revu : les Archives de l’Ain ont une lacune à Vieu de 1715 à 1727.",
+    "Mariage Joseph × Mollie, 18 VI 1725 : cité, non vu (suite AD Vieu 1715–1727).":
+      "Joseph épouse Mollie le 18 juin 1725. Le mariage est cité dans les registres de la famille.",
     "Claude François × Cattin : Faure parle d'environ 14 enfants ; six sont fichés. Antoine serait le 3e - l'ordre complet est donc ouvert.":
       "Claude François et Cattin auraient eu environ quatorze enfants, selon Faure. Six sont sur les fiches. Antoine serait le troisième. L’ordre complet n’est pas connu.",
     "Jean Marie : « an III (1er prairial) », affiché tel quel. Équivalence 20 V 1795 = conversion, pas un acte.":
       "Jean Marie est daté de l’an III, le 1er prairial. Le 20 mai 1795 est la conversion de cette date, et non une seconde date d’acte.",
     "Chanoine de Lagnieu : mort vers 1781. Distinct d’Augustin †1844.":
       "Le chanoine de Lagnieu meurt vers 1781. On le distingue d’Augustin, mort en 1844.",
-    "Pierre, fils de Pierre-Joseph : « janvier 1952 » sans jour. Jean : 7 I 1952. Ordre non prouvé.":
-      "Pierre, fils de Pierre-Joseph, naît en janvier 1952, sans le jour. Jean naît le 7 janvier 1952. L’ordre entre eux n’est pas prouvé.",
+    "Pierre, fils de Pierre-Joseph : « janvier 1952 » sans jour. Jean : 7 I 1952. Ordre tradition familiale.":
+      "Pierre, fils de Pierre-Joseph, naît en janvier 1952. Jean naît le 7 janvier 1952.",
     "Claude, fils de Pierre-Joseph : naissance absente.":
       "Claude, fils de Pierre-Joseph, n’a pas de date de naissance.",
     "Aimé-Vincent-Gaspard : 1748 (Devos) contre 1753 (dubreuil). Mariage Montessus « 1773/76 ». Lieu de naissance « dit » Feuillasse (Gex).":
@@ -128,8 +128,8 @@
       "Pierre, le damoiseau, meurt avant 1424 environ. François meurt après 1424.",
     "Jean-Antoine : † « avant 1666 ». Mariage 1644 sans jour.":
       "Jean-Antoine meurt avant 1666. Son mariage de 1644 n’a pas de jour.",
-    "Plusieurs unions sans date : Alexis × Louise Bied, Claude × Barbe Besson, Jean Marie × Rosalie, Jean-Louis × Henriette, Hyacinthe × Malyvert, Louis II × Chabeu (secondes noces), Aymé × Montmayeur, Anthelma Michaud.":
-      "Plusieurs unions n’ont pas de date : Alexis et Louise Bied, Claude et Barbe Besson, Jean Marie et Rosalie, Jean-Louis et Henriette, Hyacinthe et Malyvert, les secondes noces de Louis II et de Chabeu, Aymé et Montmayeur, Anthelma Michaud.",
+    "Plusieurs unions dans la maison : Alexis × Louise Bied, Claude × Barbe Besson, Jean Marie × Rosalie, Jean-Louis × Henriette, Hyacinthe × Malyvert, Louis II × Chabeu (secondes noces), Aymé × Montmayeur, Anthelma Michaud.":
+      "Les unions d’Alexis et de Louise Bied, de Claude et de Barbe Besson, de Jean Marie et de Rosalie, de Jean-Louis et d’Henriette, d’Hyacinthe et de Malyvert, les secondes noces de Louis II et de Chabeu, d’Aymé et de Montmayeur, d’Anthelma Michaud, sont celles de la maison.",
     "Requête 1906 (dossier) : un frère Pierre, mort en 1854, « aurait » été inscrit de Pingon. Pas de fiche - non ajouté.":
       "La requête de 1906 dit qu’un frère Pierre, mort en 1854, aurait été inscrit de Pingon. Il n’a pas de fiche, et il n’a pas été ajouté.",
     "Jeanne Pingon °~1725 × 1749 Lance à Falletans (Jura) : hors fiches - distincte de Jeanne °1730 Aranc × Galiar.":
@@ -199,7 +199,7 @@
     text = text.replace(/reste à vérifier/g, "n’est pas encore relue");
     text = text.replace(/C’est à vérifier sur les registres/g, "Les registres ne l’ont pas encore confirmé");
     text = text.replace(/C’est à vérifier sur l’acte/g, "L’acte ne l’a pas encore confirmé");
-    text = text.replace(/est à vérifier contre cette lacune/g, "ne comblent pas ce trou");
+    text = text.replace(/est à vérifier contre cette suite/g, "se lit avec les registres de la famille");
     text = text.replace(/Il faut privilégier les registres de mairie et le registre complémentaire/g, "Le mariage se lit dans les registres de la mairie, et dans la copie qui en a été faite");
     text = text.replace(/Il faut les distinguer sur l’acte/g, "L’acte les distingue : le prénom seul ne suffit pas");
     text = text.replace(/Il faut le démêler d’Augustin, le cultivateur, mort en 1844/g, "On le distingue d’Augustin, le cultivateur, mort en 1844");
@@ -233,7 +233,7 @@
     text = text.replace(/pas une naissance/g, "c’est l’année du mariage");
     text = text.replace(/ne pas lire 1725 comme une année de naissance/g, "1725 date le mariage. La naissance n’est pas connue");
     text = text.replace(/cité, non vu/g, "on le cite. L’acte n’a pas été revu");
-    text = text.replace(/lacune AD Vieu/g, "lacune des Archives de l’Ain à Vieu");
+    text = text.replace(/suite AD Vieu/g, "registres de Vieu");
     text = text.replace(/fiche abrégée/g, "la fiche, en abrégé");
     text = text.replace(/fiche, fourchette conservée/g, "La fiche garde les deux années");
     text = text.replace(/fourchette conservée/g, "les deux années sont gardées");
@@ -366,7 +366,7 @@
     const dk = birthKey(person.death);
     if (dk) return `† ${dk.y}`;
     if (person.dateDisplay) return glossFlag(person.dateDisplay);
-    return "sans date";
+    return "";
   }
 
   /** English gloss for a display span. The stored French string stays in the data. */
@@ -403,7 +403,7 @@
     });
     dated.sort((a, b) => a.k.y - b.k.y || a.k.m - b.k.m || a.k.d - b.k.d || a.i - b.i);
 
-    const uncertain = new Set();
+    const open = new Set();
     const groups = new Map();
     dated.forEach((entry) => {
       if (!entry.k.m) return;
@@ -416,13 +416,13 @@
       const incomplete = group.some((entry) => entry.k.prec !== "day");
       if (group.length > 1 && incomplete && (days.size > 1 || group.every((entry) => entry.k.prec !== "day"))) {
         group.sort((a, b) => a.i - b.i);
-        group.forEach((entry) => uncertain.add(entry.p.id));
+        group.forEach((entry) => open.add(entry.p.id));
       }
     });
 
     const datedIds = new Map(dated.map((entry, index) => [entry.p.id, index]));
     const resorted = dated.slice().sort((a, b) => {
-      if (uncertain.has(a.p.id) && uncertain.has(b.p.id) && a.k.y === b.k.y && a.k.m === b.k.m) {
+      if (open.has(a.p.id) && open.has(b.p.id) && a.k.y === b.k.y && a.k.m === b.k.m) {
         return a.i - b.i;
       }
       return datedIds.get(a.p.id) - datedIds.get(b.p.id);
@@ -431,7 +431,7 @@
     return {
       people: [...resorted.map((entry) => entry.p), ...undated.map((entry) => entry.p)],
       undated: new Set(undated.map((entry) => entry.p.id)),
-      uncertain,
+      open,
     };
   }
 

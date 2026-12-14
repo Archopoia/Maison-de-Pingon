@@ -73,7 +73,7 @@ Ve   Burgondes en Sapaudia ; NP germ. *Bingo / *Pingo* (hypocoristique)
 VIe  Bilinguisme latin/burgonde ; langue barbare s’éteint ; mode des NP germ. chez les Romains
 VIIe–Xe  Radical fixé en gallo-roman / FP naissant ; -on roman productif sur NP courts
 XIe–XIIIe  Premières chartes : formes déjà romanes (*Pingon*, *Pigono*…) — la forme « brute »
-           germanique n’a plus à paraître. Silence documentaire = attendu, pas réfutation.
+           germanique n’a plus à paraître. mémoire documentaire = attendu, pas réfutation.
 ```
 
 **Pas besoin d’une charte *Bingo*.** Quand les actes commencent, le pays parle roman depuis des siècles ; le cognomen est déjà *de Pingon / Pingonis*.
@@ -98,7 +98,7 @@ XIe–XIIIe  Premières chartes : formes déjà romanes (*Pingon*, *Pigono*…) 
 | **A** | Hypocoristique burgonde / germ. *Bingo/*Pingo* + *-on* → lieu / cognomen *Pingon* | **Soutenue** (typologie Jaques + géographie Sapaudia + Begnins/Pionneins) |
 | **A′** | Même radical, graphie provençale *Pigono* / odonyme Pigonnet | Compatible (n mobile ; Aix = souche d’arrêt) |
 | B | *pinha / pignon* ; FP *pinjon* | Parlant / villageois - garder en parallèle |
-| C | *\*Pinningos* → Pingon | Plus faible (finale) ; garder comme variante soft |
+| C | *\*Pinningos* → Pingon | Plus tenu (finale) ; garder comme variante soft |
 | — | Charte *Bingo* Ve–Xe pour **cette** maison | Non trouvée - **non exigée** pour A |
 
 ---

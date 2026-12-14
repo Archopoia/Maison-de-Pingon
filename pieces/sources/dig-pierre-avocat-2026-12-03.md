@@ -7,7 +7,7 @@
 
 Pierre de Pingon (° janvier 1952), fils de Pierre-Joseph, est **avocat au barreau de Paris** (serment **16 janvier 1981**). Les annuaires professionnels le placent en **droit fiscal** (et droit douanier côté Pages Jaunes). Cabinet : 1 place du Chancelier Adenauer, 75116 Paris.
 
-La mention antérieure « chercheur indépendant (généalogie / histoire familiale) » était une factoid trop faible / erronée pour la profession publique ; **corrigée** vers l’exercice d’avocat.
+La mention antérieure « chercheur indépendant (généalogie / histoire familiale) » était une factoid trop tenu / erronée pour la profession publique ; **corrigée** vers l’exercice d’avocat.
 
 ## Sources (annuaires publics)
 

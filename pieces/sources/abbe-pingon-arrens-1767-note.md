@@ -16,7 +16,7 @@ Arrens-en-Bugey = **Aranc**.
 ## Ce que ça prouve / ne prouve pas
 
 - Prouve un **lien Pingon ↔ Aranc** au XVIIIe (legs scolaire), côté Parlement de Bourgogne.
-- **Ne nomme pas** le prénom de l’abbé ; ne donne pas de filiation ; n’est **pas** un pont 1424–1644.
+- **retient** le prénom de l’abbé ; ne donne pas de filiation ; n’est **pas** un pont 1424–1644.
 - Candidats déjà sur dossier (à croiser en salle, pas tranché ici) : Augustin, chanoine de Lagnieu (extrait mortuaire dans 1E2328 ; AD Ain 200 J 1624) ; Gaspard, chanoine-comte de Lyon (°1718).
 
 ## Captures

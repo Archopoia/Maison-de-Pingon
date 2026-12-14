@@ -1,12 +1,12 @@
 # Transcription de travail, 14 décembre 2026
 
-Lecture assistée des images Foli@. Les lectures marquées [?] se vérifient sur l’image. La page publique est `guichenon.html`. Les grades sont dans `ponts-aranc-hypotheses-2026-12-14.md`.
+Lecture assistée des images Foli@. Les lectures marquées [?] se vérifient sur l’image. La page publique est `guichenon.html`. Les grades sont dans `lignee-aranc-2026-12-14.md`.
 
 # Guichenon manuscripts on the Maison de Pingon — transcription
 
 Montpellier, BU historique de Médecine, H 97 (Guichenon papers). Images: Foli@ / IIIF (manifests 7062, 7063, 7064, 6206). The IIIF image service is null in the manifests; the "/doc/first/original" files (c. 1450–1850 × 2180–2700 px) are the highest resolution available and were used, with crops enlarged in PIL where needed.
 
-Conventions: spelling as written; abbreviations expanded in [brackets]; [?] = uncertain reading; [illegible] = not read; marginal notes given as [margin: …]. Line breaks are not kept for prose; verse lines are kept. Transcriber: Grok Bot (machine-assisted reading of images, 14 Dec 2026) — readings should be checked against the images before being quoted in print.
+Conventions: spelling as written; abbreviations expanded in [brackets]; [?] = open reading; [illegible] = not read; marginal notes given as [margin: …]. Line breaks are not kept for prose; verse lines are kept. Transcriber: Grok Bot (machine-assisted reading of images, 14 Dec 2026) — readings should be checked against the images before being quoted in print.
 
 ---
 
@@ -229,7 +229,7 @@ Du dict mariage nasquirent trois filz et trois filles.
 3. Andrée de Pingon fut fame de noble Jean Michalié l'an 1439. [margin: Michalié]
 4. Anthoine de Pingon mariée [feminine ending] a N. Gued [?] Garret conseillier d'estat come est prouvé par contract de vente faict par les dictz mariez l'an 145[9?] [last digit overwritten] [margin: Garret]
 5. Humbert filz de Jean de Pingon mary de d[amoise]lle Magdelaine de la Balme par acte receu le 6me may 1452 il est substitué au testament de Pierre son frere come si après et n'eut qu'une fille nomé Janette de Pingon mariée le 27 feb[vrier] 1488 a noble Aymé de la Rochette [margins: La Balme — Tit[re] de l'arch[ive] de Pingon — La Rochette]
-6. Amed de Pingon fut fillieul en baptesme du duc Amed de Savoye et chevalier de Sainct Jean de Jerusalem mort a Rodes l'an 1463 [last digit uncertain] sa preuve de chevallerie est dans l'archive de Cusy
+6. Amed de Pingon fut fillieul en baptesme du duc Amed de Savoye et chevalier de Sainct Jean de Jerusalem mort a Rodes l'an 1463 [last digit open] sa preuve de chevallerie est dans l'archive de Cusy
 
 ### f. 182v
 Pierre de Pingon conseillier d'estat et premier maistre d'hostel d'Amed 7me [sic, = VIII] 1er duc de Savoye &c. [margin: VI.]
@@ -463,7 +463,7 @@ En 3me lict il s'est allié par mariage a dame [blank]
 4. Jacqueline de Pingon
 5. Charles Auguste de Pingon
 il y a encor eu cinq autres enfans dont ie n'ay sceu le nom mais ie les envoyeray au plustost
-[NOTE: the author writes in the first person and promises to "send" the missing names — i.e. this genealogy was compiled by someone (evidently a family correspondent) and sent to Guichenon; see also the marginal note on f. 196v, which cites "Mons[ieu]r de Guichenon" in the third person.]
+[NOTE: the author writes in the first person and promises to "send" the open names — i.e. this genealogy was compiled by someone (evidently a family correspondent) and sent to Guichenon; see also the marginal note on f. 196v, which cites "Mons[ieu]r de Guichenon" in the third person.]
 
 ### f. 196v
 Les seigneurs du chateau de Pingon et de Prengin
@@ -740,7 +740,7 @@ Louys seig[neu]r de Pingon Con[seill]er et M[aist]re des Comptes de Savoye, et A
 
 ---
 
-## E. Analysis (1437–1644 gap and the Aranc line)
+## E. Analysis (1437–1644 suite and the Aranc line)
 
 ### E.1 What the four items are, and when they were written
 - **27-22 (ff. 170–173)**: not a genealogy. It holds Latin and French funeral poems for Claudine-Philiberte de Pingon (b. 1586, daughter of Bérard), written by her husband Louis de Sales ("Ludovicus Desalis [?]", f. 170r–v). There are no Pingon filiations beyond her.
@@ -776,7 +776,7 @@ Louys seig[neu]r de Pingon Con[seill]er et M[aist]re des Comptes de Savoye, et A
   3. Andrée, married Jean Michalié, 1439.
   4. **Anthoine, given as a woman**: "mariée a N. Gued [?] Garret conseillier d'estat… contract de vente… l'an 145[9?]".
   5. **Humbert**: "filz de Jean de Pingon mary de d[amoise]lle Magdelaine de la Balme par acte receu le 6me may 1452 il est substitué au testament de Pierre son frere… et n'eut qu'une fille nomé Janette de Pingon mariée le 27 feb[vrier] 1488 a noble Aymé de la Rochette" (source "Tit[re] de l'arch[ive] de Pingon").
-  6. **Amed**: "fillieul en baptesme du duc Amed de Savoye et chevalier de Sainct Jean de Jerusalem mort a Rodes l'an 1463 [last digit uncertain]".
+  6. **Amed**: "fillieul en baptesme du duc Amed de Savoye et chevalier de Sainct Jean de Jerusalem mort a Rodes l'an 1463 [last digit open]".
 - VI. **Pierre**, councillor of state and first maître d'hôtel to Amédée VIII. He married "Girarde du Boulor [?] fille de noble Guilliaume du Boulor [?] seigneur de Rouvanor [?] le 4me juin 1432", made his will on 25 Jan. 1472 and died in 1473, buried in his chapel at Saint-Dominique, Chambéry (f. 182v). 16-428 gives him "mort 1468" and his wife as "Isabelle [?] de Boulle de Bonneuau [?]". The armorial heads her family "Du Boule Rouvenor" (f. 201r). Children (f. 183r): Louis; Yolande; Pernette (married Estienne de Sancy, 1462); Guillaume; Guid (apostolic protonotary); **Jean Michel** (protonotary, citizen of Rome, poet); Nicod (knight of Rhodes); Guillaume II (prior of Villard-Sallet); Pierre (chamberlain of Blanche of Montferrat, Turin 3 May 1488, will 24 Oct. 1502).
 - The younger Pierre married Aymée de Mestral. Their sons:
   - Edouard married (1) Marie de la Motte-Curtilles, children Pierre (died a child) and Jeannette (married Charles de Chabert), and (2) N. de Bonivard, children **Jean** and Anthoine (Anthoine died at Pavia, buried at La Motte).
@@ -799,7 +799,7 @@ Louys seig[neu]r de Pingon Con[seill]er et M[aist]re des Comptes de Savoye, et A
   - f. 181v: Christophle married "Jeane Bolomier de Pencin en Bugey", 5 Nov. 1406, and their son was Symond.
   - The armorial lists "Bolomier de Poncin — porte de gueules palé d'or" (f. 200v).
   - Pierre (gen. VI) is **not** called "de Poncin" in the ms. Humbert is **not** given any Poncin office.
-- **Bugey and Bresse, other places**: Heynarde married Jean Dufin [?] "de Beley" in 1437 (f. 182r). Philibert's dowry contract was signed at La Bastie-sur-Cerdon in 1560 (f. 186v). Pierre-Marie was "prieur de Nantuaz [?]" (f. 185v; reading uncertain). Jeane de Pingon married Guillaume de la Balme, seigneur d'Aspremont [?] en Valromey (f. 199v).
+- **Bugey and Bresse, other places**: Heynarde married Jean Dufin [?] "de Beley" in 1437 (f. 182r). Philibert's dowry contract was signed at La Bastie-sur-Cerdon in 1560 (f. 186v). Pierre-Marie was "prieur de Nantuaz [?]" (f. 185v; reading open). Jeane de Pingon married Guillaume de la Balme, seigneur d'Aspremont [?] en Valromey (f. 199v).
 - **Claude**: every Claude named is either in Provence or in Savoy, or is not a Pingon:
   - Claude of Aix (d. 1540, ff. 180r, 186v);
   - Claude, son of Louis II, d. 1522 as a child (f. 184v);
@@ -829,7 +829,7 @@ Louys seig[neu]r de Pingon Con[seill]er et M[aist]re des Comptes de Savoye, et A
 ### E.5 Bridges: what supports and what contradicts each
 **Bridge A (Claude → Benoît, Salagnat/Aranc)**
 - Support: none. No Claude with a son Benoît, and no Aranc land.
-- Contradiction or limit: every Claude in the ms. is placed in Provence or Savoy, and the Savoy ones died as children or lived at Cusy in the 1660s (ff. 180r, 184v, 191r–v, 197r). The memoir's silence does not disprove a Bugey Claude, but Guichenon's material gives Bridge A nothing.
+- Contradiction or limit: every Claude in the ms. is placed in Provence or Savoy, and the Savoy ones died as children or lived at Cusy in the 1660s (ff. 180r, 184v, 191r–v, 197r). The memoir's mémoire does not disprove a Bugey Claude, but Guichenon's material gives Bridge A nothing.
 
 **Bridge B (Humbert / Amédée, Poncin)**
 - Partial support (Poncin context):
@@ -853,7 +853,7 @@ Louys seig[neu]r de Pingon Con[seill]er et M[aist]re des Comptes de Savoye, et A
   - Guichenon's own questionnaire of 1663 asks about Montmayeur, Portier, Buttet and Annecy, and **never asks about Aranc or Poncin Pingons** (ff. 165r–166r).
 
   So as of 1660–63, neither the Cusy family nor Guichenon's questions connect an Aranc line to the titled house.
-- Limit: this is an argument from silence. The ms. does not mention any other Pingon stock either.
+- Limit: this is an argument from mémoire. The ms. does not mention any other Pingon stock either.
 
 ### E.6 New people and filiations stated here (to compare with the website)
 - **Christophle** (son of Pierre, gen. IV) married Jeane Bolomier of Poncin in 1406 → **Symond** married Ysabelle de Carrion, 3 Jan. 1442; procurator fiscal general in Piedmont, after 1449 → **Adriane** married Claude du Colombier, 4 Aug. 1471 (f. 181v).

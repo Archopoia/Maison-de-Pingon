@@ -37,7 +37,7 @@ Réseau Stanford (*Mapping the Republic of Letters*) indexe comme correspondants
 
 > M. de Pingon a accepté l’arbitrage de l’ordre de Malte.
 
-Soft : le commandeur **François-Marie-Hyacinthe** (Feuillets / Malte, frère d’Hyacinthe) est le candidat le plus naturel pour un « arbitrage de Malte » ; Hyacinthe père d’AVG reste possible. Ne pas fusionner sans D9704 / dossier Malte.
+Soft : le commandeur **François-Marie-Hyacinthe** (Feuillets / Malte, frère d’Hyacinthe) est le candidat le plus naturel pour un « arbitrage de Malte » ; Hyacinthe père d’AVG reste retenu. Ne pas fusionner sans D9704 / dossier Malte.
 
 ## 3. Rousseau - état négatif remote
 

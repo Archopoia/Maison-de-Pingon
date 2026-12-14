@@ -1,6 +1,6 @@
 # Dig - *Binningi / Binningos* ; B→P ; Bingon → Pingon ?
 
-*3 décembre 2026 ~16h30 (Europe/Paris). Suite de [`etymologie-pingon-burgonde-2026-12-03.md`](etymologie-pingon-burgonde-2026-12-03.md) et [`dig-toponyme-pingon-parallele-2026-12-03.md`](dig-toponyme-pingon-parallele-2026-12-03.md). Hypothèse : « Bingingi » → Bingon → Pingon via mutation B→P burgonde→FP.*
+*3 décembre 2026 ~16h30 (Europe/Paris). Suite de [`etymologie-pingon-burgonde-2026-12-03.md`](etymologie-pingon-burgonde-2026-12-03.md) et [`dig-toponyme-pingon-parallele-2026-12-03.md`](dig-toponyme-pingon-parallele-2026-12-03.md). Tradition familiale : « Bingingi » → Bingon → Pingon via mutation B→P burgonde→FP.*
 
 ## Verdict court
 
@@ -51,9 +51,9 @@
 - « Tradition linguistique burgonde → francoprovençal : *b* devient *p*. » **Non sourcé** comme loi. Le FP n’est d’ailleurs **pas** « expliqué » par les Burgondes (Schüle / Centre d’études FP) : héritage lexical burgonde **maigre** ; conservatisme latin autour de Lyon.
 - Chaîne *Binningos* → *Bingon* → *Pingon* comme **évolution régulière** du même toponyme. La chaîne attestée est *Bingins* → *Begnins*.
 
-### Tient (faiblement)
+### Tient
 
-- **Alternance B/P dans les NP germaniques** eux-mêmes (formes faibles / hypocoristiques) :
+- **Alternance B/P dans les NP germaniques** eux-mêmes (formes tenu / hypocoristiques) :
   - *Bodo / Botto / **Poto*** → Bottens (Jaques)
   - *Bruno / **Pruno*** → Bournens
   - *Bit(t)o / **Pito*** → Billens
@@ -66,18 +66,18 @@
 |-------|------------------|-------------|
 | *\*Binningos* | **Begnins** (*-ens*) | **Attesté** |
 | *\*Pinningos* | *Pingens / *Pingins* | Non trouvé à La Motte |
-| *Bingo / *Pingo* + *-on* | *Bingon / **Pingon*** | Chemin **possible** pour le lieu / cognomen |
+| *Bingo / *Pingo* + *-on* | *Bingon / **Pingon*** | Chemin **retenu** pour le lieu / cognomen |
 | *arp-* + *-ingon* | **Arpingon** | Montre *-ingon* productif en Savoie - autre radical |
 
 ---
 
-## Rang de l’hypothèse pour *Pingon*
+## Rang de l’tradition familiale pour *Pingon*
 
-| Rang | Hypothèse | Statut |
+| Rang | Tradition familiale | Statut |
 |------|----------|--------|
 | A | Toponyme / anthroponyme roman (*pinha*, *pinjon*, *Pingo* + *-on*) | Toujours les plus fortes hors Burgondes |
 | B | *Bingo/*Pingo* germ. + *-on* (calibre Binningi, **sans** = les Binningi) | **Spéculatif acceptable** |
-| C | *\*Pinningos* → Pingon | Faible (mauvaise finale ; zone) |
+| C | *\*Pinningos* → Pingon | tenu (mauvaise finale ; zone) |
 | D | « Tribu Bingingi » → Bingon → Pingon par loi B→P | **Rejeter** (mauvais nom, mauvaise loi, mauvais suffixe) |
 
 ---

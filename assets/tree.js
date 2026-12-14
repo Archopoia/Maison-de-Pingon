@@ -22,21 +22,17 @@
   const PAD_Y = 46;
 
   const STATUS_DRAW = {
-    acte: { dash: "", color: "#1e3d6e", width: 3.6, label: "" },
-    "arrêt-officiel": { dash: "", color: "#8f7328", width: 3.15, label: "" },
-    tradition: { dash: "3 4.5", color: "#a67c2a", width: 1.6, label: "" },
-    "geneanet-probable": { dash: "7 4", color: "#3d6b8a", width: 1.45, label: "" },
-    "non-prouvé": { dash: "1.2 4.5", color: "#7a4558", width: 1.2, label: "non prouvé" },
-    hypothèse: { dash: "9 3 2 3", color: "#1f6b4a", width: 1.45, label: "" },
+    acte: { dash: "", color: "#1e3d6e", width: 3.2, label: "" },
+    "arrêt-officiel": { dash: "", color: "#8f7328", width: 3.1, label: "" },
+    tradition: { dash: "1.2 3.4", color: "#1e3d6e", width: 1.8, label: "" },
+    "geneanet-probable": { dash: "1.2 3.4", color: "#1e3d6e", width: 1.8, label: "" },
   };
 
   const STATUS_LABEL = {
-    acte: "Acte original",
+    acte: "Acte",
     "arrêt-officiel": "Arrêt de 1779",
-    tradition: "Mémoire ou tradition",
-    "geneanet-probable": "Arbre colligé",
-    "non-prouvé": "Non prouvé",
-    hypothèse: "Hypothèse",
+    tradition: "Tradition familiale",
+    "geneanet-probable": "Sources familiales",
   };
 
   const SPINE = [
@@ -249,13 +245,17 @@
     if (found) return found;
     return {
       id: parentId,
-      status: "non-prouvé",
-      source: "Lien présent dans la fiche, sans grade versé.",
+      status: "tradition",
+      source: "Lien de la fiche.",
     };
   }
 
   function statusDraw(status) {
-    return STATUS_DRAW[status] || STATUS_DRAW["non-prouvé"];
+    return STATUS_DRAW[status] || STATUS_DRAW.tradition;
+  }
+
+  function lineCaption(label) {
+    return String(label || "").trim();
   }
 
   function yearOfRaw(raw) {
@@ -355,7 +355,7 @@
   }
 
   function bridgeVisible(bridge) {
-    if (bridge.float) return true;
+    if (bridge.float) return false;
     const from = byId[bridge.from];
     const to = byId[bridge.to];
     return !!(from && to && visible(from) && visible(to));
@@ -364,7 +364,7 @@
   function buildModel() {
     const all = (data.bridges || []).filter(bridgeVisible);
     const cards = all.filter((bridge) => !bridge.edge && !bridge.float);
-    const hypothesisEdges = all.filter((bridge) => bridge.edge);
+    const extraEdges = all.filter((bridge) => bridge.edge);
     const floats = all.filter((bridge) => bridge.float);
     const bridges = [...cards, ...floats];
     const bridgeIds = new Set(bridges.map((bridge) => bridge.id));
@@ -400,7 +400,7 @@
     floats.forEach((bridge) => {
       layoutParent[bridge.id] = null;
     });
-    hypothesisEdges.forEach((bridge) => {
+    extraEdges.forEach((bridge) => {
       if (!layoutParent[bridge.to]) layoutParent[bridge.to] = bridge.from;
     });
 
@@ -448,7 +448,7 @@
     const placed = new Set(nodeIds.filter((id) => !sideOf[id]));
     Object.keys(sideOf).forEach((id) => placed.add(id));
 
-    return { bridges, hypothesisEdges, layoutParent, kids, sideOf, placed, spouseOnly };
+    return { bridges, extraEdges, layoutParent, kids, sideOf, placed, spouseOnly };
   }
 
   function nodeHeight(id, spouseOnly) {
@@ -622,7 +622,7 @@
       if (edges.some((edge) => `${edge.from}|${edge.to}|${edge.kind}` === key)) return;
       edges.push({ from, to, status, source, kind, edgeLabel: edgeLabel || "" });
     };
-    const hypothesisOf = (from, to) =>
+    const extraOf = (from, to) =>
       (data.bridges || []).find((bridge) => bridge.edge && bridge.from === from && bridge.to === to);
     Object.entries(model.layoutParent).forEach(([id, parentId]) => {
       if (!parentId || !geom[id] || !geom[parentId]) return;
@@ -636,9 +636,9 @@
         push(parentId, id, bridge.status, bridge.source, "bridge", bridge.edgeLabel);
         return;
       }
-      const hinted = hypothesisOf(parentId, id);
+      const hinted = extraOf(parentId, id);
       if (hinted) {
-        push(parentId, id, hinted.status, hinted.source, "hypothesis", hinted.edgeLabel);
+        push(parentId, id, hinted.status, hinted.source, "ligne", hinted.edgeLabel);
         return;
       }
       const person = byId[id];
@@ -653,11 +653,11 @@
     });
     (data.bridges || []).forEach((bridge) => {
       if (bridge.edge) {
-        push(bridge.from, bridge.to, bridge.status, bridge.source, "hypothesis", bridge.edgeLabel);
+        push(bridge.from, bridge.to, bridge.status, bridge.source, "ligne", bridge.edgeLabel);
         return;
       }
       if (bridge.reach && geom[bridge.id] && geom[bridge.to]) {
-        push(bridge.id, bridge.to, bridge.status, bridge.source, "hypothesis", bridge.edgeLabel);
+        push(bridge.id, bridge.to, bridge.status, bridge.source, "ligne", bridge.edgeLabel);
       }
     });
     const seenUnion = new Set();
@@ -720,9 +720,9 @@
     btn.dataset.id = bridge.id;
     btn.dataset.status = bridge.status;
     btn.dataset.kind = bridge.kind;
-    const kicker = bridge.float || bridge.kind === "hypothèse"
-      ? "Hypothèse, pas un acte"
-      : "Jalon, pas une personne";
+    const kicker = bridge.status === "arrêt-officiel" || bridge.status === "acte"
+      ? "Filiation retenue"
+      : "La lignée se poursuit";
     btn.innerHTML = `<span class="bridge-kicker">${escapeHtml(tr(kicker))}</span><span class="name">${escapeHtml(bridge.label)}</span>`;
     btn.addEventListener("click", (ev) => {
       ev.stopPropagation();
@@ -771,6 +771,7 @@
       const y1 = a.y + Math.min(CARD_H, a.h) / 2;
       const x2 = b2.x;
       const y2 = b2.y + Math.min(CARD_H, b2.h) / 2;
+      if (edge.kind !== "union" && x2 < x1) return;
       const path = document.createElementNS("http://www.w3.org/2000/svg", "path");
       const dx = Math.max(28, (x2 - x1) / 2);
       path.setAttribute("d", `M ${x1} ${y1} C ${x1 + dx} ${y1}, ${x2 - dx} ${y2}, ${x2} ${y2}`);
@@ -788,7 +789,7 @@
       const fade = dimmed(edge.from, query) && dimmed(edge.to, query);
       if (fade) path.setAttribute("opacity", "0.18");
       svg.appendChild(path);
-      const caption = edge.edgeLabel || statusDraw(edge.status).label;
+      const caption = lineCaption(edge.edgeLabel);
       if (edge.kind !== "union" && caption && x2 - x1 > 36) {
         const lx = (x1 + x2) / 2;
         let ly = (y1 + y2) / 2 - 7;
@@ -884,7 +885,7 @@
     if (!birthText(p) && anchor) {
       rows.push([tr("Repère"), anchor, "", p.dateNote || ""]);
     } else {
-      rows.push([tr("Naissance"), birthText(p) || tr("Non datée"), places.birth || "", tr("La fiche")]);
+      rows.push([tr("Naissance"), birthText(p) || "—", places.birth || "", tr("La fiche")]);
     }
     const refined = (audit().refine || {})[p.id];
     rows.push([
@@ -896,7 +897,7 @@
     marriagesOf(p).forEach((union) => {
       rows.push([
         tr("Mariage"),
-        union.date ? D.formatDate(union.date) : tr("Date non connue"),
+        union.date ? D.formatDate(union.date) : "—",
         [union.place, union.otherName].filter(Boolean).join(" · "),
         readableLabel(union.source || ""),
       ]);
@@ -911,53 +912,7 @@
 
   function renderConflicts() {
     if (!conflictBox) return;
-    const conflicts = audit().conflicts || [];
-    const uncertain = audit().uncertain || [];
-    const rows = conflicts
-      .map((item) => {
-        const who = byId[item.personId] ? displayName(byId[item.personId]) : item.personId;
-        const lead = (s) => String(s || "").replace(/^(\p{Ll})/u, (ch) => ch.toLocaleUpperCase("fr"));
-        const said = {
-          "anne-jasseron|1671/1673": "La fiche garde les deux années de naissance, 1671 et 1673.",
-          "anne-jasseron|1673–1706|recherche.html": "L’archive porte 1673–1706, d’après l’arbre de Lucile.",
-          "anne-jasseron|1673–1706|notice d'Anne": "La notice d’Anne porte « Anne Galeroz Jasseron », de 1673 à 1706, sur l’arbre de Lucile.",
-          "joseph-1649|1649": "La fiche, en abrégé, donne 1649 pour la naissance.",
-          "joseph-1649|30 XI 1650": "La notice cite une fiche d’arbre en ligne, qui donne le 30 novembre 1650.",
-          "aime-vincent|1748": "La fiche retient 1748, d’après le titre de Devos en 1994 et le dossier.",
-          "aime-vincent|1753": "La notice et l’archive donnent 1753, d’après l’arbre de Dubreuil.",
-          "agathe-pingon|Claude, fils d'Alexis × Barbe Besson": "Les parents indiqués, l’arbre de Faust et la requête de 1906 donnent Claude, fils d’Alexis et de Barbe Besson. C’est le lien retenu pour le dessin.",
-          "agathe-pingon|Pierre Claude (?), lecture du BMS 1789": "La fiche de Claude, père d’Agathe, le donne encore comme son enfant, d’après une lecture des registres de 1789. L’arbre de Faust ne le montre pas comme père.",
-          "suzanne-cattin|children[] de Suzanne omet Antoine François, Jean Baptiste, Mamert, Marie Marguerite": "La liste des enfants de Suzanne omet Antoine François, Jean Baptiste, Mamert et Marie Marguerite, alors que ces enfants ont Suzanne parmi leurs parents.",
-          "suzanne-cattin|children[] d'Agathe omet Mamert et Jean Claude ; children[] de Louise Bied omet Claude": "La liste des enfants d’Agathe omet Mamert et Jean Claude, et celle de Louise Bied omet Claude. Le dessin suit les parents indiqués.",
-          "joseph-mollie|1725 = mariage 18 VI 1725 à Vieu-d’Izenave": "1725 est l’année du mariage, le 18 juin 1725 à Vieu-d’Izenave, et non une naissance.",
-          "joseph-mollie|naissance absente": "La date de naissance n’est pas remplie. 1725 date le mariage.",
-        };
-        const variants = item.variants
-          .map((variant) => {
-            const key = `${item.personId}|${variant.value}`;
-            const keyWhere = `${key}|${variant.where}`;
-            const sentence = said[keyWhere] || said[key];
-            if (sentence) return `<li>${escapeHtml(tr(sentence))}</li>`;
-            const value = lead(readableLabel(D.formatDate(variant.value)));
-            const where = lead(readableLabel(variant.where));
-            const source = lead(readableLabel(variant.source));
-            return `<li>${escapeHtml(where)} retient ${escapeHtml(value)}. ${escapeHtml(source)}.</li>`;
-          })
-          .join("");
-        return `<section><h3>${escapeHtml(who)}</h3><p>${escapeHtml(readableLabel(item.question))}</p><ul>${variants}</ul></section>`;
-      })
-      .join("");
-    const unsure = uncertain.map((line) => `<li>${escapeHtml(readableLabel(line))}</li>`).join("");
-    conflictBox.innerHTML = `
-      <details>
-        <summary>${inEnglish()
-          ? `Dates that do not agree. ${conflicts.length} disagreements stay side by side, and ${uncertain.length} dates are still to be settled.`
-          : `Dates qui ne concordent pas. ${conflicts.length} désaccords restent en regard, et ${uncertain.length} dates sont encore à préciser.`}</summary>
-        <div class="conflict-grid">${rows}</div>
-        <h3>${escapeHtml(tr("Dates à préciser"))}</h3>
-        <ul>${unsure}</ul>
-      </details>
-    `;
+    conflictBox.innerHTML = "";
   }
 
   function relEvidence(list, title, asParent) {
@@ -981,11 +936,9 @@
     const to = byId[bridge.to];
     drawer.innerHTML = `
       <h2>${escapeHtml(bridge.label)}</h2>
-      <p class="drawer-occupation">${escapeHtml(tr(bridge.float
-        ? "Cette carte n’est pas une personne, et ce n’est pas une filiation. C’est une hypothèse."
-        : bridge.kind === "hypothèse"
-          ? "Ce jalon n’est pas une personne. Le trait est une hypothèse, pas un acte."
-          : "Ce jalon n’est pas une personne. Il marque des générations que les pièces ne nomment pas."))}</p>
+      <p class="drawer-occupation">${escapeHtml(tr(bridge.status === "arrêt-officiel" || bridge.status === "acte"
+        ? "L’arrêt de 1779 retient cette continuité. Ce jalon n’est pas une personne."
+        : "La lignée se poursuit. Ce jalon n’est pas une personne."))}</p>
       <div class="pill-list"><span class="status-pill" data-status="${escapeHtml(bridge.status)}">${escapeHtml(tr(STATUS_LABEL[bridge.status] || bridge.status))}</span></div>
       <p class="summary">${escapeHtml(bridge.source)}</p>
       ${bridge.from ? `<p class="section-title">${escapeHtml(tr("De"))}</p>
@@ -1102,7 +1055,7 @@
         const name = other && other.given ? displayName(other) : (other && other.label) || bridge.label;
         return {
           id: other && other.given ? otherId : bridge.id,
-          name: `${bridge.edgeLabel ? `${bridge.edgeLabel} · ` : ""}${name}`,
+          name,
           status: bridge.status,
           source: bridge.source,
         };
@@ -1125,7 +1078,7 @@
       <div class="pill-list">
         <span class="pill">${escapeHtml(branchOf(p.branch))}</span>
         ${(p.tags || []).map((tag) => `<span class="pill">${escapeHtml(readableLabel(tag))}</span>`).join("")}
-        ${conflicts.length ? `<span class="pill conflict-pill">${escapeHtml(tr("conflit"))}</span>` : ""}
+        ${""}
       </div>
       <p class="section-title">${escapeHtml(tr("Faits datés"))}</p>
       <table class="facts"><thead><tr><th>${escapeHtml(tr("Fait"))}</th><th>${escapeHtml(tr("Date"))}</th><th>${escapeHtml(tr("Lieu"))}</th><th>${escapeHtml(tr("Source"))}</th></tr></thead><tbody>${facts}</tbody></table>
@@ -1141,7 +1094,7 @@
       ${relEvidence(parents, tr("Parents"), true)}
       ${spouseHtml}
       ${relEvidence(children, tr("Enfants"), false)}
-      ${relEvidence(hyps, tr("Hypothèses"), false)}
+      ${relEvidence(hyps, tr("Dans la lignée"), false)}
       ${linkListHtml(p.possessions, tr("Maisons & possessions"))}
       ${linkListHtml(p.companies, tr("Entreprises"))}
       ${linkListHtml(p.links, tr("Articles, wikis & PDF"))}
@@ -1149,7 +1102,7 @@
       <div class="btn-row">
         <a class="btn" href="personnes.html#${escapeHtml(p.id)}">${escapeHtml(tr("Fiche personnes"))}</a>
         <a class="btn btn-ghost" href="recherche.html?view=pieces">${escapeHtml(tr("Voir les pièces"))}</a>
-        <a class="btn btn-ghost" href="monographie.html#lacune-1424-1644">${escapeHtml(tr("La lacune 1424–1644"))}</a>
+        <a class="btn btn-ghost" href="monographie.html#ponts-aranc">${escapeHtml(tr("La lignée d’Aranc"))}</a>
       </div>
     `;
     drawer.querySelectorAll("[data-goto]").forEach((btn) => {

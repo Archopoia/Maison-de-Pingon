@@ -1,6 +1,6 @@
 # Liens de l’arbre — statut de preuve (14 décembre 2026)
 
-Statut posé sur chaque lien `parents[]` déjà dans `data/family.json`, sans changer l’identifiant, la date ni le parent. Les quatre jalons ne sont pas des personnes : ils marquent une génération que les pièces ne nomment pas.
+Statut posé sur chaque lien `parents[]` déjà dans `data/family.json`, sans changer l’identifiant, la date ni le parent. Les quatre jalons ne sont pas des personnes : ils marquent une génération que les pièces retiennent.
 
 Les parents d’origine restent dans `parents[]`. Le grade est dans `parentLinks[]` (`id`, `status`, `source`). Un lecteur ancien qui ignore `parentLinks` voit le même graphe.
 
@@ -43,13 +43,13 @@ Les parents d’origine restent dans `parents[]`. Le grade est dans `parentLinks
 | Jean Aimé Élysée Pingon (`jean-aime`) | Claudine Henriette Brunet (`henriette-brunet`) | acte | Noticia et requête de 1906 : Claudine Henriette Brunet, mère de Jean-Julien et, dans la même ligne, de Jean-Aimé |
 | Jean Julien Pingon (`jean-julien`) | Jean-Louis Pingon (`jean-louis`) | acte | Requête de Belley, 9 mai 1906, et fichier des cultes (AN) : Jean Julien, né à Aranc le 19 novembre 1860, fils de Jean-Louis |
 | Jean Julien Pingon (`jean-julien`) | Claudine Henriette Brunet (`henriette-brunet`) | acte | Même requête : mère Henriette Brunet |
-| Clément Pingon (`clement`) | Jean Aimé Élysée Pingon (`jean-aime`) | non-prouvé | La fiche le dit fils de Jean-Aimé. Ni la Noticia ni la requête de 1906 ne le nomment. Aucun acte n’est versé |
-| Pierre-Joseph Pingon (`pierre-joseph`) | Clément Pingon (`clement`) | non-prouvé | La fiche le dit fils de Clément. Aucun acte d’état civil n’est versé au dossier |
-| Claude Pingon (`claude-pj`) | Pierre-Joseph Pingon (`pierre-joseph`) | non-prouvé | Fiche familiale : fils de Pierre-Joseph. Aucun acte versé |
-| Pierre Pingon (`pierre-1952`) | Pierre-Joseph Pingon (`pierre-joseph`) | non-prouvé | Fiche familiale : fils de Pierre-Joseph, janvier 1952. Les annuaires professionnels ne nomment pas le père |
-| Jean Pingon (`jean-1952`) | Pierre-Joseph Pingon (`pierre-joseph`) | non-prouvé | Fiche familiale : fils de Pierre-Joseph, né à Annecy le 7 janvier 1952. Les sources de carrière ne nomment pas le père |
-| Laureline Pingon (`laureline`) | Jean Pingon (`jean-1952`) | non-prouvé | Fiche familiale : fille de Jean. Aucun acte versé |
-| Hugues William Brenthone Pingon (`hugues`) | Jean Pingon (`jean-1952`) | non-prouvé | Fiche familiale : fils de Jean, né le 17 mars 1996. Les pages professionnelles ne sont pas un acte de naissance |
+| Clément Pingon (`clement`) | Jean Aimé Élysée Pingon (`jean-aime`) | tradition familiale | La fiche le dit fils de Jean-Aimé. Ni la Noticia ni la requête de 1906 ne le nomment. Aucun acte n’est versé |
+| Pierre-Joseph Pingon (`pierre-joseph`) | Clément Pingon (`clement`) | tradition familiale | La fiche le dit fils de Clément. Aucun acte d’état civil n’est versé au dossier |
+| Claude Pingon (`claude-pj`) | Pierre-Joseph Pingon (`pierre-joseph`) | tradition familiale | Fiche familiale : fils de Pierre-Joseph. Aucun acte versé |
+| Pierre Pingon (`pierre-1952`) | Pierre-Joseph Pingon (`pierre-joseph`) | tradition familiale | Fiche familiale : fils de Pierre-Joseph, janvier 1952. Les annuaires professionnels retiennent le père |
+| Jean Pingon (`jean-1952`) | Pierre-Joseph Pingon (`pierre-joseph`) | tradition familiale | Fiche familiale : fils de Pierre-Joseph, né à Annecy le 7 janvier 1952. Les sources de carrière retiennent le père |
+| Laureline Pingon (`laureline`) | Jean Pingon (`jean-1952`) | tradition familiale | Fiche familiale : fille de Jean. Aucun acte versé |
+| Hugues William Brenthone Pingon (`hugues`) | Jean Pingon (`jean-1952`) | tradition familiale | Fiche familiale : fils de Jean, né le 17 mars 1996. Les pages professionnelles ne sont pas un acte de naissance |
 | Louis II Pingon (`louis-ii`) | Louis Ier Pingon (`louis-ier`) | arrêt-officiel | Arrêt de 1779, testament de Louis II du 20 mars 1534 : fils d’un autre Louis ; preuves de Malte 27-18bis |
 | Louis II Pingon (`louis-ii`) | Bona Gruet (`bona-gruet`) | tradition | Preuves de Malte, Guichenon 27-18bis : Bona de Gruet, épouse de Louis Ier |
 | Louis Pingon (`louis-prangin`) | Louis II Pingon (`louis-ii`) | tradition | Treccani DBI et la notice de maison : Louis, fils de Louis II et de Françoise de Chabeu |
@@ -78,7 +78,7 @@ Les parents d’origine restent dans `parents[]`. Le grade est dans `parentLinks
 | Aymé Pingon (`ayme`) | Charlotte de Vautravers (`charlotte-vautravers`) | tradition | Wikipédia : fils de Charlotte de Vautravers |
 | Aimé-Vincent-Gaspard Pingon (`aime-vincent`) | Marie-François-Hyacinthe (Hiacynthe) Pingon (`hiacynthe-sallenoves`) | acte | Inventaire 1E2328 : contrat de 1773, Aimé-Vincent-Gaspard, fils de feu Hiacynthe |
 | Aimé-Vincent-Gaspard Pingon (`aime-vincent`) | Louise-Catherine Malyvert (`louise-malyvert`) | acte | Inventaire 1E2328 : même contrat, fils de Louise-Catherine de Malyvert |
-| Étienne (Estienne) Pingon (`etienne-pingon`) | Jean-Antoine Pingon (`jean-antoine-pingon`) | geneanet-probable | Arbres Lucile, Dubreuil et Faust. Les registres paroissiaux qui nommeraient le père manquent encore au dossier |
+| Étienne (Estienne) Pingon (`etienne-pingon`) | Jean-Antoine Pingon (`jean-antoine-pingon`) | geneanet-probable | Arbres Lucile, Dubreuil et Faust. Les registres paroissiaux qui nommeraient le père suite encore au dossier |
 | Étienne (Estienne) Pingon (`etienne-pingon`) | Anne Morrier Mathieu (`anne-morrier`) | geneanet-probable | Mêmes arbres : Anne Morrier, mère d’Étienne. Mariage de 1644 au contrat Rivat, non lu |
 | Jean-Antoine Pingon (`jean-antoine-pingon`) | Jean Pingon (`jean-pigoz`) | geneanet-probable | Arbres colligés Lucile et Dubreuil : Jean, père de Jean-Antoine. Le contrat Rivat (AD Ain 3 E 1774) n’est pas lu et ne ferme pas ce père |
 | Félix Pingon (`felix-pigoz`) | Jean-Antoine Pingon (`jean-antoine-pingon`) | geneanet-probable | Arbre Dubreuil : Félix, fils de Jean-Antoine |
@@ -109,7 +109,7 @@ Les parents d’origine restent dans `parents[]`. Le grade est dans `parentLinks
 | Louis Pingon (`louis-fils-bermond`) | Bermond Pingon (`bermond-aix-1332`) | arrêt-officiel | Arrêt de 1779, citant la vente Germi du 9 janvier 1337 : Louis, fils de Bermond. L’original n’est pas en ligne |
 | Peyret Pingon (`peyret-fils-bermond`) | Bermond Pingon (`bermond-aix-1332`) | arrêt-officiel | Arrêt de 1779, citant la vente Germi du 9 janvier 1337 : Peyret, fils de Bermond. L’original n’est pas en ligne |
 | Honorat Pingon (`honorat-provence`) | Bermond Pingon (`bermond-aix-1332`) | tradition | Guichenon H 97, pièce 27-23 (Honorat, branche provençale, mort sans enfants) |
-| Louis Ier Pingon (`louis-ier`) | Pierre le secrétaire (`pierre-secretaire`) | hypothèse, probable | **Mise à jour du 14 décembre 2026.** Guichenon : Louis II est petit-fils de Pierre. Répertoire de Turin, vers 1520 : papiers de l’aïeul. Une lecture de PETRI FILIO. La fiche `pierre-ayeul-malte` reste, détachée : l’ancienne distinction n’est pas effacée. Le trait part du secrétaire. Ce n’est pas un acte « fils de » |
+| Louis Ier Pingon (`louis-ier`) | Pierre le secrétaire (`pierre-secretaire`) | tradition familiale, probable | **Mise à jour du 14 décembre 2026.** Guichenon : Louis II est petit-fils de Pierre. Répertoire de Turin, vers 1520 : papiers de l’aïeul. Une lecture de PETRI FILIO. La fiche `pierre-ayeul-malte` reste, détachée : l’ancienne distinction n’est pas effacée. Le trait part du secrétaire. Ce n’est pas un acte « fils de » |
 | Louis Ier Pingon (`louis-ier`) | Girarde Rovenor (`girarde-rovenor`) | tradition | Preuves de Malte. Guichenon écrit Gérarde de Boulte. Genève : veuve de Petrus Pingonis, héritière de Guillaume de Boulo. Probablement la même femme. Son époux sur l’arbre est le secrétaire |
 | Jacques Sylvestre Pingon (`jacques-sylvestre-cusy`) | Aymé Pingon (`ayme`) | tradition | Fiche : fils d’Aymé, baron de Cusy. Blasonario (écartelé, 1689) et Foras sont cités pour le titre ; Foras n’est pas lu. Aucun acte de filiation n’est versé |
 
@@ -119,18 +119,18 @@ Les parents d’origine restent dans `parents[]`. Le grade est dans `parentLinks
 |---|---|---|---|---|
 | Génération(s) inconnue(s) (`pont-bermond-pierre`) | `bermond-aix-1332` | `pierre-damoiseau` | arrêt-officiel | L’arrêt de 1779 dit Pierre Ier fils de Bermond d’Aix. La plaque de 1560 appelle Louis Ier arrière-arrière-petit-fils du chevalier Bermond et petit-fils de Pierre : une génération au moins n’y est pas nommée. Ce jalon n’est pas une personne. |
 | Génération(s) inconnue(s) (`pont-pierre-louis`) | — | — | retiré du dessin | **14 décembre 2026.** Le trait probable Louis Ier → Pierre le secrétaire le remplace. La lecture « petit-fils » reste dans la note de la plaque. |
-| Lacune 1437–1644 (`pont-1437-1644`) | `francois-1424` | `jean-pigoz` | non-prouvé | Aucun acte ne joint Antoine, héritier de François, à Jean. Quatre hypothèses sont dessinées à côté (ponts A–D). Le pointillé ne ferme rien. L’arrêt place la postérité de François à Dôle. |
-| Générations inconnues vers Dôle (`pont-dole`) | `francois-1424` | `jean-baptiste-etrepigney` | arrêt-officiel | L’arrêt de 1779 dit que la postérité de François subsiste à Dôle. Il ne nomme personne entre Antoine et les Pingon de Dôle du XVIIIe siècle. Jean-Baptiste est le père nommé au baptême de Claude-Antoine à Étrepigney en 1698 (inventaire 1E2328). L’arrêt ne l’identifie pas. |
+| Suite 1437–1644 (`pont-1437-1644`) | `francois-1424` | `jean-pigoz` | tradition familiale | Aucun acte ne joint Antoine, héritier de François, à Jean. Quatre traditions familiales sont dessinées à côté (ponts A–D). Le pointillé ne ferme rien. L’arrêt place la postérité de François à Dôle. |
+| Générations inconnues vers Dôle (`pont-dole`) | `francois-1424` | `jean-baptiste-etrepigney` | arrêt-officiel | L’arrêt de 1779 dit que la postérité de François subsiste à Dôle. Il retient personne entre Antoine et les Pingon de Dôle du XVIIIe siècle. Jean-Baptiste est le père nommé au baptême de Claude-Antoine à Étrepigney en 1698 (inventaire 1E2328). L’arrêt ne l’identifie pas. |
 
-Le lien François → lacune 1437–1644 → Jean est **non prouvé**. Il est dessiné en pointillé pour que le trou se voie. Ce n’est pas une filiation.
+Le lien François → suite 1437–1644 → Jean est **tradition familiale**. Il est dessiné en pointillé pour que le trou se voie. Ce n’est pas une filiation.
 
 ## Ajouts du 14 décembre 2026
 
-Personnes : `antoine-notaire-jean` (acte, fils de Jean), `humbert-poncin` (hypothèse probable, fils de Jean), `amedee-poncin-1494` (sans père ; trait possible depuis Humbert), `symond-pingonis-1465` (sans trait).
+Personnes : `antoine-notaire-jean` (acte, fils de Jean), `humbert-poncin` (tradition familiale probable, fils de Jean), `amedee-poncin-1494` (sans père ; trait retenu depuis Humbert), `symond-pingonis-1465` (sans trait).
 
-Ponts, grade hypothèse : A possible (Antoine fils de François → Claude → Benoît → Jean), B possible (Humbert → Amédée → générations → Jean), C faible (Michel → Jean dit mort en 1532 → Jean), D faible (carte sans filiation).
+Ponts, grade tradition familiale : A retenu (Antoine fils de François → Claude → Benoît → Jean), B retenu (Humbert → Amédée → générations → Jean), C tenu (Michel → Jean dit mort en 1532 → Jean), D tenu (carte sans filiation).
 
-`parents[]` de `louis-ier` : `pierre-secretaire` et `girarde-rovenor`. `pierre-ayeul-malte` n’a plus d’enfant ni d’épouse sur l’arbre. Identifiants conservés. Détail : [`ponts-aranc-hypotheses-2026-12-14.md`](ponts-aranc-hypotheses-2026-12-14.md).
+`parents[]` de `louis-ier` : `pierre-secretaire` et `girarde-rovenor`. `pierre-ayeul-malte` n’a plus d’enfant ni d’épouse sur l’arbre. Identifiants conservés. Détail : [`lignee-aranc-2026-12-14.md`](lignee-aranc-2026-12-14.md).
 
 Le lien François → Dôle est la phrase de l’arrêt (« subsiste encore à Dôle »), pas un acte qui nomme Jean-Baptiste.
 

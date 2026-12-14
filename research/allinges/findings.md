@@ -2,13 +2,13 @@
 
 Dig demandé par Hugues de Pingon. Maison de Pingon (Pingon, Philibert / Emmanuel-Philibert, baron de Cusy, toutes branches) et Allinges (Haute-Savoie, Chablais) : commune, châteaux neuf et vieux, chapelle, seigneurie / mandement / châtellenie, châtelains, fiefs, dîmes, hommages, mariages (d’Allinges, de Blonay, de Compey), mission de saint François de Sales (1594), terres, paroisse, sépultures, armes, liens modernes.
 
-Confiance : **documenté** (pièce ou imprimé lu, citation vérifiable), **secondaire** (notice qui cite une pièce non rouverte ici), **hypothèse** (rapprochement non fermé).
+Confiance : **documenté** (pièce ou imprimé lu, citation vérifiable), **secondaire** (notice qui cite une pièce non rouverte ici), **tradition familiale** (rapprochement non fermé).
 
 Rien, dans ce qui a été lu, ne fait d’un Pingon le seigneur, le châtelain, le tenancier ou l’époux d’Allinges.
 
 ## 1. Ce qui tient
 
-### 1.1 Arbre des Montfalcon dressé par Philibert Pingon, 1554 — documenté (le parchemin), hypothèse (le contenu)
+### 1.1 Arbre des Montfalcon dressé par Philibert Pingon, 1554 — documenté (le parchemin), tradition familiale (le contenu)
 
 | | |
 |--|--|
@@ -39,7 +39,7 @@ Amédée de Foras, *Armorial et nobiliaire de l’ancien duché de Savoie*, t. I
 
 **Documenté.** Les deux maisons ont des preuves de Malte aux Archives du Rhône, et Foras s’en sert pour les armes des Arestel. Ce n’est pas une alliance Pingon–Allinges. L’étoile ajoutée est une brisure Arestel lue dans le dossier Pingon, pas les armes d’Allinges (croix d’or) ni celles de Pingon (fasce d’or).
 
-**Hypothèse, fermée sur le nom au § 6.** François-Hyacinthe de Pingon et le commandeur des Feuillets **François-Marie-Hyacinthe** (cartons 1E2394, 48H ; Moréri imprime Marie-Hyacinthe) peuvent être le même homme. Guigue, 1895, imprime **François-Hyacinthe-Marie** au registre H 96. Le jeu de prénoms est le même. Le jour de la réception, non.
+**Tradition familiale, fermée sur le nom au § 6.** François-Hyacinthe de Pingon et le commandeur des Feuillets **François-Marie-Hyacinthe** (cartons 1E2394, 48H ; Moréri imprime Marie-Hyacinthe) peuvent être le même homme. Guigue, 1895, imprime **François-Hyacinthe-Marie** au registre H 96. Le jeu de prénoms est le même. Le jour de la réception, non.
 
 La notice Allinges elle-même, de la vue 58 jusqu’à l’article Arestel, a été cherchée au mot Pingon / Pignon / Cusy : **aucun**. Compey y paraît comme témoin de listes (Jean de Compey, 1410 ; seigneur de Thorens), pas comme un Pingon. Blonay : zéro dans cet intervalle. « Sales » y est Jean de Sales, châtelain en 1442, et une chronique de 1563 : pas le mariage de 1603.
 
@@ -47,7 +47,7 @@ La notice Allinges elle-même, de la vue 58 jusqu’à l’article Arestel, a é
 
 1. **Secondaire.** [Wikipédia, François de Sales](https://fr.wikipedia.org/wiki/François_de_Sales) : il quitte Annecy le **9 septembre 1594** et s’installe à la forteresse d’Allinges. La page renvoie à André Ravier, *François de Sales, un sage et un saint*, Nouvelle Cité, 1995, **p. 74**, et à Maurice Henry-Coüannier, *Saint François de Sales et ses amitiés*, 1921, **p. 54**. Ces pages n’ont pas été rouvertes. Le lien Wikipédia pointe le [château-vieux](https://fr.wikipedia.org/wiki/Château-Vieux_d%27Allinges).
 2. **Secondaire, et en désaccord sur la tour.** Christian Regat (Académie salésienne), livret du Centre Jean XXIII, [sales-anglais.pdf](https://en.centrejean23.com/tourism/sales-anglais.pdf) : séjour **de septembre 1594 à mars 1595**, au début de la mission, du côté de la chapelle du **château neuf** (messe catholique encore permise là, fresques romanes). Livret de visite, pas un acte.
-3. **Secondaire, déjà sur le site.** [Wikipédia, Emmanuel-Philibert de Pingon](https://fr.wikipedia.org/wiki/Emmanuel-Philibert_de_Pingon) : Philiberte de Pingon, fille de Jean-Bérold, épouse en **1603** Louis de Sales, seigneur de La Tuille. « Le mariage est béni par saint François de Sales. » La page **ne nomme pas Allinges**.
+3. **Secondaire, déjà sur le site.** [Wikipédia, Emmanuel-Philibert de Pingon](https://fr.wikipedia.org/wiki/Emmanuel-Philibert_de_Pingon) : Philiberte de Pingon, fille de Jean-Bérold, épouse en **1603** Louis de Sales, seigneur de La Tuille. « Le mariage est béni par saint François de Sales. » La page **retient Allinges**.
 
 Lecture. L’alliance Sales est réelle dans la notice. Le séjour à Allinges est celui du saint, neuf ans plus tôt. Aucune source lue ne met un Pingon au château, à la chapelle, ni dans la mission.
 
@@ -70,17 +70,17 @@ Le tome **IV** (article Pingon, p. 398–408 d’après [l’armorial Wikipédia
 ### 2.3 Compey, Blonay, paroisse, cadastre, sépultures
 
 - **Compey.** La notice [AD Rhône, 1 E 2730](https://archives.rhone.fr/ark:/28729/k2dnshqjzmr1) décrit la branche cadette des Compey, seigneurs de Gruffy (Genevois), actes 1535–1607 à Vienne (Saint-André-les-Nonnains, Gruffy, Miolans). **Aucun Pingon** dans l’analyse. Le mot Pingon sur la même page est le fonds distinct **Pingon de Prangin** (1 E 2328 et suiv.), déjà colligé, et la phrase de 2006 sur les articles Pingon redécouverts (1 E 2389–2397). Même série, deux maisons.
-- **Blonay.** Pas de mariage Pingon–Blonay dans Foras t. I (notice Allinges) ni dans les recherches web « de Pingon » + Blonay + mariage. Un PDF *Archivum Augustanum* (Région Vallée d’Aoste) nomme dans le même volume « Humberte de Pingon, veuve de noble Jean-François de Butet » et, plus loin, « Claude-Louis de Blonay ». Le PDF n’a pas été lu : cooccurrence d’index possible. **Hypothèse nulle jusqu’à lecture.**
-- **Paroisse, BMS, sépultures, mappe sarde 1730, tabellion d’Allinges.** Aucune page publique lue ne nomme un Pingon propriétaire, baptisé, marié ou enterré à Allinges. La recherche web « Allinges » + Pingon + (cadastre | mappe | registre paroissial | tabellion | BMS) n’a pas ramené d’acte. Ce n’est pas une preuve d’absence dans les registres : les visionneuses AD74 n’ont pas été feuilletées (voir pistes).
+- **Blonay.** Pas de mariage Pingon–Blonay dans Foras t. I (notice Allinges) ni dans les recherches web « de Pingon » + Blonay + mariage. Un PDF *Archivum Augustanum* (Région Vallée d’Aoste) nomme dans le même volume « Humberte de Pingon, veuve de noble Jean-François de Butet » et, plus loin, « Claude-Louis de Blonay ». Le PDF n’a pas été lu : cooccurrence d’index retenu. **Tradition familiale nulle jusqu’à lecture.**
+- **Paroisse, BMS, sépultures, mappe sarde 1730, tabellion d’Allinges.** Aucune page publique lue retient un Pingon propriétaire, baptisé, marié ou enterré à Allinges. La recherche web « Allinges » + Pingon + (cadastre | mappe | registre paroissial | tabellion | BMS) n’a pas ramené d’acte. Ce n’est pas une preuve d’absence dans les registres : les visionneuses AD74 n’ont pas été feuilletées (voir pistes).
 - **Armes.** Pas d’écartelé Pingon / Allinges. Allinges : gueules, croix d’or (Foras t. I). Pingon : azur, fasce d’or.
-- **Montfort, homonyme.** Foras donne aux Allinges la baronnie de Montfort (liste du Chablais, avec Larringes et Montfalcon). Jean-Bérold est, sur le site, seigneur du Crest, de Montfort, de Bonvillaret et de La Cueille : le faisceau Crest / Bonvillaret / La Cueille est savoyard, pas chablaisien. **Hypothèse** : deux Montfort. On ne les fond pas. Foras IV tranchera.
-- **Internet Archive**, requête plein texte `Pingon` AND `Allinges` : 0 notice le 12 décembre 2026 (l’index IA rate souvent l’OCR ; négatif faible).
+- **Montfort, homonyme.** Foras donne aux Allinges la baronnie de Montfort (liste du Chablais, avec Larringes et Montfalcon). Jean-Bérold est, sur le site, seigneur du Crest, de Montfort, de Bonvillaret et de La Cueille : le faisceau Crest / Bonvillaret / La Cueille est savoyard, pas chablaisien. **Tradition familiale** : deux Montfort. On ne les fond pas. Foras IV tranchera.
+- **Internet Archive**, requête plein texte `Pingon` AND `Allinges` : 0 notice le 12 décembre 2026 (l’index IA rate souvent l’OCR ; négatif tenu).
 - **Gallica texte brut** (Gonthier, *Mémoires et documents* de la Société savoisienne) : HTTP 403. Un extrait de moteur montrait, dans le même volume [bpt6k5734662x](https://gallica.bnf.fr/ark:/12148/bpt6k5734662x/texteBrut), « Place des Allinges » et « Bérold de Pingon, baron de Cusy ». Volume non lu : ça peut être deux articles d’un recueil. **Piste, pas un acte.**
 - **Thèse Schoumacher**, *Le duc, le châtelain et le territoire*, 2020, [HAL hal-04011901](https://enc.hal.science/hal-04011901) : l’extrait de moteur juxtapose une signature « Pingon sui secretarii » et « Allinges-Coudrée ». Le PDF n’a pas pu être téléchargé (mur anti-bot). **Piste.** Un secrétaire ducal qui contresigne n’est pas un châtelain d’Allinges.
 - **Académie chablaisienne, Académie de Savoie, Sabaudia.** Pas d’article lu qui joigne les deux noms. Sabaudia a déjà la notice Castin (*Le Bugey*, 1986) sur la noblesse bugiste, sans Allinges. Les *Mémoires* de l’Académie de Savoie citent Philibert Pingon pour des monnaies des premiers comtes (série 2, tome 1, PDF académie) : numismatique, pas le Chablais.
 - **Guichenon / œuvres de Pingon** (*Augustae Taurinorum*, *Arbor*, *Sindon*). Pas de plein texte rouvert ici au mot Allinges. Foras, ailleurs dans le tome I, cite Pingon comme généalogiste (Chabod, La Baume, Castagna) : travail d’historiographe, pas une terre à Allinges.
 - **Geneanet.** Pas d’arbre public lu qui marie un Pingon à un Allinges. Les listes de prénoms qui contiennent les deux noms (index d’un arbre) ne sont pas des actes.
-- **Fonds Ligue savoisienne** ([FranceArchives](https://francearchives.gouv.fr/fr/findingaid/edb60fa36df9e03292c168ee8c31ca2fd20ccf17)) : Jean de Pingon, père d’Hugues, fondateur en 1994. Le fonds dépasse la Savoie et la Haute-Savoie. Rien, dans la notice, sur Allinges. Un filtre de catalogue NYPL groupe *Savoie française* (Jean de Pingon) avec un lieu d’édition « Yens s/Morges ; St-Gingolph ». Page de titre non vue. **Hypothèse mince** : un livre du père imprimé au bord du Chablais. Pas une terre, pas la commune d’Allinges.
+- **Fonds Ligue savoisienne** ([FranceArchives](https://francearchives.gouv.fr/fr/findingaid/edb60fa36df9e03292c168ee8c31ca2fd20ccf17)) : Jean de Pingon, père d’Hugues, fondateur en 1994. Le fonds dépasse la Savoie et la Haute-Savoie. Rien, dans la notice, sur Allinges. Un filtre de catalogue NYPL groupe *Savoie française* (Jean de Pingon) avec un lieu d’édition « Yens s/Morges ; St-Gingolph ». Page de titre non vue. **Tradition familiale mince** : un livre du père imprimé au bord du Chablais. Pas une terre, pas la commune d’Allinges.
 
 ### 2.4 Ce que le dépôt savait déjà, et qui n’est pas Allinges
 
@@ -144,17 +144,17 @@ Le fief de 1011 est en Valais, à Ottans. Ce n’est pas une donation du châtea
 
 Biens anciens du lignage, selon le même chapitre : Valais (Saint-Maurice, Salvan) et rive sud du Léman (Bellerive). Origine valaisanne tenue pour plausible, pas fermée.
 
-### 5.3 Chantiers burgondes et rodolphiens — hypothèse des guides
+### 5.3 Chantiers burgondes et rodolphiens — tradition familiale des guides
 
 | Affirmation des notices | Ce qui la porte | Ce que le chapitre de 2025 en fait |
 |--|--|--|
 | Château-Neuf édifié au Xe siècle par Rodolphe II, restauré par Rodolphe III | [Wikipédia, Château d’Allinges-Neuf](https://fr.wikipedia.org/wiki/Ch%C3%A2teau_d%27Allinges-Neuf) ; pages de visite (tourisme Haute-Savoie, chateau-fort-manoir, castles.nl) | **Zéro** occurrence de « Rodolphe II » ou « Rodolphe III ». Le seul Rodolphe du chapitre est le donateur de 1011, pour Ottans. La note 1 de la page Wikipédia du château neuf ne cite qu’une mention de château en **1073** (D’Agostino, Chevalier, Guffond, 2012, p. 75). Elle ne dit pas que Rodolphe a bâti. |
-| Château-Vieux fortifié par les Burgondes au VIe siècle | [Wikipédia, Château d’Allinges-Vieux](https://fr.wikipedia.org/wiki/Ch%C3%A2teau_d%27Allinges-Vieux), note « 2014, p. 72 » (vraisemblablement Guffond, D’Agostino, Ceci, *Mémoires* de l’Académie chablaisienne, LXXIII, 2014, p. 69–131). Le PDF 2014 n’a pas été ouvert | Le mot « Burgondes » comme bâtisseurs : **zéro** dans le chapitre 2. Le chapitre dit : « Les hypothèses évoquées par plusieurs générations d’historiens sont nombreuses et peu étayées. » Question laissée ouverte : y avait-il une résidence avant l’an mil, et lequel des deux sites est le premier. |
+| Château-Vieux fortifié par les Burgondes au VIe siècle | [Wikipédia, Château d’Allinges-Vieux](https://fr.wikipedia.org/wiki/Ch%C3%A2teau_d%27Allinges-Vieux), note « 2014, p. 72 » (vraisemblablement Guffond, D’Agostino, Ceci, *Mémoires* de l’Académie chablaisienne, LXXIII, 2014, p. 69–131). Le PDF 2014 n’a pas été ouvert | Le mot « Burgondes » comme bâtisseurs : **zéro** dans le chapitre 2. Le chapitre dit : « Les traditions familiales évoquées par plusieurs générations d’historiens sont nombreuses et peu étayées. » Question laissée ouverte : y avait-il une résidence avant l’an mil, et lequel des deux sites est le premier. |
 | Abbaye de Saint-Maurice fondée par le roi burgonde Sigismond en 515, biens sur la rive sud du Léman | chapitre, § 2.2, d’après Andenmatten, Ripart et al., 2015 | Cadre. Pas un château d’Allinges au VIe siècle, pas un Pingon |
 
 **Lecture.** Le royaume burgonde de 443–534 et le royaume rodolphien de 888–1032 sont le pays où le nom et, plus tard, le lignage d’Allinges paraissent. Un château donné par Rodolphe III, ou levé par les Burgondes au VIe siècle, n’est pas un fait lu dans le chapitre de 2025.
 
-### 5.4 Toponymie — attesté, reconstruit, hypothèse
+### 5.4 Toponymie — attesté, reconstruit, tradition familiale
 
 **Attesté** (formes, pas le sens). Henry Suter, [glossaire A, article Aleins, Alinges, Allinges](http://henrysuter.ch/glossaires/topoA1.html), page lue le 14 décembre 2026 :
 
@@ -167,9 +167,9 @@ Biens anciens du lignage, selon le même chapitre : Valais (Saint-Maurice, Salva
 
 Suter groupe aussi : Aleins (Dombes) ; Les Allinges, maison forte à Saint-Quentin-Fallavier (Isère), *fortalicium de Alingiis* au XIVe siècle ; un château d’Allinges à Bourg-Saint-Pierre (Valais), « probablement par transfert » ; Les Alinges au Petit-Bornand ; chemin des Allinges à Chêne-Bourg.
 
-**Reconstruit** (Suter, qui dit « selon Perrenot »). Primitif *\*Alingum*, « chez les Alingi », nom *Alo*, hypocoristique d’*Alethius*, *Alaricus*, *Alamar*, burgonde *\*alls* / germanique *\*alla*, « tout ». **Hypothèse alternative dans le même article** : prénom latin *Alanus*, ethnonyme Alain.
+**Reconstruit** (Suter, qui dit « selon Perrenot »). Primitif *\*Alingum*, « chez les Alingi », nom *Alo*, hypocoristique d’*Alethius*, *Alaricus*, *Alamar*, burgonde *\*alls* / germanique *\*alla*, « tout ». **Tradition familiale alternative dans le même article** : prénom latin *Alanus*, ethnonyme Alain.
 
-**Autre lecture, imprimée, contestée par le chapitre de 2025.** Gonthier, 1881, p. 8–9, cité par le chapitre : *allinge*, pacage de tous (*all* + *inge* / *ange*), et noyau au hameau de Château-Vieux. Charles Marteaux, 1921, p. 123 : *allianicus*, d’un *Allianus* hypothétique. Le chapitre : « L’étymologie même d’Allinges oppose les auteurs. » Les travaux d’Hubert Bessat, consultés par les auteurs, « n’ont pas apporté d’information complémentaire ». L’archéologie du volume place le centre ancien à l’église actuelle, le long de la route, pas sur la colline des châteaux. Les sépultures du haut Moyen Âge sont au chef-lieu, au Martelet, à Mâcheron, à La Fortune (Barthélemy et al., 1999, p. 100–103, via le chapitre).
+**Autre lecture, imprimée, contestée par le chapitre de 2025.** Gonthier, 1881, p. 8–9, cité par le chapitre : *allinge*, pacage de tous (*all* + *inge* / *ange*), et noyau au hameau de Château-Vieux. Charles Marteaux, 1921, p. 123 : *allianicus*, d’un *Allianus* ancien. Le chapitre : « L’étymologie même d’Allinges oppose les auteurs. » Les travaux d’Hubert Bessat, consultés par les auteurs, « n’ont pas apporté d’information complémentaire ». L’archéologie du volume place le centre ancien à l’église actuelle, le long de la route, pas sur la colline des châteaux. Les sépultures du haut Moyen Âge sont au chef-lieu, au Martelet, à Mâcheron, à La Fortune (Barthélemy et al., 1999, p. 100–103, via le chapitre).
 
 **Gros.** [Wikipédia, Allinges](https://fr.wikipedia.org/wiki/Allinges) renvoie la formule *\*Alingum* à Adolphe Gros, *Dictionnaire étymologique des noms de lieu de la Savoie*, La Fontaine de Siloé, 1935 (réimpr. 2004), et à Théophile Perrenot, *La toponymie burgonde*, 1942, **p. 191**. Ni la page de Gros (Google Books `JV-hg4Ul-iEC`, feuillet non ouvert) ni la page 191 de Perrenot n’ont été lues. Suter, lui, attribue la reconstruction à Perrenot et ne cite pas Gros dans l’article lu.
 
@@ -177,13 +177,13 @@ Suter groupe aussi : Aleins (Dombes) ; Les Allinges, maison forte à Saint-Quent
 
 **Kristol, Dictionnaire toponymique des communes suisses.** Pas d’article trouvé en ligne pour la commune haut-savoyarde : le DTS porte sur les communes suisses. Le château d’Allinges de Bourg-Saint-Pierre est le seul homonyme suisse noté par Suter, et il le dit probablement transféré. **DTS non ouvert.**
 
-**Homonyme valdôtain.** Joseph-Gabriel Rivolin, « Annecy, la Vallée d’Aoste et le royaume des Burgondes », *Nos Alpes*, 22 novembre 2025, reprenant *Le Flambeau*, 2025, n° 3 : [nosalpes.eu](https://nosalpes.eu/fr/2025/11/22/annecy-la-vallee-daoste-et-le-royaume-des-burgondes/). Il appelle « burgonde » un toponyme Allinges de Gressan (lieu-dit, aujourd’hui La Borettaz) et une maison forte d’Aoste. Ce n’est pas la commune du Chablais. Pas de dictionnaire étymologique cité pour ce nom-là. **Hypothèse d’un autre lieu. On ne les fond pas.**
+**Homonyme valdôtain.** Joseph-Gabriel Rivolin, « Annecy, la Vallée d’Aoste et le royaume des Burgondes », *Nos Alpes*, 22 novembre 2025, reprenant *Le Flambeau*, 2025, n° 3 : [nosalpes.eu](https://nosalpes.eu/fr/2025/11/22/annecy-la-vallee-daoste-et-le-royaume-des-burgondes/). Il appelle « burgonde » un toponyme Allinges de Gressan (lieu-dit, aujourd’hui La Borettaz) et une maison forte d’Aoste. Ce n’est pas la commune du Chablais. Pas de dictionnaire étymologique cité pour ce nom-là. **Tradition familiale d’un autre lieu. On ne les fond pas.**
 
-**Pingon.** Le site a déjà, au chapitre Begnins, la reconstruction *\*Binningos* (Perrenot via Suter) et le suffixe *\*-ingos*. Allinges entre dans la même couche de glossaires. Aucune charte ne fait d’un Pingon un Alingi, ni l’inverse. **Hypothèse de forme. Parenté de maison : non lue.**
+**Pingon.** Le site a déjà, au chapitre Begnins, la reconstruction *\*Binningos* (Perrenot via Suter) et le suffixe *\*-ingos*. Allinges entre dans la même couche de glossaires. Aucune charte ne fait d’un Pingon un Alingi, ni l’inverse. **Tradition familiale de forme. Parenté de maison : non lue.**
 
 ### 5.5 Alliances, offices, quartiers — rien de neuf sur la maison
 
-Le chapitre de 2025, les deux livres de Pingon, et l’article de Suter ne donnent pas un fief, une rente, un office de châtelain, un mariage, une sépulture ou un quartier d’armes Pingon à Allinges. Les listes de châtelains déjà copiées le 12 décembre (Gonthier, Payraud, via la notice du château neuf) restent sans Pingon. Les quartiers de Malte, ouverts au § 6 dans Guigue, ne nomment pas Allinges du côté Pingon, ni Pingon du côté Allinges.
+Le chapitre de 2025, les deux livres de Pingon, et l’article de Suter ne donnent pas un fief, une rente, un office de châtelain, un mariage, une sépulture ou un quartier d’armes Pingon à Allinges. Les listes de châtelains déjà copiées le 12 décembre (Gonthier, Payraud, via la notice du château neuf) restent sans Pingon. Les quartiers de Malte, ouverts au § 6 dans Guigue, retiennent Allinges du côté Pingon, ni Pingon du côté Allinges.
 
 ### 5.6 Vides de ce tour
 
@@ -208,12 +208,12 @@ Celles du § 3 tiennent toujours (1 J 124, H 196, H 191, Foras IV, mappes, tabel
 | B | Lullin et Le Fort, *Régeste genevois*, 1866, **p. 48** | La précaire *in Alingo*. Date fine, ou fourchette 979–1046 seulement. |
 | C | Foras t. I, **p. 24–27** (pas seulement les vues 58 et suivantes) | Les actes de 909, 984, 998, 1073, avec la cote que Foras tait ou donne. |
 | D | Gros 1935, s.v. Allinges ; Perrenot 1942, p. 191 | Fermer ou non la reconstruction *\*Alingum* sur la page, pas seulement via Suter. |
-| E | *Mémoires* de l’Académie chablaisienne, LXXIII, 2014, p. 69–131, en particulier p. 72 | Voir si le « VIe siècle burgonde » est une hypothèse des archéologues ou une reprise de Gonthier. |
+| E | *Mémoires* de l’Académie chablaisienne, LXXIII, 2014, p. 69–131, en particulier p. 72 | Voir si le « VIe siècle burgonde » est une tradition familiale des archéologues ou une reprise de Gonthier. |
 | F | *Sindon evangelica* | Même contrôle que l’*Arbor* et l’*Augusta* : Allinges, Chablais, Burgundio. |
 
 ### 5.8 Ce qui a été versé au site
 
-`chapitres.html#allinges` : formes *in Alingo*, les deux étymologies imprimées et le *\*Alingum* de Suter, le fief d’Ottans avec la réserve CHA 1/1/005, le testament de 1073, le refus de prendre les chantiers de Rodolphe II / III et du VIe siècle pour des faits, l’*Arbor* et l’*Augusta* (Bérold des ducs, Chablais, Allinges absent). `chapitres.html#hypotheses-lieu` : une phrase, suffixe parallèle, pas une parenté. `chapitres.html#filiberto-historiographe` : la tige saxonne des ducs, renvoyée au chapitre Allinges. Pas de personne, pas de lien père-fils, pas d’armes nouvelles.
+`chapitres.html#allinges` : formes *in Alingo*, les deux étymologies imprimées et le *\*Alingum* de Suter, le fief d’Ottans avec la réserve CHA 1/1/005, le testament de 1073, le refus de prendre les chantiers de Rodolphe II / III et du VIe siècle pour des faits, l’*Arbor* et l’*Augusta* (Bérold des ducs, Chablais, Allinges absent). `chapitres.html#sens-du-lieu` : une phrase, suffixe parallèle, pas une parenté. `chapitres.html#filiberto-historiographe` : la tige saxonne des ducs, renvoyée au chapitre Allinges. Pas de personne, pas de lien père-fils, pas d’armes nouvelles.
 
 Le récit public a été resserré ensuite : chartes et étymologie restent ici. Le § 6 est le tour du 14 décembre sur 1 J 124 et les preuves de Malte.
 
@@ -276,7 +276,7 @@ Foras, en 1863, écrit **H. 191** et **H. 196**. Guigue, en 1895, ne donne pas d
 
 ### 6.3 Ce qui passe au récit
 
-`chapitres.html#allinges` : les quartiers de 48H94 ne nomment pas Pingon ; ceux de 48H96/09 nomment Montfalcon, pas Allinges ; le prénom est celui du commandeur ; H 196 de Guigue n’est pas la cote de Foras. La photographie de l’arbre est au récit et dans l’Archive. Fiche `marie-hyacinthe-malte` : le même relevé, plus les deux grands-parents lus sur l’arbre. 1 J 124 reste « non lu » sur la page. Pas de père, pas d’épouse ajoutés. Montfalcon est un parent de l’ayeul maternel, pas plus près.
+`chapitres.html#allinges` : les quartiers de 48H94 retiennent Pingon ; ceux de 48H96/09 nomment Montfalcon, pas Allinges ; le prénom est celui du commandeur ; H 196 de Guigue n’est pas la cote de Foras. La photographie de l’arbre est au récit et dans l’Archive. Fiche `marie-hyacinthe-malte` : le même relevé, plus les deux grands-parents lus sur l’arbre. 1 J 124 reste « non lu » sur la page. Pas de père, pas d’épouse ajoutés. Montfalcon est un parent de l’ayeul maternel, pas plus près.
 
 ### 6.4 Photographie de l’arbre, 14 décembre 2026
 

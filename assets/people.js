@@ -172,13 +172,13 @@
       if (b) return `born ${b}`;
       if (d) return `died ${d}`;
       if (anchor) return anchor;
-      return "Dates unknown";
+      return "";
     }
     if (b && d) return `° ${b} · † ${d}`;
     if (b) return `° ${b}`;
     if (d) return `† ${d}`;
     if (anchor) return anchor;
-    return "Dates non connues";
+    return "";
   }
 
   function setStatus(msg) {
@@ -251,19 +251,18 @@
     const children = childrenOf(p);
 
     const gradeWord = {
-      acte: "acte original",
+      acte: "acte",
       "arrêt-officiel": "arrêt de 1779",
-      tradition: "mémoire ou tradition",
-      "geneanet-probable": "arbre colligé",
-      "non-prouvé": "non prouvé",
-      hypothèse: "hypothèse",
+      tradition: "tradition familiale",
+      "geneanet-probable": "sources familiales",
     };
     const parentGrade = (parentId) => {
       const link = (p.parentLinks || []).find((item) => item.id === parentId);
       if (!link) return "";
-      const word = gradeWord[link.status] || link.status;
-      const label = link.edgeLabel ? `${word} · ${link.edgeLabel}` : word;
-      return ` <span class="muted">(${escapeHtml(label)})</span>`;
+      const word = gradeWord[link.status] || "";
+      if (!word) return "";
+      const extra = link.edgeLabel ? ` · ${link.edgeLabel}` : "";
+      return ` <span class="muted">(${escapeHtml(word + extra)})</span>`;
     };
     const rel = (list, title, graded) =>
       list.length

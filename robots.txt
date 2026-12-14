@@ -21,9 +21,9 @@ Disallow: /pieces/sources/methode-pont-agnatique.md
 Disallow: /pieces/sources/chaine-agnatique-etat-2026-12-02.md
 Disallow: /pieces/sources/dig-agnatique-online-2026-12-03.md
 Disallow: /pieces/sources/dig-pro-maison-2026-12-03.md
-Disallow: /pieces/sources/pourquoi-lacune-1424-1644.md
-Disallow: /pieces/sources/dig-ad-ain-gap-1424-1644-2026-12-08.md
-Disallow: /pieces/sources/vieu-1725-lacune-note.md
+Disallow: /pieces/sources/lignee-1424-1644.md
+Disallow: /pieces/sources/dig-ad-ain-aranc-1424-1644-2026-12-08.md
+Disallow: /pieces/sources/vieu-1725-note.md
 Disallow: /pieces/sources/these-connective-bugey-2026-12-03.md
 Disallow: /pieces/sources/pignone-del-carretto-vs-pingon-2026-12-03.md
 Disallow: /pieces/sources/plaidoyer-connexion-pignone-pingon-2026-12-03.md
