@@ -6,6 +6,7 @@ Mise à jour : 9 déc. 2026, ~12h20 (Europe/Paris) - corpus Personnes = lignée 
 
 | Source | Lien | Note locale |
 |--------|------|-------------|
+| Arbre continu, grades de preuve, 14 XII 2026 | `data/family.json` `parentLinks` + `bridges` | [`arbre-liens-preuve-2026-12-14.md`](arbre-liens-preuve-2026-12-14.md). Jalons, pas des personnes. Lacune 1437–1644 en pointillé. |
 | Allinges / Chablais, 12 XII 2026 | Foras t. I Gallica ; AD74 1 J 124 ; AD Rhône H 191 / H 196 | [`../../research/allinges/findings.md`](../../research/allinges/findings.md) · récit [`chapitres.html#allinges`](../../chapitres.html#allinges). Pas de seigneurie ni de mariage. |
 | Allinges, Burgondes, Arbor, 14 XII 2026 | Suter ; D’Agostino et Guffond 2025 ; Arbor 1581 et Augusta 1577 (IA) | Même relevé, § 5 (chartes, *in Alingo*, Ottans 1011, château 1073, guides). Le récit public ne garde que le silence des deux livres, l’absence de fief, et les cotes Pingon. |
 | Hors lignée Pierre-Joseph | inventaire 9 XII 2026 | [`personnes-hors-ligne-pj.md`](personnes-hors-ligne-pj.md) — fiches retirées du corpus public (pompiers, maires, souches parallèles) |
