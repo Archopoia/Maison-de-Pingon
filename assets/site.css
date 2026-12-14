@@ -563,6 +563,8 @@ main.wrap > p a,
 }
 .bridge-card[data-status="non-prouvé"] { border-style: dotted; }
 .bridge-card[data-status="arrêt-officiel"] { border-color: #8f7328; }
+.bridge-card[data-status="hypothèse"] { border-color: #1f6b4a; border-style: dashed; }
+.status-pill[data-status="hypothèse"] { background: #e5f2ea; color: #1f6b4a; }
 .bridge-card .bridge-kicker {
   display: block;
   font-size: .64rem;
@@ -622,6 +624,11 @@ main.wrap > p a,
 .legend i.leg-line.trad { border-bottom-style: dashed; border-bottom-color: #a67c2a; }
 .legend i.leg-line.gen { border-bottom-style: dashed; border-bottom-color: #3d6b8a; }
 .legend i.leg-line.dotted { border-bottom-style: dotted; border-bottom-color: #7a4558; }
+.legend i.leg-line.hyp {
+  border-bottom: none;
+  height: 2px;
+  background: repeating-linear-gradient(90deg, #1f6b4a 0 7px, transparent 7px 9px, #1f6b4a 9px 11px, transparent 11px 15px);
+}
 @media (max-width: 720px) {
   .tree-stage { height: 68vh; min-height: 420px; }
   .band-note { width: min(280px, 80vw); }

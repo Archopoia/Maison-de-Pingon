@@ -30,7 +30,9 @@
       "Geneanet dubreuil - Joseph ← Claude × Galeroz ; Antoine 1680–1746",
       "Guichenon H 97 pièce 27-23 - Henry Aix 1225, Bermond, Guillaume, contrat Aix 1566",
       "Arrêt 1779 - Bermond 1332 ; Jean 1295 ; Louis & Peyret 1337 ; armes pleines",
-      "Blasonario transalpino - Pingone = Cusy/Prangin/Sallenove"
+      "Blasonario transalpino - Pingone = Cusy/Prangin/Sallenove",
+      "AST Turin, répertoire des protocoles ducaux, lettre P (PINGON), Prot. 77 f. 405, Prot. 76 f. 293",
+      "AD Côte-d’Or B 8968–8970, Humbert Pingon, receveur de Poncin, 22 septembre 1457"
     ],
     "linkStatuses": [
       {
@@ -57,6 +59,11 @@
         "id": "non-prouvé",
         "label": "Non prouvé",
         "draw": "dotted"
+      },
+      {
+        "id": "hypothèse",
+        "label": "Hypothèse",
+        "draw": "dash-dot"
       }
     ]
   },
@@ -181,22 +188,32 @@
       "place": "Aranc",
       "sex": "M",
       "branch": "aranc-medieval",
-      "occupation": "Frère de François ; père de Pierre le secrétaire (arrêt 1779)",
-      "summary": "Il est le frère de François, d’après le testament de 1424. Selon l’arrêt de 1779, il est le père de Pierre le secrétaire et le chef de la branche de Savoie et de Prangin, devenue l’aînée après l’extinction d’Aix vers 1566. C’est le pont que les titres posent entre Aranc et Cusy.",
+      "occupation": "Notaire (Giovannetto) ; frère de François ; père de Pierre le secrétaire",
+      "summary": "Il est le frère de François, d’après le testament de 1424. L’arrêt de 1779 le dit fils de Pierre Ier et père de Pierre le secrétaire, chef de la branche de Savoie et de Prangin.\n\nLe répertoire des protocoles ducaux de Turin le retrouve le 14 août 1433 sous le nom de Giovannetto : notaire très âgé, dont les fils notaires Pierre et Antoine authentifient et expédient les actes à sa place. En 1451, Humbert, notaire, reçoit les protocoles de son frère Antoine, défunt. C’est le même Jean. Humbert en est le troisième fils dans cette lecture, et la phrase qui dirait « fils de Jean » n’est pas dans le répertoire : elle se déduit des deux notices.",
       "tags": [
         "1424",
-        "arrêt 1779"
+        "arrêt 1779",
+        "notaire",
+        "1433",
+        "Giovannetto",
+        "Poncin"
       ],
       "parents": [
         "pierre-damoiseau"
       ],
       "spouses": [],
       "children": [
-        "pierre-secretaire"
+        "pierre-secretaire",
+        "antoine-notaire-jean",
+        "humbert-poncin"
       ],
       "sources": [
         "AD Rhône 1E2328",
-        "Arrêt Turin 19 I 1779"
+        "Arrêt Turin 19 I 1779",
+        {
+          "label": "Répertoire des protocoles des notaires ducaux, lettre P, PINGON",
+          "url": "https://archiviodistatotorino.cultura.gov.it/doc/Prot-Notai-Ducali_Inventari_P-Q.pdf"
+        }
       ],
       "parentLinks": [
         {
@@ -217,7 +234,7 @@
       "sex": "M",
       "branch": "aranc-medieval",
       "occupation": "Secrétaire ducal de Savoie ; conseiller d’État ; chambellan",
-      "summary": "Selon l’arrêt de 1779, il est le fils de Jean, frère de François, et le neveu de François, en 1424 et en 1445. C’est un Pingon noble d’Aranc. Il est appelé au service ducal à Chambéry, secrétaire du duc Louis Ier de Savoie en 1448, puis conseiller et chambellan de Blanche de Montferrat.\n\nLe 29 janvier 1457, il donne à Michel, chapelain d’Aranc. Le missel dominicain de Chambéry, note au folio 231, enregistre une offrande de missel et de calice le 31 août 1467. La note est à la bibliothèque municipale de Chambéry, publiée par Heid-Guillaume. C’est le chaînon vers Louis II, Cusy et Emmanuel-Philibert, sous la souche aixoise.",
+      "summary": "Selon l’arrêt de 1779, il est le fils de Jean, frère de François, et le neveu de François, en 1424 et en 1445. Le répertoire de Turin le dit notaire dès le 14 août 1433, fils du notaire Giovannetto, puis secrétaire ducal le 4 juillet 1452, commissaire des rentes emphytéotiques du mandement de Bâgé. Le service à Chambéry, en 1448, est celui que la maison retient déjà.\n\nLe 29 janvier 1457, il donne à Michel, chapelain d’Aranc. Le missel dominicain de Chambéry enregistre une offrande le 31 août 1467. Guichenon le nomme premier maître d’hôtel d’Amédée VII, et aïeul de Louis II. La lecture probable fait de lui le père de Louis Ier, et l’époux de Girarde, dite du Rovenor, de Boulte ou de Boulo. La fiche séparée de l’aïeul des preuves de Malte garde l’ancienne distinction.",
       "tags": [
         "secrétaire ducal",
         "noble Aranc",
@@ -230,20 +247,175 @@
       "parents": [
         "jean-frere-francois"
       ],
-      "spouses": [],
-      "children": [],
+      "spouses": [
+        "girarde-rovenor"
+      ],
+      "children": [
+        "louis-ier"
+      ],
       "sources": [
         "AD Rhône 1E2328",
         "Arrêt Turin 19 I 1779",
-        "BM Chambéry Missale Praedicatorum / Heid-Guillaume 1998"
+        "BM Chambéry Missale Praedicatorum / Heid-Guillaume 1998",
+        {
+          "label": "Répertoire des protocoles des notaires ducaux, lettre P, PINGON",
+          "url": "https://archiviodistatotorino.cultura.gov.it/doc/Prot-Notai-Ducali_Inventari_P-Q.pdf"
+        },
+        {
+          "label": "Guichenon, Histoire de Bresse et de Bugey, généalogie Chabeu",
+          "url": "https://archive.org/details/bub_gb_aerTW-MKeNgC"
+        }
       ],
       "parentLinks": [
         {
           "id": "jean-frere-francois",
           "status": "arrêt-officiel",
-          "source": "Arrêt de 1779 : donation du 29 janvier 1457, Pierre se dit fils de Jean ; le testament de 1424 le dit neveu de François"
+          "source": "Arrêt de 1779 : donation du 29 janvier 1457, Pierre se dit fils de Jean ; le testament de 1424 le dit neveu de François. Le répertoire de Turin, Prot. 77 f. 405, 14 août 1433, le dit aussi fils du notaire Giovannetto."
         }
       ]
+    },
+    {
+      "id": "antoine-notaire-jean",
+      "given": "Antoine",
+      "family": "Pingon",
+      "particle": "de",
+      "birth": "",
+      "death": "",
+      "place": "Poncin / Bugey",
+      "sex": "M",
+      "branch": "aranc-medieval",
+      "occupation": "Notaire ; fils du notaire Jean ; commissaire de l’extente de Bâgé (1449)",
+      "summary": "Le 14 août 1433, le répertoire de Turin le nomme avec Pierre, tous deux notaires, fils du notaire Jean, dit Giovannetto, alors très âgé : ils authentifient à sa place. En 1449 il est commissaire de l’extente et des reconnaissances féodales du mandement de Bâgé. En 1451 un billet ducal prévoit un paiement à ce frère de Pierre, commissaire de l’extente du Bugey. La même année, Humbert reçoit les protocoles du notaire Antoine, son frère, défunt.\n\nCet Antoine n’est pas Antoine, fils de François, marié en 1437 à Jeanne de Lyobard. Les deux cousins vivent dans les mêmes années. L’un est l’héritier du testament de 1424. L’autre est mort avant la concession de 1451.",
+      "tags": [
+        "notaire",
+        "1433",
+        "1449",
+        "1451",
+        "cousin d’Antoine d’Aranc"
+      ],
+      "parents": [
+        "jean-frere-francois"
+      ],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Répertoire des protocoles des notaires ducaux, lettre P, PINGON",
+          "url": "https://archiviodistatotorino.cultura.gov.it/doc/Prot-Notai-Ducali_Inventari_P-Q.pdf"
+        }
+      ],
+      "parentLinks": [
+        {
+          "id": "jean-frere-francois",
+          "status": "acte",
+          "source": "Répertoire des protocoles ducaux, Prot. 77 f. 405, 14 août 1433 : les fils notaires Pietro et Antonio authentifient à la place de leur père Giovannetto. Prot. 76 ff. 168–185, 1451 : paiement au frère Antonio Pingon."
+        }
+      ]
+    },
+    {
+      "id": "humbert-poncin",
+      "given": "Humbert",
+      "family": "Pingon",
+      "particle": "de",
+      "birth": "",
+      "death": "",
+      "place": "Poncin",
+      "sex": "M",
+      "branch": "aranc-medieval",
+      "occupation": "Notaire ; secrétaire ducal ; receveur et cellérier de Poncin (1457–1459)",
+      "summary": "Le 22 septembre 1457, des lettres d’institution le font receveur et cellérier de Poncin. Les comptes B 8968, B 8969 et B 8970, de 1457 à 1459, le disent honnête personne et secrétaire ducal. Plus tard, dans le compte de Pierre Veyssie qui suit le rôle de 1469–1490 (B 8972), il est noble Humbert Pingon, fermier de la dîme de Luyrieux. La liste des châtelains de Poncin le porte aux mêmes années 1457–1459.\n\nEn 1451, le répertoire de Turin lui concède les protocoles de son frère Antoine, notaire défunt. Antoine et Pierre sont fils du notaire Jean : la lecture en fait le troisième fils. Aucun acte ne nomme ses enfants. Amédée, notaire à Poncin le 1er mars 1494, est le candidat le plus proche, et ce n’est qu’une hypothèse. Une note ancienne avait écarté ce Humbert en le confondant avec le sire de Thoire-Villars du registre B 8240. Les rôles de Poncin sont un autre registre.",
+      "tags": [
+        "notaire",
+        "Poncin",
+        "1457",
+        "Luyrieux",
+        "secrétaire ducal"
+      ],
+      "parents": [
+        "jean-frere-francois"
+      ],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Répertoire des protocoles des notaires ducaux, lettre P, PINGON",
+          "url": "https://archiviodistatotorino.cultura.gov.it/doc/Prot-Notai-Ducali_Inventari_P-Q.pdf"
+        },
+        {
+          "label": "Inventaire sommaire de la Côte-d’Or, série B, t. II, Poncin B 8968–8972",
+          "url": "https://archive.org/details/inventairesomma02rossgoog"
+        },
+        {
+          "label": "Mémoires et documents de la Société savoisienne, t. 32",
+          "url": "https://archive.org/details/memoiresetdocum32soci"
+        }
+      ],
+      "parentLinks": [
+        {
+          "id": "jean-frere-francois",
+          "status": "hypothèse",
+          "edgeLabel": "probable",
+          "source": "Prot. 76 f. 293, 1451 : Humbert, notaire, reçoit les protocoles de son frère Antoine, défunt. Prot. 77 f. 405, 1433 : Antoine est fils du notaire Jean. La filiation Humbert–Jean se lit de ces deux notices. Elle n’est pas une phrase unique « fils de Jean »."
+        }
+      ]
+    },
+    {
+      "id": "amedee-poncin-1494",
+      "given": "Amédée",
+      "family": "Pingon",
+      "particle": "de",
+      "birth": "",
+      "death": "",
+      "place": "Poncin",
+      "sex": "M",
+      "branch": "aranc-medieval",
+      "occupation": "Notaire à Poncin (1494)",
+      "summary": "Le 1er mars 1494, à Poncin, maître Amédée de Pingon reçoit le testament d’Amédée de Conzié. Le testateur rappelle un premier testament du 17 avril de l’année précédente, passé devant le même notaire. Poncin est à une douzaine de kilomètres d’Aranc, et Humbert y était receveur trente-cinq ans plus tôt.\n\nAucun acte ne le dit fils d’Humbert, ni père d’un Pingon d’Aranc. Le pont B le propose comme la suite de l’étude, avec un grade d’hypothèse. Ses minutes, si elles sont aux Archives de l’Ain, ne sont pas en ligne.",
+      "tags": [
+        "notaire",
+        "Poncin",
+        "1494",
+        "Conzié"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Mémoires et documents de la Société savoisienne, t. 32",
+          "url": "https://archive.org/details/memoiresetdocum32soci"
+        }
+      ],
+      "parentLinks": []
+    },
+    {
+      "id": "symond-pingonis-1465",
+      "given": "Symond",
+      "family": "Pingon",
+      "particle": "de",
+      "birth": "",
+      "death": "",
+      "place": "Chambéry",
+      "sex": "M",
+      "branch": "aranc-medieval",
+      "occupation": "Procureur fiscal, dit ultramontain ; commissaire d’Amédée IX (1465)",
+      "summary": "Les 15 et 16 mars 1465, à Chambéry, Amédée IX le nomme commissaire, avec Étienne Vannellat, procureur fiscal de Bugey, et Pierre de Brolio, pour informer sur la mort de Guigues de Féignies. Les lettres le disent Symondus Pingonis, ultramontain, procureur fiscal. La minute du 16 mars le dit aussi secrétaire. Il visite le 20 mars la maison de Charvel.\n\nAucune pièce ne le dit frère de Pierre, d’Antoine ou d’Humbert. Il reste à côté du tronc, sans trait de filiation.",
+      "tags": [
+        "1465",
+        "Chambéry",
+        "procureur fiscal",
+        "parenté inconnue"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Mémoires et documents de la Société savoisienne, t. 33, Symond Pingonis, 1465",
+          "url": "https://archive.org/details/memoiresetdocum33soci"
+        }
+      ],
+      "parentLinks": []
     },
     {
       "id": "antoine-fils-francois",
@@ -256,7 +428,7 @@
       "sex": "M",
       "branch": "aranc-medieval",
       "occupation": "Héritier universel de François (1424) ; époux de Jeanne de Lyobard (1437)",
-      "summary": "Il est le fils et l’héritier universel de François, d’après le testament de 1424. Son contrat de mariage, le 3 janvier 1437, le unit à Jeanne de Lyobard. Notaire Chabodi. Source : l’arrêt de 1779.",
+      "summary": "Il est le fils et l’héritier universel de François, d’après le testament de 1424. Son contrat de mariage, le 3 janvier 1437, le unit à Jeanne de Lyobard. Notaire Chabodi. Source : l’arrêt de 1779.\n\nIl ne se confond pas avec Antoine, notaire, fils de Jean, mort avant 1451. Les deux cousins portent le même prénom dans les années 1430. L’un tient le testament d’Aranc et le contrat Lyobard. L’autre tient les protocoles ducaux, puis les laisse à son frère Humbert.",
       "tags": [
         "1424",
         "1437"
@@ -3011,11 +3183,12 @@
       "sex": "M",
       "branch": "aranc",
       "occupation": "Donné pour père de Jean-Antoine",
-      "summary": "Il est le père de Jean-Antoine, le plus ancien nommé de la ligne vivante. Le contrat Rivat, Archives de l’Ain, cote 3 E 1774, densifie encore le portrait. Les registres écrivent parfois pigoz ou pingoz pour Pingon.",
+      "summary": "Les arbres colligés le donnent pour père de Jean-Antoine. Sur les registres d’Aranc, le même monde s’écrit Pingon, pingoz et pigoz. La finale en -oz est la graphie savoyarde, et pigoz en est la forme courte : surnom de branche, ou la même lecture sans le tilde du n. Ce n’est pas une autre maison. Le contrat Rivat, Archives de l’Ain, 3 E 1774, n’est pas lu et ne ferme pas ce père.",
       "tags": [
         "dubreuil",
         "lucile1950",
-        "graphie des registres"
+        "graphie des registres",
+        "surnom de branche"
       ],
       "parents": [],
       "spouses": [],
@@ -3037,8 +3210,8 @@
       "place": "Aranc (chapelle Saint-Michel)",
       "sex": "M",
       "branch": "aranc-medieval",
-      "occupation": "Dit « Noble Aranc 1532 » (Geneanet dubreuil, sans source)",
-      "summary": "Jean Pingon meurt entre le 11 janvier 1532 et le 10 janvier 1533 « dans la chapelle Saint-Michel d’Aranc ». On le dit noble d’Aranc. Le nom est donc au village au XVIe siècle.",
+      "occupation": "Dit noble d’Aranc, mort en 1532 ou 1533 (arbre colligé, sans acte)",
+      "summary": "Un arbre colligé le dit noble d’Aranc, mort entre le 11 janvier 1532 et le 10 janvier 1533, enseveli dans la chapelle Saint-Michel. Aucun acte du dossier ne confirme l’année ni la sépulture. Il sert de jalon à la piste de la chapelle, avec un grade faible : un chapelain n’est pas pour autant un père. La fiche le garde comme une lecture d’arbre, pas comme un maillon prouvé.",
       "tags": [
         "dubreuil",
         "chapelle Saint-Michel",
@@ -3048,7 +3221,10 @@
       "spouses": [],
       "children": [],
       "sources": [
-        "à sourcer"
+        {
+          "label": "Arbre colligé dubreuil, Jean Pingon, mort dite 1532, sans acte",
+          "url": "https://gw.geneanet.org/dubreuil?lang=fr&n=pingon&p=jean"
+        }
       ],
       "parentLinks": []
     },
@@ -4050,22 +4226,27 @@
       "place": "La Motte / Chambéry",
       "sex": "M",
       "branch": "savoy",
-      "occupation": "Conseiller ou chambellan (témoignages Malte 1549) ; ayeul d’Antoine",
-      "summary": "Les preuves de Malte, en 1548 et 1549, nomment un aïeul Pierre, époux de Girarde du Rovenor, conseiller ou chambellan. C’est la chaîne locale de La Motte et de Chambéry. On peut y lire le même service ducal que celui de Pierre le secrétaire d’Aranc, sans en faire une filiation fermée.",
+      "occupation": "Aïeul nommé par les preuves de Malte ; lecture probable : le secrétaire",
+      "summary": "Les preuves de Malte, en 1548 et 1549, nomment un aïeul Pierre, époux de Girarde du Rovenor, conseiller ou chambellan. La lecture probable l’identifie à Pierre le secrétaire : Guichenon donne à Louis II cet aïeul, premier maître d’hôtel d’Amédée VII, et Gérarde de Boulte ; une note turinoise d’environ 1520 dit que le secrétaire Louis a trouvé un privilège de Venceslas parmi les papiers de son aïeul. La fiche reste, pour que la distinction ancienne se voie. Le trait de l’arbre part du secrétaire.",
       "tags": [
         "Malte 1549",
         "La Motte",
-        "ayeul"
+        "ayeul",
+        "même homme probable"
       ],
       "sources": [
-        "Guichenon H 97 pièce 27-18bis"
+        "Guichenon H 97 pièce 27-18bis",
+        {
+          "label": "Guichenon, Histoire de Bresse et de Bugey, généalogie Chabeu",
+          "url": "https://archive.org/details/bub_gb_aerTW-MKeNgC"
+        },
+        {
+          "label": "Répertoire des protocoles des notaires ducaux, lettre P, PINGON",
+          "url": "https://archiviodistatotorino.cultura.gov.it/doc/Prot-Notai-Ducali_Inventari_P-Q.pdf"
+        }
       ],
-      "spouses": [
-        "girarde-rovenor"
-      ],
-      "children": [
-        "louis-ier"
-      ],
+      "spouses": [],
+      "children": [],
       "parents": [],
       "parentLinks": []
     },
@@ -4079,16 +4260,24 @@
       "place": "Savoie",
       "sex": "F",
       "branch": "savoy",
-      "occupation": "Épouse de Pierre, ayeul (Malte 1549)",
-      "summary": "Les preuves de Malte, en 1548 et 1549, la nomment comme épouse de l’aïeul Pierre.",
+      "occupation": "Épouse de Pierre le secrétaire ; Girarde du Rovenor, Gérarde de Boulte, veuve de Petrus Pingonis",
+      "summary": "Les preuves de Malte, en 1548 et 1549, la nomment Girarde du Rovenor, épouse de l’aïeul Pierre. Guichenon écrit Gérarde de Boulte, femme de Pierre, aïeule de Louis II. À Genève, au XVe siècle, la veuve de Petrus Pingonis est héritière de Guillaume de Boulo et tient un bien au faubourg Saint-Léger. Les trois noms désignent probablement la même femme. Le lien qui la fait mère de Louis Ier est celui des preuves de Malte.",
       "tags": [
         "Malte 1549"
       ],
       "sources": [
-        "Guichenon H 97 pièce 27-18bis"
+        "Guichenon H 97 pièce 27-18bis",
+        {
+          "label": "Guichenon, Histoire de Bresse et de Bugey, généalogie Chabeu",
+          "url": "https://archive.org/details/bub_gb_aerTW-MKeNgC"
+        },
+        {
+          "label": "Les faubourgs de Genève au XVe siècle, veuve de Petrus Pingonis",
+          "url": "https://archive.org/details/memoiresetdocusocidarcgeninqu5"
+        }
       ],
       "spouses": [
-        "pierre-ayeul-malte"
+        "pierre-secretaire"
       ],
       "children": [
         "louis-ier"
@@ -4107,7 +4296,7 @@
       "sex": "M",
       "branch": "savoy",
       "occupation": "Secrétaire ducal ; conseiller et scutifer d’Amédée IX / Yolande ; bâtisseur de la maison-forte de Pingon (~1480) ; époux de Bona de Gruet",
-      "summary": "Les preuves de Malte le disent grand-père d’Antoine : Louys, époux de Bona de Gruet, père de Louis II. Il construit vers 1480 la maison-forte au lieu encore nommé Pingon, à La Motte-Servolex, sur le chemin qui porte encore son nom. La chaîne de la maison titrée se lit ainsi : Pierre le secrétaire, Louis Ier, Louis II, puis Emmanuel-Philibert et Antoine à Malte.\n\nUne plaque latine, datée MDLX, donc 1560, le nomme conseiller et scutifer d’Amédée IX et de Yolande de France, mort en 1492 à cinquante-deux ans, donc né vers 1440, petit-fils de Pierre et arrière-arrière-petit-fils de Bermond. Philibert et Louis, barons de Cusy, y posent le titre de leur aïeul. Une lecture le fait mourir en 1482. La plaque dit 1492. Les deux dates restent en regard, et 1492 est celle de la plaque. Un exemplaire a été sauvé, dit-on, d’une décharge en Bourgogne. Le jumeau est signalé au Palais de l’Isle, à Annecy.",
+      "summary": "Les preuves de Malte le disent grand-père d’Antoine : Louys, époux de Bona de Gruet, père de Louis II. Il construit vers 1480 la maison-forte au lieu encore nommé Pingon, à La Motte-Servolex. Guichenon fait de Louis II le petit-fils de Pierre de Pingon, premier maître d’hôtel d’Amédée VII, et de Gérarde de Boulte. La note turinoise d’environ 1520, de la main du secrétaire Louis, dit qu’il a trouvé parmi les papiers de son aïeul un privilège de l’empereur Venceslas. La plaque de 1560 porte PETRI FILIO NEP : une lecture y voit le fils de Pierre, l’autre, déjà écrite, le petit-fils. L’arbre retient le lien probable avec Pierre le secrétaire. La lecture « petit-fils » reste dans la note de la plaque.\n\nUne plaque latine, datée MDLX, donc 1560, le nomme conseiller et scutifer d’Amédée IX et de Yolande de France, mort en 1492 à cinquante-deux ans, donc né vers 1440, arrière-arrière-petit-fils du chevalier Bermond. Philibert et Louis, barons de Cusy, y posent le titre de leur aïeul. Une lecture le fait mourir en 1482. La plaque dit 1492. Les deux dates restent en regard, et 1492 est celle de la plaque.",
       "tags": [
         "Malte 1549",
         "La Motte",
@@ -4122,7 +4311,15 @@
         "WP Emmanuel-Philibert / La Motte-Servolex",
         "dig-motte-pingon-toponyme-2026-12-03.md",
         "plaque-pingon-louis-ier-1560-bourgogne.md",
-        "forum Hadès t=6326 (jumeau Palais de l’Isle)"
+        "forum Hadès t=6326 (jumeau Palais de l’Isle)",
+        {
+          "label": "Guichenon, Histoire de Bresse et de Bugey, généalogie Chabeu",
+          "url": "https://archive.org/details/bub_gb_aerTW-MKeNgC"
+        },
+        {
+          "label": "Répertoire des protocoles des notaires ducaux, lettre P, PINGON",
+          "url": "https://archiviodistatotorino.cultura.gov.it/doc/Prot-Notai-Ducali_Inventari_P-Q.pdf"
+        }
       ],
       "media": [
         {
@@ -4132,7 +4329,7 @@
         }
       ],
       "parents": [
-        "pierre-ayeul-malte",
+        "pierre-secretaire",
         "girarde-rovenor"
       ],
       "spouses": [
@@ -4143,14 +4340,15 @@
       ],
       "parentLinks": [
         {
-          "id": "pierre-ayeul-malte",
-          "status": "tradition",
-          "source": "Guichenon H 97, pièce 27-18bis (preuves de Malte, 1548-1549) : aïeul Pierre. Ce n’est pas le secrétaire d’Aranc ; la fiche ne ferme pas l’identification"
+          "id": "pierre-secretaire",
+          "status": "hypothèse",
+          "edgeLabel": "probable",
+          "source": "Lecture probable. Guichenon : Louis II est petit-fils de Pierre. Répertoire de Turin, Prot. 142 f. 223, vers 1520 : le secrétaire Louis trouve un privilège de Venceslas dans les papiers de son aïeul. Plaque de 1560 : PETRI FILIO, une des deux lectures. La lecture antérieure, petit-fils (filii nepos) et génération non nommée, reste dans la note de la plaque. Ce n’est pas un acte qui dise « fils de »."
         },
         {
           "id": "girarde-rovenor",
           "status": "tradition",
-          "source": "Guichenon H 97, pièce 27-18bis : Girarde du Rovenor, épouse de cet aïeul Pierre"
+          "source": "Guichenon H 97, pièce 27-18bis : Girarde du Rovenor, épouse de l’aïeul Pierre. Guichenon, généalogie Chabeu : Gérarde de Boulte. Genève, XVe siècle : veuve de Petrus Pingonis, héritière de Guillaume de Boulo. Probablement la même femme."
         }
       ]
     },
@@ -4854,6 +5052,12 @@
           "date": "1424",
           "place": "Aranc",
           "source": "AD Rhône 1E2328"
+        },
+        {
+          "label": "notaire âgé, ses fils authentifient",
+          "date": "14 VIII 1433",
+          "place": "protocoles ducaux",
+          "source": "répertoire Turin, Prot. 77 f. 405"
         }
       ],
       "pierre-secretaire": [
@@ -4867,6 +5071,16 @@
           "date": "31 VIII 1467",
           "place": "Dominicains, Chambéry",
           "source": "notice (missel)"
+        },
+        {
+          "label": "notaire, fils de Giovannetto",
+          "date": "14 VIII 1433",
+          "source": "répertoire Turin, Prot. 77 f. 405"
+        },
+        {
+          "label": "secrétaire ducal, commissaire à Bâgé",
+          "date": "4 VII 1452",
+          "source": "répertoire Turin, Prot. 105 f. 95"
         }
       ],
       "michel-chapelain-1457": [
@@ -5002,6 +5216,52 @@
           "label": "décès",
           "date": "1539",
           "source": "monographie"
+        }
+      ],
+      "antoine-notaire-jean": [
+        {
+          "label": "notaire, fils de Giovannetto",
+          "date": "14 VIII 1433",
+          "source": "répertoire Turin, Prot. 77 f. 405"
+        },
+        {
+          "label": "commissaire de l’extente de Bâgé",
+          "date": "1449",
+          "source": "répertoire Turin, Prot. 104 f. 115"
+        },
+        {
+          "label": "protocoles concédés à Humbert",
+          "date": "1451",
+          "source": "répertoire Turin, Prot. 76 f. 293"
+        }
+      ],
+      "humbert-poncin": [
+        {
+          "label": "reçoit les protocoles d’Antoine",
+          "date": "1451",
+          "source": "répertoire Turin, Prot. 76 f. 293"
+        },
+        {
+          "label": "lettres d’institution, receveur de Poncin",
+          "date": "22 IX 1457",
+          "place": "Poncin",
+          "source": "AD Côte-d’Or B 8968"
+        }
+      ],
+      "amedee-poncin-1494": [
+        {
+          "label": "reçoit le testament de Conzié",
+          "date": "1 III 1494",
+          "place": "Poncin",
+          "source": "MDSSHA t. 32"
+        }
+      ],
+      "symond-pingonis-1465": [
+        {
+          "label": "commissaire, procureur fiscal",
+          "date": "15 III 1465",
+          "place": "Chambéry",
+          "source": "MDSSHA t. 33"
         }
       ]
     },
@@ -5254,7 +5514,14 @@
       "Charles / Anthelme / Pie (Aranc 1730–1754) : groupe aimemarchal non raccordé à Étienne †1705 ni à Joseph marchand.",
       "Antoine père de Gaspard (1E2329) : lien exact avec Hyacinthe / Marie-Hyacinthe non colligé.",
       "Prénom de l'épouse d'Augustin côté père : le dossier cite la requête « Geneviève Suzanne Cattin » et l'acte collationné « Suzanne Geneviève Cattin ». Variante d'ordre des prénoms.",
-      "Enfants du second lit de Claude (Louis 1710, Angélique 1711, Luce 1714–1785, Félicité 1716, Charlotte 1717–1773, Denis 1719, Chrisostome 1721) : années dans la notice de Marie Savey, sans fiche propre. Affichés comme cités, pas comme personnes du graphe."
+      "Enfants du second lit de Claude (Louis 1710, Angélique 1711, Luce 1714–1785, Félicité 1716, Charlotte 1717–1773, Denis 1719, Chrisostome 1721) : années dans la notice de Marie Savey, sans fiche propre. Affichés comme cités, pas comme personnes du graphe.",
+      "Antoine notaire, fils de Jean : mort avant la concession de 1451, jour non lu. Distinct d’Antoine, fils de François, marié en 1437.",
+      "Humbert : la filiation à Jean se lit de deux notices (frère d’Antoine ; Antoine fils de Jean). Pas une phrase « fils de Jean ».",
+      "Amédée, notaire à Poncin en 1494 : aucun acte ne le dit fils d’Humbert.",
+      "Symond Pingonis, 15–16 mars 1465 : parenté non dite.",
+      "Pierre aïeul des preuves de Malte : lecture probable, le même homme que Pierre le secrétaire. Les deux fiches restent.",
+      "Plaque de 1560 : PETRI FILIO NEP se lit petit-fils (filii nepos) ou, avec Guichenon, fils de Pierre. Les deux lectures restent.",
+      "Noble Humbert, fermier de la dîme de Luyrieux : le compte est celui de Pierre Veyssie, B 8972, après le rôle de 1469–1490. L’année exacte du rôle n’est pas lisible dans l’OCR."
     ]
   },
   "bridges": [
@@ -5270,26 +5537,15 @@
       "source": "L’arrêt de 1779 dit Pierre Ier fils de Bermond d’Aix. La plaque de 1560 appelle Louis Ier arrière-arrière-petit-fils du chevalier Bermond et petit-fils de Pierre : une génération au moins n’y est pas nommée. Ce jalon n’est pas une personne."
     },
     {
-      "id": "pont-pierre-louis",
-      "kind": "generation",
-      "label": "Génération(s) inconnue(s)",
-      "from": "pierre-secretaire",
-      "to": "louis-ier",
-      "insert": false,
-      "status": "arrêt-officiel",
-      "layoutYear": 1428,
-      "source": "Le testament de Louis II (20 mars 1534), selon l’arrêt de 1779, remonte jusqu’à Pierre le secrétaire. La plaque de 1560 dit Louis Ier petit-fils de Pierre. Le Pierre aïeul des preuves de Malte, époux de Girarde du Rovenor, reste un autre homme : la fiche ne confond pas les deux."
-    },
-    {
       "id": "pont-1437-1644",
       "kind": "gap",
-      "label": "Générations inconnues, 1437–1644",
+      "label": "Lacune 1437–1644",
       "from": "francois-1424",
       "to": "jean-pigoz",
       "insert": false,
       "status": "non-prouvé",
       "layoutYear": 1540,
-      "source": "Aucun acte ne joint François d’Aranc, ni Antoine son fils (contrat du 3 janvier 1437), à Jean, que les seuls arbres colligés donnent pour père de Jean-Antoine. La lacune reste ouverte. L’arrêt de 1779 place la postérité de François à Dôle, pas dans la lignée restée à Aranc."
+      "source": "Aucun acte ne joint encore Antoine, héritier de François, à Jean, que les arbres colligés donnent pour père de Jean-Antoine. Quatre hypothèses sont dessinées à côté : le pont A par Claude et Benoît, le pont B par Humbert et Amédée, le pont C par la chapelle, le pont D comme une autre souche. Ce jalon n’est pas une personne, et le pointillé ne ferme rien. L’arrêt de 1779 place la postérité de François à Dôle."
     },
     {
       "id": "pont-dole",
@@ -5301,6 +5557,88 @@
       "status": "arrêt-officiel",
       "layoutYear": 1560,
       "source": "L’arrêt de 1779 dit que la postérité de François subsiste à Dôle. Il ne nomme personne entre Antoine et les Pingon de Dôle du XVIIIe siècle. Jean-Baptiste est le père nommé au baptême de Claude-Antoine à Étrepigney en 1698 (inventaire 1E2328). L’arrêt ne l’identifie pas."
+    },
+    {
+      "id": "pont-a-claude",
+      "kind": "hypothèse",
+      "label": "Pont A · générations non nommées",
+      "from": "antoine-fils-francois",
+      "to": "claude-benoit-pere",
+      "insert": false,
+      "status": "hypothèse",
+      "edgeLabel": "Pont A · possible",
+      "layoutYear": 1500,
+      "source": "Hypothèse modérée. Noble Benoît, fils de feu noble Claude, achète à Aranc (inventaire 1E2328, année absente). La chapelle Saint-Michel est encore aux Pingon d’Aranc en 1655. Baux, en 1864, parle d’une branche d’Aranc qui n’a pu continuer à vivre noblement. L’arrêt de 1779 envoie la postérité de François à Dôle, et le même carton 1E2328 est celui de la maison titrée : Benoît peut être de ce côté-là. Aucune génération n’est nommée entre Antoine, marié en 1437, et Claude."
+    },
+    {
+      "id": "pont-a-jean",
+      "kind": "hypothèse",
+      "label": "Pont A",
+      "from": "benoit-aranc",
+      "to": "jean-pigoz",
+      "edge": true,
+      "reach": true,
+      "status": "hypothèse",
+      "edgeLabel": "Pont A · possible",
+      "source": "Suite du pont A, hypothèse modérée. De noble Benoît à Jean, père donné de Jean-Antoine, aucun acte ne nomme les hommes. Le trait relie deux personnes déjà au dossier. Il ne crée pas une filiation."
+    },
+    {
+      "id": "pont-b-amedee",
+      "kind": "hypothèse",
+      "label": "Pont B",
+      "from": "humbert-poncin",
+      "to": "amedee-poncin-1494",
+      "edge": true,
+      "status": "hypothèse",
+      "edgeLabel": "Pont B · possible",
+      "source": "Hypothèse modérée, et nouvelle. Humbert est notaire et receveur à Poncin en 1457–1459. Amédée est notaire à Poncin le 1er mars 1494. Même lieu, même métier, une génération plus tard. Aucun acte ne dit « fils de »."
+    },
+    {
+      "id": "pont-b-generations",
+      "kind": "hypothèse",
+      "label": "Pont B · générations non nommées",
+      "from": "amedee-poncin-1494",
+      "to": "jean-pigoz",
+      "insert": false,
+      "reach": true,
+      "status": "hypothèse",
+      "edgeLabel": "Pont B · possible",
+      "layoutYear": 1565,
+      "source": "Suite du pont B. D’Amédée, notaire en 1494, à Jean, père donné de Jean-Antoine, il reste des hommes non nommés. Une famille de notaires qui glisse vers les praticiens du village est une lecture possible. Aucun acte ne met encore la descendance d’Humbert ou d’Amédée à Aranc. Ce jalon n’est pas une personne."
+    },
+    {
+      "id": "pont-c-michel",
+      "kind": "hypothèse",
+      "label": "Pont C",
+      "from": "michel-chapelain-1457",
+      "to": "jean-pingon-1532",
+      "edge": true,
+      "status": "hypothèse",
+      "edgeLabel": "Pont C · faible",
+      "source": "Piste de la chapelle, filiation faible. Pierre donne à Michel, chapelain, le 29 janvier 1457. Un arbre colligé dit un Jean enseveli à Saint-Michel en 1532 ou 1533, sans acte. Un chapelain n’est pas pour cela un père. Le trait marque une piste d’archives, pas une descendance."
+    },
+    {
+      "id": "pont-c-jean",
+      "kind": "hypothèse",
+      "label": "Pont C",
+      "from": "jean-pingon-1532",
+      "to": "jean-pigoz",
+      "edge": true,
+      "reach": true,
+      "status": "hypothèse",
+      "edgeLabel": "Pont C · faible",
+      "source": "Même piste, même grade faible. La visite d’août 1655 dit Saint-Michel possession de la famille Pingon d’Aranc, et Jean-Antoine en est recteur en 1661. Cela montre le nom à la chapelle. Cela ne nomme pas les pères."
+    },
+    {
+      "id": "pont-d-homonymie",
+      "kind": "hypothèse",
+      "label": "Pont D · autre souche, faible",
+      "float": true,
+      "near": "jean-pigoz",
+      "layoutYear": 1580,
+      "status": "hypothèse",
+      "edgeLabel": "Pont D · faible",
+      "source": "Hypothèse faible. Le surnom Pingon, le pigeon, a pu naître en plusieurs lieux, et des Pingonis sont à Genève et à Saint-Félix. À Aranc, la visite de 1655, Baux en 1864 et l’écuyer de 1790 traitent la famille comme la cadette de la maison. Aucun trait de filiation n’est dessiné : ce serait inventer un père. Une comparaison du chromosome Y, ou un terrier du XVIe siècle sans rupture, pourrait un jour départager cette lecture."
     }
   ]
 }

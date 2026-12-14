@@ -109,8 +109,8 @@ Les parents d’origine restent dans `parents[]`. Le grade est dans `parentLinks
 | Louis Pingon (`louis-fils-bermond`) | Bermond Pingon (`bermond-aix-1332`) | arrêt-officiel | Arrêt de 1779, citant la vente Germi du 9 janvier 1337 : Louis, fils de Bermond. L’original n’est pas en ligne |
 | Peyret Pingon (`peyret-fils-bermond`) | Bermond Pingon (`bermond-aix-1332`) | arrêt-officiel | Arrêt de 1779, citant la vente Germi du 9 janvier 1337 : Peyret, fils de Bermond. L’original n’est pas en ligne |
 | Honorat Pingon (`honorat-provence`) | Bermond Pingon (`bermond-aix-1332`) | tradition | Guichenon H 97, pièce 27-23 (Honorat, branche provençale, mort sans enfants) |
-| Louis Ier Pingon (`louis-ier`) | Pierre Pingon (`pierre-ayeul-malte`) | tradition | Guichenon H 97, pièce 27-18bis (preuves de Malte, 1548-1549) : aïeul Pierre. Ce n’est pas le secrétaire d’Aranc ; la fiche ne ferme pas l’identification |
-| Louis Ier Pingon (`louis-ier`) | Girarde Rovenor (`girarde-rovenor`) | tradition | Guichenon H 97, pièce 27-18bis : Girarde du Rovenor, épouse de cet aïeul Pierre |
+| Louis Ier Pingon (`louis-ier`) | Pierre le secrétaire (`pierre-secretaire`) | hypothèse, probable | **Mise à jour du 14 décembre 2026.** Guichenon : Louis II est petit-fils de Pierre. Répertoire de Turin, vers 1520 : papiers de l’aïeul. Une lecture de PETRI FILIO. La fiche `pierre-ayeul-malte` reste, détachée : l’ancienne distinction n’est pas effacée. Le trait part du secrétaire. Ce n’est pas un acte « fils de » |
+| Louis Ier Pingon (`louis-ier`) | Girarde Rovenor (`girarde-rovenor`) | tradition | Preuves de Malte. Guichenon écrit Gérarde de Boulte. Genève : veuve de Petrus Pingonis, héritière de Guillaume de Boulo. Probablement la même femme. Son époux sur l’arbre est le secrétaire |
 | Jacques Sylvestre Pingon (`jacques-sylvestre-cusy`) | Aymé Pingon (`ayme`) | tradition | Fiche : fils d’Aymé, baron de Cusy. Blasonario (écartelé, 1689) et Foras sont cités pour le titre ; Foras n’est pas lu. Aucun acte de filiation n’est versé |
 
 ## Jalons (pas des personnes)
@@ -118,11 +118,19 @@ Les parents d’origine restent dans `parents[]`. Le grade est dans `parentLinks
 | Jalon | De | Vers | Statut | Source |
 |---|---|---|---|---|
 | Génération(s) inconnue(s) (`pont-bermond-pierre`) | `bermond-aix-1332` | `pierre-damoiseau` | arrêt-officiel | L’arrêt de 1779 dit Pierre Ier fils de Bermond d’Aix. La plaque de 1560 appelle Louis Ier arrière-arrière-petit-fils du chevalier Bermond et petit-fils de Pierre : une génération au moins n’y est pas nommée. Ce jalon n’est pas une personne. |
-| Génération(s) inconnue(s) (`pont-pierre-louis`) | `pierre-secretaire` | `louis-ier` | arrêt-officiel | Le testament de Louis II (20 mars 1534), selon l’arrêt de 1779, remonte jusqu’à Pierre le secrétaire. La plaque de 1560 dit Louis Ier petit-fils de Pierre. Le Pierre aïeul des preuves de Malte, époux de Girarde du Rovenor, reste un autre homme : la fiche ne confond pas les deux. |
-| Générations inconnues, 1437–1644 (`pont-1437-1644`) | `francois-1424` | `jean-pigoz` | non-prouvé | Aucun acte ne joint François d’Aranc, ni Antoine son fils (contrat du 3 janvier 1437), à Jean, que les seuls arbres colligés donnent pour père de Jean-Antoine. La lacune reste ouverte. L’arrêt de 1779 place la postérité de François à Dôle, pas dans la lignée restée à Aranc. |
+| Génération(s) inconnue(s) (`pont-pierre-louis`) | — | — | retiré du dessin | **14 décembre 2026.** Le trait probable Louis Ier → Pierre le secrétaire le remplace. La lecture « petit-fils » reste dans la note de la plaque. |
+| Lacune 1437–1644 (`pont-1437-1644`) | `francois-1424` | `jean-pigoz` | non-prouvé | Aucun acte ne joint Antoine, héritier de François, à Jean. Quatre hypothèses sont dessinées à côté (ponts A–D). Le pointillé ne ferme rien. L’arrêt place la postérité de François à Dôle. |
 | Générations inconnues vers Dôle (`pont-dole`) | `francois-1424` | `jean-baptiste-etrepigney` | arrêt-officiel | L’arrêt de 1779 dit que la postérité de François subsiste à Dôle. Il ne nomme personne entre Antoine et les Pingon de Dôle du XVIIIe siècle. Jean-Baptiste est le père nommé au baptême de Claude-Antoine à Étrepigney en 1698 (inventaire 1E2328). L’arrêt ne l’identifie pas. |
 
-Le lien François → générations 1437–1644 → Jean est **non prouvé**. Il est dessiné en pointillé pour que le trou se voie. Ce n’est pas une filiation.
+Le lien François → lacune 1437–1644 → Jean est **non prouvé**. Il est dessiné en pointillé pour que le trou se voie. Ce n’est pas une filiation.
+
+## Ajouts du 14 décembre 2026
+
+Personnes : `antoine-notaire-jean` (acte, fils de Jean), `humbert-poncin` (hypothèse probable, fils de Jean), `amedee-poncin-1494` (sans père ; trait possible depuis Humbert), `symond-pingonis-1465` (sans trait).
+
+Ponts, grade hypothèse : A possible (Antoine fils de François → Claude → Benoît → Jean), B possible (Humbert → Amédée → générations → Jean), C faible (Michel → Jean dit mort en 1532 → Jean), D faible (carte sans filiation).
+
+`parents[]` de `louis-ier` : `pierre-secretaire` et `girarde-rovenor`. `pierre-ayeul-malte` n’a plus d’enfant ni d’épouse sur l’arbre. Identifiants conservés. Détail : [`ponts-aranc-hypotheses-2026-12-14.md`](ponts-aranc-hypotheses-2026-12-14.md).
 
 Le lien François → Dôle est la phrase de l’arrêt (« subsiste encore à Dôle »), pas un acte qui nomme Jean-Baptiste.
 

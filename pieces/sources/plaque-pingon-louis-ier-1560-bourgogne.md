@@ -52,7 +52,15 @@ ANTIQVO · AVI · MON[…] · TITVLVM · P · P ·
 
 **D.O.M.S.** - *Deo Optimo Maximo Sacrum* (« Consacré au Dieu très bon et très grand »).
 
-**Ludovicus a Pingon, Petri filii nepos, [Petri?] Bermundi equitis abnepos** - Louis de Pingon, petit-fils de Pierre, arrière-arrière-petit-fils du chevalier Bermond.
+**Ludovicus a Pingon, Petri filii nepos, [Petri?] Bermundi equitis abnepos** - une lecture : Louis de Pingon, petit-fils de Pierre, arrière-arrière-petit-fils du chevalier Bermond.
+
+## Deux lectures de PETRI FILIO NEP (14 décembre 2026)
+
+La pierre porte `PETRI FILIO NEP`. On peut développer *Petri filii nepos*, le petit-fils de Pierre. C’est la lecture déjà écrite ci-dessus, et le jalon « génération non nommée » qui en découlait.
+
+Guichenon, dans la généalogie Chabeu, dit Françoise de Chabeu femme de Louis de Pingon, fils de Louis de Pingon, petit-fils de Pierre de Pingon, premier maître d’hôtel d’Amédée VII, et de Gérarde de Boulte. Dans cette phrase, le petit-fils est Louis II. Louis Ier est le fils. Une note turinoise d’environ 1520 dit que le secrétaire Louis a trouvé un privilège de Venceslas dans les papiers de son aïeul, sans nommer cet aïeul.
+
+L’arbre retient le lien probable : Louis Ier, fils de Pierre le secrétaire. La lecture « petit-fils » reste ici. Aucune des deux n’est un acte qui dirait « fils de ». Le jalon `pont-pierre-louis` est retiré du dessin.
 
 **Duorum Amedei VIIII et Yolande a Francia Sabaudiae ducum consiliarius et scutifer** - Conseiller et écuyer / porte-écu des deux ducs de Savoie, Amédée IX et Yolande de France.
 

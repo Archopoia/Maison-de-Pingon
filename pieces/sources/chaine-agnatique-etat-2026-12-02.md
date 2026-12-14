@@ -42,7 +42,9 @@ Le texte OCR d’Internet Archive, `VEAE082423`, fichier `_djvu.txt`, a été re
 - La branche de François « subsiste encore à Dôle en Franche-Comté ». Aucun nom entre Antoine et les habitants de Dôle de 1779 (Augustin Charles, Françoise Magdalaine, Anne Philippine Augustine).
 - Ni Benoît, ni Claude, ni Pigoz, ni Boyeux, ni Leschenard, ni Étrepigney.
 
-Les « Humbert » du même OCR sont Humbert de Grey, commandeur, Humbert Chabeu, et Humbert dans une discussion sur l’an mil. Pas un Humbert Pingon. Une notice en ligne qui fait rendre les comptes de la châtellenie de Poncin en 1458–1459 par un Humbert Pingon cite la série B des Archives de la Côte-d’Or. Cette série, registre B 8240, est la comptabilité des sires de Thoire-Villars au XIVe siècle. Humbert y est le sire, pas un Pingon. Cette piste est écartée.
+Les « Humbert » du même OCR sont Humbert de Grey, commandeur, Humbert Chabeu, et Humbert dans une discussion sur l’an mil. Pas un Humbert Pingon dans l’arrêt.
+
+**Correction du 14 décembre 2026.** La phrase qui écartait Humbert mélangeait deux registres. B 8240 est bien la comptabilité des sires de Thoire-Villars, et Humbert y est le sire. Les comptes de Poncin sont un autre article : B 8968, B 8969 et B 8970, 1457–1459, honnête personne Humbert Pingon, secrétaire ducal, receveur et cellérier, lettres du 22 septembre 1457. Il est rétabli. Le détail est dans [`notaires-poncin-turin-2026-12-14.md`](notaires-poncin-turin-2026-12-14.md). La filiation qui le ferait père d’un Pingon d’Aranc n’est pas fermée : c’est le pont B, hypothèse possible.
 
 L’arbre dépliant annoncé par le libraire (58 pages, un feuillet d’errata, un arbre, une planche) n’est pas transcrit par l’OCR. Le texte dit que la généalogie « résulte » des contrats cités. Il ne donne pas les enfants d’Antoine.
 

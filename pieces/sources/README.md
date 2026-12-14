@@ -37,8 +37,11 @@ Mise à jour : 9 déc. 2026, ~12h20 (Europe/Paris) - corpus Personnes = lignée 
 | Aranc Révolution 1790–99 | Jacquet inventaire 1990 | [`aranc-revolution-jacquet-note.md`](aranc-revolution-jacquet-note.md). C.F. Depingon, écuyer. J.B., juge de paix |
 | Saint-Romain / Gaspard 1778 | saintromainengier.fr | [`saint-romain-gier-parallel-note.md`](saint-romain-gier-parallel-note.md) |
 | Foras IV *de Pingon* | livr. 26–27 p. 393–424 | [`foras-iv-pingon-cote-note.md`](foras-iv-pingon-cote-note.md). Hors ligne. 1819 vs 1823 |
-| Chaîne 1424–1644 | PDF fonds constitués 1E2328 + arrêt 1779 + LOT2471 | [`chaine-agnatique-etat-2026-12-02.md`](chaine-agnatique-etat-2026-12-02.md). Fils à Aranc : Antoine (1424), Benoît fils de Claude (sans année). Vue 30 : Joseph pigoz (= graphie Pingon). Salles à ouvrir |
-| Graphie pigoz (note marginale) | LOT2471 crops | [`pigoz-graphie-pingon-2026-12-03.md`](pigoz-graphie-pingon-2026-12-03.md) · `extraits/lot2471-graphie/` · `../geneanet/pingon-only-rebridge/` (guidance). Pas de famille Pigoz ; pont ouvert |
+| Chaîne 1424–1644 | PDF fonds constitués 1E2328 + arrêt 1779 + LOT2471 | [`chaine-agnatique-etat-2026-12-02.md`](chaine-agnatique-etat-2026-12-02.md). Correction 14 déc. : Humbert de Poncin rétabli (B 8968–8970, pas B 8240). Ponts A–D : [`ponts-aranc-hypotheses-2026-12-14.md`](ponts-aranc-hypotheses-2026-12-14.md). Lacune ouverte |
+| Notaires de Poncin / Turin | répertoire AST, lettre P | [`notaires-poncin-turin-2026-12-14.md`](notaires-poncin-turin-2026-12-14.md). Giovannetto, Pierre, Antoine, Humbert. Feuillets non ouverts |
+| Pièces à ouvrir | salles et portails | [`lacune-pieces-a-ouvrir-2026-12-14.md`](lacune-pieces-a-ouvrir-2026-12-14.md) |
+| Foras / Piccone, atelier | hors récit | [`debat-foras-piccone-2026-12-14.md`](debat-foras-piccone-2026-12-14.md). Ne change pas Aix |
+| Graphie pigoz (note marginale) | LOT2471 crops | [`pigoz-graphie-pingon-2026-12-03.md`](pigoz-graphie-pingon-2026-12-03.md). Trois lectures. Surnom ou graphie de Pingon. Pas une autre maison |
 | Jasseron / Aranc autrefois | Dreffia 2013 + Visages 1972 | [`jasseron-aranc-autrefois-note.md`](jasseron-aranc-autrefois-note.md) |
 | REGAIN Aranc/Vieu/Boyeux | ain-genealogie.fr (payant) | [`regain-aranc-vieu-indexes-note.md`](regain-aranc-vieu-indexes-note.md) |
 | Baronnie Givors | AD Rhône 1E2333–2336 | [`givors-baronie-1e2333-note.md`](givors-baronie-1e2333-note.md) |
