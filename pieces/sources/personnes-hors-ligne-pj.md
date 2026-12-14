@@ -28,6 +28,35 @@ Inventaire des fiches retirées du corpus public Personnes / Arbre : porteurs du
 
  Maison titrée (Aix, Cusy, Emmanuel-Philibert, Prangin, Dôle) et lignée Aranc → Pierre-Joseph conservées.
 
+## Nommés dans le mémoire de Cusy, vers 1660, sans fiche
+
+Le mémoire (H 97, 27-23) les nomme. Ils ne sont pas versés comme personnes du graphe.
+
+- Janette, fille unique d’Humbert, mariée le 27 février 1488 à Aymé de la Rochette. Magdelaine de la Balme, épouse d’Humbert le 6 mai 1452. Le pont B en est affaibli. Pas de fiche.
+- Ysabelle de Carrion, épouse de Symond le 3 janvier 1442, mère d’Adriane. Nommée dans la notice d’Adriane.
+- Guid, protonotaire ; Jean-Michel, protonotaire et poète ; Nicod, chevalier de Rhodes ; Guillaume II, prieur de Villard-Sallet. Fils de Pierre dans le mémoire. Le Guido Pingonis, prieur, de 1494 n’est pas Guid, et le prieuré est donné à Guillaume II. Pas de fusion, pas de fiche.
+- Jean, fils d’Édouard et de N. de Bonivard, début du XVIe siècle, f. 183v. Possibilité pour le pont D ou pour Aranc. Pas un père.
+- Anthoine, lue au féminin, fille de Jean, mariée à N. Garret, lecture incertaine. Les protocoles de Turin restent la pièce d’Antoine le notaire.
+
 ## Piste sans fiche, 14 décembre 2026
 
 Jean-Baptiste Pingon, 1870–1951, à Mâcon. Porté par un arbre colligé. Aucun acte ne le rattache à Pierre-Joseph, ni à la maison titrée. Pas de fiche. Note [`geneanet-cusy-geneve-2026-12-14.md`](geneanet-cusy-geneve-2026-12-14.md).
+
+## Relevés du 14 décembre, autre machine, sans raccord
+
+Détail ouvert / extrait : [`round3-catalogues-2026-12-14.md`](round3-catalogues-2026-12-14.md). Aucune fiche. Aix n’en est pas déplacée.
+
+| Qui | Date | Statut |
+|-----|------|--------|
+| Notaire qui signe « Pingonis », acte Coste n° 18413, d’Avrillac | 1er mars 1485, texte du catalogue ouvert | Sans prénom. Hypothèse possible : Amédée, déjà fiché. Pas une personne de plus |
+| Pierre Gillet, notaire, bourgeois de Poncin | copie du 10 août 1550, extrait | Collègue d’Amédée. Pas de la maison |
+| Guido Pingonis, prieur bénédictin de Villard-Sallet | 23 mars 1494, extrait ; le prénom est dans l’OCR | Aucun raccord à Aranc |
+| Odduardus Pingonis, châtelain | extrait de Morand, *Les Bauges*, p. 542. Pas d’année | Reste sans date. Aucun raccord |
+| Donat Pingonis, de Saint-Félix en Albanais | père d’Amédée, extrait du *Livre des Bourgeois* | La filiation est celle de l’extrait |
+| Amédée Pingonis, fils de feu Donat, tisserand, bourgeois de Genève | vers 1515, extrait | Probablement une autre souche. Pas un père versé |
+| Benoist Pingon, décès à Argis | fenêtre 1625–1675, index | Pas le noble Benoît de 1E2328 |
+| Benoist « Pigoz dit Joutin » × Clauda Lacrade, Aranc | même fenêtre, index | Pas versé. « Joutin » à vérifier |
+| Cinq couples d’Aranc sous PIGOZ et PINGON | index, fenêtres | Graphie. Pas des fiches |
+| Claude « Janin dit Pigoz », Béligneux | fenêtre 1575–1625, index | Surnom, ailleurs dans l’Ain |
+| Recteur Pingon de la chapelle Saint-Claude, Aranc | 1791, extrait | Sans prénom. Le récit de 1655 fait de Saint-Claude une fondation Savey. Qu’il tienne le bénéfice d’une autre famille est une inférence |
+| Syndic Pingonis, compte de Chambéry | 23 novembre 1458 – 23 novembre 1459, extrait | Prénom non lu. Même homme que le syndic du Parlamento sabaudo : non prouvé |

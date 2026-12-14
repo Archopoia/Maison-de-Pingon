@@ -365,7 +365,27 @@
     if (mk && mk.prec !== "bound") return `× ${mk.y}`;
     const dk = birthKey(person.death);
     if (dk) return `† ${dk.y}`;
+    if (person.dateDisplay) return glossFlag(person.dateDisplay);
     return "sans date";
+  }
+
+  /** English gloss for a display span. The stored French string stays in the data. */
+  function glossFlag(s) {
+    if (!s) return "";
+    if (!inEnglish()) return s;
+    return String(s)
+      .replace(/\battestée\b/g, "attested")
+      .replace(/\battesté\b/g, "attested")
+      .replace(/\bavant\b/g, "before")
+      .replace(/\baprès\b/g, "after")
+      .replace(/\bvers\b/g, "c.")
+      .replace(/\bnommée en\b/g, "named in")
+      .replace(/\bnommé en\b/g, "named in")
+      .replace(/\bcité avec\b/g, "named with")
+      .replace(/\btradition\b/g, "tradition")
+      .replace(/\bmorte en\b/g, "died")
+      .replace(/\bmort en\b/g, "died")
+      .replace(/\bprob\./g, "prob.");
   }
 
   /**
@@ -415,5 +435,5 @@
     };
   }
 
-  return { formatDate, whenPhrase, speakSource, speakEvent, birthKey, yearFlag, orderSiblings, ROMAN };
+  return { formatDate, whenPhrase, speakSource, speakEvent, birthKey, yearFlag, glossFlag, orderSiblings, ROMAN };
 });

@@ -61,6 +61,21 @@
       .replaceAll('"', "&quot;");
   }
 
+  function markHtml(person) {
+    const marks = person.marks || [];
+    const bits = [];
+    if (marks.includes("arret")) {
+      bits.push(`<span class="seal" title="Filiation reconnue par l’arrêt de 1779">1779</span> Filiation reconnue par l’arrêt de 1779`);
+    } else if (marks.includes("arret-nomme")) {
+      bits.push(`<span class="seal" title="Nommé dans l’arrêt de 1779">1779</span> Nommé dans l’arrêt de 1779`);
+    }
+    if (marks.includes("preuve")) {
+      bits.push(`<span class="seal seal-preuve">preuve</span> Preuve de noblesse`);
+    }
+    if (!bits.length) return "";
+    return `<p class="feat-headline">${bits.join(" · ")}</p>`;
+  }
+
   function summaryHtml(person) {
     const english = inEnglish() ? PingonI18n.person(person.id, "summary") : "";
     const raw = (english || D.speakSource(String(person.summary || ""))).trim();
@@ -151,15 +166,18 @@
   function yearSpan(p) {
     const b = D.formatDate(p.birth);
     const d = D.formatDate(p.death);
+    const anchor = p.dateDisplay ? D.glossFlag(p.dateDisplay) : "";
     if (inEnglish()) {
       if (b && d) return `born ${b} · died ${d}`;
       if (b) return `born ${b}`;
       if (d) return `died ${d}`;
+      if (anchor) return anchor;
       return "Dates unknown";
     }
     if (b && d) return `° ${b} · † ${d}`;
     if (b) return `° ${b}`;
     if (d) return `† ${d}`;
+    if (anchor) return anchor;
     return "Dates non connues";
   }
 
@@ -232,14 +250,29 @@
     const spouses = spousesOf(p);
     const children = childrenOf(p);
 
-    const rel = (list, title) =>
+    const gradeWord = {
+      acte: "acte original",
+      "arrêt-officiel": "arrêt de 1779",
+      tradition: "mémoire ou tradition",
+      "geneanet-probable": "arbre colligé",
+      "non-prouvé": "non prouvé",
+      hypothèse: "hypothèse",
+    };
+    const parentGrade = (parentId) => {
+      const link = (p.parentLinks || []).find((item) => item.id === parentId);
+      if (!link) return "";
+      const word = gradeWord[link.status] || link.status;
+      const label = link.edgeLabel ? `${word} · ${link.edgeLabel}` : word;
+      return ` <span class="muted">(${escapeHtml(label)})</span>`;
+    };
+    const rel = (list, title, graded) =>
       list.length
         ? `<p class="section-title">${title}</p><ul class="rel-list">${list
             .map(
               (x) =>
                 `<li><a href="#${escapeHtml(x.id)}" data-goto="${escapeHtml(x.id)}">${escapeHtml(
                   displayName(x)
-                )}</a> · <a class="quiet-link" href="arbre.html#${escapeHtml(x.id)}">${escapeHtml(tr("arbre"))}</a></li>`
+                )}</a>${graded ? parentGrade(x.id) : ""} · <a class="quiet-link" href="arbre.html#${escapeHtml(x.id)}">${escapeHtml(tr("arbre"))}</a></li>`
             )
             .join("")}</ul>`
         : "";
@@ -259,6 +292,7 @@
       <article class="roster-detail" style="--accent:${escapeHtml(meta.color)}">
         <p class="kicker">${escapeHtml(branchLabel(meta))}</p>
         <h2>${escapeHtml(displayName(p))}</h2>
+        ${markHtml(p)}
         <p class="feat-headline">${escapeHtml(featHeadline(p))}</p>
         <p class="muted">${escapeHtml(yearSpan(p))}${
           p.place ? ` · ${escapeHtml(p.place)}` : ""
@@ -271,7 +305,7 @@
         <p class="section-title">${escapeHtml(tr("Notice"))}</p>
         ${summaryHtml(p)}
         ${eventHtml}
-        ${rel(parents, tr("Parents"))}
+        ${rel(parents, tr("Parents"), true)}
         ${rel(spouses, tr("Unions"))}
         ${rel(children, tr("Enfants"))}
         ${sourcesHtml(p.sources)}

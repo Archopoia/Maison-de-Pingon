@@ -22,18 +22,18 @@
   const PAD_Y = 46;
 
   const STATUS_DRAW = {
-    acte: { dash: "", color: "#1e3d6e", width: 2.25, label: "" },
-    "arrêt-officiel": { dash: "8 5", color: "#8f7328", width: 2, label: "" },
-    tradition: { dash: "3 4.5", color: "#a67c2a", width: 1.85, label: "" },
-    "geneanet-probable": { dash: "7 4", color: "#3d6b8a", width: 1.85, label: "" },
-    "non-prouvé": { dash: "1.2 4.5", color: "#7a4558", width: 1.85, label: "non prouvé" },
-    hypothèse: { dash: "9 3 2 3", color: "#1f6b4a", width: 1.95, label: "" },
+    acte: { dash: "", color: "#1e3d6e", width: 3.6, label: "" },
+    "arrêt-officiel": { dash: "", color: "#8f7328", width: 3.15, label: "" },
+    tradition: { dash: "3 4.5", color: "#a67c2a", width: 1.6, label: "" },
+    "geneanet-probable": { dash: "7 4", color: "#3d6b8a", width: 1.45, label: "" },
+    "non-prouvé": { dash: "1.2 4.5", color: "#7a4558", width: 1.2, label: "non prouvé" },
+    hypothèse: { dash: "9 3 2 3", color: "#1f6b4a", width: 1.45, label: "" },
   };
 
   const STATUS_LABEL = {
-    acte: "Acte",
-    "arrêt-officiel": "Arrêt",
-    tradition: "Tradition",
+    acte: "Acte original",
+    "arrêt-officiel": "Arrêt de 1779",
+    tradition: "Mémoire ou tradition",
     "geneanet-probable": "Arbre colligé",
     "non-prouvé": "Non prouvé",
     hypothèse: "Hypothèse",
@@ -277,6 +277,10 @@
       const y = yearOfRaw(item.date);
       if (y) years.push(y);
     });
+    if (!years.length && p.layoutYear) {
+      const y = Number(p.layoutYear);
+      if (y) years.push(y);
+    }
     return years.length ? Math.min(...years) : null;
   }
 
@@ -674,7 +678,7 @@
       const person = byId[id];
       const bridge = bridgeById[id];
       const hay = person
-        ? `${displayName(person)} ${person.summary || ""} ${person.birth || ""} ${person.death || ""}`.toLowerCase()
+        ? `${displayName(person)} ${person.summary || ""} ${person.birth || ""} ${person.death || ""} ${person.dateDisplay || ""}`.toLowerCase()
         : `${bridge.label} ${bridge.source}`.toLowerCase();
       return !hay.includes(query);
     }
@@ -690,8 +694,18 @@
     btn.dataset.role = role;
     btn.dataset.branch = person.branch;
     btn.style.borderLeftColor = branchMeta(person.branch).color || "#2f5a96";
+    const marks = person.marks || [];
+    const links = person.parentLinks || [];
+    if (links.some((link) => link.status === "acte")) btn.classList.add("is-acte");
+    if (marks.includes("arret") || marks.includes("arret-nomme")) btn.classList.add("is-arret");
+    if (marks.includes("preuve")) btn.classList.add("is-preuve");
     const flag = D.yearFlag(person, marriagesOf(person));
-    btn.innerHTML = `<span class="year-flag">${escapeHtml(tr(flag))}</span><span class="name">${escapeHtml(displayName(person))}</span>`;
+    const bits = [];
+    if (marks.includes("arret")) bits.push(`<span class="seal" title="Filiation reconnue par l’arrêt de 1779">1779</span>`);
+    else if (marks.includes("arret-nomme")) bits.push(`<span class="seal" title="Nommé dans l’arrêt de 1779">1779</span>`);
+    if (marks.includes("preuve")) bits.push(`<span class="seal seal-preuve" title="Preuve de noblesse">preuve</span>`);
+    const seal = bits.join("");
+    btn.innerHTML = `<span class="year-flag">${seal}${escapeHtml(tr(flag))}</span><span class="name">${escapeHtml(displayName(person))}</span>`;
     btn.addEventListener("click", (ev) => {
       ev.stopPropagation();
       selectPerson(person.id, true);
@@ -866,7 +880,12 @@
   function factRows(p) {
     const places = placesOf(p);
     const rows = [];
-    rows.push([tr("Naissance"), birthText(p) || tr("Non datée"), places.birth || "", tr("La fiche")]);
+    const anchor = p.dateDisplay ? D.glossFlag(p.dateDisplay) : "";
+    if (!birthText(p) && anchor) {
+      rows.push([tr("Repère"), anchor, "", p.dateNote || ""]);
+    } else {
+      rows.push([tr("Naissance"), birthText(p) || tr("Non datée"), places.birth || "", tr("La fiche")]);
+    }
     const refined = (audit().refine || {})[p.id];
     rows.push([
       tr("Décès"),

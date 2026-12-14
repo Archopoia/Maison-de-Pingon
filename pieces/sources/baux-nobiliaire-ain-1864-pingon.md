@@ -23,6 +23,10 @@ Source libre, lisible à distance : [Internet Archive `bub_gb_NDQ1AAAAQAAJ`](htt
 - Les « titres probants » allégués en 1864 restent **non produits** ici - piste pour AN Cultes / Belley et archives familiales Mâcon, pas preuve ANF.
 - Baux place la branche savoienne « transférée » à Dôle : **formulation inverse** de l’arrêt 1779 (François d’Aranc → Dôle). Garder les deux lectures côte à côte ; ne pas fusionner.
 
+## Relecture du 14 décembre 2026
+
+La page 73 a été relue en texte de page, sur une autre machine. La phrase sur la dérogeance et le droit de nomination à Saint-Michel et à Saint-Antoine est confirmée. Le récit de la visite de 1655, lui, donne Saint-Michel aux Pingon, Saint-Claude aux Savey, Saint-Antoine aux Rougemont. Les deux attributions de Saint-Antoine restent côte à côte.
+
 ## Suite (état 8 déc. ~13h15)
 
 1. **Fait.** Cultes AN croisés : [`an-cultes-belley-pingon.md`](an-cultes-belley-pingon.md). **Louis °1828** = candidat soft du clerc Belley 1864 ; **Jean-Julien °1860** exclu pour cette mention (trop jeune), mais verrouille la ligne cléricale Aranc → Belley → Vescours / Bény.
