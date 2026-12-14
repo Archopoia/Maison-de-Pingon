@@ -452,6 +452,8 @@ main.wrap > p a,
   background: #fff;
 }
 .cite-text { grid-template-columns: 1fr; }
+.cite.cite-sheet { grid-template-columns: 1fr; }
+.cite.cite-sheet img { height: auto; object-fit: contain; }
 @media (max-width: 640px) {
   .cite { grid-template-columns: 1fr; }
   .cite img { height: 180px; }
@@ -656,6 +658,8 @@ figure.proof img {
   width: 100%; height: 210px; object-fit: cover; object-position: center 35%;
   display: block;
 }
+figure.proof.proof-sheet { grid-column: 1 / -1; }
+figure.proof.proof-sheet img { height: auto; object-fit: contain; background: #f7f4ee; }
 figure.proof figcaption {
   padding: .75rem .85rem .85rem;
   font-size: .84rem;
