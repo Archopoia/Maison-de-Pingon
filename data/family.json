@@ -904,7 +904,7 @@
       "sex": "M",
       "branch": "savoy",
       "occupation": "Chevalier, comte de Sallenôves",
-      "summary": "Il est le père d’Aimé-Vincent-Gaspard, et l’époux de Louise-Catherine de Malyvert de Conflans. En 1759, le dictionnaire le distingue de son frère Marie-Hyacinthe, chevalier de Malte et commandeur des Feuillets (Wikisource imprime Fluillets). La mention Noticia « Malte 1737 » vise ce frère, pas le père d’Aimé-Vincent. Dubreuil fusionne parfois les deux sous un Hyacinthe né en 1720. Hyacinthe et Marie-Hyacinthe sont deux frères.\n\nLe 22 mars 1761, Voltaire lui écrit de Ferney comme à un « voisin », pour proposer la vente à vie de la Feuillasse, à Saconnex, à un gentilhomme. Hyacinthe répond le 28 mars. C’est la lettre Besterman D 9704. Stanford l’indexe parmi les correspondants de Voltaire. Hyacinthe naît en 1720 et meurt en 1773.",
+      "summary": "Il est le père d’Aimé-Vincent-Gaspard, et l’époux de Louise-Catherine de Malyvert de Conflans. En 1759, le dictionnaire le distingue de son frère Marie-Hyacinthe, chevalier de Malte et commandeur des Feuillets (Wikisource imprime Fluillets). La mention Noticia « Malte 1737 » vise ce frère, pas le père d’Aimé-Vincent. Dubreuil fusionne parfois les deux sous un Hyacinthe né en 1720. Hyacinthe et Marie-Hyacinthe sont deux frères.\n\nLe 22 mars 1761, Voltaire lui écrit de Ferney comme à un « voisin », pour proposer la vente à vie de la Feuillasse, à Saconnex, à un gentilhomme. Hyacinthe répond le 28 mars. C’est la lettre Besterman D 9704. Stanford l’indexe parmi les correspondants de Voltaire. Hyacinthe naît en 1720 et meurt en 1773.\n\nEn 1753, noble Hyacinthe de Pingon, comte de Prangins, adresse une requête au sujet de sa maison-forte de Pingon.",
       "tags": [
         "1759",
         "Ferney 1761",
@@ -943,6 +943,11 @@
           "label": "Stanford - Voltaire correspondents (Pingon / Malivert)",
           "url": "http://republicofletters.stanford.edu/publications/voltaire/correspondents/",
           "kind": "index"
+        },
+        {
+          "label": "Archives de la Savoie, C 1817 : requête de 1753",
+          "url": "https://archives.savoie.fr/ark:/77293/1clk6m2dnpt3",
+          "kind": "archive"
         }
       ],
       "media": [
@@ -1103,7 +1108,7 @@
       "sex": "M",
       "branch": "savoy",
       "occupation": "Chanoine-comte de Lyon ; mansionnaire de Givors ; aumônier du roi de Sardaigne ; chamarier",
-      "summary": "Olivier le fait naître le 6 février 1718. Dans l’inventaire 1E2329, Antoine de Pingon, son père, lui constitue une pension de 300 livres de Savoie, titre clérical pour le cursus de Valence. Dans 1E2331, le corps de la noblesse du Bugey, assemblé à Belley, délivre un certificat pour l’entrée au chapitre de Lyon. Il est chamarier en 1779, aumônier puis premier aumônier du roi de Sardaigne.\n\nGiuseppe Dupra le portraiture à Turin en 1774. Le lot Sotheby’s de 2024 et Commons donnent ce portrait au chanoine, plutôt qu’au neveu. Il est abbé de Saint-Sauveur-de-Blaye. La correspondance, cote 1E2377, court de 1773 à 1790. La baronnie de Givors occupe 1E2333 à 1E2336.\n\nEn 1778, il appuie Claude Pingon, maçon, à Saint-Romain. C’est un patronage de la maison titrée. Il est l’oncle d’Aimé-Vincent-Gaspard. En 1790, avec sept autres chanoines-comtes, il s’oppose à la législation religieuse nouvelle. On le voit encore porter des boucles d’argent à ses chaussures. Il est aumônier du roi de Sardaigne depuis 1769, et son passeport est en règle pour la fuite.",
+      "summary": "Olivier le fait naître le 6 février 1718. Dans l’inventaire 1E2329, Antoine de Pingon, son père, lui constitue une pension de 300 livres de Savoie, titre clérical pour le cursus de Valence. Dans 1E2331, le corps de la noblesse du Bugey, assemblé à Belley, délivre un certificat pour l’entrée au chapitre de Lyon. Il est chamarier en 1779, aumônier puis premier aumônier du roi de Sardaigne.\n\nGiuseppe Dupra le portraiture à Turin en 1774. Le lot Sotheby’s de 2024 et Commons donnent ce portrait au chanoine, plutôt qu’au neveu. Il est abbé de Saint-Sauveur-de-Blaye. La correspondance, cote 1E2377, court de 1773 à 1790. La baronnie de Givors occupe 1E2333 à 1E2336.\n\nEn 1778, il appuie Claude Pingon, maçon, à Saint-Romain. C’est un patronage de la maison titrée. Il est l’oncle d’Aimé-Vincent-Gaspard. En 1790, avec sept autres chanoines-comtes, il s’oppose à la législation religieuse nouvelle. On le voit encore porter des boucles d’argent à ses chaussures. Il est aumônier du roi de Sardaigne depuis 1769, et son passeport est en règle pour la fuite.\n\nEn 1779, il conserve l’autographe sur parchemin de la Vie d’Emmanuel-Philibert, que Curlando collationne le 12 janvier, et un exemplaire de sa médaille. Les lettres de « l’abbé de Pingon, comte de Lyon », vicaire général de Vienne, sur le Nant-Bruant à La Motte, de 1766 à 1768, le visent sans doute.",
       "tags": [
         "1718",
         "1778",
@@ -1144,6 +1149,16 @@
           "label": "OpenEdition PUR - fin des chanoines-comtes (Gaspard)",
           "url": "https://books.openedition.org/pur/129864",
           "kind": "article"
+        },
+        {
+          "label": "Arrêt de 1779, pages 21 et 53 : autographe de la Vie et médaille",
+          "url": "https://archive.org/details/VEAE082423",
+          "kind": "book"
+        },
+        {
+          "label": "Archives de la Savoie, C 177, C 527 et C 503 : l’abbé de Pingon",
+          "url": "https://archives.savoie.fr/ark:/77293/dlh8n5q1gxtb",
+          "kind": "archive"
         }
       ],
       "links": [
@@ -2613,7 +2628,7 @@
       "sex": "M",
       "branch": "savoy",
       "occupation": "Président du conseil de Genevois ; conseiller d’État ; référendaire ; vice-chancelier de Savoie ; baron de Cusy ; historien (Turin, Savoie) ; gouverneur d’Ivrée",
-      "summary": "Emmanuel-Philibert de Pingon, est l’historiographe de Savoie et l’une des voix de la maison. Il naît le 18 janvier 1525 dans la maison paternelle, rue de la Grenaterie à Chambéry, et meurt à Turin le 18 janvier 1582. Les arbres portent aussi le 18 avril 1582. Il est seigneur de Premeyzel en 1566. Les actes nomment aussi Claudine-Lucrèce, et Marie en 1567. Les actes nomment ses enfants. Fils de Louis II, seigneur de Pingon, et de Françoise de Chabeu, fille de Jean, seigneur de Feillens, il est cadet de Pingon d’Aix et l’aîné d’une fratrie de huit.\n\nIl fait son droit à Padoue, condisciple de Michel de l’Hospital. De Lucia Sensia, il a deux enfants naturels. Le 23 avril 1560, il épouse Philiberte du Breul, gouvernante des filles de Marguerite de France. Neuf enfants légitimes naissent de cette union. Parmi eux, Jean-Bérold, né le 4 janvier 1561, un Emmanuel-Philibert mort en bas âge en 1573, et Charles-Emmanuel. Les deux derniers portent les prénoms de souverains savoisiens, qui furent leurs parrains. Charles-Emmanuel est chevalier des Saints-Maurice-et-Lazare. Marguerite épouse un Chevron-Villette, Françoise un Verdon. Les alliances touchent la très haute noblesse du duché.\n\nIl est président du conseil de Genevois, conseiller d’État, référendaire, historiographe, vice-chancelier et gouverneur d’Ivrée. Il réforme les études de Turin. Les lettres sont du 26 octobre 1562. Comme historiographe, il se détache des chroniques de Cabaret, cite les archives et l’épigraphie, et donne un index à l’Augustae Taurinorum (1577). Il écrit Sindon evangelica et Arbor gentilitia (1581). L’autobiographie Hic vita mea est imprimée en 1779 avec l’arrêt. Grillet loue ses talents et son érudition.\n\nÀ Turin, une roba ou une antichità di monsù Pingone désigne encore une vieillerie. Le nom est passé dans la langue. Luigi Gramegna en tire Monssu Pingon (1906–1978). Dans son voyage en Provence, à Aix et à Arles, il relève les traces de la maison. La maison de Cusy envoie à Guichenon, vers 1660, un mémoire, la pièce 27-23, qui pose cette souche à Aix. L’arrêt de 1779 la confirme par titres, Equessery en 1332, Germi en 1337. Le site s’appuie sur ce corpus, généalogie, Sindon, Augusta, Vita et l’arbre des princes, comme sur une source de maison. Il est l’ami de Marc-Claude de Buttet. La Casa del Pingone, à Turin, lui est attribuée. Un volume chez Peter Lang est annoncé pour 2026. Le même mémoire dit le contrat de mariage de Philibert signé à La Bastie-sur-Cerdon le 23 avril 1560. C’est un lien de la maison titrée avec le Bugey, près de Poncin et de Cerdon. Ce n’est pas une filiation vers Aranc.",
+      "summary": "Emmanuel-Philibert de Pingon, est l’historiographe de Savoie et l’une des voix de la maison. Il naît le 18 janvier 1525 dans la maison paternelle, rue de la Grenaterie à Chambéry, et meurt à Turin le 18 janvier 1582. Les arbres portent aussi le 18 avril 1582. Il est seigneur de Premeyzel en 1566. Les actes nomment aussi Claudine-Lucrèce, et Marie en 1567. Les actes nomment ses enfants. Fils de Louis II, seigneur de Pingon, et de Françoise de Chabeu, fille de Jean, seigneur de Feillens, il est cadet de Pingon d’Aix et l’aîné d’une fratrie de huit.\n\nIl fait son droit à Padoue, condisciple de Michel de l’Hospital. De Lucia Sensia, il a deux enfants naturels. Le 23 avril 1560, il épouse Philiberte du Breul, gouvernante des filles de Marguerite de France. Neuf enfants légitimes naissent de cette union. Parmi eux, Jean-Bérold, né le 4 janvier 1561, un Emmanuel-Philibert mort en bas âge en 1573, et Charles-Emmanuel. Les deux derniers portent les prénoms de souverains savoisiens, qui furent leurs parrains. Charles-Emmanuel est chevalier des Saints-Maurice-et-Lazare. Marguerite épouse un Chevron-Villette, Françoise un Verdon. Les alliances touchent la très haute noblesse du duché.\n\nIl est président du conseil de Genevois, conseiller d’État, référendaire, historiographe, vice-chancelier et gouverneur d’Ivrée. Il réforme les études de Turin. Les lettres sont du 26 octobre 1562. Comme historiographe, il se détache des chroniques de Cabaret, cite les archives et l’épigraphie, et donne un index à l’Augustae Taurinorum (1577). Il écrit Sindon evangelica et Arbor gentilitia (1581). L’autobiographie Hic vita mea est imprimée en 1779 avec l’arrêt. Grillet loue ses talents et son érudition.\n\nÀ Turin, une roba ou une antichità di monsù Pingone désigne encore une vieillerie. Le nom est passé dans la langue. Luigi Gramegna en tire Monssu Pingon (1906–1978). Dans son voyage en Provence, à Aix et à Arles, il relève les traces de la maison. La maison de Cusy envoie à Guichenon, vers 1660, un mémoire, la pièce 27-23, qui pose cette souche à Aix. L’arrêt de 1779 la confirme par titres, Equessery en 1332, Germi en 1337. Le site s’appuie sur ce corpus, généalogie, Sindon, Augusta, Vita et l’arbre des princes, comme sur une source de maison. Il est l’ami de Marc-Claude de Buttet. La Casa del Pingone, à Turin, lui est attribuée. Un volume chez Peter Lang est annoncé pour 2026. Le même mémoire dit le contrat de mariage de Philibert signé à La Bastie-sur-Cerdon le 23 avril 1560. C’est un lien de la maison titrée avec le Bugey, près de Poncin et de Cerdon. Ce n’est pas une filiation vers Aranc.\n\nSon épitaphe, à Saint-Dominique de Turin, porte le 18 avril 1582. L’autographe de sa Vie est en 1779 chez le chanoine Gaspard de Pingon.",
       "tags": [
         "Cusy",
         "Malte",
@@ -2766,6 +2781,26 @@
           "label": "Commons - Sindon evangelica 1581 (page de titre)",
           "url": "https://commons.wikimedia.org/wiki/File:Pingone_Emanuele_Filiberto._Sindon_Evangelica_Accesserunt_hymni_aliquot,_insignis_bulla_pontificia._Torino,_Eredi_di_Niccol%C3%B2_Bevilaqua,_1581.png",
           "kind": "portrait"
+        },
+        {
+          "label": "Arrêt de 1779, pages 20, 53 et 55 : la Vie, l’attestation de Curlando, l’épitaphe",
+          "url": "https://archive.org/details/VEAE082423",
+          "kind": "book"
+        },
+        {
+          "label": "Archives d’État de Turin, inventaire Storie generali",
+          "url": "https://archiviodistatotorino.cultura.gov.it/inventari/?id=360834",
+          "kind": "archive"
+        },
+        {
+          "label": "Archives de la Savoie, C 1812 : investiture de Cusy, 12 mars 1563",
+          "url": "https://archives.savoie.fr/ark:/77293/32cgdr7n0lvt",
+          "kind": "archive"
+        },
+        {
+          "label": "Mareschal de Luciane, Quelques vieux papiers des Pingon, 1893",
+          "url": "https://www.academiesavoie.org/images/memoires/serie4/Memoires_Academie_de_Savoie_serie4-tome-4.pdf",
+          "kind": "article"
         }
       ],
       "parentLinks": [
@@ -2917,7 +2952,7 @@
       "sex": "M",
       "branch": "savoy",
       "occupation": "Baron de Cusy ; seigneur du Crest, de Montfort, de Bonvillaret et de La Cueille",
-      "summary": "Aîné d’Emmanuel-Philibert et de Philiberte du Breul, il naît à Cusy le 4 janvier 1561. Il est baron de Cusy, seigneur du Crest, de Montfort, de Bonvillaret et de La Cueille. Le 30 avril 1585, il épouse Charlotte de Vautravers, fille de Philibert de Vautravers, chevalier, et de Jeanne de Seyssel-La Chambre.\n\nDe cette union viennent Aimé, né en 1592, qui épouse Suzanne de Montmayeur, et Philiberte, qui épouse en 1603 Louis de Sales, seigneur de La Tuille. Le mariage est béni par saint François de Sales. Le tombeau de Jean-Bérold est à la Quaille. Il meurt en 1624. Les alliances de la fratrie, Chevron-Villette, Verdon, et les Saints-Maurice-et-Lazare pour Charles-Emmanuel, enracinent le lignage dans la très haute noblesse du duché.",
+      "summary": "Aîné d’Emmanuel-Philibert et de Philiberte du Breul, il naît à Cusy le 4 janvier 1561. Il est baron de Cusy, seigneur du Crest, de Montfort, de Bonvillaret et de La Cueille. Le 30 avril 1585, il épouse Charlotte de Vautravers, fille de Philibert de Vautravers, chevalier, et de Jeanne de Seyssel-La Chambre.\n\nDe cette union viennent Aimé, né en 1592, qui épouse Suzanne de Montmayeur, et Philiberte, qui épouse en 1603 Louis de Sales, seigneur de La Tuille. Le mariage est béni par saint François de Sales. Le tombeau de Jean-Bérold est à la Quaille. Il meurt en 1624. Les alliances de la fratrie, Chevron-Villette, Verdon, et les Saints-Maurice-et-Lazare pour Charles-Emmanuel, enracinent le lignage dans la très haute noblesse du duché.\n\nLes lettres de son père du 10 mars 1573 et du 15 février 1580, sa réponse du 16 février 1580, et sa lettre d’amour du 4 avril 1585 à Charlotte de Vautravers sont publiées par Mareschal de Luciane en 1893.",
       "tags": [
         "Cusy",
         "1561",
@@ -2949,6 +2984,16 @@
         },
         {
           "label": "Inventaire Cusy / monographie familiale",
+          "kind": "archive"
+        },
+        {
+          "label": "Mareschal de Luciane, Quelques vieux papiers des Pingon, 1893",
+          "url": "https://www.academiesavoie.org/images/memoires/serie4/Memoires_Academie_de_Savoie_serie4-tome-4.pdf",
+          "kind": "article"
+        },
+        {
+          "label": "Archives de la Savoie, 10F 242 : procès devant le Parlement de Dijon",
+          "url": "https://archives.savoie.fr/ark:/77293/17nz30rw9sgl",
           "kind": "archive"
         }
       ],
@@ -3392,7 +3437,7 @@
       "sex": "M",
       "branch": "savoy",
       "occupation": "Comte de Sallenôves ; seigneur de Pingon, Marlioz, Feuillan, Prangin (Lochieu) ; coseigneur de Culoz ; officier dragons",
-      "summary": "Il est le fils d’Hiacynthe et de Malyvert. Il épouse Montessus en 1773 et en 1776, puis Benoit de La Prunarède en 1802. Il meurt en 1819 à Genève, selon Devos.\n\nUn portrait de Dupra, en 1774, lui est souvent attribué. Le lot Sotheby’s de 2024 le donne plutôt à l’oncle Gaspard, né en 1718. Foras date l’extinction de Cusy de 1819. Il naît en 1748, d’après le titre de Devos en 1994. Dubreuil le fait naître en 1753. Le dossier d’armes du 19 janvier 1779, chez Mola, le nomme « Gaspard Vincent de Pingon de Prangin ».\n\nLa tuilerie de La Palière passe, selon ABIS, de 1722 à Aimé-Vincent-Gaspard, puis à Cottin en 1818. La biographie de la Révolution est chez Devos, « Les tribulations d’un gentilhomme savoyard… », Revue savoisienne, 1994. Le dossier des Archives nationales F/7/4835/1, émigrés de l’Ain de 1791 à 1815, porte son nom pour une demande de radiation et de main-levée de séquestre. La notice et la vignette sont dans l’archive. La page complète des Archives nationales ne s’ouvre qu’en session.\n\nLa Feuillasse, à Saconnex, est la terre de son père Hyacinthe, que Voltaire sollicite en 1761 depuis Ferney. Elle ancre la branche titrée dans la ceinture genevoise, le même théâtre que la querelle de Voltaire et de Rousseau. Aucune lettre de Rousseau pour la maison n’a été trouvée dans ce dossier.\n\nL’arbre de patjack01 le fait naître le 26 octobre 1750 à Meyrin et mourir le 9 avril 1820 à Genève. Marie-Catherine Bernard de Montessus est le nom du mariage du 11 mars 1773 à Rully. Le 30 octobre 1802, à Montpellier, il épouse Marie-Susanne-Henriette Benoist de La Prunarède. Jeanne-Reine, 1744–1800, est sa sœur. Il naît en 1748 et meurt en 1819, selon Devos.",
+      "summary": "Il est le fils d’Hiacynthe et de Malyvert. Il épouse Montessus en 1773 et en 1776, puis Benoit de La Prunarède en 1802. Il meurt en 1819 à Genève, selon Devos.\n\nUn portrait de Dupra, en 1774, lui est souvent attribué. Le lot Sotheby’s de 2024 le donne plutôt à l’oncle Gaspard, né en 1718. Foras date l’extinction de Cusy de 1819. Il naît en 1748, d’après le titre de Devos en 1994. Dubreuil le fait naître en 1753. Le dossier d’armes du 19 janvier 1779, chez Mola, le nomme « Gaspard Vincent de Pingon de Prangin ».\n\nLa tuilerie de La Palière passe, selon ABIS, de 1722 à Aimé-Vincent-Gaspard, puis à Cottin en 1818. La biographie de la Révolution est chez Devos, « Les tribulations d’un gentilhomme savoyard… », Revue savoisienne, 1994. Le dossier des Archives nationales F/7/4835/1, émigrés de l’Ain de 1791 à 1815, porte son nom pour une demande de radiation et de main-levée de séquestre. La notice et la vignette sont dans l’archive. La page complète des Archives nationales ne s’ouvre qu’en session.\n\nLa Feuillasse, à Saconnex, est la terre de son père Hyacinthe, que Voltaire sollicite en 1761 depuis Ferney. Elle ancre la branche titrée dans la ceinture genevoise, le même théâtre que la querelle de Voltaire et de Rousseau. Aucune lettre de Rousseau pour la maison n’a été trouvée dans ce dossier.\n\nL’arbre de patjack01 le fait naître le 26 octobre 1750 à Meyrin et mourir le 9 avril 1820 à Genève. Marie-Catherine Bernard de Montessus est le nom du mariage du 11 mars 1773 à Rully. Le 30 octobre 1802, à Montpellier, il épouse Marie-Susanne-Henriette Benoist de La Prunarède. Jeanne-Reine, 1744–1800, est sa sœur. Il naît en 1748 et meurt en 1819, selon Devos.\n\nSon testament clos est déposé au Sénat de Savoie le 2 mars 1816 ; la notice le dit né à Mattignin, commune de Meyrin, habitant Chambéry, et mort à Genève en 1819.",
       "tags": [
         "1773",
         "Prangin",
@@ -3437,7 +3482,12 @@
           "kind": "archive"
         },
         "pieces/sources/an-f7-4835-avg-pingon.md",
-        "pieces/sources/dig-voltaire-pingon-1761-2026-12-08.md"
+        "pieces/sources/dig-voltaire-pingon-1761-2026-12-08.md",
+        {
+          "label": "Archives de la Savoie, 6FS 2370 : testament clos, 1816",
+          "url": "https://archives.savoie.fr/ark:/77293/q5231mgr7t6c",
+          "kind": "archive"
+        }
       ],
       "media": [
         {
@@ -4879,7 +4929,7 @@
       "sex": "M",
       "branch": "savoy",
       "occupation": "Baron de Cusy (armes 1689)",
-      "summary": "Il est baron de Cusy, de Montfort et de Bonvillard. Il naît le 31 décembre 1621 à Cusy et meurt le 22 mars 1692. Un blason écartelé, Pingon ancien et Pingon de Cusy, est attesté en 1689, d’après le Blasonario et l’État de Savoie. Son frère Claude-Eugène, né le 22 août 1624 et mort le 10 janvier 1699, est chevalier des Abeilles. Ni l’un ni l’autre n’a d’enfant porté.",
+      "summary": "Il est baron de Cusy, de Montfort et de Bonvillard. Il naît le 31 décembre 1621 à Cusy et meurt le 22 mars 1692. Un blason écartelé, Pingon ancien et Pingon de Cusy, est attesté en 1689, d’après le Blasonario et l’État de Savoie. Son frère Claude-Eugène, né le 22 août 1624 et mort le 10 janvier 1699, est chevalier des Abeilles. Ni l’un ni l’autre n’a d’enfant porté.\n\nLe 15 septembre 1689, au château de Cusy, il délivre un passeport à son « unique et cher frère », le baron de Saint-Ours, qui part rejoindre les troupes du duc.",
       "tags": [
         "Cusy",
         "1689",
@@ -4887,7 +4937,17 @@
       ],
       "sources": [
         "Blasonario transalpino",
-        "Foras"
+        "Foras",
+        {
+          "label": "Mareschal de Luciane, Quelques vieux papiers des Pingon, 1893",
+          "url": "https://www.academiesavoie.org/images/memoires/serie4/Memoires_Academie_de_Savoie_serie4-tome-4.pdf",
+          "kind": "article"
+        },
+        {
+          "label": "Archives de la Savoie, 4B 2096 : quittances de 1684",
+          "url": "https://archives.savoie.fr/ark:/77293/7h1bz9p4tjsx",
+          "kind": "archive"
+        }
       ],
       "parents": [
         "ayme",
@@ -5528,7 +5588,7 @@
       "sex": "M",
       "branch": "savoy",
       "occupation": "Baron de Cusy ; chevalier des Abeilles",
-      "summary": "Il naît le 22 août 1624 et meurt le 10 janvier 1699. Il est baron de Cusy et chevalier des Abeilles. Il est le fils d’Aymé de Pingon et de Suzanne de Montmayeur, et le frère de Jacques-Sylvestre. Le mémoire de Cusy, feuillet 191v, le nomme avec Claude-Marine.",
+      "summary": "Il naît le 22 août 1624 et meurt le 10 janvier 1699. Il est baron de Cusy et chevalier des Abeilles. Il est le fils d’Aymé de Pingon et de Suzanne de Montmayeur, et le frère de Jacques-Sylvestre. Le mémoire de Cusy, feuillet 191v, le nomme avec Claude-Marine.\n\nLe 15 septembre 1689, à Cusy, son frère délivre au « baron de St Ours » un passeport qui le recommande comme « Académicien de l’Académie Royale ». Par testament du 31 mars 1694, il institue l’ordre de Malte héritier, à charge d’une commanderie de Saint-Joseph à Cusy ; un arrêt de 1702 donne la succession à Marie de Montmayeur.",
       "tags": [
         "Cusy",
         "1624",
@@ -5543,7 +5603,22 @@
       "sources": [
         "Montpellier, BIU médecine, H 97, pièce 27-23, mémoire de la maison de Cusy envoyé à Guichenon, vers 1660.",
         "Blasonario transalpino",
-        "Foras"
+        "Foras",
+        {
+          "label": "Archives de la Savoie, SA 24 : testament de Claude-Eugène, imprimé, en ligne",
+          "url": "https://archives.savoie.fr/ark:/77293/jn4c6xpr53gd",
+          "kind": "archive"
+        },
+        {
+          "label": "Archives de la Savoie, SA 51 et 10F 244 : procès de la succession",
+          "url": "https://archives.savoie.fr/ark:/77293/031htrvf5nc8",
+          "kind": "archive"
+        },
+        {
+          "label": "Mareschal de Luciane, Quelques vieux papiers des Pingon, 1893",
+          "url": "https://www.academiesavoie.org/images/memoires/serie4/Memoires_Academie_de_Savoie_serie4-tome-4.pdf",
+          "kind": "article"
+        }
       ],
       "parentLinks": [
         {
