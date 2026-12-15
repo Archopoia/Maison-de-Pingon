@@ -60,3 +60,5 @@ Détail ouvert / extrait : [`round3-catalogues-2026-12-14.md`](round3-catalogues
 | Claude « Janin dit Pigoz », Béligneux | fenêtre 1575–1625, index | Surnom, ailleurs dans l’Ain |
 | Recteur Pingon de la chapelle Saint-Claude, Aranc | 1791, extrait | Sans prénom. L'histoire de 1655 fait de Saint-Claude une fondation Savey. Qu’il tienne le bénéfice d’une autre famille est une inférence |
 | Syndic Pingonis, compte de Chambéry | 23 novembre 1458 – 23 novembre 1459, extrait | Prénom non lu. Même homme que le syndic du Parlamento sabaudo : tradition familiale |
+| Antoine-Louis de Pingon, fils de feu Louis, chevalier des Saints-Maurice-et-Lazare, × Isabelle d’Espiard 1607 | 1605–1632, AD Savoie 2B 12817, 189Edépôt 882, 10F 116 ; voir ad-savoie-pingon-2026-12-15.md | Le père Louis n’est pas identifié. Pas versé |
+| Humberte-Philiberte de Pingon × Jean-François de Buttet | 1560, AD Savoie 50J 2 | Place dans la maison non établie. Pas versée |
