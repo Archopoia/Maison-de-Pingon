@@ -5588,7 +5588,7 @@
       "sex": "M",
       "branch": "savoy",
       "occupation": "Baron de Cusy ; chevalier des Abeilles",
-      "summary": "Il naît le 22 août 1624 et meurt le 10 janvier 1699. Il est baron de Cusy et chevalier des Abeilles. Il est le fils d’Aymé de Pingon et de Suzanne de Montmayeur, et le frère de Jacques-Sylvestre. Le mémoire de Cusy, feuillet 191v, le nomme avec Claude-Marine.\n\nLe 15 septembre 1689, à Cusy, son frère délivre au « baron de St Ours » un passeport qui le recommande comme « Académicien de l’Académie Royale ». Par testament du 31 mars 1694, il institue l’ordre de Malte héritier, à charge d’une commanderie de Saint-Joseph à Cusy ; un arrêt de 1702 donne la succession à Marie de Montmayeur.",
+      "summary": "Il naît le 22 août 1624 et meurt le 10 janvier 1699. Il est baron de Cusy et chevalier des Abeilles. Il est le fils d’Aymé de Pingon et de Suzanne de Montmayeur, et le frère de Jacques-Sylvestre. Le mémoire de Cusy, feuillet 191v, le nomme avec Claude-Marine.\n\nLe 15 septembre 1689, à Cusy, son frère délivre au « baron de St Ours » un passeport qui le recommande comme « Académicien de l’Académie Royale ». Par testament du 31 mars 1694, il institue l’ordre de Malte héritier, à charge d’une commanderie de Saint-Joseph à Cusy ; un arrêt de 1702 donne la succession à Marie de Montmayeur. En janvier 1699 [?], un procès-verbal ouvre son testament solennel au château de Cusy. Le 1er avril 1703, à Naples, cinq jurisconsultes consultent pour l’ordre de Malte dans cette succession.",
       "tags": [
         "Cusy",
         "1624",
@@ -5606,6 +5606,11 @@
         "Foras",
         {
           "label": "Archives de la Savoie, SA 24 : testament de Claude-Eugène, imprimé, en ligne",
+          "url": "https://archives.savoie.fr/ark:/77293/jn4c6xpr53gd",
+          "kind": "archive"
+        },
+        {
+          "label": "Consultation napolitaine du 1er avril 1703, dans SA 24",
           "url": "https://archives.savoie.fr/ark:/77293/jn4c6xpr53gd",
           "kind": "archive"
         },

@@ -11,7 +11,7 @@ Réponse à la demande du 23 novembre 2026. Dossier traité par Dott.ssa Luisa G
 - Le manuscrit *Hic vita mea* n’est pas aux Archives d’État. Il est imprimé dans l’*Arrêt de la royale chambre des comptes…* (Turin, Mairesse, 1779). La fin de l’imprimé doit dire qui l’a présenté à la Chambre. Gallica : <https://gallica.bnf.fr/ark:/12148/bpt6k1505128b/f62.item.r=Pingon>.
 - Pingon et Pignone : « extrême prudence » avant de supposer une ascendance commune (lieux très éloignés, armes différentes).
 - Foras, *Armorial et nobiliaire*, t. IV, article Pingon, recommandé.
-- Reproductions : photos personnelles gratuites en salle ; commandes par formulaire (<https://archiviodistatotorino.cultura.gov.it/richiesta-di-riproduzione/>), devis sous 30 jours.
+- Reproductions : photos personnelles gratuites en salle ; commandes par formulaire (<https://archiviodistatotorino.cultura.gov.it/richiesta-di-riproduzione/>), devis sous 30 jours. Accès aux salles : <https://archiviodistatotorino.cultura.gov.it/aggiornamento-accesso-sale-studio/>. Salle virtuelle : <https://archiviodistatotorino.cultura.gov.it/sala-di-studio-virtuale/>.
 
 ## Ce que l’inventaire « Storie generali » liste au nom de Pingon (lu le 15 décembre 2026)
 
