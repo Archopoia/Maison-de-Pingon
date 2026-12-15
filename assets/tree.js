@@ -173,6 +173,23 @@
       .replaceAll('"', "&quot;");
   }
 
+  function leadCap(text) {
+    return String(text || "").replace(/^(\p{Ll})/u, (ch) => ch.toLocaleUpperCase("fr"));
+  }
+
+  function linkedText(raw, personId) {
+    const text = String(raw || "").trim();
+    if (!text) return "";
+    const label = escapeHtml(leadCap(readableLabel(text)));
+    let hit = window.PingonCite.resolve(text);
+    if (!hit && personId && /fiche/i.test(text)) {
+      hit = { href: `personnes.html#${personId}`, external: false };
+    }
+    if (!hit || !hit.href) return label;
+    const attrs = hit.external ? ` target="_blank" rel="noopener noreferrer"` : "";
+    return `<a href="${escapeHtml(hit.href)}"${attrs}>${label}</a>`;
+  }
+
   function displayName(p) {
     if (!p) return "";
     const given = String(p.given || "").trim();
@@ -885,28 +902,28 @@
     if (!birthText(p) && anchor) {
       rows.push([tr("Repère"), anchor, "", p.dateNote || ""]);
     } else {
-      rows.push([tr("Naissance"), birthText(p) || "—", places.birth || "", tr("La fiche")]);
+      rows.push([tr("Naissance"), birthText(p) || "—", places.birth || "", "La fiche"]);
     }
     const refined = (audit().refine || {})[p.id];
     rows.push([
       tr("Décès"),
       deathText(p) || "-",
       places.death || "",
-      readableLabel(refined ? refined.note : tr("La fiche")),
+      refined ? refined.note : "La fiche",
     ]);
     marriagesOf(p).forEach((union) => {
       rows.push([
         tr("Mariage"),
         union.date ? D.formatDate(union.date) : "—",
         [union.place, union.otherName].filter(Boolean).join(" · "),
-        readableLabel(union.source || ""),
+        union.source || "",
       ]);
     });
     ((audit().cardEvents || {})[p.id] || []).forEach((item) => {
-      rows.push([D.speakEvent(item.label, item.date, item.place), "", "", readableLabel(item.source || "")]);
+      rows.push([D.speakEvent(item.label, item.date, item.place), "", "", item.source || ""]);
     });
     const cal = (audit().calendar || {})[p.id];
-    if (cal) rows.push([tr("Calendrier"), D.formatDate(cal.gregorian), "", readableLabel(cal.note)]);
+    if (cal) rows.push([tr("Calendrier"), D.formatDate(cal.gregorian), "", cal.note || ""]);
     return rows;
   }
 
@@ -920,7 +937,7 @@
     const items = list
       .map((entry) => {
         const status = STATUS_LABEL[entry.status] || entry.status;
-        return `<li><button type="button" data-goto="${escapeHtml(entry.id)}">${escapeHtml(entry.name)}</button> <span class="status-pill" data-status="${escapeHtml(entry.status)}">${escapeHtml(tr(status))}</span><span class="link-note">${escapeHtml(readableLabel(entry.source))}</span></li>`;
+        return `<li><button type="button" data-goto="${escapeHtml(entry.id)}">${escapeHtml(entry.name)}</button> <span class="status-pill" data-status="${escapeHtml(entry.status)}">${escapeHtml(tr(status))}</span><span class="link-note">${linkedText(entry.source)}</span></li>`;
       })
       .join("");
     return `<p class="section-title">${title}</p><ul class="rel-list">${items}</ul>`;
@@ -940,7 +957,7 @@
         ? "L’arrêt de 1779 retient cette continuité. Ce jalon n’est pas une personne."
         : "La lignée se poursuit. Ce jalon n’est pas une personne."))}</p>
       <div class="pill-list"><span class="status-pill" data-status="${escapeHtml(bridge.status)}">${escapeHtml(tr(STATUS_LABEL[bridge.status] || bridge.status))}</span></div>
-      <p class="summary">${escapeHtml(bridge.source)}</p>
+      <p class="summary">${linkedText(bridge.source)}</p>
       ${bridge.from ? `<p class="section-title">${escapeHtml(tr("De"))}</p>
       <ul class="rel-list"><li><button type="button" data-goto="${escapeHtml(bridge.from)}">${escapeHtml(from ? displayName(from) : bridge.from)}</button></li></ul>` : ""}
       ${bridge.to ? `<p class="section-title">${escapeHtml(tr("Vers"))}</p>
@@ -986,35 +1003,39 @@
     const facts = factRows(p)
       .map(
         ([event, date, place, source]) =>
-          `<tr><th>${escapeHtml(event)}</th><td>${escapeHtml(date)}</td><td>${escapeHtml(place)}</td><td>${escapeHtml(source)}</td></tr>`
+          `<tr><th>${escapeHtml(event)}</th><td>${escapeHtml(date)}</td><td>${escapeHtml(place)}</td><td>${linkedText(source, p.id)}</td></tr>`
       )
       .join("");
-    const conflictHtml = conflicts
-      .map(
-        (item) =>
-          `<p class="section-title">${escapeHtml(readableLabel(item.question))}</p><ul class="rel-list">${item.variants
-            .map(
-              (variant) =>
-                `<li><strong>${escapeHtml(readableLabel(D.formatDate(variant.value)))}</strong>. ${escapeHtml(readableLabel(variant.where))}</li>`
-            )
-            .join("")}</ul>`
-      )
-      .join("");
+    const citedDates = conflicts
+      .flatMap((item) => item.variants.map((variant) => window.PingonCite.dateVariant(variant, p.id)))
+      .filter(Boolean);
+    const conflictHtml = citedDates.length
+      ? `<p class="section-title">${escapeHtml(tr("Dates relevées dans les sources"))}</p><ul class="rel-list">${citedDates
+          .map((variant) => {
+            const when = escapeHtml(readableLabel(D.formatDate(variant.value) || variant.value));
+            const label = escapeHtml(leadCap(readableLabel(variant.label)));
+            const attrs = variant.external ? ` target="_blank" rel="noopener noreferrer"` : "";
+            return `<li><strong>${when}</strong>. <a href="${escapeHtml(variant.href)}"${attrs}>${label}</a></li>`;
+          })
+          .join("")}</ul>`
+      : "";
     const hrefOf = (url) => {
       if (!url) return null;
       if (/^https?:\/\//i.test(url) || url.startsWith("mailto:")) return url;
       return url;
     };
-    const leadCap = (text) => String(text || "").replace(/^(\p{Ll})/u, (ch) => ch.toLocaleUpperCase("fr"));
     const sourceHtml = (sources) => {
       if (!sources || !sources.length) return "";
       const items = sources
         .map((s) => {
-          if (typeof s === "string") return `<li>${escapeHtml(leadCap(readableLabel(s)))}</li>`;
-          const label = escapeHtml(leadCap(readableLabel(s.label || s.title || "Source")));
+          const raw = typeof s === "string" ? s : s.label || s.title || "Source";
+          const label = escapeHtml(leadCap(readableLabel(raw)));
           const kind = s.kind ? `<span class="src-kind">${escapeHtml(s.kind)}</span>` : "";
-          const url = hrefOf(s.url);
-          if (url) return `<li>${kind}<a href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer">${label}</a></li>`;
+          const hit = s.url ? { href: hrefOf(s.url), external: /^https?:\/\//i.test(s.url) } : window.PingonCite.resolve(raw);
+          if (hit && hit.href) {
+            const attrs = hit.external ? ` target="_blank" rel="noopener noreferrer"` : "";
+            return `<li>${kind}<a href="${escapeHtml(hit.href)}"${attrs}>${label}</a></li>`;
+          }
           return `<li>${kind}${label}</li>`;
         })
         .join("");

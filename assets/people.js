@@ -100,22 +100,30 @@
     return String(text || "").replace(/^(\p{Ll})/u, (ch) => ch.toLocaleUpperCase("fr"));
   }
 
+  function sourceLink(raw) {
+    const text = String(raw || "").trim();
+    if (!text) return "";
+    const label = escapeHtml(leadCap(readableLabel(text)));
+    const hit = window.PingonCite.resolve(text);
+    if (!hit || !hit.href) return label;
+    const attrs = hit.external ? ` target="_blank" rel="noopener noreferrer"` : "";
+    return `<a href="${escapeHtml(hit.href)}"${attrs}>${label}</a>`;
+  }
+
   function sourcesHtml(sources) {
     if (!sources || !sources.length) return "";
     const items = sources
       .map((s) => {
-        if (typeof s === "string") {
-          const shown = s === "Arrêt 1779 OCR / preuve Malte 1560"
-            ? tr("Arrêt de 1779 et preuve de Malte, 1560")
-            : s === "à sourcer"
-              ? tr("Source encore à trouver")
-              : leadCap(readableLabel(s));
-          return `<li>${escapeHtml(shown)}</li>`;
-        }
-        const label = escapeHtml(leadCap(readableLabel(s.label || s.title || "Source")));
-        const url = s.url ? String(s.url) : "";
-        if (url) {
-          return `<li><a href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer">${label}</a></li>`;
+        const raw = typeof s === "string" ? s : s.label || s.title || "Source";
+        const shown = raw === "à sourcer" ? tr("Source encore à trouver") : leadCap(readableLabel(raw));
+        const label = escapeHtml(shown);
+        const explicit = typeof s === "object" && s.url ? String(s.url) : "";
+        const hit = explicit
+          ? { href: explicit, external: /^https?:\/\//i.test(explicit) }
+          : window.PingonCite.resolve(raw);
+        if (hit && hit.href) {
+          const attrs = hit.external ? ` target="_blank" rel="noopener noreferrer"` : "";
+          return `<li><a href="${escapeHtml(hit.href)}"${attrs}>${label}</a></li>`;
         }
         return `<li>${label}</li>`;
       })
@@ -281,7 +289,7 @@
           .map(
             (e) =>
               `<li>${escapeHtml(D.speakEvent(e.label, e.date, e.place))}${
-                e.source ? ` <span class="muted">(${escapeHtml(readableLabel(e.source))})</span>` : ""
+                e.source ? ` <span class="muted">(${sourceLink(e.source)})</span>` : ""
               }</li>`
           )
           .join("")}</ul>`

@@ -223,7 +223,13 @@
     text = text.replace(/[Cc]hez l’arbre de /g, (m) => (m[0] === "C" ? "Dans l’arbre de " : "dans l’arbre de "));
     text = text.replace(/le lien les parents indiqués/g, "le lien indiqué par les parents");
     text = text.replace(/lecture du BMS 1789/g, "lecture des registres paroissiaux de 1789");
-    text = text.replace(/privilégié dans la fiche - acte/g, "retenu sur la fiche");
+    text = text.replace(/,?\s*privilégié dans la fiche\s*-?\s*acte/g, "");
+    text = text.replace(/,?\s*privilégié\b/g, "");
+    text = text.replace(/,?\s*en regard\b/g, "");
+    text = text.replace(/,?\s*non substitué[^.]*/g, "");
+    text = text.replace(/,?\s*non retenu\b[^.]*/g, "");
+    text = text.replace(/\bretenu sur la fiche\b/g, "");
+    text = text.replace(/C’est le lien retenu pour le dessin\.?/g, "");
     text = text.replace(/l’arbre de Lucile et l’arbre de Dubreuil, si/g, "L’arbre de Lucile et celui de Dubreuil le rattachent");
     text = text.replace(/l’arbre de Faust ne rattache pas Joseph à Claude ; L’arbre de Lucile/g, "L’arbre de Faust ne rattache pas Joseph à Claude. L’arbre de Lucile");
     text = text.replace(/pas une naissance/g, "c’est l’année du mariage");
@@ -231,8 +237,8 @@
     text = text.replace(/cité, non vu/g, "on le cite. L’acte n’a pas été revu");
     text = text.replace(/suite AD Vieu/g, "registres de Vieu");
     text = text.replace(/fiche abrégée/g, "la fiche, en abrégé");
-    text = text.replace(/fiche, fourchette conservée/g, "La fiche garde les deux années");
-    text = text.replace(/fourchette conservée/g, "les deux années sont gardées");
+    text = text.replace(/fiche, fourchette conservée/g, "La fiche");
+    text = text.replace(/fourchette conservée/g, "les deux années");
     text = text.replace(/arbres colligés/g, "arbres en ligne");
     text = text.replace(/captures d’arbres colligés/g, "pages d’arbres en ligne");
     text = text.replace(/\bBMS\b/g, "registres paroissiaux");
