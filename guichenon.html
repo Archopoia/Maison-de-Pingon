@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<script>
+window.PingonLang = (function () {
+  var q = new URLSearchParams(location.search).get("lang");
+  var lang = q === "en" ? "en" : "fr";
+  document.documentElement.lang = lang;
+  if (lang === "en") document.documentElement.setAttribute("data-lang-loading", "en");
+  if (lang === "en") setTimeout(function () { document.documentElement.removeAttribute("data-lang-loading"); }, 4000);
+  function href(target) {
+    var u = new URL(location.href);
+    if (target === "fr") u.searchParams.delete("lang");
+    else u.searchParams.set("lang", "en");
+    return u.pathname + u.search + u.hash;
+  }
+  function go(ev, target) {
+    if (ev) ev.preventDefault();
+    location.href = href(target);
+    return false;
+  }
+  return { lang: lang, href: href, go: go };
+})();
+</script>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Papiers de Guichenon · Maison de Pingon</title>
+<meta name="description" content="Mémoire de Cusy vers 1660, questionnaire de Guichenon en 1663, poèmes funèbres et arbre du référendaire. Montpellier, BIU médecine, H 97." />
+<meta name="robots" content="index,follow,max-image-preview:large" />
+<meta name="author" content="Maison de Pingon" />
+<meta name="theme-color" content="#1e3d6e" />
+<link rel="canonical" href="https://archopoia.github.io/Maison-de-Pingon/guichenon.html" />
+<link rel="icon" type="image/svg+xml" href="pieces/aesthetics/Blason_famille_Pingon.svg" />
+<meta property="og:title" content="Papiers de Guichenon · Maison de Pingon" />
+<meta property="og:description" content="Quatre pièces de Montpellier, H 97, lues sur les images : mémoire de Cusy, questionnaire, poèmes, arbre." />
+<meta property="og:url" content="https://archopoia.github.io/Maison-de-Pingon/guichenon.html" />
+<meta property="og:image" content="https://archopoia.github.io/Maison-de-Pingon/pieces/aesthetics/blason-pingon-commons-500.png" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650&family=IBM+Plex+Sans:wght@400;500;650&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/site.css" />
+</head>
+<body>
+<a class="skip-link" href="#contenu">Aller au contenu</a>
+<header class="site-header">
+ <div class="wrap inner">
+ <a class="brand" href="monographie.html#antiquite">Maison de Pingon</a>
+  <nav class="nav" aria-label="Principal">
+ <a href="monographie.html">Histoire</a>
+ <a href="arbre.html">Arbre</a>
+ <a href="branches.html">Branches</a>
+ <a href="chapitres.html">Chapitres</a>
+ <a href="recherche.html">Archive</a>
+  <span class="lang-switch" role="navigation">
+ <a data-lang="fr" hreflang="fr" lang="fr" href="" onclick="return PingonLang.go(event,'fr')" aria-current="true">FR</a>
+ <a data-lang="en" hreflang="en" lang="en" href="" onclick="return PingonLang.go(event,'en')">EN</a>
+ </span>
+</nav>
+ </div>
+</header>
+
+<section class="hero">
+ <div class="wrap">
+ <h1>Les papiers de Guichenon sur Pingon</h1>
+ <p class="lede">Quatre pièces du fonds Samuel Guichenon, Montpellier, bibliothèque universitaire de médecine, manuscrit H 97. Le mémoire de la maison de Cusy, vers 1660, pose la souche à Aix. Les images ci-dessous sont les feuillets lus.</p>
+ </div>
+</section>
+
+<main id="contenu" class="wrap prose">
+
+<h2 id="quatre">Ce que sont les quatre pièces</h2>
+<p>La pièce 27-23, feuillets 174 à 204, est un mémoire écrit à la première personne, vers 1660. L’auteur cite « Monsieur de Guichenon » à la troisième personne. C’est la maison de Cusy qui envoie ce cahier. La pièce 27-21 est le questionnaire que Guichenon signe à Bourg le 10 juillet 1663, et la réponse de la famille, écrite après le 16 septembre 1663. La pièce 16-428 est un arbre d’une page, « dressée par le référendaire Pingon, baron de Cusy ». La pièce 27-22 réunit les poèmes funèbres pour Claudine-Philiberte de Pingon, par son mari Louis de Sales.</p>
+<p>La lecture des images est du 14 décembre 2026. Le mémoire est une écriture de la maison. Il cite le livre vert de Turin, l’archive de Cusy et une carte en parchemin.</p>
+<p class="src"><a href="https://mirador.scdi-montpellier.fr/?idmanifest=7064">Visionneuse, 27-23</a> · <a href="https://ged.scdi-montpellier.fr/florabium45/rest/bium/iiif/presentation/ark:/85504/0127064/manifest.json">manifeste IIIF 7064</a> · <a href="https://mirador.scdi-montpellier.fr/?idmanifest=7062">Visionneuse, 27-21</a> · <a href="https://ged.scdi-montpellier.fr/florabium45/rest/bium/iiif/presentation/ark:/85504/0127062/manifest.json">manifeste 7062</a> · <a href="https://mirador.scdi-montpellier.fr/?idmanifest=7063">Visionneuse, 27-22</a> · <a href="https://ged.scdi-montpellier.fr/florabium45/rest/bium/iiif/presentation/ark:/85504/0127063/manifest.json">manifeste 7063</a> · <a href="https://mirador.scdi-montpellier.fr/?idmanifest=6206">Visionneuse, 16-428</a> · <a href="https://ged.scdi-montpellier.fr/florabium45/rest/bium/iiif/presentation/ark:/85504/0126206/manifest.json">manifeste 6206</a> · <a href="recherche.html#guichenon-folios">les mêmes pages dans l’Archive</a></p>
+
+<h2 id="aix">Aix, dans les mots de la maison</h2>
+<p>Le feuillet 175 nomme le premier ancêtre. « Messire Henry de Pingon chevalier est le premier qui se trouve par tiltre avoir esté chevalier et citoyen d’Aix en Provence de l’an 1225. Ses armes estoient d’azur a une fasce d’or. » Le feuillet 177v écrit « Bermond de Pingon chevallier et consul de la ville d’Aix en Provence ». L’arbre d’une page, pièce 16-428, ouvre par « Pierre de Pingon venu de Provence en la Cour de Savoye ». Trois phrases, trois pièces, une même souche. C’est une source familiale du XVIIe siècle, indépendante de l’arrêt de 1779, et elle la soutient.</p>
+<p>Au feuillet 167 du questionnaire, la famille rattache le chancelierat de Guillaume en Savoie à « une ancienne carte genealogique escritte en parchemin, et par un livre d’inventaire qui est dans l’archive de Cusy », et à l’archive ducale de Nice. La maison de Pingon est originaire d’Aix en Provence, depuis Henry, chevalier et citoyen d’Aix, en 1225.</p>
+<p class="src"><a href="#f175r">f. 175</a> · <a href="#f177v">f. 177v</a> · <a href="#f223r">16-428</a> · <a href="#f167r">27-21, f. 167</a> · <a href="monographie.html#antiquite">l'histoire</a></p>
+
+<h2 id="branches-nommees">Les branches que la maison nomme</h2>
+<p>Au feuillet 196v, la maison nomme ses branches : la Provence, les barons de Cusy, les seigneurs de Moûtiers en Tarentaise, les citoyens d’Annecy, puis La Motte et Prengin, « cinquiesme famille ». Les chapelles du mémoire sont Saint-Dominique à Chambéry, Saint-Pierre-Martyr à Aix, Saint-Georges à Cusy, et l’église de La Motte. La cadette d’Aranc se lit sur l’arbre, en pointillé, de 1437 à 1644.</p>
+<p class="src"><a href="#f196v">f. 196v</a> · <a href="monographie.html#ponts-aranc">la lignée d’Aranc</a> · <a href="arbre.html#pont-1437-1644">l’arbre</a></p>
+
+<h2 id="christophle">Christophle, Jeanne Bolomier, Symond</h2>
+<p>Le feuillet 181v dit que Christophle de Pingon épouse le 5 novembre 1406 Jeanne Bolomier, « de Pencin en Bugey ». Pencin est Poncin. Leur fils Symond est procureur fiscal général en Piémont. Il succède à Louis de Menthon en 1449. Le livre vert des fidélités de Turin le nomme aux feuillets 99 et 88. Il épouse Ysabelle de Carrion, de Chambéry, le 3 janvier 1442. Leur fille Adriane épouse Claude du Colombier le 4 août 1471.</p>
+<p>Le Simondus « de Poncieto » du 11 février 1465 est ce Symond, par la mère, de Pencin. Christophle, Jeanne et Adriane sont dans l’arbre selon le mémoire, vers 1660. Christophle est le fils de Pierre Ier, déjà fils de Bermond.</p>
+<p class="src"><a href="#f181v">f. 181v</a> · <a href="arbre.html#christophle-pingon">Christophle</a> · <a href="arbre.html#jeanne-bolomier">Jeanne Bolomier</a> · <a href="arbre.html#symond-pingon-1465">Symond</a> · <a href="arbre.html#adriane-pingon">Adriane</a></p>
+
+<h2 id="humbert">Humbert, Magdelaine et Janette</h2>
+<p>Le feuillet 182 dit qu’Humbert, fils de Jean, épouse Magdelaine de la Balme le 6 mai 1452, qu’il est substitué au testament de Pierre son frère, et qu’il « n’eut qu’une fille nommée Janette », mariée le 27 février 1488 à Aymé de la Rochette. Le même feuillet donne Amed, fils de Jean, filleul du duc, chevalier de Rhodes, mort à Rhodes en 1463. L’ancienne carte généalogique écrite en parchemin le nomme. Amédée, notaire à Poncin en 1494, est un autre homme, celui des actes.</p>
+<p>Les protocoles de Turin nomment Antoine, fils de Jean, notaire, mort avant 1451. Le même feuillet écrit aussi une Anthoine, fille de Jean, mariée à N. Garret. L’Antoine des protocoles reste le notaire.</p>
+<p class="src"><a href="#f182r">f. 182</a> · <a href="arbre.html#humbert-poncin">Humbert</a> · <a href="arbre.html#amad-rhodes-1463">Amed</a> · <a href="arbre.html#amedee-poncin-1494">Amédée le notaire</a> · <a href="arbre.html#antoine-notaire-jean">Antoine le notaire</a></p>
+
+<h2 id="pierre">Pierre, ses dates, ses fils</h2>
+<p>Le mémoire marie Pierre, maître d’hôtel, le 4 juin 1432 à Girarde du Boulor, de Rouvanor. Il teste le 25 janvier 1472 et meurt en 1473. L’arbre 16-428 écrit « mort 1468 ». Les actes l’attestent de 1433 à 1467.</p>
+<p>À côté de Louis, le mémoire nomme Guid, protonotaire, Jean-Michel, protonotaire et poète, Nicod, chevalier de Rhodes, et Guillaume II, prieur de Villard-Sallet. Jean-Michel est le Giovanni Michele dont parle Piccone. Le prieuré de Villard-Sallet est celui de Guillaume II.</p>
+<p class="src"><a href="arbre.html#pierre-secretaire">Pierre le secrétaire</a> · <a href="#f184v">f. 184v, Louis II</a> · <a href="#f223r">16-428, mort 1468</a></p>
+
+<h2 id="laches">Deux bouts, et le Bugey de la maison titrée</h2>
+<p>Le feuillet 183v nomme Jean, fils d’Édouard et de N. de Bonivard, au début du XVIe siècle, dans la maison.</p>
+<p>Antoine, frère de Philibert, est chevalier de Malte en 1548. La preuve est prononcée le 18 avril 1549. Il est enseveli à Saint-Dominique de Chambéry. Le martyrologe le date de 1551. Il est de La Motte, frère de Philibert.</p>
+<p>Le contrat de mariage de Philibert est signé à La Bastie-sur-Cerdon le 23 avril 1560. Pierre-Marie y est prieur de Nantua. L’arbre 16-428 écrit prieur de Chisne. Ce sont des attaches de la maison titrée au Bugey, près de Poncin et de Cerdon.</p>
+<p class="src"><a href="#f183v">f. 183v</a> · <a href="#f184v">f. 184v</a> · <a href="arbre.html#antoine-malte-1549">Antoine de Malte</a> · <a href="arbre.html#pierre-marie-pingon">Pierre-Marie</a> · <a href="arbre.html#emmanuel-philibert">Philibert</a></p>
+
+<h2 id="lignee-arbre">La lignée, sur l’arbre</h2>
+<p>Le trait plein suit la filiation. Le trait pointillé porte la continuité de la lignée, de 1437 à 1644. La maison de Pingon est originaire d’Aix en Provence, depuis Henry, chevalier et citoyen d’Aix, en 1225.</p>
+<p class="src"><a href="monographie.html#ponts-aranc">l'histoire</a> · <a href="arbre.html">l’arbre</a> · <a href="pieces/sources/guichenon-h97-transcription-2026-12-14.md">la transcription de travail</a></p>
+
+<h2 id="feuillets">Les feuillets</h2>
+<p>Chaque image est une copie d’écran, au plus 1&nbsp;600 pixels, de la page Foli@. La page entière s’ouvre en cliquant. Montpellier, bibliothèque universitaire de médecine, Foli@ et le SCDI : réutilisation non commerciale, avec la mention de la source.</p>
+
+<div class="gallery" id="guichenon-folios">
+<figure class="proof" id="f175r"><a href="pieces/guichenon/folios/h97-27-23-f175r.jpg"><img src="pieces/guichenon/folios/h97-27-23-f175r.jpg" alt="Feuillet 175, Henry de Pingon, citoyen d’Aix en 1225" loading="lazy" /></a><figcaption>H 97, pièce 27-23, f. 175. « Henry de Pingon chevalier … citoyen d’Aix en Provence de l’an 1225. Ses armes estoient d’azur a une fasce d’or. »<br />Source : <a href="https://mirador.scdi-montpellier.fr/?idmanifest=7064">visionneuse 7064</a> · <a href="https://ged.scdi-montpellier.fr/florabium45/rest/bium/iiif/presentation/ark:/85504/0127064/manifest.json">manifeste IIIF</a></figcaption></figure>
+<figure class="proof" id="f177v"><a href="pieces/guichenon/folios/h97-27-23-f177v.jpg"><img src="pieces/guichenon/folios/h97-27-23-f177v.jpg" alt="Feuillet 177 verso, Bermond consul d’Aix" loading="lazy" /></a><figcaption>H 97, pièce 27-23, f. 177v. « Bermond de Pingon chevallier et consul de la ville d’Aix en Provence. »<br />Source : <a href="https://mirador.scdi-montpellier.fr/?idmanifest=7064">visionneuse 7064</a> · <a href="https://ged.scdi-montpellier.fr/florabium45/rest/bium/iiif/presentation/ark:/85504/0127064/manifest.json">manifeste IIIF</a></figcaption></figure>
+<figure class="proof" id="f181v"><a href="pieces/guichenon/folios/h97-27-23-f181v.jpg"><img src="pieces/guichenon/folios/h97-27-23-f181v.jpg" alt="Feuillet 181 verso, Christophle et Jeanne Bolomier" loading="lazy" /></a><figcaption>H 97, pièce 27-23, f. 181v. Christophle épouse Jeanne Bolomier de Pencin en Bugey le 5 novembre 1406. Leur fils Symond n’a qu’une fille, Adriane.<br />Source : <a href="https://mirador.scdi-montpellier.fr/?idmanifest=7064">visionneuse 7064</a> · <a href="https://ged.scdi-montpellier.fr/florabium45/rest/bium/iiif/presentation/ark:/85504/0127064/manifest.json">manifeste IIIF</a></figcaption></figure>
+<figure class="proof" id="f182r"><a href="pieces/guichenon/folios/h97-27-23-f182r.jpg"><img src="pieces/guichenon/folios/h97-27-23-f182r.jpg" alt="Feuillet 182, Humbert et Amed" loading="lazy" /></a><figcaption>H 97, pièce 27-23, f. 182. Humbert « n’eut qu’une fille nommée Janette ». Amed, chevalier de Rhodes, mort à Rhodes en 1463. Anthoine, fille de Jean, mariée à N. Garret.<br />Source : <a href="https://mirador.scdi-montpellier.fr/?idmanifest=7064">visionneuse 7064</a> · <a href="https://ged.scdi-montpellier.fr/florabium45/rest/bium/iiif/presentation/ark:/85504/0127064/manifest.json">manifeste IIIF</a></figcaption></figure>
+<figure class="proof" id="f183v"><a href="pieces/guichenon/folios/h97-27-23-f183v.jpg"><img src="pieces/guichenon/folios/h97-27-23-f183v.jpg" alt="Feuillet 183 verso, Jean fils d’Édouard" loading="lazy" /></a><figcaption>H 97, pièce 27-23, f. 183v. Édouard et N. de Bonivard ont un fils Jean.<br />Source : <a href="https://mirador.scdi-montpellier.fr/?idmanifest=7064">visionneuse 7064</a> · <a href="https://ged.scdi-montpellier.fr/florabium45/rest/bium/iiif/presentation/ark:/85504/0127064/manifest.json">manifeste IIIF</a></figcaption></figure>
+<figure class="proof" id="f184v"><a href="pieces/guichenon/folios/h97-27-23-f184v.jpg"><img src="pieces/guichenon/folios/h97-27-23-f184v.jpg" alt="Feuillet 184 verso, Louis II et Françoise de Chabeu" loading="lazy" /></a><figcaption>H 97, pièce 27-23, f. 184v. Louis II, né en juin 1483, épouse Françoise de Chabeu le 18 janvier 1524, teste le 20 mars 1534, meurt le 9 février 1539 à Pingon, enseveli à La Motte. Le mémoire cite Monsieur de Guichenon à la troisième personne.<br />Source : <a href="https://mirador.scdi-montpellier.fr/?idmanifest=7064">visionneuse 7064</a> · <a href="https://ged.scdi-montpellier.fr/florabium45/rest/bium/iiif/presentation/ark:/85504/0127064/manifest.json">manifeste IIIF</a></figcaption></figure>
+<figure class="proof" id="f196v"><a href="pieces/guichenon/folios/h97-27-23-f196v.jpg"><img src="pieces/guichenon/folios/h97-27-23-f196v.jpg" alt="Feuillet 196 verso, liste des branches" loading="lazy" /></a><figcaption>H 97, pièce 27-23, f. 196v. Provence, Cusy, Moûtiers, Annecy, puis La Motte et Prengin, « cinquiesme famille ».<br />Source : <a href="https://mirador.scdi-montpellier.fr/?idmanifest=7064">visionneuse 7064</a> · <a href="https://ged.scdi-montpellier.fr/florabium45/rest/bium/iiif/presentation/ark:/85504/0127064/manifest.json">manifeste IIIF</a></figcaption></figure>
+<figure class="proof" id="f170r"><a href="pieces/guichenon/folios/h97-27-22-f170r.jpg"><img src="pieces/guichenon/folios/h97-27-22-f170r.jpg" alt="Feuillet 170, ode funèbre, Pingonia" loading="lazy" /></a><figcaption>H 97, pièce 27-22, f. 170. Ode funèbre de Louis de Sales pour Claudine-Philiberte. Le latin écrit « Pingoniam ».<br />Source : <a href="https://mirador.scdi-montpellier.fr/?idmanifest=7063">visionneuse 7063</a> · <a href="https://ged.scdi-montpellier.fr/florabium45/rest/bium/iiif/presentation/ark:/85504/0127063/manifest.json">manifeste IIIF</a></figcaption></figure>
+<figure class="proof" id="f166r"><a href="pieces/guichenon/folios/h97-27-21-f166r.jpg"><img src="pieces/guichenon/folios/h97-27-21-f166r.jpg" alt="Feuillet 166, questionnaire signé Guichenon" loading="lazy" /></a><figcaption>H 97, pièce 27-21, f. 166. « A Bourg le 10e de julhet 1663 signé Guichenon. » C’est le questionnaire de Guichenon.<br />Source : <a href="https://mirador.scdi-montpellier.fr/?idmanifest=7062">visionneuse 7062</a> · <a href="https://ged.scdi-montpellier.fr/florabium45/rest/bium/iiif/presentation/ark:/85504/0127062/manifest.json">manifeste IIIF</a></figcaption></figure>
+<figure class="proof" id="f167r"><a href="pieces/guichenon/folios/h97-27-21-f167r.jpg"><img src="pieces/guichenon/folios/h97-27-21-f167r.jpg" alt="Feuillet 167, carte en parchemin et inventaire de Cusy" loading="lazy" /></a><figcaption>H 97, pièce 27-21, f. 167. La famille répond : le chancelierat de Guillaume n’a d’autre preuve qu’« une ancienne carte genealogique escritte en parchemin » et l’inventaire de l’archive de Cusy, renvoyé à l’archive ducale de Nice.<br />Source : <a href="https://mirador.scdi-montpellier.fr/?idmanifest=7062">visionneuse 7062</a> · <a href="https://ged.scdi-montpellier.fr/florabium45/rest/bium/iiif/presentation/ark:/85504/0127062/manifest.json">manifeste IIIF</a></figcaption></figure>
+<figure class="proof" id="f223r"><a href="pieces/guichenon/folios/h97-16-428-f223r.jpg"><img src="pieces/guichenon/folios/h97-16-428-f223r.jpg" alt="Arbre d’une page, pièce 16-428" loading="lazy" /></a><figcaption>H 97, pièce 16-428, f. 223. « Genealogie de la Maison de Pingon dressée par le Refferendaire Pingon Baron de Cusy. » « Pierre de Pingon venu de Provence. » Pierre y meurt en 1468. L’arbre confond deux Jean du mémoire.<br />Source : <a href="https://mirador.scdi-montpellier.fr/?idmanifest=6206">visionneuse 6206</a> · <a href="https://ged.scdi-montpellier.fr/florabium45/rest/bium/iiif/presentation/ark:/85504/0126206/manifest.json">manifeste IIIF</a></figcaption></figure>
+</div>
+
+<h2 id="imprimes">Les imprimés déjà cités, page à page</h2>
+<p>Là où la page publique existe, le lien ouvre la vue, pas seulement le volume. Gremaud est une transcription HTML, pas un cliché du parchemin. L’armorial de Bresse est la page 518 sur HathiTrust. L’arrêt de 1779 est sur Gallica et sur Internet Archive. La colonne 579 des <em>Historiae Patriae Monumenta</em> est le volume ouvert pour Simondus de Poncieto.</p>
+<p class="src"><a href="https://gallica.bnf.fr/ark:/12148/bpt6k1505128b">Arrêt de 1779, Gallica</a> · <a href="https://archive.org/details/VEAE082423">le même, Internet Archive</a> · <a href="https://babel.hathitrust.org/cgi/pt?id=mdp.39015025953632&amp;seq=538&amp;view=1up">Armorial de Bresse, p. 518</a> · <a href="https://archive.org/details/HistoriaePatriaeMonumenta2">Historiae Patriae Monumenta, t. II</a> · <a href="https://www.shsr.ch/mdr/MDR39_02.html">Gremaud, Vallais, t. VIII, p. 339</a></p>
+
+</main>
+<footer class="site-footer">
+ <div class="wrap">Suite de l'<a href="monographie.html#antiquite">histoire</a> · <a href="recherche.html#guichenon">Archive</a> · <a href="chapitres.html#aix">Aix</a> · <a href="arbre.html">arbre</a>.</div>
+</footer>
+<script src="assets/i18n.js"></script>
+<script src="assets/site-ux.js" defer></script>
+</body>
+</html>

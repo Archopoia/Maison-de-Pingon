@@ -1,0 +1,477 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<script>
+window.PingonLang = (function () {
+  var q = new URLSearchParams(location.search).get("lang");
+  var lang = q === "en" ? "en" : "fr";
+  document.documentElement.lang = lang;
+  if (lang === "en") document.documentElement.setAttribute("data-lang-loading", "en");
+  if (lang === "en") setTimeout(function () { document.documentElement.removeAttribute("data-lang-loading"); }, 4000);
+  function href(target) {
+    var u = new URL(location.href);
+    if (target === "fr") u.searchParams.delete("lang");
+    else u.searchParams.set("lang", "en");
+    return u.pathname + u.search + u.hash;
+  }
+  function go(ev, target) {
+    if (ev) ev.preventDefault();
+    location.href = href(target);
+    return false;
+  }
+  return { lang: lang, href: href, go: go };
+})();
+</script>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Archive · Maison de Pingon</title>
+<meta name="description" content="Archive de la Maison de Pingon : pièces, PDF et captures sourcées." />
+<meta name="robots" content="index,follow,max-image-preview:large" />
+<meta name="author" content="Maison de Pingon" />
+<meta name="theme-color" content="#1e3d6e" />
+<link rel="canonical" href="https://archopoia.github.io/Maison-de-Pingon/recherche.html" />
+<link rel="alternate" hreflang="fr" href="https://archopoia.github.io/Maison-de-Pingon/recherche.html" />
+<link rel="icon" type="image/svg+xml" href="pieces/aesthetics/Blason_famille_Pingon.svg" />
+<link rel="apple-touch-icon" href="pieces/aesthetics/blason-pingon-commons-500.png" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Maison de Pingon" />
+<meta property="og:locale" content="fr_FR" />
+<meta property="og:title" content="Archive · Maison de Pingon" />
+<meta property="og:description" content="Archive de la Maison de Pingon : pièces, PDF et captures sourcées." />
+<meta property="og:url" content="https://archopoia.github.io/Maison-de-Pingon/recherche.html" />
+<meta property="og:image" content="https://archopoia.github.io/Maison-de-Pingon/pieces/aesthetics/blason-pingon-commons-500.png" />
+<meta property="og:image:alt" content="Blason de la Maison de Pingon" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="Archive · Maison de Pingon" />
+<meta name="twitter:description" content="Archive de la Maison de Pingon : pièces, PDF et captures sourcées." />
+<meta name="twitter:image" content="https://archopoia.github.io/Maison-de-Pingon/pieces/aesthetics/blason-pingon-commons-500.png" />
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://archopoia.github.io/Maison-de-Pingon/#website","name":"Maison de Pingon","url":"https://archopoia.github.io/Maison-de-Pingon/","description":"Maison de Pingon : histoire familiale sourcée - souche aixoise, Aranc, Cusy–Prangin, arbre, personnes et archive des pièces.","inLanguage":"fr","publisher":{"@id":"https://archopoia.github.io/Maison-de-Pingon/#org"}},{"@type":"Organization","@id":"https://archopoia.github.io/Maison-de-Pingon/#org","name":"Maison de Pingon","url":"https://archopoia.github.io/Maison-de-Pingon/","logo":"https://archopoia.github.io/Maison-de-Pingon/pieces/aesthetics/blason-pingon-commons-500.png"},{"@type":"WebPage","@id":"https://archopoia.github.io/Maison-de-Pingon/recherche.html#webpage","url":"https://archopoia.github.io/Maison-de-Pingon/recherche.html","name":"Archive · Maison de Pingon","description":"Archive de la Maison de Pingon : pièces, PDF et captures sourcées.","isPartOf":{"@id":"https://archopoia.github.io/Maison-de-Pingon/#website"},"inLanguage":"fr"}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650&family=IBM+Plex+Sans:wght@400;500;650&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/site.css" />
+</head>
+<body>
+<a class="skip-link" href="#archive-main">Aller au contenu</a>
+<header class="site-header">
+ <div class="wrap inner">
+ <a class="brand" href="monographie.html#antiquite">Maison de Pingon</a>
+  <nav class="nav" aria-label="Principal">
+ <a href="monographie.html">Histoire</a>
+ <a href="arbre.html">Arbre</a>
+ <a href="branches.html">Branches</a>
+ <a href="chapitres.html">Chapitres</a>
+ <a href="recherche.html" aria-current="page">Archive</a>
+  <span class="lang-switch" role="navigation">
+ <a data-lang="fr" hreflang="fr" lang="fr" href="" onclick="return PingonLang.go(event,'fr')" aria-current="true">FR</a>
+ <a data-lang="en" hreflang="en" lang="en" href="" onclick="return PingonLang.go(event,'en')">EN</a>
+ </span>
+</nav>
+ </div>
+</header>
+
+<section class="hero">
+ <div class="wrap">
+ <h1>Archive</h1>
+ <p class="lede">Ici sont les pièces : actes, imprimés et captures, rangés pour qu’on puisse les revoir. L'histoire, lui, est ailleurs. On le lit dans la <a href="monographie.html">monographie</a> et dans les <a href="chapitres.html">chapitres</a>. Cette page ne reprend pas le journal de recherche.</p>
+ </div>
+</section>
+
+<main class="wrap" id="contenu">
+ <div id="view-pieces" class="archive-view">
+<nav class="proof-jump chip-group" aria-label="Aller à une catégorie de pièces">
+ <a class="chip" href="#mariage">Mariage 1789</a>
+ <a class="chip" href="#requete">Requête 1906</a>
+ <a class="chip" href="#an-cultes">AN Cultes / F/7</a>
+ <a class="chip" href="#ad-ain-notaires">Notaires et registres</a>
+ <a class="chip" href="#pdfs">PDF</a>
+ <a class="chip" href="#guichenon">Guichenon H 97</a>
+ <a class="chip" href="#malte-48h96">Malte, 48H96</a>
+ <a class="chip" href="#armoiries">Armoiries</a>
+ <a class="chip" href="#geneanet">Arbres &amp; mentions</a>
+ <a class="chip" href="#notes">Notes sources</a>
+ <a class="chip" href="#toponymie-archive">Toponymie</a>
+ </nav>
+
+ <section id="tab-mariage" class="proof-panel" data-proof="mariage">
+ <span id="mariage" class="proof-anchor" tabindex="-1"></span>
+ <h2 id="mariage-1789">Mariage Aranc, 22 juin 1789</h2>
+ <div class="archive-meta"><span class="archive-cat-label">Pièces</span><a class="archive-anchor" href="#mariage">#mariage</a></div>
+ <p class="note">L’acte est aux Archives de l’Ain, registre paroissial d’Aranc, 1787–1789, vue 108 sur 118, inventaire <strong>2 E 126</strong>. Le visionneur est <a href="https://www.archives.ain.fr/" rel="noopener">archives.ain.fr</a>. Le curé écrit <em>de pingon</em> pour Augustin, Claude François et Agathe. Les époux signent <em>pingon</em>, sans particule. Le père signe <em>De Pingon père</em>.</p>
+ <div class="gallery">
+ <figure class="proof"><a href="pieces/mariage-aranc-1789-eaf50.png" target="_blank" rel="noopener"><img src="pieces/mariage-aranc-1789-eaf50.png" alt="Vue d’ensemble du mariage, registre d’Aranc, vue 108" loading="lazy" /></a><figcaption>Vue d’ensemble. Archives de l’Ain, registre d’Aranc, 1787–1789, vue 108 sur 118.</figcaption></figure>
+ <figure class="proof"><a href="pieces/mariage-aranc-1789-ouverture-a.png" target="_blank" rel="noopener"><img src="pieces/mariage-aranc-1789-ouverture-a.png" alt="Ouverture : sieur Augustin de pingon" loading="lazy" /></a><figcaption>Ouverture de l’acte. Le curé écrit « Sr Augustin de pingon ».</figcaption></figure>
+ <figure class="proof"><a href="pieces/mariage-aranc-1789-ouverture-b.png" target="_blank" rel="noopener"><img src="pieces/mariage-aranc-1789-ouverture-b.png" alt="Suite de l’ouverture" loading="lazy" /></a><figcaption>Suite de l’ouverture.</figcaption></figure>
+ <figure class="proof"><a href="pieces/mariage-aranc-1789-d4297.png" target="_blank" rel="noopener"><img src="pieces/mariage-aranc-1789-d4297.png" alt="Début de l’acte, bas de page" loading="lazy" /></a><figcaption>Bas de page. Début de l’acte.</figcaption></figure>
+ <figure class="proof"><a href="pieces/mariage-aranc-1789-parents.png" target="_blank" rel="noopener"><img src="pieces/mariage-aranc-1789-parents.png" alt="Parents : Claude François, Cattin, Agathe" loading="lazy" /></a><figcaption>Les parents : Claude François, Cattin et Agathe.</figcaption></figure>
+ <figure class="proof"><a href="pieces/mariage-aranc-1789-parents-zoom.png" target="_blank" rel="noopener"><img src="pieces/mariage-aranc-1789-parents-zoom.png" alt="Détail des parents et de l’épouse" loading="lazy" /></a><figcaption>Détail des parents et de l’épouse, avec la particule.</figcaption></figure>
+ <figure class="proof"><a href="pieces/mariage-aranc-1789-dispense.png" target="_blank" rel="noopener"><img src="pieces/mariage-aranc-1789-dispense.png" alt="Dispense du troisième degré, 17 juin 1789" loading="lazy" /></a><figcaption>Dispense du troisième degré, le 17 juin 1789.</figcaption></figure>
+ <figure class="proof"><a href="pieces/mariage-aranc-1789-d4723.png" target="_blank" rel="noopener"><img src="pieces/mariage-aranc-1789-d4723.png" alt="Fin de l’acte et signatures" loading="lazy" /></a><figcaption>Fin de l’acte, et les signatures.</figcaption></figure>
+ <figure class="proof"><a href="pieces/mariage-aranc-1789-signatures.png" target="_blank" rel="noopener"><img src="pieces/mariage-aranc-1789-signatures.png" alt="Signatures d’Augustin et d’Agathe" loading="lazy" /></a><figcaption>Signatures d’Augustin et d’Agathe, sans particule.</figcaption></figure>
+ <figure class="proof"><a href="pieces/mariage-aranc-1789-signatures-pere.png" target="_blank" rel="noopener"><img src="pieces/mariage-aranc-1789-signatures-pere.png" alt="Signature du père et de Nitelon" loading="lazy" /></a><figcaption>Le père, puis Nitelon, puis la suite.</figcaption></figure>
+ <figure class="proof"><a href="pieces/mariage-aranc-1789-de-pingon-pere-zoom.png" target="_blank" rel="noopener"><img src="pieces/mariage-aranc-1789-de-pingon-pere-zoom.png" alt="Détail de la signature De Pingon père" loading="lazy" /></a><figcaption>Détail. Le père signe « De Pingon père ».</figcaption></figure>
+ <figure class="proof"><a href="pieces/mariage-aranc-1789-signatures-bloc.png" target="_blank" rel="noopener"><img src="pieces/mariage-aranc-1789-signatures-bloc.png" alt="Bloc des signatures" loading="lazy" /></a><figcaption>Le bloc des signatures, en entier.</figcaption></figure>
+ <figure class="proof"><a href="pieces/mariage-aranc-1789-signatures-nitelon.png" target="_blank" rel="noopener"><img src="pieces/mariage-aranc-1789-signatures-nitelon.png" alt="Signature de Nitelon et du curé" loading="lazy" /></a><figcaption>Détail des signatures de Nitelon et du curé.</figcaption></figure>
+ </div>
+ </section>
+
+ <section id="tab-requete" class="proof-panel" data-proof="requete">
+ <span id="requete" class="proof-anchor" tabindex="-1"></span>
+ <h2 id="requete-1906">Requête Belley, 9 mai 1906</h2>
+ <div class="archive-meta"><span class="archive-cat-label">Pièces</span><a class="archive-anchor" href="#requete">#requete</a></div>
+ <p class="note">Jean Julien Pingon, par le ministère de Me Zina, demande la rectification de son acte en « de Pingon », sur les articles 99 et 101 du Code civil. Les deux feuillets sont des scans du greffe civil de Belley, sous-série <strong>3 U</strong> des Archives de l’Ain. Il n’y a pas de cote en ligne. Les deux feuillets sont reproduits ci-dessous.</p>
+ <div class="gallery">
+ <figure class="proof"><a href="pieces/requete-belley-1906-p1.png" target="_blank" rel="noopener"><img src="pieces/requete-belley-1906-p1.png" alt="Requête de Belley, 9 mai 1906, premier feuillet" loading="lazy" /></a><figcaption>Requête de Belley, 9 mai 1906. Premier feuillet.</figcaption></figure>
+ <figure class="proof"><a href="pieces/requete-belley-1906-p2.png" target="_blank" rel="noopener"><img src="pieces/requete-belley-1906-p2.png" alt="Requête de Belley, 9 mai 1906, second feuillet" loading="lazy" /></a><figcaption>Requête de Belley, 9 mai 1906. Second feuillet.</figcaption></figure>
+ </div>
+ </section>
+
+ <section id="tab-an-cultes" class="proof-panel" data-proof="an-cultes">
+ <span id="an-cultes" class="proof-anchor" tabindex="-1"></span>
+ <h2 id="an-cultes-titre">AN - Cultes Belley &amp; F/7 émigrés</h2>
+ <div class="archive-meta"><span class="archive-cat-label">Pièces</span><a class="archive-anchor" href="#an-cultes">#an-cultes</a></div>
+ <p class="note">On voit ici les vignettes publiques des Archives nationales. La page entière ne s’ouvre pas sans une session. Les notices portent sur les cultes de Belley, sur le dossier d’émigré d’Aimé-Vincent Gaspard, et sur le nobiliaire de Baux en 1864.</p>
+ <div class="gallery">
+ <figure class="proof"><a href="pieces/an/cultes-jean-julien-thumb.jpg" target="_blank" rel="noopener"><img src="pieces/an/cultes-jean-julien-thumb.jpg" width="176" height="256" alt="Vignette Cultes AN - DE PINGON jean Julien" loading="lazy" /></a><figcaption>Cultes de Belley. Jean Julien, né à Aranc le 19 novembre 1860, puis Divonne, Manziat, Asnières et Vescours.<br />Source : <a href="https://francearchives.gouv.fr/fr/facomponent/4287129cd1679bb7dc89de614ca00b46877fa24e" rel="noopener">FranceArchives, de Pingon, Jean Julien</a></figcaption></figure>
+ <figure class="proof"><a href="pieces/an/cultes-louis-thumb.jpg" target="_blank" rel="noopener"><img src="pieces/an/cultes-louis-thumb.jpg" width="175" height="256" alt="Vignette Cultes AN - DE PINGON Louis" loading="lazy" /></a><figcaption>Cultes de Belley. Louis, né le 15 mai 1828, clerc du diocèse à Thurigneux en 1881 et à Cordieux en 1883. Baux le nomme en 1864.<br />Source : <a href="https://francearchives.gouv.fr/fr/facomponent/dfd0fb5c3651a8f7edcce27877f23ff60cd98d99" rel="noopener">FranceArchives, de Pingon, Louis</a></figcaption></figure>
+ <figure class="proof"><a href="pieces/an/avg-f7-4835-thumb.jpg" target="_blank" rel="noopener"><img src="pieces/an/avg-f7-4835-thumb.jpg" width="180" height="256" alt="Vignette AN F/7/4835/1 Aimé Vincent Gaspard de Pingon" loading="lazy" /></a><figcaption>Cote F/7/4835/1. Aimé Vincent Gaspard, parmi les émigrés de l’Ain, 1791–1815. Demande de radiation et de main-levée.<br />Source : <a href="https://francearchives.gouv.fr/fr/facomponent/3458eaf113420eb9ed33f3c92c90b40de42db07e" rel="noopener">FranceArchives, Pingon, Aimé Vincent Gaspard</a></figcaption></figure>
+ </div>
+ </section>
+
+ <section id="tab-ad-ain-notaires" class="proof-panel" data-proof="ad-ain-notaires">
+ <span id="ad-ain-notaires" class="proof-anchor" tabindex="-1"></span>
+ <span id="ad-ain-suite" class="proof-anchor" tabindex="-1"></span>
+ <h2 id="ad-ain-notaires-titre">Notaires de Boyeux et registres d’Aranc</h2>
+ <div class="archive-meta"><span class="archive-cat-label">Pièces</span><a class="archive-anchor" href="#ad-ain-notaires">#ad-ain-notaires</a></div>
+ <p class="note">Charles Rivat, notaire à Boyeux, reçoit le contrat et le testament de Jean-Antoine, cotes <code>3 E 1774</code> et <code>3 E 1775</code>, entre 1644 et 1649. Benoît Barbier est à la cote <code>3 E 42141</code>. Les registres d’Aranc portent le nom dès 1641. Le registre de 1643 à 1650 est ouvert, vue 30. C’est le village de la cadette restée à Aranc.</p>
+ <div class="gallery">
+ <figure class="proof"><a href="pieces/sources/extraits/ad-ain-2026-12-08/81-rivat_series.png" target="_blank" rel="noopener"><img src="pieces/sources/extraits/ad-ain-2026-12-08/81-rivat_series.png" alt="AD Ain - série notaire Charles Rivat 3 E 1774-1780 sans vues" loading="lazy" /></a><figcaption>Charles Rivat, notaire à Boyeux. Cotes 3 E 1774 à 3 E 1780, de 1644 à 1673. Le contrat et le testament de Jean-Antoine sont aux cotes 1774 et 1775.<br />Source : <a href="https://www.archives.ain.fr/" rel="noopener">Archives de l’Ain, catalogue des notaires</a></figcaption></figure>
+ <figure class="proof"><a href="pieces/sources/extraits/ad-ain-2026-12-08/81-barbier_notice.png" target="_blank" rel="noopener"><img src="pieces/sources/extraits/ad-ain-2026-12-08/81-barbier_notice.png" alt="AD Ain - notice Benoît Barbier 3 E 42141 sans visionneuse" loading="lazy" /></a><figcaption>Benoît Barbier, cote 3 E 42141, minutes de 1583 à 1589, à Aranc, Cerdon et Châtillon-de-Cornelle.<br />Source : <a href="https://www.archives.ain.fr/" rel="noopener">Archives de l’Ain, catalogue des notaires</a></figcaption></figure>
+ <figure class="proof"><a href="pieces/sources/extraits/ad-ain-2026-12-08/iiif/lot2471_v30.jpg" target="_blank" rel="noopener"><img src="pieces/sources/extraits/ad-ain-2026-12-08/iiif/lot2471_v30.jpg" alt="Archives de l’Ain, registre d’Aranc, vue 30 - Joseph pigoz" loading="lazy" /></a><figcaption>Registre d’Aranc, lot 2471, vue 30. On y lit « Joseph pigoz ».<br />Source : <a href="https://www.archives.ain.fr/ark:/22231/vta7d28bbc748577246/daogrp/0/30" rel="noopener">Archives de l’Ain, registre d’Aranc, vue 30</a></figcaption></figure>
+ <figure class="proof"><a href="pieces/sources/extraits/ad-ain-2026-12-08/90-global_pingon.png" target="_blank" rel="noopener"><img src="pieces/sources/extraits/ad-ain-2026-12-08/90-global_pingon.png" alt="AD Ain recherche Pingon - 33 notices" loading="lazy" /></a><figcaption>Le catalogue des Archives de l’Ain donne 33 notices au nom Pingon.<br />Source : <a href="https://www.archives.ain.fr/archive/resultats/general?RECH_S=Pingon&amp;RECH_SELECTOR%5B0%5D=archives&amp;type=general" rel="noopener">Archives de l’Ain, recherche Pingon</a></figcaption></figure>
+ </div>
+ </section>
+
+ <section id="tab-pdfs" class="proof-panel" data-proof="pdfs">
+ <h2 id="pdfs">PDF libres (téléchargeables)</h2>
+ <div class="archive-meta"><span class="archive-cat-label">Pièces</span><a class="archive-anchor" href="#pdfs">#pdfs</a></div>
+ <p class="note">Voici les imprimés qu’on peut télécharger. Les volumes complets de Guichenon, trop lourds pour être reproduits, s’ouvrent à Folia, dans Mirador.</p>
+ <div class="gallery">
+ <figure class="proof pdf-card">
+ <a href="pieces/pdfs/arret-1779.pdf" target="_blank" rel="noopener">
+ <img src="pieces/pdfs/arret-1779-cover.png" alt="Couverture arrêt 1779" loading="lazy" />
+ </a>
+ <figcaption><strong>Arrêt de Turin, 19 janvier 1779</strong><br /><a href="pieces/pdfs/arret-1779.pdf">L’imprimé</a> · <a href="https://archive.org/details/VEAE082423" rel="noopener">Internet Archive</a> · <a href="pieces/sources/arret-1779-extraits.md">Extraits</a></figcaption>
+ </figure>
+ <figure class="proof pdf-card">
+ <a href="pieces/pdfs/perrillat-2018.pdf" target="_blank" rel="noopener">
+ <img src="pieces/pdfs/perrillat-2018-cover.png" alt="Couverture Perrillat" loading="lazy" />
+ </a>
+ <figcaption><strong>Perrillat, 2018, sur Philibert</strong><br /><a href="pieces/pdfs/perrillat-2018.pdf">L’imprimé</a> · <a href="https://hal.science/hal-04916109/document" rel="noopener">HAL</a> · <a href="pieces/sources/perrillat-2018-note.md">Perrillat, 2018</a></figcaption>
+ </figure>
+ <figure class="proof pdf-card">
+ <a href="pieces/pdfs/1e2328-inventaire.pdf" target="_blank" rel="noopener">
+ <img src="pieces/pdfs/1e2328-inventaire-cover.png" alt="Couverture 1E2328" loading="lazy" />
+ </a>
+ <figcaption><strong>Archives du Rhône, 1 E 2328, inventaire des titres</strong><br /><a href="pieces/pdfs/1e2328-inventaire.pdf">L’inventaire</a> · <a href="pieces/sources/dole-etrepigney-note.md">Dôle et Étrepigney</a></figcaption>
+ </figure>
+ <figure class="proof pdf-card">
+ <a href="pieces/pdfs/aranc-inventaire-jacquet-1990.pdf" target="_blank" rel="noopener">
+ <img src="pieces/pdfs/aranc-inventaire-jacquet-1990-cover.png" alt="Couverture Jacquet" loading="lazy" />
+ </a>
+ <figcaption><strong>Jacquet, 1990, inventaire d’Aranc</strong><br /><a href="pieces/pdfs/aranc-inventaire-jacquet-1990.pdf">L’inventaire</a> · <a href="pieces/sources/aranc-revolution-jacquet-note.md">Aranc sous la Révolution</a></figcaption>
+ </figure>
+ <figure class="proof pdf-card">
+ <a href="pieces/pdfs/tcd-newsletter-2022.pdf" target="_blank" rel="noopener">
+ <img src="pieces/pdfs/tcd-newsletter-2022-cover.png" alt="Couverture TCD newsletter 2022" loading="lazy" />
+ </a>
+ <figcaption><strong>Bulletin du département de français de Trinity College, 2022–2023, sur Emmanuel-Philibert</strong><br /><a href="pieces/pdfs/tcd-newsletter-2022.pdf">Le bulletin</a> · <a href="https://www.tcd.ie/French/assets/pdf/FD-French-Departmental-Newsletter-1-(MT%202022-23).pdf" rel="noopener">Trinity College</a> · <a href="pieces/sources/tcd-newsletter-2022-note.md">Le bulletin</a></figcaption>
+ </figure>
+ </div>
+ </section>
+
+ <section id="tab-guichenon" class="proof-panel" data-proof="guichenon">
+ <h2 id="guichenon">Guichenon H 97 - Folia (aperçus)</h2>
+ <div class="archive-meta"><span class="archive-cat-label">Pièces</span><a class="archive-anchor" href="#guichenon">#guichenon</a></div>
+ <p class="note">Les preuves de Malte, pièce 27-18bis, s’ouvrent dans <a href="https://mirador.scdi-montpellier.fr/?idmanifest=7058" rel="noopener">Mirador</a>. Les feuillets lus en décembre 2026 sont plus bas, et sur la <a href="guichenon.html">page des manuscrits</a>. Ce sont des copies d’écran, au plus 1&nbsp;600 pixels. Montpellier, bibliothèque universitaire de médecine, Foli@ : réutilisation non commerciale, avec la mention de la source. La pièce 27-23 est le mémoire de Cusy, vers 1660, pas un texte de Guichenon. La pièce 27-22 est faite de poèmes funèbres. La pièce 27-21 est son questionnaire de 1663. La pièce 16-428 est l’arbre d’une page du référendaire.</p>
+ <h3>27-18bis - Preuves Malte Anthoine 1548–49</h3>
+ <div class="gallery">
+ <figure class="proof"><a href="pieces/guichenon/preuves-p01.jpg" target="_blank" rel="noopener"><img src="pieces/guichenon/preuves-p01.jpg" alt="Preuves p.1" loading="lazy" /></a><figcaption>Preuves - p.01 · Source : <a href="https://mirador.scdi-montpellier.fr/?idmanifest=7058&amp;mirador=124" rel="noopener">Mirador Folia 27-18bis</a></figcaption></figure>
+ <figure class="proof"><a href="pieces/guichenon/preuves-p02.jpg" target="_blank" rel="noopener"><img src="pieces/guichenon/preuves-p02.jpg" alt="Preuves p.2" loading="lazy" /></a><figcaption>Preuves - p.02 · Source : <a href="https://mirador.scdi-montpellier.fr/?idmanifest=7058&amp;mirador=124" rel="noopener">Mirador Folia 27-18bis</a></figcaption></figure>
+ <figure class="proof"><a href="pieces/guichenon/preuves-p03.jpg" target="_blank" rel="noopener"><img src="pieces/guichenon/preuves-p03.jpg" alt="Preuves p.3" loading="lazy" /></a><figcaption>Preuves - p.03 · Source : <a href="https://mirador.scdi-montpellier.fr/?idmanifest=7058&amp;mirador=124" rel="noopener">Mirador Folia 27-18bis</a></figcaption></figure>
+ <figure class="proof"><a href="pieces/guichenon/preuves-p10.jpg" target="_blank" rel="noopener"><img src="pieces/guichenon/preuves-p10.jpg" alt="Preuves p.10" loading="lazy" /></a><figcaption>Preuves - p.10 · Source : <a href="https://mirador.scdi-montpellier.fr/?idmanifest=7058&amp;mirador=124" rel="noopener">Mirador Folia 27-18bis</a></figcaption></figure>
+ <figure class="proof"><a href="pieces/guichenon/preuves-p18.jpg" target="_blank" rel="noopener"><img src="pieces/guichenon/preuves-p18.jpg" alt="Preuves p.18" loading="lazy" /></a><figcaption>Preuves - p.18 · Source : <a href="https://mirador.scdi-montpellier.fr/?idmanifest=7058&amp;mirador=124" rel="noopener">Mirador Folia 27-18bis</a></figcaption></figure>
+ <figure class="proof"><a href="pieces/guichenon/preuves-p20.jpg" target="_blank" rel="noopener"><img src="pieces/guichenon/preuves-p20.jpg" alt="Preuves p.20" loading="lazy" /></a><figcaption>Preuves - p.20 · Source : <a href="https://mirador.scdi-montpellier.fr/?idmanifest=7058&amp;mirador=124" rel="noopener">Mirador Folia 27-18bis</a></figcaption></figure>
+ <figure class="proof"><a href="pieces/guichenon/preuves-p25.jpg" target="_blank" rel="noopener"><img src="pieces/guichenon/preuves-p25.jpg" alt="Preuves p.25" loading="lazy" /></a><figcaption>Preuves - p.25 · Source : <a href="https://mirador.scdi-montpellier.fr/?idmanifest=7058&amp;mirador=124" rel="noopener">Mirador Folia 27-18bis</a></figcaption></figure>
+ </div>
+ <h3>27-23 - Généalogie (extraits)</h3>
+ <div class="gallery">
+ <figure class="proof"><a href="pieces/guichenon/gene-p01.jpg" target="_blank" rel="noopener"><img src="pieces/guichenon/gene-p01.jpg" alt="Généalogie p.1" loading="lazy" /></a><figcaption>Généalogie - p.01 · Source : <a href="https://mirador.scdi-montpellier.fr/?idmanifest=7064" rel="noopener">Mirador, pièce 27-23</a></figcaption></figure>
+ <figure class="proof"><a href="pieces/guichenon/gene-p02.jpg" target="_blank" rel="noopener"><img src="pieces/guichenon/gene-p02.jpg" alt="Généalogie p.2" loading="lazy" /></a><figcaption>Généalogie - p.02 · Source : <a href="https://mirador.scdi-montpellier.fr/?idmanifest=7064" rel="noopener">Mirador, pièce 27-23</a></figcaption></figure>
+ <figure class="proof"><a href="pieces/guichenon/gene-p05.jpg" target="_blank" rel="noopener"><img src="pieces/guichenon/gene-p05.jpg" alt="Généalogie p.5" loading="lazy" /></a><figcaption>Généalogie - p.05 · Source : <a href="https://mirador.scdi-montpellier.fr/?idmanifest=7064" rel="noopener">Mirador, pièce 27-23</a></figcaption></figure>
+ <figure class="proof"><a href="pieces/guichenon/gene-p10.jpg" target="_blank" rel="noopener"><img src="pieces/guichenon/gene-p10.jpg" alt="Généalogie p.10" loading="lazy" /></a><figcaption>Généalogie - p.10 · Source : <a href="https://mirador.scdi-montpellier.fr/?idmanifest=7064" rel="noopener">Mirador, pièce 27-23</a></figcaption></figure>
+ </div>
+ <h3>27-21 / 27-22 - Mémoires</h3>
+ <div class="gallery">
+ <figure class="proof"><a href="pieces/guichenon/memoires21-p01.jpg" target="_blank" rel="noopener"><img src="pieces/guichenon/memoires21-p01.jpg" alt="Mémoires 21 p.1" loading="lazy" /></a><figcaption>Mémoires 27-21 - p.01 · Source : <a href="https://mirador.scdi-montpellier.fr/?idmanifest=7062" rel="noopener">Mirador, pièce 27-21</a></figcaption></figure>
+ <figure class="proof"><a href="pieces/guichenon/memoires21-p02.jpg" target="_blank" rel="noopener"><img src="pieces/guichenon/memoires21-p02.jpg" alt="Mémoires 21 p.2" loading="lazy" /></a><figcaption>Mémoires 27-21 - p.02 · Source : <a href="https://mirador.scdi-montpellier.fr/?idmanifest=7062" rel="noopener">Mirador, pièce 27-21</a></figcaption></figure>
+ </div>
+ </section>
+
+ <h3 id="guichenon-folios">Feuillets lus, décembre 2026</h3>
+ <p>Page entière en cliquant. Le commentaire est <a href="guichenon.html">la page des manuscrits</a>.</p>
+ <div class="gallery" id="guichenon-folios">
+<figure class="proof" id="f175r"><a href="pieces/guichenon/folios/h97-27-23-f175r.jpg"><img src="pieces/guichenon/folios/h97-27-23-f175r.jpg" alt="Feuillet 175, Henry de Pingon, citoyen d’Aix en 1225" loading="lazy" /></a><figcaption>H 97, pièce 27-23, f. 175. « Henry de Pingon chevalier … citoyen d’Aix en Provence de l’an 1225. Ses armes estoient d’azur a une fasce d’or. »<br />Source : <a href="https://mirador.scdi-montpellier.fr/?idmanifest=7064">visionneuse 7064</a> · <a href="https://ged.scdi-montpellier.fr/florabium45/rest/bium/iiif/presentation/ark:/85504/0127064/manifest.json">manifeste IIIF</a></figcaption></figure>
+<figure class="proof" id="f177v"><a href="pieces/guichenon/folios/h97-27-23-f177v.jpg"><img src="pieces/guichenon/folios/h97-27-23-f177v.jpg" alt="Feuillet 177 verso, Bermond consul d’Aix" loading="lazy" /></a><figcaption>H 97, pièce 27-23, f. 177v. « Bermond de Pingon chevallier et consul de la ville d’Aix en Provence. »<br />Source : <a href="https://mirador.scdi-montpellier.fr/?idmanifest=7064">visionneuse 7064</a> · <a href="https://ged.scdi-montpellier.fr/florabium45/rest/bium/iiif/presentation/ark:/85504/0127064/manifest.json">manifeste IIIF</a></figcaption></figure>
+<figure class="proof" id="f181v"><a href="pieces/guichenon/folios/h97-27-23-f181v.jpg"><img src="pieces/guichenon/folios/h97-27-23-f181v.jpg" alt="Feuillet 181 verso, Christophle et Jeanne Bolomier" loading="lazy" /></a><figcaption>H 97, pièce 27-23, f. 181v. Christophle épouse Jeanne Bolomier de Pencin en Bugey le 5 novembre 1406. Leur fils Symond n’a qu’une fille, Adriane.<br />Source : <a href="https://mirador.scdi-montpellier.fr/?idmanifest=7064">visionneuse 7064</a> · <a href="https://ged.scdi-montpellier.fr/florabium45/rest/bium/iiif/presentation/ark:/85504/0127064/manifest.json">manifeste IIIF</a></figcaption></figure>
+<figure class="proof" id="f182r"><a href="pieces/guichenon/folios/h97-27-23-f182r.jpg"><img src="pieces/guichenon/folios/h97-27-23-f182r.jpg" alt="Feuillet 182, Humbert et Amed" loading="lazy" /></a><figcaption>H 97, pièce 27-23, f. 182. Humbert « n’eut qu’une fille nommée Janette ». Amed, chevalier de Rhodes, mort à Rhodes en 1463. Anthoine, fille de Jean, mariée à N. Garret.<br />Source : <a href="https://mirador.scdi-montpellier.fr/?idmanifest=7064">visionneuse 7064</a> · <a href="https://ged.scdi-montpellier.fr/florabium45/rest/bium/iiif/presentation/ark:/85504/0127064/manifest.json">manifeste IIIF</a></figcaption></figure>
+<figure class="proof" id="f183v"><a href="pieces/guichenon/folios/h97-27-23-f183v.jpg"><img src="pieces/guichenon/folios/h97-27-23-f183v.jpg" alt="Feuillet 183 verso, Jean fils d’Édouard" loading="lazy" /></a><figcaption>H 97, pièce 27-23, f. 183v. Édouard et N. de Bonivard ont un fils Jean. Nom en l’air, pas un père versé.<br />Source : <a href="https://mirador.scdi-montpellier.fr/?idmanifest=7064">visionneuse 7064</a> · <a href="https://ged.scdi-montpellier.fr/florabium45/rest/bium/iiif/presentation/ark:/85504/0127064/manifest.json">manifeste IIIF</a></figcaption></figure>
+<figure class="proof" id="f184v"><a href="pieces/guichenon/folios/h97-27-23-f184v.jpg"><img src="pieces/guichenon/folios/h97-27-23-f184v.jpg" alt="Feuillet 184 verso, Louis II et Françoise de Chabeu" loading="lazy" /></a><figcaption>H 97, pièce 27-23, f. 184v. Louis II, né en juin 1483, épouse Françoise de Chabeu le 18 janvier 1524, teste le 20 mars 1534, meurt le 9 février 1539 à Pingon, enseveli à La Motte. Le mémoire cite Monsieur de Guichenon à la troisième personne.<br />Source : <a href="https://mirador.scdi-montpellier.fr/?idmanifest=7064">visionneuse 7064</a> · <a href="https://ged.scdi-montpellier.fr/florabium45/rest/bium/iiif/presentation/ark:/85504/0127064/manifest.json">manifeste IIIF</a></figcaption></figure>
+<figure class="proof" id="f196v"><a href="pieces/guichenon/folios/h97-27-23-f196v.jpg"><img src="pieces/guichenon/folios/h97-27-23-f196v.jpg" alt="Feuillet 196 verso, liste des branches" loading="lazy" /></a><figcaption>H 97, pièce 27-23, f. 196v. Provence, Cusy, Moûtiers, Annecy, puis La Motte et Prengin, « cinquiesme famille ». Ni Aranc, ni Bugey.<br />Source : <a href="https://mirador.scdi-montpellier.fr/?idmanifest=7064">visionneuse 7064</a> · <a href="https://ged.scdi-montpellier.fr/florabium45/rest/bium/iiif/presentation/ark:/85504/0127064/manifest.json">manifeste IIIF</a></figcaption></figure>
+<figure class="proof" id="f170r"><a href="pieces/guichenon/folios/h97-27-22-f170r.jpg"><img src="pieces/guichenon/folios/h97-27-22-f170r.jpg" alt="Feuillet 170, ode funèbre, Pingonia" loading="lazy" /></a><figcaption>H 97, pièce 27-22, f. 170. Ode funèbre de Louis de Sales pour Claudine-Philiberte. Le latin écrit « Pingoniam ».<br />Source : <a href="https://mirador.scdi-montpellier.fr/?idmanifest=7063">visionneuse 7063</a> · <a href="https://ged.scdi-montpellier.fr/florabium45/rest/bium/iiif/presentation/ark:/85504/0127063/manifest.json">manifeste IIIF</a></figcaption></figure>
+<figure class="proof" id="f166r"><a href="pieces/guichenon/folios/h97-27-21-f166r.jpg"><img src="pieces/guichenon/folios/h97-27-21-f166r.jpg" alt="Feuillet 166, questionnaire signé Guichenon" loading="lazy" /></a><figcaption>H 97, pièce 27-21, f. 166. « A Bourg le 10e de julhet 1663 signé Guichenon. » C’est le questionnaire de Guichenon.<br />Source : <a href="https://mirador.scdi-montpellier.fr/?idmanifest=7062">visionneuse 7062</a> · <a href="https://ged.scdi-montpellier.fr/florabium45/rest/bium/iiif/presentation/ark:/85504/0127062/manifest.json">manifeste IIIF</a></figcaption></figure>
+<figure class="proof" id="f167r"><a href="pieces/guichenon/folios/h97-27-21-f167r.jpg"><img src="pieces/guichenon/folios/h97-27-21-f167r.jpg" alt="Feuillet 167, carte en parchemin et inventaire de Cusy" loading="lazy" /></a><figcaption>H 97, pièce 27-21, f. 167. La famille répond : le chancelierat de Guillaume n’a d’autre preuve qu’« une ancienne carte genealogique escritte en parchemin » et l’inventaire de l’archive de Cusy, renvoyé à l’archive ducale de Nice.<br />Source : <a href="https://mirador.scdi-montpellier.fr/?idmanifest=7062">visionneuse 7062</a> · <a href="https://ged.scdi-montpellier.fr/florabium45/rest/bium/iiif/presentation/ark:/85504/0127062/manifest.json">manifeste IIIF</a></figcaption></figure>
+<figure class="proof" id="f223r"><a href="pieces/guichenon/folios/h97-16-428-f223r.jpg"><img src="pieces/guichenon/folios/h97-16-428-f223r.jpg" alt="Arbre d’une page, pièce 16-428" loading="lazy" /></a><figcaption>H 97, pièce 16-428, f. 223. « Genealogie de la Maison de Pingon dressée par le Refferendaire Pingon Baron de Cusy. » « Pierre de Pingon venu de Provence. » Pierre y meurt en 1468. L’arbre confond deux Jean du mémoire.<br />Source : <a href="https://mirador.scdi-montpellier.fr/?idmanifest=6206">visionneuse 6206</a> · <a href="https://ged.scdi-montpellier.fr/florabium45/rest/bium/iiif/presentation/ark:/85504/0126206/manifest.json">manifeste IIIF</a></figcaption></figure>
+</div>
+ <section id="tab-malte-48h96" class="proof-panel" data-proof="malte-48h96">
+ <span id="malte-48h96" class="proof-anchor" tabindex="-1"></span>
+ <h2 id="malte-48h96-titre">Arbre de Malte, 48H96/09</h2>
+ <div class="archive-meta"><span class="archive-cat-label">Pièces</span><a class="archive-anchor" href="#malte-48h96">#malte-48h96</a></div>
+ <p>La première vue est la feuille entière, lot 1, média 1. Au pied, la fasce d’or, sous une couronne, entre deux lions. Le losange de la mère porte le taureau. La seconde est le détail où se lisent l’ayeule paternelle, damoiselle Marie de Darmassière, et l’ayeul maternel, François-Philippe d’Arestel. La branche « De Montfal », au-dessus de lui, est coupée par le cadre.</p>
+ <div class="gallery">
+ <figure class="proof proof-sheet" id="malte-48h96-entier"><a href="pieces/malte/48h96-09-arbre-entier.jpg" target="_blank" rel="noopener"><img src="pieces/malte/48h96-09-arbre-entier.jpg" width="1024" height="907" alt="Feuille entière de l’arbre des preuves de Malte de François-Hyacinthe-Marie de Pingon" loading="lazy" /></a><figcaption>La feuille entière. Au pied, d’azur à la fasce d’or, couronnée, entre deux lions.<br />Source : <a href="https://archives.rhone.fr/ark:/28729/lgc4jb7s3fmx" rel="noopener">Archives du Rhône, 48H96/09, lot 1, média 1</a> · <a href="chapitres.html#malte-arbre-entier">l'histoire</a></figcaption></figure>
+ <figure class="proof proof-sheet" id="malte-48h96-arbre"><a href="pieces/malte/48h96-09-arbre-ayeux.jpg" target="_blank" rel="noopener"><img src="pieces/malte/48h96-09-arbre-ayeux.jpg" width="1024" height="466" alt="Arbre peint des preuves de Malte : ayeule paternelle de Darmassière et ayeul maternel d’Arestel" loading="lazy" /></a><figcaption>Ayeule paternelle, damoiselle Marie de Darmassière, et ayeul maternel, noble François-Philippe d’Arestel, seigneur d’Hostel et de Gruyère. Au-dessus de lui, « De Montfal ».<br />Source : <a href="https://archives.rhone.fr/ark:/28729/lgc4jb7s3fmx" rel="noopener">Archives du Rhône, 48H96/09</a> · <a href="chapitres.html#malte-arbre-ayeux">l'histoire</a></figcaption></figure>
+ </div>
+ </section>
+
+ <section id="tab-geneanet" class="proof-panel" data-proof="geneanet">
+ <h2 id="geneanet">Arbres en ligne et Ain Bugey Histoire</h2>
+ <div class="archive-meta"><span class="archive-cat-label">Pièces</span><a class="archive-anchor" href="#geneanet">#geneanet</a></div>
+ <p class="note">Ce sont des pages d’arbres en ligne, et des mentions qui montrent le nom à Aranc. L'histoire s’appuie d’abord sur les archives, les registres, les notaires et les arrêts. Les arbres sont montrés à côté.</p>
+ <div class="gallery">
+ <figure class="proof"><a href="pieces/geneanet/lucile1950-jean-antoine-pingon.png" target="_blank" rel="noopener"><img src="pieces/geneanet/lucile1950-jean-antoine-pingon.png" alt="L’arbre de Lucile, Jean-Antoine" loading="lazy" /></a><figcaption>L’arbre de Lucile, Jean-Antoine (père Jean ; « Recteur… 1661 »)<br />Source : <a href="https://gw.geneanet.org/lucile1950" rel="noopener">L’arbre de Lucile, sur Geneanet</a></figcaption></figure>
+ <figure class="proof"><a href="pieces/geneanet/lucile1950-claude-pingon-1668.png" target="_blank" rel="noopener"><img src="pieces/geneanet/lucile1950-claude-pingon-1668.png" alt="L’arbre de Lucile, Claude 1668" loading="lazy" /></a><figcaption>L’arbre de Lucile, Claude °1668<br />Source : <a href="https://gw.geneanet.org/lucile1950" rel="noopener">L’arbre de Lucile, sur Geneanet</a></figcaption></figure>
+ <figure class="proof"><a href="pieces/geneanet/lucile1950-joseph-pingon.png" target="_blank" rel="noopener"><img src="pieces/geneanet/lucile1950-joseph-pingon.png" alt="L’arbre de Lucile, Joseph" loading="lazy" /></a><figcaption>L’arbre de Lucile, Joseph × Mollie 1725<br />Source : <a href="https://gw.geneanet.org/lucile1950" rel="noopener">L’arbre de Lucile, sur Geneanet</a></figcaption></figure>
+ <figure class="proof"><a href="pieces/geneanet/faust3-joseph-oc8-pingon.png" target="_blank" rel="noopener"><img src="pieces/geneanet/faust3-joseph-oc8-pingon.png" alt="L’arbre de Faust, Joseph sans parents" loading="lazy" /></a><figcaption>L’arbre de Faust, Joseph × Mollie<br />Source : <a href="https://gw.geneanet.org/faust3" rel="noopener">L’arbre de Faust, sur Geneanet</a></figcaption></figure>
+ <figure class="proof"><a href="pieces/geneanet/faust3-etienne.png" target="_blank" rel="noopener"><img src="pieces/geneanet/faust3-etienne.png" alt="L’arbre de Faust, Étienne" loading="lazy" /></a><figcaption>L’arbre de Faust, Étienne<br />Source : <a href="https://gw.geneanet.org/faust3" rel="noopener">L’arbre de Faust, sur Geneanet</a></figcaption></figure>
+ <figure class="proof"><a href="pieces/geneanet/faust3-claude-pingon.png" target="_blank" rel="noopener"><img src="pieces/geneanet/faust3-claude-pingon.png" alt="L’arbre de Faust, Claude" loading="lazy" /></a><figcaption>L’arbre de Faust, Claude × Jasseron 1691<br />Source : <a href="https://gw.geneanet.org/faust3" rel="noopener">L’arbre de Faust, sur Geneanet</a></figcaption></figure>
+ <figure class="proof"><a href="pieces/geneanet/ain-bugey-aranc-saint-michel-pingon.png" target="_blank" rel="noopener"><img src="pieces/geneanet/ain-bugey-aranc-saint-michel-pingon.png" alt="Saint-Michel Pingon" loading="lazy" /></a><figcaption>Ain Bugey Histoire - Saint-Michel / Pingon 1655<br />Source : <a href="https://ain-bugey-histoire.com/ain-01/decouverte-villages-ain/histoire-village-ain/24-1-histoire-aranc" rel="noopener">ain-bugey-histoire - Aranc</a></figcaption></figure>
+ <figure class="proof"><a href="pieces/geneanet/ain-bugey-aranc-footnotes.png" target="_blank" rel="noopener"><img src="pieces/geneanet/ain-bugey-aranc-footnotes.png" alt="Notes Ain Bugey" loading="lazy" /></a><figcaption>Ain Bugey Histoire - notes<br />Source : <a href="https://ain-bugey-histoire.com/ain-01/decouverte-villages-ain/histoire-village-ain/24-1-histoire-aranc" rel="noopener">ain-bugey-histoire - Aranc</a></figcaption></figure>
+ <figure class="proof"><a href="pieces/geneanet/lucile1950-etienne-pingon.png" target="_blank" rel="noopener"><img src="pieces/geneanet/lucile1950-etienne-pingon.png" alt="L’arbre de Lucile, Étienne" loading="lazy" /></a><figcaption>L’arbre de Lucile, Étienne × Nalliod<br />Source : <a href="https://gw.geneanet.org/lucile1950" rel="noopener">L’arbre de Lucile, sur Geneanet</a></figcaption></figure>
+ <figure class="proof"><a href="pieces/geneanet/lucile1950-anne-morrier-mathieu.png" target="_blank" rel="noopener"><img src="pieces/geneanet/lucile1950-anne-morrier-mathieu.png" alt="Anne Morrier" loading="lazy" /></a><figcaption>L’arbre de Lucile, Anne Morrier Mathieu<br />Source : <a href="https://gw.geneanet.org/lucile1950" rel="noopener">L’arbre de Lucile, sur Geneanet</a></figcaption></figure>
+ <figure class="proof"><a href="pieces/geneanet/dubreuil-pingon-branches.png" target="_blank" rel="noopener"><img src="pieces/geneanet/dubreuil-pingon-branches.png" alt="L’arbre de Dubreuil, branches" loading="lazy" /></a><figcaption>L’arbre de Dubreuil, branches Pingon<br />Source : <a href="https://gw.geneanet.org/dubreuil" rel="noopener">L’arbre de Dubreuil, sur Geneanet</a></figcaption></figure>
+ <figure class="proof"><a href="pieces/geneanet/dubreuil-felix-pingon.png" target="_blank" rel="noopener"><img src="pieces/geneanet/dubreuil-felix-pingon.png" alt="Félix Pingon" loading="lazy" /></a><figcaption>L’arbre de Dubreuil, Félix Pingon Corcelles<br />Source : <a href="https://gw.geneanet.org/dubreuil" rel="noopener">L’arbre de Dubreuil, sur Geneanet</a></figcaption></figure>
+ <figure class="proof"><a href="pieces/geneanet/faust3-pingon-list.png" target="_blank" rel="noopener"><img src="pieces/geneanet/faust3-pingon-list.png" alt="L’arbre de Faust, liste" loading="lazy" /></a><figcaption>L’arbre de Faust, liste Pingon<br />Source : <a href="https://gw.geneanet.org/faust3" rel="noopener">L’arbre de Faust, sur Geneanet</a></figcaption></figure>
+ <figure class="proof"><a href="pieces/geneanet/kurtzu-francois-de-pingon.png" target="_blank" rel="noopener"><img src="pieces/geneanet/kurtzu-francois-de-pingon.png" alt="François de Pingon, arbre de Kurtzu" loading="lazy" /></a><figcaption>L’arbre de Kurtzu, François de Pingon<br />Source : <a href="https://gw.geneanet.org/kurtzu" rel="noopener">L’arbre de Kurtzu, sur Geneanet</a></figcaption></figure>
+ <figure class="proof"><a href="pieces/geneanet/geneanet-search-francois-pingon-1380-1500.png" target="_blank" rel="noopener"><img src="pieces/geneanet/geneanet-search-francois-pingon-1380-1500.png" alt="search François" loading="lazy" /></a><figcaption>Recherche Geneanet : François Pingon, 1380–1500<br />Source : <a href="https://www.geneanet.org/fonds/individus/?nom=Pingon&amp;prenom=Francois" rel="noopener">Recherche Geneanet, François Pingon</a></figcaption></figure>
+ <figure class="proof"><a href="pieces/geneanet/geneanet-search-pingon-aranc.png" target="_blank" rel="noopener"><img src="pieces/geneanet/geneanet-search-pingon-aranc.png" alt="search Aranc" loading="lazy" /></a><figcaption>Recherche Geneanet : Pingon à Aranc<br />Source : <a href="https://www.geneanet.org/fonds/individus/?nom=Pingon&amp;place=__Aranc__" rel="noopener">Recherche Geneanet, Pingon à Aranc</a></figcaption></figure>
+ <figure class="proof"><a href="pieces/geneanet/geneanet-search-pingon-boyeux.png" target="_blank" rel="noopener"><img src="pieces/geneanet/geneanet-search-pingon-boyeux.png" alt="search Boyeux" loading="lazy" /></a><figcaption>Recherche Geneanet : Pingon à Boyeux<br />Source : <a href="https://www.geneanet.org/fonds/individus/?nom=Pingon&amp;place=__Boyeux__" rel="noopener">Recherche Geneanet, Pingon à Boyeux</a></figcaption></figure>
+ <figure class="proof"><a href="pieces/geneanet/pingon-only-rebridge/03_lucile1950_jean_antoine_fiche.png" target="_blank" rel="noopener"><img src="pieces/geneanet/pingon-only-rebridge/03_lucile1950_jean_antoine_fiche.png" alt="L’arbre de Lucile, Jean-Antoine Pingon" loading="lazy" /></a><figcaption>L’arbre de Lucile, Jean-Antoine Pingon<br />Source : <a href="https://gw.geneanet.org/lucile1950" rel="noopener">L’arbre de Lucile, sur Geneanet</a></figcaption></figure>
+ <figure class="proof"><a href="pieces/geneanet/pingon-only-rebridge/07_dubreuil_jean_pingon_noble_1532_st_michel.png" target="_blank" rel="noopener"><img src="pieces/geneanet/pingon-only-rebridge/07_dubreuil_jean_pingon_noble_1532_st_michel.png" alt="Jean Pingon 1532" loading="lazy" /></a><figcaption>L’arbre de Dubreuil, Jean Pingon †1532, Noble Aranc / Saint-Michel<br />Source : <a href="https://gw.geneanet.org/dubreuil" rel="noopener">L’arbre de Dubreuil, sur Geneanet</a></figcaption></figure>
+ <figure class="proof"><a href="pieces/sources/extraits/lot2471-graphie/v30_pigoz_word_x10.png" target="_blank" rel="noopener"><img src="pieces/sources/extraits/lot2471-graphie/v30_pigoz_word_x10.png" alt="Registre d’Aranc, 1643–1650, vue 30" loading="lazy" /></a><figcaption>Registre d’Aranc, 1643–1650, vue 30<br />Source : <a href="https://www.archives.ain.fr/ark:/22231/vta7d28bbc748577246/daogrp/0/30" rel="noopener">Archives de l’Ain, registre d’Aranc, vue 30</a></figcaption></figure>
+ <figure class="proof"><a href="pieces/sources/extraits/lot2471-graphie/v04_benoit_pingo_x5.png" target="_blank" rel="noopener"><img src="pieces/sources/extraits/lot2471-graphie/v04_benoit_pingo_x5.png" alt="Registre d’Aranc, 1643–1650, vue 4" loading="lazy" /></a><figcaption>Registre d’Aranc, 1643–1650, vue 4<br />Source : <a href="https://www.archives.ain.fr/ark:/22231/vta7d28bbc748577246/daogrp/0/4" rel="noopener">Archives de l’Ain, registre d’Aranc, vue 4</a></figcaption></figure>
+ </div>
+ </section>
+
+ <section id="tab-armoiries" class="proof-panel" data-proof="armoiries">
+ <h2 id="armoiries">Armoiries &amp; esthétique</h2>
+ <div class="archive-meta"><span class="archive-cat-label">Pièces</span><a class="archive-anchor" href="#armoiries">#armoiries</a></div>
+ <p class="note">Les blasonnements, les objets et les personnes qu’ils concernent sont décrits dans la <a href="pieces/sources/esthetique-heraldique-2026-12-03.md">note d’esthétique héraldique</a>, dans la <a href="pieces/sources/armorial-blason-pingon-note.md">fiche courte de l’armorial</a>, et dans l’<a href="pieces/sources/blasonario-appendices6-pingon-2026-12-03.md">entrée du Blasonario</a>. Foras, tome IV, n’a pas encore été lu en salle.</p>
+ <div class="gallery">
+ <figure class="proof"><a href="pieces/blason-pingon.png" target="_blank" rel="noopener"><img src="pieces/blason-pingon.png" width="960" height="1056" alt="Blason famille Pingon" loading="lazy" /></a><figcaption>Les armes de la maison sont d’azur à une fasce d’or, avec les pointes d’argent de Cusy.<br />Source : <a href="https://commons.wikimedia.org/wiki/File:Blason_famille_Pingon.svg" rel="noopener">Wikimedia Commons, blason de la famille Pingon</a> (CC BY-SA)</figcaption></figure>
+ <figure class="proof"><a href="pieces/aesthetics/blasonario-pingon.JPG" target="_blank" rel="noopener"><img src="pieces/aesthetics/blasonario-pingon.JPG" width="125" height="155" alt="Blasonario - armes antiques Pingon" loading="lazy" /></a><figcaption>Le Blasonario donne les armes antiques d’Emmanuel-Philibert : <em>d’azzurro, alla fascia d’oro</em>.<br />Source : <a href="https://www.blasonariosubalpino.it/Appendices6.html" rel="noopener">Blasonario subalpino, appendice 6</a> · planche <a href="https://www.blasonariosubalpino.it/pingon.JPG" rel="noopener">pingon.JPG</a></figcaption></figure>
+ <figure class="proof"><a href="pieces/aesthetics/blasonario-pingonc.JPG" target="_blank" rel="noopener"><img src="pieces/aesthetics/blasonario-pingonc.JPG" width="135" height="155" alt="Blasonario - Pingon barons de Cusy" loading="lazy" /></a><figcaption>Le Blasonario donne les barons de Cusy, avec les pointes d’argent. Beroldus, en 1582, Imago Universitatis, numéro 688.<br />Source : <a href="https://www.blasonariosubalpino.it/Appendices6.html" rel="noopener">Blasonario subalpino, appendice 6</a> · planche <a href="https://www.blasonariosubalpino.it/pingonc.JPG" rel="noopener">pingonc.JPG</a></figcaption></figure>
+ <figure class="proof"><a href="pieces/aesthetics/blasonario-pingonc1.jpg" target="_blank" rel="noopener"><img src="pieces/aesthetics/blasonario-pingonc1.jpg" width="135" height="155" alt="Blasonario - écartelé Pingon antique et Cusy" loading="lazy" /></a><figcaption>Le Blasonario donne l’écartelé des armes antiques et de celles de Cusy, pour Jacques Sylvestre, baron de Cusy, en 1689, d’après Foras.<br />Source : <a href="https://www.blasonariosubalpino.it/Appendices6.html" rel="noopener">Blasonario subalpino, appendice 6</a> · planche <a href="https://www.blasonariosubalpino.it/pingonc1.jpg" rel="noopener">pingonc1.jpg</a></figcaption></figure>
+ <figure class="proof"><a href="pieces/aesthetics/blasonario-pingonebologna.JPG" target="_blank" rel="noopener"><img src="pieces/aesthetics/blasonario-pingonebologna.JPG" width="135" height="155" alt="Blasonario - Pingon Bologna sautoir et chef" loading="lazy" /></a><figcaption>Le Blasonario montre le sautoir d’or et d’azur, la fasce, et le chef des Saints-Maurice-et-Lazare. Carolus Manuel, en 1589, numéro 937.<br />Source : <a href="https://www.blasonariosubalpino.it/Appendices6.html" rel="noopener">Blasonario subalpino, appendice 6</a> · planche <a href="https://www.blasonariosubalpino.it/pingonebologna.JPG" rel="noopener">pingonebologna.JPG</a></figcaption></figure>
+ <figure class="proof" id="lochieu-armes"><a href="pieces/aesthetics/lochieu-armes-pingon-luyrieu.jpg" target="_blank" rel="noopener"><img src="pieces/aesthetics/lochieu-armes-pingon-luyrieu.jpg" width="709" height="902" alt="Écu sculpté F. D. Pingon 1617 à Lochieu - écartelé Pingon brisure et Luyrieu" loading="lazy" /></a><figcaption>Au hangar du Colombier, à Lochieu, la pierre de 1617 porte <strong>F · D · PINGON</strong>. L’écu est écartelé : brisure de Cusy, tiercé chaussé et chappé, et Luyrieu, au chevron de sable. C’est le couple de Louis et de Melchionne, dont le contrat de dot est du 15 janvier 1563.<br />Source : <a href="https://www.ain-bugey-histoire.com/ain-01/patrimoine-ain-histoire/109-armoiries-dans-l-ain" rel="noopener">Ain Bugey Histoire, armoiries</a> (photo du manoir du Colombier) · <a href="pieces/sources/lochieu-armes-pingon-luyrieu-1617.md">L’écu de Lochieu, 1617</a> · <a href="chapitres.html#lochieu-1617">l'histoire</a></figcaption></figure>
+ <figure class="proof"><a href="pieces/aesthetics/lochieu-armes-pingon-luyrieu-abh-fiche.jpg" target="_blank" rel="noopener"><img src="pieces/aesthetics/lochieu-armes-pingon-luyrieu-abh-fiche.jpg" width="1024" height="310" alt="Fiche Ain Bugey Histoire - armoiries Pingon Luyrieu à Lochieu" loading="lazy" /></a><figcaption>Ain Bugey Histoire donne le texte et la photo de cet écartelé Pingon et Luyrieu.<br />Source : <a href="https://www.ain-bugey-histoire.com/ain-01/patrimoine-ain-histoire/109-armoiries-dans-l-ain" rel="noopener">Ain Bugey Histoire, armoiries</a></figcaption></figure>
+ <figure class="proof"><a href="pieces/aesthetics/dupra-gaspard-pingon-commons-960.png" target="_blank" rel="noopener"><img src="pieces/aesthetics/dupra-gaspard-pingon-commons-960.png" width="960" height="1217" alt="Portrait de Gaspard de Pingon par Giuseppe Dupra, 1774" loading="lazy" /></a><figcaption>Gaspard, né en 1718, peint par Giuseppe Dupra à Turin en 1774.<br />Source : <a href="https://commons.wikimedia.org/wiki/File:Portrait_of_Gaspard_de_Pingon_de_Prangin_(by_Giuseppe_Dupra).png" rel="noopener">Wikimedia Commons</a> · <a href="https://www.sothebys.com/en/buy/auction/2024/st-sulpice-lecrin-dun-collectionneur/portrait-of-gaspard-de-pingon-de-prangin-1718-17" rel="noopener">le lot Sotheby’s de 2024</a></figcaption></figure>
+ <figure class="proof"><a href="pieces/aesthetics/archiginnasio-charles-emanuel-pingon-937.jpg" target="_blank" rel="noopener"><img src="pieces/aesthetics/archiginnasio-charles-emanuel-pingon-937.jpg" width="640" height="934" alt="Stemma Charles Emmanuel de Pingon, Archiginnasio Bologne" loading="lazy" /></a><figcaption>À l’Archiginnasio de Bologne, en 1588 et 1589, l’écu de Charles-Emmanuel de Pingon porte le sautoir, la fasce et le chef des Saints-Maurice-et-Lazare.<br />Source : <a href="http://badigit.comune.bologna.it/stemmi/dettaglio.asp?lettera=1753" rel="noopener">Archiginnasio de Bologne, écu de Charles-Emmanuel</a> (Imago Universitatis, numéro 937)</figcaption></figure>
+ <figure class="proof"><a href="pieces/aesthetics/archiginnasio-beraud-pingon-688.jpg" target="_blank" rel="noopener"><img src="pieces/aesthetics/archiginnasio-beraud-pingon-688.jpg" width="640" height="936" alt="Stemma Béraud Pingon, Archiginnasio Bologne" loading="lazy" /></a><figcaption>À l’Archiginnasio de Bologne, en 1581 et 1582, l’écu de Béraud, ou Beroldus, de Pingon.<br />Source : <a href="http://badigit.comune.bologna.it/stemmi/dettaglio.asp?lettera=2747" rel="noopener">Archiginnasio de Bologne, écu de Béraud</a> (Imago Universitatis, numéro 688)</figcaption></figure>
+ <figure class="proof"><a href="pieces/aesthetics/casa-del-pingone-torino.jpg" target="_blank" rel="noopener"><img src="pieces/aesthetics/casa-del-pingone-torino.jpg" width="960" height="720" alt="Casa del Pingone à Turin" loading="lazy" /></a><figcaption>La Casa del Pingone, à Turin, est la résidence attribuée à Emmanuel-Philibert.<br />Source : <a href="https://commons.wikimedia.org/wiki/File:Casa_del_Pingone.jpg" rel="noopener">Wikimedia Commons, Casa del Pingone</a> · <a href="https://www.museotorino.it/view/s/a0c69c8b7567438ca396390ecca56c28" rel="noopener">MuseoTorino</a></figcaption></figure>
+ <figure class="proof"><a href="pieces/aesthetics/plaque-pingon-louis-ier-1560-bourgogne.png" target="_blank" rel="noopener"><img src="pieces/aesthetics/plaque-pingon-louis-ier-1560-bourgogne.png" width="901" height="1600" alt="Plaque funéraire de Louis de Pingon, 1560 - exemplaire Bourgogne" loading="lazy" /></a><figcaption>La plaque de Louis Ier, mort en 1492, rappelle Cusy en <strong>1560</strong>. L’exemplaire sauvé est en Bourgogne. Le jumeau est au Palais de l’Isle, à Annecy.<br />Source : la famille, 6 décembre 2026 · le jumeau : <a href="http://forum.hades-presse.com/viewtopic.php?t=6326" rel="noopener">Hadès, inscription du Palais de l’Isle</a> · <a href="pieces/sources/plaque-pingon-louis-ier-1560-bourgogne.md">le texte de la plaque</a></figcaption></figure>
+ <figure class="proof"><a href="pieces/aesthetics/maison-pingon-annecy-1.jpg" target="_blank" rel="noopener"><img src="pieces/aesthetics/maison-pingon-annecy-1.jpg" width="640" height="960" alt="Maison Pingon à Annecy" loading="lazy" /></a><figcaption>La maison Pingon, à Annecy, est une maison urbaine du XVIe siècle, plus tard une clouterie.<br />Source : <a href="https://commons.wikimedia.org/wiki/File:Maison_Pingon_Annecy_1.jpg" rel="noopener">Wikimedia Commons, maison Pingon à Annecy</a> · <a href="https://www.archi-wiki.org/Adresse:Maison_Pingon_(Annecy)" rel="noopener">Archi-Wiki</a></figcaption></figure>
+ <figure class="proof"><a href="pieces/aesthetics/blason-pingon-armorialdefrance-500.png" target="_blank" rel="noopener"><img src="pieces/aesthetics/blason-pingon-armorialdefrance-500.png" width="1200" height="627" alt="Aperçu Armorial de France famille de Pingon" loading="lazy" /></a><figcaption>L’Armorial de France donne une fiche de la famille de Pingon.<br />Source : <a href="https://armorialdefrance.org/famille/france/savoie/famille-de-pingon" rel="noopener">Armorial de France, famille de Pingon</a></figcaption></figure>
+ <figure class="proof" id="stemma-pignone"><a href="pieces/aesthetics/stemma-pignone-del-carretto-heraldrys.png" target="_blank" rel="noopener"><img src="pieces/aesthetics/stemma-pignone-del-carretto-heraldrys.png" width="600" height="600" alt="Stemma Pignone del Carretto - azur, fasce d’or, cinq pigne" loading="lazy" /></a><figcaption>Les Pignone del Carretto, à Naples, portent d’azur à une fasce d’or accompagnée de cinq pigne d’or.<br />Source : <a href="https://www.heraldrysinstitute.com/lang/en/cognomi/Pignone+Del+Carretto/Italia/idc/3102/idt/en/" rel="noopener">Heraldrys Institute</a> (CC BY-SA 3.0) · <a href="pieces/sources/stemma-pignone-del-carretto-2026-12-06.md">Les armes des Pignone</a></figcaption></figure>
+ <figure class="proof"><a href="pieces/aesthetics/stemma-pignone.png" target="_blank" rel="noopener"><img src="pieces/aesthetics/stemma-pignone.png" width="450" height="587" alt="Relief sculpté des armes Pignone à Naples" loading="lazy" /></a><figcaption>À Naples, un relief sculpté porte les armes Pignone, cinq pigne et la fasce.<br />Source : <a href="https://www.nobili-napoletani.it/Pignone.htm" rel="noopener">Nobili napoletani, Pignone</a> · <a href="https://www.nobili-napoletani.it/images/foto/P/stemma%20pignone.gif" rel="noopener">le relief</a></figcaption></figure>
+ <figure class="proof"><a href="pieces/aesthetics/stemma-pignone-del-carretto.png" target="_blank" rel="noopener"><img src="pieces/aesthetics/stemma-pignone-del-carretto.png" width="360" height="480" alt="Lastra Pignone del Carretto à Naples" loading="lazy" /></a><figcaption>À Naples, une lastra de sépulcre porte les armes Pignone del Carretto.<br />Source : <a href="https://www.nobili-napoletani.it/Pignone.htm" rel="noopener">Nobili napoletani, Pignone</a> · <a href="https://www.nobili-napoletani.it/images/foto/P/PIGNONE/stemma%20pignone%20del%20carretto.gif" rel="noopener">la lastra</a></figcaption></figure>
+ </div>
+ <p>Les ex-libris armoriés de Gaspard sont à la bibliothèque de Lyon, sur <a href="https://numelyo.bm-lyon.fr/f_view/BML:BML_06PRV01000RsA49219916">Numelyo</a>. La médaille de Ruspagiari est citée par Wikipédia, par Armand, et par <a href="https://www.numisbids.com/sale/9947/lot/535">NumisBids</a>. La planche de l’Encyclopédie, en 1779, reste à reprendre en haute définition. La note complète est <a href="pieces/sources/esthetique-heraldique-2026-12-03.md">l’esthétique héraldique</a>.</p>
+ </section>
+
+ <section id="tab-notes" class="proof-panel" data-proof="notes">
+ <h2 id="notes">Notes de sources</h2>
+ <div class="archive-meta"><span class="archive-cat-label">Pièces</span><a class="archive-anchor" href="#notes">#notes</a></div>
+ <p class="note">Ces notes sont celles que l'histoire et les galeries citent. On y retrouve la cote, la page, et ce qui est en ligne ou seulement en salle.</p>
+ <ul class="source-list">
+ <li><a href="pieces/sources/ad-rhone-1e2328-extrait-inventaire.md">AD Rhône inventaire extrait</a></li>
+ <li><a href="pieces/sources/arret-1779-extraits.md">Arrêt 1779 - extraits</a></li>
+ <li><a href="pieces/sources/perrillat-2018-note.md">Perrillat 2018</a></li>
+ <li><a href="pieces/sources/dole-etrepigney-note.md">Dôle / Étrepigney</a></li>
+ <li><a href="pieces/sources/guichenon-h97-folia-note.md">Guichenon H 97 Folia</a></li>
+ <li><a href="pieces/sources/gaspard-1e2329-2331-2377-note.md">Gaspard 1E2329 / 2331 / 2377</a></li>
+ <li><a href="pieces/sources/baux-nobiliaire-ain-1864-pingon.md">Jules Baux, Nobiliaire de l’Ain, 1864</a></li>
+ <li><a href="pieces/sources/an-cultes-belley-pingon.md">AN Cultes Belley</a></li>
+ <li><a href="pieces/sources/an-f7-4835-avg-pingon.md">AN F/7/4835/1 - Aimé Vincent Gaspard</a></li>
+ <li><a href="pieces/sources/aranc-revolution-jacquet-note.md">Aranc Révolution (Jacquet)</a></li>
+ <li><a href="pieces/sources/abbe-pingon-arrens-1767-note.md">Abbé Pingon - testament 1767</a></li>
+ <li><a href="pieces/sources/plaque-pingon-louis-ier-1560-bourgogne.md">Plaque Louis Ier / Cusy 1560</a></li>
+ <li><a href="pieces/sources/lochieu-armes-pingon-luyrieu-1617.md">Écu Lochieu Pingon × Luyrieu (pierre 1617)</a></li>
+ <li><a href="pieces/sources/esthetique-heraldique-2026-12-03.md">Esthétique &amp; héraldique</a></li>
+ <li><a href="pieces/sources/armorial-blason-pingon-note.md">Armorial / blason</a></li>
+ <li><a href="pieces/sources/blasonario-appendices6-pingon-2026-12-03.md">Blasonario Appendices6</a></li>
+ <li><a href="pieces/sources/bnf-cabinet-titres-pingon.md">BnF Cabinet des titres</a></li>
+ <li><a href="pieces/sources/saint-romain-gier-parallel-note.md">Saint-Romain / Gaspard</a></li>
+ <li><a href="pieces/sources/givors-baronie-1e2333-note.md">Baronnie Givors</a></li>
+ <li><a href="pieces/sources/foras-iv-pingon-cote-note.md">Foras IV</a></li>
+ <li><a href="pieces/sources/notaires-poncin-turin-2026-12-14.md">Notaires de Poncin, répertoire de Turin</a></li>
+ <li><a href="pieces/sources/lignee-aranc-2026-12-14.md">La lignée d’Aranc, notes de travail</a></li>
+ <li><a href="pieces/sources/pieces-maison-2026-12-14.md">Pièces de la maison</a></li>
+ <li><a href="pieces/sources/formes-latines-pingonis-2026-12-14.md">Formes latines et italiennes du nom</a></li>
+ <li><a href="pieces/sources/round3-catalogues-2026-12-14.md">Catalogues, relevé du 14 décembre, autre machine</a></li>
+ <li><a href="guichenon.html">Papiers de Guichenon, feuillets lus</a></li>
+ <li><a href="pieces/sources/guichenon-h97-transcription-2026-12-14.md">Transcription des manuscrits Guichenon</a></li>
+ <li><a href="pieces/sources/round4-guichenon-curlando-2026-12-14.md">Guichenon 27-23, Curlando, quatrième relevé</a></li>
+ <li><a href="pieces/sources/castin-noblesse-bugiste-note.md">Castin 1986 - noblesse bugiste</a></li>
+ <li><a href="pieces/sources/geneanet-cusy-geneve-2026-12-14.md">Arbres colligés, Cusy et Genève, 14 décembre 2026</a></li>
+</ul>
+ <div class="gallery">
+ <figure class="proof"><a href="pieces/sources/ad13/etat-sommaire-notaires-13-vue401-mayol.png" target="_blank" rel="noopener"><img src="pieces/sources/ad13/etat-sommaire-notaires-13-vue401-mayol.png" alt="État sommaire des notaires, index, vue 401 : MAYOL Michel (1411-1445), Aix-en-Provence, 308 E" loading="lazy" /></a><figcaption>AD 13, état sommaire par étude, index, vue 401 : « MAYOL Michel (1411-1445), Aix-en-Provence … 308 E ». Source : <a href="https://www.archives13.fr/data/etat_sommaire_par_etude_18.pdf">archives13.fr, etat_sommaire_par_etude_18.pdf</a></figcaption></figure>
+ <figure class="proof"><a href="pieces/sources/ad13/etat-sommaire-notaires-13-p44-308E-mayol.png" target="_blank" rel="noopener"><img src="pieces/sources/ad13/etat-sommaire-notaires-13-p44-308E-mayol.png" alt="Fiche de l’étude 308 E, Aix-en-Provence : MAYOL Michel 1411-1445" loading="lazy" /></a><figcaption>Fiche de l’étude 308 E, rubrique Aix-en-Provence (PDF p. 44). Source : <a href="https://www.archives13.fr/data/etat_sommaire_par_etude_18.pdf">archives13.fr, etat_sommaire_par_etude_18.pdf</a></figcaption></figure>
+ <figure class="proof"><a href="pieces/sources/ad13/laine-1828-arbaud-p5-mayol-1439.png" target="_blank" rel="noopener"><img src="pieces/sources/ad13/laine-1828-arbaud-p5-mayol-1439.png" alt="Lainé 1828, notice d’Arbaud p. 5 : vente du 5 août 1433 et procuration du 22 décembre 1439 devant Mayol" loading="lazy" /></a><figcaption>Lainé, <em>Archives généalogiques…</em>, 1828, notice d’Arbaud, p. 5, extrait : Arbaud d’Arbaud II et Antoinette de Pingon ; vente du 5 août 1433, procuration du 22 décembre 1439 devant Mayol. « d’Abbaco » est une faute de lecture de l’imprimé en ligne. L’imprimé dit d’Arbaud. Source : <a href="https://archive.org/details/archivesgnalogi03laingoog/page/n14/mode/1up">Lainé, 1828, notice d’Arbaud, page 5</a></figcaption></figure>
+ <figure class="proof"><a href="pieces/sources/ad13/laine-1828-arbaud-p5-pleine.png" target="_blank" rel="noopener"><img src="pieces/sources/ad13/laine-1828-arbaud-p5-pleine.png" alt="Lainé 1828, page 5, branche d’Aulps : Arbaud d’Arbaud II, Antoinette de Pingon, 1433 et 1439" loading="lazy" /></a><figcaption>Même feuillet en entier, en-tête « D’ARBAUD », p. 5 : « IV. Arbaud d’Arbaud, IIe du nom ». Testament du 1er janvier 1455 ; Antoinette survivante après 1455. Source : <a href="https://archive.org/details/archivesgnalogi03laingoog/page/n14/mode/1up">Internet Archive, archivesgnalogi03laingoog, n14</a></figcaption></figure>
+ </div>
+ </section>
+
+ <section id="tab-toponymie" class="proof-panel" data-proof="toponymie">
+ <span id="toponymie" class="proof-anchor" tabindex="-1"></span>
+ <h2 id="toponymie-archive">Toponymie - Pingon et parallèles</h2>
+ <div class="archive-meta"><span class="archive-cat-label">Pièces</span><a class="archive-anchor" href="#toponymie-archive">#toponymie</a></div>
+ <p class="note">L'histoire est au chapitre <a href="chapitres.html#toponymie">Toponymie</a>, avec <a href="chapitres.html#binningi">les Binningi</a> et <a href="chapitres.html#bingo">Bingo</a>. Les notes portent <a href="pieces/sources/dig-bingo-binningi-etym-2026-12-09.md">Bingo, les Binningi et les chemins α et β</a>, <a href="pieces/sources/dig-burgond-pingon-support-2026-12-09.md">le soutien burgonde</a>, <a href="pieces/sources/dig-toponyme-pingon-parallele-2026-12-03.md">les noms voisins</a>, <a href="pieces/sources/dig-pinget-ad13-ad73-gros-2026-12-03.md">Pinget, Aix et Gros</a>, <a href="pieces/sources/dig-motte-pingon-toponyme-2026-12-03.md">La Motte</a>, et <a href="pieces/sources/etymologie-pingon-burgonde-2026-12-03.md">l’étymologie</a>.</p>
+
+ <h3>Pingon, La Motte-Servolex (73) - ancrage</h3>
+ <ul>
+ <li>Quartier OSM <strong>Pingon</strong> - ~45.588 N, 5.879 E · <a href="https://nominatim.openstreetmap.org/ui/search.html?q=Pingon+La+Motte-Servolex" rel="noopener">Nominatim</a></li>
+ <li><strong>Chemin Louis de Pingon</strong> · arrêts de bus « Pingon » · <a href="https://nominatim.openstreetmap.org/ui/search.html?q=Chemin+Louis+de+Pingon" rel="noopener">Nominatim</a></li>
+ <li>La maison-forte, bâtie vers 1480 par Louis Ier, tient jusqu’au début du XIXe siècle, puis passe au séminaire et aux Buttet-Boigne. <a href="http://www.chateau-fort-manoir-chateau.eu/chateaux-savoie-chateau-a-la-motte-servolex-chateau-pingon.html" rel="noopener">La notice du château</a> · <a href="https://fr.wikipedia.org/wiki/La_Motte-Servolex" rel="noopener">La Motte-Servolex</a></li>
+ <li>Les preuves de Malte, en 1548 et 1549, situent une naissance au château et au lieu de Pingon, dans la paroisse de La Motte. Pour la maison titrée, c’est le lieu qui donne le nom.</li>
+ </ul>
+
+ <h3 id="tab-pigonnet">Pigonnet (Aix) - terres de Pigon / Roi René</h3>
+ <ul>
+ <li>Quartier <strong>Le Pigonnet</strong> (Montperrin / Pont de l’Arc) · Avenue du Pigonnet · <a href="https://nominatim.openstreetmap.org/ui/search.html?q=Pigonnet+Aix" rel="noopener">OSM</a></li>
+ <li>Tradition CIQ 2023 : nom « de la <strong>famille de Pigon</strong> » propriétaire « <strong>depuis l’époque du roi René</strong> » · <a href="https://ciqpb.fr/wp-content/uploads/2023/06/Exposition-Notre-quartier-au-fil-du-temps-17-juin-2023-CIQ-Pigonnet-Beauvalle.pdf" rel="noopener">PDF exposition</a></li>
+ </ul>
+
+ <h3>Mollard Pingon (Maurienne) - second Pingon savoisien</h3>
+ <ul>
+ <li>Sommet ~1451 m, <strong>Villarembert</strong> / Le Corbier (Sybelles) · 45.231 N, 6.278 E · <a href="https://nominatim.openstreetmap.org/ui/search.html?q=Mollard+Pingon" rel="noopener">Nominatim</a></li>
+ <li>En savoisien, un <em>mollard</em> est un tertre. Gros et les terriers de Villarembert nomment le lieu.</li>
+ </ul>
+
+ <h3>Arpingon</h3>
+ <ul>
+ <li>Alpage, Croix, Ruisseau, <strong>Col d’Arpingon</strong> 2276 m - Saint-Rémy-de-Maurienne / Arvillard · <a href="https://nominatim.openstreetmap.org/ui/search.html?q=Arpingon" rel="noopener">OSM</a></li>
+ <li>Henry Suter, d’après Adolphe Gros, lit <em>Arp</em>, pâturage, plus <em>-ing</em>, plus <em>-on</em> · <a href="http://henrysuter.ch/glossaires/topoA0.html" rel="noopener">glossaire A</a></li>
+ </ul>
+
+ <h3>Ain &amp; Bourgogne - Pionneins, Montluel, Binges, Aranc</h3>
+ <ul>
+ <li>Inscription « A. Pingon », 1798, Maison Givaudan, à Aranc. <a href="pieces/sources/dig-salagnat-benoit-2026-12-03.md">Salagnat et Benoît</a>.</li>
+ <li><strong>Le Pingon</strong> - Montluel (01), chemin de la Montanière, parcelle 0B 149 · Sitadel 2021/2023</li>
+ <li><strong>Pionneins</strong> - château, Illiat (Dombes) · <em>Pionneins</em> 1567 · « probablement burgonde » (Suter) · <a href="https://nominatim.openstreetmap.org/ui/search.html?q=Pionneins" rel="noopener">OSM</a></li>
+ <li><strong>Binges</strong> (21), écrit <em>Benges</em> en 1283</li>
+ </ul>
+
+ <h3 id="tab-pinget">Pinget</h3>
+ <ul>
+ <li>Fonds Langlet, Archives de la Haute-Savoie, 58 J : Pinget à Villard-sur-Boëge, à Thonon et aux Habères.</li>
+ <li>Fenouillet renvoie Pingon au château près de Chambéry · <a href="http://genealogie.monnet.free.fr/doc/noms/files/fenouillet.pdf" rel="noopener">index Garcin</a></li>
+ </ul>
+
+ <h3>AD 13 · AD 73 · Gros - état des leviers</h3>
+ <ul>
+ <li><strong>AD 13</strong> : cadastre Pigonnet–Beauvalle, 1828, et tables des notaires d’Aix · <a href="https://www.archives13.fr/archive/recherche/notaire/n:47" rel="noopener">notaires</a> · <a href="https://www.archives13.fr/archive/recherche/cadastre/n:36" rel="noopener">cadastre</a></li>
+ <li><strong>AD 73</strong> : Pierre, secrétaire à Chambéry en <strong>1448</strong> ; château vers 1480. Les terriers de La Motte-Montfort et les originaux de Turin sont la suite.</li>
+ <li><strong>Gros</strong> : <em>mollard</em>, bas latin <em>molarium</em>, un hameau sur monticule. Mollard Pingon, à Villarembert, et la mare du CEN Savoie.</li>
+ <li><a href="pieces/sources/dig-pinget-ad13-ad73-gros-2026-12-03.md">Pinget, Aix, la Savoie et Gros</a></li>
+ </ul>
+
+ </section>
+ </div>
+
+ </main>
+
+<footer class="site-footer">
+ <div class="wrap">Galerie des pièces - <a href="monographie.html#connexions">histoire</a> · <a href="chapitres.html">chapitres</a>.</div>
+</footer>
+
+<script>
+(function () {
+ var PROOF_HASHES = {
+ mariage: true, requete: true, "an-cultes": true, "ad-ain-notaires": true, "ad-ain-suite": true, pdfs: true, guichenon: true, "malte-48h96": true,
+ armoiries: true, geneanet: true, notes: true,
+ toponymie: true, "toponymie-archive": true,
+ "mariage-1789": true, "requete-1906": true
+ };
+ var PROOF_ALIASES = {
+ "ad-ain-suite": "ad-ain-notaires",
+ toponymie: "toponymie-archive",
+ "mariage-1789": "mariage",
+ "requete-1906": "requete"
+ };
+ var panels = {
+ mariage: document.getElementById("tab-mariage"),
+ requete: document.getElementById("tab-requete"),
+ "an-cultes": document.getElementById("tab-an-cultes"),
+ "ad-ain-notaires": document.getElementById("tab-ad-ain-notaires"),
+ "ad-ain-suite": document.getElementById("tab-ad-ain-notaires"),
+ pdfs: document.getElementById("tab-pdfs"),
+ guichenon: document.getElementById("tab-guichenon"),
+ "malte-48h96": document.getElementById("tab-malte-48h96"),
+ armoiries: document.getElementById("tab-armoiries"),
+ geneanet: document.getElementById("tab-geneanet"),
+ notes: document.getElementById("tab-notes"),
+ toponymie: document.getElementById("tab-toponymie")
+ };
+
+ function resolveProofTarget(name) {
+ if (!name) return null;
+ if (PROOF_ALIASES[name]) name = PROOF_ALIASES[name];
+ var el = document.getElementById(name);
+ if (el) return el;
+ if (panels[name]) return panels[name];
+ return null;
+ }
+
+ function jumpProof(name, opts) {
+ opts = opts || {};
+ var target = resolveProofTarget(name) || panels.mariage;
+ if (!target) return;
+ if (opts.scroll !== false) {
+ window.requestAnimationFrame(function () {
+ target.scrollIntoView({ behavior: opts.instant ? "auto" : "smooth", block: "start" });
+ });
+ }
+ }
+
+ document.querySelectorAll(".proof-jump a[href^='#']").forEach(function (link) {
+ link.addEventListener("click", function () {
+ var name = (link.getAttribute("href") || "").slice(1);
+ if (history.replaceState) {
+ history.replaceState(null, "", location.pathname + location.search + "#" + name);
+ }
+ });
+ });
+
+ var hash = (location.hash || "").slice(1);
+ if (hash === "pieces-methode" || hash === "methode") hash = "mariage";
+ if (hash && (PROOF_HASHES[hash] || panels[hash] || document.getElementById(hash))) {
+ jumpProof(hash, { instant: true });
+ }
+})();
+</script>
+<script src="assets/i18n.js"></script>
+<script src="assets/site-ux.js" defer></script>
+</body>
+</html>

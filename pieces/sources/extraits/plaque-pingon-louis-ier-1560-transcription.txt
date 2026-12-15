@@ -1,0 +1,23 @@
+# Plaque Louis de Pingon - transcription (6 déc. 2026, Europe/Paris)
+# Source image : pieces/aesthetics/plaque-pingon-louis-ier-1560-bourgogne.png
+# Note : pieces/sources/plaque-pingon-louis-ier-1560-bourgogne.md
+# Jumeau Annecy (Palais de l'Isle) : http://forum.hades-presse.com/viewtopic.php?t=6326
+
+D · O · M · S
+LVD · A PINGON · PETRI · FILIO · NEP ·
+PET · PRIN · BERMVNDI · EQ · ABNEP ·
+DVOR · AMEDEI · VIIII · E · YOLADE · A · FRAN ·
+SABAVD · DVCVM · CONSIL · E · SCVTIF ·
+QV · VIX · AN · LII · O · AN · MCCCCXCII · D · IV ·
+PHILIB · LO · PETR · A PINGON · LV · F · LV · N ·
+CVSIACI · BARONES ·
+ANTIQVO · AVI · MON[…] · TITVLVM · P · P ·
+MDLX
+
+# Expansion (fr.)
+# D.O.M.S. = Deo Optimo Maximo Sacrum
+# Ludovicus a Pingon, Petri filii nepos, [Petri?] Bermundi equitis abnepos
+# Duorum Amedei VIIII et Yolande a Francia Sabaudiae ducum consiliarius et scutifer
+# Qui vixit annos LII, obiit anno MCCCCXCII die IV
+# Philibertus [et] Lodovicus […] a Pingon, Ludovici filii, Ludovici nepotes, Cusiaci barones
+# Antiquo avi […] titulum p(osuerunt) p(ientissimi) — MDLX (1560)
