@@ -2,7 +2,7 @@
 
 Note de travail. Recherche « pingon » sur <https://archives.savoie.fr/search/results?q=pingon>, 534 résultats ; 69 notices nomment Pingon dans leur propre texte. Le relevé complet de la recherche est hors du dépôt. Les Archives de la Savoie ont répondu le 15 décembre 2026 (réf. 2026/D/3112) en invitant à relever les cotes et à les leur envoyer pour savoir comment consulter chaque pièce. Rien n’a été envoyé.
 
-« Non communicable car en ligne » veut dire que l’original n’est pas communiqué parce qu’une reproduction est en ligne. SA 24 (273 images) contient, à la fin du volume, le dossier de Cusy : images 250 à 273 de la copie en ligne. Les conditions de réutilisation des Archives ne permettent pas de verser ces images dans le dépôt : on les cite, on ne les recopie pas. La liste publique est à [`recherche.html#archives`](../../recherche.html?view=pieces#archives).
+« Non communicable car en ligne » veut dire que l’original n’est pas communiqué parce qu’une reproduction est en ligne. SA 24 (273 images) contient, à la fin du volume, le dossier de Cusy : images 250 à 273. Ces vingt-quatre images sont versées dans `pieces/sa24-cusy/` et montrées dans la [galerie](../../recherche.html?view=pieces#sa24-cusy). La liste des cotes est à [`recherche.html#archives`](../../recherche.html?view=pieces#archives).
 
 | Cote | Date | Analyse (d’après la notice) | Accès |
 |---|---|---|---|
