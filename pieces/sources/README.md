@@ -6,6 +6,7 @@ Mise à jour : 9 déc. 2026, ~12h20 (Europe/Paris) - corpus Personnes = lignée 
 
 | Source | Lien | Note locale |
 |--------|------|-------------|
+| Titres de la maison, 15 XII 2026 | Histoire, `#titres` | [`titres-maison-2026-12-15.md`](titres-maison-2026-12-15.md). Comte, baron, seigneur, ordres, église, offices. Ce qui n’est pas de la maison en est écarté. |
 | Turin, Vie de 1779, 15 XII 2026 | lettre ASTO prot. 9581 ; inventaire 360834 ; arrêt 1779 p. 20–21, 53, 55–58 (IA) | [`turin-asto-et-vita-1779-2026-12-15.md`](turin-asto-et-vita-1779-2026-12-15.md). Autographe chez Gaspard, Curlando 12 I 1779 ; épitaphe 18 IV 1582 en regard. |
 | Mareschal 1893, 15 XII 2026 | *Mémoires de l’Académie de Savoie*, 4e s., t. IV, p. 465–489 | [`vieux-papiers-pingon-mareschal-2026-12-15.md`](vieux-papiers-pingon-mareschal-2026-12-15.md). Lettres 1573, 1580, 1585 ; Crest 1602 ; passeport 1689 ; testament 1694. |
 | Archives de la Savoie, 15 XII 2026 | C 1812, 4B 2096, 10F, SA 24, SA 51, 112F, C 1817, 6FS 2370, B0, C 1776, cadastre | [`ad-savoie-pingon-2026-12-15.md`](ad-savoie-pingon-2026-12-15.md). Notices qui nomment la maison ; consultation de Naples, 1er avril 1703, dans SA 24 ; images 250 à 273 dans la galerie ; 1559 et 1560 en regard. |
