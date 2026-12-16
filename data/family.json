@@ -4570,7 +4570,7 @@
       "sex": "M",
       "branch": "savoy-tradition",
       "occupation": "Branche aînée de Provence (éteinte) - tradition 27-23",
-      "summary": "Dans la pièce 27-23, la branche aînée reste en Provence jusqu’à Honorat, mort sans enfants. Au contrat d’Aix de 1566, les Savoisiens se font associer aux héritages provençaux et reprennent les armes pleines. L’arrêt de 1779 enregistre encore ces armes pour Prangin. Le mémoire lu en entier place Honorat plus tard, fils de Claude d’Aix, mort sans enfants, dernier de l’aînée provençale. Le trait vers Bermond, déjà versé, n’est pas réécrit.",
+      "summary": "Dans la pièce 27-23, la branche aînée reste en Provence jusqu’à Honorat, mort sans enfants. Au contrat d’Aix de 1566, les Savoisiens se font associer aux héritages provençaux et reprennent les armes pleines. L’arrêt de 1779 enregistre encore ces armes pour Prangin. Le mémoire lu en entier place Honorat plus tard, fils de Claude d’Aix, mort sans enfants, dernier de l’aînée provençale. Le trait vers Bermond, déjà versé, n’est pas réécrit. Magdeléne de Pingon, que l’arrêt écrit Magdalain, remet le droit aux armes pures par le traité du 11 juin 1566, à Aix.",
       "tags": [
         "tradition 27-23",
         "Provence",
@@ -4592,6 +4592,43 @@
           "status": "tradition",
           "source": "Guichenon H 97, pièce 27-23 (Honorat, branche provençale, mort sans enfants)"
         }
+      ]
+    },
+    {
+      "id": "magdeleine-aix-1566",
+      "given": "Magdeléne",
+      "family": "Pingon",
+      "particle": "de",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "1566",
+      "dateNote": "Moréri donne le 11 juin 1566. L’arrêt de 1779 donne l’année, le nom Magdalain, la convention, le notaire Delfin, et Saint-Dominique d’Aix.",
+      "layoutYear": 1566,
+      "place": "Aix",
+      "sex": "",
+      "branch": "savoy-tradition",
+      "occupation": "Chevalier, à Aix (1566)",
+      "summary": "Magdeléne de Pingon, chevalier, réside à Aix. À l’extinction de la première lignée, Moréri écrit qu’un traité du 11 juin 1566 remet le droit aux armes pures. L’arrêt du 19 janvier 1779 ne donne pas le jour. Il dit que la lignée aînée s’est éteinte en Magdalain de Pingon en 1566, comme le montre la convention de la même année, Delfin notaire. À Saint-Dominique d’Aix, les armes de l’aînée sont d’azur à la fasce d’or. Les cadets portent le même fond, avec de l’argent en chef et en pointe. Son père n’est pas nommé. C’est une autre personne que Françoise-Magdeleine de Dôle.",
+      "aliases": [
+        "Magdalain"
+      ],
+      "tags": [
+        "1566",
+        "Aix",
+        "armes pleines"
+      ],
+      "sources": [
+        "Moréri, Grand dictionnaire historique, 1759, article Pingon",
+        "pieces/sources/extraits/moreri-1759-pingon.txt",
+        "Arrêt de Turin, 19 janvier 1779",
+        "pieces/sources/extraits/arret-1779-magdalain-delfin-ocr.txt"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "parentLinks": [],
+      "marks": [
+        "arret-nomme"
       ]
     },
     {
@@ -6793,6 +6830,28 @@
       "status": "tradition",
       "edgeLabel": "",
       "source": "La visite de 1655, Baux en 1864 et l’écuyer de 1790 parlent de la cadette de la maison. La maison de Pingon est originaire d’Aix en Provence, depuis Henry, chevalier et citoyen d’Aix, en 1225."
+    },
+    {
+      "id": "convention-1566",
+      "kind": "convention",
+      "label": "Le traité du 11 juin 1566",
+      "from": "emmanuel-philibert",
+      "to": "magdeleine-aix-1566",
+      "status": "tradition",
+      "layoutYear": 1566,
+      "edgeLabel": "",
+      "source": "Moréri, en 1759, date du 11 juin 1566 le traité par lequel Magdeléne de Pingon, chevalier, résidant à Aix, remet le droit aux armes pures. L’arrêt de 1779 dit l’année, Magdalain, la convention, le notaire Delfin, et Saint-Dominique d’Aix. Les armes de l’aînée sont d’azur à la fasce d’or. Les cadets portent le même fond, flanqué d’argent en chef et en pointe. Emmanuel-Philibert passe par Aix pour voir les descendants de sa lignée aînée. Les Savoisiens se font associer aux héritages provençaux et reprennent les armes pleines."
+    },
+    {
+      "id": "jonction-ainee-1566",
+      "kind": "continuite",
+      "label": "L’aînée provençale",
+      "from": "honorat-provence",
+      "to": "magdeleine-aix-1566",
+      "edge": true,
+      "status": "tradition",
+      "edgeLabel": "l’aînée provençale",
+      "source": "L’arrêt de 1779 dit que la lignée aînée s’est éteinte en Magdalain de Pingon en 1566, comme le montre la convention de la même année. Moréri date le traité du 11 juin et écrit Magdeléne."
     }
   ]
 }

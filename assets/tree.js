@@ -750,7 +750,7 @@ if (!hit || !hit.href) return label;
     const kicker = bridge.status === "arret" || bridge.status === "acte"
       ? "Filiation"
       : "Continuité de la lignée";
-    btn.innerHTML = `<span class="bridge-kicker">${escapeHtml(tr(kicker))}</span><span class="name">${escapeHtml(bridge.label)}</span>`;
+    btn.innerHTML = `<span class="bridge-kicker">${escapeHtml(tr(kicker))}</span><span class="name">${escapeHtml(tr(bridge.label))}</span>`;
     btn.addEventListener("click", (ev) => {
       ev.stopPropagation();
       selectPerson(bridge.id, true);
@@ -972,7 +972,7 @@ if (!hit || !hit.href) return label;
     const from = byId[bridge.from];
     const to = byId[bridge.to];
     drawer.innerHTML = `
-      <h2>${escapeHtml(bridge.label)}</h2>
+      <h2>${escapeHtml(tr(bridge.label))}</h2>
       <p class="drawer-occupation">${escapeHtml(tr(bridge.status === "arret" || bridge.status === "acte"
         ? "L’arrêt de 1779 porte cette continuité. Ce jalon n’est pas une personne."
         : "La lignée se poursuit. Ce jalon n’est pas une personne."))}</p>
@@ -1009,7 +1009,7 @@ if (!hit || !hit.href) return label;
     return `<p class="section-title">${escapeHtml(tr("Dans l’histoire"))}</p>${items
       .map(
         (item) =>
-          `<p class="summary">${escapeHtml(item.text)}</p><p class="src"><a href="${escapeHtml(item.href)}">${escapeHtml(item.where || item.href)}</a></p>`
+          `<p class="summary">${escapeHtml(tr(item.text))}</p><p class="src"><a href="${escapeHtml(item.href)}">${escapeHtml(tr(item.where || item.href))}</a></p>`
       )
       .join("")}`;
   }
