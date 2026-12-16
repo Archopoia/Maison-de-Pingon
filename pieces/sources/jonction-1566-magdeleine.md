@@ -6,7 +6,7 @@ Moréri, en 1759, la dit chevalier, résidant à Aix, et dit qu’à l’extinct
 
 Aucun acte nommé ici ne donne son père. La fiche n’a pas de parent. Le trait vers Bermond, pour Honorat, reste celui de la pièce 27-23.
 
-Sur l’arbre, le traité du 11 juin 1566 (`convention-1566`) est le jalon entre Emmanuel-Philibert et Magdeléne. Emmanuel-Philibert passe par Aix pour voir les descendants de sa lignée aînée. Les Savoisiens se font associer aux héritages provençaux et reprennent les armes pleines. Un second trait, en pointillé, va d’Honorat à Magdeléne. Les deux traits sont une continuité de la lignée.
+Sur l’arbre, le trait part d’Honorat, passe par Magdeléne, puis par le traité du 11 juin 1566 (`convention-1566`), et entre dans la branche de Savoie à Emmanuel-Philibert. La ligne se poursuit avec les générations qui suivent Emmanuel-Philibert. Le jalon est posé à côté de lui. La date inscrite reste le 11 juin 1566. Les traits sont en pointillé, continuité de la lignée. Si la branche de Savoie se trouve à gauche du jalon, le trait est quand même dessiné. Moréri dit qu’à l’extinction de la première lignée, Magdeléne remet le droit aux armes pures aux cadets. L’arrêt dit que, depuis l’extinction de celle de Provence, la branche des seigneurs recourants est devenue aînée. Emmanuel-Philibert passe par Aix pour voir les descendants de sa lignée aînée. Les Savoisiens se font associer aux héritages provençaux et reprennent les armes pleines. Magdeléne n’est le parent de personne.
 
 La vie latine jointe à l’arrêt parle des titres reçus de la veuve de Claude, d’Honorat mort, de deux sœurs, et d’une clause d’agnation savoisienne. Elle ne nomme pas Magdeléne comme la veuve, ni comme l’une des deux sœurs.
 
