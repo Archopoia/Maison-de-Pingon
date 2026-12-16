@@ -37,6 +37,7 @@ Disallow: /pieces/sources/dig-binningi-b-to-p-2026-12-03.md
 Disallow: /pieces/sources/dig-motte-pingon-toponyme-2026-12-03.md
 Disallow: /pieces/sources/dig-pinget-ad13-ad73-gros-2026-12-03.md
 Disallow: /pieces/sources/dig-toponyme-pingon-parallele-2026-12-03.md
+Disallow: /pieces/sources/dig-repingons-pingon-rasht-2026-12-16.md
 Disallow: /pieces/sources/dig-1566-nostredame-2026-12-03.md
 Disallow: /pieces/sources/dig-memorie-pingon-1792-2026-12-03.md
 Disallow: /pieces/sources/ad13-gorse-2026-12-02.md

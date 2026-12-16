@@ -110,7 +110,10 @@ Bas allemand / néerlandais *pingeln* = « klingeln, läuten » (Adelung : itér
 | Bugnon / Bionnaz… | Ain, Savoie, Jura | Source / bosse (*bunio*) - autre étymon |
 | Le Pingon | Bazas (33) | Homonymie aquitaine |
 | Pingón | Espagne | Romance indépendant |
-| Pingon (village) | Ouzbékistan (OSM) | Hors dossier |
+| **Les Repingons** | Messery (74140), Haute-Savoie, rive française du Petit-Lac, près de La Pointe ; route des Repingons ; arrêt OSM ~46,346 N, 6,285 E | Lieu-dit. Aucune notice lue ne le rattache à la maison. Voir [`dig-repingons-pingon-rasht-2026-12-16.md`](dig-repingons-pingon-rasht-2026-12-16.md) |
+| **Chemin des Repingonnes** | Founex (1297), Vaud, rive suisse ; ~46,33 N, 6,18 E ; ~8 km en face des Repingons | Même radical, autre rive. Pas un acte de la maison |
+| **Pingon / Пингон** | District de Rasht, jamoat Rahimzoda, Tadjikistan ; 124 hab. (2017) ; 39,140 N, 70,239 E | Village et ruisseau OSM. Hors de l’aire savoisienne. Compilation : sens livresque coupe / auge / horloge à eau (persan پنگان) |
+| Pingon (village) | G’ijduvon, Boukhara, Ouzbékistan (OSM) | Hors dossier — ne pas confondre avec le Pingon du Rasht |
 
 ---
 
