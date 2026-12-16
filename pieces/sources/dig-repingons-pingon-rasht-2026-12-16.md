@@ -39,9 +39,9 @@ Le persan **پنگان** est la coupe-horloge (clepsydre). La compilation donne 
 
 Le village Pingon de G’ijduvon (Boukhara, Ouzbékistan) reste **hors dossier**, déjà dans la table du 3 décembre. Ce n’est pas le Pingon du Rasht.
 
-## Hypothèse d’Hugues
+## Hypothèse
 
-Hypothèse, pas un acte : lien possible avec les Pignone del Carretto, princes d’Alexandrie, et avec Alexandre le Grand, général d’armée, fondant des lieux pendant les conquêtes. Le chapitre la tient à part des notices.
+Hypothèse possible, curieuse, à explorer. Lien possible avec les Pignone del Carretto, princes d’Alexandrie, et avec Alexandre le Grand, général d’armée, fondant des lieux pendant les conquêtes. Le chapitre la tient à part des notices.
 
 | Fait tenu à côté, pas dans l’hypothèse | Source lue |
 |------|------------|
@@ -49,6 +49,4 @@ Hypothèse, pas un acte : lien possible avec les Pignone del Carretto, princes d
 | Alessandro I fonde la ville d’Alessandria en Calabre en **1632** et reçoit le titre par diplôme royal espagnol du **21 juin 1653**. | [Genmarenostrum](https://www.genmarenostrum.com/pagine-lettere/letterap/pignone%20del%20carretto.htm) |
 | Le pays, d’abord « Torricella », est refondé en **1633** par le prince Alessandro Pignone del Carretto. | [Commune d’Alessandria del Carretto](https://www.comune.alessandriadelcarretto.cs.it/Guidaalpaese?IDDettaglio=61750) |
 | Alexandrie Eschate, fondée par Alexandre en **août 329** avant notre ère, sur le site ou près de Khoudjand. Pas le village de Pingon. | [Alexandria Eschate](https://en.wikipedia.org/wiki/Alexandria_Eschate) |
-| Les princes du Karategin se disaient issus d’Alexandre. La page ne nomme pas Pingon. | [Rasht Valley](https://en.wikipedia.org/wiki/Rasht_Valley) |
-
-Aucune de ces pages ne dit qu’un Pignone, ou Alexandre, a fondé les Repingons, les Repingonnes, ou Pingon au Rasht.
+| Les princes du Karategin, ancien nom de la vallée du Rasht, se disaient issus d’Alexandre. | [Rasht Valley](https://en.wikipedia.org/wiki/Rasht_Valley) |
