@@ -76,6 +76,38 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
   color: var(--ink);
 }
 .brand small { display: block; font-weight: 450; color: var(--muted); font-size: .72rem; }
+.brand-lockup { display: flex; flex-direction: column; gap: .02rem; min-width: 0; }
+.brand-rank {
+  margin: 0;
+  font-family: var(--font-ui);
+  font-size: .68rem;
+  line-height: 1.25;
+  letter-spacing: .01em;
+  font-weight: 450;
+}
+.brand-rank a { color: var(--muted); text-decoration: none; }
+.brand-rank a:hover { color: var(--azure-deep); }
+.house-rank {
+  margin: .2rem 0 1.15rem;
+  padding-top: .85rem;
+  border-top: 1px solid var(--rule);
+  scroll-margin-top: 6.5rem;
+}
+.house-rank-label {
+  font-family: var(--font-ui);
+  font-weight: 650;
+  font-size: .72rem;
+  letter-spacing: .08em;
+  text-transform: uppercase;
+  color: var(--azure-deep);
+}
+.hero .house-rank p { font-size: .98rem; margin: 0 0 .65rem; }
+.hero .house-rank p.src { margin-bottom: 0; }
+@media (max-width: 720px) {
+  .site-header .inner { align-items: flex-start; gap: .7rem; }
+  .brand-rank { max-width: 12.5rem; }
+  .nav { justify-content: flex-end; }
+}
 .nav { display: flex; flex-wrap: wrap; align-items: center; gap: .85rem; font-family: var(--font-ui); font-size: .92rem; }
 .nav a { text-decoration: none; color: var(--muted); }
 .nav a[aria-current="page"], .nav a:hover { color: var(--azure-deep); }
@@ -201,6 +233,7 @@ main { padding: 1.6rem 0 3.5rem; }
    The column is the same width as the chips and the header.
    Notes and source lines stay left-aligned so they read as apparatus. */
 .hero .lede,
+.hero .house-rank p:not(.src),
 main.wrap > p,
 .prose > p,
 .card > p,
