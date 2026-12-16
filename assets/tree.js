@@ -665,11 +665,11 @@ if (!hit || !hit.href) return label;
 
   function edgeList(model) {
     const edges = [];
-    const push = (from, to, status, source, kind, edgeLabel, back) => {
+    const push = (from, to, status, source, kind, edgeLabel, back, lift) => {
       if (!geom[from] || !geom[to]) return;
       const key = `${from}|${to}|${kind}`;
       if (edges.some((edge) => `${edge.from}|${edge.to}|${edge.kind}` === key)) return;
-      edges.push({ from, to, status, source, kind, edgeLabel: edgeLabel || "", back: !!back });
+      edges.push({ from, to, status, source, kind, edgeLabel: edgeLabel || "", back: !!back, lift: !!lift });
     };
     const extraOf = (from, to) =>
       (data.bridges || []).find((bridge) => bridge.edge && bridge.from === from && bridge.to === to);
@@ -687,7 +687,7 @@ if (!hit || !hit.href) return label;
       }
       const hinted = extraOf(parentId, id);
       if (hinted) {
-        push(parentId, id, hinted.status, hinted.source, "ligne", hinted.edgeLabel);
+        push(parentId, id, hinted.status, hinted.source, "ligne", hinted.edgeLabel, hinted.back, hinted.lift);
         return;
       }
       const person = byId[id];
@@ -702,7 +702,7 @@ if (!hit || !hit.href) return label;
     });
     (data.bridges || []).forEach((bridge) => {
       if (bridge.edge) {
-        push(bridge.from, bridge.to, bridge.status, bridge.source, "ligne", bridge.edgeLabel);
+        push(bridge.from, bridge.to, bridge.status, bridge.source, "ligne", bridge.edgeLabel, bridge.back, bridge.lift);
         return;
       }
       if (bridge.reach && geom[bridge.id] && geom[bridge.to]) {
@@ -845,6 +845,41 @@ if (!hit || !hit.href) return label;
         const low = Math.max(y1, y2) + drop;
         d = `M ${xStart} ${y1} C ${xStart} ${low}, ${xEnd} ${low}, ${xEnd} ${y2}`;
         labelAt = { x: (xStart + xEnd) / 2, y: low - 8 };
+      } else if (edge.lift) {
+        const between = Object.entries(geom).filter(([id, card]) => {
+          if (id === edge.from || id === edge.to) return false;
+          if (card.x + card.w <= x1 + 6) return false;
+          if (card.x >= x2 - 6) return false;
+          return true;
+        });
+        const top = between.length ? Math.min(...between.map(([, card]) => card.y)) : Math.min(y1, y2) - 72;
+        const yHigh = Math.max(36, top - 36);
+        const blocked = (x, yFrom, yTo) => {
+          const bandTop = Math.min(yFrom, yTo) - 5;
+          const bandBot = Math.max(yFrom, yTo) + 5;
+          return Object.entries(geom).some(([id, card]) => {
+            if (id === edge.from || id === edge.to) return false;
+            if (x < card.x - 8 || x > card.x + card.w + 8) return false;
+            return card.y < bandBot && card.y + card.h > bandTop;
+          });
+        };
+        let riseX = x1 + 20;
+        for (let x = x1 + 12; x < x2 - 70; x += 6) {
+          if (!blocked(x, y1, yHigh)) {
+            riseX = x;
+            break;
+          }
+        }
+        let fallX = x2 - 20;
+        for (let x = x2 - 12; x > riseX + 70; x -= 6) {
+          if (!blocked(x, y2, yHigh)) {
+            fallX = x;
+            break;
+          }
+        }
+        const rad = Math.max(8, Math.min(18, riseX - x1 - 4, x2 - fallX - 4, (fallX - riseX) / 6, Math.abs(y1 - yHigh) / 5));
+        d = `M ${x1} ${y1} H ${riseX - rad} Q ${riseX} ${y1} ${riseX} ${y1 - rad} V ${yHigh + rad} Q ${riseX} ${yHigh} ${riseX + rad} ${yHigh} H ${fallX - rad} Q ${fallX} ${yHigh} ${fallX} ${yHigh + rad} V ${y2 - rad} Q ${fallX} ${y2} ${fallX + rad} ${y2} H ${x2}`;
+        labelAt = { x: (riseX + fallX) / 2, y: yHigh - 14 };
       } else {
         const dx = Math.max(28, (x2 - x1) / 2);
         d = `M ${x1} ${y1} C ${x1 + dx} ${y1}, ${x2 - dx} ${y2}, ${x2} ${y2}`;
@@ -875,9 +910,10 @@ if (!hit || !hit.href) return label;
           labelBoxes.some((other) => tight(other, box)) ||
           Object.values(geom).some((card) => tight(card, box));
         let placedLabel = false;
-        for (let attempt = 0; attempt < 5; attempt += 1) {
+        const attempts = labelAt ? 16 : 5;
+        for (let attempt = 0; attempt < attempts; attempt += 1) {
           const box = boxAt(ly);
-          if (!hits(box)) {
+          if (ly > 18 && !hits(box)) {
             placedLabel = true;
             labelBoxes.push(box);
             break;
@@ -889,6 +925,7 @@ if (!hit || !hit.href) return label;
         label.setAttribute("x", String(lx));
         label.setAttribute("y", String(ly));
         label.setAttribute("class", "edge-label");
+        if (edge.lift) label.style.fontSize = "12px";
         if (fade) label.setAttribute("opacity", "0.25");
         label.textContent = tr(caption);
         svg.appendChild(label);

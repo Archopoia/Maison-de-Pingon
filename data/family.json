@@ -6851,6 +6851,7 @@
       "from": "honorat-provence",
       "to": "magdeleine-aix-1566",
       "edge": true,
+      "lift": true,
       "status": "tradition",
       "edgeLabel": "l’aînée provençale",
       "source": "L’arrêt de 1779 dit que la lignée aînée s’est éteinte en Magdalain de Pingon en 1566, comme le montre la convention de la même année. Moréri date le traité du 11 juin et écrit Magdeléne."
