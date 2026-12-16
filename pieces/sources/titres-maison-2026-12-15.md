@@ -1,6 +1,8 @@
 # Le plus haut degré — titres tenus par la maison
 
-15 décembre 2026. Relevé pour `monographie.html#titres`. Chaque ligne est déjà sur le site (Histoire, chapitres, fiches, notices d’archives). Rien n’est ajouté qui ne soit déjà dit.
+15 décembre 2026. Relevé des titres tenus par la maison. Chaque ligne est déjà sur le site (Histoire, chapitres, fiches, notices d’archives). Rien n’est ajouté qui ne soit déjà dit.
+
+16 décembre 2026. Le relevé public est à `chapitres.html#titres`, au début du chapitre des lieux et des offices. L’histoire n’en garde qu’un sommaire, qui renvoie à ce chapitre. `monographie.html#titres` y redirige.
 
 ## Tenus par un Pingon
 

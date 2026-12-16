@@ -101,8 +101,10 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
   text-transform: uppercase;
   color: var(--azure-deep);
 }
-.hero .house-rank p { font-size: .98rem; margin: 0 0 .65rem; }
-.hero .house-rank p.src { margin-bottom: 0; }
+.hero .house-rank p,
+.prose .house-rank p { font-size: .98rem; margin: 0 0 .65rem; }
+.hero .house-rank p.src,
+.prose .house-rank p.src { margin-bottom: 0; }
 @media (max-width: 720px) {
   .site-header .inner { align-items: flex-start; gap: .7rem; }
   .brand-rank { max-width: 12.5rem; }
@@ -234,6 +236,7 @@ main { padding: 1.6rem 0 3.5rem; }
    Notes and source lines stay left-aligned so they read as apparatus. */
 .hero .lede,
 .hero .house-rank p:not(.src),
+.prose .house-rank p:not(.src),
 main.wrap > p,
 .prose > p,
 .card > p,
