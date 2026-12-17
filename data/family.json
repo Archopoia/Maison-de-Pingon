@@ -2161,7 +2161,10 @@
         "pierre-joseph"
       ],
       "spouses": [],
-      "children": [],
+      "children": [
+        "anne-pierre",
+        "julia-pierre"
+      ],
       "sources": [
         "pieces/sources/dig-pierre-avocat-2026-12-03.md",
         "pieces/sources/dig-pierre-hugues-2026-12-03.md",
@@ -2190,6 +2193,82 @@
       ]
     },
     {
+      "id": "anne-pierre",
+      "given": "Anne",
+      "family": "Pingon",
+      "particle": "de",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "après 1952",
+      "dateNote": "Fille de Pierre, né en janvier 1952. Pas de millésime propre.",
+      "layoutYear": 1980,
+      "place": "",
+      "sex": "F",
+      "branch": "aranc",
+      "occupation": "Magistrate, vice-présidente chargée de l’instruction au tribunal judiciaire de Paris",
+      "summary": "Elle est la fille de Pierre. Magistrate, elle est vice-présidente chargée de l’instruction au tribunal judiciaire de Paris, nommée par décret du 23 décembre 2021.",
+      "tags": [
+        "vivante"
+      ],
+      "parents": [
+        "pierre-1952"
+      ],
+      "spouses": [],
+      "children": [],
+      "links": [],
+      "sources": [
+        {
+          "label": "Journal officiel, décret du 23 décembre 2021",
+          "url": "https://www.legifrance.gouv.fr/jorf/texte_jo/JORFTEXT000044560868"
+        }
+      ],
+      "parentLinks": [
+        {
+          "id": "pierre-1952",
+          "status": "tradition",
+          "source": "Fiche familiale : fille de Pierre."
+        }
+      ]
+    },
+    {
+      "id": "julia-pierre",
+      "given": "Julia",
+      "family": "Pingon",
+      "particle": "de",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "après 1952",
+      "dateNote": "Fille de Pierre, né en janvier 1952. Pas de millésime propre.",
+      "layoutYear": 1982,
+      "place": "",
+      "sex": "F",
+      "branch": "aranc",
+      "occupation": "Avocate au barreau de Paris (droit fiscal)",
+      "summary": "Elle est la fille de Pierre. Elle est avocate au barreau de Paris, serment du 22 juin 2011, en droit fiscal.",
+      "tags": [
+        "vivante"
+      ],
+      "parents": [
+        "pierre-1952"
+      ],
+      "spouses": [],
+      "children": [],
+      "links": [],
+      "sources": [
+        {
+          "label": "Barreau de Paris, serment du 22 juin 2011",
+          "url": "https://justice.pappers.fr/avocat/de-pingon-julia-75116"
+        }
+      ],
+      "parentLinks": [
+        {
+          "id": "pierre-1952",
+          "status": "tradition",
+          "source": "Fiche familiale : fille de Pierre."
+        }
+      ]
+    },
+    {
       "id": "jean-1952",
       "given": "Jean",
       "family": "Pingon",
@@ -2210,6 +2289,8 @@
       "spouses": [],
       "children": [
         "laureline",
+        "louis-jean",
+        "charles-jean",
         "hugues"
       ],
       "links": [
@@ -2294,6 +2375,72 @@
           "id": "jean-1952",
           "status": "tradition",
           "source": "Fiche familiale : fille de Jean."
+        }
+      ]
+    },
+    {
+      "id": "louis-jean",
+      "given": "Louis",
+      "family": "Pingon",
+      "particle": "de",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "après 1952",
+      "dateNote": "Fils de Jean, né le 7 janvier 1952. Pas de millésime propre.",
+      "layoutYear": 1982,
+      "place": "",
+      "sex": "M",
+      "branch": "aranc",
+      "occupation": "",
+      "summary": "Il est le fils de Jean.",
+      "tags": [
+        "vivante"
+      ],
+      "parents": [
+        "jean-1952"
+      ],
+      "spouses": [],
+      "children": [],
+      "links": [],
+      "sources": [],
+      "parentLinks": [
+        {
+          "id": "jean-1952",
+          "status": "tradition",
+          "source": "Fiche familiale : fils de Jean."
+        }
+      ]
+    },
+    {
+      "id": "charles-jean",
+      "given": "Charles",
+      "family": "Pingon",
+      "particle": "de",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "après 1952",
+      "dateNote": "Fils de Jean, né le 7 janvier 1952. Pas de millésime propre.",
+      "layoutYear": 1984,
+      "place": "",
+      "sex": "M",
+      "branch": "aranc",
+      "occupation": "",
+      "summary": "Il est le fils de Jean.",
+      "tags": [
+        "vivante"
+      ],
+      "parents": [
+        "jean-1952"
+      ],
+      "spouses": [],
+      "children": [],
+      "links": [],
+      "sources": [],
+      "parentLinks": [
+        {
+          "id": "jean-1952",
+          "status": "tradition",
+          "source": "Fiche familiale : fils de Jean."
         }
       ]
     },
