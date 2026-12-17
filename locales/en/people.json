@@ -155,6 +155,14 @@
     "occupation": "Lawyer at the Paris Bar (tax law)",
     "summary": "He is the son of Pierre-Joseph, born in January 1952. He is a lawyer at the Paris Bar, oath of 16 January 1981, in tax law and in customs law. His chambers are on the place du Chancelier Adenauer, in Paris, in the 16th arrondissement. He is distinct from his brother Jean, of the Ligue savoisienne, and from their father Pierre-Joseph, the engineer of Mécalac."
   },
+  "anne-pierre": {
+    "occupation": "Magistrate, vice-president in charge of investigations at the Judicial Court of Paris",
+    "summary": "She is the daughter of Pierre. A magistrate, she is vice-president in charge of investigations at the Judicial Court of Paris, named by the decree of 23 December 2021."
+  },
+  "julia-pierre": {
+    "occupation": "Lawyer at the Paris Bar (tax law)",
+    "summary": "She is the daughter of Pierre. She is a lawyer at the Paris Bar, oath of 22 June 2011, in tax law."
+  },
   "jean-1952": {
     "occupation": "Writer / historian; founder of the Ligue savoisienne (1995; reactivation 2025)",
     "summary": "He is the son of Pierre-Joseph and the brother of Pierre, born in 1952. He is born at Annecy on 7 January 1952. He founds the Ligue savoisienne in 1994-1995, a Savoyard independence movement. He withdraws from it in 2005, after ten years, and he announces its reactivation in July and August 2025.\n\nHe is the author of Savoie française, histoire d’un pays annexé. The INA films him on 29 March 1996. He bears the name « de Pingon », distinct from his brother Pierre, lawyer at the Paris Bar."
@@ -162,6 +170,14 @@
   "laureline": {
     "occupation": "",
     "summary": "She is the daughter of Jean."
+  },
+  "louis-jean": {
+    "occupation": "",
+    "summary": "He is the son of Jean."
+  },
+  "charles-jean": {
+    "occupation": "",
+    "summary": "He is the son of Jean."
   },
   "hugues": {
     "occupation": "Lead game designer; creative director (The Discording Tales)",

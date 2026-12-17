@@ -74,7 +74,7 @@ Mise à jour : 9 déc. 2026, ~12h20 (Europe/Paris) - corpus Personnes = lignée 
 | Dig pro-maison 3 déc. 2026 | Blasonario + Saint-Cyr + EWIRANDA | [`dig-pro-maison-2026-12-03.md`](dig-pro-maison-2026-12-03.md). Pingone = Cusy/Prangin ; mansionnaire 1753–1790 |
 | Antiquité Emmanuel-Philibert restaurée | Guichenon 27-23 + arrêt 1779 + Malte 1560 | Henry 1225, Bermond 1332, Guillaume, Rhodes - branche `savoy-tradition` dans `family.json` |
 | Dossiers membres | wikis / portraits / Mécalac / presse | [`dig-membres-dossiers-2026-12-03.md`](dig-membres-dossiers-2026-12-03.md) · media `../media/members/` · PDF `members/` |
-| Vivants Pierre / Jean / Laureline / Hugues | Discording Tales · BIOCRACY · Inforegister | [`dig-pierre-hugues-2026-12-03.md`](dig-pierre-hugues-2026-12-03.md) |
+| Vivants Pierre / Anne / Julia / Jean / Laureline / Louis / Charles / Hugues | JO 23 XII 2021 · barreau de Paris · Discording Tales | [`dig-pierre-hugues-2026-12-03.md`](dig-pierre-hugues-2026-12-03.md) |
 | BnF Cabinet des titres | manuscrits@bnf.fr 23 XI 2026 | [`bnf-cabinet-titres-pingon.md`](bnf-cabinet-titres-pingon.md). PO 2284 · DB 525 Pingon/Pingone · DB 524 Pignone |
 | Plaidoyer Pignone ↔ Pingon | Moréri + arrêt + Nostredame | [`plaidoyer-connexion-pignone-pingon-2026-12-03.md`](plaidoyer-connexion-pignone-pingon-2026-12-03.md) |
 | Pignone (parallèle Naples) | nobiliaires / BnF | [`pignone-del-carretto-vs-pingon-2026-12-03.md`](pignone-del-carretto-vs-pingon-2026-12-03.md) |

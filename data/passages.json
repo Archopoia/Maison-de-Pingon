@@ -21,7 +21,7 @@
       "where": "0 · Souche aixoise (1225–1566)"
     },
     {
-      "text": "Relire la maison d’un seul trait, c’est partir d’Aix en 1225 et de Bermond en 1332, passer par Aranc en 1424, suivre Pierre jusqu’à Cusy, laisser Dôle fonder la chapelle que les recteurs du village desservent encore, entendre l’abbé de 1767 donner une école aux habitants, puis retrouver le nom sous la plume du curé en 1789, dans la requête de 1906, et chez les porteurs vivants - Pierre, Jean, Hugues. Une maison, plusieurs bras, une même continuité. Le reste du fonds est dans les chapitres.",
+      "text": "Relire la maison d’un seul trait, c’est partir d’Aix en 1225 et de Bermond en 1332, passer par Aranc en 1424, suivre Pierre jusqu’à Cusy, laisser Dôle fonder la chapelle que les recteurs du village desservent encore, entendre l’abbé de 1767 donner une école aux habitants, puis retrouver le nom sous la plume du curé en 1789, dans la requête de 1906, et chez les porteurs vivants - Pierre, Anne, Julia, Jean, Laureline, Louis, Charles et Hugues. Une maison, plusieurs bras, une même continuité. Le reste du fonds est dans les chapitres.",
       "href": "monographie.html#connexions",
       "where": "Ce qui relie les bras"
     },
@@ -184,7 +184,7 @@
       "where": "Louis Ier et Pierre le secrétaire"
     },
     {
-      "text": "Relire la maison d’un seul trait, c’est partir d’Aix en 1225 et de Bermond en 1332, passer par Aranc en 1424, suivre Pierre jusqu’à Cusy, laisser Dôle fonder la chapelle que les recteurs du village desservent encore, entendre l’abbé de 1767 donner une école aux habitants, puis retrouver le nom sous la plume du curé en 1789, dans la requête de 1906, et chez les porteurs vivants - Pierre, Jean, Hugues. Une maison, plusieurs bras, une même continuité. Le reste du fonds est dans les chapitres.",
+      "text": "Relire la maison d’un seul trait, c’est partir d’Aix en 1225 et de Bermond en 1332, passer par Aranc en 1424, suivre Pierre jusqu’à Cusy, laisser Dôle fonder la chapelle que les recteurs du village desservent encore, entendre l’abbé de 1767 donner une école aux habitants, puis retrouver le nom sous la plume du curé en 1789, dans la requête de 1906, et chez les porteurs vivants - Pierre, Anne, Julia, Jean, Laureline, Louis, Charles et Hugues. Une maison, plusieurs bras, une même continuité. Le reste du fonds est dans les chapitres.",
       "href": "monographie.html#connexions",
       "where": "Ce qui relie les bras"
     }
@@ -507,21 +507,69 @@
       "where": "E · Chapelle, recteurs, et ceux qui restent au pays"
     }
   ],
+  "anne-pierre": [
+    {
+      "text": "Il est le père de Claude, de Pierre, né en janvier 1952, et de Jean, né le 7 janvier 1952 à Annecy. Pierre est avocat au barreau de Paris, serment du 16 janvier 1981, en droit fiscal. De lui viennent Anne, magistrate, vice-présidente chargée de l’instruction au tribunal judiciaire de Paris, et Julia, avocate au barreau de Paris en droit fiscal. Jean fonde la Ligue savoisienne. De Jean viennent Laureline, Louis, Charles et Hugues, lead game designer et créateur de The Discording Tales.",
+      "href": "monographie.html#xxe-vivants",
+      "where": "Le XXe siècle et les vivants"
+    },
+    {
+      "text": "Relire la maison d’un seul trait, c’est partir d’Aix en 1225 et de Bermond en 1332, passer par Aranc en 1424, suivre Pierre jusqu’à Cusy, laisser Dôle fonder la chapelle que les recteurs du village desservent encore, entendre l’abbé de 1767 donner une école aux habitants, puis retrouver le nom sous la plume du curé en 1789, dans la requête de 1906, et chez les porteurs vivants - Pierre, Anne, Julia, Jean, Laureline, Louis, Charles et Hugues. Une maison, plusieurs bras, une même continuité. Le reste du fonds est dans les chapitres.",
+      "href": "monographie.html#connexions",
+      "where": "Ce qui relie les bras"
+    }
+  ],
+  "julia-pierre": [
+    {
+      "text": "Il est le père de Claude, de Pierre, né en janvier 1952, et de Jean, né le 7 janvier 1952 à Annecy. Pierre est avocat au barreau de Paris, serment du 16 janvier 1981, en droit fiscal. De lui viennent Anne, magistrate, vice-présidente chargée de l’instruction au tribunal judiciaire de Paris, et Julia, avocate au barreau de Paris en droit fiscal. Jean fonde la Ligue savoisienne. De Jean viennent Laureline, Louis, Charles et Hugues, lead game designer et créateur de The Discording Tales.",
+      "href": "monographie.html#xxe-vivants",
+      "where": "Le XXe siècle et les vivants"
+    },
+    {
+      "text": "Relire la maison d’un seul trait, c’est partir d’Aix en 1225 et de Bermond en 1332, passer par Aranc en 1424, suivre Pierre jusqu’à Cusy, laisser Dôle fonder la chapelle que les recteurs du village desservent encore, entendre l’abbé de 1767 donner une école aux habitants, puis retrouver le nom sous la plume du curé en 1789, dans la requête de 1906, et chez les porteurs vivants - Pierre, Anne, Julia, Jean, Laureline, Louis, Charles et Hugues. Une maison, plusieurs bras, une même continuité. Le reste du fonds est dans les chapitres.",
+      "href": "monographie.html#connexions",
+      "where": "Ce qui relie les bras"
+    }
+  ],
+  "louis-jean": [
+    {
+      "text": "Il est le père de Claude, de Pierre, né en janvier 1952, et de Jean, né le 7 janvier 1952 à Annecy. Pierre est avocat au barreau de Paris, serment du 16 janvier 1981, en droit fiscal. De lui viennent Anne, magistrate, vice-présidente chargée de l’instruction au tribunal judiciaire de Paris, et Julia, avocate au barreau de Paris en droit fiscal. Jean fonde la Ligue savoisienne. De Jean viennent Laureline, Louis, Charles et Hugues, lead game designer et créateur de The Discording Tales.",
+      "href": "monographie.html#xxe-vivants",
+      "where": "Le XXe siècle et les vivants"
+    },
+    {
+      "text": "Relire la maison d’un seul trait, c’est partir d’Aix en 1225 et de Bermond en 1332, passer par Aranc en 1424, suivre Pierre jusqu’à Cusy, laisser Dôle fonder la chapelle que les recteurs du village desservent encore, entendre l’abbé de 1767 donner une école aux habitants, puis retrouver le nom sous la plume du curé en 1789, dans la requête de 1906, et chez les porteurs vivants - Pierre, Anne, Julia, Jean, Laureline, Louis, Charles et Hugues. Une maison, plusieurs bras, une même continuité. Le reste du fonds est dans les chapitres.",
+      "href": "monographie.html#connexions",
+      "where": "Ce qui relie les bras"
+    }
+  ],
+  "charles-jean": [
+    {
+      "text": "Il est le père de Claude, de Pierre, né en janvier 1952, et de Jean, né le 7 janvier 1952 à Annecy. Pierre est avocat au barreau de Paris, serment du 16 janvier 1981, en droit fiscal. De lui viennent Anne, magistrate, vice-présidente chargée de l’instruction au tribunal judiciaire de Paris, et Julia, avocate au barreau de Paris en droit fiscal. Jean fonde la Ligue savoisienne. De Jean viennent Laureline, Louis, Charles et Hugues, lead game designer et créateur de The Discording Tales.",
+      "href": "monographie.html#xxe-vivants",
+      "where": "Le XXe siècle et les vivants"
+    },
+    {
+      "text": "Relire la maison d’un seul trait, c’est partir d’Aix en 1225 et de Bermond en 1332, passer par Aranc en 1424, suivre Pierre jusqu’à Cusy, laisser Dôle fonder la chapelle que les recteurs du village desservent encore, entendre l’abbé de 1767 donner une école aux habitants, puis retrouver le nom sous la plume du curé en 1789, dans la requête de 1906, et chez les porteurs vivants - Pierre, Anne, Julia, Jean, Laureline, Louis, Charles et Hugues. Une maison, plusieurs bras, une même continuité. Le reste du fonds est dans les chapitres.",
+      "href": "monographie.html#connexions",
+      "where": "Ce qui relie les bras"
+    }
+  ],
   "laureline": [
     {
-      "text": "Il est le père de Claude, de Pierre, né en janvier 1952, et de Jean, né le 7 janvier 1952 à Annecy. Pierre est avocat au barreau de Paris, serment du 16 janvier 1981, en droit fiscal. Jean fonde la Ligue savoisienne. De Jean viennent Laureline et Hugues, lead game designer et créateur de The Discording Tales.",
+      "text": "Il est le père de Claude, de Pierre, né en janvier 1952, et de Jean, né le 7 janvier 1952 à Annecy. Pierre est avocat au barreau de Paris, serment du 16 janvier 1981, en droit fiscal. De lui viennent Anne, magistrate, vice-présidente chargée de l’instruction au tribunal judiciaire de Paris, et Julia, avocate au barreau de Paris en droit fiscal. Jean fonde la Ligue savoisienne. De Jean viennent Laureline, Louis, Charles et Hugues, lead game designer et créateur de The Discording Tales.",
       "href": "monographie.html#xxe-vivants",
       "where": "Le XXe siècle et les vivants"
     }
   ],
   "pierre-1952": [
     {
-      "text": "Il est le père de Claude, de Pierre, né en janvier 1952, et de Jean, né le 7 janvier 1952 à Annecy. Pierre est avocat au barreau de Paris, serment du 16 janvier 1981, en droit fiscal. Jean fonde la Ligue savoisienne. De Jean viennent Laureline et Hugues, lead game designer et créateur de The Discording Tales.",
+      "text": "Il est le père de Claude, de Pierre, né en janvier 1952, et de Jean, né le 7 janvier 1952 à Annecy. Pierre est avocat au barreau de Paris, serment du 16 janvier 1981, en droit fiscal. De lui viennent Anne, magistrate, vice-présidente chargée de l’instruction au tribunal judiciaire de Paris, et Julia, avocate au barreau de Paris en droit fiscal. Jean fonde la Ligue savoisienne. De Jean viennent Laureline, Louis, Charles et Hugues, lead game designer et créateur de The Discording Tales.",
       "href": "monographie.html#xxe-vivants",
       "where": "Le XXe siècle et les vivants"
     },
     {
-      "text": "Relire la maison d’un seul trait, c’est partir d’Aix en 1225 et de Bermond en 1332, passer par Aranc en 1424, suivre Pierre jusqu’à Cusy, laisser Dôle fonder la chapelle que les recteurs du village desservent encore, entendre l’abbé de 1767 donner une école aux habitants, puis retrouver le nom sous la plume du curé en 1789, dans la requête de 1906, et chez les porteurs vivants - Pierre, Jean, Hugues. Une maison, plusieurs bras, une même continuité. Le reste du fonds est dans les chapitres.",
+      "text": "Relire la maison d’un seul trait, c’est partir d’Aix en 1225 et de Bermond en 1332, passer par Aranc en 1424, suivre Pierre jusqu’à Cusy, laisser Dôle fonder la chapelle que les recteurs du village desservent encore, entendre l’abbé de 1767 donner une école aux habitants, puis retrouver le nom sous la plume du curé en 1789, dans la requête de 1906, et chez les porteurs vivants - Pierre, Anne, Julia, Jean, Laureline, Louis, Charles et Hugues. Une maison, plusieurs bras, une même continuité. Le reste du fonds est dans les chapitres.",
       "href": "monographie.html#connexions",
       "where": "Ce qui relie les bras"
     },
@@ -533,19 +581,19 @@
   ],
   "hugues": [
     {
-      "text": "Il est le père de Claude, de Pierre, né en janvier 1952, et de Jean, né le 7 janvier 1952 à Annecy. Pierre est avocat au barreau de Paris, serment du 16 janvier 1981, en droit fiscal. Jean fonde la Ligue savoisienne. De Jean viennent Laureline et Hugues, lead game designer et créateur de The Discording Tales.",
+      "text": "Il est le père de Claude, de Pierre, né en janvier 1952, et de Jean, né le 7 janvier 1952 à Annecy. Pierre est avocat au barreau de Paris, serment du 16 janvier 1981, en droit fiscal. De lui viennent Anne, magistrate, vice-présidente chargée de l’instruction au tribunal judiciaire de Paris, et Julia, avocate au barreau de Paris en droit fiscal. Jean fonde la Ligue savoisienne. De Jean viennent Laureline, Louis, Charles et Hugues, lead game designer et créateur de The Discording Tales.",
       "href": "monographie.html#xxe-vivants",
       "where": "Le XXe siècle et les vivants"
     },
     {
-      "text": "Relire la maison d’un seul trait, c’est partir d’Aix en 1225 et de Bermond en 1332, passer par Aranc en 1424, suivre Pierre jusqu’à Cusy, laisser Dôle fonder la chapelle que les recteurs du village desservent encore, entendre l’abbé de 1767 donner une école aux habitants, puis retrouver le nom sous la plume du curé en 1789, dans la requête de 1906, et chez les porteurs vivants - Pierre, Jean, Hugues. Une maison, plusieurs bras, une même continuité. Le reste du fonds est dans les chapitres.",
+      "text": "Relire la maison d’un seul trait, c’est partir d’Aix en 1225 et de Bermond en 1332, passer par Aranc en 1424, suivre Pierre jusqu’à Cusy, laisser Dôle fonder la chapelle que les recteurs du village desservent encore, entendre l’abbé de 1767 donner une école aux habitants, puis retrouver le nom sous la plume du curé en 1789, dans la requête de 1906, et chez les porteurs vivants - Pierre, Anne, Julia, Jean, Laureline, Louis, Charles et Hugues. Une maison, plusieurs bras, une même continuité. Le reste du fonds est dans les chapitres.",
       "href": "monographie.html#connexions",
       "where": "Ce qui relie les bras"
     }
   ],
   "jean-1952": [
     {
-      "text": "Il est le père de Claude, de Pierre, né en janvier 1952, et de Jean, né le 7 janvier 1952 à Annecy. Pierre est avocat au barreau de Paris, serment du 16 janvier 1981, en droit fiscal. Jean fonde la Ligue savoisienne. De Jean viennent Laureline et Hugues, lead game designer et créateur de The Discording Tales.",
+      "text": "Il est le père de Claude, de Pierre, né en janvier 1952, et de Jean, né le 7 janvier 1952 à Annecy. Pierre est avocat au barreau de Paris, serment du 16 janvier 1981, en droit fiscal. De lui viennent Anne, magistrate, vice-présidente chargée de l’instruction au tribunal judiciaire de Paris, et Julia, avocate au barreau de Paris en droit fiscal. Jean fonde la Ligue savoisienne. De Jean viennent Laureline, Louis, Charles et Hugues, lead game designer et créateur de The Discording Tales.",
       "href": "monographie.html#xxe-vivants",
       "where": "Le XXe siècle et les vivants"
     },
