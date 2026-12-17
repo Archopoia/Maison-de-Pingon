@@ -13,7 +13,7 @@ Les parents d’origine restent dans `parents[]`. Le grade est dans `parentLinks
 | Antoine Pingon (`antoine-fils-francois`) | François Pingon (`francois-1424`) | acte | Inventaire 1E2328, testament de 1424 : Antoine, fils et héritier universel ; contrat de mariage du 3 janvier 1437 cité par l’arrêt |
 | Claude-Antoine Pingon (`claude-antoine-1698`) | Jean-Baptiste Pingon (`jean-baptiste-etrepigney`) | acte | Inventaire 1E2328 : extrait baptistaire, 1698, Étrepigney, Claude-Antoine fils de Jean-Baptiste de Pingon |
 | Claude-Antoine Pingon (`claude-antoine-1698`) | Françoise Leschenard (`francoise-leschenard`) | acte | Inventaire 1E2328 : même extrait, mère Françoise Leschenard |
-| Benoît Pingon (`benoit-aranc`) | Claude Pingon (`claude-benoit-pere`) | acte | Inventaire 1E2328 : vente à noble Benoît de Pingon, fils de feu noble Claude. Année absente de l’analyse |
+| Benoît Pingon (`benoit-aranc`) | Claude Pingon (`claude-benoit-pere`) | acte | Acte du 26 janvier 1635, notaire royal Rival, 1E2328 pièce 4 : noble homme Benoît de Pingon, fils de feu noble Claude de Pingon d’Aranc |
 | Gaspard Pingon (`gaspard-chanoine-lyon`) | Antoine Pingon (`antoine-pere-gaspard`) | acte | Inventaire AD Rhône 1E2329 : Antoine de Pingon constitue une pension à son fils Gaspard |
 | Alexis Pingon (`alexis-1702`) | Claude Pingon (`claude-alexis-pere`) | collige | Arbres Faust et Lucile : Alexis, né le 17 juillet 1702, fils de Claude |
 | Alexis Pingon (`alexis-1702`) | Anne (Galeroz) Jasseron Jasseron (`anne-jasseron`) | collige | Mêmes arbres : fils d’Anne Jasseron |

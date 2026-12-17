@@ -2,6 +2,10 @@
 
 *3 décembre 2026 ~14h (Europe/Paris). Timer horaire. Pas Firecrawl.*
 
+**Acte lu (17 décembre 2026).** La vente est du **26 janvier 1635**, notaire royal Rival, à Aranc, dans la maison de l’acheteur. Archives du Rhône, `1E2328`, pièce 4. Copie certifiée à Lyon le 6 octobre 1782. La visite du **30 août 1655** (cote `1G51`) écrit **Haranc** et l’index porte **Harane**. Note : [`ad-rhone-vente-1635-visite-1655.md`](ad-rhone-vente-1635-visite-1655.md).
+
+Le relevé du 3 décembre, ci-dessous, partait de l’analyse d’inventaire, qui ne donnait pas le jour.
+
 ## 1. Toponyme de la vente Benoît (1E2328) - **positif**
 
 Inventaire AD Rhône **1E2328** (analyse PDF fonds constitués) : vente à *noble* **Benoît de Pingon, fils de feu noble Claude**, d’un curtil et d’un pré « **de Salagnye** », plus une demi-sétive « de la Baratonière », par Benoît Blanc *dit Barbier*, laboureur d’Aranc. **Aucune année** dans l’analyse.
