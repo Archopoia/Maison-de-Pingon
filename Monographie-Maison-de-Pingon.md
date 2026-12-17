@@ -67,7 +67,7 @@ Elle commence fort. « La maison de Pingon est originaire de Provence. » Le pre
 
 On y trouve aussi **Guillaume de Pingon**. On le dit originaire d’Aix, grand chancelier du roi de Bohême, archidiacre d’Orange, et même chancelier de **Robert** à Naples. Les renvois vont à Nostradamus et aux archives de Cusy et de Nice.
 
-Puis on arrive aux gens qu’on connaît mieux. Louys II. Le château de Pingon. **Philibert, baron de Cusy**. Le contrat d’Aix de **1566**, où les Savoisiens se font associer aux héritages des « Pingons de Provence » éteints, et reprennent les armes pleines. Ensuite Bérard, Aymé, les branches d’Annecy, de Tarentaise, de Prangin, et les autres.
+Puis on arrive aux gens qu’on connaît mieux. Louys II. Le château de Pingon. **Philibert, baron de Cusy**. Le contrat d’Aix de **1566**, où les Savoisiens se font associer aux héritages des « Pingons de Provence » éteints, et reprennent les armes pleines. Ensuite Bérard, Aymé, les branches d’Annecy et de Tarentaise, et la seigneurie de Prangin.
 
 Tout ça lit comme l’histoire de la maison - **retenue**. Guichenon, dans 27-21, demande encore une **preuve littérale** du chancelierat de Guillaume ; la réponse cite la carte en parchemin, l’inventaire de Cusy et Nostradamus. Pièces à colliger, pas à effacer. L’arrêt de 1779, lui, cite Equessery et Germi avec dates et noms de notaires.
 
@@ -79,7 +79,7 @@ Une fois Emmanuel-Philibert installé à Cusy, la famille se déploie.
 
 - **Barons de Cusy.** Philibert, puis Bérard (mort en 1624, tombeau à la Quaille), puis Aymé (mort en 1649, inhumé à Cusy, chapelle Saint-Georges, marié à Suzanne de Montmayeur), puis Jacques et les suivants.
 - **Annecy.** Antoine François, capitaine, sergent-major, mort en 1662, enterré à Saint-Dominique d’Annecy. Il a beaucoup d’enfants, dont des religieuses.
-- **Tarentaise et Moustier**, **château de Pingon et La Motte**, **Prangin**. D’autres rameaux, toujours dans l’orbite savoisienne et piémontaise.
+- **Tarentaise et Moustier**, **château de Pingon et La Motte**. La maison est aussi à **Prangin**, à Lochieu, où elle est seigneur et comte, dans l’orbite savoisienne et piémontaise.
 
 On a aussi des chevaliers de Rhodes, ou de Malte, dans la tradition familiale. Antoine, au milieu du XVIᵉ siècle. Amad, mort à Rhodes en 1463, et Nicol. Ceux-là tiennent souvent sur la carte en parchemin - et sur la plaque de 1560 pour le lien Bermond.
 

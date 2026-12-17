@@ -4,7 +4,7 @@
 
 ## Portrait
 
-Deux maisons portent un nom proche et des armes d’azur à la fasce d’or. Le site tient la **Maison de Pingon** (Aix → Aranc → La Motte / Cusy → Prangin / Dôle → cadette vivante) comme souche et continuité. **Pignone / Pignone del Carretto** est une maison napolitaine distincte (Seggio di Montagna, Oriolo / Alessandria / Lupara). Les dossiers BnF sont séparés. On densifie chaque portrait sans les fondre.
+Deux maisons portent un nom proche et des armes d’azur à la fasce d’or. Le site tient la **Maison de Pingon** (Aix → Aranc → La Motte / Cusy, seigneurs de Prangin → Dôle → cadette vivante) comme souche et continuité. **Pignone / Pignone del Carretto** est une maison napolitaine distincte (Seggio di Montagna, Oriolo / Alessandria / Lupara). Les dossiers BnF sont séparés. On densifie chaque portrait sans les fondre.
 
 1. **Pignone / Pignone del Carretto** — lignage napolitain.
 2. **de Pingon / Pingone** — maison savoisienne / bugiste (souche aixoise).

@@ -68,13 +68,13 @@
       "id": "aranc-medieval",
       "label": "Nobles d’Aranc (XVe)",
       "color": "#1e3d6e",
-      "note": "Pierre, François (testament de 1424), Pierre le secrétaire ducal, Benoît et d’autres sont documentés aux Archives du Rhône, cote 1E2328. C’est la souche revendiquée de Prangin."
+      "note": "Pierre, François (testament de 1424), Pierre le secrétaire ducal, Benoît et d’autres sont documentés aux Archives du Rhône, cote 1E2328. La maison savoisienne, seigneurs de Prangin, s’y rattache."
     },
     {
       "id": "savoy",
-      "label": "Maison savoisienne Cusy–Prangin",
+      "label": "Maison savoisienne",
       "color": "#8f7328",
-      "note": "Cusy, Prangin et Sallenôves sont la maison titrée, « originaire d’Aranc » selon les Archives du Rhône. Emmanuel-Philibert, Malte, l’arrêt de 1779 et les armes pleines y tiennent. La continuité documentée va jusqu’en 1819."
+      "note": "La maison savoisienne tient Cusy, Sallenôves et Prangin, à Lochieu. Elle est « originaire d’Aranc » selon les Archives du Rhône. Emmanuel-Philibert, Malte, l’arrêt de 1779 et les armes pleines y tiennent. La continuité documentée va jusqu’en 1819."
     },
     {
       "id": "dole",
@@ -107,7 +107,7 @@
       "sex": "M",
       "branch": "aranc-medieval",
       "occupation": "Damoiseau d’Aranc ; Pierre Ier de l’arrêt (souche des cadettes)",
-      "summary": "Il est le père de François, d’après le testament de 1424, inventaire 1 E 2328. L’arrêt de 1779 le place comme Pierre Ier, souche des deux cadettes, fils de Bermond, père de Jean, branche de Savoie et de Prangin, et de François d’Aranc. Les actes le qualifient de noble et de damoiseau à Aranc. C’est le nœud qui unit l’antiquité de Guichenon et les nobles d’Aranc.\n\nLe mémoire de Cusy, vers 1660, donne à Pierre, fils de Bermond et époux de Pernette d’Orlyé, un fils Christophle, marié en 1406 à Jeanne Bolomier de Pencin. Le mémoire le dit père de Christophle. Christophle est le fils de ce Pierre, Pierre Ier de l’arrêt. L’arbre d’une page, pièce 16-428, écrit « Pierre de Pingon venu de Provence en la Cour de Savoye ».",
+      "summary": "Il est le père de François, d’après le testament de 1424, inventaire 1 E 2328. L’arrêt de 1779 le place comme Pierre Ier, souche des deux cadettes, fils de Bermond, père de Jean, chef de la branche de Savoie, seigneurs de Prangin, et de François d’Aranc. Les actes le qualifient de noble et de damoiseau à Aranc. C’est le nœud qui unit l’antiquité de Guichenon et les nobles d’Aranc.\n\nLe mémoire de Cusy, vers 1660, donne à Pierre, fils de Bermond et époux de Pernette d’Orlyé, un fils Christophle, marié en 1406 à Jeanne Bolomier de Pencin. Le mémoire le dit père de Christophle. Christophle est le fils de ce Pierre, Pierre Ier de l’arrêt. L’arbre d’une page, pièce 16-428, écrit « Pierre de Pingon venu de Provence en la Cour de Savoye ».",
       "tags": [
         "1424",
         "souche Aranc",
@@ -190,7 +190,7 @@
       "sex": "M",
       "branch": "aranc-medieval",
       "occupation": "Notaire (Giovannetto) ; frère de François ; père de Pierre le secrétaire",
-      "summary": "Il est le frère de François, d’après le testament de 1424. L’arrêt de 1779 le dit fils de Pierre Ier et père de Pierre le secrétaire, chef de la branche de Savoie et de Prangin.\n\nLe répertoire des protocoles ducaux de Turin le retrouve le 14 août 1433 sous le nom de Giovannetto : notaire très âgé, dont les fils notaires Pierre et Antoine authentifient et expédient les actes à sa place. En 1451, Humbert, notaire, reçoit les protocoles de son frère Antoine, défunt. C’est le même Jean. Humbert est le troisième fils de Jean. Les deux notices du répertoire le donnent.\n\nLe mémoire de Cusy, vers 1660, donne à Jean, époux de Catherine Ducrest le 2 février 1392, un fils Amed, chevalier de Rhodes, mort à Rhodes en 1463, et une fille Anthoine, mariée à N. Garret. Le mémoire nomme Amed. Il ne remplace pas Antoine le notaire, que les protocoles de Turin disent mort avant 1451.",
+      "summary": "Il est le frère de François, d’après le testament de 1424. L’arrêt de 1779 le dit fils de Pierre Ier et père de Pierre le secrétaire, chef de la branche de Savoie, qui tient Prangin.\n\nLe répertoire des protocoles ducaux de Turin le retrouve le 14 août 1433 sous le nom de Giovannetto : notaire très âgé, dont les fils notaires Pierre et Antoine authentifient et expédient les actes à sa place. En 1451, Humbert, notaire, reçoit les protocoles de son frère Antoine, défunt. C’est le même Jean. Humbert est le troisième fils de Jean. Les deux notices du répertoire le donnent.\n\nLe mémoire de Cusy, vers 1660, donne à Jean, époux de Catherine Ducrest le 2 février 1392, un fils Amed, chevalier de Rhodes, mort à Rhodes en 1463, et une fille Anthoine, mariée à N. Garret. Le mémoire nomme Amed. Il ne remplace pas Antoine le notaire, que les protocoles de Turin disent mort avant 1451.",
       "tags": [
         "1424",
         "arrêt 1779",
@@ -4570,7 +4570,7 @@
       "sex": "M",
       "branch": "savoy-tradition",
       "occupation": "Branche aînée de Provence (éteinte) - tradition 27-23",
-      "summary": "Dans la pièce 27-23, la branche aînée reste en Provence jusqu’à Honorat, mort sans enfants. Au contrat d’Aix de 1566, les Savoisiens se font associer aux héritages provençaux et reprennent les armes pleines. L’arrêt de 1779 enregistre encore ces armes pour Prangin. Le mémoire lu en entier place Honorat plus tard, fils de Claude d’Aix, mort sans enfants, dernier de l’aînée provençale. Le trait vers Bermond, déjà versé, n’est pas réécrit. Magdeléne de Pingon, que l’arrêt écrit Magdalain, remet le droit aux armes pures par le traité du 11 juin 1566, à Aix.",
+      "summary": "Dans la pièce 27-23, la branche aînée reste en Provence jusqu’à Honorat, mort sans enfants. Au contrat d’Aix de 1566, les Savoisiens se font associer aux héritages provençaux et reprennent les armes pleines. L’arrêt de 1779 enregistre encore ces armes pour les seigneurs de Prangin. Le mémoire lu en entier place Honorat plus tard, fils de Claude d’Aix, mort sans enfants, dernier de l’aînée provençale. Le trait vers Bermond, déjà versé, n’est pas réécrit. Magdeléne de Pingon, que l’arrêt écrit Magdalain, remet le droit aux armes pures par le traité du 11 juin 1566, à Aix.",
       "tags": [
         "tradition 27-23",
         "Provence",
@@ -5177,7 +5177,7 @@
       "sex": "M",
       "branch": "collateral",
       "occupation": "Maçon / canal de Givors - appuyé par Gaspard de Pingon (1778)",
-      "summary": "En 1778, obtient une convention pour le canal de Givors grâce à l’appui du chanoine Gaspard de Pingon, mansionnaire de Givors (Prangin °1718). Notice municipale : « peut-être parent ». Lecture : solidarité de maison titrée envers un porteur du nom.",
+      "summary": "En 1778, obtient une convention pour le canal de Givors grâce à l’appui du chanoine Gaspard de Pingon, mansionnaire de Givors, seigneur de Prangin, né en 1718. Notice municipale : « peut-être parent ». Lecture : solidarité de maison titrée envers un porteur du nom.",
       "tags": [
         "1778",
         "Gaspard",
@@ -5722,7 +5722,7 @@
       "sex": "M",
       "branch": "dole",
       "occupation": "Suppliant de l’arrêt de 1779",
-      "summary": "L’arrêt de Turin du 19 janvier 1779, page 56, le nomme avec ses sœurs Françoise-Magdeleine et Anne-Philippe-Augustine, habitants de Dôle, qui demandent l’impression. L’arrêt reconnaît leur agnation avec Prangin et le chanoine de Lyon. Ils sont les enfants de Claude-Antoine de Pingon et d’Anne-Josèphe de Biétrix.",
+      "summary": "L’arrêt de Turin du 19 janvier 1779, page 56, le nomme avec ses sœurs Françoise-Magdeleine et Anne-Philippe-Augustine, habitants de Dôle, qui demandent l’impression. L’arrêt reconnaît leur agnation avec les seigneurs de Prangin et le chanoine de Lyon. Ils sont les enfants de Claude-Antoine de Pingon et d’Anne-Josèphe de Biétrix.",
       "tags": [
         "1779",
         "Dôle"
