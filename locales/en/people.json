@@ -215,9 +215,13 @@
     "occupation": "Youthful companion of Emmanuel-Philibert at Padua",
     "summary": "At Padua, during the studies of Emmanuel-Philibert, she is the mother of two natural children, according to Perrillat in 2018. Perrillat does not give their given names. The trees name them Louis and Lucrèce."
   },
+  "humbert-chanoine-1307": {
+    "occupation": "Canon of Saint-Paul de Lyon",
+    "summary": "On 7 December 1307, the Thursday before the Conception of Our Lady, Humbert de Pingon, canon of Saint-Paul de Lyon, witnesses the treaty between Jean de Chabut, knight, lord of Conflans-sur-Ain, and Humbert, sire de Thoire et de Villars. Chabut receives the middle and low justice, the men and the fiefs of Corveyssia. Guichenon publishes it on page 48 of the Bresse, section Corveyssia, from the titles of the castle of Conflans. The sires de Thoire et de Villars are the lords of Rougemont and of Aranc. The chapter of Saint-Paul holds the patronage and the tithes of the parish: the visit of 1655 names them “Mrs de St Paul de Lyon”."
+  },
   "pierre-marie-pingon": {
-    "occupation": "Historiographer of Savoy; apostolic protonotary; provost of Sainte-Catherine of Aiguebelle; prior of Nantua; almoner of the duke",
-    "summary": "Brother of Emmanuel-Philibert according to Perrillat, who refers to Foras IV, page 405. He is named historiographer of Savoy on 19 January 1573, in succession to Philibert. He is apostolic protonotary, provost of Sainte-Catherine of Aiguebelle, prior of Nantua, almoner of the duke in 1572 and in 1576.\n\nAt the Archives de l’Ain, cote H 62, a prior Pierre-Marie de Pingon grants an accensement in 1573, at Saint-Germain-de-Joux and at Champfromier. Same name, same year, no father on the cote. He is set beside the brother of Emmanuel-Philibert, without closing the identity on this accensement alone."
+    "occupation": "Historiographer of Savoy; apostolic protonotary; provost of Sainte-Catherine of Aiguebelle; prior of Nantua; almoner of the duke; vicar general of the order of Cluny",
+    "summary": "Guichenon, among the priors of Nantua, calls him doctor of laws and apostolic protonotary. Provided by the duke, he takes possession of the priory of Nantua on 10 March 1571, after his profession in the hands of Dom Claude de Gramer, prior of Talloires. He is almoner of the duke on 20 February 1573, and vicar general of the order of Cluny on 20 March 1574.\n\nBrother of Emmanuel-Philibert according to Perrillat, who refers to Foras IV, page 405. He is named historiographer of Savoy on 19 January 1573, in succession to Philibert. He is apostolic protonotary, provost of Sainte-Catherine of Aiguebelle, prior of Nantua, almoner of the duke in 1572 and in 1576.\n\nAt the Archives de l’Ain, cote H 62, a prior Pierre-Marie de Pingon grants an accensement in 1573, at Saint-Germain-de-Joux and at Champfromier. Same name, same year, no father on the cote. He is set beside the brother of Emmanuel-Philibert, without closing the identity on this accensement alone."
   },
   "berard": {
     "occupation": "Baron of Cusy; lord of the Crest, of Montfort, of Bonvillaret, and of La Cueille",
@@ -450,7 +454,7 @@
     },
     "aranc-medieval": {
       "label": "Nobles of Aranc (15th century)",
-      "note": "Pierre, François (testament of 1424), Pierre the ducal secretary, Benoît, and others are documented at the Archives du Rhône, cote 1E2328. The Savoyard house, lords of Prangin, attaches to it. On 26 January 1635, noble Benoît, son of the late noble Claude, buys in his house at Aranc. On 30 August 1655, the pastoral visit writes the place Haranc, and the index of the register files it under Harane: the chapel of Saint-Michel was founded by the ancestors of Claude François Pingon."
+      "note": "Pierre, François (testament of 1424), Pierre the ducal secretary, Benoît, and others are documented at the Archives du Rhône, cote 1E2328. The Savoyard house, lords of Prangin, attaches to it. On 26 January 1635, noble Benoît, son of the late noble Claude, buys in his house at Aranc. On 30 August 1655, the pastoral visit writes the place Haranc, and the index of the register files it under Harane: the chapel of Saint-Michel was founded by the ancestors of Claude François Pingon. On 7 December 1307, Humbert de Pingon, canon of Saint-Paul de Lyon, witnesses the treaty between Jean de Chabut and Humbert, sire de Thoire et de Villars, lords of Rougemont and of Aranc."
     },
     "savoy": {
       "label": "Savoyard house",

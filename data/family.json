@@ -34,7 +34,10 @@
       "AST Turin, répertoire des protocoles ducaux, lettre P (PINGON), Prot. 77 f. 405, Prot. 76 f. 293",
       "AD Côte-d’Or B 8968–8970, Humbert Pingon, receveur de Poncin, 22 septembre 1457",
       "AD Rhône 1E2328 pièce 4 — vente du 26 janvier 1635, notaire royal Rival, à Aranc, maison de noble Benoît de Pingon, fils de feu noble Claude",
-      "AD Rhône 1G51, folios 82v–84 — visite de Camille de Neuville, 30 août 1655, texte Haranc, index Harane, chapelle Saint-Michel"
+      "AD Rhône 1G51, folios 82v–84 — visite de Camille de Neuville, 30 août 1655, texte Haranc, index Harane, chapelle Saint-Michel",
+      "Guichenon, Histoire de Bresse et de Bugey, Bresse p. 48 : Humbert de Pingon, chanoine de Saint-Paul, 7 décembre 1307",
+      "Guichenon, prieurs de Nantua : Pierre-Marie de Pingon, possession le 10 mars 1571",
+      "Philipon, Dictionnaire topographique de l’Ain, 1911, et Longnon, Pouillés de la province de Lyon, 1904 : Arant, Arenc, Arens, Aran, Haranc"
     ],
     "linkStatuses": [
       {
@@ -70,7 +73,7 @@
       "id": "aranc-medieval",
       "label": "Nobles d’Aranc (XVe)",
       "color": "#1e3d6e",
-      "note": "Pierre, François (testament de 1424), Pierre le secrétaire ducal, Benoît et d’autres sont documentés aux Archives du Rhône, cote 1E2328. La maison savoisienne, seigneurs de Prangin, s’y rattache. Le 26 janvier 1635, noble Benoît, fils de feu noble Claude, achète dans sa maison d’Aranc. Le 30 août 1655, la visite pastorale écrit le lieu Haranc, et l’index du registre le range sous Harane : la chapelle Saint-Michel est fondée par les aïeux de Claude François Pingon."
+      "note": "Pierre, François (testament de 1424), Pierre le secrétaire ducal, Benoît et d’autres sont documentés aux Archives du Rhône, cote 1E2328. La maison savoisienne, seigneurs de Prangin, s’y rattache. Le 26 janvier 1635, noble Benoît, fils de feu noble Claude, achète dans sa maison d’Aranc. Le 30 août 1655, la visite pastorale écrit le lieu Haranc, et l’index du registre le range sous Harane : la chapelle Saint-Michel est fondée par les aïeux de Claude François Pingon. Le 7 décembre 1307, Humbert de Pingon, chanoine de Saint-Paul de Lyon, est témoin du traité entre Jean de Chabut et Humbert, sire de Thoire et de Villars, seigneurs de Rougemont et d’Aranc."
     },
     {
       "id": "savoy",
@@ -349,6 +352,44 @@
           "source": "Répertoire des protocoles ducaux, Prot. 77 f. 405, 14 août 1433 : les fils notaires Pietro et Antonio authentifient à la place de leur père Giovannetto. Prot. 76 ff. 168–185, 1451 : paiement au frère Antonio Pingon."
         }
       ]
+    },
+    {
+      "id": "humbert-chanoine-1307",
+      "given": "Humbert",
+      "family": "Pingon",
+      "particle": "de",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "7 décembre 1307",
+      "dateNote": "Jeudi avant la Conception Notre-Dame, traité de Corveyssia. Guichenon, Histoire de Bresse et de Bugey, Bresse, p. 48.",
+      "layoutYear": 1307,
+      "place": "Saint-Paul de Lyon",
+      "sex": "M",
+      "branch": "aranc-medieval",
+      "occupation": "Chanoine de Saint-Paul de Lyon",
+      "summary": "Le 7 décembre 1307, le jeudi avant la Conception Notre-Dame, Humbert de Pingon, chanoine de Saint-Paul de Lyon, est témoin du traité entre Jean de Chabut, chevalier, seigneur de Conflans-sur-Ain, et Humbert, sire de Thoire et de Villars. Chabut reçoit la justice moyenne et basse, les hommes et les fiefs de Corveyssia. Guichenon le publie à la page 48 de la Bresse, section Corveyssia, d’après les titres du château de Conflans. Les sires de Thoire et de Villars sont les seigneurs de Rougemont et d’Aranc. Le chapitre de Saint-Paul tient le patronage et les dîmes de la paroisse : la visite de 1655 les nomme « Mrs de St Paul de Lyon ».",
+      "tags": [
+        "chanoine",
+        "1307",
+        "Saint-Paul",
+        "Aranc",
+        "Thoire-Villars"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Guichenon, Histoire de Bresse et de Bugey, Bresse, p. 48, Corveyssia",
+          "url": "https://archive.org/details/bub_gb_YCufjBzjmmgC"
+        },
+        {
+          "label": "Philipon, Dictionnaire topographique de l’Ain, 1911, article Aranc",
+          "url": "https://archive.org/details/dictionnairetopo00philuoft"
+        },
+        "Visite de 1655, AD Rhône 1G51 : « Mrs de St Paul de Lyon »"
+      ],
+      "parentLinks": []
     },
     {
       "id": "humbert-poncin",
@@ -3091,14 +3132,15 @@
       "place": "Chambéry / Nantua / Aiguebelle",
       "sex": "M",
       "branch": "savoy",
-      "occupation": "Historiographe de Savoie ; protonotaire apostolique ; prévôt de Sainte-Catherine d’Aiguebelle ; prieur de Nantua ; aumônier du duc",
-      "summary": "Frère d’Emmanuel-Philibert selon Perrillat, qui renvoie à Foras IV, page 405. Il est nommé historiographe de Savoie le 19 janvier 1573, en remplacement de Philibert. Il est protonotaire apostolique, prévôt de Sainte-Catherine d’Aiguebelle, prieur de Nantua, aumônier du duc en 1572 et en 1576.\n\nAux Archives de l’Ain, cote H 62, un prieur Pierre-Marie de Pingon accense en 1573, à Saint-Germain-de-Joux et à Champfromier. Même nom, même année, sans père sur la cote. On le rapproche du frère d’Emmanuel-Philibert, sans fermer l’identité sur ce seul accensement.\n\nLe mémoire écrit « prieur de Nantuaz », dans le mémoire, que l’on rapproche de Nantua, déjà tenu. L’arbre d’une page, pièce 16-428, écrit prieur de Chisne, dans le mémoire aussi, et prévôt d’Aiguebelle. L’office de Nantua est celui du mémoire.",
+      "occupation": "Historiographe de Savoie ; protonotaire apostolique ; prévôt de Sainte-Catherine d’Aiguebelle ; prieur de Nantua ; aumônier du duc ; vicaire général de l’ordre de Cluny",
+      "summary": "Guichenon, aux prieurs de Nantua, le dit docteur ès droits et protonotaire apostolique. Pourvu par le duc, il prend possession du prieuré de Nantua le 10 mars 1571, après sa profession entre les mains de Dom Claude de Gramer, prieur de Talloires. Il est aumônier du duc le 20 février 1573, et vicaire général de l’ordre de Cluny le 20 mars 1574.\n\nFrère d’Emmanuel-Philibert selon Perrillat, qui renvoie à Foras IV, page 405. Il est nommé historiographe de Savoie le 19 janvier 1573, en remplacement de Philibert. Il est protonotaire apostolique, prévôt de Sainte-Catherine d’Aiguebelle, prieur de Nantua, aumônier du duc en 1572 et en 1576.\n\nAux Archives de l’Ain, cote H 62, un prieur Pierre-Marie de Pingon accense en 1573, à Saint-Germain-de-Joux et à Champfromier. Même nom, même année, sans père sur la cote. On le rapproche du frère d’Emmanuel-Philibert, sans fermer l’identité sur ce seul accensement.\n\nLe mémoire écrit « prieur de Nantuaz », dans le mémoire, que l’on rapproche de Nantua, déjà tenu. L’arbre d’une page, pièce 16-428, écrit prieur de Chisne, dans le mémoire aussi, et prévôt d’Aiguebelle. L’office de Nantua est celui du mémoire.",
       "tags": [
         "historiographe",
         "Nantua",
         "1573",
         "Aiguebelle",
-        "Foras"
+        "Foras",
+        "1571"
       ],
       "parents": [
         "louis-ii",
@@ -3114,7 +3156,11 @@
         },
         "AD Ain H 62 (prieur 1573)",
         "pieces/sources/perrillat-2018-note.md",
-        "pieces/sources/renom-maximiser-standing.md"
+        "pieces/sources/renom-maximiser-standing.md",
+        {
+          "label": "Guichenon, Histoire de Bresse et de Bugey, prieurs de Nantua, possession le 10 mars 1571",
+          "url": "https://archive.org/details/bub_gb_5Foq6N4zn6UC"
+        }
       ],
       "parentLinks": [
         {
@@ -6900,7 +6946,8 @@
       "Plaque de 1560 : PETRI FILIO NEP se lit petit-fils (filii nepos) ou, avec Guichenon, fils de Pierre. Louis Ier est le fils de Pierre le secrétaire.",
       "Noble Humbert, fermier de la dîme de Luyrieux : le compte est celui de Pierre Veyssie, B 8972, après le rôle de 1469–1490. L’année exacte du rôle n’est pas lisible dans l’OCR.",
       "Mémoire de Cusy, vers 1660, pièce 27-23 : mort de Pierre le secrétaire en 1473, et 1468 sur l’arbre 16-428. Les actes attestent Pierre de 1433 à 1467. Amed meurt à Rhodes en 1463. Antoine de Malte : le mémoire ne dit pas 1551.",
-      "Benoît d’Aranc : la vente est du 26 janvier 1635, notaire royal Rival, 1E2328 pièce 4. Claude, son père, est déjà feu à cette date. La visite du 30 août 1655 écrit Haranc et indexe Harane."
+      "Benoît d’Aranc : la vente est du 26 janvier 1635, notaire royal Rival, 1E2328 pièce 4. Claude, son père, est déjà feu à cette date. La visite du 30 août 1655 écrit Haranc et indexe Harane.",
+      "Humbert de Pingon, chanoine de Saint-Paul : témoin le 7 décembre 1307, jeudi avant la Conception Notre-Dame. Pierre-Marie : possession du prieuré de Nantua le 10 mars 1571."
     ]
   },
   "bridges": [
