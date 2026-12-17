@@ -61,7 +61,7 @@ Personnes : [`louis-prangin`](../../personnes.html#louis-prangin) · [`melchionn
 
 À placer dans `family.json` seulement après identification généalogique (fils / neveux d’Emmanuel-Philibert ?). Esthétique = preuve de **port d’armes** Pingon à Bologne.
 
-### Gaspard de Pingon de Prangin (°1718) - `gaspard-chanoine-lyon`
+### Gaspard de Pingon, seigneur de Prangin (°1718) - `gaspard-chanoine-lyon`
 
 | Objet | Description | Lien |
 |-------|-------------|------|
