@@ -11,7 +11,7 @@ Il est loisible à **Gaspard Vincent de Pingon de Prangin** (ordre des Saints Ma
 ```
 Bermond de Pingon (chevalier d’Aix, 1332)   ← acte Equessery 23 VII 1332
 └── Pierre Ier  (= souche des deux cadettes, selon l’arrêt)
-    ├── Jean  → branche Savoie / Prangin (= suppliants 1779, devenue « aînée » après extinction Aix ~1566/1600)
+    ├── Jean  → branche de Savoie, seigneurs de Prangin (= suppliants 1779, devenue « aînée » après extinction Aix ~1566/1600)
     │     └── … → Louis II → Emmanuel-Philibert → … → Gaspard / Gaspard-Vincent
     └── François « d’Aranc » (Bugey)
           ├── Antoine × Jeanne de Lyobard (cm 3 I 1437)
@@ -48,7 +48,7 @@ OCR collationné : [`extraits/arret-1779-equessery-germi-ocr.txt`](extraits/arre
 
 ## Supplique Dôle (10 IV 1779)
 
-**Augustin Charles**, Françoise Magdalaine et Anne Philippine Augustine de Pingon, **natifs / habitants à Dôle**, demandent l’impression de l’arrêt. L’agnation avec Prangin et Lyon est dite **prouvée**. Eux sont la **cadette**, avec brisure. Prangin est l’aînée.
+**Augustin Charles**, Françoise Magdalaine et Anne Philippine Augustine de Pingon, **natifs / habitants à Dôle**, demandent l’impression de l’arrêt. L’agnation avec les seigneurs de Prangin et avec Lyon est dite **prouvée**. Eux sont la **cadette**, avec brisure. La branche de Savoie, qui tient Prangin, est l’aînée.
 
 ## Ancre Franche-Comté (hors arrêt, même dossier 1E2328)
 

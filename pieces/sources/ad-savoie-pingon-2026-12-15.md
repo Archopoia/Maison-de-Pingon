@@ -91,7 +91,7 @@ Non retenu, parce que non lu sur ces images : une mort de Claude-Eugène le 3 f�
 ## À noter
 
 - 1559 (4B 2096) et le 10 mars 1560 (inventaire de Cusy, déjà au site) sont deux dates de l’entrée à Cusy ; elles restent côte à côte.
-- Antoine-Louis de Pingon, « fils de feu Louis », 36 ans en 1605, chevalier des Saints-Maurice-et-Lazare, marié en 1607 à Isabelle d’Espiard. Louis de Prangin, frère d’Emmanuel-Philibert, est mort avant 1602 (sa veuve Melchionne est nommée à la justice de Prangin) : rapprochement possible, non prouvé. Pas de fiche.
+- Antoine-Louis de Pingon, « fils de feu Louis », 36 ans en 1605, chevalier des Saints-Maurice-et-Lazare, marié en 1607 à Isabelle d’Espiard. Louis, seigneur de Prangin, frère d’Emmanuel-Philibert, est mort avant 1602 (sa veuve Melchionne est nommée à la justice de Prangin) : rapprochement possible, non prouvé. Pas de fiche.
 - Humberte-Philiberte de Pingon, mariée en 1560 à Jean-François de Buttet (50J 2) : place dans la maison non établie. Pas de fiche.
 - Jeanne-Reine de Pingon, mère de Mme Reydet de La Vulpillière (6FS 162 f. 106) : le prénom et l’âge s’accordent avec Jeanne-Reine (1744–1800), sœur d’Aimé-Vincent-Gaspard, déjà au site. Identité vraisemblable, non prouvée par la notice.
 - 2B 14036 (1566) : « noble Pingon de Loys, baron de Cusy » parmi les accusés d’une affaire de vol à Saint-Thibaud-de-Couz. Résumé de notice seulement ; à lire avant tout usage.

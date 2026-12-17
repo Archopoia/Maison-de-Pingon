@@ -13,7 +13,7 @@ Provence (Pigono / Pingon / « Pignone »)
         │
         ├── branche restée à Aix  → extinction (~Honorat / Magdeleine) → traité 11 VI 1566
         │                              ↓
-        │                         cadette savoisienne = de Pingon (La Motte / Cusy / Prangin)
+        │                         cadette savoisienne = de Pingon (La Motte, Cusy, établie à Prangin)
         │
         └── branche partie avec Charles d’Anjou → Giacomo Campagnola dit Pignone
                      ↓

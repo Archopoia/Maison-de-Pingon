@@ -6,7 +6,7 @@
 
 ## Conclusion - état des sources
 
-Il a existé une maison noble **de Pingon** en Savoie. Elle sort d’**Aranc** (fonds Prangin), passe par La Motte, Cusy, Prangin et Sallenôves. Les pièces la documentent solidement, du XVe siècle jusqu’à la fin de l’Ancien Régime.
+Il a existé une maison noble **de Pingon** en Savoie. Elle sort d’**Aranc** (fonds Pingon de Prangin), passe par La Motte, et tient Cusy, Prangin et Sallenôves. Les pièces la documentent solidement, du XVe siècle jusqu’à la fin de l’Ancien Régime.
 
 Les porteurs vivants du nom - Jean, Pierre et Hugues « de Pingon », descendants de Pierre-Joseph (1922–1988) - sont la lignée d’**Aranc**, au Bugey. Meilleure lecture : **branche restée au village d’origine**, continuité de la maison au village. Aux XVIIIe et XIXe siècles : cultivateurs, artisans, notables locaux (*Depingon écuyer* 1790). Puis mécanicien, ingénieur, Mécalac. La particule figure déjà dans le registre paroissial d’Aranc le **22 juin 1789** (*de pingon*). Elle disparaît de l’état civil après la Révolution. Une **rectification** à Belley en **1906** (abbé Jean Julien Pingon, grand-oncle de Pierre-Joseph) la réintroduit. Au XXe siècle, usage continu (tombes, presse, civil). Une ordonnance de 1975 est parfois invoquée pour « DE PINGON » - **pièce à retrouver**.
 
@@ -18,7 +18,7 @@ Les porteurs vivants du nom - Jean, Pierre et Hugues « de Pingon », descendant
 
 Ce que l’on sait de la maison savoisienne repose sur des sources classiques. Il y a les preuves de Malte de 1548–1549. Il y a l’article Pingon de l’*Armorial* de Foras. Il y a la critique de Mareschal, reprise par Muratore, sur les origines. Il y a surtout le fonds **Pingon de Prangin**, aux Archives du Rhône, sous les cotes **1E2328 à 1E2397**.
 
-La famille est la **cadette savoisienne** de Pingon d’Aix. Elle sert les ducs de Savoie. Elle tient Pingon à La Motte, aujourd’hui La Motte-Servolex. Elle reçoit Cusy. Emmanuel-Philibert de Pingon (1525–1582) en est la figure connue - fils de Louis II, seigneur de Pingon, pas d’une lignée de praticiens. Souche : généalogie de la maison Aix / Henry 1225 (Guichenon 27-23, arrêt 1779, Equessery 1332 / Germi 1337). Bras de terrain : Malte La Motte 1548–49, Aranc / Cusy / Prangin. Pignone de Naples : dossier parallèle (BnF DB 524 ≠ DB 525 Pingon/Pingone).
+La famille est la **cadette savoisienne** de Pingon d’Aix. Elle sert les ducs de Savoie. Elle tient Pingon à La Motte, aujourd’hui La Motte-Servolex. Elle reçoit Cusy. Emmanuel-Philibert de Pingon (1525–1582) en est la figure connue - fils de Louis II, seigneur de Pingon, pas d’une lignée de praticiens. Souche : généalogie de la maison Aix / Henry 1225 (Guichenon 27-23, arrêt 1779, Equessery 1332 / Germi 1337). Bras de terrain : Malte La Motte 1548–49, Aranc, Cusy, et la seigneurie de Prangin. Pignone de Naples : dossier parallèle (BnF DB 524 ≠ DB 525 Pingon/Pingone).
 
 En 1773, Aimé-Vincent-Gaspard de Pingon, comte de Sallenôves, se marie encore comme seigneur de Pingon, de Marlioz et de Prangin. Le détail est dans l’inventaire du fonds Rhône. Gaspard de Pingon, né en 1718, chanoine-comte de Lyon, gagne la Savoie en décembre 1790. Le fonds s’arrête ensuite, vers 1790. La maison sort des catalogues de noblesse subsistante. Que ce soit une extinction en mâles ou un simple mémoire documentaire, plus personne n’instruit cette maison au sens de l’ANF.
 
@@ -46,7 +46,7 @@ Ce n’est **pas** encore un acte de père à fils entre 1424 et 1644. Ce sont p
 
 **Plafond de la ligne vivante.** Jean Pingon (père allégué de Jean-Antoine), parents inconnus - à lire sur Rivat, pas sur un arbre public. Des Pingon collatéraux d’Aranc (Félix, Grand Claude, Pierre × David, etc.) restent à démêler sur BMS / notaires.
 
-Donc **il a existé à Aranc, dès le XVe siècle, des Pingon qualifiés nobles**. La maison titrée de Prangin revendique cette origine. Cela **renforce** le scénario d’une seule souche bugiste : une branche au service ducal (Pierre → Cusy / Prangin), une autre restée au village. Le maillon père→fils 1424–1644 / collation Joseph 1725 est la **prochaine pièce** (Rivat, Barbier, mairie de Vieu) - pas une réfutation. Jean-Louis et Jean-Julien sont la lignée vivante d’Aranc — une seule souche avec la maison titrée.
+Donc **il a existé à Aranc, dès le XVe siècle, des Pingon qualifiés nobles**. La maison savoisienne, seigneurs de Prangin, revendique cette origine. Cela **renforce** le scénario d’une seule souche bugiste : une branche au service ducal (Pierre → Cusy, établie à Prangin), une autre restée au village. Le maillon père→fils 1424–1644 / collation Joseph 1725 est la **prochaine pièce** (Rivat, Barbier, mairie de Vieu) - pas une réfutation. Jean-Louis et Jean-Julien sont la lignée vivante d’Aranc — une seule souche avec la maison titrée.
 
 ---
 
@@ -58,7 +58,7 @@ Pierre-Joseph Pingon naît à Lyon le 11 juin 1922. Il meurt à Veyrier-du-Lac l
 
 **Hugues William Brenthone de Pingon**, fils de Jean, est lead game designer (OnceLost / *The Wayward Realms*) et créateur de *The Discording Tales* ; master *BIOCRACY* (Linköping, 2025). **Laureline de Pingon** est fille de Jean.
 
-**L’arrêt de Turin du 19 janvier 1779** (Internet Archive, VEAE082423, colligé) dit ceci. François d’Aranc est l’oncle de Pierre, le secrétaire. Une postérité titrée « **subsiste encore à Dôle** » - **cadette documentée**, sœur de Prangin / Lyon (aînée par Jean). Le **29 janvier 1457**, Pierre donne à **Michel de Pingon, chapelain d’Aranc** : la chapellenie est déjà au village au XVe siècle, en accord avec 1E2328 (« fondatrice de la chapelle d’Aranc »). Les Pingon du village au XVIIe s’inscrivent dans le **même dossier villageois** ; le père→fils formalisé reste à produire. Notes : `pieces/sources/arret-1779-extraits.md`.
+**L’arrêt de Turin du 19 janvier 1779** (Internet Archive, VEAE082423, colligé) dit ceci. François d’Aranc est l’oncle de Pierre, le secrétaire. Une postérité titrée « **subsiste encore à Dôle** » - **cadette documentée**, sœur de la branche de Savoie, établie à Prangin et à Lyon (aînée par Jean). Le **29 janvier 1457**, Pierre donne à **Michel de Pingon, chapelain d’Aranc** : la chapellenie est déjà au village au XVe siècle, en accord avec 1E2328 (« fondatrice de la chapelle d’Aranc »). Les Pingon du village au XVIIe s’inscrivent dans le **même dossier villageois** ; le père→fils formalisé reste à produire. Notes : `pieces/sources/arret-1779-extraits.md`.
 
 **L’ancre de Dôle, en 1698,** est dans l’inventaire 1E2328 : baptême de **Claude-Antoine**, fils de Jean-Baptiste de Pingon et de Françoise Leschenard, curé d’**Étrepigney** (Jura). Supplique du 10 avril 1779 : Augustin Charles et sœurs. Voir `pieces/sources/dole-etrepigney-note.md`. Dôle = cadette suivie par l’arrêt ; elle **n’épuise pas** les mâles bugistes restés à Aranc / Rougemont.
 
@@ -104,7 +104,7 @@ Donc la requête de 1906 **ne force pas** le texte du mariage : en juin 1789, le
 
 **Parallèle du 2 décembre 2026, Saint-Romain-en-Gier.** Des Pingon (Condrieu → Saint-Romain) portent encore la particule en marge. En **1778**, un Claude Pingon est appuyé par le chanoine **Gaspard de Pingon** (mansionnaire de Givors, Prangin °1718). Lecture : un titré du carton **reconnaît et aide** un porteur du nom - même schéma de mémoire familiale qu’à Aranc (chapelle, legs). La notice municipale reste prudente sur le degré ; Foras IV p. 393–424 reste à colliger.
 
-**Relevés payants REGAIN, pour l’Ain, dig8.** **012-B1643**, baptêmes d’Aranc, 1643–1730. **012-M1652**, mariages d’Aranc, 1652–1792. **056a-M1643**, mariages de Boyeux dès 1643. **441-M1665**, mariages de Vieu-d’Izenave, 1665–1902, dont le mariage de 1725. Pour le fonds Prangin, **1E2333–2336**, baronnie de Givors, titres des mansionnaires, 1706–1757.
+**Relevés payants REGAIN, pour l’Ain, dig8.** **012-B1643**, baptêmes d’Aranc, 1643–1730. **012-M1652**, mariages d’Aranc, 1652–1792. **056a-M1643**, mariages de Boyeux dès 1643. **441-M1665**, mariages de Vieu-d’Izenave, 1665–1902, dont le mariage de 1725. Pour le fonds Pingon de Prangin, **1E2333–2336**, baronnie de Givors, titres des mansionnaires, 1706–1757.
 
 Le 9 mai 1906, à Belley, le président ordonne la communication au procureur de la République. Le tribunal enchaîne. La procédure aboutit à la rectification. Jean Julien meurt en 1945, curé de Bény, sous le nom **DE PINGON**. Geneawiki et sa tombe le confirment. Une annotation marginale de novembre 1950, sur la requête, paraît viser une mention ultérieure. On n’en tire rien de plus sans le registre.
 
@@ -120,7 +120,7 @@ L’aïeul sûr est Augustin, cultivateur, né en 1761 à Aranc, mort en 1844, m
 
 ## Lecture d’ensemble - héritage villageois à fermer
 
-La maison titrée (Cusy / Prangin) s’efface des listes après la Révolution (éteint Cusy 1819, Foras). À Aranc, la lignée Pingon **continue** - vice-châtelain, chanoine, *Depingon écuyer*, juge de paix, particule 1789, rectification 1906, Mécalac. Meilleure lecture : **branche restée au village d’origine**, Jean Julien (1906) **restaure** une particule déjà présente en 1789 ; ses neveux et petits-neveux la portent. Un « comte » de presse n’a aucune valeur ANF - la force du dossier est ailleurs : fonds « originaire d’Aranc », Pierre secrétaire → Cusy, chapelle, Dôle fondatrice, B 12140.
+La maison savoisienne, qui tient Cusy et Prangin, s’efface des listes après la Révolution (éteint Cusy 1819, Foras). À Aranc, la lignée Pingon **continue** - vice-châtelain, chanoine, *Depingon écuyer*, juge de paix, particule 1789, rectification 1906, Mécalac. Meilleure lecture : **branche restée au village d’origine**, Jean Julien (1906) **restaure** une particule déjà présente en 1789 ; ses neveux et petits-neveux la portent. Un « comte » de presse n’a aucune valeur ANF - la force du dossier est ailleurs : fonds « originaire d’Aranc », Pierre secrétaire → Cusy, chapelle, Dôle fondatrice, B 12140.
 
 1906 = restauration d’état civil, **pas** création ex nihilo. La qualité noble pour l’ANF se gagne par le **chemin 2** ci-dessous, une fois le maillon père→fils produit.
 
@@ -142,7 +142,7 @@ La question n’est pas « avaient-ils un *de* ? » (oui, 1789) ni « étaient-i
 
 Statuts art. 3 : noblesse française ou du pays d’origine (territoires annexés) ; filiation mâle jusqu’à un auteur récognitif ; transmission régulière. Savoie après 1860 : **oui**, si rattachement à la maison savoisienne (chemin 2).
 
-Chaîne vivante père→fils : claire depuis Joseph × Mollie. Qualité noble de l’auteur : **déjà** documentée pour François / Pierre / Cusy–Prangin. Maillon suite : entre Antoine (1437) et Jean-Antoine (1644), plus collation parents de Joseph. 1906 = particule, pas auteur - l’auteur, c’est le carton XVe / Malte / Foras, une fois la chaîne fermée.
+Chaîne vivante père→fils : claire depuis Joseph × Mollie. Qualité noble de l’auteur : **déjà** documentée pour François / Pierre / la maison savoisienne, seigneurs de Prangin. Maillon suite : entre Antoine (1437) et Jean-Antoine (1644), plus collation parents de Joseph. 1906 = particule, pas auteur - l’auteur, c’est le carton XVe / Malte / Foras, une fois la chaîne fermée.
 
 ---
 
