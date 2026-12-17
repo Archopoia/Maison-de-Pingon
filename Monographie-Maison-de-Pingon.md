@@ -80,6 +80,7 @@ Une fois Emmanuel-Philibert installé à Cusy, la famille se déploie.
 - **Barons de Cusy.** Philibert, puis Bérard (mort en 1624, tombeau à la Quaille), puis Aymé (mort en 1649, inhumé à Cusy, chapelle Saint-Georges, marié à Suzanne de Montmayeur), puis Jacques et les suivants.
 - **Annecy.** Antoine François, capitaine, sergent-major, mort en 1662, enterré à Saint-Dominique d’Annecy. Il a beaucoup d’enfants, dont des religieuses.
 - **Tarentaise et Moustier**, **château de Pingon et La Motte**. La maison est aussi à **Prangin**, à Lochieu, où elle est seigneur et comte, dans l’orbite savoisienne et piémontaise.
+- **Aranc, 1635 et 1655.** Le 26 janvier 1635, noble Benoît de Pingon, fils de feu noble Claude, achète dans sa maison d’Aranc (notaire royal Rival ; AD Rhône, 1E2328, pièce 4). Le 30 août 1655, Camille de Neuville visite la paroisse. Le registre écrit **Haranc** ; l’index porte **Harane**. La chapelle Saint-Michel est fondée par les aïeux de Claude François Pingon, à charge d’une messe tous les lundis (1G51, fol. 82v–84).
 
 On a aussi des chevaliers de Rhodes, ou de Malte, dans la tradition familiale. Antoine, au milieu du XVIᵉ siècle. Amad, mort à Rhodes en 1463, et Nicol. Ceux-là tiennent souvent sur la carte en parchemin - et sur la plaque de 1560 pour le lien Bermond.
 
@@ -134,7 +135,7 @@ Le portrait de la maison est déjà net.
 
 ## Portrait final
 
-Les **de Pingon** sont une **maison noble**, cadette d’Aix, au service des ducs de Savoie : seigneurs de Pingon à La Motte, barons de Cusy, comtes de Prangin et de Sallenôves. Leur gloire intellectuelle, c’est Emmanuel-Philibert - historiographe, vice-chancelier, porte-voix de la souche que l’arrêt de 1779 confirme. Leur force, c’est la continuité des titres, des offices et des armes. Le dossier Pignone de Naples reste parallèle - onomastique ouverte, pas fusionnée ici.
+Les **de Pingon** sont une **maison noble**, cadette d’Aix, au service des ducs de Savoie : seigneurs de Pingon à La Motte, barons de Cusy, comtes de Prangin et de Sallenôves. À Aranc, noble Benoît habite sa maison en 1635, et la visite de 1655, écrite **Haranc** et indexée **Harane**, décrit la chapelle Saint-Michel fondée par les aïeux de Claude François Pingon. Leur gloire intellectuelle, c’est Emmanuel-Philibert - historiographe, vice-chancelier, porte-voix de la souche que l’arrêt de 1779 confirme. Leur force, c’est la continuité des titres, des offices et des armes. Le dossier Pignone de Naples reste parallèle - onomastique ouverte, pas fusionnée ici.
 
 ---
 

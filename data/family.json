@@ -2,7 +2,7 @@
   "meta": {
     "title": "Maison de Pingon",
     "subtitle": "De la souche aixoise (1225) à la lignée vivante — Bugey et Savoie",
-    "updated": "2026-12-14",
+    "updated": "2026-12-17",
     "bridgeStatus": "aix_stem_chronological_spine",
     "sources": [
       "AD Ain FRAD001_EC LOT2520 (Aranc 1787–1789)",
@@ -32,7 +32,9 @@
       "Arrêt 1779 - Bermond 1332 ; Jean 1295 ; Louis & Peyret 1337 ; armes pleines",
       "Blasonario subalpino, Cusy, Prangin, Sallenove",
       "AST Turin, répertoire des protocoles ducaux, lettre P (PINGON), Prot. 77 f. 405, Prot. 76 f. 293",
-      "AD Côte-d’Or B 8968–8970, Humbert Pingon, receveur de Poncin, 22 septembre 1457"
+      "AD Côte-d’Or B 8968–8970, Humbert Pingon, receveur de Poncin, 22 septembre 1457",
+      "AD Rhône 1E2328 pièce 4 — vente du 26 janvier 1635, notaire royal Rival, à Aranc, maison de noble Benoît de Pingon, fils de feu noble Claude",
+      "AD Rhône 1G51, folios 82v–84 — visite de Camille de Neuville, 30 août 1655, texte Haranc, index Harane, chapelle Saint-Michel"
     ],
     "linkStatuses": [
       {
@@ -68,7 +70,7 @@
       "id": "aranc-medieval",
       "label": "Nobles d’Aranc (XVe)",
       "color": "#1e3d6e",
-      "note": "Pierre, François (testament de 1424), Pierre le secrétaire ducal, Benoît et d’autres sont documentés aux Archives du Rhône, cote 1E2328. La maison savoisienne, seigneurs de Prangin, s’y rattache."
+      "note": "Pierre, François (testament de 1424), Pierre le secrétaire ducal, Benoît et d’autres sont documentés aux Archives du Rhône, cote 1E2328. La maison savoisienne, seigneurs de Prangin, s’y rattache. Le 26 janvier 1635, noble Benoît, fils de feu noble Claude, achète dans sa maison d’Aranc. Le 30 août 1655, la visite pastorale écrit le lieu Haranc, et l’index du registre le range sous Harane : la chapelle Saint-Michel est fondée par les aïeux de Claude François Pingon."
     },
     {
       "id": "savoy",
@@ -707,7 +709,7 @@
       "sex": "M",
       "branch": "aranc-medieval",
       "occupation": "Chapelain d’Aranc",
-      "summary": "Il reçoit une donation de Pierre, le secrétaire. Notaire Chapuis, le 29 janvier 1457, d’après l’arrêt de 1779. Les Pingon sont donc à la chapellenie d’Aranc au XVe siècle, parallèle institutionnel avec Saint-Michel en 1655 et en 1661. Il ne faut pas le fondre avec la chapelle Saint-Michel, possession de la famille en 1655, ni avec le recteur sans prénom de la chapelle Saint-Claude en 1791, ni avec la chapelle Saint-Martin que le secrétaire tient chez les Dominicains de Chambéry. L'histoire de la visite de 1655 appelle Saint-Michel la possession des Pingon, Saint-Claude une fondation Savey, Saint-Antoine une chapelle Rougemont. Baux, page 73, met Saint-Antoine aux auteurs Pingon. Que le chapelain de 1457 soit celui de Saint-Michel est une inférence : la chapelle est celle de la maison. Les chapelles qu’il nomme sont Saint-Dominique à Chambéry, Saint-Pierre-Martyr à Aix, Saint-Georges à Cusy, et La Motte.",
+      "summary": "Il reçoit une donation de Pierre, le secrétaire. Notaire Chapuis, le 29 janvier 1457, d’après l’arrêt de 1779. Les Pingon sont donc à la chapellenie d’Aranc au XVe siècle, parallèle institutionnel avec Saint-Michel en 1655 et en 1661. Il ne faut pas le fondre avec la chapelle Saint-Michel, que la visite de 1655, écrite à Haranc et indexée Harane, dit fondée par les aïeux de Claude François Pingon, ni avec le recteur sans prénom de la chapelle Saint-Claude en 1791, ni avec la chapelle Saint-Martin que le secrétaire tient chez les Dominicains de Chambéry. Ain Bugey Histoire nomme aussi Saint-Claude, fondation Savey, et Saint-Antoine, chapelle Rougemont. Baux, page 73, met Saint-Antoine aux auteurs Pingon. Que le chapelain de 1457 soit celui de Saint-Michel est une inférence : la chapelle est celle de la maison. Les chapelles qu’il nomme sont Saint-Dominique à Chambéry, Saint-Pierre-Martyr à Aix, Saint-Georges à Cusy, et La Motte.",
       "tags": [
         "1457",
         "chapellenie",
@@ -842,12 +844,12 @@
       "family": "Pingon",
       "particle": "de",
       "birth": "",
-      "death": "avant vente Benoît",
+      "death": "avant le 26 janvier 1635",
       "place": "Aranc",
       "sex": "M",
       "branch": "aranc-medieval",
       "occupation": "Noble",
-      "summary": "Il est le père de Benoît. Une vente de curtil à Aranc, cote 1E2328, le cite comme « feu noble Claude de Pingon ».",
+      "summary": "Il est le père de Benoît. Le 26 janvier 1635, l’acte reçu par le notaire royal Rival le nomme feu noble Claude de Pingon d’Aranc. Les fonds que son fils achète ce jour-là touchent le pré de noble Claude de Pingon et le pré de la chapelle Saint-Michel de Bize.",
       "tags": [
         "noble"
       ],
@@ -857,9 +859,13 @@
         "benoit-aranc"
       ],
       "sources": [
-        "AD Rhône 1E2328"
+        "AD Rhône 1E2328",
+        "AD Rhône 1E2328, pièce 4, 26 janvier 1635"
       ],
-      "parentLinks": []
+      "parentLinks": [],
+      "dateDisplay": "† avant 1635",
+      "dateNote": "L’acte du 26 janvier 1635 le nomme feu noble Claude de Pingon d’Aranc, père de Benoît. Archives du Rhône, 1E2328, pièce 4.",
+      "layoutYear": 1605
     },
     {
       "id": "benoit-aranc",
@@ -872,7 +878,7 @@
       "sex": "M",
       "branch": "aranc-medieval",
       "occupation": "Noble",
-      "summary": "Il achète à Benoît Blanc, dit Barbier, un curtil à Aranc, le pré de Salagnye, c’est-à-dire Salagnat, hameau d’Aranc, et une demi-sétive à la Baratonière, sur le plateau d’Hauteville, pour 87 livres tournois. Guigue, Topographie historique de l’Ain, 1873, page 953, page ouverte, lit Salagnat, hameau d’Aranc, ancienne paroisse de Saliniac. L’année de la vente n’est toujours pas dans l’inventaire. Un Benoist de l’index généalogique, fenêtre 1625–1675, à Argis ou à Aranc, n’est pas cet acheteur.",
+      "summary": "Le 26 janvier 1635, à Aranc, dans sa maison, il achète à Benoît Blanc, dit Barbier, laboureur du lieu, pour 87 livres tournois. La possession est remise par le bail d’une plume. Les fonds sont le curtil de la Semaille, le pré de Salagnye, c’est-à-dire Salagnat, hameau d’Aranc, et une demi-sétive du pré de la Barotonière, qui touche au nord le pré de la chapelle Saint-Michel de Bize et au midi la terre de noble Claude de Pingon. Pierre et François Galleyron, frères, d’Aranc, en sont témoins. L’acte est reçu par le notaire royal Rival. La copie certifiée à Lyon le 6 octobre 1782, contrôlée le 18 octobre 1782, est la pièce 4 du carton 1E2328.",
       "tags": [
         "foncier Aranc"
       ],
@@ -882,16 +888,51 @@
       "spouses": [],
       "children": [],
       "sources": [
-        "AD Rhône 1E2328",
+        "AD Rhône 1E2328, pièce 4, 26 janvier 1635, notaire Rival",
         "Guigue, Topographie historique de l’Ain, 1873, p. 953, Salagnat"
       ],
       "parentLinks": [
         {
           "id": "claude-benoit-pere",
           "status": "acte",
-          "source": "Inventaire 1E2328 : vente à noble Benoît de Pingon, fils de feu noble Claude. Année absente de l’analyse"
+          "source": "Acte du 26 janvier 1635, notaire royal Rival : noble homme Benoît de Pingon, fils de feu noble Claude de Pingon d’Aranc. Archives du Rhône, 1E2328, pièce 4."
         }
-      ]
+      ],
+      "dateDisplay": "26 janvier 1635",
+      "dateNote": "Vente reçue le 26 janvier 1635 à Aranc, dans sa maison, par le notaire royal Rival. Copie certifiée à Lyon le 6 octobre 1782. Archives du Rhône, 1E2328, pièce 4.",
+      "layoutYear": 1635
+    },
+    {
+      "id": "claude-francois-pingon-1655",
+      "given": "Claude François",
+      "family": "Pingon",
+      "particle": "",
+      "birth": "",
+      "death": "",
+      "place": "Haranc (Aranc)",
+      "sex": "M",
+      "branch": "aranc-medieval",
+      "occupation": "Haranc, chapelle Saint-Michel",
+      "summary": "Le 30 août 1655, la visite pastorale de Camille de Neuville, archevêque de Lyon, décrit la chapelle Saint-Michel de l’église de Saint-Paul d’Aranc. Elle est fondée par ses aïeux, dotée de quarante-cinq livres de rente en prés, terres et rentes, à charge d’une messe tous les lundis. Le registre entre la paroisse sous le nom Haranc. L’index la range sous Harane. La paroisse compte environ trois cents communiants.",
+      "tags": [
+        "chapelle Saint-Michel",
+        "1655",
+        "Haranc"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "AD Rhône 1G51, visite du 30 août 1655, texte Haranc, index Harane",
+          "url": "https://archives.rhone.fr/ark:/28729/j6vrc170gkfz/46dd25e3-14ce-4e37-857c-d9351fc2ad28"
+        },
+        "Archives du Rhône, 1G51, folios 82v–84"
+      ],
+      "parentLinks": [],
+      "dateDisplay": "attesté le 30 août 1655",
+      "dateNote": "Visite de Camille de Neuville, Archives du Rhône, 1G51, folios 82v–84. Le registre écrit Haranc. L’index porte Harane.",
+      "layoutYear": 1655
     },
     {
       "id": "hiacynthe-sallenoves",
@@ -3805,7 +3846,7 @@
       "sex": "M",
       "branch": "aranc",
       "occupation": "Recteur de la chapelle (1661) ; tailleur d’habits ; laboureur",
-      "summary": "Il épouse Anne Morrier à Boyeux-Saint-Jérôme en 1644. Le contrat est chez le notaire Charles Rivat, Archives de l’Ain, cote 3 E 1774. Un testament suit en 1648, cote 3 E 1775.\n\nOn le dit recteur de la chapelle en 1661, à croiser avec la visite de 1655, qui dit déjà Saint-Michel « possession de la famille Pingon d’Aranc ». Ses enfants sont Félix, Joseph, Étienne, mort en 1705, et d’autres.\n\nIl ouvre la ligne que les registres portent ensuite, de la cadette d’Aranc jusqu’aux vivants.",
+      "summary": "Il épouse Anne Morrier à Boyeux-Saint-Jérôme en 1644. Le contrat est chez le notaire Charles Rivat, Archives de l’Ain, cote 3 E 1774. Un testament suit en 1648, cote 3 E 1775.\n\nOn le dit recteur de la chapelle en 1661. La visite du 30 août 1655, écrite à Haranc et indexée Harane, dit déjà la chapelle Saint-Michel fondée par les aïeux de Claude François Pingon. Ses enfants sont Félix, Joseph, Étienne, mort en 1705, et d’autres.\n\nIl ouvre la ligne que les registres portent ensuite, de la cadette d’Aranc jusqu’aux vivants.",
       "tags": [
         "lucile1950",
         "dubreuil",
@@ -6858,7 +6899,8 @@
       "Pierre aïeul des preuves de Malte, le même homme que Pierre le secrétaire. Les deux fiches restent.",
       "Plaque de 1560 : PETRI FILIO NEP se lit petit-fils (filii nepos) ou, avec Guichenon, fils de Pierre. Louis Ier est le fils de Pierre le secrétaire.",
       "Noble Humbert, fermier de la dîme de Luyrieux : le compte est celui de Pierre Veyssie, B 8972, après le rôle de 1469–1490. L’année exacte du rôle n’est pas lisible dans l’OCR.",
-      "Mémoire de Cusy, vers 1660, pièce 27-23 : mort de Pierre le secrétaire en 1473, et 1468 sur l’arbre 16-428. Les actes attestent Pierre de 1433 à 1467. Amed meurt à Rhodes en 1463. Antoine de Malte : le mémoire ne dit pas 1551."
+      "Mémoire de Cusy, vers 1660, pièce 27-23 : mort de Pierre le secrétaire en 1473, et 1468 sur l’arbre 16-428. Les actes attestent Pierre de 1433 à 1467. Amed meurt à Rhodes en 1463. Antoine de Malte : le mémoire ne dit pas 1551.",
+      "Benoît d’Aranc : la vente est du 26 janvier 1635, notaire royal Rival, 1E2328 pièce 4. Claude, son père, est déjà feu à cette date. La visite du 30 août 1655 écrit Haranc et indexe Harane."
     ]
   },
   "bridges": [
@@ -6906,7 +6948,7 @@
       "status": "tradition",
       "edgeLabel": "",
       "layoutYear": 1500,
-      "source": "Noble Benoît, fils de feu noble Claude, achète à Aranc un curtil, le pré de Salagnat et une demi-sétive à la Baratonière. La chapelle Saint-Michel est aux Pingon d’Aranc en 1655."
+      "source": "Le 26 janvier 1635, noble Benoît, fils de feu noble Claude, achète dans sa maison d’Aranc. La visite du 30 août 1655 écrit le lieu Haranc, indexé Harane, et décrit la chapelle Saint-Michel fondée par les aïeux de Claude François Pingon."
     },
     {
       "id": "pont-a-jean",
@@ -6965,7 +7007,7 @@
       "reach": true,
       "status": "tradition",
       "edgeLabel": "",
-      "source": "La visite de 1655 dit Saint-Michel possession de la famille Pingon d’Aranc. Jean-Antoine en est recteur en 1661."
+      "source": "La visite du 30 août 1655, écrite à Haranc et indexée Harane, dit la chapelle Saint-Michel fondée par les aïeux de Claude François Pingon. Jean-Antoine en est recteur en 1661."
     },
     {
       "id": "pont-d-homonymie",

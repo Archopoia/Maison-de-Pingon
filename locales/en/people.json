@@ -25,7 +25,7 @@
   },
   "michel-chapelain-1457": {
     "occupation": "Chaplain of Aranc",
-    "summary": "He receives a donation from Pierre, the secretary. Notary Chapuis, on 29 January 1457, according to the 1779 decree. The Pingon are thus at the chaplaincy of Aranc in the 15th century, an institutional parallel with Saint-Michel in 1655 and in 1661."
+    "summary": "He receives a donation from Pierre, the secretary. Notary Chapuis, on 29 January 1457, according to the 1779 decree. The Pingon are thus at the chaplaincy of Aranc in the 15th century, an institutional parallel with Saint-Michel in 1655 and in 1661. The visit of 30 August 1655, written at Haranc and indexed as Harane, says the chapel of Saint-Michel was founded by the ancestors of Claude François Pingon."
   },
   "jean-baptiste-etrepigney": {
     "occupation": "Father of Claude-Antoine; anchor for Dôle / 1E2328",
@@ -41,11 +41,15 @@
   },
   "claude-benoit-pere": {
     "occupation": "Noble",
-    "summary": "He is the father of Benoît. A sale of a curtil at Aranc, cote 1E2328, cites him as « feu noble Claude de Pingon » (the late noble Claude de Pingon)."
+    "summary": "He is the father of Benoît. On 26 January 1635, the act received by the royal notary Rival names him the late noble Claude de Pingon of Aranc. The lands his son buys that day touch the meadow of noble Claude de Pingon and the meadow of the chapel of Saint-Michel de Bize."
   },
   "benoit-aranc": {
     "occupation": "Noble",
-    "summary": "He buys from Benoît Blanc, called Barbier, a curtil at Aranc, the meadow of Salagnye, that is Salagnat, a hamlet of Aranc, and half a sétive at La Baratonière, on the Hauteville plateau, for 87 livres tournois."
+    "summary": "On 26 January 1635, at Aranc, in his own house, he buys from Benoît Blanc, called Barbier, ploughman of the place, for 87 livres tournois. Possession is handed over by the delivery of a pen. The lands are the curtil of La Semaille, the meadow of Salagnye, that is Salagnat, a hamlet of Aranc, and half a sétive of the meadow of La Barotonière, which touches to the north the meadow of the chapel of Saint-Michel de Bize and to the south the land of noble Claude de Pingon. Pierre and François Galleyron, brothers, of Aranc, are the witnesses. The act is received by the royal notary Rival. The copy certified at Lyon on 6 October 1782, checked on 18 October 1782, is item 4 of carton 1E2328."
+  },
+  "claude-francois-pingon-1655": {
+    "occupation": "Haranc, chapel of Saint-Michel",
+    "summary": "On 30 August 1655, the pastoral visit of Camille de Neuville, archbishop of Lyon, describes the chapel of Saint-Michel in the church of Saint-Paul of Aranc. It was founded by his ancestors, endowed with forty-five livres of rent in meadows, lands and rents, charged with a mass every Monday. The register enters the parish under the name Haranc. The index files it under Harane. The parish counts about three hundred communicants."
   },
   "hiacynthe-sallenoves": {
     "occupation": "Knight, count of Sallenôves",
@@ -273,7 +277,7 @@
   },
   "jean-antoine-pingon": {
     "occupation": "Rector of the chapel (1661); tailor; husbandman",
-    "summary": "He marries Anne Morrier at Boyeux-Saint-Jérôme in 1644. The contract is with the notary Charles Rivat, Archives de l’Ain, cote 3 E 1774. A testament follows in 1648, cote 3 E 1775.\n\nHe is called rector of the chapel in 1661, to be read against the visit of 1655, which already calls Saint-Michel “the possession of the Pingon family of Aranc”. His children are Félix, Joseph, Étienne, who died in 1705, and others.\n\nHe opens the line that the registers carry thereafter. The link, from father to son, with the nobles of Aranc of the 15th century is not closed."
+    "summary": "He marries Anne Morrier at Boyeux-Saint-Jérôme in 1644. The contract is with the notary Charles Rivat, Archives de l’Ain, cote 3 E 1774. A testament follows in 1648, cote 3 E 1775.\n\nHe is called rector of the chapel in 1661. The visit of 30 August 1655, written at Haranc and indexed as Harane, already says the chapel of Saint-Michel was founded by the ancestors of Claude François Pingon. His children are Félix, Joseph, Étienne, who died in 1705, and others.\n\nHe opens the line that the registers carry thereafter, from the cadet line of Aranc to the living bearers."
   },
   "anne-morrier": {
     "occupation": "",
@@ -446,7 +450,7 @@
     },
     "aranc-medieval": {
       "label": "Nobles of Aranc (15th century)",
-      "note": "Pierre, François (testament of 1424), Pierre the ducal secretary, Benoît, and others are documented at the Archives du Rhône, cote 1E2328. The Savoyard house, lords of Prangin, attaches to it."
+      "note": "Pierre, François (testament of 1424), Pierre the ducal secretary, Benoît, and others are documented at the Archives du Rhône, cote 1E2328. The Savoyard house, lords of Prangin, attaches to it. On 26 January 1635, noble Benoît, son of the late noble Claude, buys in his house at Aranc. On 30 August 1655, the pastoral visit writes the place Haranc, and the index of the register files it under Harane: the chapel of Saint-Michel was founded by the ancestors of Claude François Pingon."
     },
     "savoy": {
       "label": "Savoyard house",

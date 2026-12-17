@@ -11,14 +11,15 @@ Du XVe au XVIIe, les pièces en ligne et l’arrêt portent déjà une maison de
 1. AD Ain `3 E 1774` — contrat Jean-Antoine × Anne Morrier (père, qualité, témoins).
 2. `3 E 1775` — testament 1648.
 3. `3 E 42141` Barbier 1583–89 — Pingon mâles Aranc.
-4. AD Rhône `1E2328` — dater Benoît/Claude + lire la généalogie Dôle annoncée.
+4. AD Rhône `1E2328`, pièce 4 — **lu** : vente du 26 janvier 1635, notaire Rival, maison de Benoît. La généalogie Dôle annoncée dans le même carton reste à lire. Visite `1G51` — **lue** : 30 août 1655, texte Haranc, index Harane. Note [`ad-rhone-vente-1635-visite-1655.md`](ad-rhone-vente-1635-visite-1655.md).
 5. Foras IV papier ; arbre annexé Turin 1779 (hors volume IA).
 6. Originaux Equessery 1332 / Germi 1337 (AD13 / AST Turin).
 
 ## Jalons déjà dans le dossier
 
 - **1457** : Pierre donne à Michel, chapelain d’Aranc (arrêt).
-- **Sans année** (analyse 1E2328) : noble **Benoît**, fils de feu noble **Claude**, achète à Aranc (Salagnat / Baratonière).
+- **26 janvier 1635** (1E2328, pièce 4, notaire Rival) : noble **Benoît**, fils de feu noble **Claude**, achète dans sa maison d’Aranc (Semaille, Salagnye, Barotonière, pré de la chapelle Saint-Michel de Bize).
+- **30 août 1655** (1G51, fol. 82v–84) : visite de Camille de Neuville, texte **Haranc**, index **Harane**. Chapelle Saint-Michel fondée par les aïeux de Claude François Pingon.
 - **1548–49** : Antoine Malte né au château de Pingon (La Motte).
 - **1573** : Pierre-Marie, prieur / historiographe.
 - **1602** : Melchionne, veuve de Louis de Pingon (Prangin `25 B`).

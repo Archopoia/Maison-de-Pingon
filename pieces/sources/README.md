@@ -79,6 +79,7 @@ Mise à jour : 9 déc. 2026, ~12h20 (Europe/Paris) - corpus Personnes = lignée 
 | Plaidoyer Pignone ↔ Pingon | Moréri + arrêt + Nostredame | [`plaidoyer-connexion-pignone-pingon-2026-12-03.md`](plaidoyer-connexion-pignone-pingon-2026-12-03.md) |
 | Pignone (parallèle Naples) | nobiliaires / BnF | [`pignone-del-carretto-vs-pingon-2026-12-03.md`](pignone-del-carretto-vs-pingon-2026-12-03.md) |
 | Salagnye = Salagnat + Apingon 1798 | WP / aranc.info + 1E2328 | [`dig-salagnat-benoit-2026-12-03.md`](dig-salagnat-benoit-2026-12-03.md) |
+| Vente 26 I 1635 + visite Haranc 30 VIII 1655 | AD Rhône 1E2328 pièce 4 · 1G51 fol. 82v–84 | [`ad-rhone-vente-1635-visite-1655.md`](ad-rhone-vente-1635-visite-1655.md). Texte **Haranc**, index **Harane**. Histoire [`#acquisition-1635`](../../monographie.html#acquisition-1635) · [`#visite-1655`](../../monographie.html#visite-1655) |
 | Baratonière ≈ Batonnière (soft) | ZNIEFF Brénod + ferme Champdor-Corcelles | [`dig-baratoniere-batonniere-2026-12-03.md`](dig-baratoniere-batonniere-2026-12-03.md) · Archive `#baratoniere-batonniere` |
 | Toponyme Pingon (La Motte-Servolex) + sceau Gaspard 1768 | OSM / WP / Sigilla 10 G 672 | [`dig-motte-pingon-toponyme-2026-12-03.md`](dig-motte-pingon-toponyme-2026-12-03.md) |
 | Étymologie Pingon / Pigono + burgonde → FP | Geneanet *pinjon* ; Haubrichs ; Hartmann 2022 ; dossier maison | [`etymologie-pingon-burgonde-2026-12-03.md`](etymologie-pingon-burgonde-2026-12-03.md) |
