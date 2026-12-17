@@ -14,7 +14,7 @@ Mise à jour : 8 déc. 2026 ~13h15 (Europe/Paris).
 
 ## Lecture soft
 
-Identifie le même homme que [`aime-vincent`](../../personnes.html#aime-vincent) (AVG / Gaspard-Vincent de Prangin, †1819 Genève). Le dossier place une **demande de radiation / main-levée** dans le cadre des listes d’émigrés - cohérent avec Devos (*Revue savoisienne* 1994, tribulations) et avec La Palière → Cottin 1818, sans remplacer ces lectures. Le contenu page à page reste à relire en session SIV / salle.
+Identifie le même homme que [`aime-vincent`](../../personnes.html#aime-vincent) (AVG / Gaspard-Vincent, seigneur de Prangin, †1819 Genève). Le dossier place une **demande de radiation / main-levée** dans le cadre des listes d’émigrés - cohérent avec Devos (*Revue savoisienne* 1994, tribulations) et avec La Palière → Cottin 1818, sans remplacer ces lectures. Le contenu page à page reste à relire en session SIV / salle.
 
 ## Croisements
 

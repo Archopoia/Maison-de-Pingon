@@ -1,7 +1,7 @@
 {
   "pierre-damoiseau": {
     "occupation": "Damoiseau of Aranc; Pierre I of the decree (stem of the cadet lines)",
-    "summary": "He is the father of François, according to the testament of 1424, inventory 1 E 2328. The 1779 decree places him as Pierre I, stem of the two cadet lines, son of Bermond in the house’s reading, father of Jean, the branch of Savoy and of Prangin, and of François of Aranc. The acts style him noble and damoiseau at Aranc. He is the link that joins the antiquity of Guichenon and the nobles of Aranc."
+    "summary": "He is the father of François, according to the testament of 1424, inventory 1 E 2328. The 1779 decree places him as Pierre I, stem of the two cadet lines, son of Bermond in the house’s reading, father of Jean, head of the Savoy branch, lords of Prangin, and of François of Aranc. The acts style him noble and damoiseau at Aranc. He is the link that joins the antiquity of Guichenon and the nobles of Aranc."
   },
   "francois-1424": {
     "occupation": "Noble of Aranc",
@@ -9,7 +9,7 @@
   },
   "jean-frere-francois": {
     "occupation": "Brother of François; father of Pierre the secretary (decree of 1779)",
-    "summary": "He is the brother of François, according to the testament of 1424. According to the 1779 decree, he is the father of Pierre the secretary and the head of the branch of Savoy and of Prangin, which became the elder line after the extinction of Aix around 1566. This is the bridge that the titles set between Aranc and Cusy."
+    "summary": "He is the brother of François, according to the testament of 1424. According to the 1779 decree, he is the father of Pierre the secretary and the head of the Savoy branch, which holds Prangin and became the elder line after the extinction of Aix around 1566. This is the bridge that the titles set between Aranc and Cusy."
   },
   "pierre-secretaire": {
     "occupation": "Ducal secretary of Savoy; councillor of State; chamberlain",
@@ -369,7 +369,7 @@
   },
   "honorat-provence": {
     "occupation": "Elder branch of Provence (extinct) — tradition 27-23",
-    "summary": "In piece 27-23, the elder branch remains in Provence until Honorat, who died without children. At the contract of Aix of 1566, the Savoyards have themselves associated with the Provençal inheritances and take up the undifferenced arms. The decree of 1779 still records these arms for Prangin. Magdeléne de Pingon, whom the ruling writes Magdalain, conveys the right to the undifferenced arms by the treaty of 11 June 1566, at Aix."
+    "summary": "In piece 27-23, the elder branch remains in Provence until Honorat, who died without children. At the contract of Aix of 1566, the Savoyards have themselves associated with the Provençal inheritances and take up the undifferenced arms. The decree of 1779 still records these arms for the lords of Prangin. Magdeléne de Pingon, whom the ruling writes Magdalain, conveys the right to the undifferenced arms by the treaty of 11 June 1566, at Aix."
   },
   "magdeleine-aix-1566": {
     "occupation": "Knight, at Aix (1566)",
@@ -425,7 +425,7 @@
   },
   "claude-saint-romain-1778": {
     "occupation": "Mason / canal of Givors — supported by Gaspard de Pingon (1778)",
-    "summary": "In 1778, he obtains an agreement for the canal of Givors thanks to the support of the canon Gaspard de Pingon, mansionary of Givors (Prangin, born 1718). Municipal notice: “perhaps a kinsman”. Reading: solidarity of the titled house toward a bearer of the name."
+    "summary": "In 1778, he obtains an agreement for the canal of Givors thanks to the support of the canon Gaspard de Pingon, mansionary of Givors (lord of Prangin, born in 1718). Municipal notice: “perhaps a kinsman”. Reading: solidarity of the titled house toward a bearer of the name."
   },
   "charlotte-pingon-dole-1700": {
     "occupation": "Confirmed at Dole on 12 June 1700 (Menotey register)",
@@ -446,11 +446,11 @@
     },
     "aranc-medieval": {
       "label": "Nobles of Aranc (15th century)",
-      "note": "Pierre, François (testament of 1424), Pierre the ducal secretary, Benoît, and others are documented at the Archives du Rhône, cote 1E2328. This is the stem claimed for Prangin."
+      "note": "Pierre, François (testament of 1424), Pierre the ducal secretary, Benoît, and others are documented at the Archives du Rhône, cote 1E2328. The Savoyard house, lords of Prangin, attaches to it."
     },
     "savoy": {
-      "label": "Savoyard house of Cusy–Prangin",
-      "note": "Cusy, Prangin, and Sallenôves are the titled house, “originating from Aranc” according to the Archives du Rhône. Emmanuel-Philibert, Malta, the decree of 1779, and the undifferenced arms hold their place there. The documented continuity runs to 1819."
+      "label": "Savoyard house",
+      "note": "The Savoyard house holds Cusy, Sallenôves and Prangin, at Lochieu. It is “originating from Aranc” according to the Archives du Rhône. Emmanuel-Philibert, Malta, the decree of 1779, and the undifferenced arms hold their place there. The documented continuity runs to 1819."
     },
     "dole": {
       "label": "Cadet line of Franche-Comté (Dôle / Étrepigney)",
@@ -493,7 +493,7 @@
   },
   "augustin-charles-dole": {
     "occupation": "Petitioner of the 1779 ruling",
-    "summary": "The ruling of Turin of 19 January 1779, page 56, names him with his sisters Françoise-Magdeleine and Anne-Philippe-Augustine, inhabitants of Dôle. They are the children of Claude-Antoine de Pingon and Anne-Josèphe de Biétrix."
+    "summary": "The ruling of Turin of 19 January 1779, page 56, names him with his sisters Françoise-Magdeleine and Anne-Philippe-Augustine, inhabitants of Dôle, who ask that it be printed. The ruling recognizes their agnation with the lords of Prangin and with the canon of Lyon. They are the children of Claude-Antoine de Pingon and Anne-Josèphe de Biétrix."
   },
   "francoise-magdeleine-dole": {
     "occupation": "Wife of Jouffroy d’Abbans",
