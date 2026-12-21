@@ -1,6 +1,6 @@
 # Sources PDF / articles - catalogue
 
-Mise à jour : 9 déc. 2026, ~12h20 (Europe/Paris) - corpus Personnes = lignée Pierre-Joseph + maison titrée.
+Mise à jour : 21 déc. 2026 - corpus Personnes = lignée Pierre-Joseph + maison titrée ; notes Vettier-Bondot 2022 et B.T.P. Matériels Magazine 1991.
 
 ## Colligés (notes dans ce dossier)
 
@@ -31,6 +31,8 @@ Mise à jour : 9 déc. 2026, ~12h20 (Europe/Paris) - corpus Personnes = lignée 
 | Equessery 1332 + Germi 1337 (carte) | Arrêt 1779 + AD13 30x E / AST | [`ad13-equessery-1332-germi-1337-map.md`](ad13-equessery-1332-germi-1337-map.md) · OCR [`extraits/arret-1779-equessery-germi-ocr.txt`](extraits/arret-1779-equessery-germi-ocr.txt). Originaux salle |
 | Arrêt Turin 19 I 1779 | [IA VEAE082423](https://archive.org/details/VEAE082423) | [`arret-1779-extraits.md`](arret-1779-extraits.md). Souche Aix + Aranc → Dôle. Michel chapelain 1457 |
 | Perrillat 2018 | [HAL hal-04916109](https://hal.science/hal-04916109/document) | [`perrillat-2018-note.md`](perrillat-2018-note.md) |
+| Vettier-Bondot, *Le Bugey* n° 109, 2022 | [sommaire](https://www.lebugey.org/la-revue?view=article&id=131:le-bugey-109&catid=19) | [`vettier-bondot-le-bugey-109-2022-note.md`](vettier-bondot-le-bugey-109-2022-note.md). Faits sur Pierre-Joseph (grues, Belley, Mécalac). Pas le PDF. |
+| B.T.P. Matériels Magazine n° 38, mars–avril 1991 | [BnF ISSN 0299-1705](https://catalogue.bnf.fr/ark:/12148/cb34397738m) | [`btp-materiels-magazine-1991-note.md`](btp-materiels-magazine-1991-note.md). « Pierre de Pingon, 40 ans de création ». Pas les images ni le texte intégral. |
 | Cadette Dôle / Étrepigney 1698 | Inventaire AD Rhône 1E2328 + arrêt | [`dole-etrepigney-note.md`](dole-etrepigney-note.md) |
 | Vieu 1725 suite AD | FranceGenWeb commune | [`vieu-1725-note.md`](vieu-1725-note.md) |
 | Feuillets / Malte | AD Rhône 1E2394 + Wikisource 1759 | François-Marie-Hyacinthe, 1754–1786 |
