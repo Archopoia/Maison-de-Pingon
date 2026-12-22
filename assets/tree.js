@@ -952,11 +952,14 @@ if (!hit || !hit.href) return label;
       const bridgeLock = bridge ? Number(bridge.layoutYear) || null : null;
       const locked = birthLock != null ? birthLock : bridgeLock;
       const hint = timelineYearOf(id);
+      const year = hint != null ? hint : locked;
       nodes[id] = {
         id,
         locked,
         floruit: person ? floruitOf(person) : bridge ? bridge.layoutYear : null,
-        year: hint != null ? hint : locked,
+        year,
+        /** Solo timeline year before sibling-column averaging (for stack order). */
+        soloYear: year,
       };
     });
     const edgeKid = (id) => !!(model.edgeLayoutChild && model.edgeLayoutChild.has(id));
@@ -976,6 +979,27 @@ if (!hit || !hit.href) return label;
       }
       return [...out];
     };
+    /** Move every member of a sibling column together (layout x only; card dates stay). */
+    const setSiblingColumn = (group, column) => {
+      group.forEach((id) => {
+        if (nodes[id]) nodes[id].year = column;
+      });
+    };
+    const siblingGroupOf = (id) => {
+      const person = byId[id];
+      if (!person) return [id];
+      const parents = (person.parents || []).filter((pid) => byId[pid]).slice().sort();
+      if (parents.length < 1) return [id];
+      const key = parents.join("\0");
+      const group = [];
+      ids.forEach((other) => {
+        const q = byId[other];
+        if (!q) return;
+        const op = (q.parents || []).filter((pid) => byId[pid]).slice().sort();
+        if (op.length && op.join("\0") === key) group.push(other);
+      });
+      return group.length ? group : [id];
+    };
     for (let pass = 0; pass < 40; pass += 1) {
       let changed = false;
       ids.forEach((id) => {
@@ -983,6 +1007,7 @@ if (!hit || !hit.href) return label;
         if (node.locked != null) {
           if (node.year !== node.locked) {
             node.year = node.locked;
+            node.soloYear = node.locked;
             changed = true;
           }
           return;
@@ -1008,6 +1033,7 @@ if (!hit || !hit.href) return label;
         } else if (node.floruit != null) next = node.floruit;
         if (next !== node.year) {
           node.year = next;
+          node.soloYear = next;
           changed = true;
         }
       });
@@ -1026,10 +1052,14 @@ if (!hit || !hit.href) return label;
         .filter((year) => year != null);
       if (!childYears.length) {
         node.year = layoutY;
+        node.soloYear = layoutY;
         return;
       }
       const earliestChild = Math.min(...childYears);
-      if (layoutY <= earliestChild - GENERATION_GAP) node.year = layoutY;
+      if (layoutY <= earliestChild - GENERATION_GAP) {
+        node.year = layoutY;
+        node.soloYear = layoutY;
+      }
     });
     // Undated parents (no birth lock) must sit about a generation before their
     // children — never on the same timeline column as a child.
@@ -1047,6 +1077,84 @@ if (!hit || !hit.href) return label;
         const target = earliestChild - GENERATION_GAP;
         if (node.year == null || node.year > target) {
           node.year = target;
+          node.soloYear = target;
+          changed = true;
+        }
+      });
+      if (!changed) break;
+    }
+    // Snapshot solo years, then put every full-sibling group on one column
+    // (Hugues, 22 XII 2026). Average only siblings with a known birth date;
+    // undated siblings still join that column. If none have a birth date,
+    // average the solo positions the undated-person rules already gave them.
+    // Card flags keep their own dates; only layout x changes.
+    ids.forEach((id) => {
+      if (nodes[id] && nodes[id].year != null) nodes[id].soloYear = nodes[id].year;
+    });
+    const siblingGroups = new Map();
+    ids.forEach((id) => {
+      const person = byId[id];
+      if (!person) return;
+      const parents = (person.parents || []).filter((pid) => byId[pid]).slice().sort();
+      if (parents.length < 1) return;
+      const key = parents.join("\0");
+      if (!siblingGroups.has(key)) siblingGroups.set(key, []);
+      siblingGroups.get(key).push(id);
+    });
+    siblingGroups.forEach((group) => {
+      if (group.length < 2) return;
+      // Known birth = a real birth year in the data (omitCardBirth only hides the
+      // flag; the date still counts). Bounds like « avant 1644 » stay out.
+      const datedYears = group
+        .map((id) => {
+          const person = byId[id];
+          if (!person || !person.birth) return null;
+          const key = D.birthKey(person.birth);
+          if (!key || key.prec === "bound") return null;
+          return key.y;
+        })
+        .filter((year) => year != null);
+      const soloYears = group.map((id) => nodes[id].soloYear).filter((year) => year != null);
+      const years = datedYears.length ? datedYears : soloYears;
+      if (!years.length) return;
+      let column = Math.round(years.reduce((sum, year) => sum + year, 0) / years.length);
+      const parentIds = (byId[group[0]].parents || []).filter((pid) => byId[pid] && nodes[pid]);
+      const parentYears = parentIds.map((pid) => nodes[pid].year).filter((year) => year != null);
+      if (parentYears.length) {
+        const latestParent = Math.max(...parentYears);
+        // Same column as a parent (or earlier) is forbidden — push the whole
+        // sibling column one generation after the latest parent.
+        if (column <= latestParent) column = latestParent + GENERATION_GAP;
+      }
+      setSiblingColumn(group, column);
+    });
+    // After averaging, re-assert undated parents stay a generation before the
+    // (now shared) child column; birth-locked parents stay put and push kids.
+    for (let pass = 0; pass < 40; pass += 1) {
+      let changed = false;
+      ids.forEach((id) => {
+        const node = nodes[id];
+        if (!byId[id]) return;
+        const childIds = recordedKidsOf(id);
+        const childYears = childIds.map((kid) => nodes[kid].year).filter((year) => year != null);
+        if (!childYears.length) return;
+        const childColumn = Math.min(...childYears);
+        if (node.locked == null) {
+          const target = childColumn - GENERATION_GAP;
+          if (node.year == null || node.year > target) {
+            node.year = target;
+            changed = true;
+          }
+          return;
+        }
+        // Birth-locked parent on or after the child column → move the sibling
+        // column forward together.
+        if (node.year != null && childColumn <= node.year) {
+          const next = node.year + GENERATION_GAP;
+          childIds.forEach((kid) => {
+            const group = siblingGroupOf(kid);
+            setSiblingColumn(group, Math.max(next, ...group.map((gid) => nodes[gid].year).filter((y) => y != null)));
+          });
           changed = true;
         }
       });
@@ -1212,7 +1320,12 @@ if (!hit || !hit.href) return label;
         seen.add(id);
         order.push(id);
         const kids = (model.kids[id] || []).filter((kid) => model.placed.has(kid) && !model.sideOf[kid]);
-        kids.sort((a, b) => (years[a].year ?? 9999) - (years[b].year ?? 9999) || a.localeCompare(b, "fr"));
+        // Same column after sibling averaging: stack by solo year (birth order), then id.
+        kids.sort(
+          (a, b) =>
+            (years[a].soloYear ?? years[a].year ?? 9999) - (years[b].soloYear ?? years[b].year ?? 9999) ||
+            a.localeCompare(b, "fr")
+        );
         kids.forEach(walk);
       };
       walk(rootId);

@@ -141,6 +141,25 @@ async function main() {
   const nicolas = focusRows.find((r) => r.id === "nicolas-pingon-macon");
   const okNicolas = nicolas && nicolas.placedYear != null && Math.abs(nicolas.placedYear - 1500) < 5;
 
+  const siblingCheck = await page.evaluate(() => {
+    const YEAR0 = 1180;
+    const PAD_X = 36;
+    const px = window.PingonTree.timelinePx();
+    const geom = window.PingonTree.geom();
+    const yearOf = (x) => Math.round(YEAR0 + (x - PAD_X) / px);
+    const col = (ids) => {
+      const rows = ids.map((id) => geom[id]).filter(Boolean);
+      if (rows.length < 2) return { ok: false };
+      const same = rows.every((r) => r.x === rows[0].x);
+      return { ok: same, year: yearOf(rows[0].x), ys: rows.map((r) => r.y) };
+    };
+    return {
+      jean: col(["laureline", "louis-jean", "charles-jean", "hugues"]),
+      pierre: col(["anne-pierre", "julia-pierre"]),
+    };
+  });
+  const okSiblings = !!(siblingCheck.jean.ok && siblingCheck.pierre.ok);
+
   await mkdir(ART, { recursive: true });
   await page.evaluate(() => {
     window.PingonTree.select("jean-baptiste-etrepigney");
@@ -156,9 +175,11 @@ async function main() {
   await page.screenshot({ path: join(ART, "arbre-nicolas-macon-timeline.png"), fullPage: false });
 
   const out = {
-    ok: okJb && okNicolas,
+    ok: okJb && okNicolas && okSiblings,
     okJb,
     okNicolas,
+    okSiblings,
+    siblingCheck,
     focusRows,
     mismatchCount: mismatches.length,
     mismatches: mismatches.slice(0, 40),
