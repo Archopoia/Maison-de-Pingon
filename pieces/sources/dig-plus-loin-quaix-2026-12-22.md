@@ -15,7 +15,9 @@ Dig agent, 22 décembre 2026. Versé sur la branche `cursor/plus-loin-quaix-b33a
 
 Versés dans `#plus-loin-quaix`, `#arbre-du-nom` et la branche SVG « Seigneuries et demeures » / « Lieux Pingon », avec ancres existantes :
 
-Équessery, Germi, Aix, Pigonnet, château / maison-forte / Ferme de Pingon (La Motte-Servolex), Cusy, Prangin / Prangins, Marlioz, Sallenôves, Culoz, Premeyzel, Montfort, Bonvillaret, Crest, Aranc, Salagnat, Poncin, Lochieu, Feuillasse, Feuillets / Échelles, Givors / Saint-Cyr, Dôle, Theizé, La Selve, Conques, château de Picon (Eynesse), Arpingon, Mollard Pingon, Repingons / Repingonnes, Le Pingon (Montluel), Pionneins, Begnins, Pinget, Pingon (Rasht, parallèle de lieu seulement).
+Équessery, Germi, Aix, Pigonnet, château / maison-forte / Ferme de Pingon (La Motte-Servolex), Cusy, Prangin / Prangins, Marlioz, Sallenôves, Culoz, Premeyzel, Montfort, Bonvillaret, Crest, Aranc, Salagnat, Poncin, Lochieu, Feuillasse, Feuillets / Échelles, Givors / Saint-Cyr, Dôle, Theizé, La Selve, Conques, Arpingon, Mollard Pingon, Repingons / Repingonnes, Le Pingon (Montluel), Pionneins, Begnins, Pinget, Pingon (Rasht, parallèle de lieu seulement).
+
+Grimoardus de Pigon / de Picon : témoin rouergate antérieur aux actes d’Aix (même graphie) ; pas de nœud ni de phrase publique qui tire la piste vers Eynesse.
 
 Pas de reconnexion Rasht ↔ Pignone del Carretto / Alexandrie / Alexandre. Nœud `de Pingone 1307` inchangé. Pas de phrase-checklist des graphies.
 
