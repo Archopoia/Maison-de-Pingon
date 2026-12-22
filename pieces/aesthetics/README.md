@@ -26,3 +26,19 @@ Dig 3 déc. 2026 ~13h (Europe/Paris). Catalogue narratif : [`../sources/esthetiq
 | `blasonario-pingonc.JPG` | Planche Blasonario - barons de Cusy | [Appendices6](https://www.blasonariosubalpino.it/Appendices6.html) · [pingonc.JPG](https://www.blasonariosubalpino.it/pingonc.JPG) | Pingon-Cusy ; Beroldus 1582 |
 | `blasonario-pingonc1.jpg` | Planche Blasonario - écartelé antique / Cusy | [Appendices6](https://www.blasonariosubalpino.it/Appendices6.html) · [pingonc1.jpg](https://www.blasonariosubalpino.it/pingonc1.jpg) | Jacques Sylvestre 1689 |
 | `blasonario-pingonebologna.JPG` | Planche Blasonario - sautoir + chef SS. M. & L. | [Appendices6](https://www.blasonariosubalpino.it/Appendices6.html) · [pingonebologna.JPG](https://www.blasonariosubalpino.it/pingonebologna.JPG) | Charles Emmanuel 1589 |
+| `pingon-armes-pleines.png` (+ `.svg`) | Écu d’azur à fasce d’or + pointes d’argent | [Armorial de France](https://armorialdefrance.org/famille/france/savoie/famille-de-pingon) · Blasonario | Maison |
+| `pingon-bologna-1589.jpg` | Écu peint Carolus Manuel, Bologne 1589 | [badigit 1753](http://badigit.comune.bologna.it/stemmi/dettaglio.asp?lettera=1753) | Charles-Emmanuel |
+| `pingon-luyrieu-lochieu-1617.jpg` | Scan pierre Lochieu 1617 | [Ain Bugey Histoire](https://www.ain-bugey-histoire.com/ain-01/patrimoine-ain-histoire/109-armoiries-dans-l-ain) | Louis × Melchionne |
+| `oraison-armes.png` | Gueules, trois fasces ondées d’or | Armorial Oraison | Catherine d’Oraison |
+| `grimoard-armes.png` | Gueules, chef emmanché d’or | [Armorial Grimoard](https://armorialdefrance.org/famille/france/rouergue/famille-de-grimoard) | Grimoard / Conques |
+| `picon-andrezel-ms-1698-titre.jpg` | **Page de titre** ms. Maison de Picon 1698-1700 (pas l’écu) | Manuscrit 1698-1700 · [Rietstap PICON](http://www.coats-of-arms-heraldry.com/armoriaux/rietstap/blasons_PICA_PIEP.html) | Nicolas Piconis / Andrezel |
+| `begon-blois-armes.png` | Azur, chevron, roses et lion d’or | Armorial Bégon | Michel Bégon |
+| `picco-cuneo-armes.jpg` | Picca d’or en bande | [Blasonario 7a](http://www.blasonariosubalpino.it/Pagina7a.html) | Maison Picco |
+| `picco-avigliana-armes.jpg` | Fasces échiquetées | idem | Picco Avigliana |
+| `picco-fossano-armes.jpg` | Échiqueté, chef à l’aigle | idem | Picco Fossano |
+| `piccone-ivrea-armes.jpg` | Lion à la picca | idem | Piccone Ivrée |
+| `piccone-vallemosso-armes.jpg` | Interzato in fascia | idem | Piccone Vallemosso |
+| `pico-armes.jpg` | Pico (Blasonario) | idem | Pico |
+| `pico-della-mirandola-armes.jpg` | Écartelé Pico della Mirandola | Rietstap | Pico della Mirandola |
+| `begnins-armes.png` | Fasce d’azur, gerbe, sapins | [FAO Vaud](https://faovd.ch/alphabet-des-communes/183/Begnins/) | Begnins |
+| `alaman-sceau-sicard.jpg` | Sceau Sicard Alaman | Sceau médiéval | Alaman / Bégon |
