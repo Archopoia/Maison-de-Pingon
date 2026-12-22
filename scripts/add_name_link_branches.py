@@ -246,7 +246,7 @@ def build_people():
             occupation="Forme courte du radical Bino",
             summary=(
                 "Bingo, ou Bingon, est le nom court du radical de Bino. Ce n’est pas un autre village : "
-                "c’est la lecture du même branche burgonde que les chartes écrivent Bingins en 1145, "
+                "c’est la lecture de la même branche burgonde que les chartes écrivent Bingins en 1145, "
                 "Binnins en 1204 et Bignins en 1226. Le passage de Bingo à Pingo se lit dans le même pays, "
                 "comme Bodo et Poto à Bottens. De Bingo à Pingon, le radical entre en roman avec le même éclat."
             ),
