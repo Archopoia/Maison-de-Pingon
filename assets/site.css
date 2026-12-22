@@ -685,6 +685,209 @@ main.wrap > p a,
 .tree-svg .edge-spine {
   filter: drop-shadow(0 0 0.4px rgba(28, 53, 104, 0.35));
 }
+.tree-svg .edge-tour-active {
+  stroke: #f4e6b5 !important;
+  stroke-width: 4.2px !important;
+  filter: drop-shadow(0 0 4px rgba(184, 151, 58, 0.75));
+}
+.hz-node.is-tour-focus .person-card,
+.hz-node.is-tour-focus .bridge-card {
+  box-shadow: 0 0 0 3px rgba(244, 230, 181, 0.85), 0 0 18px rgba(184, 151, 58, 0.45);
+  z-index: 4;
+}
+.btn-tour {
+  background: var(--azure-deep);
+  border-color: var(--or);
+  color: #f7f8fc;
+  font-weight: 650;
+  letter-spacing: .01em;
+}
+.btn-tour:hover {
+  background: #243f72;
+  border-color: var(--or);
+  color: #fff;
+}
+.btn-tour[aria-pressed="true"] {
+  background: #142848;
+  box-shadow: inset 0 0 0 1px rgba(244, 230, 181, 0.55);
+}
+
+body.is-lineage-tour {
+  overflow: hidden;
+}
+.tree-app.is-lineage-tour .tree-drawer {
+  opacity: 0.15;
+  pointer-events: none;
+}
+.tree-app.is-lineage-tour .tree-stage {
+  cursor: default;
+}
+
+.lineage-tour {
+  position: fixed;
+  inset: 0;
+  z-index: 80;
+  pointer-events: none;
+}
+.lineage-tour[hidden] {
+  display: none !important;
+}
+.lineage-tour-vignette {
+  position: absolute;
+  inset: 0;
+  pointer-events: none;
+  background:
+    radial-gradient(
+      circle at var(--tour-x, 50%) var(--tour-y, 42%),
+      transparent 0,
+      transparent calc(var(--tour-r, 110px) * 0.55),
+      rgba(4, 8, 16, 0.42) calc(var(--tour-r, 110px) * 0.92),
+      rgba(2, 4, 10, 0.88) calc(var(--tour-r, 110px) * 1.55),
+      rgba(0, 0, 0, 0.94) 100%
+    );
+  transition: background 0.45s ease;
+}
+.lineage-tour-panel {
+  position: absolute;
+  left: 50%;
+  bottom: max(0.75rem, env(safe-area-inset-bottom));
+  transform: translateX(-50%);
+  width: min(34rem, calc(100vw - 1.4rem));
+  max-height: min(42vh, 20rem);
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  pointer-events: auto;
+  padding: 0.8rem 1.05rem 0.85rem;
+  border-radius: 14px;
+  border: 1px solid rgba(201, 212, 232, 0.35);
+  background:
+    linear-gradient(180deg, rgba(18, 32, 58, 0.96), rgba(10, 18, 34, 0.97));
+  color: #f5f7fb;
+  box-shadow: 0 18px 48px rgba(0, 0, 0, 0.45);
+  font-family: var(--font-body);
+  animation: lineage-tour-in 0.4s ease both;
+}
+@keyframes lineage-tour-in {
+  from { opacity: 0; transform: translateX(-50%) translateY(12px); }
+  to { opacity: 1; transform: translateX(-50%) translateY(0); }
+}
+.lineage-tour-top {
+  display: flex;
+  align-items: baseline;
+  gap: .65rem;
+  margin-bottom: .45rem;
+  flex: 0 0 auto;
+}
+.lineage-tour-scroll {
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow: auto;
+  padding-right: .15rem;
+  margin-bottom: .55rem;
+}
+.lineage-tour-foot {
+  flex: 0 0 auto;
+}
+.lineage-tour-kicker {
+  margin: 0;
+  font-family: var(--font-ui);
+  font-size: .72rem;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  color: #c9d4e8;
+}
+.lineage-tour-progress {
+  margin: 0;
+  margin-right: auto;
+  font-family: var(--font-ui);
+  font-size: .78rem;
+  color: #9aabc4;
+}
+.lineage-tour-close {
+  border: 0;
+  background: transparent;
+  color: #c9d4e8;
+  font-size: 1.45rem;
+  line-height: 1;
+  cursor: pointer;
+  padding: 0 .15rem;
+}
+.lineage-tour-close:hover { color: #fff; }
+.lineage-tour-title {
+  margin: 0 0 .45rem;
+  font-family: var(--font-display);
+  font-size: clamp(1.15rem, 2.4vw, 1.45rem);
+  line-height: 1.2;
+  color: #f7f8fc;
+  font-weight: 650;
+}
+.lineage-tour-body {
+  margin: 0 0 .55rem;
+  font-size: .95rem;
+  line-height: 1.45;
+  text-align: justify;
+  hyphens: auto;
+  color: #e6ebf4;
+}
+.lineage-tour-link {
+  margin: 0 0 .85rem;
+  font-family: var(--font-ui);
+  font-size: .86rem;
+  line-height: 1.4;
+  color: #f4e6b5;
+  border-left: 2px solid rgba(184, 151, 58, 0.75);
+  padding-left: .65rem;
+}
+.lineage-tour-controls {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .45rem;
+  align-items: center;
+}
+.lineage-tour-controls .btn {
+  padding: .45rem .75rem;
+  font-size: .84rem;
+}
+.lineage-tour-controls .btn-ghost {
+  color: #d7e0ef;
+  border-color: rgba(201, 212, 232, 0.4);
+}
+.lineage-tour-controls .btn-ghost:hover {
+  background: rgba(255, 255, 255, 0.08);
+  color: #fff;
+}
+.lineage-tour-controls .btn:disabled {
+  opacity: 0.35;
+  cursor: default;
+}
+.lineage-tour-hint {
+  margin: .65rem 0 0;
+  font-family: var(--font-ui);
+  font-size: .72rem;
+  color: #8a9bb3;
+}
+@media (max-width: 720px) {
+  .lineage-tour-panel {
+    max-height: min(48vh, 20rem);
+    bottom: max(0.45rem, env(safe-area-inset-bottom));
+    padding: .7rem .85rem .75rem;
+  }
+  .lineage-tour-body {
+    font-size: .88rem;
+    text-align: start;
+  }
+  .lineage-tour-controls {
+    width: 100%;
+  }
+  .lineage-tour-controls .btn {
+    flex: 1 1 auto;
+    justify-content: center;
+  }
+  .lineage-tour-hint {
+    display: none;
+  }
+}
 .person-card.is-acte { box-shadow: inset 0 0 0 2px #1e3d6e; }
 .person-card.is-arret { box-shadow: inset 0 0 0 2px #8f7328; }
 .person-card.is-acte.is-arret { box-shadow: inset 0 0 0 2px #1e3d6e, 0 0 0 2px #8f7328; }

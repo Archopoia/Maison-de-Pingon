@@ -1,0 +1,314 @@
+{
+  "meta": {
+    "title": {
+      "fr": "Parcours de la lignée",
+      "en": "Journey along the line"
+    },
+    "intro": {
+      "fr": "De Henry d’Aix, vers 1225, à Hugues, né en 1996 : la ligne directe de la maison, une personne après l’autre.",
+      "en": "From Henry of Aix, around 1225, to Hugues, born in 1996: the house’s direct line, one person after another."
+    }
+  },
+  "steps": [
+    {
+      "id": "henry-aix-1225",
+      "title": {
+        "fr": "Henry de Pingon, la tête de l’arbre",
+        "en": "Henry de Pingon, the head of the tree"
+      },
+      "body": {
+        "fr": "Tout commence à Aix. Henry de Pingon, chevalier et citoyen en 1225, épouse Catherine d’Oraison en 1239. La pièce 27-23, Emmanuel-Philibert, l’arrêt de 1779 et les preuves de Malte s’accordent : c’est lui que la maison pose en tête de sa généalogie. D’azur à une fasce d’or, la maison se dit déjà.",
+        "en": "It begins in Aix. Henry de Pingon, knight and citizen in 1225, marries Catherine d’Oraison in 1239. Piece 27-23, Emmanuel-Philibert, the 1779 judgment and the Maltese proofs agree: the house places him at the head of its genealogy. Azure with a fess or — the house already speaks of itself."
+      },
+      "link": {
+        "fr": "Son fils Nicolas prend place dans la même chaîne aixoise.",
+        "en": "His son Nicolas takes his place in the same Aix chain."
+      }
+    },
+    {
+      "id": "nicolas-aix",
+      "title": {
+        "fr": "Nicolas, entre Henry et Bermond",
+        "en": "Nicolas, between Henry and Bermond"
+      },
+      "body": {
+        "fr": "Nicolas de Pingon tient le milieu de la chaîne aixoise dans Guichenon, pièce 27-23. La maison le garde dans sa généalogie : un maillon de tradition entre le citoyen de 1225 et le chevalier des lettres de 1332.",
+        "en": "Nicolas de Pingon holds the middle of the Aix chain in Guichenon, piece 27-23. The house keeps him in its genealogy: a link of tradition between the citizen of 1225 and the knight of the 1332 letters."
+      },
+      "link": {
+        "fr": "De Nicolas, la ligne descend à Bermond, que l’arrêt de 1779 nomme encore.",
+        "en": "From Nicolas the line descends to Bermond, whom the 1779 judgment still names."
+      }
+    },
+    {
+      "id": "bermond-aix-1332",
+      "title": {
+        "fr": "Bermond, les lettres de 1332",
+        "en": "Bermond, the letters of 1332"
+      },
+      "body": {
+        "fr": "Bermond de Pingon, chevalier d’Aix, signe les lettres du 23 juillet 1332. L’arrêt de Turin de 1779 et l’arbre inventorié dans la preuve de Malte de 1560 le citent ; le 9 janvier 1337, Louis et Peyret, ses fils, vendent Germi. Guichenon en fait aussi un consul d’Aix. La noblesse de la maison a déjà son acte.",
+        "en": "Bermond de Pingon, knight of Aix, stands behind the letters of 23 July 1332. The Turin judgment of 1779 and the tree inventoried in the Maltese proof of 1560 cite him; on 9 January 1337 his sons Louis and Peyret sell Germi. Guichenon also makes him a consul of Aix. The house’s nobility already has its act."
+      },
+      "link": {
+        "fr": "L’arrêt place Pierre, damoiseau d’Aranc, au rang de fils de Bermond — le nœud vers le Bugey.",
+        "en": "The judgment places Pierre, damoiseau of Aranc, as son of Bermond — the knot that turns toward Bugey."
+      }
+    },
+    {
+      "id": "pierre-damoiseau",
+      "title": {
+        "fr": "Pierre, damoiseau d’Aranc",
+        "en": "Pierre, damoiseau of Aranc"
+      },
+      "body": {
+        "fr": "Pierre de Pingon unit l’antiquité aixoise aux nobles d’Aranc. Les actes le disent noble et damoiseau ; le testament de 1424, inventorié sous 1 E 2328, le donne pour père de François. L’arrêt de 1779 le place Pierre Ier, fils de Bermond, souche des deux cadettes : Jean vers la Savoie et François à Aranc. Le mémoire de Cusy résume le chemin : « Pierre de Pingon venu de Provence en la Cour de Savoye ».",
+        "en": "Pierre de Pingon joins Aix antiquity to the nobles of Aranc. The acts call him noble and damoiseau; the 1424 will, inventoried under 1 E 2328, names him father of François. The 1779 judgment places him as Pierre I, son of Bermond, stem of the two cadet lines: Jean toward Savoy and François at Aranc. The Cusy memoir sums up the road: “Pierre de Pingon come from Provence to the Court of Savoy”."
+      },
+      "link": {
+        "fr": "Son fils François d’Aranc parle ensuite par son testament.",
+        "en": "His son François of Aranc then speaks through his will."
+      }
+    },
+    {
+      "id": "francois-1424",
+      "title": {
+        "fr": "François, testament de 1424",
+        "en": "François, the will of 1424"
+      },
+      "body": {
+        "fr": "François de Pingon, noble d’Aranc, institue son fils Antoine héritier universel en 1424, et laisse des legs à son frère Jean et à son neveu Pierre, secrétaire ducal. Des reconnaissances de terres à Aranc complètent le portrait. Trois ans plus tard, en 1437, Antoine épouse Jeanne de Lyobard : l’arrêt le cite encore.",
+        "en": "François de Pingon, noble of Aranc, makes his son Antoine universal heir in 1424, and leaves legacies to his brother Jean and his nephew Pierre, ducal secretary. Land acknowledgments at Aranc complete the portrait. Three years on, in 1437, Antoine marries Jeanne de Lyobard — the judgment still cites that contract."
+      },
+      "link": {
+        "fr": "D’Antoine à Jean, père de Jean-Antoine, la cadette d’Aranc continue sur le trait pointillé de la tradition.",
+        "en": "From Antoine to Jean, father of Jean-Antoine, the Aranc cadet line continues on the dotted stroke of tradition."
+      }
+    },
+    {
+      "id": "pont-1437-1644",
+      "title": {
+        "fr": "1437–1644 : la continuité d’Aranc",
+        "en": "1437–1644: Aranc continuity"
+      },
+      "body": {
+        "fr": "Ici le trait devient pointillé, et c’est volontaire. D’Antoine, marié en 1437 à Jeanne de Lyobard, à Jean, père de Jean-Antoine, la cadette d’Aranc se poursuit. Aucun acte unique ne nomme chaque génération de ce pont ; la maison le porte comme continuité de lignée — tradition et sources familiales — jusqu’au mariage de 1644, où les registres reprennent. L’écuyer de 1790 la qualifie encore.",
+        "en": "Here the stroke becomes dotted, and that is deliberate. From Antoine, married in 1437 to Jeanne de Lyobard, to Jean, father of Jean-Antoine, the Aranc cadet line goes on. No single act names every generation of this bridge; the house carries it as continuity of the line — tradition and family sources — until the marriage of 1644, when the registers take over again. The 1790 écuyer still speaks of it."
+      },
+      "link": {
+        "fr": "Au bout du pont, Jean [de] Pingon, à Aranc, père de Jean-Antoine.",
+        "en": "At the end of the bridge stands Jean [de] Pingon, at Aranc, father of Jean-Antoine."
+      }
+    },
+    {
+      "id": "jean-aranc-1644",
+      "title": {
+        "fr": "Jean [de] Pingon, à Aranc",
+        "en": "Jean [de] Pingon, at Aranc"
+      },
+      "body": {
+        "fr": "Jean [de] Pingon, à Aranc, est le père de Jean-Antoine, comme le donnent les arbres de la famille. C’est par lui que la ligne vivante reprend un nom et un lieu, au moment où les registres vont s’ouvrir.",
+        "en": "Jean [de] Pingon, at Aranc, is the father of Jean-Antoine, as the family trees give him. Through him the living line takes a name and a place again, just as the registers are about to open."
+      },
+      "link": {
+        "fr": "Son fils Jean-Antoine épouse Anne Morrier à Boyeux en 1644.",
+        "en": "His son Jean-Antoine marries Anne Morrier at Boyeux in 1644."
+      }
+    },
+    {
+      "id": "jean-antoine-pingon",
+      "title": {
+        "fr": "Jean-Antoine, le mariage de 1644",
+        "en": "Jean-Antoine, the marriage of 1644"
+      },
+      "body": {
+        "fr": "Jean-Antoine [de] Pingon épouse Anne Morrier à Boyeux-Saint-Jérôme en 1644, contrat chez le notaire Charles Rivat (Archives de l’Ain, 3 E 1774). Un testament suit en 1648 (3 E 1775). Félix, Joseph, Étienne et les autres enfants portent désormais la ligne d’Aranc dans les actes.",
+        "en": "Jean-Antoine [de] Pingon marries Anne Morrier at Boyeux-Saint-Jérôme in 1644, before notary Charles Rivat (Archives de l’Ain, 3 E 1774). A will follows in 1648 (3 E 1775). Félix, Joseph, Étienne and the other children now carry the Aranc line in the acts."
+      },
+      "link": {
+        "fr": "Étienne, mort en 1705, continue la lignée vers Claude.",
+        "en": "Étienne, who dies in 1705, carries the line on toward Claude."
+      }
+    },
+    {
+      "id": "etienne-pingon",
+      "title": {
+        "fr": "Étienne, père de Claude",
+        "en": "Étienne, father of Claude"
+      },
+      "body": {
+        "fr": "Étienne [de] Pingon épouse en 1666 Jeanne Antoinette Nalliod Lange. Père de Claude, né en 1668, et d’Antoine, prêtre de 1680 à 1746, il a pour frères Félix de Corcelles et Joseph, mort en 1687. Il meurt en 1705. Les arbres de la famille tiennent cette génération.",
+        "en": "Étienne [de] Pingon marries Jeanne Antoinette Nalliod Lange in 1666. Father of Claude, born in 1668, and of Antoine, priest from 1680 to 1746, he has brothers Félix of Corcelles and Joseph, who dies in 1687. He dies in 1705. The family trees hold this generation."
+      },
+      "link": {
+        "fr": "Claude, laboureur de Rougemont, naît en 1668.",
+        "en": "Claude, ploughman of Rougemont, is born in 1668."
+      }
+    },
+    {
+      "id": "claude-alexis-pere",
+      "title": {
+        "fr": "Claude, laboureur de Rougemont",
+        "en": "Claude, ploughman of Rougemont"
+      },
+      "body": {
+        "fr": "Fils d’Étienne et de Jeanne Antoinette Nalliod, Claude [de] Pingon naît en 1668. Sa première épouse, Anne Galeroz Jasseron, morte en 1706, lui donne Joseph, Alexis (né en 1702, futur vice-châtelain) et d’autres enfants. La maison d’Aranc travaille la terre et tient encore des offices locaux.",
+        "en": "Son of Étienne and Jeanne Antoinette Nalliod, Claude [de] Pingon is born in 1668. His first wife, Anne Galeroz Jasseron, who dies in 1706, gives him Joseph, Alexis (born 1702, later vice-châtelain) and other children. The house of Aranc works the land and still holds local offices."
+      },
+      "link": {
+        "fr": "Joseph, marchand, épouse Thérèse Mollie en 1725.",
+        "en": "Joseph, the merchant, marries Thérèse Mollie in 1725."
+      }
+    },
+    {
+      "id": "joseph-mollie",
+      "title": {
+        "fr": "Joseph, marchand, et Mollie",
+        "en": "Joseph, the merchant, and Mollie"
+      },
+      "body": {
+        "fr": "Joseph [de] Pingon, marchand, épouse Thérèse Mollie en 1725 à Vieu-d’Izenave — le 18 juin selon l’arbre de Lucile. Le mariage est porté aux registres de la mairie. Les arbres de Lucile et de Dubreuil le font fils de Claude ; l’arbre de Faust ne le rattache pas. De cette union naît Claude François.",
+        "en": "Joseph [de] Pingon, merchant, marries Thérèse Mollie in 1725 at Vieu-d’Izenave — 18 June according to Lucile’s tree. The marriage is entered in the town registers. Lucile’s and Dubreuil’s trees make him Claude’s son; Faust’s tree does not attach him. From this marriage comes Claude François."
+      },
+      "link": {
+        "fr": "Claude François, 1729–1799, est le père d’Augustin.",
+        "en": "Claude François, 1729–1799, is the father of Augustin."
+      }
+    },
+    {
+      "id": "claude-francois",
+      "title": {
+        "fr": "Claude François, père d’Augustin",
+        "en": "Claude François, father of Augustin"
+      },
+      "body": {
+        "fr": "Claude François de Pingon, né en 1729, mort en 1799, épouse Suzanne Geneviève Cattin le 28 août 1758 à Jujurieux. Au mariage de son fils Augustin, en 1789, le registre le nomme « Sr Claude François de pingon », et il signe « De Pingon ». L’acte fixe enfin la filiation vivante dans le papier officiel.",
+        "en": "Claude François de Pingon, born 1729, died 1799, marries Suzanne Geneviève Cattin on 28 August 1758 at Jujurieux. At his son Augustin’s marriage in 1789, the register names him “Sr Claude François de pingon”, and he signs “De Pingon”. The act at last fixes the living filiation in official paper."
+      },
+      "link": {
+        "fr": "Augustin, cultivateur, épouse Agathe en 1789 : l’ancêtre certain de la branche vivante.",
+        "en": "Augustin, farmer, marries Agathe in 1789: the certain ancestor of the living branch."
+      }
+    },
+    {
+      "id": "augustin-1761",
+      "title": {
+        "fr": "Augustin, ancêtre certain",
+        "en": "Augustin, the certain ancestor"
+      },
+      "body": {
+        "fr": "Augustin de Pingon naît le 4 juillet 1761. Cultivateur, il épouse Agathe de Pingon le 22 juin 1789 à Aranc ; l’acte le nomme « Sr Augustin de pingon », et il signe « Augustin pingon ». C’est de lui que descend, par les registres, la branche vivante : l’ancêtre certain. La dispense de consanguinité au troisième degré rappelle qu’Agathe vient de la lignée d’Alexis, frère de Joseph.",
+        "en": "Augustin de Pingon is born on 4 July 1761. A farmer, he marries Agathe de Pingon on 22 June 1789 at Aranc; the act names him “Sr Augustin de pingon”, and he signs “Augustin pingon”. From him, through the registers, the living branch descends: the certain ancestor. The third-degree consanguinity dispensation recalls that Agathe comes from Alexis’s line, brother of Joseph."
+      },
+      "link": {
+        "fr": "Leur fils Jean Marie naît le 1er prairial an III.",
+        "en": "Their son Jean Marie is born on 1 Prairial, Year III."
+      }
+    },
+    {
+      "id": "jean-marie",
+      "title": {
+        "fr": "Jean Marie, an III",
+        "en": "Jean Marie, Year III"
+      },
+      "body": {
+        "fr": "Fils d’Augustin et d’Agathe, Jean Marie [de] Pingon naît le 1er prairial an III — le 20 mai 1795 en calendrier grégorien. Il épouse Rosalie Bulliod ; de leur union naît Jean-Louis. La requête de Belley de 1906 le place encore dans la chaîne.",
+        "en": "Son of Augustin and Agathe, Jean Marie [de] Pingon is born on 1 Prairial, Year III — 20 May 1795 in the Gregorian calendar. He marries Rosalie Bulliod; from their union comes Jean-Louis. The Belley petition of 1906 still places him in the chain."
+      },
+      "link": {
+        "fr": "Jean-Louis, né en 1825 à Aranc, mène vers Jean Aimé et l’abbé Jean Julien.",
+        "en": "Jean-Louis, born in 1825 at Aranc, leads on toward Jean Aimé and the abbé Jean Julien."
+      }
+    },
+    {
+      "id": "jean-louis",
+      "title": {
+        "fr": "Jean-Louis, 1825–1905",
+        "en": "Jean-Louis, 1825–1905"
+      },
+      "body": {
+        "fr": "Jean-Louis [de] Pingon naît le 25 janvier 1825 à Aranc et meurt en 1905. Il épouse Claudine Henriette Brunet. Père de Jean Aimé Élysée et de l’abbé Jean Julien, il figure dans Noticia pour les années 1825–1905, dans la ligne d’Aranc.",
+        "en": "Jean-Louis [de] Pingon is born on 25 January 1825 at Aranc and dies in 1905. He marries Claudine Henriette Brunet. Father of Jean Aimé Élysée and of the abbé Jean Julien, he appears in Noticia for the years 1825–1905, on the Aranc line."
+      },
+      "link": {
+        "fr": "Jean Aimé Élysée, 1854–1893, est le père de Clément.",
+        "en": "Jean Aimé Élysée, 1854–1893, is the father of Clément."
+      }
+    },
+    {
+      "id": "jean-aime",
+      "title": {
+        "fr": "Jean Aimé Élysée",
+        "en": "Jean Aimé Élysée"
+      },
+      "body": {
+        "fr": "Jean Aimé Élysée [de] Pingon, né en 1854, mort en 1893, est le frère de l’abbé Jean Julien. Il est le père de Clément et le grand-père de Pierre-Joseph. La requête de 1906 et Noticia le tiennent dans la même ligne que Jean-Louis.",
+        "en": "Jean Aimé Élysée [de] Pingon, born 1854, died 1893, is the brother of the abbé Jean Julien. He is the father of Clément and the grandfather of Pierre-Joseph. The 1906 petition and Noticia keep him on the same line as Jean-Louis."
+      },
+      "link": {
+        "fr": "Clément [de] Pingon, son fils, est le père de Pierre-Joseph.",
+        "en": "Clément [de] Pingon, his son, is the father of Pierre-Joseph."
+      }
+    },
+    {
+      "id": "clement",
+      "title": {
+        "fr": "Clément, père de Pierre-Joseph",
+        "en": "Clément, father of Pierre-Joseph"
+      },
+      "body": {
+        "fr": "Clément [de] Pingon, fils de Jean Aimé Élysée et de Jeanne Marie Célestine Mathieu selon les arbres de la famille, est le père de Pierre-Joseph. Ni Noticia ni la requête de 1906 ne le nomment ; la maison le tient par tradition et par les fiches familiales.",
+        "en": "Clément [de] Pingon, son of Jean Aimé Élysée and of Jeanne Marie Célestine Mathieu according to the family trees, is the father of Pierre-Joseph. Neither Noticia nor the 1906 petition names him; the house holds him by tradition and by the family records."
+      },
+      "link": {
+        "fr": "Pierre-Joseph de Pingon, ingénieur, ouvre le siècle des grues et de Mécalac.",
+        "en": "Pierre-Joseph de Pingon, the engineer, opens the century of the cranes and of Mécalac."
+      }
+    },
+    {
+      "id": "pierre-joseph",
+      "title": {
+        "fr": "Pierre-Joseph de Pingon",
+        "en": "Pierre-Joseph de Pingon"
+      },
+      "body": {
+        "fr": "Ingénieur des Arts et Métiers, Pierre-Joseph de Pingon naît à Lyon le 11 juin 1922. Arts et Métiers de Cluny puis Toulouse, 5ᵉ au concours national en 1945, il invente et construit : grues à tour, triangulation du bras, plus de 16 550 grues avec la Société de Constructions Mécaniques du Bugey à Belley, puis Mécalac à Annecy-le-Vieux. Belley lui dédie une rue. Père de Claude, de Pierre et de Jean, il meurt le 13 avril 1988. On ne le confond pas avec son fils Pierre.",
+        "en": "Arts et Métiers engineer, Pierre-Joseph de Pingon is born in Lyon on 11 June 1922. Arts et Métiers at Cluny then Toulouse, 5th in the national concours in 1945, he invents and builds: tower cranes, triangulated jibs, more than 16,550 cranes with the Société de Constructions Mécaniques du Bugey at Belley, then Mécalac at Annecy-le-Vieux. Belley dedicates a street to him. Father of Claude, Pierre and Jean, he dies on 13 April 1988. He is not to be confused with his son Pierre."
+      },
+      "link": {
+        "fr": "Jean de Pingon, né à Annecy le 7 janvier 1952, porte la ligne vivante.",
+        "en": "Jean de Pingon, born in Annecy on 7 January 1952, carries the living line."
+      }
+    },
+    {
+      "id": "jean-1952",
+      "title": {
+        "fr": "Jean de Pingon",
+        "en": "Jean de Pingon"
+      },
+      "body": {
+        "fr": "Fils de Pierre-Joseph, Jean de Pingon naît à Annecy le 7 janvier 1952. En 1994-1995 il fonde la Ligue savoisienne ; il s’en retire en 2005 et en annonce la réactivation en 2025. Auteur et figure publique, il est le père de Hugues.",
+        "en": "Son of Pierre-Joseph, Jean de Pingon is born in Annecy on 7 January 1952. In 1994–1995 he founds the Ligue savoisienne; he leaves it in 2005 and announces its reactivation in 2025. Author and public figure, he is the father of Hugues."
+      },
+      "link": {
+        "fr": "Hugues, né en 1996, ferme aujourd’hui le parcours de la lignée.",
+        "en": "Hugues, born in 1996, closes today’s journey along the line."
+      }
+    },
+    {
+      "id": "hugues",
+      "title": {
+        "fr": "Hugues de Pingon",
+        "en": "Hugues de Pingon"
+      },
+      "body": {
+        "fr": "Hugues de Pingon naît le 17 mars 1996. Il porte le nom « de Pingon ». Lead game designer chez OnceLost Games pour The Wayward Realms, créateur de The Discording Tales, il a soutenu à Linköping un mémoire de master en 2025. De Henry d’Aix à lui, la ligne directe de la maison s’est lue d’un bout à l’autre — actes, arrêt, tradition, registres, et la vie présente.",
+        "en": "Hugues de Pingon is born on 17 March 1996. He bears the name “de Pingon”. Lead game designer at OnceLost Games for The Wayward Realms, creator of The Discording Tales, he defended a master’s thesis at Linköping in 2025. From Henry of Aix to him, the house’s direct line has been read end to end — acts, judgment, tradition, registers, and the life of today."
+      },
+      "link": {
+        "fr": "Fin du parcours. Vous pouvez le reprendre, ou revenir à l’arbre entier.",
+        "en": "End of the journey. You can begin again, or return to the full tree."
+      }
+    }
+  ]
+}
