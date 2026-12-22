@@ -104,13 +104,24 @@
   ];
 
   const BRANCH_ORDER = [
+    "binningi-begnins",
+    "begon-paris",
+    "forstemann-attestations",
+    "begon-asti",
+    "begon-cluny-savigny",
+    "seigneurs-picon",
+    "dauphine-piconis",
     "savoy-tradition",
+    "aix-picono-witnesses",
+    "picon-savone",
+    "picco-houses",
     "aranc-medieval",
     "savoy",
     "aranc",
     "dole",
     "collateral",
     "pignone-del-carretto",
+    "begon-blois",
   ];
 
   const MERGED = {
@@ -806,6 +817,9 @@ if (!hit || !hit.href) return label;
     const edgeLayoutChild = new Set();
     extraEdges.forEach((bridge) => {
       if (layoutParent[bridge.to]) return;
+      // Thematic / onomastic reaches (e.g. Begnins → Henry) must draw a line
+      // without adopting the target into the source’s layout column.
+      if (bridge.reach) return;
       const fromY = timelineYearOf(bridge.from);
       const toY = timelineYearOf(bridge.to);
       // Continuity edges may run backward in time (e.g. Bourgogne: Jean-Baptiste

@@ -1,12 +1,29 @@
-/* Interactive name tree: inline SVG + side drawer (arbre.html pattern). */
+/* Interactive name tree: inline SVG + side drawer + pan/zoom (arbre.html pattern). */
 (function () {
   const host = document.getElementById("name-tree-host");
   const drawer = document.getElementById("name-tree-drawer");
-  if (!host || !drawer) return;
+  const viewport = document.getElementById("name-tree-viewport");
+  const stage = document.getElementById("name-tree-stage");
+  if (!host || !drawer || !viewport || !stage) return;
 
   const srcFr = host.getAttribute("data-src-fr") || "pieces/name-tree/arbre-du-nom.svg";
   const srcEn = host.getAttribute("data-src-en") || "pieces/name-tree/arbre-du-nom.en.svg";
   const noticesUrl = "pieces/name-tree/notices.json";
+
+  const MIN_SCALE = 0.2;
+  const MAX_SCALE = 3.2;
+
+  let view = { x: 0, y: 0, scale: 1 };
+  let dragging = false;
+  let dragOrigin = null;
+  let panMoved = false;
+  let panFromEmpty = false;
+  /** @type {{ x: number, y: number }|null} */
+  let panStart = null;
+  /** @type {Map<number, { x: number, y: number }>} */
+  const activePointers = new Map();
+  /** @type {{ lastDist: number, lastMidX: number, lastMidY: number } | null} */
+  let pinchState = null;
 
   function lang() {
     if (window.PingonLang && PingonLang.lang) return PingonLang.lang;
@@ -30,6 +47,110 @@
   let notices = {};
   let svgRoot = null;
   let activeId = null;
+  let contentW = 2040;
+  let contentH = 1360;
+
+  function applyView() {
+    stage.style.transform = `translate(${view.x}px, ${view.y}px) scale(${view.scale})`;
+    const label = document.getElementById("name-tree-zoom-label");
+    if (label) label.textContent = `${Math.round(view.scale * 100)} %`;
+  }
+
+  function clampScale(scale) {
+    return Math.min(MAX_SCALE, Math.max(MIN_SCALE, scale));
+  }
+
+  function localPoint(clientX, clientY) {
+    const rect = viewport.getBoundingClientRect();
+    return { x: clientX - rect.left, y: clientY - rect.top };
+  }
+
+  function setScaleAt(px, py, nextScale) {
+    const next = clampScale(nextScale);
+    const wx = (px - view.x) / view.scale;
+    const wy = (py - view.y) / view.scale;
+    view.scale = next;
+    view.x = px - wx * view.scale;
+    view.y = py - wy * view.scale;
+    applyView();
+  }
+
+  function zoomBy(factor, cx, cy) {
+    const rect = viewport.getBoundingClientRect();
+    const px = cx == null ? rect.width / 2 : cx - rect.left;
+    const py = cy == null ? rect.height / 2 : cy - rect.top;
+    setScaleAt(px, py, view.scale * factor);
+  }
+
+  function fitView() {
+    const rect = viewport.getBoundingClientRect();
+    const pad = 24;
+    const availW = Math.max(40, rect.width - pad * 2);
+    const availH = Math.max(40, rect.height - pad * 2);
+    const scale = clampScale(Math.min(availW / contentW, availH / contentH, 1));
+    view.scale = scale;
+    view.x = (rect.width - contentW * scale) / 2;
+    view.y = pad;
+    applyView();
+  }
+
+  function resetView() {
+    view = { x: 16, y: 12, scale: 1 };
+    applyView();
+  }
+
+  function pinchMetrics() {
+    if (activePointers.size < 2) return null;
+    const pts = Array.from(activePointers.values());
+    const a = pts[0];
+    const b = pts[1];
+    return {
+      midX: (a.x + b.x) / 2,
+      midY: (a.y + b.y) / 2,
+      dist: Math.hypot(a.x - b.x, a.y - b.y) || 1,
+    };
+  }
+
+  function beginPinch() {
+    dragging = false;
+    dragOrigin = null;
+    viewport.classList.remove("is-panning");
+    const metrics = pinchMetrics();
+    if (!metrics) {
+      pinchState = null;
+      viewport.classList.remove("is-pinching");
+      return;
+    }
+    pinchState = {
+      lastDist: metrics.dist,
+      lastMidX: metrics.midX,
+      lastMidY: metrics.midY,
+    };
+    viewport.classList.add("is-pinching");
+  }
+
+  function updatePinch() {
+    if (!pinchState) return;
+    const metrics = pinchMetrics();
+    if (!metrics) return;
+    view.x += metrics.midX - pinchState.lastMidX;
+    view.y += metrics.midY - pinchState.lastMidY;
+    setScaleAt(metrics.midX, metrics.midY, view.scale * (metrics.dist / pinchState.lastDist));
+    pinchState.lastDist = metrics.dist;
+    pinchState.lastMidX = metrics.midX;
+    pinchState.lastMidY = metrics.midY;
+  }
+
+  function endPinch(resumePanFromPointer) {
+    pinchState = null;
+    viewport.classList.remove("is-pinching");
+    if (!resumePanFromPointer || activePointers.size !== 1) return;
+    const remaining = activePointers.values().next().value;
+    if (!remaining) return;
+    dragging = true;
+    dragOrigin = { x: remaining.x - view.x, y: remaining.y - view.y };
+    viewport.classList.add("is-panning");
+  }
 
   function kindLabel(kind) {
     const map = {
@@ -119,8 +240,9 @@
   }
 
   function onActivate(ev) {
+    if (panMoved) return;
     const g = ev.target.closest && ev.target.closest(".nt-node");
-    if (!g || !svgRoot.contains(g)) return;
+    if (!g || !svgRoot || !svgRoot.contains(g)) return;
     ev.preventDefault();
     const id = g.getAttribute("data-id");
     if (!id) return;
@@ -134,12 +256,109 @@
   function bindSvg(svg) {
     svgRoot = svg;
     svg.style.cursor = "default";
+    const vb = svg.viewBox && svg.viewBox.baseVal;
+    if (vb && vb.width && vb.height) {
+      contentW = vb.width;
+      contentH = vb.height;
+    } else {
+      contentW = Number(svg.getAttribute("width")) || 2040;
+      contentH = Number(svg.getAttribute("height")) || 1360;
+    }
+    svg.style.width = `${contentW}px`;
+    svg.style.height = `${contentH}px`;
+    svg.style.maxWidth = "none";
     svg.addEventListener("click", onActivate);
     svg.addEventListener("keydown", (ev) => {
       if (ev.key !== "Enter" && ev.key !== " ") return;
       onActivate(ev);
     });
     emptyDrawer();
+    fitView();
+  }
+
+  function bindViewport() {
+    viewport.addEventListener(
+      "wheel",
+      (ev) => {
+        ev.preventDefault();
+        zoomBy(ev.deltaY < 0 ? 1.1 : 1 / 1.1, ev.clientX, ev.clientY);
+      },
+      { passive: false }
+    );
+    ["gesturestart", "gesturechange", "gestureend"].forEach((type) => {
+      viewport.addEventListener(type, (ev) => ev.preventDefault(), { passive: false });
+    });
+    viewport.addEventListener("pointerdown", (ev) => {
+      if (ev.pointerType !== "touch" && ev.button !== 0) return;
+      const point = localPoint(ev.clientX, ev.clientY);
+      const onNode = !!(ev.target.closest && ev.target.closest(".nt-node, button, a, input"));
+      activePointers.set(ev.pointerId, point);
+      panMoved = false;
+      panFromEmpty = !onNode;
+      panStart = point;
+      if (activePointers.size >= 2) {
+        ev.preventDefault();
+        window.getSelection()?.removeAllRanges();
+        activePointers.forEach((_, pointerId) => {
+          try {
+            viewport.setPointerCapture(pointerId);
+          } catch (_) {}
+        });
+        beginPinch();
+        return;
+      }
+      if (onNode) return;
+      ev.preventDefault();
+      dragging = true;
+      dragOrigin = { x: point.x - view.x, y: point.y - view.y };
+      viewport.classList.add("is-panning");
+      window.getSelection()?.removeAllRanges();
+      try {
+        viewport.setPointerCapture(ev.pointerId);
+      } catch (_) {}
+    });
+    viewport.addEventListener("pointermove", (ev) => {
+      if (!activePointers.has(ev.pointerId)) return;
+      const point = localPoint(ev.clientX, ev.clientY);
+      if (panStart && Math.hypot(point.x - panStart.x, point.y - panStart.y) > 5) panMoved = true;
+      activePointers.set(ev.pointerId, point);
+      if (activePointers.size >= 2) {
+        ev.preventDefault();
+        if (!pinchState) beginPinch();
+        else updatePinch();
+        return;
+      }
+      if (!dragging || !dragOrigin) return;
+      ev.preventDefault();
+      view.x = point.x - dragOrigin.x;
+      view.y = point.y - dragOrigin.y;
+      applyView();
+    });
+    const endPointer = (ev) => {
+      if (!activePointers.has(ev.pointerId)) return;
+      activePointers.delete(ev.pointerId);
+      try {
+        viewport.releasePointerCapture(ev.pointerId);
+      } catch (_) {}
+      if (pinchState && activePointers.size < 2) {
+        endPinch(true);
+      }
+      if (activePointers.size === 0) {
+        dragging = false;
+        dragOrigin = null;
+        pinchState = null;
+        panFromEmpty = false;
+        panStart = null;
+        viewport.classList.remove("is-panning", "is-pinching");
+      }
+    };
+    window.addEventListener("pointerup", endPointer);
+    window.addEventListener("pointercancel", endPointer);
+
+    document.getElementById("name-tree-zoom-in")?.addEventListener("click", () => zoomBy(1.18));
+    document.getElementById("name-tree-zoom-out")?.addEventListener("click", () => zoomBy(1 / 1.18));
+    document.getElementById("name-tree-zoom-fit")?.addEventListener("click", () => fitView());
+    document.getElementById("name-tree-zoom-reset")?.addEventListener("click", () => resetView());
   }
 
   async function load() {
@@ -166,6 +385,9 @@
       img.width = 2040;
       img.height = 1360;
       host.appendChild(img);
+      contentW = 2040;
+      contentH = 1360;
+      fitView();
       drawer.innerHTML = `<p class="empty">${escapeHtml(
         tr(
           "L’arbre est affiché en image. Le panneau interactif n’a pas pu se charger.",
@@ -175,6 +397,10 @@
     }
   }
 
+  bindViewport();
   const boot = window.PingonI18n && PingonI18n.ready ? PingonI18n.ready : Promise.resolve();
   boot.then(load);
+  window.addEventListener("resize", () => {
+    if (svgRoot) fitView();
+  });
 })();

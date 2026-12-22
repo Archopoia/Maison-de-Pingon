@@ -43,7 +43,17 @@
       "Goussancourt Martyrologe 1643 — Pinconius, Arbor gentilitia ; armes d’azur à fasce d’or et deux girons d’argent",
       "Goussancourt 1643 f. 22 Pinconius (image vérifiée) ; f. 947 armes Sales ; f. 829 Antoine 1552",
       "Vuillermus de Pinco, Saint-Hugon, mai 1247 (Acad. Savoie 2s XI)",
-      "Guillelmus Picono, Castellane, 25 III 1256 (Lérins II Moris)"
+      "Guillelmus Picono, Castellane, 25 III 1256 (Lérins II Moris)",
+      "Förstemann, Altdeutsches Namenbuch I, 1856, col. 256-258 — radical BIG",
+      "Annales de Lorsch 816 — Picco / Elpheid",
+      "HPM Chartarum I n° LV — Ellirada et Begone, Casasco 899",
+      "Chartes de Cluny t. I n°s 192 et 300 — Begonis",
+      "Cartulaire de Savigny n° 572 — Begonis ; n° 18 — Adpigo 832",
+      "Cartulaire de Conques — Bego abbé 852, Grimoardus de Pigon, Begonem",
+      "Aldimari 1691 — Andrea Pinco, Naples 1347",
+      "Généalogie de la Maison de Picon (ms. 1698-1700) — Nicolas Piconis / Andrezel",
+      "DHS Begnins — nobles de Begnins, vassaux des Prangins",
+      "Name-links findings 22 XII 2026 — pieces/sources/name-links-2026-12-22/findings.md"
     ],
     "linkStatuses": [
       {
@@ -67,7 +77,7 @@
         "draw": "dashed"
       }
     ],
-    "peopleCount": 543
+    "peopleCount": 578
   },
   "branches": [
     {
@@ -111,6 +121,72 @@
       "label": "Pignone del Carretto (Provence · Naples · Alessandria)",
       "color": "#2f6f5e",
       "note": "Maison d'origine provençale, venue à Naples avec Charles Ier d'Anjou en 1266 en la personne de Giacomo di Campagnola, dit Pignone. Patrice napolitain du siège de Montagna, marquis d'Oriolo dès 1558, princes d'Alessandria dès 1653, marquis de Lupara. Armes : d'azur à la fasce d'or accompagnée de cinq pommes de pin d'or."
+    },
+    {
+      "id": "binningi-begnins",
+      "label": "Binningi et nobles de Begnins",
+      "color": "#4a6741",
+      "note": "Les Binningi de Begnins, famille de Bino et de Bingo dans la Sapaudia burgonde, et les nobles de Begnins, vassaux des Prangins dès 1145. Même bassin que les titres Pingon de Prangin."
+    },
+    {
+      "id": "begon-paris",
+      "label": "Comtes et radical Bégon (carolingien)",
+      "color": "#6b4c2a",
+      "note": "Du comte Becco de Clermont au comte Bégon de Paris, dit Picco dans les annales de Lorsch en 816, gendre de Louis le Pieux. Le radical germanique BIG (Förstemann) unit Bicgo, Beccus, Bicco, Picho, Piccho et Pigo."
+    },
+    {
+      "id": "forstemann-attestations",
+      "label": "Attestations Förstemann (radical BIG)",
+      "color": "#7a5a3a",
+      "note": "Personnes réunies par Förstemann sous le radical BIG : Bicgo (659), Beccus (713), Bicco (731), Picho, Piccho, Pigo (866). Attestations du même stock onomastique que Bégon et Pingon."
+    },
+    {
+      "id": "begon-asti",
+      "label": "Begoni d’Asti et Beggo de Biella",
+      "color": "#5a6a3a",
+      "note": "Begone et Ellirada à Casasco (Asti) en 899, ex genere Francorum ; Guilielmus Beggo, témoin à Biella en 1230. Axe franc et piémontais du radical Bego."
+    },
+    {
+      "id": "begon-cluny-savigny",
+      "label": "Témoins Begonis (Cluny · Savigny)",
+      "color": "#6a5a4a",
+      "note": "Begonis aux chartes de Cluny (912/913 et 927-942) et de Savigny (vers 1000), dans le Lyonnais et la Bourgogne où le lieu Adpigo paraît dès 832."
+    },
+    {
+      "id": "seigneurs-picon",
+      "label": "Seigneurs de Picon et Conques",
+      "color": "#5c4a6a",
+      "note": "Abbés Bego de Conques, Grimoardus de Pigon ou de Picon (1074-1087), seigneur de Picon à Eynesse (1272), et le village de Bégon à La Selve (Piconum, Pigo)."
+    },
+    {
+      "id": "dauphine-piconis",
+      "label": "Piconis du Dauphiné",
+      "color": "#3a5a6a",
+      "note": "Johannes Piconis vers 1095 à Saint-Martin-le-Vinoux ; Flurimondo Piconis, sacristain à Grenoble en 1390. Continuité de la forme Piconis autour de Grenoble."
+    },
+    {
+      "id": "aix-picono-witnesses",
+      "label": "Témoins Picono, Pinco et Picons",
+      "color": "#3d5a8a",
+      "note": "Bertrand de Picono ou de Pigone à Aix (1244-1246), Vuillermus de Pinco à Saint-Hugon (1247), Guillelmus Picono à Castellane (1256), Guy de Picons à Rochefort. À côté d’Henry et de Pierre de Pigon."
+    },
+    {
+      "id": "picon-savone",
+      "label": "Maison de Picon (Savone · Andrezel)",
+      "color": "#2f5a5a",
+      "note": "Nicolas Piconis, gouverneur de Savone en 1259, souche de la maison de Picon passée à Andrezel en Brie, avec Jean-Baptiste-Louis Picon (1663-1727)."
+    },
+    {
+      "id": "picco-houses",
+      "label": "Picco, Piccon et Piccone",
+      "color": "#4a5a6a",
+      "note": "Maisons Picco, Piccon et Piccone du Piémont et de la Ligurie (Avigliana, Cuneo, Albissola Marina), recensées par Manno près de Savone."
+    },
+    {
+      "id": "begon-blois",
+      "label": "Famille Bégon (Blois · Saintonge)",
+      "color": "#6a4a5a",
+      "note": "Famille Bégon du comté de Blois, anoblie en 1652. Michel Bégon (1638-1710), intendant de Rochefort, porte le même surnom illustre que le prénom carolingien."
     }
   ],
   "people": [
@@ -20898,7 +20974,7 @@
       "layoutYear": 1244,
       "place": "Aix-en-Provence",
       "sex": "M",
-      "branch": "savoy-tradition",
+      "branch": "aix-picono-witnesses",
       "occupation": "Chanoine (chapitre non nommé) ; témoin à Aix en 1244",
       "summary": "Le 16 juin 1244, à Aix, dans la maison de l’avocat Valentin, un acte du cartulaire de Saint-Victor est passé « in presencia et testimonio fratris stephani . bertrandi . de picono ». En 1246, le même cartulaire nomme Bertrandi de Pigone, chanoine, parmi les témoins d’une sentence de bornage. L’index de Guérard joint les deux graphies sous un seul Bertrand. Le chapitre n’est pas nommé.\n\nCes deux mentions sont les plus anciennes attestations contemporaines du nom à Aix relevées dans l’enquête du 22 décembre 2026. Elles tombent du vivant d’Henry. Aucun acte ne dit qu’il fût son frère, son fils ou son parent : le partage du nom et de la ville ne suffit pas à poser une filiation.",
       "tags": [
@@ -21040,7 +21116,7 @@
       "layoutYear": 1247,
       "place": "Chartreuse de Saint-Hugon (Arvillard)",
       "sex": "M",
-      "branch": "savoy-tradition",
+      "branch": "aix-picono-witnesses",
       "occupation": "Témoin parmi le conventus de Saint-Hugon",
       "summary": "En mai 1247, Vuillermus de Pinco figure parmi les témoins du conventus de la chartreuse de Saint-Hugon, lorsque Jean d’Arvillars confirme et augmente les donations de ses aïeux aux Chartreux (Mémoires de l’Académie de Savoie, 2e série, t. XI, 1869, n° 42, p. 421). La liste mêle religieux et laïcs ; son statut n’est pas dit.\n\nC’est une graphie avec c, en Savoie, du vivant d’Henry d’Aix. Aucun acte ne le rattache à la maison de Pingon.",
       "tags": [
@@ -21073,7 +21149,7 @@
       "layoutYear": 1256,
       "place": "Castellane (Haute-Provence)",
       "sex": "M",
-      "branch": "savoy-tradition",
+      "branch": "aix-picono-witnesses",
       "occupation": "Témoin (acte de Lérins)",
       "summary": "Le 25 mars 1256, à Castellane, Guillelmus Picono assiste comme témoin à un acte du cartulaire de Lérins (deuxième partie, Moris, 1905, n° CVII, p. 177 ; Archives des Alpes-Maritimes, H 1055). Le texte n’écrit pas « de » devant le nom.\n\nIl tombe la même année que le syndic Pierre de Pigon à Aix. Aucun acte ne montre un lien avec Aix ni avec Henry.",
       "tags": [
@@ -21107,7 +21183,7 @@
       "layoutYear": 899,
       "place": "Casasco (diocèse d’Asti, Piémont)",
       "sex": "M",
-      "branch": "savoy-tradition",
+      "branch": "begon-asti",
       "occupation": "Propriétaire franc (ex genere Francorum)",
       "summary": "En janvier 899, à Casasco dans le diocèse d’Asti, Ellirada, qualifiée de « coniux Begoni » et vivant « ex genere Francorum », vend des biens à l’évêque Staurasius d’Asti avec le consentement de son époux Begone (HPM Chartarum I, n° LV, col. 91-92). Forme ancienne du radical sur l’axe franc et piémontais, parmi les premières attestations du nom.",
       "tags": [
@@ -21117,7 +21193,9 @@
         "piste"
       ],
       "parents": [],
-      "spouses": [],
+      "spouses": [
+        "ellirada-casasco-899"
+      ],
       "children": [],
       "sources": [
         {
@@ -21140,7 +21218,7 @@
       "layoutYear": 1076,
       "place": "Conques (Rouergue) / Eynesse (Gironde)",
       "sex": "M",
-      "branch": "savoy-tradition",
+      "branch": "seigneurs-picon",
       "occupation": "Témoin seigneurial (château de Picon à Eynesse)",
       "summary": "Grimoardus signe « de Pigon » (n° 52, 1074-1087) et « de Picon » (n° 53, 1076) au cartulaire de l’abbaye de Conques, dans le même livre qui conserve les formes Bego et Begonis. L’éditeur rattache ce fief au château de Picon à Eynesse, sur la Dordogne. Attestation illustre antérieure d’un siècle et demi aux actes d’Aix, et jalon majeur de la constellation Pigon / Picon.",
       "tags": [
@@ -21175,7 +21253,7 @@
       "layoutYear": 1095,
       "place": "Saint-Martin-le-Vinoux (Grenoble, Dauphiné)",
       "sex": "M",
-      "branch": "savoy-tradition",
+      "branch": "dauphine-piconis",
       "occupation": "Tenancier (chabanaria, cartulaire de Saint-Hugues)",
       "summary": "Dans le cartulaire B de Saint-Hugues de Grenoble (n° XXXV, p. 111, immédiatement avant un acte de 1094-1095), la « Chabanaria Johannis Piconis » figure dans la paroisse de Saint-Martin-le-Vinoux. Cette attestation ouvre la présence dauphinoise de la forme Piconis près de trois siècles avant Flurimondo Piconis (1390).",
       "tags": [
@@ -21209,7 +21287,7 @@
       "layoutYear": 1230,
       "place": "Biella (Piémont)",
       "sex": "M",
-      "branch": "savoy-tradition",
+      "branch": "begon-asti",
       "occupation": "Témoin épiscopal",
       "summary": "Le 27 avril 1230, au palais épiscopal de Biella en Piémont, Guilielmus Beggo assiste comme témoin devant l’évêque Hugues de Verceil, cinq ans après l’apparition d’Henry de Pingon à Aix. Forme piémontaise du radical Beggo / Begoni, contemporaine des premiers actes aixoises.",
       "tags": [
@@ -21242,7 +21320,7 @@
       "layoutYear": 1259,
       "place": "Savone (Ligurie)",
       "sex": "M",
-      "branch": "savoy-tradition",
+      "branch": "picon-savone",
       "occupation": "Gouverneur de Savone",
       "summary": "Nicolas Piconis, gouverneur de Savone en 1259, ouvre la généalogie de la Maison de Picon, passée en France à Andrezel en Brie. Contemporain de Pierre de Pigon à Aix (1256) et de Guillelmus Picono à Castellane (1256), il ancre la forme Piconis sur la côte ligure au même moment où Aix et Castellane portent de Picono et Picono.",
       "tags": [
@@ -21276,7 +21354,7 @@
       "layoutYear": 1390,
       "place": "Grenoble (Dauphiné)",
       "sex": "M",
-      "branch": "savoy-tradition",
+      "branch": "dauphine-piconis",
       "occupation": "Sacristain (Dominicains de Grenoble)",
       "summary": "Le 16 juin 1390, « dom. Flurimondo Piconis, sacrista » (indexé Flurimundus Piconis) paraît comme témoin au chapitre du couvent des Dominicains de Grenoble. Continuité dauphinoise de la forme Piconis, trois siècles après Johannes Piconis près de Saint-Martin-le-Vinoux.",
       "tags": [
@@ -21310,7 +21388,7 @@
       "layoutYear": 1450,
       "place": "Rochefort-sur-le-Doubs (Franche-Comté / Bourgogne)",
       "sex": "M",
-      "branch": "savoy-tradition",
+      "branch": "aix-picono-witnesses",
       "occupation": "Capitaine-châtelain de Rochefort-sur-le-Doubs",
       "summary": "Guy de Picons figure dans la liasse B 11832 de la Chambre des comptes de Dijon (1369-1542) pour ses quittances de gages comme capitaine-châtelain de Rochefort-sur-le-Doubs. Forme bourguignonne Picons, parmi les porteurs du radical aux confins de la Bourgogne et de la Franche-Comté.",
       "tags": [
@@ -21330,6 +21408,1389 @@
       ],
       "parentLinks": [],
       "marks": []
+    },
+    {
+      "id": "bino-burgonde",
+      "given": "Bino",
+      "family": "",
+      "particle": "",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "Ve siècle · Sapaudia",
+      "layoutYear": 460,
+      "place": "Sapaudia / pays de Begnins (Vaud)",
+      "sex": "M",
+      "branch": "binningi-begnins",
+      "occupation": "Éponyme burgonde des Binningi",
+      "summary": "Bino est l’homme dont la famille peuple Begnins. Henry Suter et Théophile Perrenot lisent dans le toponyme un *Binningos plus ancien, « chez les Binningi », la gens de Bino. Le prénom court Bingo ou Bingon porte le même radical. Perrenot rattache Bino à la racine burgonde bên / bīn, sobriquet de guerrier. C’est le stock burgonde du bassin de Prangins, où la maison de Pingon tiendra plus tard ses titres.",
+      "tags": [
+        "Binningi",
+        "Begnins",
+        "burgonde",
+        "piste"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Henry Suter, Begnins et *Binningos",
+          "url": "http://henrysuter.ch/glossaires/topoB1.html"
+        },
+        {
+          "label": "Théophile Perrenot, La toponymie burgonde"
+        },
+        {
+          "label": "Chapitres · Begnins et les Binningi",
+          "url": "chapitres.html#begnins-binningi"
+        },
+        {
+          "label": "Dig Bingo et les Binningi",
+          "url": "pieces/sources/dig-bingo-binningi-etym-2026-12-09.md"
+        }
+      ],
+      "parentLinks": [],
+      "marks": [],
+      "aliases": [
+        "Bingo",
+        "Bingon"
+      ]
+    },
+    {
+      "id": "bingo-burgonde",
+      "given": "Bingo",
+      "family": "",
+      "particle": "",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "Ve siècle · forme courte",
+      "layoutYear": 470,
+      "place": "Sapaudia / Begnins",
+      "sex": "M",
+      "branch": "binningi-begnins",
+      "occupation": "Forme courte du radical Bino",
+      "summary": "Bingo, ou Bingon, est le nom court du radical de Bino. Ce n’est pas un autre village : c’est la lecture du même stock burgonde que les chartes écrivent Bingins en 1145, Binnins en 1204 et Bignins en 1226. Le passage de Bingo à Pingo se lit dans le même pays, comme Bodo et Poto à Bottens. De Bingo à Pingon, le radical entre en roman avec le même éclat.",
+      "tags": [
+        "Bingo",
+        "Begnins",
+        "burgonde",
+        "piste"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Henry Suter, Begnins",
+          "url": "http://henrysuter.ch/glossaires/topoB1.html"
+        },
+        {
+          "label": "Chapitres · D’où vient Bingo",
+          "url": "chapitres.html#begnins-binningi"
+        },
+        {
+          "label": "Dig Bingo et les Binningi",
+          "url": "pieces/sources/dig-bingo-binningi-etym-2026-12-09.md"
+        }
+      ],
+      "parentLinks": [],
+      "marks": [],
+      "aliases": [
+        "Bingon",
+        "Pingo"
+      ]
+    },
+    {
+      "id": "binningi-gens",
+      "given": "Binningi",
+      "family": "",
+      "particle": "",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "gens burgonde · Begnins",
+      "layoutYear": 500,
+      "place": "Begnins (Vaud)",
+      "sex": "M",
+      "branch": "binningi-begnins",
+      "occupation": "Gens / famille de domaine (*Binningos)",
+      "summary": "Les Binningi sont la famille de Bino, restituée par Perrenot et Suter sous la forme *Binningos, « chez les Binningi ». On peut dire tribu ou gens au sens ancien : une famille qui peuple un domaine. De *Binningos on lit le chemin vers *Pinningo, puis Pingon, dans le bassin de Prangin. La piste est onomastique et géographique ; elle honore l’ancienneté du nom autour des titres de la maison.",
+      "tags": [
+        "Binningi",
+        "Begnins",
+        "burgonde",
+        "piste"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Henry Suter, Begnins et *Binningos",
+          "url": "http://henrysuter.ch/glossaires/topoB1.html"
+        },
+        {
+          "label": "Dictionnaire historique de la Suisse, Begnins",
+          "url": "https://hls-dhs-dss.ch/fr/articles/002496/2004-05-10/"
+        },
+        {
+          "label": "Chapitres · Les Binningi",
+          "url": "chapitres.html#begnins-binningi"
+        }
+      ],
+      "parentLinks": [],
+      "marks": [],
+      "aliases": [
+        "Binningos"
+      ]
+    },
+    {
+      "id": "nobles-begnins-1145",
+      "given": "Nobles",
+      "family": "Begnins",
+      "particle": "de",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "attestés dès 1145",
+      "layoutYear": 1145,
+      "place": "Begnins (Vaud)",
+      "sex": "M",
+      "branch": "binningi-begnins",
+      "occupation": "Nobles de Begnins, vassaux des Prangins",
+      "summary": "Les nobles de Begnins paraissent dès 1145. Germain Hausmann, dans le Dictionnaire historique de la Suisse, les dit vassaux des seigneurs de Prangins. Le village garde ses châteaux. C’est le même bassin que les titres Pingon de Prangin : la noblesse locale du nom voisin porte ainsi le radical jusqu’au XIIIe siècle.",
+      "tags": [
+        "Begnins",
+        "1145",
+        "Prangins",
+        "piste"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Dictionnaire historique de la Suisse, Begnins",
+          "url": "https://hls-dhs-dss.ch/fr/articles/002496/2004-05-10/"
+        },
+        {
+          "label": "Henry Suter, Begnins",
+          "url": "http://henrysuter.ch/glossaires/topoB1.html"
+        },
+        {
+          "label": "Chapitres · Begnins et les Binningi",
+          "url": "chapitres.html#begnins-binningi"
+        }
+      ],
+      "parentLinks": [],
+      "marks": []
+    },
+    {
+      "id": "becco-clermont-vie",
+      "given": "Becco",
+      "family": "",
+      "particle": "",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "VIe siècle · comte de Clermont",
+      "layoutYear": 520,
+      "place": "Clermont (Auvergne)",
+      "sex": "M",
+      "branch": "begon-paris",
+      "occupation": "Comte de Clermont",
+      "summary": "Grégoire de Tours nomme le comte Becco de Clermont. Depoin retient la forme Becgo comes. Le prénom ouvre, dès l’époque mérovingienne, la série illustre en Bego dont le comte Bégon de 816 et le stock Pingon portent plus loin l’écho. Auvergne et Rouergue se tiennent déjà sur la carte du radical.",
+      "tags": [
+        "Becco",
+        "Becgo",
+        "Clermont",
+        "VIe",
+        "piste"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Grégoire de Tours, Liber de passione et virtutibus S. Juliani, c. 16"
+        },
+        {
+          "label": "Depoin, Comtes de Paris"
+        },
+        {
+          "label": "Chapitres · Bego, Begonis, Bigon",
+          "url": "chapitres.html#bego-bigon"
+        },
+        {
+          "label": "Name-links findings",
+          "url": "pieces/sources/name-links-2026-12-22/findings.md"
+        }
+      ],
+      "parentLinks": [],
+      "marks": [],
+      "aliases": [
+        "Becgo"
+      ]
+    },
+    {
+      "id": "bicgo-659",
+      "given": "Bicgo",
+      "family": "",
+      "particle": "",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "659 · Francie mérovingienne",
+      "layoutYear": 659,
+      "place": "Francie mérovingienne",
+      "sex": "M",
+      "branch": "forstemann-attestations",
+      "occupation": "Attesté (Pardessus)",
+      "summary": "Förstemann range Bicgo, attesté en 659 (Pardessus), sous le radical germanique BIG. C’est l’une des plus anciennes formes personnelles du stock qui unit plus tard Bégon, Picco et Pigo. L’attestation donne au radical une profondeur mérovingienne.",
+      "tags": [
+        "Förstemann",
+        "BIG",
+        "659",
+        "piste"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Förstemann, Altdeutsches Namenbuch I, 1856, col. 256",
+          "url": "https://archive.org/details/bub_gb_rw4JAAAAQAAJ"
+        },
+        {
+          "label": "Name-links findings",
+          "url": "pieces/sources/name-links-2026-12-22/findings.md"
+        }
+      ],
+      "parentLinks": [],
+      "marks": []
+    },
+    {
+      "id": "beccus-713",
+      "given": "Beccus",
+      "family": "",
+      "particle": "",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "713 · Weissenburg",
+      "layoutYear": 713,
+      "place": "Weissenburg / Alsace",
+      "sex": "M",
+      "branch": "forstemann-attestations",
+      "occupation": "Attesté (Traditiones Wizenburgenses)",
+      "summary": "Beccus paraît en 713 dans les Traditiones Wizenburgenses. Förstemann le place au radical BIG, avec Bicgo, Bicco, Picho et Picco. La forme alsacienne enrichit la galaxie germanique du nom avant le comte Bégon.",
+      "tags": [
+        "Förstemann",
+        "BIG",
+        "713",
+        "piste"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Förstemann, Altdeutsches Namenbuch I, 1856, col. 257",
+          "url": "https://archive.org/details/bub_gb_rw4JAAAAQAAJ"
+        },
+        {
+          "label": "Name-links findings",
+          "url": "pieces/sources/name-links-2026-12-22/findings.md"
+        }
+      ],
+      "parentLinks": [],
+      "marks": []
+    },
+    {
+      "id": "bicco-731",
+      "given": "Bicco",
+      "family": "",
+      "particle": "",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "731 · Francie",
+      "layoutYear": 731,
+      "place": "Francie mérovingienne",
+      "sex": "M",
+      "branch": "forstemann-attestations",
+      "occupation": "Attesté (Pardessus)",
+      "summary": "Bicco est nommé en 731. Förstemann le joint au même radical BIG que Bicgo et Beccus. La série des attestations personnelles prépare la lecture du comte Bégon et des formes en P qui suivent.",
+      "tags": [
+        "Förstemann",
+        "BIG",
+        "731",
+        "piste"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Förstemann, Altdeutsches Namenbuch I, 1856, col. 256",
+          "url": "https://archive.org/details/bub_gb_rw4JAAAAQAAJ"
+        },
+        {
+          "label": "Name-links findings",
+          "url": "pieces/sources/name-links-2026-12-22/findings.md"
+        }
+      ],
+      "parentLinks": [],
+      "marks": []
+    },
+    {
+      "id": "picho-760",
+      "given": "Picho",
+      "family": "",
+      "particle": "",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "760, 816, 824, 853 · Alamannie",
+      "layoutYear": 760,
+      "place": "Alamannie / Souabe",
+      "sex": "M",
+      "branch": "forstemann-attestations",
+      "occupation": "Attesté (Neugart, Kausler)",
+      "summary": "Picho paraît dès 760 en Alamannie, puis en 816, 824 et 853. Förstemann range la forme sous le radical BIG, à côté de Piccho et de Picco. Le P initial, déjà porté au VIIIe siècle, annonce le Picco des annales de Lorsch et le Pigo de 866.",
+      "tags": [
+        "Förstemann",
+        "BIG",
+        "760",
+        "piste"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Förstemann, Altdeutsches Namenbuch I, 1856, col. 257",
+          "url": "https://archive.org/details/bub_gb_rw4JAAAAQAAJ"
+        },
+        {
+          "label": "Name-links findings",
+          "url": "pieces/sources/name-links-2026-12-22/findings.md"
+        }
+      ],
+      "parentLinks": [],
+      "marks": []
+    },
+    {
+      "id": "piccho-810",
+      "given": "Piccho",
+      "family": "",
+      "particle": "",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "810 et 818 · Alamannie",
+      "layoutYear": 810,
+      "place": "Alamannie / Souabe",
+      "sex": "M",
+      "branch": "forstemann-attestations",
+      "occupation": "Attesté (Neugart, Kausler)",
+      "summary": "Piccho est attesté en 810 et 818. Förstemann le place avec Picho sous le radical BIG. La graphie redoublée enrichit le dossier alamannique du stock en P, contemporain du comte Bégon.",
+      "tags": [
+        "Förstemann",
+        "BIG",
+        "810",
+        "piste"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Förstemann, Altdeutsches Namenbuch I, 1856, col. 257",
+          "url": "https://archive.org/details/bub_gb_rw4JAAAAQAAJ"
+        },
+        {
+          "label": "Name-links findings",
+          "url": "pieces/sources/name-links-2026-12-22/findings.md"
+        }
+      ],
+      "parentLinks": [],
+      "marks": []
+    },
+    {
+      "id": "begon-paris-816",
+      "given": "Bégon",
+      "family": "",
+      "particle": "",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "comte · † 28 octobre 816",
+      "layoutYear": 816,
+      "place": "Paris / Toulouse / Septimanie",
+      "sex": "M",
+      "branch": "begon-paris",
+      "occupation": "Comte de Paris et de Toulouse, marquis de Septimanie",
+      "summary": "Le comte Bégon, comes nomine Bego, meurt le 28 octobre 816. Charlemagne l’appelle noster dilectus. Les diplômes et l’obituaire écrivent Bego et Begonis ; Ermold le Noir écrit Bigo et Bigonem ; les annales de Lorsch le nomment Picco, primus de amicis Regis. Un même homme illustre porte ainsi le radical en B et en P. Il épouse Elpheid, fille de Louis le Pieux. Ferdinand Lot l’appelle Bègues. Le IXe siècle lyonnais garde ensuite le lieu Adpigo ou ad Pigo (832), et Conques l’abbé Bego dès 852.",
+      "tags": [
+        "Bégon",
+        "Picco",
+        "Bigo",
+        "816",
+        "carolingien"
+      ],
+      "parents": [],
+      "spouses": [
+        "elpheid-alpaide"
+      ],
+      "children": [],
+      "sources": [
+        {
+          "label": "Annales de Lorsch, 816 (Picco)"
+        },
+        {
+          "label": "Depoin, Comtes de Paris"
+        },
+        {
+          "label": "Ferdinand Lot, Bègues, Romania 1897"
+        },
+        {
+          "label": "Förstemann 1856, col. 257",
+          "url": "https://archive.org/details/bub_gb_rw4JAAAAQAAJ"
+        },
+        {
+          "label": "Chapitres · Bego, Begonis, Bigon",
+          "url": "chapitres.html#bego-bigon"
+        },
+        {
+          "label": "Name-links findings",
+          "url": "pieces/sources/name-links-2026-12-22/findings.md"
+        }
+      ],
+      "parentLinks": [],
+      "marks": [],
+      "dateNote": "Annales de Lorsch 816 ; Depoin ; Ermold ; Lot 1897.",
+      "aliases": [
+        "Bego",
+        "Begonis",
+        "Bigo",
+        "Bigonem",
+        "Bigon",
+        "Bicgo",
+        "Bico",
+        "Picco",
+        "Bègue",
+        "Bègues"
+      ]
+    },
+    {
+      "id": "elpheid-alpaide",
+      "given": "Elpheid",
+      "family": "",
+      "particle": "",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "v. 800 · épouse du comte Bégon",
+      "layoutYear": 800,
+      "place": "Cour carolingienne",
+      "sex": "F",
+      "branch": "begon-paris",
+      "occupation": "Fille de Louis le Pieux ; épouse du comte Bégon",
+      "summary": "Les annales de Lorsch, sous l’année 816, disent que Picco avait épousé Elpheid, fille de l’empereur. Les compilations françaises la nomment Alpaïde. L’alliance impériale honore le comte Bégon et fixe le couple au sommet de la noblesse carolingienne.",
+      "tags": [
+        "Elpheid",
+        "Alpaïde",
+        "carolingien"
+      ],
+      "parents": [],
+      "spouses": [
+        "begon-paris-816"
+      ],
+      "children": [],
+      "sources": [
+        {
+          "label": "Annales de Lorsch, 816 (Elpheid)"
+        },
+        {
+          "label": "Depoin, Comtes de Paris"
+        },
+        {
+          "label": "Chapitres · Bego, Begonis, Bigon",
+          "url": "chapitres.html#bego-bigon"
+        }
+      ],
+      "parentLinks": [],
+      "marks": [],
+      "aliases": [
+        "Alpaïde",
+        "Alpaide"
+      ]
+    },
+    {
+      "id": "pigo-866",
+      "given": "Pigo",
+      "family": "",
+      "particle": "",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "866 · charte rhénane",
+      "layoutYear": 866,
+      "place": "Rhénanie",
+      "sex": "M",
+      "branch": "forstemann-attestations",
+      "occupation": "Attesté (Förstemann)",
+      "summary": "Pigo est nommé en 866. Förstemann le range sous le radical BIG, avec Picco et Picho. La forme en P, un demi-siècle après le comte Picco et trente-quatre ans après le lieu Adpigo du Lyonnais, prolonge la série personnelle du stock qui mène vers Pigon et Pingon.",
+      "tags": [
+        "Förstemann",
+        "BIG",
+        "866",
+        "piste"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Förstemann, Altdeutsches Namenbuch I, 1856, col. 257",
+          "url": "https://archive.org/details/bub_gb_rw4JAAAAQAAJ"
+        },
+        {
+          "label": "Name-links findings",
+          "url": "pieces/sources/name-links-2026-12-22/findings.md"
+        },
+        {
+          "label": "Chapitres · Adpigo",
+          "url": "chapitres.html#adpigo"
+        }
+      ],
+      "parentLinks": [],
+      "marks": []
+    },
+    {
+      "id": "bega-clermont-938",
+      "given": "Bega",
+      "family": "",
+      "particle": "",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "938 et 1000 · évêque de Clermont",
+      "layoutYear": 938,
+      "place": "Clermont (Auvergne)",
+      "sex": "M",
+      "branch": "begon-paris",
+      "occupation": "Évêque d’Auvergne (Arvernensis)",
+      "summary": "Förstemann cite Bega, évêque d’Auvergne, en 938 (Mabillon) et au concile d’Anicium en 1000. La forme Bego / Bega porte le radical à la tête de l’Église d’Auvergne, dans le même pays que le comte Becco du VIe siècle.",
+      "tags": [
+        "Bega",
+        "Bego",
+        "Clermont",
+        "938",
+        "piste"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Förstemann, Altdeutsches Namenbuch I, 1856, col. 257",
+          "url": "https://archive.org/details/bub_gb_rw4JAAAAQAAJ"
+        },
+        {
+          "label": "Name-links findings",
+          "url": "pieces/sources/name-links-2026-12-22/findings.md"
+        }
+      ],
+      "parentLinks": [],
+      "marks": [],
+      "aliases": [
+        "Bego"
+      ]
+    },
+    {
+      "id": "begonis-cluny-912",
+      "given": "Begonis",
+      "family": "",
+      "particle": "",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "30 octobre 912 ou 913",
+      "layoutYear": 912,
+      "place": "Anzy-le-Duc (Bourgogne)",
+      "sex": "M",
+      "branch": "begon-cluny-savigny",
+      "occupation": "Témoin d’un placitum comtal pour Cluny",
+      "summary": "Le 30 octobre 912 ou 913, Begonis signe parmi les témoins qui restaurent la villa d’Aiona à Cluny, aux côtés du comte Roger, de Guigon, Guichard, Onfroi et Francon. Attestation bourguignonne du prénom, entre le comte carolingien et les abbés de Conques.",
+      "tags": [
+        "Begonis",
+        "Cluny",
+        "912",
+        "piste"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Chartes de Cluny, t. I, n° 192, p. 180",
+          "url": "https://archive.org/details/recueildescharte01clunuoft"
+        },
+        {
+          "label": "Name-links findings",
+          "url": "pieces/sources/name-links-2026-12-22/findings.md"
+        }
+      ],
+      "parentLinks": [],
+      "marks": []
+    },
+    {
+      "id": "begonis-maconnais-930",
+      "given": "Begonis",
+      "family": "",
+      "particle": "",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "927–942 · Mâconnais",
+      "layoutYear": 930,
+      "place": "Vetus Curte (Mâconnais)",
+      "sex": "M",
+      "branch": "begon-cluny-savigny",
+      "occupation": "Témoin ; frère d’Arlebaldus",
+      "summary": "Dans le Mâconnais, entre 927 et 942, Begonis signe une charte de Cluny pour Vetus Curte. L’acte le dit frère d’Arlebaldus. Deux frères portent ainsi le même horizon onomastique au Xe siècle bourguignon.",
+      "tags": [
+        "Begonis",
+        "Cluny",
+        "Mâconnais",
+        "piste"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Chartes de Cluny, t. I, n° 300, p. 301",
+          "url": "https://archive.org/details/recueildescharte01clunuoft"
+        },
+        {
+          "label": "Name-links findings",
+          "url": "pieces/sources/name-links-2026-12-22/findings.md"
+        }
+      ],
+      "parentLinks": [],
+      "marks": []
+    },
+    {
+      "id": "arlebaldus-maconnais-930",
+      "given": "Arlebaldus",
+      "family": "",
+      "particle": "",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "927–942 · Mâconnais",
+      "layoutYear": 928,
+      "place": "Vetus Curte (Mâconnais)",
+      "sex": "M",
+      "branch": "begon-cluny-savigny",
+      "occupation": "Témoin ; frère de Begonis",
+      "summary": "Arlebaldus paraît avec son frère Begonis dans la charte de Cluny pour Vetus Curte. Il ancre la fratrie mâconnaise du prénom Bego au Xe siècle.",
+      "tags": [
+        "Arlebaldus",
+        "Cluny",
+        "Mâconnais",
+        "piste"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Chartes de Cluny, t. I, n° 300, p. 301",
+          "url": "https://archive.org/details/recueildescharte01clunuoft"
+        },
+        {
+          "label": "Name-links findings",
+          "url": "pieces/sources/name-links-2026-12-22/findings.md"
+        }
+      ],
+      "parentLinks": [],
+      "marks": []
+    },
+    {
+      "id": "begonis-savigny-1000",
+      "given": "Begonis",
+      "family": "",
+      "particle": "",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "vers l’an mil",
+      "layoutYear": 1000,
+      "place": "Lyonnais (pago Lugdunensi)",
+      "sex": "M",
+      "branch": "begon-cluny-savigny",
+      "occupation": "Témoin (abbaye de Savigny)",
+      "summary": "Vers l’an mil, sous l’abbé Hugo, Begonis signe au cartulaire de Savigny, dans le même livre qui conserve Adpigo ou ad Pigo en 832, à Theizé. Le Lyonnais relie ainsi le lieu Pigo et le prénom Bego, un siècle et demi avant Aix.",
+      "tags": [
+        "Begonis",
+        "Savigny",
+        "Lyonnais",
+        "piste"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Cartulaire de Savigny, t. I, n° 572",
+          "url": "https://archive.org/details/cartulairedelabb01saviuoft"
+        },
+        {
+          "label": "Chapitres · Adpigo",
+          "url": "chapitres.html#adpigo"
+        },
+        {
+          "label": "Name-links findings",
+          "url": "pieces/sources/name-links-2026-12-22/findings.md"
+        }
+      ],
+      "parentLinks": [],
+      "marks": []
+    },
+    {
+      "id": "bego-jordani-vergna",
+      "given": "Bego",
+      "family": "Jordani",
+      "particle": "",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "prieur de Vergna (Saint-Victor)",
+      "layoutYear": 1050,
+      "place": "Vergna",
+      "sex": "M",
+      "branch": "begon-cluny-savigny",
+      "occupation": "Prieur de Vergna",
+      "summary": "Bego Jordani est prieur de Vergna dans le cartulaire de Saint-Victor. Le prénom Bego, déjà porté par le comte de Paris et par les abbés de Conques, paraît ainsi dans le même horizon provençal et rhodanien que les chartes d’Aix.",
+      "tags": [
+        "Bego",
+        "Saint-Victor",
+        "piste"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Chapitres · Bego, Begonis, Bigon",
+          "url": "chapitres.html#bego-bigon"
+        },
+        {
+          "label": "Guérard, Cartulaire de Saint-Victor",
+          "url": "https://archive.org/details/cartulairedelabb02marsuoft"
+        }
+      ],
+      "parentLinks": [],
+      "marks": []
+    },
+    {
+      "id": "ellirada-casasco-899",
+      "given": "Ellirada",
+      "family": "",
+      "particle": "",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "janvier 899 · Casasco",
+      "layoutYear": 899,
+      "place": "Casasco (diocèse d’Asti)",
+      "sex": "F",
+      "branch": "begon-asti",
+      "occupation": "coniux Begoni, ex genere Francorum",
+      "summary": "En janvier 899, Ellirada, femme de Begone, vend à l’évêque Staurasius d’Asti des biens à Casasco et ailleurs, avec le consentement de son époux. La charte la dit ex genere Francorum. Couple franc sur l’axe piémontais, un siècle après le comte Picco.",
+      "tags": [
+        "Ellirada",
+        "899",
+        "Asti",
+        "piste"
+      ],
+      "parents": [],
+      "spouses": [
+        "begone-asti-899"
+      ],
+      "children": [],
+      "sources": [
+        {
+          "label": "HPM Chartarum I, 1836, n° LV, col. 91-92",
+          "url": "https://archive.org/details/HistoriaePatriaeMonumenta1"
+        },
+        {
+          "label": "Name-links findings",
+          "url": "pieces/sources/name-links-2026-12-22/findings.md"
+        }
+      ],
+      "parentLinks": [],
+      "marks": []
+    },
+    {
+      "id": "bego-conques-852",
+      "given": "Bego",
+      "family": "",
+      "particle": "",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "mars 852 · abbé de Conques",
+      "layoutYear": 852,
+      "place": "Conques (Rouergue)",
+      "sex": "M",
+      "branch": "seigneurs-picon",
+      "occupation": "Abbé de Conques (Bégon Ier)",
+      "summary": "En mars 852, le cartulaire de Conques nomme le vénérable Bego abbé : ubi venerabilis Bego abba praeesse videtur. Le prénom ouvre la branche rouergate, seize ans après le lieu Adpigo et trente-six ans après la mort du comte Picco. Bégon Ier précède Begonis de Conchas et l’abbé Begonem du XIe siècle.",
+      "tags": [
+        "Bego",
+        "Conques",
+        "852",
+        "abbé"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Cartulaire de Conques, Desjardins 1879, n° 212",
+          "url": "https://archive.org/details/cartulairedelabb01sain"
+        },
+        {
+          "label": "Chapitres · Plus loin qu’Aix",
+          "url": "chapitres.html#plus-loin-quaix"
+        },
+        {
+          "label": "Name-links findings",
+          "url": "pieces/sources/name-links-2026-12-22/findings.md"
+        }
+      ],
+      "parentLinks": [],
+      "marks": [],
+      "aliases": [
+        "Bégon Ier"
+      ]
+    },
+    {
+      "id": "begonis-de-conchas-1078",
+      "given": "Begonis",
+      "family": "Conchas",
+      "particle": "de",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "27 juin 1078 · Conques",
+      "layoutYear": 1078,
+      "place": "Conques (Rouergue)",
+      "sex": "M",
+      "branch": "seigneurs-picon",
+      "occupation": "Témoin (Begonis de Conchas)",
+      "summary": "Le 27 juin 1078, Begonis de Conchas signe au cartulaire de Conques. Dans les mêmes décennies, Grimoardus signe de Pigon et de Picon. Le prénom Bego et le surnom Pigon se tiennent dans un même livre, en Rouergue, au XIe siècle.",
+      "tags": [
+        "Begonis",
+        "Conques",
+        "1078",
+        "piste"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Cartulaire de Conques, n° 20",
+          "url": "https://archive.org/details/cartulairedelabb01sain"
+        },
+        {
+          "label": "Chapitres · Plus loin qu’Aix",
+          "url": "chapitres.html#plus-loin-quaix"
+        }
+      ],
+      "parentLinks": [],
+      "marks": []
+    },
+    {
+      "id": "begon-iii-conques",
+      "given": "Bégon",
+      "family": "",
+      "particle": "",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "abbé · 1087–1108",
+      "layoutYear": 1095,
+      "place": "Conques (Rouergue)",
+      "sex": "M",
+      "branch": "seigneurs-picon",
+      "occupation": "Abbé de Conques (Bégon III de Mouret)",
+      "summary": "Entre 1087 et 1108, l’abbé Begonem tient Conques. Son tombeau porte De nomine Bego vocatus. La même charte n° 84 nomme la vigne de Pinconesca, voisinage du radical Picon dans le dossier abbatial, à côté de Grimoardus de Pigon.",
+      "tags": [
+        "Bégon III",
+        "Conques",
+        "abbé",
+        "Pinconesca"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Cartulaire de Conques, n° 84",
+          "url": "https://archive.org/details/cartulairedelabb01sain"
+        },
+        {
+          "label": "Chapitres · Bégon, Piconum",
+          "url": "chapitres.html#begon-piconum"
+        },
+        {
+          "label": "Name-links findings",
+          "url": "pieces/sources/name-links-2026-12-22/findings.md"
+        }
+      ],
+      "parentLinks": [],
+      "marks": [],
+      "aliases": [
+        "Begonem",
+        "Bégon III de Mouret"
+      ]
+    },
+    {
+      "id": "guillaume-alaman-begon-1150",
+      "given": "Guillaume",
+      "family": "Alaman",
+      "particle": "",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "vers 1150 · seigneur de Bégon",
+      "layoutYear": 1150,
+      "place": "Bégon (La Selve, Aveyron)",
+      "sex": "M",
+      "branch": "seigneurs-picon",
+      "occupation": "Seigneur de Bégon ; donateur aux Templiers",
+      "summary": "Vers 1150, Guillaume Alaman, seigneur de Bégon, donne l’église et le village aux Templiers. De ce don naît la commanderie de La Selve. Guérard rend le lieu par Piconum, Pigo, Bégon. Le village rouergate porte ainsi, en latin, le même radical que de Picono à Aix.",
+      "tags": [
+        "Bégon",
+        "La Selve",
+        "Templiers",
+        "Piconum"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Chapitres · Bégon, Piconum et Pigo",
+          "url": "chapitres.html#begon-piconum"
+        },
+        {
+          "label": "Guérard, Saint-Victor t. II, dictionnaire géographique",
+          "url": "https://archive.org/details/cartulairedelabb02marsuoft"
+        },
+        {
+          "label": "Name-links findings",
+          "url": "pieces/sources/name-links-2026-12-22/findings.md"
+        }
+      ],
+      "parentLinks": [],
+      "marks": []
+    },
+    {
+      "id": "bego-las-salas-1150",
+      "given": "Bego",
+      "family": "Las Salas",
+      "particle": "de",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "1150 · témoin à La Selve",
+      "layoutYear": 1150,
+      "place": "La Selve (Aveyron)",
+      "sex": "M",
+      "branch": "seigneurs-picon",
+      "occupation": "Témoin",
+      "summary": "Bego de Las Salas signe comme témoin vers 1150 dans le dossier de La Selve, autour du don de Guillaume Alaman. Le prénom Bego accompagne ainsi le village que Guérard rend par Piconum et Pigo.",
+      "tags": [
+        "Bego",
+        "La Selve",
+        "1150",
+        "piste"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Chapitres · Bégon, Piconum",
+          "url": "chapitres.html#begon-piconum"
+        },
+        {
+          "label": "Name-links findings",
+          "url": "pieces/sources/name-links-2026-12-22/findings.md"
+        }
+      ],
+      "parentLinks": [],
+      "marks": []
+    },
+    {
+      "id": "bego-vereiras-1150",
+      "given": "Bego",
+      "family": "Vereiras",
+      "particle": "de",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "1150 · témoin à La Selve",
+      "layoutYear": 1151,
+      "place": "La Selve (Aveyron)",
+      "sex": "M",
+      "branch": "seigneurs-picon",
+      "occupation": "Témoin",
+      "summary": "Bego de Vereiras paraît comme témoin vers 1150 dans les actes de La Selve. Avec Bego de Las Salas et Deusde de Begoin, il densifie le prénom autour du village de Bégon / Piconum.",
+      "tags": [
+        "Bego",
+        "La Selve",
+        "1150",
+        "piste"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Chapitres · Bégon, Piconum",
+          "url": "chapitres.html#begon-piconum"
+        },
+        {
+          "label": "Name-links findings",
+          "url": "pieces/sources/name-links-2026-12-22/findings.md"
+        }
+      ],
+      "parentLinks": [],
+      "marks": []
+    },
+    {
+      "id": "deusde-de-begoin-1150",
+      "given": "Deusde",
+      "family": "Begoin",
+      "particle": "de",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "1150 · prêtre",
+      "layoutYear": 1152,
+      "place": "Bégon / La Selve (Aveyron)",
+      "sex": "M",
+      "branch": "seigneurs-picon",
+      "occupation": "Prêtre (Deusde de Begoin)",
+      "summary": "Deusde de Begoin, prêtre, paraît vers 1150 dans le dossier de La Selve. Son surnom reprend la forme Begoin du village, que les chartes écrivent aussi Begonin et que Guérard rend par Piconum et Pigo.",
+      "tags": [
+        "Begoin",
+        "La Selve",
+        "1150",
+        "piste"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Chapitres · Bégon, Piconum",
+          "url": "chapitres.html#begon-piconum"
+        },
+        {
+          "label": "Name-links findings",
+          "url": "pieces/sources/name-links-2026-12-22/findings.md"
+        }
+      ],
+      "parentLinks": [],
+      "marks": []
+    },
+    {
+      "id": "seigneur-picon-eynesse-1272",
+      "given": "N.",
+      "family": "Picon",
+      "particle": "de",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "1272 · seigneur de Picon",
+      "layoutYear": 1272,
+      "place": "Château de Picon, Eynesse (Gironde)",
+      "sex": "M",
+      "branch": "seigneurs-picon",
+      "occupation": "Seigneur de Picon (Eynesse)",
+      "summary": "Le seigneur de Picon apparaît par le testament de son épouse R. de Gavaudun en 1272. Les sources colligées ne livrent pas son prénom. Il tient le château d’Eynesse sur la Dordogne, dans la continuité du fief que l’éditeur de Conques rattache à Grimoardus de Pigon ou de Picon.",
+      "tags": [
+        "Picon",
+        "Eynesse",
+        "1272",
+        "piste"
+      ],
+      "parents": [],
+      "spouses": [
+        "r-de-gavaudun-1272"
+      ],
+      "children": [],
+      "sources": [
+        {
+          "label": "Name-links findings · château de Picon",
+          "url": "pieces/sources/name-links-2026-12-22/findings.md"
+        },
+        {
+          "label": "Chapitres · Picon Savone Dauphiné",
+          "url": "chapitres.html#picon-savone-dauphine-bourgogne"
+        }
+      ],
+      "parentLinks": [],
+      "marks": []
+    },
+    {
+      "id": "r-de-gavaudun-1272",
+      "given": "R.",
+      "family": "Gavaudun",
+      "particle": "de",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "1272 · testament",
+      "layoutYear": 1272,
+      "place": "Eynesse (Gironde)",
+      "sex": "F",
+      "branch": "seigneurs-picon",
+      "occupation": "Épouse du seigneur de Picon",
+      "summary": "En 1272, le testament de R. de Gavaudun, femme du seigneur de Picon, prolonge le fief d’Eynesse déjà lié à Grimoardus de Pigon au XIe siècle. Le château de Picon sur la Dordogne porte ainsi le nom jusqu’au XIIIe siècle.",
+      "tags": [
+        "Gavaudun",
+        "Picon",
+        "1272",
+        "piste"
+      ],
+      "parents": [],
+      "spouses": [
+        "seigneur-picon-eynesse-1272"
+      ],
+      "children": [],
+      "sources": [
+        {
+          "label": "Name-links findings · château de Picon",
+          "url": "pieces/sources/name-links-2026-12-22/findings.md"
+        }
+      ],
+      "parentLinks": [],
+      "marks": []
+    },
+    {
+      "id": "jean-baptiste-louis-picon-1727",
+      "given": "Jean-Baptiste-Louis",
+      "family": "Picon",
+      "particle": "",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "1663–1727 · Andrezel",
+      "layoutYear": 1698,
+      "place": "Andrezel (Brie) / Constantinople",
+      "sex": "M",
+      "branch": "picon-savone",
+      "occupation": "Ambassadeur ; maison Picon d’Andrezel",
+      "summary": "Jean-Baptiste-Louis Picon (1663-1727), ambassadeur à Constantinople, illustre la maison de Picon passée de Savone à Andrezel en Brie. Les titres de la maison remontent à Nicolas Piconis, gouverneur de Savone en 1259. Les armes portent le bras armé d’une demi-pique, distinctes de la fasce d’Aix, sur le même horizon du nom Piconis.",
+      "tags": [
+        "Picon",
+        "Andrezel",
+        "1727",
+        "Savone"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Généalogie de la Maison de Picon (ms. 1698-1700)",
+          "url": "https://www.adeline-livresanciens.fr/items/genealogie-de-la-maison-de-picon/"
+        },
+        {
+          "label": "Chapitres · Picon Savone",
+          "url": "chapitres.html#picon-savone-dauphine-bourgogne"
+        },
+        {
+          "label": "Name-links findings",
+          "url": "pieces/sources/name-links-2026-12-22/findings.md"
+        }
+      ],
+      "parentLinks": [],
+      "marks": [],
+      "dateNote": "1663-1727 ; manuscrit 1698-1700."
+    },
+    {
+      "id": "andrea-pinco-naples-1347",
+      "given": "Andrea",
+      "family": "Pinco",
+      "particle": "",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "1347 · chevalier de Naples",
+      "layoutYear": 1347,
+      "place": "Naples",
+      "sex": "M",
+      "branch": "aix-picono-witnesses",
+      "occupation": "Chevalier (Milite)",
+      "summary": "Andrea Pinco, chevalier de Naples, vivait en 1347. Aldimari le place immédiatement après les chapitres Pignone et Pinelli. La forme Pinco répond à Vuillermus de Pinco (1247) et voisine les Pignone venus de Provence avec Charles Ier d’Anjou.",
+      "tags": [
+        "Pinco",
+        "Naples",
+        "1347",
+        "piste"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Aldimari, Memorie historiche, 1691, liv. III, p. 686",
+          "url": "https://archive.org/details/bub_gb_VY3PDPSSSFcC"
+        },
+        {
+          "label": "Chapitres · de Pinco",
+          "url": "chapitres.html#de-pinco"
+        },
+        {
+          "label": "Name-links findings",
+          "url": "pieces/sources/name-links-2026-12-22/findings.md"
+        }
+      ],
+      "parentLinks": [],
+      "marks": []
+    },
+    {
+      "id": "maison-picco-cuneo",
+      "given": "Picco",
+      "family": "",
+      "particle": "",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "maison · Cuneo / Avigliana",
+      "layoutYear": 1612,
+      "place": "Cuneo · Avigliana (Piémont)",
+      "sex": "M",
+      "branch": "picco-houses",
+      "occupation": "Maison Picco (Manno)",
+      "summary": "La maison Picco du Piémont, recensée par Manno dans Il Patriziato Subalpino, paraît à Cuneo et Avigliana. Les armes jouent sur la picca. Parallèle onomastique et héraldique avec le stock Picon / Pingon, sur l’axe piémontais voisin de Savone.",
+      "tags": [
+        "Picco",
+        "Piémont",
+        "Manno",
+        "piste"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Manno, Il Patriziato Subalpino, t. 26"
+        },
+        {
+          "label": "Chapitres · Picon Savone",
+          "url": "chapitres.html#picon-savone-dauphine-bourgogne"
+        },
+        {
+          "label": "Name-links findings",
+          "url": "pieces/sources/name-links-2026-12-22/findings.md"
+        }
+      ],
+      "parentLinks": [],
+      "marks": []
+    },
+    {
+      "id": "maison-piccone-albissola",
+      "given": "Piccone",
+      "family": "",
+      "particle": "",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "maison · Albissola Marina",
+      "layoutYear": 1620,
+      "place": "Albissola Marina (Ligurie)",
+      "sex": "M",
+      "branch": "picco-houses",
+      "occupation": "Maison Piccone (Manno)",
+      "summary": "La maison Piccone d’Albissola Marina, près de Savone, est recensée par Manno. Elle prolonge, sur la côte ligure, la constellation Picco / Piccon / Piconis que Nicolas Piconis illustre dès 1259.",
+      "tags": [
+        "Piccone",
+        "Albissola",
+        "Manno",
+        "piste"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Manno, Il Patriziato Subalpino, t. 26"
+        },
+        {
+          "label": "Chapitres · Picon Savone",
+          "url": "chapitres.html#picon-savone-dauphine-bourgogne"
+        },
+        {
+          "label": "Name-links findings",
+          "url": "pieces/sources/name-links-2026-12-22/findings.md"
+        }
+      ],
+      "parentLinks": [],
+      "marks": []
+    },
+    {
+      "id": "maison-piccon-pinerolo",
+      "given": "Piccon",
+      "family": "",
+      "particle": "",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "maison · Piémont",
+      "layoutYear": 1615,
+      "place": "Pinerolo / Perosa (Piémont)",
+      "sex": "M",
+      "branch": "picco-houses",
+      "occupation": "Maison Piccon (Manno)",
+      "summary": "La maison Piccon du Piémont figure chez Manno avec les Picco et Piccone. Forme voisine du radical Picon, sur les terres entre Turin et la Ligurie.",
+      "tags": [
+        "Piccon",
+        "Piémont",
+        "Manno",
+        "piste"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Manno, Il Patriziato Subalpino, t. 26"
+        },
+        {
+          "label": "Name-links findings",
+          "url": "pieces/sources/name-links-2026-12-22/findings.md"
+        }
+      ],
+      "parentLinks": [],
+      "marks": []
+    },
+    {
+      "id": "michel-begon-1710",
+      "given": "Michel",
+      "family": "Bégon",
+      "particle": "",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "1638–1710 · intendant de Rochefort",
+      "layoutYear": 1638,
+      "place": "Blois / Rochefort / Saintonge",
+      "sex": "M",
+      "branch": "begon-blois",
+      "occupation": "Intendant de Rochefort ; famille Bégon de Blois",
+      "summary": "Michel Bégon (1638-1710), intendant de Rochefort, appartient à la famille Bégon du comté de Blois, anoblie en 1652. Le begonia porte son nom. Même surnom illustre que le prénom carolingien Bégon, maison distincte à l’âge moderne, armes d’azur au chevron accompagné de deux roses et d’un lion d’or.",
+      "tags": [
+        "Bégon",
+        "Blois",
+        "Rochefort",
+        "1652"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Name-links findings · famille Bégon",
+          "url": "pieces/sources/name-links-2026-12-22/findings.md"
+        },
+        {
+          "label": "Chapitres · Bego, Begonis, Bigon",
+          "url": "chapitres.html#bego-bigon"
+        }
+      ],
+      "parentLinks": [],
+      "marks": [],
+      "dateNote": "1638-1710 ; anoblissement 1652."
     }
   ],
   "focusLine": [
@@ -22924,6 +24385,639 @@
       "status": "legs",
       "edgeLabel": "Chieri",
       "source": "Mémoire de Cusy, f. 175v et f. 181v : Ambroise de Pingon, fils de Jacques, meurt sans enfants à Chieri ; Symond de Pingon hérite des biens de Chieri."
+    },
+    {
+      "id": "pont-bino-bingo",
+      "kind": "continuite",
+      "label": "Bino et Bingo, même radical burgonde",
+      "from": "bino-burgonde",
+      "to": "bingo-burgonde",
+      "status": "tradition",
+      "layoutYear": 470,
+      "source": "Suter et Perrenot : Bingo est le nom court du radical de Bino.",
+      "insert": false,
+      "edge": true,
+      "edgeLabel": "même radical"
+    },
+    {
+      "id": "pont-bino-binningi",
+      "kind": "continuite",
+      "label": "Les Binningi, gens de Bino",
+      "from": "bino-burgonde",
+      "to": "binningi-gens",
+      "status": "tradition",
+      "layoutYear": 500,
+      "source": "Suter / Perrenot : *Binningos, « chez les Binningi », famille de Bino.",
+      "insert": false,
+      "edge": true,
+      "edgeLabel": "gens"
+    },
+    {
+      "id": "pont-binningi-nobles",
+      "kind": "continuite",
+      "label": "Nobles de Begnins dès 1145",
+      "from": "binningi-gens",
+      "to": "nobles-begnins-1145",
+      "status": "tradition",
+      "layoutYear": 1145,
+      "source": "DHS Hausmann : nobles de Begnins, vassaux des Prangins dès 1145.",
+      "insert": false,
+      "edge": true,
+      "edgeLabel": "Begnins"
+    },
+    {
+      "id": "pont-begnins-prangin-henry",
+      "kind": "continuite",
+      "label": "Begnins, Prangin et la souche d’Aix",
+      "from": "nobles-begnins-1145",
+      "to": "henry-aix-1225",
+      "status": "tradition",
+      "layoutYear": 1225,
+      "source": "Même bassin de Prangins que les titres Pingon ; piste onomastique vers la souche d’Aix.",
+      "insert": false,
+      "edge": true,
+      "edgeLabel": "Prangin",
+      "reach": true
+    },
+    {
+      "id": "pont-becco-bicgo",
+      "kind": "continuite",
+      "label": "Du comte Becco à Bicgo",
+      "from": "becco-clermont-vie",
+      "to": "bicgo-659",
+      "status": "tradition",
+      "layoutYear": 659,
+      "source": "Même stock Bego / BIG : comte de Clermont, puis attestation Förstemann 659.",
+      "insert": false,
+      "edge": true,
+      "edgeLabel": "BIG"
+    },
+    {
+      "id": "pont-bicgo-beccus",
+      "kind": "continuite",
+      "label": "Radical BIG : Bicgo et Beccus",
+      "from": "bicgo-659",
+      "to": "beccus-713",
+      "status": "tradition",
+      "layoutYear": 713,
+      "source": "Förstemann, radical BIG.",
+      "insert": false,
+      "edge": true,
+      "edgeLabel": "BIG"
+    },
+    {
+      "id": "pont-beccus-bicco",
+      "kind": "continuite",
+      "label": "Radical BIG : Beccus et Bicco",
+      "from": "beccus-713",
+      "to": "bicco-731",
+      "status": "tradition",
+      "layoutYear": 731,
+      "source": "Förstemann, radical BIG.",
+      "insert": false,
+      "edge": true,
+      "edgeLabel": "BIG"
+    },
+    {
+      "id": "pont-bicco-picho",
+      "kind": "continuite",
+      "label": "Radical BIG : Bicco et Picho",
+      "from": "bicco-731",
+      "to": "picho-760",
+      "status": "tradition",
+      "layoutYear": 760,
+      "source": "Förstemann, radical BIG ; passage aux formes en P.",
+      "insert": false,
+      "edge": true,
+      "edgeLabel": "BIG"
+    },
+    {
+      "id": "pont-picho-piccho",
+      "kind": "continuite",
+      "label": "Picho et Piccho en Alamannie",
+      "from": "picho-760",
+      "to": "piccho-810",
+      "status": "tradition",
+      "layoutYear": 810,
+      "source": "Förstemann col. 257 : Picho et Piccho.",
+      "insert": false,
+      "edge": true,
+      "edgeLabel": "Alamannie"
+    },
+    {
+      "id": "pont-piccho-begon",
+      "kind": "continuite",
+      "label": "Piccho et le comte Picco",
+      "from": "piccho-810",
+      "to": "begon-paris-816",
+      "status": "tradition",
+      "layoutYear": 816,
+      "source": "Förstemann unit Piccho et Picco (Lorsch 816) sous le radical BIG.",
+      "insert": false,
+      "edge": true,
+      "edgeLabel": "Picco"
+    },
+    {
+      "id": "pont-begon-pigo",
+      "kind": "continuite",
+      "label": "Du comte Picco à Pigo",
+      "from": "begon-paris-816",
+      "to": "pigo-866",
+      "status": "tradition",
+      "layoutYear": 866,
+      "source": "Même stock en P : Picco 816, lieu Adpigo 832, Pigo 866 (Förstemann).",
+      "insert": false,
+      "edge": true,
+      "edgeLabel": "Pigo"
+    },
+    {
+      "id": "pont-begon-bega",
+      "kind": "continuite",
+      "label": "Bégon et l’évêque Bega de Clermont",
+      "from": "begon-paris-816",
+      "to": "bega-clermont-938",
+      "status": "tradition",
+      "layoutYear": 938,
+      "source": "Förstemann : Bega ép. Arvernensis ; même radical que le comte Bégon.",
+      "insert": false,
+      "edge": true,
+      "edgeLabel": "Clermont"
+    },
+    {
+      "id": "pont-begon-becco",
+      "kind": "continuite",
+      "label": "Becco de Clermont et le comte Bégon",
+      "from": "becco-clermont-vie",
+      "to": "begon-paris-816",
+      "status": "tradition",
+      "layoutYear": 816,
+      "source": "Chapitres #bego-bigon : Becco / Becgo au VIe siècle, puis le comte Bégon †816.",
+      "insert": false,
+      "edge": true,
+      "edgeLabel": "Bego",
+      "reach": true
+    },
+    {
+      "id": "pont-begon-cluny",
+      "kind": "continuite",
+      "label": "Du comte Bégon aux témoins Begonis",
+      "from": "begon-paris-816",
+      "to": "begonis-cluny-912",
+      "status": "tradition",
+      "layoutYear": 912,
+      "source": "Même prénom Begonis / Bego : comte carolingien, puis témoins de Cluny.",
+      "insert": false,
+      "edge": true,
+      "edgeLabel": "Begonis"
+    },
+    {
+      "id": "pont-cluny-maconnais",
+      "kind": "continuite",
+      "label": "Begonis de Cluny et Begonis du Mâconnais",
+      "from": "begonis-cluny-912",
+      "to": "begonis-maconnais-930",
+      "status": "tradition",
+      "layoutYear": 930,
+      "source": "Chartes de Cluny : Begonis en 912/913 et 927-942.",
+      "insert": false,
+      "edge": true,
+      "edgeLabel": "Cluny"
+    },
+    {
+      "id": "pont-freres-maconnais",
+      "kind": "kinship",
+      "label": "Begonis et Arlebaldus, frères",
+      "from": "begonis-maconnais-930",
+      "to": "arlebaldus-maconnais-930",
+      "status": "tradition",
+      "layoutYear": 930,
+      "source": "Chartes de Cluny n° 300 : S. Begonis, fratris ejus (Arlebaldus).",
+      "insert": false,
+      "edge": true,
+      "edgeLabel": "frères"
+    },
+    {
+      "id": "pont-maconnais-savigny",
+      "kind": "continuite",
+      "label": "Begonis du Mâconnais et Begonis de Savigny",
+      "from": "begonis-maconnais-930",
+      "to": "begonis-savigny-1000",
+      "status": "tradition",
+      "layoutYear": 1000,
+      "source": "Même prénom dans les cartulaires de Cluny et de Savigny ; Savigny conserve aussi Adpigo 832.",
+      "insert": false,
+      "edge": true,
+      "edgeLabel": "Savigny"
+    },
+    {
+      "id": "pont-begon-conques",
+      "kind": "continuite",
+      "label": "Le comte Bégon et l’abbé Bego de Conques",
+      "from": "begon-paris-816",
+      "to": "bego-conques-852",
+      "status": "tradition",
+      "layoutYear": 852,
+      "source": "Même prénom Bego : comte †816, abbé de Conques en 852.",
+      "insert": false,
+      "edge": true,
+      "edgeLabel": "Conques"
+    },
+    {
+      "id": "pont-conques-conchas",
+      "kind": "continuite",
+      "label": "Abbés et témoins Bego à Conques",
+      "from": "bego-conques-852",
+      "to": "begonis-de-conchas-1078",
+      "status": "tradition",
+      "layoutYear": 1078,
+      "source": "Cartulaire de Conques : Bego abbé 852, Begonis de Conchas 1078.",
+      "insert": false,
+      "edge": true,
+      "edgeLabel": "Conques"
+    },
+    {
+      "id": "pont-conchas-begon-iii",
+      "kind": "continuite",
+      "label": "Begonis de Conchas et l’abbé Bégon III",
+      "from": "begonis-de-conchas-1078",
+      "to": "begon-iii-conques",
+      "status": "tradition",
+      "layoutYear": 1095,
+      "source": "Cartulaire de Conques : Begonis de Conchas, puis abbatem Begonem 1087-1108.",
+      "insert": false,
+      "edge": true,
+      "edgeLabel": "abbé"
+    },
+    {
+      "id": "pont-begon-iii-grimoardus",
+      "kind": "continuite",
+      "label": "Abbé Bégon et Grimoardus de Pigon",
+      "from": "begon-iii-conques",
+      "to": "grimoardus-de-pigon-1076",
+      "status": "tradition",
+      "layoutYear": 1076,
+      "source": "Même cartulaire de Conques : abbé Begonem et Grimoardus de Pigon / de Picon.",
+      "insert": false,
+      "edge": true,
+      "edgeLabel": "de Pigon"
+    },
+    {
+      "id": "pont-grimoardus-alaman",
+      "kind": "continuite",
+      "label": "De Pigon au village de Bégon / Piconum",
+      "from": "grimoardus-de-pigon-1076",
+      "to": "guillaume-alaman-begon-1150",
+      "status": "tradition",
+      "layoutYear": 1150,
+      "source": "Rouergue : Grimoardus de Pigon ; village Bégon / Piconum à La Selve (Guérard).",
+      "insert": false,
+      "edge": true,
+      "edgeLabel": "Piconum"
+    },
+    {
+      "id": "pont-alaman-las-salas",
+      "kind": "continuite",
+      "label": "Guillaume Alaman et Bego de Las Salas",
+      "from": "guillaume-alaman-begon-1150",
+      "to": "bego-las-salas-1150",
+      "status": "tradition",
+      "layoutYear": 1150,
+      "source": "Témoins Bego autour du don de La Selve.",
+      "insert": false,
+      "edge": true,
+      "edgeLabel": "témoin"
+    },
+    {
+      "id": "pont-alaman-vereiras",
+      "kind": "continuite",
+      "label": "Guillaume Alaman et Bego de Vereiras",
+      "from": "guillaume-alaman-begon-1150",
+      "to": "bego-vereiras-1150",
+      "status": "tradition",
+      "layoutYear": 1151,
+      "source": "Témoins Bego autour du don de La Selve.",
+      "insert": false,
+      "edge": true,
+      "edgeLabel": "témoin"
+    },
+    {
+      "id": "pont-alaman-deusde",
+      "kind": "continuite",
+      "label": "Guillaume Alaman et Deusde de Begoin",
+      "from": "guillaume-alaman-begon-1150",
+      "to": "deusde-de-begoin-1150",
+      "status": "tradition",
+      "layoutYear": 1152,
+      "source": "Deusde de Begoin, prêtre, dans le dossier de La Selve.",
+      "insert": false,
+      "edge": true,
+      "edgeLabel": "Begoin"
+    },
+    {
+      "id": "pont-grimoardus-seigneur-picon",
+      "kind": "continuite",
+      "label": "Grimoardus et le seigneur de Picon",
+      "from": "grimoardus-de-pigon-1076",
+      "to": "seigneur-picon-eynesse-1272",
+      "status": "tradition",
+      "layoutYear": 1272,
+      "source": "Fief de Picon à Eynesse : Grimoardus de Picon (1076), seigneur de Picon (1272).",
+      "insert": false,
+      "edge": true,
+      "edgeLabel": "Picon"
+    },
+    {
+      "id": "pont-begon-asti",
+      "kind": "continuite",
+      "label": "Du comte Bégon à Begone d’Asti",
+      "from": "begon-paris-816",
+      "to": "begone-asti-899",
+      "status": "tradition",
+      "layoutYear": 899,
+      "source": "Même radical Bego / Begoni : comte carolingien, puis couple franc à Casasco (899).",
+      "insert": false,
+      "edge": true,
+      "edgeLabel": "Begoni"
+    },
+    {
+      "id": "pont-asti-beggo",
+      "kind": "continuite",
+      "label": "Begone d’Asti et Guilielmus Beggo",
+      "from": "begone-asti-899",
+      "to": "guilielmus-beggo-biella-1230",
+      "status": "tradition",
+      "layoutYear": 1230,
+      "source": "Axe piémontais du radical Beggo / Begoni : Casasco 899, Biella 1230.",
+      "insert": false,
+      "edge": true,
+      "edgeLabel": "Piémont"
+    },
+    {
+      "id": "pont-beggo-henry",
+      "kind": "continuite",
+      "label": "Guilielmus Beggo et Henry d’Aix",
+      "from": "guilielmus-beggo-biella-1230",
+      "to": "henry-aix-1225",
+      "status": "tradition",
+      "layoutYear": 1230,
+      "source": "Contemporains : Henry citoyen d’Aix en 1225, Guilielmus Beggo témoin à Biella en 1230.",
+      "insert": false,
+      "edge": true,
+      "edgeLabel": "1225-1230",
+      "reach": true
+    },
+    {
+      "id": "pont-johannes-flurimondo",
+      "kind": "continuite",
+      "label": "Piconis du Dauphiné",
+      "from": "johannes-piconis-grenoble-1095",
+      "to": "flurimondo-piconis-grenoble-1390",
+      "status": "tradition",
+      "layoutYear": 1390,
+      "source": "Même forme Piconis à Grenoble : Johannes vers 1095, Flurimondo sacristain en 1390.",
+      "insert": false,
+      "edge": true,
+      "edgeLabel": "Piconis"
+    },
+    {
+      "id": "pont-savigny-johannes",
+      "kind": "continuite",
+      "label": "Begonis de Savigny et Johannes Piconis",
+      "from": "begonis-savigny-1000",
+      "to": "johannes-piconis-grenoble-1095",
+      "status": "tradition",
+      "layoutYear": 1095,
+      "source": "Du Lyonnais (Savigny, Adpigo) au Dauphiné (Piconis), même horizon rhodanien.",
+      "insert": false,
+      "edge": true,
+      "edgeLabel": "Dauphiné"
+    },
+    {
+      "id": "pont-johannes-henry",
+      "kind": "continuite",
+      "label": "Johannes Piconis et Henry d’Aix",
+      "from": "johannes-piconis-grenoble-1095",
+      "to": "henry-aix-1225",
+      "status": "tradition",
+      "layoutYear": 1225,
+      "source": "Forme Piconis au Dauphiné avant la souche d’Aix ; piste onomastique.",
+      "insert": false,
+      "edge": true,
+      "edgeLabel": "Piconis",
+      "reach": true
+    },
+    {
+      "id": "pont-grimoardus-bertrand",
+      "kind": "continuite",
+      "label": "De Pigon à de Picono",
+      "from": "grimoardus-de-pigon-1076",
+      "to": "bertrand-picono-1244",
+      "status": "tradition",
+      "layoutYear": 1244,
+      "source": "Graphies de Pigon / de Picon (Conques) et de Picono / de Pigone (Aix).",
+      "insert": false,
+      "edge": true,
+      "edgeLabel": "de Picono"
+    },
+    {
+      "id": "pont-bertrand-henry",
+      "kind": "continuite",
+      "label": "Bertrand de Picono et Henry d’Aix",
+      "from": "bertrand-picono-1244",
+      "to": "henry-aix-1225",
+      "status": "tradition",
+      "layoutYear": 1244,
+      "source": "Même ville d’Aix, même temps : Bertrand témoin en 1244-1246, Henry citoyen en 1225.",
+      "insert": false,
+      "edge": true,
+      "edgeLabel": "Aix",
+      "reach": true
+    },
+    {
+      "id": "pont-bertrand-pierre",
+      "kind": "continuite",
+      "label": "Bertrand de Picono et Pierre de Pigon",
+      "from": "bertrand-picono-1244",
+      "to": "pierre-consul-aix-1255",
+      "status": "tradition",
+      "layoutYear": 1256,
+      "source": "Aix : de Picono / de Pigone (1244-1246), de Pigon syndic (1256).",
+      "insert": false,
+      "edge": true,
+      "edgeLabel": "Aix"
+    },
+    {
+      "id": "pont-bertrand-vuillermus",
+      "kind": "continuite",
+      "label": "de Picono et de Pinco",
+      "from": "bertrand-picono-1244",
+      "to": "vuillermus-pinco-1247",
+      "status": "tradition",
+      "layoutYear": 1247,
+      "source": "Formes voisines : Bertrand de Picono à Aix (1244), Vuillermus de Pinco en Savoie (1247).",
+      "insert": false,
+      "edge": true,
+      "edgeLabel": "Pinco"
+    },
+    {
+      "id": "pont-bertrand-guillelmus",
+      "kind": "continuite",
+      "label": "Picono d’Aix et Picono de Castellane",
+      "from": "bertrand-picono-1244",
+      "to": "guillelmus-picono-1256",
+      "status": "tradition",
+      "layoutYear": 1256,
+      "source": "Même forme Picono : Aix 1244, Castellane 1256.",
+      "insert": false,
+      "edge": true,
+      "edgeLabel": "Picono"
+    },
+    {
+      "id": "pont-guillelmus-rostaino",
+      "kind": "continuite",
+      "label": "Castellane : Picono et Pignone",
+      "from": "guillelmus-picono-1256",
+      "to": "pignone-rostaino",
+      "status": "tradition",
+      "layoutYear": 1290,
+      "source": "Même ville de Castellane : Guillelmus Picono témoin en 1256, Rostaino Pignone bailli en 1290.",
+      "insert": false,
+      "edge": true,
+      "edgeLabel": "Castellane",
+      "reach": true
+    },
+    {
+      "id": "pont-vuillermus-andrea",
+      "kind": "continuite",
+      "label": "de Pinco et Andrea Pinco",
+      "from": "vuillermus-pinco-1247",
+      "to": "andrea-pinco-naples-1347",
+      "status": "tradition",
+      "layoutYear": 1347,
+      "source": "Forme Pinco : Vuillermus de Pinco (1247), Andrea Pinco chevalier de Naples (1347).",
+      "insert": false,
+      "edge": true,
+      "edgeLabel": "Pinco"
+    },
+    {
+      "id": "pont-andrea-pignone",
+      "kind": "continuite",
+      "label": "Andrea Pinco et la maison Pignone",
+      "from": "andrea-pinco-naples-1347",
+      "to": "pignone-giacomo-campagnola",
+      "status": "tradition",
+      "layoutYear": 1347,
+      "source": "Aldimari place Andrea Pinco après les Pignone ; même Naples, formes voisines.",
+      "insert": false,
+      "edge": true,
+      "edgeLabel": "Naples",
+      "reach": true
+    },
+    {
+      "id": "pont-bertrand-guy",
+      "kind": "continuite",
+      "label": "Picono et Picons",
+      "from": "bertrand-picono-1244",
+      "to": "guy-de-picons-rochefort",
+      "status": "tradition",
+      "layoutYear": 1450,
+      "source": "Formes voisines Picono / Picons : Aix et Rochefort-sur-le-Doubs.",
+      "insert": false,
+      "edge": true,
+      "edgeLabel": "Picons"
+    },
+    {
+      "id": "pont-nicolas-henry",
+      "kind": "continuite",
+      "label": "Nicolas Piconis et Henry d’Aix",
+      "from": "nicolas-piconis-savone-1259",
+      "to": "henry-aix-1225",
+      "status": "tradition",
+      "layoutYear": 1259,
+      "source": "Contemporains du XIIIe siècle : Piconis à Savone (1259), Pingon / Pigon à Aix.",
+      "insert": false,
+      "edge": true,
+      "edgeLabel": "Piconis",
+      "reach": true
+    },
+    {
+      "id": "pont-nicolas-jb-louis",
+      "kind": "continuite",
+      "label": "Maison de Picon, de Savone à Andrezel",
+      "from": "nicolas-piconis-savone-1259",
+      "to": "jean-baptiste-louis-picon-1727",
+      "status": "collige",
+      "layoutYear": 1698,
+      "source": "Généalogie de la Maison de Picon (ms. 1698-1700) : souche Nicolas Piconis 1259.",
+      "insert": false,
+      "edge": true,
+      "edgeLabel": "Andrezel"
+    },
+    {
+      "id": "pont-nicolas-picco",
+      "kind": "continuite",
+      "label": "Piconis de Savone et maisons Picco",
+      "from": "nicolas-piconis-savone-1259",
+      "to": "maison-picco-cuneo",
+      "status": "tradition",
+      "layoutYear": 1612,
+      "source": "Savone et le Piémont : Piconis 1259, maisons Picco / Piccon / Piccone (Manno).",
+      "insert": false,
+      "edge": true,
+      "edgeLabel": "Picco"
+    },
+    {
+      "id": "pont-picco-piccon",
+      "kind": "continuite",
+      "label": "Picco et Piccon",
+      "from": "maison-picco-cuneo",
+      "to": "maison-piccon-pinerolo",
+      "status": "tradition",
+      "layoutYear": 1615,
+      "source": "Manno : maisons Picco et Piccon du Piémont.",
+      "insert": false,
+      "edge": true,
+      "edgeLabel": "Piémont"
+    },
+    {
+      "id": "pont-picco-piccone",
+      "kind": "continuite",
+      "label": "Picco et Piccone d’Albissola",
+      "from": "maison-picco-cuneo",
+      "to": "maison-piccone-albissola",
+      "status": "tradition",
+      "layoutYear": 1620,
+      "source": "Manno : Piccone d’Albissola Marina, près de Savone.",
+      "insert": false,
+      "edge": true,
+      "edgeLabel": "Albissola"
+    },
+    {
+      "id": "pont-begon-michel",
+      "kind": "continuite",
+      "label": "Le prénom Bégon et la famille Bégon de Blois",
+      "from": "begon-paris-816",
+      "to": "michel-begon-1710",
+      "status": "tradition",
+      "layoutYear": 1652,
+      "source": "Même surnom Bégon : comte carolingien, puis famille de Blois anoblie en 1652.",
+      "insert": false,
+      "edge": true,
+      "edgeLabel": "Bégon",
+      "reach": true
+    },
+    {
+      "id": "pont-savigny-jordani",
+      "kind": "continuite",
+      "label": "Begonis de Savigny et Bego Jordani",
+      "from": "begonis-savigny-1000",
+      "to": "bego-jordani-vergna",
+      "status": "tradition",
+      "layoutYear": 1050,
+      "source": "Chapitres #bego-bigon : Begonis à Savigny, Bego Jordani prieur de Vergna (Saint-Victor).",
+      "insert": false,
+      "edge": true,
+      "edgeLabel": "Bego"
     }
   ]
 }

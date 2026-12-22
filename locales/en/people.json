@@ -1112,24 +1112,24 @@
     "summary": "In January 899, at Casasco in the diocese of Asti, Ellirada, styled “coniux Begoni” and living “ex genere Francorum,” sells estates to Bishop Staurasius of Asti with the consent of her husband Begone (HPM Chartarum I, no. LV, col. 91-92). An early form of the stem on the Frankish and Piedmontese axis, among the first attestations of the name."
   },
   "grimoardus-de-pigon-1076": {
-    "occupation": "Seigneurial witness (Château de Picon at Eynesse)",
-    "summary": "Grimoardus signs “de Pigon” (no. 52, 1074-1087) and “de Picon” (no. 53, 1076) in the cartulary of the abbey of Conques, in the same book that preserves the forms Bego and Begonis. The editor ties this fief to the Château de Picon at Eynesse, on the Dordogne. An illustrious attestation more than a century and a half before the acts of Aix, and a major landmark of the Pigon / Picon constellation."
+    "occupation": "Seigneurial witness (de Pigon / de Picon)",
+    "summary": "Grimoardus signs de Pigon around 1074-1087 and de Picon in 1076 in the cartulary of Conques. The editor identifies Picon with the castle of Picon at Eynesse."
   },
   "johannes-piconis-grenoble-1095": {
-    "occupation": "Tenant (chabanaria, cartulary of Saint-Hugues)",
-    "summary": "In cartulary B of Saint-Hugues of Grenoble (no. XXXV, p. 111, immediately before an act of 1094-1095), the “Chabanaria Johannis Piconis” appears in the parish of Saint-Martin-le-Vinoux. This attestation opens the Dauphinois presence of the form Piconis nearly three centuries before Flurimondo Piconis (1390)."
+    "occupation": "Holder of a chabanaria near Saint-Martin-le-Vinoux",
+    "summary": "Around 1090-1095 the cartulary of Saint-Hugues of Grenoble records the chabanaria of Johannes Piconis in the parish of Saint-Martin-le-Vinoux."
   },
   "guilielmus-beggo-biella-1230": {
-    "occupation": "Episcopal witness",
-    "summary": "On 27 April 1230, at the episcopal palace of Biella in Piedmont, Guilielmus Beggo attends as witness before Bishop Hugh of Vercelli, five years after Henry de Pingon appears at Aix. A Piedmontese form of the Beggo / Begoni stem, contemporary with the first Aix acts."
+    "occupation": "Episcopal witness at Biella",
+    "summary": "On 27 April 1230 Guilielmus Beggo witnesses at the episcopal palace of Biella before the bishop of Vercelli, five years after Henry de Pingon at Aix."
   },
   "nicolas-piconis-savone-1259": {
     "occupation": "Governor of Savona",
     "summary": "Nicolas Piconis, governor of Savona in 1259, opens the genealogy of the Maison de Picon, later established in France at Andrezel in Brie. A contemporary of Pierre de Pigon at Aix (1256) and of Guillelmus Picono at Castellane (1256), he anchors the form Piconis on the Ligurian coast at the same moment Aix and Castellane carry de Picono and Picono."
   },
   "flurimondo-piconis-grenoble-1390": {
-    "occupation": "Sacristan (Dominicans of Grenoble)",
-    "summary": "On 16 June 1390, “dom. Flurimondo Piconis, sacrista” (indexed Flurimundus Piconis) appears as witness at the chapter of the Dominican convent of Grenoble. Dauphinois continuity of the form Piconis, three centuries after Johannes Piconis near Saint-Martin-le-Vinoux."
+    "occupation": "Dominican sacristan at Grenoble",
+    "summary": "On 16 June 1390 the cartulary of the Dominicans of Grenoble names dom. Flurimondo Piconis, sacristan. The same Piconis form as Johannes nearly three centuries earlier."
   },
   "guy-de-picons-rochefort": {
     "occupation": "Captain-castellan of Rochefort-sur-le-Doubs",
@@ -1138,5 +1138,157 @@
   "pignone-rostaino": {
     "occupation": "Holder of the bagliva (baillie) of Castellane in Provence (1290)",
     "summary": "Rostaino Pignone receives in 1290, from King Charles II of Anjou, the baillie of the land of Castellane in Provence, the very town where Guillelmus Picono appears as witness in 1256. Candida Gonzaga places him in the house of Giacomo di Campagnola, called Pignone, a Provençal stem that passed to Naples with Charles I."
+  },
+  "bino-burgonde": {
+    "occupation": "Burgundian eponym of the Binningi",
+    "summary": "Bino is the man whose family peopled Begnins. Henry Suter and Théophile Perrenot read in the place-name an earlier *Binningos, “among the Binningi,” the gens of Bino. The short name Bingo or Bingon carries the same stem. Perrenot links Bino to the Burgundian root bên / bīn, a warrior’s byname. This is the Burgundian stock of the Prangins basin, where the house of Pingon later held its titles."
+  },
+  "bingo-burgonde": {
+    "occupation": "Short form of the Bino stem",
+    "summary": "Bingo, or Bingon, is the short name of Bino’s stem. It is not another village: it is the same Burgundian stock that the charters write Bingins in 1145, Binnins in 1204 and Bignins in 1226. The shift from Bingo to Pingo is read in the same country. From Bingo to Pingon, the stem enters Romance with the same lustre."
+  },
+  "binningi-gens": {
+    "occupation": "Burgundian gens / domain family (*Binningos)",
+    "summary": "The Binningi are the family of Bino, restored by Perrenot and Suter as *Binningos, “among the Binningi.” From *Binningos one reads the path toward *Pinningo and then Pingon, in the Prangin basin. The lead is onomastic and geographic; it honours the antiquity of the name around the house’s titles."
+  },
+  "nobles-begnins-1145": {
+    "occupation": "Nobles of Begnins, vassals of Prangins",
+    "summary": "The nobles of Begnins appear from 1145. Germain Hausmann, in the Historical Dictionary of Switzerland, calls them vassals of the lords of Prangins. The village keeps its castles. This is the same basin as the Pingon de Prangin titles."
+  },
+  "becco-clermont-vie": {
+    "occupation": "Count of Clermont",
+    "summary": "Gregory of Tours names Count Becco of Clermont. Depoin keeps the form Becgo comes. The given name opens, in Merovingian times, the illustrious Bego series that Count Bégon of 816 and the Pingon stock carry further."
+  },
+  "bicgo-659": {
+    "occupation": "Attested (Pardessus)",
+    "summary": "Förstemann places Bicgo, attested in 659 (Pardessus), under the Germanic stem BIG. It is one of the earliest personal forms of the stock that later unites Bégon, Picco and Pigo."
+  },
+  "beccus-713": {
+    "occupation": "Attested (Traditiones Wizenburgenses)",
+    "summary": "Beccus appears in 713 in the Traditiones Wizenburgenses. Förstemann places him under stem BIG, with Bicgo, Bicco, Picho and Picco."
+  },
+  "bicco-731": {
+    "occupation": "Attested (Pardessus)",
+    "summary": "Bicco is named in 731. Förstemann joins him to the same stem BIG as Bicgo and Beccus."
+  },
+  "picho-760": {
+    "occupation": "Attested (Neugart, Kausler)",
+    "summary": "Picho appears from 760 in Alemannia, then in 816, 824 and 853. Förstemann places the form under stem BIG, beside Piccho and Picco. The initial P already in the eighth century announces Picco in the Lorsch annals and Pigo in 866."
+  },
+  "piccho-810": {
+    "occupation": "Attested (Neugart, Kausler)",
+    "summary": "Piccho is attested in 810 and 818. Förstemann places him with Picho under stem BIG."
+  },
+  "begon-paris-816": {
+    "occupation": "Count of Paris and of Toulouse, marquis of Septimania",
+    "summary": "Count Bégon, comes nomine Bego, dies on 28 October 816. Charlemagne calls him noster dilectus. The diplomas and obituary write Bego and Begonis; Ermoldus Nigellus writes Bigo and Bigonem; the Lorsch annals name him Picco, primus de amicis Regis. One illustrious man thus bears the stem in B and in P. He marries Elpheid, daughter of Louis the Pious. Ferdinand Lot calls him Bègues."
+  },
+  "elpheid-alpaide": {
+    "occupation": "Daughter of Louis the Pious; wife of Count Bégon",
+    "summary": "The Lorsch annals for 816 say that Picco had married Elpheid, daughter of the emperor. French compilations name her Alpaïde. The imperial alliance honours Count Bégon."
+  },
+  "pigo-866": {
+    "occupation": "Attested (Förstemann)",
+    "summary": "Pigo is named in 866. Förstemann places him under stem BIG, with Picco and Picho. The P form, half a century after Count Picco and thirty-four years after the Lyonnais place Adpigo, continues the personal series toward Pigon and Pingon."
+  },
+  "bega-clermont-938": {
+    "occupation": "Bishop of Auvergne (Arvernensis)",
+    "summary": "Förstemann cites Bega, bishop of Auvergne, in 938 (Mabillon) and at the council of Anicium in 1000. The form Bego / Bega carries the stem at the head of the Church of Auvergne."
+  },
+  "begonis-cluny-912": {
+    "occupation": "Witness at a comital placitum for Cluny",
+    "summary": "On 30 October 912 or 913, Begonis signs among the witnesses who restore the villa of Aiona to Cluny, beside Count Roger and others. A Burgundian attestation of the given name."
+  },
+  "begonis-maconnais-930": {
+    "occupation": "Witness; brother of Arlebaldus",
+    "summary": "In the Mâconnais, between 927 and 942, Begonis signs a Cluny charter for Vetus Curte. The act calls him brother of Arlebaldus."
+  },
+  "arlebaldus-maconnais-930": {
+    "occupation": "Witness; brother of Begonis",
+    "summary": "Arlebaldus appears with his brother Begonis in the Cluny charter for Vetus Curte."
+  },
+  "begonis-savigny-1000": {
+    "occupation": "Witness (abbey of Savigny)",
+    "summary": "Around the year 1000, under Abbot Hugo, Begonis signs in the cartulary of Savigny, in the same book that keeps Adpigo or ad Pigo in 832 at Theizé."
+  },
+  "bego-jordani-vergna": {
+    "occupation": "Prior of Vergna",
+    "summary": "Bego Jordani is prior of Vergna in the cartulary of Saint-Victor. The given name Bego thus appears in the same Provençal and Rhône horizon as the Aix charters."
+  },
+  "ellirada-casasco-899": {
+    "occupation": "coniux Begoni, ex genere Francorum",
+    "summary": "In January 899, Ellirada, wife of Begone, sells estates to Bishop Staurasius of Asti with her husband’s consent. The charter calls her ex genere Francorum. A Frankish couple on the Piedmont axis, a century after Count Picco."
+  },
+  "bego-conques-852": {
+    "occupation": "Abbot of Conques (Bégon I)",
+    "summary": "In March 852 the cartulary of Conques names the venerable Bego as abbot. The given name opens the Rouergue branch, sixteen years after the place Adpigo and thirty-six years after the death of Count Picco."
+  },
+  "begonis-de-conchas-1078": {
+    "occupation": "Witness (Begonis de Conchas)",
+    "summary": "On 27 June 1078, Begonis de Conchas signs in the cartulary of Conques. In the same decades Grimoardus signs de Pigon and de Picon."
+  },
+  "begon-iii-conques": {
+    "occupation": "Abbot of Conques (Bégon III of Mouret)",
+    "summary": "Between 1087 and 1108 Abbot Begonem holds Conques. His tomb reads De nomine Bego vocatus. The same charter no. 84 names the vineyard de Pinconesca."
+  },
+  "guillaume-alaman-begon-1150": {
+    "occupation": "Lord of Bégon; donor to the Templars",
+    "summary": "Around 1150 Guillaume Alaman, lord of Bégon, gives the church and village to the Templars. Guérard renders the place as Piconum, Pigo, Bégon."
+  },
+  "bego-las-salas-1150": {
+    "occupation": "Witness",
+    "summary": "Bego de Las Salas signs as a witness around 1150 in the La Selve dossier around Guillaume Alaman’s gift."
+  },
+  "bego-vereiras-1150": {
+    "occupation": "Witness",
+    "summary": "Bego de Vereiras appears as a witness around 1150 in the acts of La Selve."
+  },
+  "deusde-de-begoin-1150": {
+    "occupation": "Priest (Deusde de Begoin)",
+    "summary": "Deusde de Begoin, priest, appears around 1150 in the La Selve dossier. His byname takes up the Begoin form of the village that Guérard renders as Piconum and Pigo."
+  },
+  "seigneur-picon-eynesse-1272": {
+    "occupation": "Lord of Picon (Eynesse)",
+    "summary": "The lord of Picon appears through the 1272 will of his wife R. de Gavaudun. The collated sources do not give his given name. He holds the castle of Eynesse on the Dordogne, in continuity with the fief linked to Grimoardus de Pigon."
+  },
+  "r-de-gavaudun-1272": {
+    "occupation": "Wife of the lord of Picon",
+    "summary": "In 1272 the will of R. de Gavaudun, wife of the lord of Picon, continues the Eynesse fief already linked to Grimoardus de Pigon in the eleventh century."
+  },
+  "jean-baptiste-louis-picon-1727": {
+    "occupation": "Ambassador; house of Picon d’Andrezel",
+    "summary": "Jean-Baptiste-Louis Picon (1663-1727), ambassador to Constantinople, illustrates the house of Picon from Savona to Andrezel in Brie. The house’s titles go back to Nicolas Piconis, governor of Savona in 1259."
+  },
+  "andrea-pinco-naples-1347": {
+    "occupation": "Knight (Milite)",
+    "summary": "Andrea Pinco, knight of Naples, was living in 1347. Aldimari places him immediately after the Pignone and Pinelli chapters. The form Pinco answers Vuillermus de Pinco (1247)."
+  },
+  "maison-picco-cuneo": {
+    "occupation": "House of Picco (Manno)",
+    "summary": "The Picco house of Piedmont, listed by Manno in Il Patriziato Subalpino, appears at Cuneo and Avigliana. An onomastic and heraldic parallel with the Picon / Pingon stock."
+  },
+  "maison-piccone-albissola": {
+    "occupation": "House of Piccone (Manno)",
+    "summary": "The Piccone house of Albissola Marina, near Savona, is listed by Manno. It continues on the Ligurian coast the Picco / Piccon / Piconis constellation."
+  },
+  "maison-piccon-pinerolo": {
+    "occupation": "House of Piccon (Manno)",
+    "summary": "The Piccon house of Piedmont appears in Manno with Picco and Piccone."
+  },
+  "michel-begon-1710": {
+    "occupation": "Intendant of Rochefort; Bégon family of Blois",
+    "summary": "Michel Bégon (1638-1710), intendant of Rochefort, belongs to the Bégon family of the county of Blois, ennobled in 1652. The begonia bears his name. The same illustrious surname as the Carolingian given name Bégon, a distinct modern house."
+  },
+  "bertrand-picono-1244": {
+    "occupation": "Canon (chapter unnamed); witness at Aix in 1244",
+    "summary": "On 16 June 1244 at Aix, in the house of the advocate Valentin, an act of the cartulary of Saint-Victor is passed in the presence of Bertrand de Picono. In 1246 the same cartulary names Bertrandi de Pigone, canon. Guérard’s index joins the two spellings."
+  },
+  "vuillermus-pinco-1247": {
+    "occupation": "Witness among the conventus of Saint-Hugon",
+    "summary": "In May 1247 Vuillermus de Pinco appears among the witnesses of the charterhouse of Saint-Hugon when Jean d’Arvillars confirms the gifts of his ancestors to the Carthusians."
+  },
+  "guillelmus-picono-1256": {
+    "occupation": "Witness (act of Lérins)",
+    "summary": "On 25 March 1256 at Castellane, Guillelmus Picono serves as witness in an act of the cartulary of Lérins. The same year as Pierre de Pigon, syndic of Aix."
   }
 }
