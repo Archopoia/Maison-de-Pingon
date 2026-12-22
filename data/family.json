@@ -2680,7 +2680,7 @@
       "given": "Hugues William Brenthone",
       "family": "Pingon",
       "particle": "de",
-      "birth": "1996-03-17",
+      "birth": "1996",
       "omitCardBirth": true,
       "dateDisplay": "1996",
       "layoutYear": 1986,
@@ -2753,7 +2753,7 @@
         {
           "id": "jean-1952",
           "status": "tradition",
-          "source": "Fiche familiale : fils de Jean, né le 17 mars 1996."
+          "source": "Fiche familiale : fils de Jean, né en 1996."
         }
       ]
     },
