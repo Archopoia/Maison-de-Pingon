@@ -1,5 +1,7 @@
 # Maison de Pingon - monographie familiale (GitHub Pages)
 
+**Site :** <https://archopoia.github.io/Maison-de-Pingon/>
+
 Site statique sur la Maison de Pingon : information sourcée sur toutes les branches, faits et traditions clairement distingués. Voir **[`AGENTS.md`](./AGENTS.md)** - règles obligatoires pour les agents futurs.
 
 ## Pages
