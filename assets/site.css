@@ -580,6 +580,89 @@ main.wrap > p a,
 .hz-node { position: absolute; }
 .hz-node.is-dim { opacity: 0.28; }
 .hz-node.is-focus .person-card { box-shadow: inset 3px 0 0 var(--azure); }
+/* Click: selected card, its direct lines, and cards those lines touch. */
+.hz-tree.is-neighbour-focus .hz-node:not(.is-neighbour) {
+  opacity: 0.18;
+  transition: opacity 0.2s ease;
+}
+.hz-tree.is-neighbour-focus .hz-node.is-neighbour {
+  opacity: 1;
+  transition: opacity 0.2s ease;
+}
+.hz-tree.is-neighbour-focus .hz-node.is-neighbour.is-dim {
+  opacity: 0.45;
+}
+.hz-tree.is-neighbour-focus .hz-node.is-neighbour .person-card[aria-selected="true"],
+.hz-tree.is-neighbour-focus .hz-node.is-neighbour .bridge-card[aria-selected="true"] {
+  box-shadow: 0 0 0 2px rgba(30, 61, 110, 0.45);
+}
+.hz-tree.is-neighbour-focus .hz-node.is-neighbour .person-card.is-spine[aria-selected="true"],
+.hz-tree.is-neighbour-focus .hz-node.is-neighbour .bridge-card.is-spine[aria-selected="true"] {
+  box-shadow: 0 0 0 2px rgba(201, 212, 232, 0.7);
+}
+.hz-tree.is-neighbour-focus .tree-svg path:not(.axis-grid):not(.is-neighbour-edge),
+.hz-tree.is-neighbour-focus .tree-svg text.edge-label:not(.is-neighbour-edge) {
+  opacity: 0.1 !important;
+  transition: opacity 0.2s ease;
+}
+.hz-tree.is-neighbour-focus .tree-svg path.is-neighbour-edge,
+.hz-tree.is-neighbour-focus .tree-svg text.edge-label.is-neighbour-edge {
+  opacity: 1 !important;
+  transition: opacity 0.2s ease;
+}
+.hz-tree.is-neighbour-focus .tree-svg path.is-neighbour-edge[data-reveal-opacity="0.18"] {
+  opacity: 0.55 !important;
+}
+.hz-tree.is-neighbour-focus .marriage-link {
+  opacity: 0.15;
+}
+.hz-tree.is-neighbour-focus .hz-node.is-neighbour .marriage-link {
+  opacity: 1;
+}
+/* First load: cards and edges enter left→right (earliest→latest). */
+.hz-tree.is-revealing .hz-node.tree-pending {
+  opacity: 0;
+  transform: translateY(8px);
+  pointer-events: none;
+}
+.hz-tree.is-revealing .hz-node.tree-in {
+  animation: tree-card-in 0.42s ease forwards;
+}
+.hz-tree.is-revealing .hz-node.is-dim.tree-in {
+  animation-name: tree-card-in-dim;
+}
+.tree-svg .tree-edge-pending {
+  opacity: 0 !important;
+}
+.tree-svg .tree-edge-in {
+  animation: tree-edge-in 0.34s ease forwards;
+}
+.tree-svg .tree-edge-in[data-reveal-opacity="0.18"] {
+  animation-name: tree-edge-in-dim;
+}
+.tree-svg .tree-edge-in[data-reveal-opacity="0.25"] {
+  animation-name: tree-edge-in-label-dim;
+}
+@keyframes tree-card-in {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes tree-card-in-dim {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 0.28; transform: translateY(0); }
+}
+@keyframes tree-edge-in {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+@keyframes tree-edge-in-dim {
+  from { opacity: 0; }
+  to { opacity: 0.18; }
+}
+@keyframes tree-edge-in-label-dim {
+  from { opacity: 0; }
+  to { opacity: 0.25; }
+}
 .person-card.is-compact {
   width: 168px;
   min-height: 50px;

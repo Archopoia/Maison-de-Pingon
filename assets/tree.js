@@ -114,6 +114,12 @@
   let focusSet = new Set();
   let selectedId = null;
   let lineMode = false;
+  /** First paint only: cards fade in left→right along the timeline. */
+  let treeRevealDone = false;
+  /** @type {number|null} */
+  let treeRevealTimer = null;
+  /** After the first card click, quiet non-neighbours on selection. */
+  let neighbourFocusActive = false;
   /** @type {Record<string, any>} */
   let geom = {};
 
@@ -420,6 +426,38 @@ if (!hit || !hit.href) return label;
     return key.y;
   }
 
+  /**
+   * Year that anchors a card on the horizontal timeline. Prefer the year the card
+   * prints (same priority as yearFlag), then layoutYear / birth / floruit.
+   */
+  function timelineYearOf(id) {
+    const bridge = bridgeById[id];
+    if (bridge) {
+      const y = Number(bridge.layoutYear);
+      return y || null;
+    }
+    const person = byId[id];
+    if (!person) return null;
+    const birth = D.birthKey(person.birth);
+    if (birth && birth.prec === "republic") return birth.y;
+    if (birth && birth.prec === "range") return birth.y;
+    if (birth && birth.prec === "approx") return birth.y;
+    if (birth && birth.prec !== "bound") return birth.y;
+    const marriageKey = marriagesOf(person)
+      .map((union) => D.birthKey(union.date))
+      .find((key) => key && key.prec !== "bound");
+    if (marriageKey) return marriageKey.y;
+    const death = D.birthKey(person.death);
+    if (death) return death.y;
+    if (person.dateDisplay) {
+      const match = String(person.dateDisplay).match(/(\d{4})/);
+      if (match) return +match[1];
+    }
+    const layout = Number(person.layoutYear);
+    if (layout) return layout;
+    return floruitOf(person);
+  }
+
   function conflictFor(id) {
     return (audit().conflicts || []).filter((item) => item.personId === id);
   }
@@ -659,11 +697,11 @@ if (!hit || !hit.href) return label;
     ids.forEach((id) => {
       const bridge = bridgeById[id];
       const person = byId[id];
-      const locked = bridge ? bridge.layoutYear : person ? lockedBirth(person) : null;
+      const locked = timelineYearOf(id);
       nodes[id] = {
         id,
         locked,
-        floruit: person ? floruitOf(person) : bridge.layoutYear,
+        floruit: person ? floruitOf(person) : bridge ? bridge.layoutYear : null,
         year: locked,
       };
     });
@@ -838,25 +876,19 @@ if (!hit || !hit.href) return label;
   function layoutPositions(model, years) {
     const positions = {};
     const placedRects = [];
+    // Cards stay on their timeline year: never nudge x for parent/sibling gaps.
     const put = (id, preferY, x, main, direction) => {
       const h = nodeHeight(id, model.spouseOnly, model);
       let y = preferY;
       let step = 0;
-      const hit = (yy, xx = x) =>
-        placedRects.some((rect) => overlaps(rect, { x: xx, y: yy, w: CARD_W, h }));
-      while (step < 120 && hit(y)) {
+      const hit = (yy) =>
+        placedRects.some((rect) => overlaps(rect, { x, y: yy, w: CARD_W, h }));
+      while (step < 240 && hit(y)) {
         step += 1;
         y = preferY + (direction < 0 ? -step : step) * ROW;
         if (y < 36) y = preferY + step * ROW;
       }
-      // If still blocked at this x, nudge right into free air rather than stack.
-      let xx = x;
-      if (hit(y, xx)) {
-        for (let nudge = 1; nudge <= 24 && hit(y, xx); nudge += 1) {
-          xx = x + nudge * 18;
-        }
-      }
-      positions[id] = { x: xx, y, w: CARD_W, h, main };
+      positions[id] = { x, y, w: CARD_W, h, main };
       placedRects.push(positions[id]);
     };
 
@@ -872,22 +904,12 @@ if (!hit || !hit.href) return label;
         kids.forEach(walk);
       };
       walk(rootId);
-      const siblingOrdinal = {};
       order.forEach((id) => {
         const parentId = model.layoutParent[id];
-        const yearX = xOfYear(years[id] && years[id].year);
+        const yearX = Math.max(PAD_X, xOfYear(years[id] && years[id].year));
         const parent = parentId && positions[parentId] && seen.has(parentId) ? positions[parentId] : null;
-        let x = parent ? Math.max(yearX, parent.x + MIN_DX) : yearX;
-        // Fan siblings sharing a parent so long vertical cubics are less likely
-        // to thread the whole stack — still the same curve rule for every edge.
-        if (parentId) {
-          const n = siblingOrdinal[parentId] || 0;
-          siblingOrdinal[parentId] = n + 1;
-          const fan = ((n % 2 === 0 ? 1 : -1) * Math.ceil(n / 2)) * 56;
-          x = Math.max(PAD_X, x + fan);
-        }
-        const prefer = parent ? parent.y : originY;
-        put(id, prefer, x, main, 1);
+        const prefer = parent ? parent.y + ROW : originY;
+        put(id, prefer, yearX, main, 1);
       });
       return seen;
     };
@@ -914,7 +936,7 @@ if (!hit || !hit.href) return label;
     Object.entries(model.sideOf).forEach(([id, childId]) => {
       if (!positions[childId] || !mainSeen.has(childId)) return;
       const child = positions[childId];
-      const x = Math.max(PAD_X, Math.min(xOfYear(years[id] && years[id].year), child.x - MIN_DX));
+      const x = Math.max(PAD_X, xOfYear(years[id] && years[id].year));
       put(id, Math.max(36, child.y - ROW), x, true, -1);
     });
 
@@ -930,44 +952,30 @@ if (!hit || !hit.href) return label;
     Object.entries(model.sideOf).forEach(([id, childId]) => {
       if (positions[id] || !positions[childId]) return;
       const child = positions[childId];
-      const x = Math.max(PAD_X, Math.min(xOfYear(years[id] && years[id].year), child.x - MIN_DX));
+      const x = Math.max(PAD_X, xOfYear(years[id] && years[id].year));
       put(id, Math.max(36, child.y - ROW), x, !!child.main, -1);
     });
 
-    // Enforce a minimum gap between cards (vertical first, then horizontal).
-    // Same rule for every pair — no named-pair exceptions.
+    // Overlaps only: stack vertically. Never shift a card off its timeline year.
     const resolveCardGaps = () => {
       const MIN_COL_GAP = Math.max(CARD_GAP_Y, 52);
-      for (let round = 0; round < 36; round += 1) {
+      for (let round = 0; round < 48; round += 1) {
         let moved = false;
         const ids = Object.keys(positions);
         for (let i = 0; i < ids.length; i += 1) {
           for (let j = i + 1; j < ids.length; j += 1) {
             const a = positions[ids[i]];
             const b = positions[ids[j]];
+            if (!overlaps(a, b)) continue;
             const aMid = a.y + a.h / 2;
             const bMid = b.y + b.h / 2;
-            const xOverlap = a.x < b.x + b.w && a.x + a.w > b.x;
-            if (xOverlap) {
-              const upper = aMid <= bMid ? a : b;
-              const lower = aMid <= bMid ? b : a;
-              const need = upper.y + upper.h + MIN_COL_GAP;
-              if (lower.y < need) {
-                lower.y = need;
-                moved = true;
-              }
-              continue;
+            const upper = aMid <= bMid ? a : b;
+            const lower = aMid <= bMid ? b : a;
+            const need = upper.y + upper.h + MIN_COL_GAP;
+            if (lower.y < need) {
+              lower.y = need;
+              moved = true;
             }
-            const gapBox = {
-              x: a.x - CARD_GAP_X / 2,
-              y: a.y - CARD_GAP_Y / 2,
-              w: a.w + CARD_GAP_X,
-              h: a.h + CARD_GAP_Y,
-            };
-            if (!overlaps(gapBox, b) && !overlaps(a, b)) continue;
-            const right = a.x <= b.x ? b : a;
-            right.x += Math.max(28, CARD_GAP_X);
-            moved = true;
           }
         }
         if (!moved) break;
@@ -975,54 +983,19 @@ if (!hit || !hit.href) return label;
     };
     resolveCardGaps();
 
-    // Continuity / jalon cards (including reach) keep the seat placeTree gave them —
-    // same parent→year layout as every other card. `reach` only adds the onward edge.
+    // Continuity / jalon cards keep the seat placeTree gave them on their year.
+    // Long edges stay long: do not pull endpoints horizontally off the timeline.
 
-    // Shorten very long edges by gently pulling both endpoints toward each other
-    // (same rule for every non-union edge). Keeps connected cards nearer without
-    // a reach-only seat.
-    {
-      const MAX_EDGE = Math.max(MIN_DX * 2.0, ROW * 7);
-      for (let round = 0; round < 8; round += 1) {
-        let moved = false;
-        edgeList(model, positions)
-          .filter((edge) => edge.kind !== "union")
-          .forEach((edge) => {
-            const a = positions[edge.from];
-            const b = positions[edge.to];
-            if (!a || !b) return;
-            const acx = a.x + a.w / 2;
-            const acy = a.y + a.h / 2;
-            const bcx = b.x + b.w / 2;
-            const bcy = b.y + b.h / 2;
-            const dist = Math.hypot(bcx - acx, bcy - acy);
-            if (dist <= MAX_EDGE) return;
-            const pull = Math.min(0.22, (dist - MAX_EDGE) / dist);
-            const othersOf = (id) =>
-              Object.entries(positions)
-                .filter(([key]) => key !== id)
-                .map(([, rect]) => rect);
-            const tryMove = (card, id, dx, dy) => {
-              const nx = Math.max(PAD_X, card.x + dx);
-              const ny = Math.max(36, card.y + dy);
-              const trial = { x: nx, y: ny, w: card.w, h: card.h };
-              if (othersOf(id).some((rect) => overlaps(rect, trial, 0, 0))) return false;
-              card.x = nx;
-              card.y = ny;
-              return true;
-            };
-            const dx = (bcx - acx) * pull;
-            const dy = (bcy - acy) * pull;
-            if (tryMove(a, edge.from, dx, dy)) moved = true;
-            if (tryMove(b, edge.to, -dx, -dy)) moved = true;
-          });
-        if (!moved) break;
-        resolveCardGaps();
-      }
-    }
-
-    // Clear cubic×card crossings by moving cards only (same curve rule everywhere).
+    // Clear cubic×card crossings by moving cards vertically only (x stays on year).
     clearPathCrossings(positions, model, resolveCardGaps);
+
+    // Re-pin every card to its timeline year in case path clearing drifted x.
+    Object.keys(positions).forEach((id) => {
+      const year = years[id] && years[id].year;
+      if (year == null) return;
+      positions[id].x = Math.max(PAD_X, xOfYear(year));
+    });
+    resolveCardGaps();
 
     return { positions, bandTop: others.length ? bandTop : null, inMain: mainSeen };
   }
@@ -1145,19 +1118,15 @@ if (!hit || !hit.href) return label;
           if (!overlaps(a, b, 0, 0)) continue;
           const aMid = a.y + a.h / 2;
           const bMid = b.y + b.h / 2;
-          if (a.x < b.x + b.w && a.x + a.w > b.x) {
-            const lower = aMid <= bMid ? b : a;
-            const upper = aMid <= bMid ? a : b;
-            lower.y = upper.y + upper.h + CARD_GAP_Y;
-          } else {
-            const rightCard = a.x <= b.x ? b : a;
-            rightCard.x += CARD_GAP_X;
-          }
+          const lower = aMid <= bMid ? b : a;
+          const upper = aMid <= bMid ? a : b;
+          lower.y = upper.y + upper.h + CARD_GAP_Y;
           moved = true;
         }
       }
       return moved;
     };
+    // Vertical seats only: timeline x stays fixed for every card.
     const spiralClear = (maxRing) => {
       let moved = false;
       const routes = buildRoutes();
@@ -1169,25 +1138,19 @@ if (!hit || !hit.href) return label;
         let best = null;
         let bestHits = before;
         let bestCost = Infinity;
+        const stepY = Math.max(ROW / 2, CARD_GAP_Y + 6);
         for (let ring = 1; ring <= maxRing; ring += 1) {
-          const stepX = CARD_GAP_X + 4;
-          const stepY = Math.max(ROW / 2, CARD_GAP_Y + 6);
-          const coords = [];
-          for (let dx = -ring; dx <= ring; dx += 1) {
-            coords.push({ x: originX + dx * stepX, y: originY - ring * stepY });
-            coords.push({ x: originX + dx * stepX, y: originY + ring * stepY });
-          }
-          for (let dy = -ring + 1; dy <= ring - 1; dy += 1) {
-            coords.push({ x: originX - ring * stepX, y: originY + dy * stepY });
-            coords.push({ x: originX + ring * stepX, y: originY + dy * stepY });
-          }
+          const coords = [
+            { x: originX, y: originY - ring * stepY },
+            { x: originX, y: originY + ring * stepY },
+          ];
           for (let c = 0; c < coords.length; c += 1) {
-            const xx = Math.max(PAD_X, coords[c].x);
+            const xx = originX;
             const yy = Math.max(36, coords[c].y);
             const hits = hitCount(id, { x: xx, y: yy, w: card.w, h: card.h }, routes);
             if (hits > bestHits) continue;
             if (hits === bestHits && hits === before) continue;
-            const cost = Math.abs(xx - originX) + Math.abs(yy - originY);
+            const cost = Math.abs(yy - originY);
             if (hits < bestHits || (hits === bestHits && cost < bestCost)) {
               bestHits = hits;
               bestCost = cost;
@@ -1214,8 +1177,7 @@ if (!hit || !hit.href) return label;
     for (let round = 0; round < 24; round += 1) {
       if (!spiralClear(42)) break;
     }
-    // Residual blockers: step off any remaining hit (all route modes), preferring
-    // a nearby seat. Same rule for every card; travel capped so we never park far away.
+    // Residual blockers: step vertically only so timeline x stays fixed.
     for (let pass = 0; pass < 14; pass += 1) {
       const routes = buildRoutes();
       let moved = false;
@@ -1227,44 +1189,21 @@ if (!hit || !hit.href) return label;
         if (!offenders.length) return;
         const originX = card.x;
         const originY = card.y;
-        let minX = Infinity;
-        let maxX = -Infinity;
-        offenders.forEach((item) => {
-          const r = item.route;
-          minX = Math.min(minX, r.p0.x, r.p1.x, r.p2.x, r.p3.x);
-          maxX = Math.max(maxX, r.p0.x, r.p1.x, r.p2.x, r.p3.x);
-        });
-        const gap = PATH_PAD * 2 + 12;
-        const r0 = offenders[0].route;
-        const vx = r0.p3.x - r0.p0.x;
-        const vy = r0.p3.y - r0.p0.y;
-        const len = Math.hypot(vx, vy) || 1;
-        const px = -vy / len;
-        const py = vx / len;
         const candidates = [];
-        for (let step = 1; step <= 20; step += 1) {
-          const d = step * (CARD_GAP_X + 6);
+        for (let step = 1; step <= 28; step += 1) {
           const dy = step * (CARD_GAP_Y + 8);
           candidates.push(
-            { x: originX + px * d, y: originY + py * d },
-            { x: originX - px * d, y: originY - py * d },
-            { x: originX + d, y: originY },
-            { x: originX - d, y: originY },
             { x: originX, y: originY + dy },
             { x: originX, y: originY - dy }
           );
         }
-        candidates.push(
-          { x: Math.max(PAD_X, minX - gap - card.w), y: originY },
-          { x: maxX + gap, y: originY }
-        );
         let best = null;
         let bestHits = offenders.length;
         let bestCost = Infinity;
         candidates.forEach((seat) => {
-          const xx = Math.max(PAD_X, seat.x);
+          const xx = originX;
           const yy = Math.max(36, seat.y);
-          const travel = Math.abs(xx - originX) + Math.abs(yy - originY);
+          const travel = Math.abs(yy - originY);
           if (travel > MIN_DX * 3.5) return;
           const trial = { x: xx, y: yy, w: card.w, h: card.h };
           const still = offenders.filter((item) => routeHitsCard(item.route, trial, PATH_PAD).hit).length;
@@ -1404,14 +1343,20 @@ if (!hit || !hit.href) return label;
         if (ev.key === "Enter" || ev.key === " ") open(ev);
       });
     };
+    const tagEdgeEnds = (el, fromId, toId) => {
+      el.dataset.edgeFrom = fromId;
+      el.dataset.edgeTo = toId;
+    };
     drawnEdges.forEach((edge) => {
       const a = geom[edge.from];
       const b2 = geom[edge.to];
+      if (!a || !b2) return;
       const route = routeBetween(a, b2);
       const { x1, y1, x2, y2, cx1, cx2, d, labelAt } = route;
       const path = document.createElementNS("http://www.w3.org/2000/svg", "path");
       path.setAttribute("d", d);
       path.setAttribute("fill", "none");
+      tagEdgeEnds(path, edge.from, edge.to);
       if (edge.kind === "union") {
         // Marriage between two full cards: a solid double line in muted gold, distinct from the parent-child lines.
         path.setAttribute("stroke", "#b8922f");
@@ -1423,9 +1368,12 @@ if (!hit || !hit.href) return label;
         inner.setAttribute("stroke", "#f7f5f0");
         inner.setAttribute("stroke-width", "2");
         inner.setAttribute("class", "edge-marriage-inner");
+        tagEdgeEnds(inner, edge.from, edge.to);
         if (dimmed(edge.from, query) && dimmed(edge.to, query)) {
           path.setAttribute("opacity", "0.18");
+          path.dataset.revealOpacity = "0.18";
           inner.setAttribute("opacity", "0.18");
+          inner.dataset.revealOpacity = "0.18";
         }
         svg.appendChild(path);
         svg.appendChild(inner);
@@ -1437,7 +1385,10 @@ if (!hit || !hit.href) return label;
         if (style.dash) path.setAttribute("stroke-dasharray", style.dash);
       }
       const fade = dimmed(edge.from, query) && dimmed(edge.to, query);
-      if (fade) path.setAttribute("opacity", "0.18");
+      if (fade) {
+        path.setAttribute("opacity", "0.18");
+        path.dataset.revealOpacity = "0.18";
+      }
       const onSpine = SPINE.includes(edge.from) && SPINE.includes(edge.to);
       if (onSpine) {
         path.setAttribute("class", `${path.getAttribute("class") || ""} edge-spine`.trim());
@@ -1455,6 +1406,7 @@ if (!hit || !hit.href) return label;
         hit.setAttribute("stroke-width", "16");
         hit.setAttribute("class", "edge-bridge-hit");
         hit.dataset.bridgeId = bridgeId;
+        tagEdgeEnds(hit, edge.from, edge.to);
         bindBridgeEdge(hit, bridgeId);
         svg.appendChild(hit);
       }
@@ -1538,7 +1490,11 @@ if (!hit || !hit.href) return label;
         label.setAttribute("y", String(placed.y));
         label.setAttribute("class", bridgeId ? "edge-label edge-label-bridge" : "edge-label");
         if (bridgeId && caption.length > 18) label.style.fontSize = "11px";
-        if (fade) label.setAttribute("opacity", "0.25");
+        if (fade) {
+          label.setAttribute("opacity", "0.25");
+          label.dataset.revealOpacity = "0.25";
+        }
+        tagEdgeEnds(label, edge.from, edge.to);
         label.textContent = tr(caption);
         if (bridgeId) bindBridgeEdge(label, bridgeId);
         svg.appendChild(label);
@@ -1561,6 +1517,7 @@ if (!hit || !hit.href) return label;
       const g = geom[id];
       const wrap = document.createElement("div");
       wrap.className = "hz-node";
+      wrap.dataset.id = id;
       wrap.style.left = `${g.x}px`;
       wrap.style.top = `${g.y}px`;
       wrap.style.width = `${CARD_W}px`;
@@ -1583,6 +1540,84 @@ if (!hit || !hit.href) return label;
       }
       stage.appendChild(wrap);
     });
+    scheduleTreeReveal();
+  }
+
+  function prefersReducedMotion() {
+    return typeof matchMedia === "function" && matchMedia("(prefers-reduced-motion: reduce)").matches;
+  }
+
+  /** Reveal cards left→right (timeline order); edges follow once both ends are visible. */
+  function scheduleTreeReveal() {
+    if (treeRevealTimer) {
+      clearTimeout(treeRevealTimer);
+      treeRevealTimer = null;
+    }
+    const nodes = [...stage.querySelectorAll(".hz-node")];
+    const edgeParts = [...stage.querySelectorAll(".tree-svg [data-edge-from]")];
+    if (treeRevealDone || prefersReducedMotion() || !nodes.length) {
+      treeRevealDone = true;
+      stage.classList.remove("is-revealing");
+      nodes.forEach((node) => node.classList.remove("tree-pending", "tree-in"));
+      edgeParts.forEach((el) => el.classList.remove("tree-edge-pending", "tree-edge-in"));
+      return;
+    }
+    treeRevealDone = true;
+    stage.classList.add("is-revealing");
+    nodes
+      .slice()
+      .sort((a, b) => {
+        const ax = parseFloat(a.style.left) || 0;
+        const bx = parseFloat(b.style.left) || 0;
+        if (ax !== bx) return ax - bx;
+        return (parseFloat(a.style.top) || 0) - (parseFloat(b.style.top) || 0);
+      })
+      .forEach((node) => {
+        node.classList.add("tree-pending");
+        node.classList.remove("tree-in");
+      });
+    edgeParts.forEach((el) => {
+      el.classList.add("tree-edge-pending");
+      el.classList.remove("tree-edge-in");
+    });
+    const ordered = [...stage.querySelectorAll(".hz-node.tree-pending")].sort((a, b) => {
+      const ax = parseFloat(a.style.left) || 0;
+      const bx = parseFloat(b.style.left) || 0;
+      if (ax !== bx) return ax - bx;
+      return (parseFloat(a.style.top) || 0) - (parseFloat(b.style.top) || 0);
+    });
+    const revealed = new Set();
+    const STEP_MS = 14;
+    const EDGE_LAG_MS = 40;
+    let index = 0;
+    const revealEdgesFor = () => {
+      edgeParts.forEach((el) => {
+        if (!el.classList.contains("tree-edge-pending")) return;
+        const fromId = el.dataset.edgeFrom;
+        const toId = el.dataset.edgeTo;
+        if (!revealed.has(fromId) || !revealed.has(toId)) return;
+        el.classList.remove("tree-edge-pending");
+        window.setTimeout(() => el.classList.add("tree-edge-in"), EDGE_LAG_MS);
+      });
+    };
+    const tick = () => {
+      if (index >= ordered.length) {
+        treeRevealTimer = null;
+        window.setTimeout(() => stage.classList.remove("is-revealing"), 500);
+        return;
+      }
+      const node = ordered[index];
+      index += 1;
+      node.classList.remove("tree-pending");
+      node.classList.add("tree-in");
+      const id = node.dataset.id;
+      if (id) {
+        revealed.add(id);
+        revealEdgesFor();
+      }
+      treeRevealTimer = window.setTimeout(tick, STEP_MS);
+    };
+    treeRevealTimer = window.setTimeout(tick, 40);
   }
 
   function renderTree() {
@@ -1603,6 +1638,7 @@ if (!hit || !hit.href) return label;
     );
     if (selectedId) selectPerson(selectedId, false);
     else if (byId["henry-aix-1225"]) selectPerson("henry-aix-1225", false);
+    paintNeighbourHighlight(selectedId);
   }
 
   function eventLine(mark, value, extra) {
@@ -1668,9 +1704,71 @@ if (!hit || !hit.href) return label;
     return `<p class="section-title">${title}</p><ul class="rel-list">${items}</ul>`;
   }
 
+  function directNeighbourIds(id) {
+    const out = new Set([id]);
+    if (!id) return out;
+    stage.querySelectorAll("[data-edge-from]").forEach((el) => {
+      const fromId = el.dataset.edgeFrom;
+      const toId = el.dataset.edgeTo;
+      if (fromId === id && toId) out.add(toId);
+      if (toId === id && fromId) out.add(fromId);
+    });
+    const bridge = bridgeById[id];
+    if (bridge) {
+      if (bridge.from) out.add(bridge.from);
+      if (bridge.to) out.add(bridge.to);
+      if (bridge.near) out.add(bridge.near);
+    }
+    const person = byId[id];
+    if (person) {
+      (person.parents || []).forEach((pid) => out.add(pid));
+      spouseIds(person).forEach((sid) => out.add(sid));
+      (data.people || []).forEach((other) => {
+        if ((other.parents || []).includes(id)) out.add(other.id);
+        if ((other.spouses || []).includes(id)) out.add(other.id);
+      });
+      (data.bridges || []).forEach((item) => {
+        if (item.from === id || item.to === id || item.near === id) out.add(item.id);
+      });
+    }
+    // Host card that carries this id as a spouse/kin chip.
+    stage.querySelectorAll(".hz-node").forEach((node) => {
+      const hostId = node.dataset.id;
+      if (!hostId || hostId === id) return;
+      if (node.querySelector(`[data-id="${id}"]`)) {
+        out.add(hostId);
+        out.add(id);
+      }
+    });
+    return out;
+  }
+
+  function paintNeighbourHighlight(id) {
+    if (!stage) return;
+    if (!neighbourFocusActive || !id) {
+      stage.classList.remove("is-neighbour-focus");
+      stage.querySelectorAll(".is-neighbour").forEach((el) => el.classList.remove("is-neighbour"));
+      stage.querySelectorAll(".is-neighbour-edge").forEach((el) => el.classList.remove("is-neighbour-edge"));
+      return;
+    }
+    const neighbours = directNeighbourIds(id);
+    stage.classList.add("is-neighbour-focus");
+    stage.querySelectorAll(".hz-node").forEach((node) => {
+      const ids = [node.dataset.id, ...[...node.querySelectorAll("[data-id]")].map((el) => el.dataset.id)].filter(Boolean);
+      node.classList.toggle("is-neighbour", ids.some((nid) => neighbours.has(nid)));
+    });
+    stage.querySelectorAll("[data-edge-from]").forEach((el) => {
+      const fromId = el.dataset.edgeFrom;
+      const toId = el.dataset.edgeTo;
+      const direct = fromId === id || toId === id;
+      el.classList.toggle("is-neighbour-edge", direct);
+    });
+  }
+
   function selectBridge(bridge, scrollDrawer) {
     selectedId = bridge.id;
     if (location.hash.replace(/^#/, "") !== bridge.id) history.replaceState(null, "", `#${bridge.id}`);
+    if (scrollDrawer) neighbourFocusActive = true;
     stage.querySelectorAll(".person-card, .bridge-card").forEach((card) => {
       card.setAttribute("aria-selected", String(card.dataset.id === bridge.id));
     });
@@ -1679,6 +1777,7 @@ if (!hit || !hit.href) return label;
       el.classList.toggle("is-selected", on);
       el.setAttribute("aria-selected", String(on));
     });
+    paintNeighbourHighlight(bridge.id);
     const from = byId[bridge.from];
     const to = byId[bridge.to];
     const isTie = TIE_KINDS.has(bridge.kind) || TIE_KINDS.has(bridge.status);
@@ -1747,6 +1846,7 @@ if (!hit || !hit.href) return label;
     if (!p) return;
     selectedId = id;
     if (location.hash.replace(/^#/, "") !== id) history.replaceState(null, "", `#${id}`);
+    if (scrollDrawer) neighbourFocusActive = true;
     stage.querySelectorAll(".person-card, .bridge-card").forEach((card) => {
       card.setAttribute("aria-selected", String(card.dataset.id === id));
     });
@@ -1754,6 +1854,7 @@ if (!hit || !hit.href) return label;
       el.classList.remove("is-selected");
       el.setAttribute("aria-selected", "false");
     });
+    paintNeighbourHighlight(id);
 
     const parents = (p.parentLinks || [])
       .map((link) => {
