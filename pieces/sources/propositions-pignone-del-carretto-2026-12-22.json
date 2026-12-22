@@ -1,0 +1,6832 @@
+{
+ "branch": {
+  "id": "pignone-del-carretto",
+  "label": "Pignone del Carretto (Provence, Naples, princes d'Alessandria)",
+  "color": "#3b6ea5",
+  "note": "Maison d'origine provençale, venue à Naples avec Charles Ier d'Anjou en 1266 en la personne de Giacomo di Campagnola, dit Pignone. Patrice napolitain du siège de Montagna, marquis d'Oriolo dès 1558, princes d'Alessandria dès 1653, marquis de Lupara. Armes : d'azur à la fasce d'or accompagnée de cinq pommes de pin d'or."
+ },
+ "people": [
+  {
+   "id": "pignone-giacomo-campagnola",
+   "given": "Giacomo",
+   "family": "Pignone",
+   "particle": "",
+   "birth": "",
+   "death": "vers 1326",
+   "place": "Provence, puis Naples, Abruzzes, Terre de Bari",
+   "sex": "M",
+   "branch": "pignone-del-carretto",
+   "occupation": "Noble milite provençal venu avec Charles Ier d'Anjou ; capitaine de Montereale, d'Amatrice et de Brescia ; maréchal en Romanie ; justicier des Abruzzes et de la Terre de Bari ; seigneur d'Ortona, Carreto, Colle Pagano et Marsicello",
+   "summary": "Giacomo di Campagnola, dit Pignone, est la souche de la maison Pignone. Noble milite provençal, il passe à Naples avec Charles Ier d'Anjou en 1266. Valet du roi, puis chevalier, il gouverne Montereale, Amatrice et Accumoli, commande le peuple de Brescia en 1272, conduit comme maréchal l'armée royale en Romanie en 1280, puis administre les Abruzzes et la Terre de Bari. Il reçoit le tiers d'Ortona avec Carreto, la moitié de Colle Pagano et Marsicello. Ses descendants portent son surnom, Pignone, et ses armes, d'azur à la fasce d'or accompagnée de cinq pommes de pin d'or.",
+   "tags": [
+    "souche provençale",
+    "Provence",
+    "Charles Ier d'Anjou",
+    "1266",
+    "Carreto"
+   ],
+   "parents": [],
+   "spouses": [
+    "pignone-margherita-braghini"
+   ],
+   "children": [
+    "pignone-roberto",
+    "pignone-pietro-fils-giacomo",
+    "pignone-bernardo"
+   ],
+   "sources": [
+    "Genmarenostrum, PIGNONE",
+    "nobili-napoletani.it, Famiglia Pignone",
+    "Spreti, Enciclopedia storico-nobiliare italiana, vol. V",
+    "Registri della Cancelleria Angioina ricostruiti, Accademia Pontaniana, 1269-1294"
+   ],
+   "parentLinks": [],
+   "aliases": [
+    "Giacomo di Campagnola dit Pignone",
+    "Iacobus de Campaniola",
+    "Giacomino di Campagnola"
+   ],
+   "layoutYear": 1266
+  },
+  {
+   "id": "pignone-margherita-braghini",
+   "given": "Margherita",
+   "family": "da Braghini",
+   "particle": "",
+   "birth": "",
+   "death": "",
+   "place": "France",
+   "sex": "F",
+   "branch": "pignone-del-carretto",
+   "occupation": "Noble dame française ; épouse de Giacomo di Campagnola, dit Pignone",
+   "summary": "Margherita da Braghini.",
+   "tags": [],
+   "parents": [],
+   "spouses": [
+    "pignone-giacomo-campagnola"
+   ],
+   "children": [
+    "pignone-roberto",
+    "pignone-pietro-fils-giacomo",
+    "pignone-bernardo"
+   ],
+   "sources": [
+    "Genmarenostrum, PIGNONE"
+   ],
+   "parentLinks": []
+  },
+  {
+   "id": "pignone-roberto",
+   "given": "Roberto",
+   "family": "Pignone",
+   "particle": "",
+   "birth": "",
+   "death": "après 1326",
+   "place": "Abruzzes, Nocera, Naples",
+   "sex": "M",
+   "branch": "pignone-del-carretto",
+   "occupation": "2e seigneur d'Ortona, Carreto, Colle Pagano et Marsicello ; seigneur de Li Galli ; patrice napolitain du siège de Porto",
+   "summary": "Roberto Pignone, fils de Giacomo, succède à son père dans les seigneuries d'Ortona, Carreto, Colle Pagano et Marsicello, et tient Li Galli près de Nocera. Il suit Charles, duc de Calabre, en Toscane en 1320, et siège au patriciat napolitain du siège de Porto.",
+   "tags": [],
+   "parents": [
+    "pignone-giacomo-campagnola",
+    "pignone-margherita-braghini"
+   ],
+   "spouses": [
+    "pignone-giovanna-mazza"
+   ],
+   "children": [
+    "pignone-benedetto",
+    "pignone-arimanno-1415"
+   ],
+   "sources": [
+    "Genmarenostrum, PIGNONE"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-giacomo-campagnola",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE"
+    },
+    {
+     "id": "pignone-margherita-braghini",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE"
+    }
+   ],
+   "layoutYear": 1320
+  },
+  {
+   "id": "pignone-giovanna-mazza",
+   "given": "Giovanna",
+   "family": "Mazza",
+   "particle": "",
+   "birth": "",
+   "death": "",
+   "place": "Salerne",
+   "sex": "F",
+   "branch": "pignone-del-carretto",
+   "occupation": "Noble dame de Salerne ; épouse de Roberto Pignone",
+   "summary": "Giovanna Mazza.",
+   "tags": [],
+   "parents": [],
+   "spouses": [
+    "pignone-roberto"
+   ],
+   "children": [
+    "pignone-benedetto",
+    "pignone-arimanno-1415"
+   ],
+   "sources": [
+    "Genmarenostrum, PIGNONE"
+   ],
+   "parentLinks": []
+  },
+  {
+   "id": "pignone-pietro-fils-giacomo",
+   "given": "Pietro",
+   "family": "Pignone",
+   "particle": "",
+   "birth": "",
+   "death": "",
+   "place": "Naples",
+   "sex": "M",
+   "branch": "pignone-del-carretto",
+   "occupation": "Fils de Giacomo di Campagnola, dit Pignone",
+   "summary": "Pietro Pignone.",
+   "tags": [],
+   "parents": [
+    "pignone-giacomo-campagnola",
+    "pignone-margherita-braghini"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-giacomo-campagnola",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE"
+    },
+    {
+     "id": "pignone-margherita-braghini",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE"
+    }
+   ]
+  },
+  {
+   "id": "pignone-bernardo",
+   "given": "Bernardo",
+   "family": "Pignone",
+   "particle": "",
+   "birth": "",
+   "death": "",
+   "place": "Naples",
+   "sex": "M",
+   "branch": "pignone-del-carretto",
+   "occupation": "Fils de Giacomo di Campagnola, dit Pignone",
+   "summary": "Bernardo Pignone.",
+   "tags": [],
+   "parents": [
+    "pignone-giacomo-campagnola",
+    "pignone-margherita-braghini"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-giacomo-campagnola",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE"
+    },
+    {
+     "id": "pignone-margherita-braghini",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE"
+    }
+   ]
+  },
+  {
+   "id": "pignone-rostaino",
+   "given": "Rostaino",
+   "family": "Pignone",
+   "particle": "",
+   "birth": "",
+   "death": "",
+   "place": "Castellana",
+   "sex": "M",
+   "branch": "pignone-del-carretto",
+   "occupation": "Reçoit de Charles II d'Anjou la baillie de la terre de Castellana (1290)",
+   "summary": "Rostaino Pignone reçoit en 1290, du roi Charles II d'Anjou, la baillie de la terre de Castellana.",
+   "tags": [],
+   "parents": [],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "nobili-napoletani.it, Famiglia Pignone",
+    "Spreti, Enciclopedia storico-nobiliare italiana, vol. V"
+   ],
+   "parentLinks": [],
+   "dateDisplay": "1290",
+   "layoutYear": 1290
+  },
+  {
+   "id": "pignone-federico-1328",
+   "given": "Federico",
+   "family": "Pignone",
+   "particle": "",
+   "birth": "",
+   "death": "",
+   "place": "France / Naples",
+   "sex": "M",
+   "branch": "pignone-del-carretto",
+   "occupation": "Maître de camp du roi de France Charles le Bel",
+   "summary": "Federico Pignone, maître de camp du roi de France Charles le Bel, épouse en 1328 Lucrezia Sanseverino.",
+   "tags": [],
+   "parents": [],
+   "spouses": [
+    "pignone-lucrezia-sanseverino"
+   ],
+   "children": [],
+   "sources": [
+    "nobili-napoletani.it, Famiglia Pignone"
+   ],
+   "parentLinks": [],
+   "dateDisplay": "marié en 1328",
+   "layoutYear": 1328
+  },
+  {
+   "id": "pignone-lucrezia-sanseverino",
+   "given": "Lucrezia",
+   "family": "Sanseverino",
+   "particle": "",
+   "birth": "",
+   "death": "",
+   "place": "Naples",
+   "sex": "F",
+   "branch": "pignone-del-carretto",
+   "occupation": "Épouse de Federico Pignone (1328)",
+   "summary": "Lucrezia Sanseverino.",
+   "tags": [],
+   "parents": [],
+   "spouses": [
+    "pignone-federico-1328"
+   ],
+   "children": [],
+   "sources": [
+    "nobili-napoletani.it, Famiglia Pignone"
+   ],
+   "parentLinks": []
+  },
+  {
+   "id": "pignone-benedetto",
+   "given": "Benedetto",
+   "family": "Pignone",
+   "particle": "",
+   "birth": "",
+   "death": "",
+   "place": "Naples",
+   "sex": "M",
+   "branch": "pignone-del-carretto",
+   "occupation": "Patrice napolitain ; maître rational de la Grande Cour (1409)",
+   "summary": "Benedetto Pignone, fils de Roberto, seigneur de biens féodaux et patrice napolitain, est maître rational de la Grande Cour en 1409. Sa sépulture de 1420 se voit encore à Naples.",
+   "tags": [],
+   "parents": [
+    "pignone-roberto",
+    "pignone-giovanna-mazza"
+   ],
+   "spouses": [
+    "pignone-pandella-calanda"
+   ],
+   "children": [
+    "pignone-ludovico-1450"
+   ],
+   "sources": [
+    "Genmarenostrum, PIGNONE",
+    "nobili-napoletani.it, Famiglia Pignone"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-roberto",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE"
+    },
+    {
+     "id": "pignone-giovanna-mazza",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE"
+    }
+   ],
+   "layoutYear": 1409
+  },
+  {
+   "id": "pignone-pandella-calanda",
+   "given": "Pandella",
+   "family": "Calanda",
+   "particle": "",
+   "birth": "",
+   "death": "",
+   "place": "Naples",
+   "sex": "F",
+   "branch": "pignone-del-carretto",
+   "occupation": "Épouse de Benedetto Pignone",
+   "summary": "Pandella Calanda.",
+   "tags": [],
+   "parents": [],
+   "spouses": [
+    "pignone-benedetto"
+   ],
+   "children": [
+    "pignone-ludovico-1450"
+   ],
+   "sources": [
+    "Genmarenostrum, PIGNONE"
+   ],
+   "parentLinks": []
+  },
+  {
+   "id": "pignone-arimanno-1415",
+   "given": "Arimanno",
+   "family": "Pignone",
+   "particle": "",
+   "birth": "",
+   "death": "1415",
+   "place": "Naples",
+   "sex": "M",
+   "branch": "pignone-del-carretto",
+   "occupation": "Patrice napolitain ; chevalier de la Compagnie de la Leonessa",
+   "summary": "Arimanno Pignone, fils de Roberto, patrice napolitain et chevalier de la Compagnie de la Leonessa, meurt en 1415 et repose à Santa Maria del Principio, à Naples.",
+   "tags": [],
+   "parents": [
+    "pignone-roberto",
+    "pignone-giovanna-mazza"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE",
+    "nobili-napoletani.it, Famiglia Pignone"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-roberto",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE"
+    },
+    {
+     "id": "pignone-giovanna-mazza",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE"
+    }
+   ]
+  },
+  {
+   "id": "pignone-luigi-1432",
+   "given": "Luigi",
+   "family": "Pignone",
+   "particle": "",
+   "birth": "",
+   "death": "",
+   "place": "Cosenza",
+   "sex": "M",
+   "branch": "pignone-del-carretto",
+   "occupation": "Reçoit 25 ducats pour la réparation de la tour dite De Cornu (1432)",
+   "summary": "Le 5 octobre 1432, à Cosenza, le roi Louis III ordonne de payer à Luigi Pignone vingt-cinq ducats pour la réparation de la tour dite De Cornu.",
+   "tags": [],
+   "parents": [],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Registri della Cancelleria Angioina ricostruiti, vol. 34 (Louis III), n° 628"
+   ],
+   "parentLinks": [],
+   "dateDisplay": "1432",
+   "layoutYear": 1432
+  },
+  {
+   "id": "pignone-ludovico-1450",
+   "given": "Ludovico",
+   "family": "Pignone",
+   "particle": "",
+   "birth": "",
+   "death": "1450",
+   "place": "Naples",
+   "sex": "M",
+   "branch": "pignone-del-carretto",
+   "occupation": "Patrice napolitain du siège de Montagna ; chevalier de la Compagnie de la Leonessa",
+   "summary": "Ludovico Pignone, fils de Benedetto, patrice napolitain du siège de Montagna et chevalier de la Leonessa, meurt en 1450 et repose à Santa Maria del Principio, à Naples.",
+   "tags": [],
+   "parents": [
+    "pignone-benedetto",
+    "pignone-pandella-calanda"
+   ],
+   "spouses": [
+    "pignone-margotta-ballo"
+   ],
+   "children": [
+    "pignone-pietro-d1"
+   ],
+   "sources": [
+    "Genmarenostrum, PIGNONE"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-benedetto",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE"
+    },
+    {
+     "id": "pignone-pandella-calanda",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE"
+    }
+   ]
+  },
+  {
+   "id": "pignone-margotta-ballo",
+   "given": "Margotta",
+   "family": "de Ballo",
+   "particle": "de",
+   "birth": "",
+   "death": "",
+   "place": "Naples",
+   "sex": "F",
+   "branch": "pignone-del-carretto",
+   "occupation": "Épouse de Ludovico Pignone",
+   "summary": "Margotta de Ballo.",
+   "tags": [],
+   "parents": [],
+   "spouses": [
+    "pignone-ludovico-1450"
+   ],
+   "children": [
+    "pignone-pietro-d1"
+   ],
+   "sources": [
+    "Genmarenostrum, PIGNONE"
+   ],
+   "parentLinks": []
+  },
+  {
+   "id": "pignone-pietro-d1",
+   "given": "Pietro",
+   "family": "Pignone",
+   "particle": "",
+   "birth": "",
+   "death": "",
+   "place": "Naples",
+   "sex": "M",
+   "branch": "pignone-del-carretto",
+   "occupation": "Patrice napolitain",
+   "summary": "Pietro Pignone.",
+   "tags": [],
+   "parents": [
+    "pignone-ludovico-1450",
+    "pignone-margotta-ballo"
+   ],
+   "spouses": [
+    "pignone-banella",
+    "pignone-mariella-valle"
+   ],
+   "children": [
+    "pignone-aurelio"
+   ],
+   "sources": [
+    "Genmarenostrum, PIGNONE"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-ludovico-1450",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE"
+    },
+    {
+     "id": "pignone-margotta-ballo",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE"
+    }
+   ]
+  },
+  {
+   "id": "pignone-banella",
+   "given": "Banella",
+   "family": "",
+   "particle": "",
+   "birth": "",
+   "death": "",
+   "place": "Naples",
+   "sex": "F",
+   "branch": "pignone-del-carretto",
+   "occupation": "Première épouse de Pietro Pignone",
+   "summary": "Banella .",
+   "tags": [],
+   "parents": [],
+   "spouses": [
+    "pignone-pietro-d1"
+   ],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE"
+   ],
+   "parentLinks": []
+  },
+  {
+   "id": "pignone-mariella-valle",
+   "given": "Mariella",
+   "family": "della Valle",
+   "particle": "",
+   "birth": "",
+   "death": "",
+   "place": "Naples",
+   "sex": "F",
+   "branch": "pignone-del-carretto",
+   "occupation": "Seconde épouse de Pietro Pignone",
+   "summary": "Mariella della Valle.",
+   "tags": [],
+   "parents": [],
+   "spouses": [
+    "pignone-pietro-d1"
+   ],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE"
+   ],
+   "parentLinks": []
+  },
+  {
+   "id": "pignone-pietro-1495",
+   "given": "Pietro",
+   "family": "Pignone",
+   "particle": "",
+   "birth": "",
+   "death": "",
+   "place": "Naples",
+   "sex": "M",
+   "branch": "pignone-del-carretto",
+   "occupation": "Porte l'étendard du siège de Montagna à la cavalcade de Ferdinand II (1495)",
+   "summary": "En 1495, Pietro Pignone porte l'étendard du siège de Montagna lors de la cavalcade du roi Ferdinand II d'Aragon dans Naples.",
+   "tags": [],
+   "parents": [],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "nobili-napoletani.it, Famiglia Pignone"
+   ],
+   "parentLinks": [],
+   "dateDisplay": "1495",
+   "layoutYear": 1495
+  },
+  {
+   "id": "pignone-aurelio",
+   "given": "Aurelio",
+   "family": "Pignone",
+   "particle": "",
+   "birth": "",
+   "death": "",
+   "place": "Naples",
+   "sex": "M",
+   "branch": "pignone-del-carretto",
+   "occupation": "Patrice napolitain ; élu du siège de Montagna (1535)",
+   "summary": "Aurelio Pignone, patrice napolitain, est élu du siège de Montagna le 25 novembre 1535, jour où il rend hommage à l'empereur Charles Quint dans Naples.",
+   "tags": [],
+   "parents": [
+    "pignone-pietro-d1"
+   ],
+   "spouses": [
+    "pignone-maria-ep-aurelio",
+    "pignone-cecilia-orsini"
+   ],
+   "children": [
+    "pignone-pietro-f1",
+    "pignone-giovanni-antonio",
+    "pignone-prospero",
+    "pignone-marcello-1522",
+    "pignone-giovanni-francesco",
+    "pignone-giovanni-detto-francesco",
+    "pignone-livia",
+    "pignone-luisa-azzia"
+   ],
+   "sources": [
+    "Genmarenostrum, PIGNONE",
+    "nobili-napoletani.it, Famiglia Pignone"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-pietro-d1",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE"
+    }
+   ],
+   "layoutYear": 1535
+  },
+  {
+   "id": "pignone-maria-ep-aurelio",
+   "given": "Maria",
+   "family": "",
+   "particle": "",
+   "birth": "",
+   "death": "",
+   "place": "Naples",
+   "sex": "F",
+   "branch": "pignone-del-carretto",
+   "occupation": "Première épouse d'Aurelio Pignone",
+   "summary": "Maria .",
+   "tags": [],
+   "parents": [],
+   "spouses": [
+    "pignone-aurelio"
+   ],
+   "children": [
+    "pignone-pietro-f1"
+   ],
+   "sources": [
+    "Genmarenostrum, PIGNONE"
+   ],
+   "parentLinks": []
+  },
+  {
+   "id": "pignone-cecilia-orsini",
+   "given": "Cecilia",
+   "family": "Orsini",
+   "particle": "",
+   "birth": "",
+   "death": "",
+   "place": "Naples",
+   "sex": "F",
+   "branch": "pignone-del-carretto",
+   "occupation": "Des comtes de Manoppello ; seconde épouse d'Aurelio Pignone",
+   "summary": "Cecilia Orsini.",
+   "tags": [],
+   "parents": [],
+   "spouses": [
+    "pignone-aurelio"
+   ],
+   "children": [
+    "pignone-marcello-1522",
+    "pignone-giovanni-francesco",
+    "pignone-luisa-azzia"
+   ],
+   "sources": [
+    "Genmarenostrum, PIGNONE",
+    "nobili-napoletani.it, Famiglia Pignone"
+   ],
+   "parentLinks": []
+  },
+  {
+   "id": "pignone-pietro-f1",
+   "given": "Pietro",
+   "family": "Pignone",
+   "particle": "",
+   "birth": "",
+   "death": "",
+   "place": "Naples",
+   "sex": "M",
+   "branch": "pignone-del-carretto",
+   "occupation": "Patrice napolitain ; auteur d'une branche éteinte au milieu du XVIIe siècle",
+   "summary": "Pietro Pignone.",
+   "tags": [],
+   "parents": [
+    "pignone-aurelio",
+    "pignone-maria-ep-aurelio"
+   ],
+   "spouses": [
+    "pignone-ippolita-caracciolo"
+   ],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-aurelio",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE"
+    },
+    {
+     "id": "pignone-maria-ep-aurelio",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE"
+    }
+   ]
+  },
+  {
+   "id": "pignone-ippolita-caracciolo",
+   "given": "Ippolita",
+   "family": "Caracciolo",
+   "particle": "",
+   "birth": "",
+   "death": "",
+   "place": "Naples",
+   "sex": "F",
+   "branch": "pignone-del-carretto",
+   "occupation": "Fille de Marino Ier Caracciolo, marquis de Bucchanico ; épouse de Pietro Pignone",
+   "summary": "Ippolita Caracciolo.",
+   "tags": [],
+   "parents": [],
+   "spouses": [
+    "pignone-pietro-f1"
+   ],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE"
+   ],
+   "parentLinks": []
+  },
+  {
+   "id": "pignone-giovanni-antonio",
+   "given": "Giovanni Antonio",
+   "family": "Pignone",
+   "particle": "",
+   "birth": "",
+   "death": "",
+   "place": "Naples",
+   "sex": "M",
+   "branch": "pignone-del-carretto",
+   "occupation": "Patrice napolitain ; chevalier de Malte",
+   "summary": "Giovanni Antonio Pignone.",
+   "tags": [],
+   "parents": [
+    "pignone-aurelio"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-aurelio",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE"
+    }
+   ]
+  },
+  {
+   "id": "pignone-prospero",
+   "given": "Prospero",
+   "family": "Pignone",
+   "particle": "",
+   "birth": "",
+   "death": "",
+   "place": "Naples",
+   "sex": "M",
+   "branch": "pignone-del-carretto",
+   "occupation": "Chevalier de Jérusalem, défenseur de Malte ; ambassadeur auprès du Saint-Siège (1571)",
+   "summary": "Prospero Pignone, patrice napolitain et chevalier de Jérusalem, défend Malte contre les Turcs et représente son ordre comme ambassadeur auprès du Saint-Siège en 1571.",
+   "tags": [
+    "Malte"
+   ],
+   "parents": [
+    "pignone-aurelio"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE",
+    "nobili-napoletani.it, Famiglia Pignone"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-aurelio",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE"
+    }
+   ]
+  },
+  {
+   "id": "pignone-marcello-1522",
+   "given": "Marcello",
+   "family": "Pignone",
+   "particle": "",
+   "birth": "1522",
+   "death": "août 1567",
+   "place": "Naples, Cosenza, Oriolo",
+   "sex": "M",
+   "branch": "pignone-del-carretto",
+   "occupation": "Docteur en droit ; président de la Regia Camera della Sommaria ; régent du Conseil collatéral (1556) ; 1er marquis d'Oriolo (1558)",
+   "summary": "Marcello Pignone, fils d'Aurelio et de Cecilia Orsini, docteur en droit, siège parmi les présidents de la Regia Camera della Sommaria, puis comme régent du Conseil collatéral en 1556 et du Conseil suprême d'Italie en 1558. Il achète le 1er juillet 1552 le fief d'Oriolo avec Montegiordano, et devient le 16 avril 1558 premier marquis d'Oriolo.",
+   "tags": [
+    "Oriolo",
+    "1558"
+   ],
+   "parents": [
+    "pignone-aurelio",
+    "pignone-cecilia-orsini"
+   ],
+   "spouses": [
+    "pignone-fulvia-lignana"
+   ],
+   "children": [
+    "pignone-lelio-1641",
+    "pignone-arimondo",
+    "pignone-costanza-g3",
+    "pignone-ottavio-g4",
+    "pignone-alessandro-g5",
+    "pignone-alvina",
+    "pignone-lucrezia-capecelatro",
+    "pignone-pietro-naturel"
+   ],
+   "sources": [
+    "Genmarenostrum, PIGNONE",
+    "nobili-napoletani.it, Famiglia Pignone",
+    "Wikipédia italien, Alessandria del Carretto"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-aurelio",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE"
+    },
+    {
+     "id": "pignone-cecilia-orsini",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE"
+    }
+   ]
+  },
+  {
+   "id": "pignone-fulvia-lignana",
+   "given": "Fulvia",
+   "family": "Lignana Gattinara",
+   "particle": "",
+   "birth": "",
+   "death": "",
+   "place": "Naples",
+   "sex": "F",
+   "branch": "pignone-del-carretto",
+   "occupation": "Fille d'Antonio Lignana Gattinara, comte de Castro et grand chancelier du royaume ; épouse de Marcello Pignone",
+   "summary": "Fulvia Lignana Gattinara.",
+   "tags": [],
+   "parents": [],
+   "spouses": [
+    "pignone-marcello-1522"
+   ],
+   "children": [
+    "pignone-lelio-1641"
+   ],
+   "sources": [
+    "Genmarenostrum, PIGNONE"
+   ],
+   "parentLinks": []
+  },
+  {
+   "id": "pignone-giovanni-francesco",
+   "given": "Giovanni Francesco",
+   "family": "Pignone",
+   "particle": "",
+   "birth": "",
+   "death": "",
+   "place": "Naples",
+   "sex": "M",
+   "branch": "pignone-del-carretto",
+   "occupation": "Patrice napolitain ; monument funèbre à Naples",
+   "summary": "Giovanni Francesco Pignone.",
+   "tags": [],
+   "parents": [
+    "pignone-aurelio",
+    "pignone-cecilia-orsini"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE",
+    "nobili-napoletani.it, Famiglia Pignone"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-aurelio",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE"
+    },
+    {
+     "id": "pignone-cecilia-orsini",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE"
+    }
+   ]
+  },
+  {
+   "id": "pignone-giovanni-detto-francesco",
+   "given": "Giovanni dit Francesco",
+   "family": "Pignone",
+   "particle": "",
+   "birth": "",
+   "death": "",
+   "place": "Naples",
+   "sex": "M",
+   "branch": "pignone-del-carretto",
+   "occupation": "Patrice napolitain",
+   "summary": "Giovanni dit Francesco Pignone.",
+   "tags": [],
+   "parents": [
+    "pignone-aurelio"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-aurelio",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE"
+    }
+   ]
+  },
+  {
+   "id": "pignone-livia",
+   "given": "Livia",
+   "family": "Pignone",
+   "particle": "",
+   "birth": "",
+   "death": "",
+   "place": "Naples",
+   "sex": "F",
+   "branch": "pignone-del-carretto",
+   "occupation": "Fille d'Aurelio ; épouse d'Ettore Fieramosca, comte de Mignano",
+   "summary": "Livia Pignone.",
+   "tags": [],
+   "parents": [
+    "pignone-aurelio"
+   ],
+   "spouses": [
+    "pignone-ettore-fieramosca"
+   ],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-aurelio",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE"
+    }
+   ]
+  },
+  {
+   "id": "pignone-ettore-fieramosca",
+   "given": "Ettore",
+   "family": "Fieramosca",
+   "particle": "",
+   "birth": "",
+   "death": "",
+   "place": "Naples",
+   "sex": "M",
+   "branch": "pignone-del-carretto",
+   "occupation": "Comte de Mignano ; époux de Livia Pignone",
+   "summary": "Ettore Fieramosca.",
+   "tags": [],
+   "parents": [],
+   "spouses": [
+    "pignone-livia"
+   ],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE"
+   ],
+   "parentLinks": []
+  },
+  {
+   "id": "pignone-luisa-azzia",
+   "given": "Luisa",
+   "family": "Pignone",
+   "particle": "",
+   "birth": "",
+   "death": "",
+   "place": "Naples",
+   "sex": "F",
+   "branch": "pignone-del-carretto",
+   "occupation": "Fille d'Aurelio et de Cecilia Orsini ; épouse de Giovanni Battista d'Azzia, marquis de la Terza",
+   "summary": "Luisa Pignone.",
+   "tags": [],
+   "parents": [
+    "pignone-aurelio",
+    "pignone-cecilia-orsini"
+   ],
+   "spouses": [
+    "pignone-gb-azzia"
+   ],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-aurelio",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE"
+    },
+    {
+     "id": "pignone-cecilia-orsini",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE"
+    }
+   ]
+  },
+  {
+   "id": "pignone-gb-azzia",
+   "given": "Giovanni Battista",
+   "family": "d'Azzia",
+   "particle": "d'",
+   "birth": "",
+   "death": "",
+   "place": "Naples",
+   "sex": "M",
+   "branch": "pignone-del-carretto",
+   "occupation": "Marquis de la Terza ; époux de Luisa Pignone",
+   "summary": "Giovanni Battista d'Azzia.",
+   "tags": [],
+   "parents": [],
+   "spouses": [
+    "pignone-luisa-azzia"
+   ],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE"
+   ],
+   "parentLinks": []
+  },
+  {
+   "id": "pignone-lelio-1641",
+   "given": "Lelio",
+   "family": "Pignone",
+   "particle": "",
+   "birth": "",
+   "death": "14 août 1641",
+   "place": "Naples, Oriolo",
+   "sex": "M",
+   "branch": "pignone-del-carretto",
+   "occupation": "2e marquis d'Oriolo dès 1567 ; patrice napolitain",
+   "summary": "Lelio Pignone, dit Lelio Leone, fils de Marcello, est deuxième marquis d'Oriolo dès 1567. Il épouse Costanza di Sangro del Carretto, fille d'Ippolita del Carretto des marquis de Finale. Leurs descendants prennent le double nom de Pignone del Carretto.",
+   "tags": [
+    "del Carretto"
+   ],
+   "parents": [
+    "pignone-marcello-1522",
+    "pignone-fulvia-lignana"
+   ],
+   "spouses": [
+    "pignone-costanza-sangro-carretto"
+   ],
+   "children": [
+    "pignone-alessandro-i",
+    "pignone-maria-1589",
+    "pignone-ippolita-fille-lelio"
+   ],
+   "sources": [
+    "Genmarenostrum, PIGNONE",
+    "nobili-napoletani.it, Famiglia Pignone"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-marcello-1522",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE"
+    },
+    {
+     "id": "pignone-fulvia-lignana",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE"
+    }
+   ],
+   "aliases": [
+    "Lelio Leone Pignone"
+   ]
+  },
+  {
+   "id": "pignone-costanza-sangro-carretto",
+   "given": "Costanza",
+   "family": "di Sangro del Carretto",
+   "particle": "",
+   "birth": "",
+   "death": "",
+   "place": "Naples",
+   "sex": "F",
+   "branch": "pignone-del-carretto",
+   "occupation": "Fille de Giovanni Francesco Ier di Sangro, prince de Sansevero, et d'Ippolita del Carretto des marquis de Finale ; épouse de Lelio Pignone",
+   "summary": "Costanza di Sangro del Carretto, fille de Giovanni Francesco Ier, prince de Sansevero, et d'Ippolita del Carretto des marquis de Finale, épouse Lelio Pignone, marquis d'Oriolo. Par elle, le nom et les droits des Del Carretto passent à la descendance, qui devient Pignone del Carretto.",
+   "tags": [
+    "del Carretto",
+    "Finale"
+   ],
+   "parents": [],
+   "spouses": [
+    "pignone-lelio-1641"
+   ],
+   "children": [
+    "pignone-alessandro-i",
+    "pignone-maria-1589",
+    "pignone-ippolita-fille-lelio"
+   ],
+   "sources": [
+    "Genmarenostrum, PIGNONE",
+    "nobili-napoletani.it, Famiglia Pignone",
+    "Wikipédia italien, Del Carretto"
+   ],
+   "parentLinks": [],
+   "dateDisplay": "mariée en 1580"
+  },
+  {
+   "id": "pignone-arimondo",
+   "given": "Arimondo",
+   "family": "Pignone",
+   "particle": "",
+   "birth": "",
+   "death": "",
+   "place": "Naples",
+   "sex": "M",
+   "branch": "pignone-del-carretto",
+   "occupation": "Patrice napolitain ; religieux",
+   "summary": "Arimondo Pignone.",
+   "tags": [],
+   "parents": [
+    "pignone-marcello-1522"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-marcello-1522",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE"
+    }
+   ]
+  },
+  {
+   "id": "pignone-costanza-g3",
+   "given": "Costanza",
+   "family": "Pignone",
+   "particle": "",
+   "birth": "",
+   "death": "",
+   "place": "Naples",
+   "sex": "F",
+   "branch": "pignone-del-carretto",
+   "occupation": "Fille de Marcello Pignone",
+   "summary": "Costanza Pignone.",
+   "tags": [],
+   "parents": [
+    "pignone-marcello-1522"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-marcello-1522",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE"
+    }
+   ]
+  },
+  {
+   "id": "pignone-alessandro-g5",
+   "given": "Alessandro",
+   "family": "Pignone",
+   "particle": "",
+   "birth": "",
+   "death": "",
+   "place": "Naples",
+   "sex": "M",
+   "branch": "pignone-del-carretto",
+   "occupation": "Patrice napolitain",
+   "summary": "Alessandro Pignone.",
+   "tags": [],
+   "parents": [
+    "pignone-marcello-1522"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-marcello-1522",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE"
+    }
+   ]
+  },
+  {
+   "id": "pignone-alvina",
+   "given": "Alvina",
+   "family": "Pignone",
+   "particle": "",
+   "birth": "",
+   "death": "",
+   "place": "Naples",
+   "sex": "F",
+   "branch": "pignone-del-carretto",
+   "occupation": "Fille de Marcello Pignone",
+   "summary": "Alvina Pignone.",
+   "tags": [],
+   "parents": [
+    "pignone-marcello-1522"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-marcello-1522",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE"
+    }
+   ]
+  },
+  {
+   "id": "pignone-ottavio-g4",
+   "given": "Ottavio",
+   "family": "Pignone",
+   "particle": "",
+   "birth": "",
+   "death": "",
+   "place": "Naples",
+   "sex": "M",
+   "branch": "pignone-del-carretto",
+   "occupation": "Patrice napolitain ; auteur de la branche cadette",
+   "summary": "Ottavio Pignone.",
+   "tags": [],
+   "parents": [
+    "pignone-marcello-1522"
+   ],
+   "spouses": [
+    "pignone-anna-orsini"
+   ],
+   "children": [
+    "pignone-emilio-1590",
+    "pignone-eleonora-1591",
+    "pignone-antonia-1595",
+    "pignone-eleonora-1597",
+    "pignone-marcello-h5",
+    "pignone-virginia-orsini",
+    "pignone-francesco-1602"
+   ],
+   "sources": [
+    "Genmarenostrum, PIGNONE"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-marcello-1522",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE"
+    }
+   ]
+  },
+  {
+   "id": "pignone-anna-orsini",
+   "given": "Anna",
+   "family": "Orsini",
+   "particle": "",
+   "birth": "",
+   "death": "",
+   "place": "Naples",
+   "sex": "F",
+   "branch": "pignone-del-carretto",
+   "occupation": "Fille de Scipione Orsini, 5e comte de Pacentro ; épouse d'Ottavio Pignone",
+   "summary": "Anna Orsini.",
+   "tags": [],
+   "parents": [],
+   "spouses": [
+    "pignone-ottavio-g4"
+   ],
+   "children": [
+    "pignone-emilio-1590"
+   ],
+   "sources": [
+    "Genmarenostrum, PIGNONE"
+   ],
+   "parentLinks": []
+  },
+  {
+   "id": "pignone-lucrezia-capecelatro",
+   "given": "Lucrezia",
+   "family": "Pignone",
+   "particle": "",
+   "birth": "",
+   "death": "",
+   "place": "Naples",
+   "sex": "F",
+   "branch": "pignone-del-carretto",
+   "occupation": "Fille de Marcello ; épouse d'Annibale Capecelatro, seigneur de Nevano (1589)",
+   "summary": "Lucrezia Pignone.",
+   "tags": [],
+   "parents": [
+    "pignone-marcello-1522"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-marcello-1522",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE"
+    }
+   ]
+  },
+  {
+   "id": "pignone-pietro-naturel",
+   "given": "Pietro",
+   "family": "Pignone",
+   "particle": "",
+   "birth": "",
+   "death": "",
+   "place": "Naples",
+   "sex": "M",
+   "branch": "pignone-del-carretto",
+   "occupation": "Fils naturel de Marcello",
+   "summary": "Pietro Pignone.",
+   "tags": [],
+   "parents": [
+    "pignone-marcello-1522"
+   ],
+   "spouses": [],
+   "children": [
+    "pignone-francesco-1637"
+   ],
+   "sources": [
+    "Genmarenostrum, PIGNONE"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-marcello-1522",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE"
+    }
+   ]
+  },
+  {
+   "id": "pignone-francesco-1637",
+   "given": "Francesco",
+   "family": "Pignone",
+   "particle": "",
+   "birth": "",
+   "death": "1637",
+   "place": "Oriolo",
+   "sex": "M",
+   "branch": "pignone-del-carretto",
+   "occupation": "Agent à Oriolo du marquis Alessandro Pignone del Carretto",
+   "summary": "Francesco Pignone.",
+   "tags": [],
+   "parents": [
+    "pignone-pietro-naturel"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-pietro-naturel",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE"
+    }
+   ]
+  },
+  {
+   "id": "pignone-maria-1589",
+   "given": "Maria",
+   "family": "Pignone del Carretto",
+   "particle": "",
+   "birth": "13 juillet 1589",
+   "death": "",
+   "place": "Naples",
+   "sex": "F",
+   "branch": "pignone-del-carretto",
+   "occupation": "Fille de Lelio ; épouse de son cousin Emilio Pignone (1618)",
+   "summary": "Maria Pignone del Carretto.",
+   "tags": [],
+   "parents": [
+    "pignone-lelio-1641",
+    "pignone-costanza-sangro-carretto"
+   ],
+   "spouses": [
+    "pignone-emilio-1590"
+   ],
+   "children": [
+    "pignone-ottavio-1693"
+   ],
+   "sources": [
+    "Genmarenostrum, PIGNONE"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-lelio-1641",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE"
+    },
+    {
+     "id": "pignone-costanza-sangro-carretto",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE"
+    }
+   ]
+  },
+  {
+   "id": "pignone-ippolita-fille-lelio",
+   "given": "Ippolita",
+   "family": "Pignone del Carretto",
+   "particle": "",
+   "birth": "",
+   "death": "",
+   "place": "Naples",
+   "sex": "F",
+   "branch": "pignone-del-carretto",
+   "occupation": "Fille de Lelio",
+   "summary": "Ippolita Pignone del Carretto.",
+   "tags": [],
+   "parents": [
+    "pignone-lelio-1641",
+    "pignone-costanza-sangro-carretto"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-lelio-1641",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE"
+    },
+    {
+     "id": "pignone-costanza-sangro-carretto",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE"
+    }
+   ]
+  },
+  {
+   "id": "pignone-emilio-1590",
+   "given": "Emilio",
+   "family": "Pignone",
+   "particle": "",
+   "birth": "18 avril 1590",
+   "death": "",
+   "place": "Naples",
+   "sex": "M",
+   "branch": "pignone-del-carretto",
+   "occupation": "Patrice napolitain",
+   "summary": "Emilio Pignone.",
+   "tags": [],
+   "parents": [
+    "pignone-ottavio-g4",
+    "pignone-anna-orsini"
+   ],
+   "spouses": [
+    "pignone-maria-1589"
+   ],
+   "children": [
+    "pignone-ottavio-1693"
+   ],
+   "sources": [
+    "Genmarenostrum, PIGNONE"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-ottavio-g4",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE"
+    },
+    {
+     "id": "pignone-anna-orsini",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE"
+    }
+   ]
+  },
+  {
+   "id": "pignone-eleonora-1591",
+   "given": "Eleonora",
+   "family": "Pignone",
+   "particle": "",
+   "birth": "30 novembre 1591",
+   "death": "",
+   "place": "Naples",
+   "sex": "F",
+   "branch": "pignone-del-carretto",
+   "occupation": "Fille d'Ottavio",
+   "summary": "Eleonora Pignone.",
+   "tags": [],
+   "parents": [
+    "pignone-ottavio-g4"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-ottavio-g4",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE"
+    }
+   ]
+  },
+  {
+   "id": "pignone-antonia-1595",
+   "given": "Antonia",
+   "family": "Pignone",
+   "particle": "",
+   "birth": "14 juin 1595",
+   "death": "",
+   "place": "Naples",
+   "sex": "F",
+   "branch": "pignone-del-carretto",
+   "occupation": "Moniale à Santa Maria Donna Romita dès 1621",
+   "summary": "Antonia Pignone.",
+   "tags": [],
+   "parents": [
+    "pignone-ottavio-g4"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-ottavio-g4",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE"
+    }
+   ]
+  },
+  {
+   "id": "pignone-eleonora-1597",
+   "given": "Eleonora",
+   "family": "Pignone",
+   "particle": "",
+   "birth": "1597",
+   "death": "",
+   "place": "Naples",
+   "sex": "F",
+   "branch": "pignone-del-carretto",
+   "occupation": "Moniale à Santa Maria Donna Romita dès 1621",
+   "summary": "Eleonora Pignone.",
+   "tags": [],
+   "parents": [
+    "pignone-ottavio-g4"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-ottavio-g4",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE"
+    }
+   ]
+  },
+  {
+   "id": "pignone-marcello-h5",
+   "given": "Marcello",
+   "family": "Pignone",
+   "particle": "",
+   "birth": "",
+   "death": "",
+   "place": "Naples",
+   "sex": "M",
+   "branch": "pignone-del-carretto",
+   "occupation": "Patrice napolitain",
+   "summary": "Marcello Pignone.",
+   "tags": [],
+   "parents": [
+    "pignone-ottavio-g4"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-ottavio-g4",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE"
+    }
+   ]
+  },
+  {
+   "id": "pignone-francesco-1602",
+   "given": "Francesco",
+   "family": "Pignone",
+   "particle": "",
+   "birth": "14 octobre 1602",
+   "death": "",
+   "place": "Naples",
+   "sex": "M",
+   "branch": "pignone-del-carretto",
+   "occupation": "Patrice napolitain ; chevalier de Malte",
+   "summary": "Francesco Pignone.",
+   "tags": [],
+   "parents": [
+    "pignone-ottavio-g4"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-ottavio-g4",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE"
+    }
+   ]
+  },
+  {
+   "id": "pignone-virginia-orsini",
+   "given": "Virginia",
+   "family": "Pignone",
+   "particle": "",
+   "birth": "",
+   "death": "",
+   "place": "Naples",
+   "sex": "F",
+   "branch": "pignone-del-carretto",
+   "occupation": "Fille d'Ottavio ; épouse d'Ottavio Orsini, des comtes de Pacentro",
+   "summary": "Virginia Pignone.",
+   "tags": [],
+   "parents": [
+    "pignone-ottavio-g4"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-ottavio-g4",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE"
+    }
+   ]
+  },
+  {
+   "id": "pignone-alessandro-i",
+   "given": "Alessandro Ier",
+   "family": "Pignone del Carretto",
+   "particle": "",
+   "birth": "vers 1585",
+   "death": "27 octobre 1656",
+   "place": "Naples, Oriolo, Alessandria (Calabre), Caserte",
+   "sex": "M",
+   "branch": "pignone-del-carretto",
+   "occupation": "3e marquis d'Oriolo ; fondateur d'Alessandria (1632) ; 1er prince d'Alessandria (1653)",
+   "summary": "Alessandro Pignone del Carretto, fils de Lelio et de Costanza di Sangro del Carretto, est troisième marquis d'Oriolo. Il fonde en 1632 la ville d'Alessandria en Calabre, dont il devient premier prince par diplôme royal espagnol du 21 juin 1653, avec Farneto et Castroregio. Pendant la révolte de Masaniello, en 1647, il se retranche dans son château. Il meurt de la peste à Caserte en 1656.",
+   "tags": [
+    "princes d'Alessandria",
+    "1653"
+   ],
+   "parents": [
+    "pignone-lelio-1641",
+    "pignone-costanza-sangro-carretto"
+   ],
+   "spouses": [
+    "pignone-lucrezia-capecelatro-ep",
+    "pignone-ippolita-ramirez"
+   ],
+   "children": [
+    "pignone-lelio-a1",
+    "pignone-giuseppe-a2",
+    "pignone-costanza-a3",
+    "pignone-lelio-leone-1664",
+    "pignone-bernardino-1650",
+    "pignone-arimanno-a6",
+    "pignone-fulvia-a7",
+    "pignone-orsola-a8",
+    "pignone-andrea-a9",
+    "pignone-matteo-a10",
+    "pignone-giovanna-maria-a11",
+    "pignone-teresa-a12",
+    "pignone-angelo-a13",
+    "pignone-marcello-a14"
+   ],
+   "sources": [
+    "Genmarenostrum, PIGNONE DEL CARRETTO",
+    "nobili-napoletani.it, Famiglia Pignone",
+    "Wikipédia italien, Alessandria del Carretto"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-lelio-1641",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    },
+    {
+     "id": "pignone-costanza-sangro-carretto",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    }
+   ]
+  },
+  {
+   "id": "pignone-lucrezia-capecelatro-ep",
+   "given": "Lucrezia",
+   "family": "Capecelatro",
+   "particle": "",
+   "birth": "",
+   "death": "",
+   "place": "Naples",
+   "sex": "F",
+   "branch": "pignone-del-carretto",
+   "occupation": "Fille d'Annibale Capecelatro ; première épouse d'Alessandro Ier",
+   "summary": "Lucrezia Capecelatro.",
+   "tags": [],
+   "parents": [],
+   "spouses": [
+    "pignone-alessandro-i"
+   ],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE DEL CARRETTO",
+    "nobili-napoletani.it, Famiglia Pignone"
+   ],
+   "parentLinks": []
+  },
+  {
+   "id": "pignone-ippolita-ramirez",
+   "given": "Ippolita",
+   "family": "Ramirez de Montalvo",
+   "particle": "",
+   "birth": "",
+   "death": "1er novembre 1648",
+   "place": "Naples",
+   "sex": "F",
+   "branch": "pignone-del-carretto",
+   "occupation": "Fille de Bernardino Ramirez de Montalvo, marquis de San Giuliano ; seconde épouse d'Alessandro Ier (1626)",
+   "summary": "Ippolita Ramirez de Montalvo.",
+   "tags": [],
+   "parents": [],
+   "spouses": [
+    "pignone-alessandro-i"
+   ],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE DEL CARRETTO",
+    "nobili-napoletani.it, Famiglia Pignone"
+   ],
+   "parentLinks": []
+  },
+  {
+   "id": "pignone-lelio-leone-1664",
+   "given": "Lelio dit Lelio Leone",
+   "family": "Pignone del Carretto",
+   "particle": "",
+   "birth": "11 mars 1632",
+   "death": "17 août 1664",
+   "place": "Oriolo",
+   "sex": "M",
+   "branch": "pignone-del-carretto",
+   "occupation": "2e prince d'Alessandria ; 4e marquis d'Oriolo ; seigneur de Castroregio et Farneto",
+   "summary": "Lelio, dit Lelio Leone, fils d'Alessandro Ier, est deuxième prince d'Alessandria et quatrième marquis d'Oriolo. Il épouse en 1657 Maria Candida Brancaccio, fille du duc de Pontelandolfo.",
+   "tags": [],
+   "parents": [
+    "pignone-alessandro-i",
+    "pignone-ippolita-ramirez"
+   ],
+   "spouses": [
+    "pignone-maria-candida-brancaccio"
+   ],
+   "children": [
+    "pignone-alessandro-ii",
+    "pignone-porzia-b2",
+    "pignone-caterina-b3",
+    "pignone-domenico-carlo-b4"
+   ],
+   "sources": [
+    "Genmarenostrum, PIGNONE DEL CARRETTO",
+    "nobili-napoletani.it, Famiglia Pignone"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-alessandro-i",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    },
+    {
+     "id": "pignone-ippolita-ramirez",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    }
+   ],
+   "aliases": [
+    "Aurelio (nobili-napoletani)"
+   ]
+  },
+  {
+   "id": "pignone-lelio-a1",
+   "given": "Lelio",
+   "family": "Pignone del Carretto",
+   "particle": "",
+   "birth": "26 octobre 1628",
+   "death": "",
+   "place": "Naples",
+   "sex": "M",
+   "branch": "pignone-del-carretto",
+   "occupation": "Patrice napolitain",
+   "summary": "Lelio Pignone del Carretto.",
+   "tags": [],
+   "parents": [
+    "pignone-alessandro-i",
+    "pignone-ippolita-ramirez"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE DEL CARRETTO"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-alessandro-i",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    },
+    {
+     "id": "pignone-ippolita-ramirez",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    }
+   ]
+  },
+  {
+   "id": "pignone-giuseppe-a2",
+   "given": "Giuseppe",
+   "family": "Pignone del Carretto",
+   "particle": "",
+   "birth": "10 novembre 1629",
+   "death": "",
+   "place": "Naples",
+   "sex": "M",
+   "branch": "pignone-del-carretto",
+   "occupation": "Patrice napolitain",
+   "summary": "Giuseppe Pignone del Carretto.",
+   "tags": [],
+   "parents": [
+    "pignone-alessandro-i",
+    "pignone-ippolita-ramirez"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE DEL CARRETTO"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-alessandro-i",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    },
+    {
+     "id": "pignone-ippolita-ramirez",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    }
+   ]
+  },
+  {
+   "id": "pignone-costanza-a3",
+   "given": "Costanza",
+   "family": "Pignone del Carretto",
+   "particle": "",
+   "birth": "15 mars 1631",
+   "death": "",
+   "place": "Naples",
+   "sex": "F",
+   "branch": "pignone-del-carretto",
+   "occupation": "Moniale à Santa Patrizia dès 1650",
+   "summary": "Costanza Pignone del Carretto.",
+   "tags": [],
+   "parents": [
+    "pignone-alessandro-i",
+    "pignone-ippolita-ramirez"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE DEL CARRETTO"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-alessandro-i",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    },
+    {
+     "id": "pignone-ippolita-ramirez",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    }
+   ]
+  },
+  {
+   "id": "pignone-bernardino-1650",
+   "given": "Bernardino",
+   "family": "Pignone del Carretto",
+   "particle": "",
+   "birth": "16 février 1633",
+   "death": "9 novembre 1650",
+   "place": "Naples",
+   "sex": "M",
+   "branch": "pignone-del-carretto",
+   "occupation": "Patrice napolitain",
+   "summary": "Bernardino Pignone del Carretto.",
+   "tags": [],
+   "parents": [
+    "pignone-alessandro-i",
+    "pignone-ippolita-ramirez"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE DEL CARRETTO"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-alessandro-i",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    },
+    {
+     "id": "pignone-ippolita-ramirez",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    }
+   ]
+  },
+  {
+   "id": "pignone-arimanno-a6",
+   "given": "Arimanno",
+   "family": "Pignone del Carretto",
+   "particle": "",
+   "birth": "2 juin 1634",
+   "death": "",
+   "place": "Naples",
+   "sex": "M",
+   "branch": "pignone-del-carretto",
+   "occupation": "Patrice napolitain",
+   "summary": "Arimanno Pignone del Carretto.",
+   "tags": [],
+   "parents": [
+    "pignone-alessandro-i",
+    "pignone-ippolita-ramirez"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE DEL CARRETTO"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-alessandro-i",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    },
+    {
+     "id": "pignone-ippolita-ramirez",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    }
+   ]
+  },
+  {
+   "id": "pignone-fulvia-a7",
+   "given": "Fulvia",
+   "family": "Pignone del Carretto",
+   "particle": "",
+   "birth": "29 août 1635",
+   "death": "",
+   "place": "Naples",
+   "sex": "F",
+   "branch": "pignone-del-carretto",
+   "occupation": "Fille d'Alessandro Ier",
+   "summary": "Fulvia Pignone del Carretto.",
+   "tags": [],
+   "parents": [
+    "pignone-alessandro-i",
+    "pignone-ippolita-ramirez"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE DEL CARRETTO"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-alessandro-i",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    },
+    {
+     "id": "pignone-ippolita-ramirez",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    }
+   ]
+  },
+  {
+   "id": "pignone-orsola-a8",
+   "given": "Orsola",
+   "family": "Pignone del Carretto",
+   "particle": "",
+   "birth": "19 octobre 1636",
+   "death": "",
+   "place": "Naples",
+   "sex": "F",
+   "branch": "pignone-del-carretto",
+   "occupation": "Fille d'Alessandro Ier",
+   "summary": "Orsola Pignone del Carretto.",
+   "tags": [],
+   "parents": [
+    "pignone-alessandro-i",
+    "pignone-ippolita-ramirez"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE DEL CARRETTO"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-alessandro-i",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    },
+    {
+     "id": "pignone-ippolita-ramirez",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    }
+   ]
+  },
+  {
+   "id": "pignone-andrea-a9",
+   "given": "Andrea",
+   "family": "Pignone del Carretto",
+   "particle": "",
+   "birth": "7 janvier 1639",
+   "death": "",
+   "place": "Naples",
+   "sex": "M",
+   "branch": "pignone-del-carretto",
+   "occupation": "Patrice napolitain",
+   "summary": "Andrea Pignone del Carretto.",
+   "tags": [],
+   "parents": [
+    "pignone-alessandro-i",
+    "pignone-ippolita-ramirez"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE DEL CARRETTO"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-alessandro-i",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    },
+    {
+     "id": "pignone-ippolita-ramirez",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    }
+   ]
+  },
+  {
+   "id": "pignone-matteo-a10",
+   "given": "Matteo",
+   "family": "Pignone del Carretto",
+   "particle": "",
+   "birth": "20 décembre 1640",
+   "death": "",
+   "place": "Naples",
+   "sex": "M",
+   "branch": "pignone-del-carretto",
+   "occupation": "Patrice napolitain",
+   "summary": "Matteo Pignone del Carretto.",
+   "tags": [],
+   "parents": [
+    "pignone-alessandro-i",
+    "pignone-ippolita-ramirez"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE DEL CARRETTO"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-alessandro-i",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    },
+    {
+     "id": "pignone-ippolita-ramirez",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    }
+   ]
+  },
+  {
+   "id": "pignone-giovanna-maria-a11",
+   "given": "Giovanna Maria",
+   "family": "Pignone del Carretto",
+   "particle": "",
+   "birth": "22 février 1642",
+   "death": "",
+   "place": "Naples",
+   "sex": "F",
+   "branch": "pignone-del-carretto",
+   "occupation": "Fille d'Alessandro Ier",
+   "summary": "Giovanna Maria Pignone del Carretto.",
+   "tags": [],
+   "parents": [
+    "pignone-alessandro-i",
+    "pignone-ippolita-ramirez"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE DEL CARRETTO"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-alessandro-i",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    },
+    {
+     "id": "pignone-ippolita-ramirez",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    }
+   ]
+  },
+  {
+   "id": "pignone-teresa-a12",
+   "given": "Teresa",
+   "family": "Pignone del Carretto",
+   "particle": "",
+   "birth": "10 avril 1643",
+   "death": "30 mars 1650",
+   "place": "Naples",
+   "sex": "F",
+   "branch": "pignone-del-carretto",
+   "occupation": "Fille d'Alessandro Ier",
+   "summary": "Teresa Pignone del Carretto.",
+   "tags": [],
+   "parents": [
+    "pignone-alessandro-i",
+    "pignone-ippolita-ramirez"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE DEL CARRETTO"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-alessandro-i",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    },
+    {
+     "id": "pignone-ippolita-ramirez",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    }
+   ]
+  },
+  {
+   "id": "pignone-angelo-a13",
+   "given": "Angelo",
+   "family": "Pignone del Carretto",
+   "particle": "",
+   "birth": "10 avril 1647",
+   "death": "",
+   "place": "Naples",
+   "sex": "M",
+   "branch": "pignone-del-carretto",
+   "occupation": "Fils d'Alessandro Ier",
+   "summary": "Angelo Pignone del Carretto.",
+   "tags": [],
+   "parents": [
+    "pignone-alessandro-i",
+    "pignone-ippolita-ramirez"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE DEL CARRETTO"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-alessandro-i",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    },
+    {
+     "id": "pignone-ippolita-ramirez",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    }
+   ]
+  },
+  {
+   "id": "pignone-marcello-a14",
+   "given": "Marcello",
+   "family": "Pignone del Carretto",
+   "particle": "",
+   "birth": "",
+   "death": "",
+   "place": "Naples",
+   "sex": "M",
+   "branch": "pignone-del-carretto",
+   "occupation": "Patrice napolitain",
+   "summary": "Marcello Pignone del Carretto.",
+   "tags": [],
+   "parents": [
+    "pignone-alessandro-i",
+    "pignone-ippolita-ramirez"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE DEL CARRETTO"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-alessandro-i",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    },
+    {
+     "id": "pignone-ippolita-ramirez",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    }
+   ]
+  },
+  {
+   "id": "pignone-maria-candida-brancaccio",
+   "given": "Maria Candida",
+   "family": "Brancaccio",
+   "particle": "",
+   "birth": "23 septembre 1636",
+   "death": "21 octobre 1673",
+   "place": "Naples",
+   "sex": "F",
+   "branch": "pignone-del-carretto",
+   "occupation": "Fille de Carlo Brancaccio, 1er duc de Pontelandolfo ; épouse de Lelio Leone (1657)",
+   "summary": "Maria Candida Brancaccio.",
+   "tags": [],
+   "parents": [],
+   "spouses": [
+    "pignone-lelio-leone-1664"
+   ],
+   "children": [
+    "pignone-alessandro-ii",
+    "pignone-porzia-b2",
+    "pignone-caterina-b3",
+    "pignone-domenico-carlo-b4"
+   ],
+   "sources": [
+    "Genmarenostrum, PIGNONE DEL CARRETTO"
+   ],
+   "parentLinks": []
+  },
+  {
+   "id": "pignone-alessandro-ii",
+   "given": "Alessandro II",
+   "family": "Pignone del Carretto",
+   "particle": "",
+   "birth": "1er octobre 1658",
+   "death": "11 juillet 1730",
+   "place": "Oriolo",
+   "sex": "M",
+   "branch": "pignone-del-carretto",
+   "occupation": "3e prince d'Alessandria ; 5e marquis d'Oriolo ; duc de Pontelandolfo ; marquis de San Dano",
+   "summary": "Alessandro II, fils de Lelio Leone, est troisième prince d'Alessandria et cinquième marquis d'Oriolo, duc de Pontelandolfo dès 1673 et marquis de San Dano. Il épouse en 1681 Marianna de Quiroga y Faxardo.",
+   "tags": [],
+   "parents": [
+    "pignone-lelio-leone-1664",
+    "pignone-maria-candida-brancaccio"
+   ],
+   "spouses": [
+    "pignone-marianna-quiroga"
+   ],
+   "children": [
+    "pignone-ferdinando-1726",
+    "pignone-domenico-1726",
+    "pignone-francesca-sambiase"
+   ],
+   "sources": [
+    "Genmarenostrum, PIGNONE DEL CARRETTO",
+    "nobili-napoletani.it, Famiglia Pignone"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-lelio-leone-1664",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    },
+    {
+     "id": "pignone-maria-candida-brancaccio",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    }
+   ]
+  },
+  {
+   "id": "pignone-porzia-b2",
+   "given": "Porzia",
+   "family": "Pignone del Carretto",
+   "particle": "",
+   "birth": "9 avril 1661",
+   "death": "",
+   "place": "Naples",
+   "sex": "F",
+   "branch": "pignone-del-carretto",
+   "occupation": "Moniale à Donna Romita dès 1682",
+   "summary": "Porzia Pignone del Carretto.",
+   "tags": [],
+   "parents": [
+    "pignone-lelio-leone-1664",
+    "pignone-maria-candida-brancaccio"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE DEL CARRETTO"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-lelio-leone-1664",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    },
+    {
+     "id": "pignone-maria-candida-brancaccio",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    }
+   ]
+  },
+  {
+   "id": "pignone-caterina-b3",
+   "given": "Caterina",
+   "family": "Pignone del Carretto",
+   "particle": "",
+   "birth": "5 octobre 1662",
+   "death": "",
+   "place": "Naples",
+   "sex": "F",
+   "branch": "pignone-del-carretto",
+   "occupation": "Moniale à Donna Romita dès 1682",
+   "summary": "Caterina Pignone del Carretto.",
+   "tags": [],
+   "parents": [
+    "pignone-lelio-leone-1664",
+    "pignone-maria-candida-brancaccio"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE DEL CARRETTO"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-lelio-leone-1664",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    },
+    {
+     "id": "pignone-maria-candida-brancaccio",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    }
+   ]
+  },
+  {
+   "id": "pignone-domenico-carlo-b4",
+   "given": "Domenico Carlo",
+   "family": "Pignone del Carretto",
+   "particle": "",
+   "birth": "24 avril 1664",
+   "death": "",
+   "place": "Naples",
+   "sex": "M",
+   "branch": "pignone-del-carretto",
+   "occupation": "Prêtre",
+   "summary": "Domenico Carlo Pignone del Carretto.",
+   "tags": [],
+   "parents": [
+    "pignone-lelio-leone-1664",
+    "pignone-maria-candida-brancaccio"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE DEL CARRETTO"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-lelio-leone-1664",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    },
+    {
+     "id": "pignone-maria-candida-brancaccio",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    }
+   ]
+  },
+  {
+   "id": "pignone-marianna-quiroga",
+   "given": "Marianna",
+   "family": "de Quiroga y Faxardo",
+   "particle": "de",
+   "birth": "",
+   "death": "6 novembre 1729",
+   "place": "Naples",
+   "sex": "F",
+   "branch": "pignone-del-carretto",
+   "occupation": "Fille de Ferdinando, marquis de San Dano ; épouse d'Alessandro II (1681)",
+   "summary": "Marianna de Quiroga y Faxardo.",
+   "tags": [],
+   "parents": [],
+   "spouses": [
+    "pignone-alessandro-ii"
+   ],
+   "children": [
+    "pignone-ferdinando-1726",
+    "pignone-domenico-1726",
+    "pignone-francesca-sambiase"
+   ],
+   "sources": [
+    "Genmarenostrum, PIGNONE DEL CARRETTO"
+   ],
+   "parentLinks": []
+  },
+  {
+   "id": "pignone-ottavio-1693",
+   "given": "Ottavio",
+   "family": "Pignone",
+   "particle": "",
+   "birth": "",
+   "death": "10 février 1693",
+   "place": "Naples",
+   "sex": "M",
+   "branch": "pignone-del-carretto",
+   "occupation": "Patrice napolitain du siège de Montagna",
+   "summary": "Ottavio Pignone.",
+   "tags": [],
+   "parents": [
+    "pignone-emilio-1590",
+    "pignone-maria-1589"
+   ],
+   "spouses": [
+    "pignone-isabella-sersale"
+   ],
+   "children": [
+    "pignone-anna-maria-j1",
+    "pignone-porzia-j2",
+    "pignone-fulvia-j3",
+    "pignone-giuseppe-1739"
+   ],
+   "sources": [
+    "Genmarenostrum, PIGNONE",
+    "nobili-napoletani.it, Famiglia Pignone"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-emilio-1590",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE"
+    },
+    {
+     "id": "pignone-maria-1589",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE"
+    }
+   ]
+  },
+  {
+   "id": "pignone-isabella-sersale",
+   "given": "Isabella",
+   "family": "Sersale",
+   "particle": "",
+   "birth": "28 mai 1622",
+   "death": "",
+   "place": "Naples",
+   "sex": "F",
+   "branch": "pignone-del-carretto",
+   "occupation": "Fille de Francesco Sersale, baron de Sellia ; épouse d'Ottavio Pignone (1642)",
+   "summary": "Isabella Sersale.",
+   "tags": [],
+   "parents": [],
+   "spouses": [
+    "pignone-ottavio-1693"
+   ],
+   "children": [
+    "pignone-giuseppe-1739"
+   ],
+   "sources": [
+    "Genmarenostrum, PIGNONE",
+    "nobili-napoletani.it, Famiglia Pignone"
+   ],
+   "parentLinks": []
+  },
+  {
+   "id": "pignone-anna-maria-j1",
+   "given": "Anna Maria",
+   "family": "Pignone",
+   "particle": "",
+   "birth": "mai 1646",
+   "death": "",
+   "place": "Naples",
+   "sex": "F",
+   "branch": "pignone-del-carretto",
+   "occupation": "Fille d'Ottavio Pignone",
+   "summary": "Anna Maria Pignone.",
+   "tags": [],
+   "parents": [
+    "pignone-ottavio-1693",
+    "pignone-isabella-sersale"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-ottavio-1693",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE"
+    },
+    {
+     "id": "pignone-isabella-sersale",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE"
+    }
+   ]
+  },
+  {
+   "id": "pignone-porzia-j2",
+   "given": "Porzia",
+   "family": "Pignone",
+   "particle": "",
+   "birth": "27 août 1649",
+   "death": "",
+   "place": "Naples",
+   "sex": "F",
+   "branch": "pignone-del-carretto",
+   "occupation": "Fille d'Ottavio Pignone",
+   "summary": "Porzia Pignone.",
+   "tags": [],
+   "parents": [
+    "pignone-ottavio-1693",
+    "pignone-isabella-sersale"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-ottavio-1693",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE"
+    },
+    {
+     "id": "pignone-isabella-sersale",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE"
+    }
+   ]
+  },
+  {
+   "id": "pignone-fulvia-j3",
+   "given": "Fulvia",
+   "family": "Pignone",
+   "particle": "",
+   "birth": "16 mars 1656",
+   "death": "9 avril 1656",
+   "place": "Naples",
+   "sex": "F",
+   "branch": "pignone-del-carretto",
+   "occupation": "Fille d'Ottavio Pignone",
+   "summary": "Fulvia Pignone.",
+   "tags": [],
+   "parents": [
+    "pignone-ottavio-1693",
+    "pignone-isabella-sersale"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-ottavio-1693",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE"
+    },
+    {
+     "id": "pignone-isabella-sersale",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE"
+    }
+   ]
+  },
+  {
+   "id": "pignone-giuseppe-1739",
+   "given": "Giuseppe",
+   "family": "Pignone",
+   "particle": "",
+   "birth": "23 octobre 1658",
+   "death": "9 février 1739",
+   "place": "Naples",
+   "sex": "M",
+   "branch": "pignone-del-carretto",
+   "occupation": "Patrice napolitain",
+   "summary": "Giuseppe Pignone.",
+   "tags": [],
+   "parents": [
+    "pignone-ottavio-1693",
+    "pignone-isabella-sersale"
+   ],
+   "spouses": [
+    "pignone-teresa-1677",
+    "pignone-ippolita-capano"
+   ],
+   "children": [
+    "pignone-francesco-k1",
+    "pignone-ottavio-k2",
+    "pignone-isabella-k3",
+    "pignone-isabella-k4",
+    "pignone-alessandro-k5",
+    "pignone-giovanni-k6",
+    "pignone-niccolo-k7",
+    "pignone-giuseppe-k8",
+    "pignone-gennaro-k9",
+    "pignone-maria-teresa-k10",
+    "pignone-emanuela-k11",
+    "pignone-gennaro-k12",
+    "pignone-margherita-k13",
+    "pignone-anna-maria-k14",
+    "pignone-virginia-k15"
+   ],
+   "sources": [
+    "Genmarenostrum, PIGNONE"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-ottavio-1693",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE"
+    },
+    {
+     "id": "pignone-isabella-sersale",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE"
+    }
+   ]
+  },
+  {
+   "id": "pignone-teresa-1677",
+   "given": "Teresa",
+   "family": "",
+   "particle": "",
+   "birth": "",
+   "death": "",
+   "place": "Naples",
+   "sex": "F",
+   "branch": "pignone-del-carretto",
+   "occupation": "Première épouse de Giuseppe Pignone (1677)",
+   "summary": "Teresa .",
+   "tags": [],
+   "parents": [],
+   "spouses": [
+    "pignone-giuseppe-1739"
+   ],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE"
+   ],
+   "parentLinks": []
+  },
+  {
+   "id": "pignone-ippolita-capano",
+   "given": "Ippolita",
+   "family": "Capano",
+   "particle": "",
+   "birth": "",
+   "death": "28 octobre 1719",
+   "place": "Naples",
+   "sex": "F",
+   "branch": "pignone-del-carretto",
+   "occupation": "Seconde épouse de Giuseppe Pignone (1690)",
+   "summary": "Ippolita Capano.",
+   "tags": [],
+   "parents": [],
+   "spouses": [
+    "pignone-giuseppe-1739"
+   ],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE"
+   ],
+   "parentLinks": []
+  },
+  {
+   "id": "pignone-ferdinando-1726",
+   "given": "Ferdinando",
+   "family": "Pignone del Carretto",
+   "particle": "",
+   "birth": "17 avril 1683",
+   "death": "7 novembre 1726",
+   "place": "Oriolo",
+   "sex": "M",
+   "branch": "pignone-del-carretto",
+   "occupation": "Patrice napolitain ; fils aîné d'Alessandro II",
+   "summary": "Ferdinando Pignone del Carretto.",
+   "tags": [],
+   "parents": [
+    "pignone-alessandro-ii",
+    "pignone-marianna-quiroga"
+   ],
+   "spouses": [
+    "pignone-isabella-caracciolo"
+   ],
+   "children": [
+    "pignone-maria-candida-d1",
+    "pignone-giovanna-d2",
+    "pignone-giovanni-battista-d3",
+    "pignone-porzia-d4",
+    "pignone-caterina-d5",
+    "pignone-carlo-1773",
+    "pignone-giacomo-d7",
+    "pignone-nicola-d8",
+    "pignone-giorgio-eveque",
+    "pignone-maria-rosa-d10",
+    "pignone-giovanni-d11"
+   ],
+   "sources": [
+    "Genmarenostrum, PIGNONE DEL CARRETTO",
+    "Treccani, DBI, Pignone del Carretto, Giorgio"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-alessandro-ii",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    },
+    {
+     "id": "pignone-marianna-quiroga",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    }
+   ]
+  },
+  {
+   "id": "pignone-domenico-1726",
+   "given": "Domenico",
+   "family": "Pignone del Carretto",
+   "particle": "",
+   "birth": "6 mars 1685",
+   "death": "17 juillet 1726",
+   "place": "Naples",
+   "sex": "M",
+   "branch": "pignone-del-carretto",
+   "occupation": "Patrice napolitain ; chevalier de Malte",
+   "summary": "Domenico Pignone del Carretto.",
+   "tags": [],
+   "parents": [
+    "pignone-alessandro-ii",
+    "pignone-marianna-quiroga"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE DEL CARRETTO"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-alessandro-ii",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    },
+    {
+     "id": "pignone-marianna-quiroga",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    }
+   ]
+  },
+  {
+   "id": "pignone-francesca-sambiase",
+   "given": "Francesca",
+   "family": "Pignone del Carretto",
+   "particle": "",
+   "birth": "25 octobre 1687",
+   "death": "avant 1704",
+   "place": "Naples",
+   "sex": "F",
+   "branch": "pignone-del-carretto",
+   "occupation": "Épouse de Bartolo Sambiase, 1er prince de Campana",
+   "summary": "Francesca Pignone del Carretto.",
+   "tags": [],
+   "parents": [
+    "pignone-alessandro-ii",
+    "pignone-marianna-quiroga"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE DEL CARRETTO"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-alessandro-ii",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    },
+    {
+     "id": "pignone-marianna-quiroga",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    }
+   ]
+  },
+  {
+   "id": "pignone-isabella-caracciolo",
+   "given": "Isabella",
+   "family": "Caracciolo",
+   "particle": "",
+   "birth": "21 mars 1691",
+   "death": "28 décembre 1763",
+   "place": "Capodimonte",
+   "sex": "F",
+   "branch": "pignone-del-carretto",
+   "occupation": "Fille de Domenico Maria Caracciolo, marquis de Capriglia et de Villamaina ; épouse de Ferdinando (1709)",
+   "summary": "Isabella Caracciolo.",
+   "tags": [],
+   "parents": [],
+   "spouses": [
+    "pignone-ferdinando-1726"
+   ],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE DEL CARRETTO",
+    "Treccani, DBI"
+   ],
+   "parentLinks": []
+  },
+  {
+   "id": "pignone-francesco-k1",
+   "given": "Francesco",
+   "family": "Pignone",
+   "particle": "",
+   "birth": "25 juin 1691",
+   "death": "",
+   "place": "Naples",
+   "sex": "M",
+   "branch": "pignone-del-carretto",
+   "occupation": "Patrice napolitain",
+   "summary": "Francesco Pignone.",
+   "tags": [],
+   "parents": [
+    "pignone-giuseppe-1739",
+    "pignone-ippolita-capano"
+   ],
+   "spouses": [
+    "pignone-eleonora-guevara"
+   ],
+   "children": [
+    "pignone-giuseppe-1796"
+   ],
+   "sources": [
+    "Genmarenostrum, PIGNONE"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-giuseppe-1739",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE"
+    },
+    {
+     "id": "pignone-ippolita-capano",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE"
+    }
+   ]
+  },
+  {
+   "id": "pignone-ottavio-k2",
+   "given": "Ottavio",
+   "family": "Pignone",
+   "particle": "",
+   "birth": "7 juin 1692",
+   "death": "8 août 1732",
+   "place": "Naples",
+   "sex": "M",
+   "branch": "pignone-del-carretto",
+   "occupation": "Patrice napolitain",
+   "summary": "Ottavio Pignone.",
+   "tags": [],
+   "parents": [
+    "pignone-giuseppe-1739",
+    "pignone-ippolita-capano"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-giuseppe-1739",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE"
+    },
+    {
+     "id": "pignone-ippolita-capano",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE"
+    }
+   ]
+  },
+  {
+   "id": "pignone-isabella-k3",
+   "given": "Isabella",
+   "family": "Pignone",
+   "particle": "",
+   "birth": "9 janvier 1694",
+   "death": "19 juin 1695",
+   "place": "Naples",
+   "sex": "F",
+   "branch": "pignone-del-carretto",
+   "occupation": "Fille de Giuseppe Pignone",
+   "summary": "Isabella Pignone.",
+   "tags": [],
+   "parents": [
+    "pignone-giuseppe-1739",
+    "pignone-ippolita-capano"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-giuseppe-1739",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE"
+    },
+    {
+     "id": "pignone-ippolita-capano",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE"
+    }
+   ]
+  },
+  {
+   "id": "pignone-isabella-k4",
+   "given": "Isabella",
+   "family": "Pignone",
+   "particle": "",
+   "birth": "vers 1695",
+   "death": "15 mars 1784",
+   "place": "Naples",
+   "sex": "F",
+   "branch": "pignone-del-carretto",
+   "occupation": "Épouse du duc de Dura (1715)",
+   "summary": "Isabella Pignone.",
+   "tags": [],
+   "parents": [
+    "pignone-giuseppe-1739",
+    "pignone-ippolita-capano"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-giuseppe-1739",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE"
+    },
+    {
+     "id": "pignone-ippolita-capano",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE"
+    }
+   ]
+  },
+  {
+   "id": "pignone-alessandro-k5",
+   "given": "Alessandro",
+   "family": "Pignone",
+   "particle": "",
+   "birth": "avril 1696",
+   "death": "",
+   "place": "Naples",
+   "sex": "M",
+   "branch": "pignone-del-carretto",
+   "occupation": "Patrice napolitain",
+   "summary": "Alessandro Pignone.",
+   "tags": [],
+   "parents": [
+    "pignone-giuseppe-1739",
+    "pignone-ippolita-capano"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-giuseppe-1739",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE"
+    },
+    {
+     "id": "pignone-ippolita-capano",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE"
+    }
+   ]
+  },
+  {
+   "id": "pignone-giovanni-k6",
+   "given": "Giovanni",
+   "family": "Pignone",
+   "particle": "",
+   "birth": "29 décembre 1698",
+   "death": "15 mai 1786",
+   "place": "Naples",
+   "sex": "M",
+   "branch": "pignone-del-carretto",
+   "occupation": "Patrice napolitain",
+   "summary": "Giovanni Pignone.",
+   "tags": [],
+   "parents": [
+    "pignone-giuseppe-1739",
+    "pignone-ippolita-capano"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-giuseppe-1739",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE"
+    },
+    {
+     "id": "pignone-ippolita-capano",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE"
+    }
+   ]
+  },
+  {
+   "id": "pignone-niccolo-k7",
+   "given": "Niccolò",
+   "family": "Pignone",
+   "particle": "",
+   "birth": "25 octobre 1700",
+   "death": "",
+   "place": "Naples",
+   "sex": "M",
+   "branch": "pignone-del-carretto",
+   "occupation": "Patrice napolitain",
+   "summary": "Niccolò Pignone.",
+   "tags": [],
+   "parents": [
+    "pignone-giuseppe-1739",
+    "pignone-ippolita-capano"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-giuseppe-1739",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE"
+    },
+    {
+     "id": "pignone-ippolita-capano",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE"
+    }
+   ]
+  },
+  {
+   "id": "pignone-giuseppe-k8",
+   "given": "Giuseppe",
+   "family": "Pignone",
+   "particle": "",
+   "birth": "2 janvier 1702",
+   "death": "",
+   "place": "Naples",
+   "sex": "M",
+   "branch": "pignone-del-carretto",
+   "occupation": "Patrice napolitain",
+   "summary": "Giuseppe Pignone.",
+   "tags": [],
+   "parents": [
+    "pignone-giuseppe-1739",
+    "pignone-ippolita-capano"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-giuseppe-1739",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE"
+    },
+    {
+     "id": "pignone-ippolita-capano",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE"
+    }
+   ]
+  },
+  {
+   "id": "pignone-gennaro-k9",
+   "given": "Gennaro",
+   "family": "Pignone",
+   "particle": "",
+   "birth": "10 mai 1703",
+   "death": "",
+   "place": "Naples",
+   "sex": "M",
+   "branch": "pignone-del-carretto",
+   "occupation": "Patrice napolitain",
+   "summary": "Gennaro Pignone.",
+   "tags": [],
+   "parents": [
+    "pignone-giuseppe-1739",
+    "pignone-ippolita-capano"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-giuseppe-1739",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE"
+    },
+    {
+     "id": "pignone-ippolita-capano",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE"
+    }
+   ]
+  },
+  {
+   "id": "pignone-maria-teresa-k10",
+   "given": "Maria Teresa",
+   "family": "Pignone",
+   "particle": "",
+   "birth": "12 janvier 1705",
+   "death": "",
+   "place": "Naples",
+   "sex": "F",
+   "branch": "pignone-del-carretto",
+   "occupation": "Moniale à Donna Romita dès 1724",
+   "summary": "Maria Teresa Pignone.",
+   "tags": [],
+   "parents": [
+    "pignone-giuseppe-1739",
+    "pignone-ippolita-capano"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-giuseppe-1739",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE"
+    },
+    {
+     "id": "pignone-ippolita-capano",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE"
+    }
+   ]
+  },
+  {
+   "id": "pignone-emanuela-k11",
+   "given": "Emanuela",
+   "family": "Pignone",
+   "particle": "",
+   "birth": "1706",
+   "death": "",
+   "place": "Naples",
+   "sex": "F",
+   "branch": "pignone-del-carretto",
+   "occupation": "Moniale à Donna Romita dès 1724",
+   "summary": "Emanuela Pignone.",
+   "tags": [],
+   "parents": [
+    "pignone-giuseppe-1739",
+    "pignone-ippolita-capano"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-giuseppe-1739",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE"
+    },
+    {
+     "id": "pignone-ippolita-capano",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE"
+    }
+   ]
+  },
+  {
+   "id": "pignone-gennaro-k12",
+   "given": "Gennaro",
+   "family": "Pignone",
+   "particle": "",
+   "birth": "9 juin 1707",
+   "death": "",
+   "place": "Naples",
+   "sex": "M",
+   "branch": "pignone-del-carretto",
+   "occupation": "Patrice napolitain",
+   "summary": "Gennaro Pignone.",
+   "tags": [],
+   "parents": [
+    "pignone-giuseppe-1739",
+    "pignone-ippolita-capano"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-giuseppe-1739",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE"
+    },
+    {
+     "id": "pignone-ippolita-capano",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE"
+    }
+   ]
+  },
+  {
+   "id": "pignone-margherita-k13",
+   "given": "Margherita",
+   "family": "Pignone",
+   "particle": "",
+   "birth": "17 août 1708",
+   "death": "",
+   "place": "Naples",
+   "sex": "F",
+   "branch": "pignone-del-carretto",
+   "occupation": "Fille de Giuseppe Pignone",
+   "summary": "Margherita Pignone.",
+   "tags": [],
+   "parents": [
+    "pignone-giuseppe-1739",
+    "pignone-ippolita-capano"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-giuseppe-1739",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE"
+    },
+    {
+     "id": "pignone-ippolita-capano",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE"
+    }
+   ]
+  },
+  {
+   "id": "pignone-anna-maria-k14",
+   "given": "Anna Maria",
+   "family": "Pignone",
+   "particle": "",
+   "birth": "25 septembre 1709",
+   "death": "",
+   "place": "Naples",
+   "sex": "F",
+   "branch": "pignone-del-carretto",
+   "occupation": "Moniale à San Gaudioso dès 1726",
+   "summary": "Anna Maria Pignone.",
+   "tags": [],
+   "parents": [
+    "pignone-giuseppe-1739",
+    "pignone-ippolita-capano"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-giuseppe-1739",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE"
+    },
+    {
+     "id": "pignone-ippolita-capano",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE"
+    }
+   ]
+  },
+  {
+   "id": "pignone-virginia-k15",
+   "given": "Virginia",
+   "family": "Pignone",
+   "particle": "",
+   "birth": "1er août 1711",
+   "death": "",
+   "place": "Naples",
+   "sex": "F",
+   "branch": "pignone-del-carretto",
+   "occupation": "Fille de Giuseppe Pignone",
+   "summary": "Virginia Pignone.",
+   "tags": [],
+   "parents": [
+    "pignone-giuseppe-1739",
+    "pignone-ippolita-capano"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-giuseppe-1739",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE"
+    },
+    {
+     "id": "pignone-ippolita-capano",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE"
+    }
+   ]
+  },
+  {
+   "id": "pignone-eleonora-guevara",
+   "given": "Eleonora",
+   "family": "Guevara",
+   "particle": "",
+   "birth": "",
+   "death": "1er septembre 1747",
+   "place": "Naples",
+   "sex": "F",
+   "branch": "pignone-del-carretto",
+   "occupation": "Fille du comte Antonio Guevara ; épouse de Francesco Pignone (1746)",
+   "summary": "Eleonora Guevara.",
+   "tags": [],
+   "parents": [],
+   "spouses": [
+    "pignone-francesco-k1"
+   ],
+   "children": [
+    "pignone-giuseppe-1796"
+   ],
+   "sources": [
+    "Genmarenostrum, PIGNONE"
+   ],
+   "parentLinks": []
+  },
+  {
+   "id": "pignone-giuseppe-1796",
+   "given": "Giuseppe",
+   "family": "Pignone",
+   "particle": "",
+   "birth": "5 août 1747",
+   "death": "26 février 1796",
+   "place": "Naples",
+   "sex": "M",
+   "branch": "pignone-del-carretto",
+   "occupation": "Patrice napolitain",
+   "summary": "Giuseppe Pignone.",
+   "tags": [],
+   "parents": [
+    "pignone-francesco-k1",
+    "pignone-eleonora-guevara"
+   ],
+   "spouses": [
+    "pignone-costanza-carissimi"
+   ],
+   "children": [
+    "pignone-francesco-paolo-m1",
+    "pignone-fils-mort-ne-m2",
+    "pignone-anna-maria-m3",
+    "pignone-eleonora-m4",
+    "pignone-gennaro-1835",
+    "pignone-ottavio-m6",
+    "pignone-maria-teresa-m7",
+    "pignone-maria-emanuela-m8",
+    "pignone-maria-margherita-m9"
+   ],
+   "sources": [
+    "Genmarenostrum, PIGNONE"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-francesco-k1",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE"
+    },
+    {
+     "id": "pignone-eleonora-guevara",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE"
+    }
+   ]
+  },
+  {
+   "id": "pignone-costanza-carissimi",
+   "given": "Costanza",
+   "family": "Carissimi",
+   "particle": "",
+   "birth": "",
+   "death": "21 juillet 1805",
+   "place": "Naples",
+   "sex": "F",
+   "branch": "pignone-del-carretto",
+   "occupation": "Épouse de Giuseppe Pignone (1770)",
+   "summary": "Costanza Carissimi.",
+   "tags": [],
+   "parents": [],
+   "spouses": [
+    "pignone-giuseppe-1796"
+   ],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE"
+   ],
+   "parentLinks": []
+  },
+  {
+   "id": "pignone-maria-candida-d1",
+   "given": "Maria Candida",
+   "family": "Pignone del Carretto",
+   "particle": "",
+   "birth": "1er mars 1711",
+   "death": "2 mai 1745",
+   "place": "Oriolo",
+   "sex": "F",
+   "branch": "pignone-del-carretto",
+   "occupation": "Épouse de Domenico Leopoldo Monteforte, duc de Laurito (1727)",
+   "summary": "Maria Candida Pignone del Carretto.",
+   "tags": [],
+   "parents": [
+    "pignone-ferdinando-1726",
+    "pignone-isabella-caracciolo"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE DEL CARRETTO",
+    "Treccani, DBI"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-ferdinando-1726",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    },
+    {
+     "id": "pignone-isabella-caracciolo",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    }
+   ]
+  },
+  {
+   "id": "pignone-giovanna-d2",
+   "given": "Giovanna",
+   "family": "Pignone del Carretto",
+   "particle": "",
+   "birth": "29 mars 1712",
+   "death": "",
+   "place": "Oriolo",
+   "sex": "F",
+   "branch": "pignone-del-carretto",
+   "occupation": "Moniale à Donna Romita dès 1736",
+   "summary": "Giovanna Pignone del Carretto.",
+   "tags": [],
+   "parents": [
+    "pignone-ferdinando-1726",
+    "pignone-isabella-caracciolo"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE DEL CARRETTO",
+    "Treccani, DBI"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-ferdinando-1726",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    },
+    {
+     "id": "pignone-isabella-caracciolo",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    }
+   ]
+  },
+  {
+   "id": "pignone-giovanni-battista-d3",
+   "given": "Giovanni Battista",
+   "family": "Pignone del Carretto",
+   "particle": "",
+   "birth": "10 janvier 1714",
+   "death": "mort enfant",
+   "place": "Oriolo",
+   "sex": "M",
+   "branch": "pignone-del-carretto",
+   "occupation": "Chevalier de Malte dès 1714",
+   "summary": "Giovanni Battista Pignone del Carretto.",
+   "tags": [],
+   "parents": [
+    "pignone-ferdinando-1726",
+    "pignone-isabella-caracciolo"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE DEL CARRETTO",
+    "Treccani, DBI"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-ferdinando-1726",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    },
+    {
+     "id": "pignone-isabella-caracciolo",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    }
+   ]
+  },
+  {
+   "id": "pignone-porzia-d4",
+   "given": "Porzia",
+   "family": "Pignone del Carretto",
+   "particle": "",
+   "birth": "20 septembre 1716",
+   "death": "",
+   "place": "Oriolo",
+   "sex": "F",
+   "branch": "pignone-del-carretto",
+   "occupation": "Fille de Ferdinando",
+   "summary": "Porzia Pignone del Carretto.",
+   "tags": [],
+   "parents": [
+    "pignone-ferdinando-1726",
+    "pignone-isabella-caracciolo"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE DEL CARRETTO",
+    "Treccani, DBI"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-ferdinando-1726",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    },
+    {
+     "id": "pignone-isabella-caracciolo",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    }
+   ]
+  },
+  {
+   "id": "pignone-caterina-d5",
+   "given": "Caterina",
+   "family": "Pignone del Carretto",
+   "particle": "",
+   "birth": "12 novembre 1717",
+   "death": "",
+   "place": "Oriolo",
+   "sex": "F",
+   "branch": "pignone-del-carretto",
+   "occupation": "Moniale à Donna Romita dès 1742",
+   "summary": "Caterina Pignone del Carretto.",
+   "tags": [],
+   "parents": [
+    "pignone-ferdinando-1726",
+    "pignone-isabella-caracciolo"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE DEL CARRETTO",
+    "Treccani, DBI"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-ferdinando-1726",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    },
+    {
+     "id": "pignone-isabella-caracciolo",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    }
+   ]
+  },
+  {
+   "id": "pignone-nicola-d8",
+   "given": "Nicola",
+   "family": "Pignone del Carretto",
+   "particle": "",
+   "birth": "28 octobre 1720",
+   "death": "",
+   "place": "Oriolo",
+   "sex": "M",
+   "branch": "pignone-del-carretto",
+   "occupation": "Augustin, en religion fra Ferdinando",
+   "summary": "Nicola Pignone del Carretto.",
+   "tags": [],
+   "parents": [
+    "pignone-ferdinando-1726",
+    "pignone-isabella-caracciolo"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE DEL CARRETTO",
+    "Treccani, DBI"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-ferdinando-1726",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    },
+    {
+     "id": "pignone-isabella-caracciolo",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    }
+   ]
+  },
+  {
+   "id": "pignone-maria-rosa-d10",
+   "given": "Maria Rosa",
+   "family": "Pignone del Carretto",
+   "particle": "",
+   "birth": "21 janvier 1723",
+   "death": "31 août 1800",
+   "place": "Oriolo",
+   "sex": "F",
+   "branch": "pignone-del-carretto",
+   "occupation": "Épouse d'Antonio Cattaneo della Volta, marquis de Montescaglioso (1740)",
+   "summary": "Maria Rosa Pignone del Carretto.",
+   "tags": [],
+   "parents": [
+    "pignone-ferdinando-1726",
+    "pignone-isabella-caracciolo"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE DEL CARRETTO",
+    "Treccani, DBI"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-ferdinando-1726",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    },
+    {
+     "id": "pignone-isabella-caracciolo",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    }
+   ]
+  },
+  {
+   "id": "pignone-giovanni-d11",
+   "given": "Giovanni",
+   "family": "Pignone del Carretto",
+   "particle": "",
+   "birth": "vers 1724",
+   "death": "",
+   "place": "Oriolo",
+   "sex": "M",
+   "branch": "pignone-del-carretto",
+   "occupation": "Bénédictin",
+   "summary": "Giovanni Pignone del Carretto.",
+   "tags": [],
+   "parents": [
+    "pignone-ferdinando-1726",
+    "pignone-isabella-caracciolo"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE DEL CARRETTO",
+    "Treccani, DBI"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-ferdinando-1726",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    },
+    {
+     "id": "pignone-isabella-caracciolo",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    }
+   ]
+  },
+  {
+   "id": "pignone-carlo-1773",
+   "given": "Carlo",
+   "family": "Pignone del Carretto",
+   "particle": "",
+   "birth": "4 août 1718",
+   "death": "20 juin 1773",
+   "place": "Oriolo",
+   "sex": "M",
+   "branch": "pignone-del-carretto",
+   "occupation": "4e prince d'Alessandria ; duc de Pontelandolfo ; 6e marquis d'Oriolo ; 2e marquis de San Dano",
+   "summary": "Carlo Pignone del Carretto.",
+   "tags": [],
+   "parents": [
+    "pignone-ferdinando-1726",
+    "pignone-isabella-caracciolo"
+   ],
+   "spouses": [
+    "pignone-laura-biscardi"
+   ],
+   "children": [
+    "pignone-fille-morte-e1",
+    "pignone-fille-morte-e2",
+    "pignone-maria-giuseppa-e3",
+    "pignone-alessandro-iii"
+   ],
+   "sources": [
+    "Genmarenostrum, PIGNONE DEL CARRETTO",
+    "nobili-napoletani.it, Famiglia Pignone"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-ferdinando-1726",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    },
+    {
+     "id": "pignone-isabella-caracciolo",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    }
+   ]
+  },
+  {
+   "id": "pignone-giacomo-d7",
+   "given": "Giacomo",
+   "family": "Pignone del Carretto",
+   "particle": "",
+   "birth": "juin 1719",
+   "death": "9 novembre 1770",
+   "place": "Oriolo",
+   "sex": "M",
+   "branch": "pignone-del-carretto",
+   "occupation": "Prince d'Alessandria selon nobili-napoletani, sans descendance",
+   "summary": "Giacomo Pignone del Carretto.",
+   "tags": [],
+   "parents": [
+    "pignone-ferdinando-1726",
+    "pignone-isabella-caracciolo"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE DEL CARRETTO",
+    "nobili-napoletani.it, Famiglia Pignone"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-ferdinando-1726",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    },
+    {
+     "id": "pignone-isabella-caracciolo",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    }
+   ]
+  },
+  {
+   "id": "pignone-giorgio-eveque",
+   "given": "Giorgio",
+   "family": "Pignone del Carretto",
+   "particle": "",
+   "birth": "17 décembre 1721",
+   "death": "27 septembre 1796",
+   "place": "Oriolo, Naples, Rome, Sessa Aurunca",
+   "sex": "M",
+   "branch": "pignone-del-carretto",
+   "occupation": "Augustin, en religion Emmanuele Maria ; secrétaire de l'ordre ; confesseur du duc de Calabre ; évêque de Sessa Aurunca (1792) ; théologien",
+   "summary": "Giorgio Pignone del Carretto, fils de Ferdinando et d'Isabella Caracciolo, entre chez les augustins de San Giovanni a Carbonara sous le nom d'Emmanuele Maria. Secrétaire de l'ordre en 1765, puis assistant général d'Italie, il devient confesseur de François, duc de Calabre, et évêque de Sessa Aurunca en 1792. Son Augustinus sui interpres, paru à Naples en 1786, est son œuvre principale.",
+   "tags": [
+    "évêque",
+    "théologien"
+   ],
+   "parents": [
+    "pignone-ferdinando-1726",
+    "pignone-isabella-caracciolo"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Treccani, DBI, vol. 83 (2015), Pignone del Carretto, Giorgio",
+    "Genmarenostrum, PIGNONE DEL CARRETTO"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-ferdinando-1726",
+     "status": "collige",
+     "source": "Treccani, DBI, vol. 83 (2015), Pignone del Carretto, Giorgio"
+    },
+    {
+     "id": "pignone-isabella-caracciolo",
+     "status": "collige",
+     "source": "Treccani, DBI, vol. 83 (2015), Pignone del Carretto, Giorgio"
+    }
+   ],
+   "aliases": [
+    "Emmanuele Maria Pignone del Carretto"
+   ]
+  },
+  {
+   "id": "pignone-laura-biscardi",
+   "given": "Laura",
+   "family": "Ferri Biscardi",
+   "particle": "",
+   "birth": "",
+   "death": "23 janvier 1778",
+   "place": "Naples",
+   "sex": "F",
+   "branch": "pignone-del-carretto",
+   "occupation": "Fille et héritière de Giovanni, marquis de Guardia Alfiera ; épouse de Carlo (1740)",
+   "summary": "Laura Ferri Biscardi.",
+   "tags": [],
+   "parents": [],
+   "spouses": [
+    "pignone-carlo-1773"
+   ],
+   "children": [
+    "pignone-alessandro-iii"
+   ],
+   "sources": [
+    "Genmarenostrum, PIGNONE DEL CARRETTO",
+    "nobili-napoletani.it, Famiglia Pignone"
+   ],
+   "parentLinks": []
+  },
+  {
+   "id": "pignone-francesco-paolo-m1",
+   "given": "Francesco Paolo",
+   "family": "Pignone",
+   "particle": "",
+   "birth": "16 janvier 1772",
+   "death": "18 février 1773",
+   "place": "Naples",
+   "sex": "M",
+   "branch": "pignone-del-carretto",
+   "occupation": "Patrice napolitain",
+   "summary": "Francesco Paolo Pignone.",
+   "tags": [],
+   "parents": [
+    "pignone-giuseppe-1796",
+    "pignone-costanza-carissimi"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-giuseppe-1796",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE"
+    },
+    {
+     "id": "pignone-costanza-carissimi",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE"
+    }
+   ]
+  },
+  {
+   "id": "pignone-fils-mort-ne-m2",
+   "given": "Fils mort-né",
+   "family": "Pignone",
+   "particle": "",
+   "birth": "16 octobre 1772",
+   "death": "16 octobre 1772",
+   "place": "Naples",
+   "sex": "M",
+   "branch": "pignone-del-carretto",
+   "occupation": "Enfant de Giuseppe Pignone",
+   "summary": "Fils mort-né Pignone.",
+   "tags": [],
+   "parents": [
+    "pignone-giuseppe-1796",
+    "pignone-costanza-carissimi"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-giuseppe-1796",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE"
+    },
+    {
+     "id": "pignone-costanza-carissimi",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE"
+    }
+   ]
+  },
+  {
+   "id": "pignone-anna-maria-m3",
+   "given": "Anna Maria",
+   "family": "Pignone",
+   "particle": "",
+   "birth": "",
+   "death": "5 février 1799",
+   "place": "Naples",
+   "sex": "F",
+   "branch": "pignone-del-carretto",
+   "occupation": "Moniale",
+   "summary": "Anna Maria Pignone.",
+   "tags": [],
+   "parents": [
+    "pignone-giuseppe-1796",
+    "pignone-costanza-carissimi"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-giuseppe-1796",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE"
+    },
+    {
+     "id": "pignone-costanza-carissimi",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE"
+    }
+   ]
+  },
+  {
+   "id": "pignone-eleonora-m4",
+   "given": "Eleonora",
+   "family": "Pignone",
+   "particle": "",
+   "birth": "19 janvier 1774",
+   "death": "16 février 1842",
+   "place": "Naples",
+   "sex": "F",
+   "branch": "pignone-del-carretto",
+   "occupation": "Moniale à la Sapienza dès 1794",
+   "summary": "Eleonora Pignone.",
+   "tags": [],
+   "parents": [
+    "pignone-giuseppe-1796",
+    "pignone-costanza-carissimi"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-giuseppe-1796",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE"
+    },
+    {
+     "id": "pignone-costanza-carissimi",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE"
+    }
+   ]
+  },
+  {
+   "id": "pignone-ottavio-m6",
+   "given": "Ottavio",
+   "family": "Pignone",
+   "particle": "",
+   "birth": "30 juillet 1779",
+   "death": "4 mars 1837",
+   "place": "Naples",
+   "sex": "M",
+   "branch": "pignone-del-carretto",
+   "occupation": "Prêtre ; chapelain du Trésor de Saint-Janvier",
+   "summary": "Ottavio Pignone.",
+   "tags": [],
+   "parents": [
+    "pignone-giuseppe-1796",
+    "pignone-costanza-carissimi"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-giuseppe-1796",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE"
+    },
+    {
+     "id": "pignone-costanza-carissimi",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE"
+    }
+   ]
+  },
+  {
+   "id": "pignone-maria-teresa-m7",
+   "given": "Maria Teresa",
+   "family": "Pignone",
+   "particle": "",
+   "birth": "15 mars 1784",
+   "death": "",
+   "place": "Naples",
+   "sex": "F",
+   "branch": "pignone-del-carretto",
+   "occupation": "Épouse de Luigi Confalonieri (1806)",
+   "summary": "Maria Teresa Pignone.",
+   "tags": [],
+   "parents": [
+    "pignone-giuseppe-1796",
+    "pignone-costanza-carissimi"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-giuseppe-1796",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE"
+    },
+    {
+     "id": "pignone-costanza-carissimi",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE"
+    }
+   ]
+  },
+  {
+   "id": "pignone-maria-emanuela-m8",
+   "given": "Maria Emanuela",
+   "family": "Pignone",
+   "particle": "",
+   "birth": "20 août 1785",
+   "death": "22 janvier 1786",
+   "place": "Naples",
+   "sex": "F",
+   "branch": "pignone-del-carretto",
+   "occupation": "Enfant de Giuseppe Pignone",
+   "summary": "Maria Emanuela Pignone.",
+   "tags": [],
+   "parents": [
+    "pignone-giuseppe-1796",
+    "pignone-costanza-carissimi"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-giuseppe-1796",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE"
+    },
+    {
+     "id": "pignone-costanza-carissimi",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE"
+    }
+   ]
+  },
+  {
+   "id": "pignone-maria-margherita-m9",
+   "given": "Maria Margherita",
+   "family": "Pignone",
+   "particle": "",
+   "birth": "19 décembre 1789",
+   "death": "",
+   "place": "Naples",
+   "sex": "F",
+   "branch": "pignone-del-carretto",
+   "occupation": "Moniale à la Sapienza",
+   "summary": "Maria Margherita Pignone.",
+   "tags": [],
+   "parents": [
+    "pignone-giuseppe-1796",
+    "pignone-costanza-carissimi"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-giuseppe-1796",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE"
+    },
+    {
+     "id": "pignone-costanza-carissimi",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE"
+    }
+   ]
+  },
+  {
+   "id": "pignone-gennaro-1835",
+   "given": "Gennaro",
+   "family": "Pignone",
+   "particle": "",
+   "birth": "1776",
+   "death": "12 mars 1835",
+   "place": "Naples",
+   "sex": "M",
+   "branch": "pignone-del-carretto",
+   "occupation": "Patrice napolitain ; époux de Maria Francesca d'Anna, des ducs de Laviano (1797)",
+   "summary": "Gennaro Pignone.",
+   "tags": [],
+   "parents": [
+    "pignone-giuseppe-1796",
+    "pignone-costanza-carissimi"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE",
+    "nobili-napoletani.it, Famiglia Pignone"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-giuseppe-1796",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE"
+    },
+    {
+     "id": "pignone-costanza-carissimi",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE"
+    }
+   ]
+  },
+  {
+   "id": "pignone-fille-morte-e1",
+   "given": "Fille mort-née",
+   "family": "Pignone del Carretto",
+   "particle": "",
+   "birth": "",
+   "death": "",
+   "place": "Oriolo",
+   "sex": "F",
+   "branch": "pignone-del-carretto",
+   "occupation": "Fille de Carlo",
+   "summary": "Fille mort-née Pignone del Carretto.",
+   "tags": [],
+   "parents": [
+    "pignone-carlo-1773",
+    "pignone-laura-biscardi"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE DEL CARRETTO"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-carlo-1773",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    },
+    {
+     "id": "pignone-laura-biscardi",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    }
+   ]
+  },
+  {
+   "id": "pignone-fille-morte-e2",
+   "given": "Fille mort-née",
+   "family": "Pignone del Carretto",
+   "particle": "",
+   "birth": "",
+   "death": "",
+   "place": "Oriolo",
+   "sex": "F",
+   "branch": "pignone-del-carretto",
+   "occupation": "Fille de Carlo",
+   "summary": "Fille mort-née Pignone del Carretto.",
+   "tags": [],
+   "parents": [
+    "pignone-carlo-1773",
+    "pignone-laura-biscardi"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE DEL CARRETTO"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-carlo-1773",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    },
+    {
+     "id": "pignone-laura-biscardi",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    }
+   ]
+  },
+  {
+   "id": "pignone-maria-giuseppa-e3",
+   "given": "Maria Giuseppa",
+   "family": "Pignone del Carretto",
+   "particle": "",
+   "birth": "1753",
+   "death": "9 octobre 1768",
+   "place": "Oriolo",
+   "sex": "F",
+   "branch": "pignone-del-carretto",
+   "occupation": "Fille de Carlo",
+   "summary": "Maria Giuseppa Pignone del Carretto.",
+   "tags": [],
+   "parents": [
+    "pignone-carlo-1773",
+    "pignone-laura-biscardi"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE DEL CARRETTO"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-carlo-1773",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    },
+    {
+     "id": "pignone-laura-biscardi",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    }
+   ]
+  },
+  {
+   "id": "pignone-alessandro-iii",
+   "given": "Alessandro III",
+   "family": "Pignone del Carretto",
+   "particle": "",
+   "birth": "2 septembre 1756",
+   "death": "1er novembre 1824",
+   "place": "Naples",
+   "sex": "M",
+   "branch": "pignone-del-carretto",
+   "occupation": "5e prince d'Alessandria ; duc de Pontelandolfo ; 7e marquis d'Oriolo ; 1er marquis de Guardia Alfiera (1777) ; 1er marquis de Lupara (1793)",
+   "summary": "Alessandro III, fils de Carlo, est prince d'Alessandria, duc de Pontelandolfo et marquis d'Oriolo. Il devient marquis de Guardia Alfiera en 1777 et premier marquis de Lupara en 1793. Il épouse en 1772 Maria Maddalena Pignatelli.",
+   "tags": [
+    "Lupara"
+   ],
+   "parents": [
+    "pignone-carlo-1773",
+    "pignone-laura-biscardi"
+   ],
+   "spouses": [
+    "pignone-maddalena-pignatelli"
+   ],
+   "children": [
+    "pignone-maria-carolina-f1",
+    "pignone-carlo-1854",
+    "pignone-giovanni-f3",
+    "pignone-ferdinando-f4",
+    "pignone-maria-costanza-f5",
+    "pignone-giacomo-f6",
+    "pignone-maria-lucrezia-f7",
+    "pignone-emmanuele-f8",
+    "pignone-giuseppe-f9",
+    "pignone-michele-f10"
+   ],
+   "sources": [
+    "Genmarenostrum, PIGNONE DEL CARRETTO",
+    "nobili-napoletani.it, Famiglia Pignone"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-carlo-1773",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    },
+    {
+     "id": "pignone-laura-biscardi",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    }
+   ]
+  },
+  {
+   "id": "pignone-maddalena-pignatelli",
+   "given": "Maria Maddalena",
+   "family": "Pignatelli",
+   "particle": "",
+   "birth": "10 juillet 1752",
+   "death": "20 février 1793",
+   "place": "Monteroduni",
+   "sex": "F",
+   "branch": "pignone-del-carretto",
+   "occupation": "Fille de Giovanni Pignatelli, 2e prince de Monteroduni ; épouse d'Alessandro III (1772)",
+   "summary": "Maria Maddalena Pignatelli.",
+   "tags": [],
+   "parents": [],
+   "spouses": [
+    "pignone-alessandro-iii"
+   ],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE DEL CARRETTO"
+   ],
+   "parentLinks": []
+  },
+  {
+   "id": "pignone-maria-carolina-f1",
+   "given": "Maria Carolina",
+   "family": "Pignone del Carretto",
+   "particle": "",
+   "birth": "11 août 1774",
+   "death": "6 décembre 1798",
+   "place": "Naples",
+   "sex": "F",
+   "branch": "pignone-del-carretto",
+   "occupation": "Moniale au Divino Amore dès 1794",
+   "summary": "Maria Carolina Pignone del Carretto.",
+   "tags": [],
+   "parents": [
+    "pignone-alessandro-iii",
+    "pignone-maddalena-pignatelli"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE DEL CARRETTO"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-alessandro-iii",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    },
+    {
+     "id": "pignone-maddalena-pignatelli",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    }
+   ]
+  },
+  {
+   "id": "pignone-giovanni-f3",
+   "given": "Giovanni",
+   "family": "Pignone del Carretto",
+   "particle": "",
+   "birth": "6 janvier 1778",
+   "death": "16 janvier 1778",
+   "place": "Naples",
+   "sex": "M",
+   "branch": "pignone-del-carretto",
+   "occupation": "Patrice napolitain",
+   "summary": "Giovanni Pignone del Carretto.",
+   "tags": [],
+   "parents": [
+    "pignone-alessandro-iii",
+    "pignone-maddalena-pignatelli"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE DEL CARRETTO"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-alessandro-iii",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    },
+    {
+     "id": "pignone-maddalena-pignatelli",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    }
+   ]
+  },
+  {
+   "id": "pignone-ferdinando-f4",
+   "given": "Ferdinando",
+   "family": "Pignone del Carretto",
+   "particle": "",
+   "birth": "14 mars 1780",
+   "death": "",
+   "place": "Naples",
+   "sex": "M",
+   "branch": "pignone-del-carretto",
+   "occupation": "Chapelain du Trésor de Saint-Janvier",
+   "summary": "Ferdinando Pignone del Carretto.",
+   "tags": [],
+   "parents": [
+    "pignone-alessandro-iii",
+    "pignone-maddalena-pignatelli"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE DEL CARRETTO"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-alessandro-iii",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    },
+    {
+     "id": "pignone-maddalena-pignatelli",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    }
+   ]
+  },
+  {
+   "id": "pignone-maria-costanza-f5",
+   "given": "Maria Costanza",
+   "family": "Pignone del Carretto",
+   "particle": "",
+   "birth": "22 janvier 1782",
+   "death": "7 janvier 1861",
+   "place": "Naples",
+   "sex": "F",
+   "branch": "pignone-del-carretto",
+   "occupation": "Épouse de Giuseppe Bonelli, noble de Barletta (1808)",
+   "summary": "Maria Costanza Pignone del Carretto.",
+   "tags": [],
+   "parents": [
+    "pignone-alessandro-iii",
+    "pignone-maddalena-pignatelli"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE DEL CARRETTO"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-alessandro-iii",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    },
+    {
+     "id": "pignone-maddalena-pignatelli",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    }
+   ]
+  },
+  {
+   "id": "pignone-giacomo-f6",
+   "given": "Giacomo",
+   "family": "Pignone del Carretto",
+   "particle": "",
+   "birth": "8 mars 1784",
+   "death": "25 octobre 1872",
+   "place": "Naples",
+   "sex": "M",
+   "branch": "pignone-del-carretto",
+   "occupation": "Patrice napolitain",
+   "summary": "Giacomo Pignone del Carretto.",
+   "tags": [],
+   "parents": [
+    "pignone-alessandro-iii",
+    "pignone-maddalena-pignatelli"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE DEL CARRETTO"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-alessandro-iii",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    },
+    {
+     "id": "pignone-maddalena-pignatelli",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    }
+   ]
+  },
+  {
+   "id": "pignone-maria-lucrezia-f7",
+   "given": "Maria Lucrezia",
+   "family": "Pignone del Carretto",
+   "particle": "",
+   "birth": "5 juillet 1785",
+   "death": "4 mars 1840",
+   "place": "Naples",
+   "sex": "F",
+   "branch": "pignone-del-carretto",
+   "occupation": "Épouse de Mattia Buonapace (1816)",
+   "summary": "Maria Lucrezia Pignone del Carretto.",
+   "tags": [],
+   "parents": [
+    "pignone-alessandro-iii",
+    "pignone-maddalena-pignatelli"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE DEL CARRETTO"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-alessandro-iii",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    },
+    {
+     "id": "pignone-maddalena-pignatelli",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    }
+   ]
+  },
+  {
+   "id": "pignone-emmanuele-f8",
+   "given": "Emmanuele",
+   "family": "Pignone del Carretto",
+   "particle": "",
+   "birth": "29 septembre 1787",
+   "death": "27 décembre 1828",
+   "place": "Naples",
+   "sex": "M",
+   "branch": "pignone-del-carretto",
+   "occupation": "Théatin",
+   "summary": "Emmanuele Pignone del Carretto.",
+   "tags": [],
+   "parents": [
+    "pignone-alessandro-iii",
+    "pignone-maddalena-pignatelli"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE DEL CARRETTO"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-alessandro-iii",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    },
+    {
+     "id": "pignone-maddalena-pignatelli",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    }
+   ]
+  },
+  {
+   "id": "pignone-giuseppe-f9",
+   "given": "Giuseppe",
+   "family": "Pignone del Carretto",
+   "particle": "",
+   "birth": "4 décembre 1789",
+   "death": "27 septembre 1793",
+   "place": "Naples",
+   "sex": "M",
+   "branch": "pignone-del-carretto",
+   "occupation": "Patrice napolitain",
+   "summary": "Giuseppe Pignone del Carretto.",
+   "tags": [],
+   "parents": [
+    "pignone-alessandro-iii",
+    "pignone-maddalena-pignatelli"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE DEL CARRETTO"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-alessandro-iii",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    },
+    {
+     "id": "pignone-maddalena-pignatelli",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    }
+   ]
+  },
+  {
+   "id": "pignone-michele-f10",
+   "given": "Michele",
+   "family": "Pignone del Carretto",
+   "particle": "",
+   "birth": "",
+   "death": "",
+   "place": "Naples",
+   "sex": "M",
+   "branch": "pignone-del-carretto",
+   "occupation": "Patrice napolitain",
+   "summary": "Michele Pignone del Carretto.",
+   "tags": [],
+   "parents": [
+    "pignone-alessandro-iii",
+    "pignone-maddalena-pignatelli"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE DEL CARRETTO"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-alessandro-iii",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    },
+    {
+     "id": "pignone-maddalena-pignatelli",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    }
+   ]
+  },
+  {
+   "id": "pignone-carlo-1854",
+   "given": "Carlo",
+   "family": "Pignone del Carretto",
+   "particle": "",
+   "birth": "20 juin 1776",
+   "death": "10 août 1854",
+   "place": "Naples",
+   "sex": "M",
+   "branch": "pignone-del-carretto",
+   "occupation": "6e prince d'Alessandria ; duc de Pontelandolfo ; 8e marquis d'Oriolo ; marquis de Lupara",
+   "summary": "Carlo Pignone del Carretto.",
+   "tags": [],
+   "parents": [
+    "pignone-alessandro-iii",
+    "pignone-maddalena-pignatelli"
+   ],
+   "spouses": [
+    "pignone-isabella-pignatelli"
+   ],
+   "children": [
+    "pignone-maria-anna-g1",
+    "pignone-maria-raffaella-g2",
+    "pignone-maria-teresa-g3",
+    "pignone-carmela-g4",
+    "pignone-maria-camilla-g5",
+    "pignone-giovanna-g6",
+    "pignone-alessandro-g7",
+    "pignone-giuseppe-1894",
+    "pignone-nicola-g9",
+    "pignone-gennaro-g10",
+    "pignone-fille-morte-g11"
+   ],
+   "sources": [
+    "Genmarenostrum, PIGNONE DEL CARRETTO",
+    "nobili-napoletani.it, Famiglia Pignone"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-alessandro-iii",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    },
+    {
+     "id": "pignone-maddalena-pignatelli",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    }
+   ]
+  },
+  {
+   "id": "pignone-isabella-pignatelli",
+   "given": "Isabella",
+   "family": "Pignatelli",
+   "particle": "",
+   "birth": "24 décembre 1776",
+   "death": "3 février 1844",
+   "place": "Naples",
+   "sex": "F",
+   "branch": "pignone-del-carretto",
+   "occupation": "Fille de Carlo Pignatelli, 5e duc de Montecalvo ; épouse de Carlo (1795)",
+   "summary": "Isabella Pignatelli.",
+   "tags": [],
+   "parents": [],
+   "spouses": [
+    "pignone-carlo-1854"
+   ],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE DEL CARRETTO",
+    "nobili-napoletani.it, Famiglia Pignone"
+   ],
+   "parentLinks": []
+  },
+  {
+   "id": "pignone-maria-anna-g1",
+   "given": "Maria Anna",
+   "family": "Pignone del Carretto",
+   "particle": "",
+   "birth": "26 janvier 1799",
+   "death": "",
+   "place": "Naples",
+   "sex": "F",
+   "branch": "pignone-del-carretto",
+   "occupation": "Fille de Carlo",
+   "summary": "Maria Anna Pignone del Carretto.",
+   "tags": [],
+   "parents": [
+    "pignone-carlo-1854",
+    "pignone-isabella-pignatelli"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE DEL CARRETTO"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-carlo-1854",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    },
+    {
+     "id": "pignone-isabella-pignatelli",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    }
+   ]
+  },
+  {
+   "id": "pignone-maria-raffaella-g2",
+   "given": "Maria Raffaella",
+   "family": "Pignone del Carretto",
+   "particle": "",
+   "birth": "21 janvier 1800",
+   "death": "21 janvier 1832",
+   "place": "Naples",
+   "sex": "F",
+   "branch": "pignone-del-carretto",
+   "occupation": "Épouse du marquis Vincenzo de Bisogno (1821)",
+   "summary": "Maria Raffaella Pignone del Carretto.",
+   "tags": [],
+   "parents": [
+    "pignone-carlo-1854",
+    "pignone-isabella-pignatelli"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE DEL CARRETTO"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-carlo-1854",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    },
+    {
+     "id": "pignone-isabella-pignatelli",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    }
+   ]
+  },
+  {
+   "id": "pignone-maria-teresa-g3",
+   "given": "Maria Teresa",
+   "family": "Pignone del Carretto",
+   "particle": "",
+   "birth": "",
+   "death": "13 mars 1888",
+   "place": "Naples",
+   "sex": "F",
+   "branch": "pignone-del-carretto",
+   "occupation": "Fille de Carlo",
+   "summary": "Maria Teresa Pignone del Carretto.",
+   "tags": [],
+   "parents": [
+    "pignone-carlo-1854",
+    "pignone-isabella-pignatelli"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE DEL CARRETTO"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-carlo-1854",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    },
+    {
+     "id": "pignone-isabella-pignatelli",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    }
+   ]
+  },
+  {
+   "id": "pignone-carmela-g4",
+   "given": "Carmela",
+   "family": "Pignone del Carretto",
+   "particle": "",
+   "birth": "5 novembre 1806",
+   "death": "10 décembre 1884",
+   "place": "Naples",
+   "sex": "F",
+   "branch": "pignone-del-carretto",
+   "occupation": "Moniale à la Sapienza dès 1834",
+   "summary": "Carmela Pignone del Carretto.",
+   "tags": [],
+   "parents": [
+    "pignone-carlo-1854",
+    "pignone-isabella-pignatelli"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE DEL CARRETTO"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-carlo-1854",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    },
+    {
+     "id": "pignone-isabella-pignatelli",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    }
+   ]
+  },
+  {
+   "id": "pignone-maria-camilla-g5",
+   "given": "Maria Camilla",
+   "family": "Pignone del Carretto",
+   "particle": "",
+   "birth": "26 janvier 1809",
+   "death": "18 octobre 1843",
+   "place": "Naples",
+   "sex": "F",
+   "branch": "pignone-del-carretto",
+   "occupation": "Épouse du marquis Vincenzo de Bisogno (1835)",
+   "summary": "Maria Camilla Pignone del Carretto.",
+   "tags": [],
+   "parents": [
+    "pignone-carlo-1854",
+    "pignone-isabella-pignatelli"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE DEL CARRETTO"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-carlo-1854",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    },
+    {
+     "id": "pignone-isabella-pignatelli",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    }
+   ]
+  },
+  {
+   "id": "pignone-giovanna-g6",
+   "given": "Giovanna",
+   "family": "Pignone del Carretto",
+   "particle": "",
+   "birth": "1810",
+   "death": "25 février 1880",
+   "place": "Naples",
+   "sex": "F",
+   "branch": "pignone-del-carretto",
+   "occupation": "Fille de Carlo",
+   "summary": "Giovanna Pignone del Carretto.",
+   "tags": [],
+   "parents": [
+    "pignone-carlo-1854",
+    "pignone-isabella-pignatelli"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE DEL CARRETTO"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-carlo-1854",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    },
+    {
+     "id": "pignone-isabella-pignatelli",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    }
+   ]
+  },
+  {
+   "id": "pignone-alessandro-g7",
+   "given": "Alessandro",
+   "family": "Pignone del Carretto",
+   "particle": "",
+   "birth": "2 janvier 1811",
+   "death": "28 juillet 1828",
+   "place": "Naples",
+   "sex": "M",
+   "branch": "pignone-del-carretto",
+   "occupation": "Patrice napolitain",
+   "summary": "Alessandro Pignone del Carretto.",
+   "tags": [],
+   "parents": [
+    "pignone-carlo-1854",
+    "pignone-isabella-pignatelli"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE DEL CARRETTO"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-carlo-1854",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    },
+    {
+     "id": "pignone-isabella-pignatelli",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    }
+   ]
+  },
+  {
+   "id": "pignone-fille-morte-g11",
+   "given": "Fille mort-née",
+   "family": "Pignone del Carretto",
+   "particle": "",
+   "birth": "",
+   "death": "",
+   "place": "Naples",
+   "sex": "F",
+   "branch": "pignone-del-carretto",
+   "occupation": "Fille de Carlo",
+   "summary": "Fille mort-née Pignone del Carretto.",
+   "tags": [],
+   "parents": [
+    "pignone-carlo-1854",
+    "pignone-isabella-pignatelli"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE DEL CARRETTO"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-carlo-1854",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    },
+    {
+     "id": "pignone-isabella-pignatelli",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    }
+   ]
+  },
+  {
+   "id": "pignone-giuseppe-1894",
+   "given": "Giuseppe",
+   "family": "Pignone del Carretto",
+   "particle": "",
+   "birth": "8 mai 1813",
+   "death": "24 juin 1894",
+   "place": "Oriolo, Naples, Portici",
+   "sex": "M",
+   "branch": "pignone-del-carretto",
+   "occupation": "7e prince d'Alessandria ; syndic de Naples (1857-1860) ; gentilhomme de la chambre de Ferdinand II et de François II ; chevalier de Saint-Janvier",
+   "summary": "Giuseppe Pignone del Carretto, né à Oriolo en 1813, est prince d'Alessandria, duc de Pontelandolfo, marquis d'Oriolo et de Lupara. Ferdinand II le nomme syndic de Naples, charge qu'il exerce du 27 janvier 1857 au 7 septembre 1860. Il règle avec Garibaldi l'entrée de celui-ci dans la ville, puis démissionne par fidélité aux Bourbons et se retire à Portici, où il meurt en 1894.",
+   "tags": [
+    "syndic de Naples"
+   ],
+   "parents": [
+    "pignone-carlo-1854",
+    "pignone-isabella-pignatelli"
+   ],
+   "spouses": [
+    "pignone-margherita-muscettola"
+   ],
+   "children": [
+    "pignone-isabella-h1",
+    "pignone-carlo-1932",
+    "pignone-giovanni-1936",
+    "pignone-achille-h4",
+    "pignone-camillo-h5",
+    "pignone-alessandro-amiral",
+    "pignone-giacomo-h7",
+    "pignone-maria-caterina-h8",
+    "pignone-maria-anna-h9",
+    "pignone-luigi-h10",
+    "pignone-maria-sofia-h11",
+    "pignone-gaetano",
+    "pignone-marcello-h13"
+   ],
+   "sources": [
+    "Genmarenostrum, PIGNONE DEL CARRETTO",
+    "nobili-napoletani.it, Famiglia Pignone",
+    "Pummarulella, Giuseppe Pignone del Carretto"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-carlo-1854",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    },
+    {
+     "id": "pignone-isabella-pignatelli",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    }
+   ]
+  },
+  {
+   "id": "pignone-margherita-muscettola",
+   "given": "Margherita",
+   "family": "Muscettola",
+   "particle": "",
+   "birth": "1820",
+   "death": "17 août 1900",
+   "place": "Naples",
+   "sex": "F",
+   "branch": "pignone-del-carretto",
+   "occupation": "Fille de Giovanni Battista Muscettola, 7e prince de Leporano ; épouse de Giuseppe (1839)",
+   "summary": "Margherita Muscettola.",
+   "tags": [],
+   "parents": [],
+   "spouses": [
+    "pignone-giuseppe-1894"
+   ],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE DEL CARRETTO",
+    "nobili-napoletani.it, Famiglia Pignone"
+   ],
+   "parentLinks": []
+  },
+  {
+   "id": "pignone-nicola-g9",
+   "given": "Nicola",
+   "family": "Pignone del Carretto",
+   "particle": "",
+   "birth": "14 février 1817",
+   "death": "13 mars 1889",
+   "place": "Oriolo, Caserte",
+   "sex": "M",
+   "branch": "pignone-del-carretto",
+   "occupation": "Patrice napolitain",
+   "summary": "Nicola Pignone del Carretto.",
+   "tags": [],
+   "parents": [
+    "pignone-carlo-1854",
+    "pignone-isabella-pignatelli"
+   ],
+   "spouses": [
+    "pignone-adele-buman"
+   ],
+   "children": [
+    "pignone-isabella-nicola",
+    "pignone-carlo-nicola",
+    "pignone-nicola-nicola",
+    "pignone-francesco-nicola",
+    "pignone-maria-nicola",
+    "pignone-teresa-nicola"
+   ],
+   "sources": [
+    "Genmarenostrum, PIGNONE DEL CARRETTO"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-carlo-1854",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    },
+    {
+     "id": "pignone-isabella-pignatelli",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    }
+   ]
+  },
+  {
+   "id": "pignone-adele-buman",
+   "given": "Adele",
+   "family": "de Buman",
+   "particle": "de",
+   "birth": "",
+   "death": "11 novembre 1905",
+   "place": "Naples",
+   "sex": "F",
+   "branch": "pignone-del-carretto",
+   "occupation": "Fille de Nicola de Buman ; épouse de Nicola (1851)",
+   "summary": "Adele de Buman.",
+   "tags": [],
+   "parents": [],
+   "spouses": [
+    "pignone-nicola-g9"
+   ],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE DEL CARRETTO"
+   ],
+   "parentLinks": []
+  },
+  {
+   "id": "pignone-gennaro-g10",
+   "given": "Gennaro",
+   "family": "Pignone del Carretto",
+   "particle": "",
+   "birth": "4 juin 1819",
+   "death": "27 juillet 1874",
+   "place": "Naples",
+   "sex": "M",
+   "branch": "pignone-del-carretto",
+   "occupation": "Patrice napolitain ; majordome de semaine de Ferdinand II",
+   "summary": "Gennaro Pignone del Carretto.",
+   "tags": [],
+   "parents": [
+    "pignone-carlo-1854",
+    "pignone-isabella-pignatelli"
+   ],
+   "spouses": [
+    "pignone-rosalia-lucchesi"
+   ],
+   "children": [
+    "pignone-carlo-gennaro",
+    "pignone-antonio-gennaro",
+    "pignone-luigi-gennaro",
+    "pignone-ettore-gennaro",
+    "pignone-isabella-gennaro",
+    "pignone-francesca-gennaro"
+   ],
+   "sources": [
+    "Genmarenostrum, PIGNONE DEL CARRETTO",
+    "nobili-napoletani.it, Famiglia Pignone"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-carlo-1854",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    },
+    {
+     "id": "pignone-isabella-pignatelli",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    }
+   ]
+  },
+  {
+   "id": "pignone-rosalia-lucchesi",
+   "given": "Rosalia",
+   "family": "Lucchesi Palli",
+   "particle": "",
+   "birth": "4 décembre 1823",
+   "death": "10 septembre 1879",
+   "place": "Palerme, Portici",
+   "sex": "F",
+   "branch": "pignone-del-carretto",
+   "occupation": "Fille d'Antonio Lucchesi Palli, 7e prince de Campofranco ; épouse de Gennaro (1851)",
+   "summary": "Rosalia Lucchesi Palli.",
+   "tags": [],
+   "parents": [],
+   "spouses": [
+    "pignone-gennaro-g10"
+   ],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE DEL CARRETTO"
+   ],
+   "parentLinks": []
+  },
+  {
+   "id": "pignone-isabella-h1",
+   "given": "Isabella",
+   "family": "Pignone del Carretto",
+   "particle": "",
+   "birth": "22 octobre 1840",
+   "death": "",
+   "place": "Naples",
+   "sex": "F",
+   "branch": "pignone-del-carretto",
+   "occupation": "Épouse de Domenico Grimaldi, chevalier de Malte (1861)",
+   "summary": "Isabella Pignone del Carretto.",
+   "tags": [],
+   "parents": [
+    "pignone-giuseppe-1894",
+    "pignone-margherita-muscettola"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE DEL CARRETTO"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-giuseppe-1894",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    },
+    {
+     "id": "pignone-margherita-muscettola",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    }
+   ]
+  },
+  {
+   "id": "pignone-achille-h4",
+   "given": "Achille",
+   "family": "Pignone del Carretto",
+   "particle": "",
+   "birth": "13 juillet 1845",
+   "death": "4 mars 1846",
+   "place": "Naples",
+   "sex": "M",
+   "branch": "pignone-del-carretto",
+   "occupation": "Patrice napolitain",
+   "summary": "Achille Pignone del Carretto.",
+   "tags": [],
+   "parents": [
+    "pignone-giuseppe-1894",
+    "pignone-margherita-muscettola"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE DEL CARRETTO"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-giuseppe-1894",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    },
+    {
+     "id": "pignone-margherita-muscettola",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    }
+   ]
+  },
+  {
+   "id": "pignone-camillo-h5",
+   "given": "Camillo",
+   "family": "Pignone del Carretto",
+   "particle": "",
+   "birth": "25 novembre 1847",
+   "death": "19 octobre 1864",
+   "place": "Naples",
+   "sex": "M",
+   "branch": "pignone-del-carretto",
+   "occupation": "Patrice napolitain",
+   "summary": "Camillo Pignone del Carretto.",
+   "tags": [],
+   "parents": [
+    "pignone-giuseppe-1894",
+    "pignone-margherita-muscettola"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE DEL CARRETTO"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-giuseppe-1894",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    },
+    {
+     "id": "pignone-margherita-muscettola",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    }
+   ]
+  },
+  {
+   "id": "pignone-giacomo-h7",
+   "given": "Giacomo",
+   "family": "Pignone del Carretto",
+   "particle": "",
+   "birth": "3 février 1851",
+   "death": "3 juin 1909",
+   "place": "Naples",
+   "sex": "M",
+   "branch": "pignone-del-carretto",
+   "occupation": "Patrice napolitain ; époux de Bianca Bellisi Serra (1889)",
+   "summary": "Giacomo Pignone del Carretto.",
+   "tags": [],
+   "parents": [
+    "pignone-giuseppe-1894",
+    "pignone-margherita-muscettola"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE DEL CARRETTO"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-giuseppe-1894",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    },
+    {
+     "id": "pignone-margherita-muscettola",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    }
+   ]
+  },
+  {
+   "id": "pignone-maria-caterina-h8",
+   "given": "Maria Caterina",
+   "family": "Pignone del Carretto",
+   "particle": "",
+   "birth": "20 novembre 1852",
+   "death": "6 janvier 1942",
+   "place": "Naples",
+   "sex": "F",
+   "branch": "pignone-del-carretto",
+   "occupation": "Épouse d'Alfonso Cattaneo della Volta, des princes de San Nicandro (1873)",
+   "summary": "Maria Caterina Pignone del Carretto.",
+   "tags": [],
+   "parents": [
+    "pignone-giuseppe-1894",
+    "pignone-margherita-muscettola"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE DEL CARRETTO"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-giuseppe-1894",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    },
+    {
+     "id": "pignone-margherita-muscettola",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    }
+   ]
+  },
+  {
+   "id": "pignone-maria-anna-h9",
+   "given": "Maria Anna",
+   "family": "Pignone del Carretto",
+   "particle": "",
+   "birth": "20 août 1854",
+   "death": "23 octobre 1918",
+   "place": "Naples",
+   "sex": "F",
+   "branch": "pignone-del-carretto",
+   "occupation": "Épouse de Giuseppe de Muro (1881)",
+   "summary": "Maria Anna Pignone del Carretto.",
+   "tags": [],
+   "parents": [
+    "pignone-giuseppe-1894",
+    "pignone-margherita-muscettola"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE DEL CARRETTO"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-giuseppe-1894",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    },
+    {
+     "id": "pignone-margherita-muscettola",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    }
+   ]
+  },
+  {
+   "id": "pignone-luigi-h10",
+   "given": "Luigi",
+   "family": "Pignone del Carretto",
+   "particle": "",
+   "birth": "14 septembre 1855",
+   "death": "28 octobre 1856",
+   "place": "Naples",
+   "sex": "M",
+   "branch": "pignone-del-carretto",
+   "occupation": "Patrice napolitain",
+   "summary": "Luigi Pignone del Carretto.",
+   "tags": [],
+   "parents": [
+    "pignone-giuseppe-1894",
+    "pignone-margherita-muscettola"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE DEL CARRETTO"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-giuseppe-1894",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    },
+    {
+     "id": "pignone-margherita-muscettola",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    }
+   ]
+  },
+  {
+   "id": "pignone-maria-sofia-h11",
+   "given": "Maria Sofia",
+   "family": "Pignone del Carretto",
+   "particle": "",
+   "birth": "28 novembre 1858",
+   "death": "",
+   "place": "Naples",
+   "sex": "F",
+   "branch": "pignone-del-carretto",
+   "occupation": "Épouse de Pasquale Massimo (1878)",
+   "summary": "Maria Sofia Pignone del Carretto.",
+   "tags": [],
+   "parents": [
+    "pignone-giuseppe-1894",
+    "pignone-margherita-muscettola"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE DEL CARRETTO"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-giuseppe-1894",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    },
+    {
+     "id": "pignone-margherita-muscettola",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    }
+   ]
+  },
+  {
+   "id": "pignone-marcello-h13",
+   "given": "Marcello",
+   "family": "Pignone del Carretto",
+   "particle": "",
+   "birth": "26 août 1863",
+   "death": "26 août 1863",
+   "place": "Naples",
+   "sex": "M",
+   "branch": "pignone-del-carretto",
+   "occupation": "Patrice napolitain",
+   "summary": "Marcello Pignone del Carretto.",
+   "tags": [],
+   "parents": [
+    "pignone-giuseppe-1894",
+    "pignone-margherita-muscettola"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE DEL CARRETTO"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-giuseppe-1894",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    },
+    {
+     "id": "pignone-margherita-muscettola",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    }
+   ]
+  },
+  {
+   "id": "pignone-carlo-1932",
+   "given": "Carlo",
+   "family": "Pignone del Carretto",
+   "particle": "",
+   "birth": "6 mai 1842",
+   "death": "14 octobre 1932",
+   "place": "Chiaia",
+   "sex": "M",
+   "branch": "pignone-del-carretto",
+   "occupation": "8e prince d'Alessandria ; 10e marquis d'Oriolo ; marquis de Lupara ; titres reconnus en 1899",
+   "summary": "Carlo Pignone del Carretto.",
+   "tags": [],
+   "parents": [
+    "pignone-giuseppe-1894",
+    "pignone-margherita-muscettola"
+   ],
+   "spouses": [
+    "pignone-francesca-lucchesi"
+   ],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE DEL CARRETTO",
+    "nobili-napoletani.it, Famiglia Pignone"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-giuseppe-1894",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    },
+    {
+     "id": "pignone-margherita-muscettola",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    }
+   ]
+  },
+  {
+   "id": "pignone-francesca-lucchesi",
+   "given": "Francesca",
+   "family": "Lucchesi Palli",
+   "particle": "",
+   "birth": "",
+   "death": "10 septembre 1912",
+   "place": "Naples",
+   "sex": "F",
+   "branch": "pignone-del-carretto",
+   "occupation": "Des princes de Campofranco ; épouse de Carlo (1865)",
+   "summary": "Francesca Lucchesi Palli.",
+   "tags": [],
+   "parents": [],
+   "spouses": [
+    "pignone-carlo-1932"
+   ],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE DEL CARRETTO"
+   ],
+   "parentLinks": []
+  },
+  {
+   "id": "pignone-giovanni-1936",
+   "given": "Giovanni",
+   "family": "Pignone del Carretto",
+   "particle": "",
+   "birth": "8 juin 1843",
+   "death": "2 mai 1936",
+   "place": "Naples",
+   "sex": "M",
+   "branch": "pignone-del-carretto",
+   "occupation": "9e prince d'Alessandria ; 11e marquis d'Oriolo ; marquis de Lupara",
+   "summary": "Giovanni Pignone del Carretto.",
+   "tags": [],
+   "parents": [
+    "pignone-giuseppe-1894",
+    "pignone-margherita-muscettola"
+   ],
+   "spouses": [
+    "pignone-carolina-melendez"
+   ],
+   "children": [
+    "pignone-margherita-1887",
+    "pignone-giuseppe-1888",
+    "pignone-filomena-1888",
+    "pignone-margherita-lupara"
+   ],
+   "sources": [
+    "Genmarenostrum, PIGNONE DEL CARRETTO",
+    "nobili-napoletani.it, Famiglia Pignone"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-giuseppe-1894",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    },
+    {
+     "id": "pignone-margherita-muscettola",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    }
+   ]
+  },
+  {
+   "id": "pignone-carolina-melendez",
+   "given": "Carolina",
+   "family": "Melendez Pico",
+   "particle": "",
+   "birth": "4 octobre 1858",
+   "death": "27 août 1930",
+   "place": "Syracuse, Naples",
+   "sex": "F",
+   "branch": "pignone-del-carretto",
+   "occupation": "Épouse de Giovanni (1885)",
+   "summary": "Carolina Melendez Pico.",
+   "tags": [],
+   "parents": [],
+   "spouses": [
+    "pignone-giovanni-1936"
+   ],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE DEL CARRETTO"
+   ],
+   "parentLinks": []
+  },
+  {
+   "id": "pignone-alessandro-amiral",
+   "given": "Alessandro",
+   "family": "Pignone del Carretto",
+   "particle": "",
+   "birth": "15 décembre 1848",
+   "death": "11 mars 1920",
+   "place": "Naples, Turin",
+   "sex": "M",
+   "branch": "pignone-del-carretto",
+   "occupation": "Amiral de la marine italienne ; chevalier de plusieurs ordres italiens et étrangers",
+   "summary": "Alessandro Pignone del Carretto, né à Naples en 1848, devient amiral de la marine italienne et reçoit les ordres de la Couronne d'Italie, du Soleil du Japon, de Prusse, de Bavière, de Saxe et du Siam. Il épouse en 1897 Luisa Nomis di Pollone et meurt à Turin en 1920.",
+   "tags": [
+    "amiral",
+    "Turin"
+   ],
+   "parents": [
+    "pignone-giuseppe-1894",
+    "pignone-margherita-muscettola"
+   ],
+   "spouses": [
+    "pignone-luisa-nomis"
+   ],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE DEL CARRETTO",
+    "nobili-napoletani.it, Famiglia Pignone"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-giuseppe-1894",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    },
+    {
+     "id": "pignone-margherita-muscettola",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    }
+   ]
+  },
+  {
+   "id": "pignone-luisa-nomis",
+   "given": "Luisa",
+   "family": "Nomis di Pollone",
+   "particle": "",
+   "birth": "3 octobre 1863",
+   "death": "",
+   "place": "Turin",
+   "sex": "F",
+   "branch": "pignone-del-carretto",
+   "occupation": "Fille du comte Vittorio Nomis di Pollone ; dame du palais de la duchesse de Gênes ; épouse d'Alessandro (1897)",
+   "summary": "Luisa Nomis di Pollone.",
+   "tags": [],
+   "parents": [],
+   "spouses": [
+    "pignone-alessandro-amiral"
+   ],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE DEL CARRETTO",
+    "nobili-napoletani.it, Famiglia Pignone"
+   ],
+   "parentLinks": []
+  },
+  {
+   "id": "pignone-gaetano",
+   "given": "Gaetano",
+   "family": "Pignone del Carretto",
+   "particle": "",
+   "birth": "6 mars 1861",
+   "death": "",
+   "place": "Naples",
+   "sex": "M",
+   "branch": "pignone-del-carretto",
+   "occupation": "10e prince d'Alessandria ; 12e marquis d'Oriolo ; chevalier de Malte",
+   "summary": "Gaetano Pignone del Carretto.",
+   "tags": [],
+   "parents": [
+    "pignone-giuseppe-1894",
+    "pignone-margherita-muscettola"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE DEL CARRETTO",
+    "nobili-napoletani.it, Famiglia Pignone"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-giuseppe-1894",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    },
+    {
+     "id": "pignone-margherita-muscettola",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    }
+   ]
+  },
+  {
+   "id": "pignone-isabella-nicola",
+   "given": "Isabella",
+   "family": "Pignone del Carretto",
+   "particle": "",
+   "birth": "31 décembre 1851",
+   "death": "31 août 1870",
+   "place": "Naples",
+   "sex": "F",
+   "branch": "pignone-del-carretto",
+   "occupation": "Enfant de Nicola",
+   "summary": "Isabella Pignone del Carretto.",
+   "tags": [],
+   "parents": [
+    "pignone-nicola-g9",
+    "pignone-adele-buman"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE DEL CARRETTO"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-nicola-g9",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    },
+    {
+     "id": "pignone-adele-buman",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    }
+   ]
+  },
+  {
+   "id": "pignone-carlo-nicola",
+   "given": "Carlo",
+   "family": "Pignone del Carretto",
+   "particle": "",
+   "birth": "7 octobre 1854",
+   "death": "13 janvier 1904",
+   "place": "Naples",
+   "sex": "M",
+   "branch": "pignone-del-carretto",
+   "occupation": "Patrice napolitain",
+   "summary": "Carlo Pignone del Carretto.",
+   "tags": [],
+   "parents": [
+    "pignone-nicola-g9",
+    "pignone-adele-buman"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE DEL CARRETTO"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-nicola-g9",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    },
+    {
+     "id": "pignone-adele-buman",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    }
+   ]
+  },
+  {
+   "id": "pignone-nicola-nicola",
+   "given": "Nicola",
+   "family": "Pignone del Carretto",
+   "particle": "",
+   "birth": "27 juin 1859",
+   "death": "27 juin 1859",
+   "place": "Naples",
+   "sex": "M",
+   "branch": "pignone-del-carretto",
+   "occupation": "Enfant de Nicola",
+   "summary": "Nicola Pignone del Carretto.",
+   "tags": [],
+   "parents": [
+    "pignone-nicola-g9",
+    "pignone-adele-buman"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE DEL CARRETTO"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-nicola-g9",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    },
+    {
+     "id": "pignone-adele-buman",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    }
+   ]
+  },
+  {
+   "id": "pignone-francesco-nicola",
+   "given": "Francesco",
+   "family": "Pignone del Carretto",
+   "particle": "",
+   "birth": "4 juillet 1861",
+   "death": "1er août 1888",
+   "place": "Naples",
+   "sex": "M",
+   "branch": "pignone-del-carretto",
+   "occupation": "Patrice napolitain",
+   "summary": "Francesco Pignone del Carretto.",
+   "tags": [],
+   "parents": [
+    "pignone-nicola-g9",
+    "pignone-adele-buman"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE DEL CARRETTO"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-nicola-g9",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    },
+    {
+     "id": "pignone-adele-buman",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    }
+   ]
+  },
+  {
+   "id": "pignone-maria-nicola",
+   "given": "Maria",
+   "family": "Pignone del Carretto",
+   "particle": "",
+   "birth": "23 juin 1866",
+   "death": "",
+   "place": "Naples",
+   "sex": "F",
+   "branch": "pignone-del-carretto",
+   "occupation": "Enfant de Nicola",
+   "summary": "Maria Pignone del Carretto.",
+   "tags": [],
+   "parents": [
+    "pignone-nicola-g9",
+    "pignone-adele-buman"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE DEL CARRETTO"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-nicola-g9",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    },
+    {
+     "id": "pignone-adele-buman",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    }
+   ]
+  },
+  {
+   "id": "pignone-teresa-nicola",
+   "given": "Teresa",
+   "family": "Pignone del Carretto",
+   "particle": "",
+   "birth": "8 mai 1870",
+   "death": "6 mai 1900",
+   "place": "Naples",
+   "sex": "F",
+   "branch": "pignone-del-carretto",
+   "occupation": "Enfant de Nicola",
+   "summary": "Teresa Pignone del Carretto.",
+   "tags": [],
+   "parents": [
+    "pignone-nicola-g9",
+    "pignone-adele-buman"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE DEL CARRETTO"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-nicola-g9",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    },
+    {
+     "id": "pignone-adele-buman",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    }
+   ]
+  },
+  {
+   "id": "pignone-carlo-gennaro",
+   "given": "Carlo",
+   "family": "Pignone del Carretto",
+   "particle": "",
+   "birth": "29 janvier 1852",
+   "death": "4 mars 1936",
+   "place": "Naples, Palerme",
+   "sex": "M",
+   "branch": "pignone-del-carretto",
+   "occupation": "Patrice napolitain",
+   "summary": "Carlo Pignone del Carretto.",
+   "tags": [],
+   "parents": [
+    "pignone-gennaro-g10",
+    "pignone-rosalia-lucchesi"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE DEL CARRETTO"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-gennaro-g10",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    },
+    {
+     "id": "pignone-rosalia-lucchesi",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    }
+   ]
+  },
+  {
+   "id": "pignone-antonio-gennaro",
+   "given": "Antonio",
+   "family": "Pignone del Carretto",
+   "particle": "",
+   "birth": "26 octobre 1853",
+   "death": "22 juin 1925",
+   "place": "Naples",
+   "sex": "M",
+   "branch": "pignone-del-carretto",
+   "occupation": "Patrice napolitain",
+   "summary": "Antonio Pignone del Carretto.",
+   "tags": [],
+   "parents": [
+    "pignone-gennaro-g10",
+    "pignone-rosalia-lucchesi"
+   ],
+   "spouses": [
+    "pignone-maria-bellucci"
+   ],
+   "children": [
+    "pignone-rosalia-1881"
+   ],
+   "sources": [
+    "Genmarenostrum, PIGNONE DEL CARRETTO"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-gennaro-g10",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    },
+    {
+     "id": "pignone-rosalia-lucchesi",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    }
+   ]
+  },
+  {
+   "id": "pignone-maria-bellucci",
+   "given": "Maria",
+   "family": "Bellucci",
+   "particle": "",
+   "birth": "14 décembre 1855",
+   "death": "6 mars 1906",
+   "place": "Naples",
+   "sex": "F",
+   "branch": "pignone-del-carretto",
+   "occupation": "Épouse d'Antonio (1876)",
+   "summary": "Maria Bellucci.",
+   "tags": [],
+   "parents": [],
+   "spouses": [
+    "pignone-antonio-gennaro"
+   ],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE DEL CARRETTO"
+   ],
+   "parentLinks": []
+  },
+  {
+   "id": "pignone-rosalia-1881",
+   "given": "Rosalia",
+   "family": "Pignone del Carretto",
+   "particle": "",
+   "birth": "22 février 1881",
+   "death": "",
+   "place": "Naples",
+   "sex": "F",
+   "branch": "pignone-del-carretto",
+   "occupation": "Épouse de Nicola Sanfelice, des ducs de Bagnoli (1903)",
+   "summary": "Rosalia Pignone del Carretto.",
+   "tags": [],
+   "parents": [
+    "pignone-antonio-gennaro",
+    "pignone-maria-bellucci"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE DEL CARRETTO",
+    "nobili-napoletani.it, Famiglia Pignone"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-antonio-gennaro",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    },
+    {
+     "id": "pignone-maria-bellucci",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    }
+   ]
+  },
+  {
+   "id": "pignone-luigi-gennaro",
+   "given": "Luigi",
+   "family": "Pignone del Carretto",
+   "particle": "",
+   "birth": "21 mars 1855",
+   "death": "14 mars 1918",
+   "place": "Naples",
+   "sex": "M",
+   "branch": "pignone-del-carretto",
+   "occupation": "Patrice napolitain",
+   "summary": "Luigi Pignone del Carretto.",
+   "tags": [],
+   "parents": [
+    "pignone-gennaro-g10",
+    "pignone-rosalia-lucchesi"
+   ],
+   "spouses": [
+    "pignone-ida-mattei"
+   ],
+   "children": [
+    "pignone-maria-luigi",
+    "pignone-rosalia-luigi",
+    "pignone-gaetana-luigi",
+    "pignone-gennaro-luigi",
+    "pignone-saverio-luigi",
+    "pignone-ettore-1971"
+   ],
+   "sources": [
+    "Genmarenostrum, PIGNONE DEL CARRETTO"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-gennaro-g10",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    },
+    {
+     "id": "pignone-rosalia-lucchesi",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    }
+   ]
+  },
+  {
+   "id": "pignone-ida-mattei",
+   "given": "Ida",
+   "family": "Mattei",
+   "particle": "",
+   "birth": "15 juillet 1854",
+   "death": "14 janvier 1930",
+   "place": "Naples",
+   "sex": "F",
+   "branch": "pignone-del-carretto",
+   "occupation": "Des barons de Santa Lucia ; épouse de Luigi (1878)",
+   "summary": "Ida Mattei.",
+   "tags": [],
+   "parents": [],
+   "spouses": [
+    "pignone-luigi-gennaro"
+   ],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE DEL CARRETTO"
+   ],
+   "parentLinks": []
+  },
+  {
+   "id": "pignone-ettore-gennaro",
+   "given": "Ettore",
+   "family": "Pignone del Carretto",
+   "particle": "",
+   "birth": "8 décembre 1856",
+   "death": "19 septembre 1903",
+   "place": "Naples, Portici",
+   "sex": "M",
+   "branch": "pignone-del-carretto",
+   "occupation": "Patrice napolitain ; époux de Maria Caravita, des princes de Sirignano (1892)",
+   "summary": "Ettore Pignone del Carretto.",
+   "tags": [],
+   "parents": [
+    "pignone-gennaro-g10",
+    "pignone-rosalia-lucchesi"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE DEL CARRETTO"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-gennaro-g10",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    },
+    {
+     "id": "pignone-rosalia-lucchesi",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    }
+   ]
+  },
+  {
+   "id": "pignone-isabella-gennaro",
+   "given": "Isabella",
+   "family": "Pignone del Carretto",
+   "particle": "",
+   "birth": "10 mai 1859",
+   "death": "26 février 1861",
+   "place": "Naples",
+   "sex": "F",
+   "branch": "pignone-del-carretto",
+   "occupation": "Fille de Gennaro",
+   "summary": "Isabella Pignone del Carretto.",
+   "tags": [],
+   "parents": [
+    "pignone-gennaro-g10",
+    "pignone-rosalia-lucchesi"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE DEL CARRETTO"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-gennaro-g10",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    },
+    {
+     "id": "pignone-rosalia-lucchesi",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    }
+   ]
+  },
+  {
+   "id": "pignone-francesca-gennaro",
+   "given": "Francesca",
+   "family": "Pignone del Carretto",
+   "particle": "",
+   "birth": "29 août 1861",
+   "death": "14 mai 1863",
+   "place": "Naples",
+   "sex": "F",
+   "branch": "pignone-del-carretto",
+   "occupation": "Fille de Gennaro",
+   "summary": "Francesca Pignone del Carretto.",
+   "tags": [],
+   "parents": [
+    "pignone-gennaro-g10",
+    "pignone-rosalia-lucchesi"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE DEL CARRETTO"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-gennaro-g10",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    },
+    {
+     "id": "pignone-rosalia-lucchesi",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    }
+   ]
+  },
+  {
+   "id": "pignone-margherita-1887",
+   "given": "Margherita",
+   "family": "Pignone del Carretto",
+   "particle": "",
+   "birth": "1887",
+   "death": "1887",
+   "place": "Naples",
+   "sex": "F",
+   "branch": "pignone-del-carretto",
+   "occupation": "Fille de Giovanni",
+   "summary": "Margherita Pignone del Carretto.",
+   "tags": [],
+   "parents": [
+    "pignone-giovanni-1936",
+    "pignone-carolina-melendez"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE DEL CARRETTO"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-giovanni-1936",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    },
+    {
+     "id": "pignone-carolina-melendez",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    }
+   ]
+  },
+  {
+   "id": "pignone-giuseppe-1888",
+   "given": "Giuseppe",
+   "family": "Pignone del Carretto",
+   "particle": "",
+   "birth": "8 janvier 1888",
+   "death": "1er avril 1889",
+   "place": "Naples",
+   "sex": "M",
+   "branch": "pignone-del-carretto",
+   "occupation": "Patrice napolitain",
+   "summary": "Giuseppe Pignone del Carretto.",
+   "tags": [],
+   "parents": [
+    "pignone-giovanni-1936",
+    "pignone-carolina-melendez"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE DEL CARRETTO"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-giovanni-1936",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    },
+    {
+     "id": "pignone-carolina-melendez",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    }
+   ]
+  },
+  {
+   "id": "pignone-filomena-1888",
+   "given": "Filomena",
+   "family": "Pignone del Carretto",
+   "particle": "",
+   "birth": "8 janvier 1888",
+   "death": "années 1970",
+   "place": "Naples",
+   "sex": "F",
+   "branch": "pignone-del-carretto",
+   "occupation": "Épouse du comte Carlo Filo della Torre di Santa Susanna (1914)",
+   "summary": "Filomena Pignone del Carretto.",
+   "tags": [],
+   "parents": [
+    "pignone-giovanni-1936",
+    "pignone-carolina-melendez"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE DEL CARRETTO",
+    "nobili-napoletani.it, Famiglia Pignone"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-giovanni-1936",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    },
+    {
+     "id": "pignone-carolina-melendez",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    }
+   ]
+  },
+  {
+   "id": "pignone-margherita-lupara",
+   "given": "Margherita",
+   "family": "Pignone del Carretto",
+   "particle": "",
+   "birth": "4 mai 1890",
+   "death": "1er février 1969",
+   "place": "Oriolo, Naples",
+   "sex": "F",
+   "branch": "pignone-del-carretto",
+   "occupation": "Marquise de Lupara (assentiment royal de 1935) ; épouse de Vincenzo Pietro Musso (1908)",
+   "summary": "Margherita Pignone del Carretto.",
+   "tags": [],
+   "parents": [
+    "pignone-giovanni-1936",
+    "pignone-carolina-melendez"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE DEL CARRETTO",
+    "nobili-napoletani.it, Famiglia Pignone"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-giovanni-1936",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    },
+    {
+     "id": "pignone-carolina-melendez",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    }
+   ]
+  },
+  {
+   "id": "pignone-maria-luigi",
+   "given": "Maria",
+   "family": "Pignone del Carretto",
+   "particle": "",
+   "birth": "23 décembre 1878",
+   "death": "",
+   "place": "Naples",
+   "sex": "F",
+   "branch": "pignone-del-carretto",
+   "occupation": "Fille de Luigi",
+   "summary": "Maria Pignone del Carretto.",
+   "tags": [],
+   "parents": [
+    "pignone-luigi-gennaro",
+    "pignone-ida-mattei"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE DEL CARRETTO"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-luigi-gennaro",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    },
+    {
+     "id": "pignone-ida-mattei",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    }
+   ]
+  },
+  {
+   "id": "pignone-rosalia-luigi",
+   "given": "Rosalia",
+   "family": "Pignone del Carretto",
+   "particle": "",
+   "birth": "6 mars 1880",
+   "death": "9 décembre 1955",
+   "place": "Naples",
+   "sex": "F",
+   "branch": "pignone-del-carretto",
+   "occupation": "Fille de Luigi",
+   "summary": "Rosalia Pignone del Carretto.",
+   "tags": [],
+   "parents": [
+    "pignone-luigi-gennaro",
+    "pignone-ida-mattei"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE DEL CARRETTO"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-luigi-gennaro",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    },
+    {
+     "id": "pignone-ida-mattei",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    }
+   ]
+  },
+  {
+   "id": "pignone-gaetana-luigi",
+   "given": "Gaetana",
+   "family": "Pignone del Carretto",
+   "particle": "",
+   "birth": "20 janvier 1882",
+   "death": "",
+   "place": "Naples",
+   "sex": "F",
+   "branch": "pignone-del-carretto",
+   "occupation": "Fille de Luigi",
+   "summary": "Gaetana Pignone del Carretto.",
+   "tags": [],
+   "parents": [
+    "pignone-luigi-gennaro",
+    "pignone-ida-mattei"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE DEL CARRETTO"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-luigi-gennaro",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    },
+    {
+     "id": "pignone-ida-mattei",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    }
+   ]
+  },
+  {
+   "id": "pignone-gennaro-luigi",
+   "given": "Gennaro",
+   "family": "Pignone del Carretto",
+   "particle": "",
+   "birth": "9 juin 1885",
+   "death": "28 juillet 1911",
+   "place": "Naples",
+   "sex": "M",
+   "branch": "pignone-del-carretto",
+   "occupation": "Fils de Luigi",
+   "summary": "Gennaro Pignone del Carretto.",
+   "tags": [],
+   "parents": [
+    "pignone-luigi-gennaro",
+    "pignone-ida-mattei"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE DEL CARRETTO"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-luigi-gennaro",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    },
+    {
+     "id": "pignone-ida-mattei",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    }
+   ]
+  },
+  {
+   "id": "pignone-saverio-luigi",
+   "given": "Saverio",
+   "family": "Pignone del Carretto",
+   "particle": "",
+   "birth": "25 décembre 1888",
+   "death": "mort jeune",
+   "place": "Naples",
+   "sex": "M",
+   "branch": "pignone-del-carretto",
+   "occupation": "Fils de Luigi",
+   "summary": "Saverio Pignone del Carretto.",
+   "tags": [],
+   "parents": [
+    "pignone-luigi-gennaro",
+    "pignone-ida-mattei"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE DEL CARRETTO"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-luigi-gennaro",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    },
+    {
+     "id": "pignone-ida-mattei",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    }
+   ]
+  },
+  {
+   "id": "pignone-ettore-1971",
+   "given": "Ettore",
+   "family": "Pignone del Carretto",
+   "particle": "",
+   "birth": "3 décembre 1892",
+   "death": "28 mars 1971",
+   "place": "Resina, Positano",
+   "sex": "M",
+   "branch": "pignone-del-carretto",
+   "occupation": "11e prince d'Alessandria ; 13e marquis d'Oriolo ; peintre ; chevalier de Saint-Georges de Carinthie",
+   "summary": "Ettore Pignone del Carretto, né à Resina en 1892, fils de Luigi, devient prince d'Alessandria et marquis d'Oriolo à la mort de son cousin Gaetano. Peintre, il meurt à Positano en 1971.",
+   "tags": [
+    "dernier prince"
+   ],
+   "parents": [
+    "pignone-luigi-gennaro",
+    "pignone-ida-mattei"
+   ],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "Genmarenostrum, PIGNONE DEL CARRETTO",
+    "nobili-napoletani.it, Famiglia Pignone",
+    "Elenco generale della nobiltà italiana, 1966, p. 227"
+   ],
+   "parentLinks": [
+    {
+     "id": "pignone-luigi-gennaro",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    },
+    {
+     "id": "pignone-ida-mattei",
+     "status": "collige",
+     "source": "Genmarenostrum, PIGNONE DEL CARRETTO"
+    }
+   ]
+  },
+  {
+   "id": "pierre-consul-aix-1255",
+   "given": "Pierre",
+   "family": "Pingon",
+   "particle": "de",
+   "birth": "",
+   "death": "",
+   "dateDisplay": "vers 1255",
+   "layoutYear": 1255,
+   "place": "Aix-en-Provence",
+   "sex": "M",
+   "branch": "savoy-tradition",
+   "occupation": "Premier consul et recteur d'Aix ; reçoit les privilèges de Charles Ier d'Anjou",
+   "summary": "Pierre de Pingon est premier consul et recteur de la ville d'Aix. César de Nostredame, dans l'Histoire et chronique de Provence de 1614, page 219, écrit qu'il obtient du roi Charles les privilèges, libertés et franchises de la ville, vers 1255. Il place la maison au premier rang d'Aix au temps de Charles Ier d'Anjou, comte de Provence.",
+   "tags": [
+    "Aix",
+    "Nostredame",
+    "1255",
+    "Charles Ier d'Anjou"
+   ],
+   "parents": [],
+   "spouses": [],
+   "children": [],
+   "sources": [
+    "César de Nostredame, L'Histoire et chronique de Provence, 1614, p. 219"
+   ],
+   "parentLinks": []
+  }
+ ],
+ "bridges": [
+  {
+   "id": "pont-aix-pignone-souche",
+   "kind": "kinship",
+   "label": "Souche provençale, Aix, temps de Charles Ier d'Anjou",
+   "from": "henry-aix-1225",
+   "to": "pignone-giacomo-campagnola",
+   "status": "tradition",
+   "edgeLabel": "Aix, Provence",
+   "source": "Henry de Pingon, chevalier et citoyen d'Aix en 1225 ; Pierre de Pingon, premier consul d'Aix, reçoit les privilèges de Charles Ier vers 1255 (Nostredame, 1614, p. 219). Giacomo di Campagnola, dit Pignone, noble milite provençal, passe à Naples avec Charles Ier d'Anjou en 1266. Même ville, même prince, même siècle, même fasce d'or sur azur."
+  },
+  {
+   "id": "pont-guillaume-naples-pignone",
+   "kind": "kinship",
+   "label": "Aix et Naples au temps du roi Robert",
+   "from": "guillaume-pingon",
+   "to": "pignone-roberto",
+   "status": "tradition",
+   "edgeLabel": "Naples",
+   "source": "Nostredame, 1614, p. 360 : Guillaume de Pingon, originaire d'Aix, archidiacre d'Orange, grand chancelier de Robert à Naples. Roberto Pignone, fils de Giacomo, patrice napolitain, vit alors à Naples."
+  },
+  {
+   "id": "pont-turin-pignone",
+   "kind": "kinship",
+   "label": "Turin et le Piémont",
+   "from": "pignone-alessandro-amiral",
+   "to": "emmanuel-philibert",
+   "status": "tradition",
+   "edgeLabel": "Piémont",
+   "source": "Nostredame, p. 560 : la descendance de Jean de Pingon vit en Piémont. Alessandro Pignone del Carretto, amiral, épouse Luisa Nomis di Pollone en 1897 et meurt à Turin en 1920."
+  }
+ ]
+}

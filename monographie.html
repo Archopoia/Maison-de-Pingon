@@ -1,0 +1,667 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<script>
+window.PingonLang = (function () {
+  var q = new URLSearchParams(location.search).get("lang");
+  var lang = q === "en" ? "en" : "fr";
+  document.documentElement.lang = lang;
+  if (lang === "en") document.documentElement.setAttribute("data-lang-loading", "en");
+  if (lang === "en") setTimeout(function () { document.documentElement.removeAttribute("data-lang-loading"); }, 4000);
+  function href(target) {
+    var u = new URL(location.href);
+    if (target === "fr") u.searchParams.delete("lang");
+    else u.searchParams.set("lang", "en");
+    return u.pathname + u.search + u.hash;
+  }
+  function go(ev, target) {
+    if (ev) ev.preventDefault();
+    location.href = href(target);
+    return false;
+  }
+  return { lang: lang, href: href, go: go };
+})();
+</script>
+<script>
+if (location.hash === "#titres") location.replace("chapitres.html" + location.search + "#titres");
+</script>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Maison de Pingon</title>
+<!-- title: Maison de Pingon -->
+<meta name="description" content="Histoire de la Maison de Pingon, d’Aix (1225) à la lignée vivante : la souche aixoise, les nobles d’Aranc, la maison savoisienne, Dôle et les vivants." />
+<meta name="google-site-verification" content="BkV6MxLHSJO_OfLDJFddsMQCCaNmx__osApXJFLsyPU" />
+<meta name="robots" content="index,follow,max-image-preview:large" />
+<meta name="author" content="Maison de Pingon" />
+<meta name="application-name" content="Maison de Pingon" />
+<meta name="theme-color" content="#1e3d6e" />
+<link rel="canonical" href="https://archopoia.github.io/Maison-de-Pingon/monographie.html" />
+<link rel="alternate" hreflang="fr" href="https://archopoia.github.io/Maison-de-Pingon/monographie.html" />
+<link rel="icon" type="image/svg+xml" href="pieces/aesthetics/Blason_famille_Pingon.svg" />
+<link rel="apple-touch-icon" href="pieces/aesthetics/blason-pingon-commons-500.png" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Maison de Pingon" />
+<meta property="og:locale" content="fr_FR" />
+<meta property="og:title" content="Maison de Pingon" />
+<meta property="og:description" content="Histoire de la Maison de Pingon, d’Aix (1225) à la lignée vivante : la souche aixoise, les nobles d’Aranc, la maison savoisienne, Dôle et les vivants." />
+<meta property="og:url" content="https://archopoia.github.io/Maison-de-Pingon/monographie.html" />
+<meta property="og:image" content="https://archopoia.github.io/Maison-de-Pingon/pieces/aesthetics/blason-pingon-commons-500.png" />
+<meta property="og:image:alt" content="Blason de la Maison de Pingon" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="Maison de Pingon" />
+<meta name="twitter:description" content="Histoire de la Maison de Pingon, d’Aix (1225) à la lignée vivante : la souche aixoise, les nobles d’Aranc, la maison savoisienne, Dôle et les vivants." />
+<meta name="twitter:image" content="https://archopoia.github.io/Maison-de-Pingon/pieces/aesthetics/blason-pingon-commons-500.png" />
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://archopoia.github.io/Maison-de-Pingon/#website","name":"Maison de Pingon","url":"https://archopoia.github.io/Maison-de-Pingon/monographie.html","description":"Maison de Pingon : histoire familiale sourcée - souche aixoise, Aranc, maison savoisienne, arbre, personnes et archive des pièces.","inLanguage":"fr","publisher":{"@id":"https://archopoia.github.io/Maison-de-Pingon/#org"},"about":{"@id":"https://archopoia.github.io/Maison-de-Pingon/#org"}},{"@type":"Organization","@id":"https://archopoia.github.io/Maison-de-Pingon/#org","name":"Maison de Pingon","alternateName":"Maison de Pingon","url":"https://archopoia.github.io/Maison-de-Pingon/monographie.html","logo":"https://archopoia.github.io/Maison-de-Pingon/pieces/aesthetics/blason-pingon-commons-500.png","description":"Maison noble d’origine aixoise (1225), branches d’Aranc, savoisienne et de Dôle, documentée par actes, inventaires et l’arrêt de Turin de 1779."},{"@type":"WebPage","@id":"https://archopoia.github.io/Maison-de-Pingon/monographie.html#webpage","url":"https://archopoia.github.io/Maison-de-Pingon/monographie.html","name":"Maison de Pingon","description":"Histoire de la Maison de Pingon, d’Aix (1225) à la lignée vivante : souche aixoise, Aranc, maison savoisienne, Dôle.","isPartOf":{"@id":"https://archopoia.github.io/Maison-de-Pingon/#website"},"about":{"@id":"https://archopoia.github.io/Maison-de-Pingon/#org"},"inLanguage":"fr"}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650&family=IBM+Plex+Sans:wght@400;500;650&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/site.css" />
+</head>
+<body>
+<a class="skip-link" href="#contenu">Aller au contenu</a>
+<header class="site-header">
+ <div class="wrap inner">
+ <div class="brand-lockup">
+ <a class="brand" href="monographie.html#antiquite">Maison de Pingon</a>
+ <p class="brand-rank"><a href="chapitres.html#titres">Comtes, barons, seigneurs, chevaliers</a></p>
+ </div>
+  <nav class="nav" aria-label="Principal">
+ <a href="monographie.html" aria-current="page">Histoire</a>
+ <a href="arbre.html">Arbre</a>
+ <a href="chapitres.html">Chapitres</a>
+ <a href="recherche.html">Archive</a>
+  <span class="lang-switch" role="navigation">
+ <a data-lang="fr" hreflang="fr" lang="fr" href="" onclick="return PingonLang.go(event,'fr')" aria-current="true">FR</a>
+ <a data-lang="en" hreflang="en" lang="en" href="" onclick="return PingonLang.go(event,'en')">EN</a>
+ </span>
+</nav>
+ </div>
+</header>
+
+<section class="hero">
+ <div class="wrap">
+ <h1>Aix à la souche, Aranc au bras</h1>
+ <p class="lede">La maison a porté les titres de comte de Sallenôves et de Prangins, avec Marlioz, Feuillan et la coseigneurie de Culoz ; de baron de Cusy, de Saint-Ours, de Bonvillard et de Montfort ; de seigneur de Prangin, de Pingon à La Motte, de Premeyzel, de Saint-Ange et de La Cueille. Les siens ont été chevaliers à Aix, à Rhodes et à Malte, chevaliers des Saints-Maurice-et-Lazare, et l’un d’eux porte le titre de chevalier des Abeilles. À Aranc, on les trouve damoiseaux, nobles et écuyers. L’Église a compté parmi eux un chanoine-comte de Lyon, un grand-prêtre, un aumônier, un abbé, un protonotaire, un prévôt, un prieur et un archidiacre ; la cour, un président du conseil, un vice-chancelier de Savoie, un gouverneur d’Ivrée, un secrétaire ducal, un maître d’hôtel et un chambellan. <a href="chapitres.html#titres">Le détail, avec les sources</a>.</p>
+ <p class="lede">L’histoire suit la maison du XIII<sup>e</sup> siècle à nos jours. Elle s’ouvre à Aix avec <a href="arbre.html#henry-aix-1225">Henry</a> en 1225 et <a href="arbre.html#jean-1295">Jean</a> en 1295 ; <a href="arbre.html#bermond-aix-1332">Bermond</a> reconnaît Equessery le 23 juillet 1332, Louis et Peyret vendent Germi le 9 janvier 1337, puis viennent Guillaume et, en 1566, l’extinction de l’aînée provençale. En 1779 encore, l’arrêt de Turin cite ces pièces.</p>
+ <p class="lede">Vient ensuite le bras bugiste et savoisien : les nobles d’Aranc, la maison savoisienne — barons de Cusy, seigneurs de Prangin, comtes de Sallenôves —, la cadette de Dôle et la lignée restée au village. D’un bras à l’autre, la maison se fait entendre à la cour, avec l’historiographe Emmanuel-Philibert, la <em>Sindon evangelica</em> et la Casa del Pingone, à Malte, au chapitre de Lyon, et jusqu’à Ferney, d’où Voltaire lui écrit en 1761. Aix page à page, les offices et le village ont leurs <a href="chapitres.html">chapitres</a>.</p>
+ </div>
+</section>
+
+<main id="contenu" class="wrap">
+ <h2>De Henry d’Aix aux porteurs vivants</h2>
+ <p>La maison naît à Aix. La généalogie conservée dans les papiers de Guichenon, manuscrit H 97, cote <strong>27-23</strong>, s’ouvre sur <a href="arbre.html#henry-aix-1225">Henry</a>, chevalier et citoyen d’Aix en <strong>1225</strong>, qui épouse Catherine d’Oraison en 1239. L’arrêt de Turin du 19 janvier 1779 confirme cette souche par les titres : <a href="arbre.html#bermond-aix-1332">Bermond</a> reconnaît Equessery le <strong>23 juillet 1332</strong>, et Louis et Peyret vendent Germi le <strong>9 janvier 1337</strong>. De là descend le bras savoisien des seigneurs de Prangin, que leur propre fonds dit encore « originaire d’Aranc ». On le suit du secrétaire du duc à Cusy, de Malte à La Motte, d’Emmanuel-Philibert à Turin, puis à Dôle, et jusqu’à la cadette restée au clocher, d’où viennent les vivants.</p>
+ <p class="src"><a href="https://archive.org/details/VEAE082423">Arrêt de Turin, 19 janvier 1779</a> · <a href="https://gallica.bnf.fr/ark:/12148/bpt6k1505128b">le même texte sur Gallica</a> · <a href="pieces/sources/arret-1779-extraits.md">passages de l’arrêt</a> · Guichenon, pièce 27-23</p>
+ <p id="aranc-1437-1644">Du XV<sup>e</sup> au XVII<sup>e</sup> siècle, la maison demeure au pays. On y voit passer Pierre le secrétaire, Louis à La Motte, les preuves de Malte de 1548–1549, Emmanuel-Philibert et son frère <a href="arbre.html#pierre-marie-pingon">Pierre-Marie</a>, prieur de Nantua le 10 mars 1571 et nommé historiographe en 1573, puis la seigneurie de Prangin en 1602. Au village, noble Antoine, héritier en 1424, et <a href="arbre.html#jean-antoine-pingon">Jean-Antoine</a>, marié à Boyeux en 1644, portent le même nom au même lieu. Le 26 janvier 1635, noble <a href="arbre.html#benoit-aranc">Benoît de Pingon</a> achète dans sa maison d’Aranc ; le 30 août 1655, la visite pastorale écrit le lieu Haranc, que l’index du registre range sous Harane. Le trait pointillé de l’arbre relie Antoine à Jean-Antoine, et les registres paroissiaux, puis la requête de Belley, portent la ligne jusqu’aux vivants.</p>
+
+ <nav class="line-tabs chip-group histoire-jump" aria-label="Parcourir l'histoire" id="histoire-jump">
+ <a class="chip" href="#antiquite">Aix</a>
+ <a class="chip" href="#medieval">Aranc</a>
+ <a class="chip" href="#savoy">Savoie</a>
+ <a class="chip" href="#dole">Dôle</a>
+ <a class="chip" href="#aranc">Lignée vivante</a>
+ <a class="chip" href="#collateral">Collatéraux</a>
+ <a class="chip" href="#connexions">Connexions</a>
+ </nav>
+
+ <!-- legacy tab anchors (no longer hide content) -->
+ <span id="tab-savoie" hidden></span>
+ <span id="tabbtn-savoie" hidden></span>
+ <span id="tab-aranc" hidden></span>
+ <span id="tabbtn-aranc" hidden></span>
+
+ <h2 id="antiquite">0 · Souche aixoise (1225–1566)</h2>
+ <p>C’est à Aix, avec Henry, que s’ouvre la maison. Emmanuel-Philibert l’écrit, le mémoire que la maison de Cusy adresse à Guichenon vers 1660 le reprend, et l’arrêt de 1779 le confirme.</p>
+ <p>Le feuillet 175 du mémoire présente <a href="arbre.html#henry-aix-1225">Henry d’Aix</a> comme « chevalier et citoyen d’Aix en Provence de l’an 1225 », et lui donne ses armes, d’azur à une fasce d’or. Il épouse <a href="arbre.html#catherine-oraison">Catherine d’Oraison</a> en 1239. Au feuillet 177v, <a href="arbre.html#bermond-aix-1332">Bermond</a> est « chevallier et consul de la ville d’Aix », et l’arbre d’une page, pièce 16-428, commence par « Pierre de Pingon venu de Provence ». Ces phrases ne sont pas de Guichenon : c’est la maison elle-même qui les écrit, dans ses propres papiers. Les feuillets se consultent sur la <a href="guichenon.html#aix">page des manuscrits</a>.</p>
+ <p><a href="arbre.html#jean-1295">Jean</a> tient des lettres de 1295, que l’arbre de Malte recopie en 1560. <a href="arbre.html#bermond-aix-1332">Bermond</a> reconnaît Equessery le 23 juillet 1332, et ses fils <a href="arbre.html#louis-fils-bermond">Louis</a> et <a href="arbre.html#peyret-fils-bermond">Peyret</a> vendent Germi le 9 janvier 1337 : l’arrêt de 1779 cite ces deux actes.</p>
+ <p>Les écritures de la maison font de <a href="arbre.html#guillaume-pingon">Guillaume</a> un chancelier. Guichenon et l’arrêt le placent en Bohême et à Orange, Nostredame aussi à Naples, et les titres de Cusy renvoient au même homme.</p>
+ <p><a href="arbre.html#amad-rhodes-1463">Amad</a> meurt en 1463. Une carte en parchemin le range, avec <a href="arbre.html#nicol-malte-tradition">Nicol</a>, parmi les chevaliers de Rhodes : la maison en garde la tradition.</p>
+ <p><a href="arbre.html#convention-1566">Le contrat d’Aix, en 1566</a>, marque l’extinction de l’aînée provençale et la reprise des armes pleines, que l’arrêt de 1779 enregistre encore pour les seigneurs de Prangin.</p>
+ <p>À Annecy, le capitaine <a href="arbre.html#antoine-francois-annecy">Antoine François</a> meurt en 1662 ; il repose à Saint-Dominique.</p>
+ <p>D’Aix, la maison passe en Bugey et en Savoie : Aranc, Poncin et La Motte en forment le bras, que les actes suivent sur le terrain. À Aix même, Equessery en 1332 et Germi en 1337 ancrent Bermond, Louis et Peyret, dont les notices s’ouvrent dans l’<a href="arbre.html">arbre</a>, avec toute l’antiquité de la maison. Les originaux relèvent des fonds conservés aux <a href="pieces/sources/ad13-equessery-1332-germi-1337-map.md">Archives des Bouches-du-Rhône et à Turin</a>.</p>
+ <p>En 1614, Nostredame consacre ses pages à la maison : Pierre, consul d’Aix sous Charles d’Anjou ; Bermond, consul ; Guillaume, archidiacre d’Orange et grand chancelier à Naples ; Jean, secrétaire de Yolande, dont la descendance est déjà « en Piedmont ». Pour le même Guillaume, Guichenon et l’arrêt ajoutent la Bohême, en 1333. En 1792, Perachino reprend Aix, Prangin, Marlioz, la Motta et la fasce d’or. Moréri date du 11 juin 1566 le traité par lequel <a href="arbre.html#magdeleine-aix-1566">Magdeléne</a> remet les armes pures ; l’arrêt en donne l’année, le nom de Magdalain, le notaire Delfin et Saint-Dominique d’Aix. Le chapitre <a href="chapitres.html#aix">Aix</a> développe ce passage.</p>
+ <figure class="cite">
+ <a href="pieces/guichenon/gene-p01.jpg"><img src="pieces/guichenon/gene-p01.jpg" alt="Première page de la généalogie Guichenon, pièce 27-23" /></a>
+ <blockquote>
+ <p>Le mémoire de Cusy, pièce 27-23, adressé à Guichenon vers 1660, s’ouvre sur l’origine provençale de la maison : Henry, chevalier, citoyen d’Aix en 1225, en est la souche, dans les mots mêmes de la famille. L’arrêt de 1779 la confirme par titres, avec Bermond à Equessery en 1332, Louis et Peyret à Germi en 1337, et les preuves de Malte de 1548 et 1549 ancrent le bras de La Motte. À Turin, la forme italienne <em>Pingone</em> désigne la même maison, avec les titres de Cusy, de Prangin et de Sallenove, la fasce d’or et la devise <em>Soli Deo Gloria</em> : c’est la cadette savoisienne de Pingon d’Aix.</p>
+ </blockquote>
+ <figcaption>
+ <a href="pieces/guichenon/gene-p01.jpg">La première page de la généalogie, pièce 27-23</a>
+ · <a href="https://gallica.bnf.fr/ark:/12148/bpt6k1557055w">Guichenon sur Gallica</a>
+ · <a href="Monographie-Maison-de-Pingon.md">La monographie longue</a>
+ · <a href="https://www.treccani.it/enciclopedia/filiberto-pingone_(Dizionario-Biografico)/">Treccani, Emmanuel-Philibert de Pingon</a>
+ · <a href="http://www.blasonariosubalpino.it/Appendices6.html">Blasonario subalpino, article Pingon</a>
+ · <a href="chapitres.html#lieux">Le chapitre des lieux</a>
+ </figcaption>
+ </figure>
+
+ <figure class="cite">
+ <a href="pieces/pdfs/arret-1779.pdf"><img src="pieces/pdfs/arret-1779-cover.png" alt="Couverture de l’arrêt de Turin du 19 janvier 1779" /></a>
+ <blockquote>
+ <p>L’arrêt dit que la branche de François « subsiste encore à Dôle ». Il marie Antoine, fils de François d’Aranc, à Jeanne de Lyobard le 3 janvier 1437, et nomme dès 1457 noble Michel de Pingon, chapelain d’Aranc.</p>
+ </blockquote>
+ <figcaption>Arrêt de Turin du 19 janvier 1779, dans l’imprimé de Maireisse.
+ <a href="https://archive.org/details/VEAE082423">le volume</a>
+ · <a href="pieces/pdfs/arret-1779.pdf">l’imprimé en PDF</a>
+ · <a href="pieces/sources/arret-1779-extraits.md">les passages cités</a>
+
+ </figcaption>
+ </figure>
+
+
+ <h2 id="medieval">A · Nobles d’Aranc, XV<sup>e</sup> siècle</h2>
+ <p>Issu de la souche aixoise, le bras bugiste prend racine au village. Le fonds Pingon de Prangin, coté 1E2328 à 1E2397, le dit en tête de son inventaire : « la famille est originaire d’Aranc, en Bugey, comme l’attestent les documents conservés dans le fonds ». C’est l’origine locale des papiers ; l’arrêt, de son côté, fait descendre de Bermond d’Aix, l’homme de 1332, Jean, frère de François d’Aranc, et son fils Pierre le secrétaire.</p>
+ <p class="src"><a href="https://archives.rhone.fr/media/3ec9b370-b9ff-4f06-9492-a74ccb89db1e.pdf">Archives du Rhône, PDF</a> · <a href="https://archives.rhone.fr/ark:/28729/s1z8qkp2nwrg">notice</a></p>
+ <figure class="cite">
+ <a href="pieces/pdfs/1e2328-inventaire.pdf"><img src="pieces/pdfs/1e2328-inventaire-cover.png" alt="Couverture de l’inventaire des fonds constitués, cote 1E2328" /></a>
+ <blockquote>
+ <p>« La famille est originaire d’Aranc, en Bugey, comme l’attestent les documents conservés dans le fonds. »</p>
+ </blockquote>
+ <figcaption>Archives du Rhône, inventaire des fonds constitués, biographie 1E2328–1E2397.
+ <a href="https://archives.rhone.fr/media/3ec9b370-b9ff-4f06-9492-a74ccb89db1e.pdf">PDF en ligne</a>
+ · <a href="pieces/pdfs/1e2328-inventaire.pdf">copie</a>
+ · <a href="https://archives.rhone.fr/ark:/28729/s1z8qkp2nwrg">notice</a>
+ · <a href="pieces/sources/ad-rhone-1e2328-extrait-inventaire.md">l’extrait de l’inventaire</a>
+ </figcaption>
+ </figure>
+
+
+ <h3 id="humbert-1307">7 décembre 1307, chanoine de Saint-Paul</h3>
+ <p>Le 7 décembre 1307, jeudi avant la Conception Notre-Dame, <a href="arbre.html#humbert-chanoine-1307">Humbert de Pingon</a>, chanoine de Saint-Paul de Lyon, est témoin du traité passé entre Jean de Chabut, chevalier, seigneur de Conflans-sur-Ain, et Humbert, sire de Thoire et de Villars : Chabut y reçoit la justice moyenne et basse, les hommes et les fiefs de Corveyssia. Guichenon publie l’acte dans l’<em>Histoire de Bresse et de Bugey</em>, à la page 48 de la partie de Bresse, sous Corveyssia, d’après les titres du château de Conflans. Or les sires de Thoire et de Villars sont les seigneurs du pays de Rougemont et d’Aranc, et le chapitre de Saint-Paul de Lyon tient le patronage et les dîmes de la paroisse : en 1655 encore, la visite nomme « Mrs de St Paul de Lyon ». Philipon dit ce chapitre collateur de l’église de saint Paul, et Aranc arrière-fief des sires de Thoire.</p>
+ <p class="src"><a href="https://archive.org/details/bub_gb_YCufjBzjmmgC">Guichenon, Histoire de Bresse et de Bugey, Bresse, p. 48, Corveyssia</a> · <a href="https://archive.org/details/dictionnairetopo00philuoft">Philipon, Dictionnaire topographique de l’Ain, 1911, article Aranc</a> · <a href="#visite-1655">la visite de 1655</a> · <a href="arbre.html#humbert-chanoine-1307">la notice</a></p>
+
+ <h3 id="francois-1424-testament">Le testament de 1424</h3>
+ <p>En 1424, noble François de Pingon, d’Aranc, fils du damoiseau <a href="arbre.html#pierre-damoiseau">Pierre</a>, dicte son testament. Il fait des legs à son neveu Pierre, secrétaire ducal, et à son frère <a href="arbre.html#jean-frere-francois">Jean</a>, et institue pour héritier universel son fils <a href="arbre.html#antoine-fils-francois">Antoine</a>.</p>
+ <p>Le 3 janvier 1437, ce même Antoine épouse Jeanne de Lyobard, par contrat reçu du notaire Chabodi. Le 7 décembre 1445, Pierre le secrétaire est encore dit neveu de François. Le 29 janvier 1457, Pierre, fils de Jean, fait une donation à noble Michel de Pingon, chapelain d’Aranc : la chapellenie du village a déjà son Pingon, et on la retrouvera deux siècles plus tard sous le nom de <a href="#visite-1655">chapelle Saint-Michel</a>.</p>
+ <p>Le même fonds conserve la vente du 26 janvier 1635. Noble homme <a href="arbre.html#benoit-aranc">Benoît de Pingon</a>, fils de feu noble <a href="arbre.html#claude-benoit-pere">Claude</a>, y achète, dans sa maison d’Aranc, un pré qui touche la chapelle Saint-Michel. Nobles, secrétaires ducaux, chapelains : la maison est chez elle au village. <a href="arbre.html#jean-antoine-pingon">Jean-Antoine</a>, marié en 1644, en prolonge la présence jusqu’à la ligne que Belley et les vivants portent encore. L’acte se lit plus bas, à la <a href="#acquisition-1635">vente de 1635</a>.</p>
+ <p class="src"><a href="https://archives.rhone.fr/media/3ec9b370-b9ff-4f06-9492-a74ccb89db1e.pdf">inventaire 1E2328</a> · <a href="https://francearchives.gouv.fr/fr/facomponent/3d3236931e6ff2a00289904e3d5afe949d2c9d05">notice FranceArchives du même carton</a> · Guigue, <em>Topographie historique de l’Ain</em>, 1873, p. 953 · <a href="https://archive.org/details/VEAE082423">arrêt de 1779</a> · <a href="https://gallica.bnf.fr/ark:/12148/bpt6k1505128b">Gallica</a> · <a href="recherche.html">Archive</a></p>
+
+ <h3 id="notaires-poncin">Les notaires de Poncin</h3>
+ <p>Le même Jean, frère de François, reparaît le 14 août 1433 dans les protocoles ducaux de Turin, sous le nom de Giovannetto. Notaire et déjà très âgé, il laisse ses fils Pierre et Antoine, notaires eux aussi, authentifier à sa place. En 1449, Antoine est commissaire de l’extente de Bâgé ; en 1451, Pierre mène celle du Bugey, et un paiement est prévu pour son frère Antoine. La même année, leur frère Humbert, notaire, reçoit les protocoles d’Antoine, déjà mort.</p>
+ <p>Humbert reste en Bugey. Dès le 31 août 1446, à Sion, Humbert de Pingon, de Poncin, au diocèse de Lyon, habitant de Chambéry, clerc, souscrit parmi les notaires la paix conclue entre la Savoie, Berne et le Valais. Le 22 septembre 1457, il est institué receveur et cellérier de Poncin, à une douzaine de kilomètres d’Aranc. Les comptes de 1457 à 1459 le disent honnête personne et secrétaire ducal ; plus tard, celui de Pierre Veyssie le dit noble, et fermier de la dîme de Luyrieux. Le 1<sup>er</sup> mars 1494, maître Amédée de Pingon, notaire de Poncin, reçoit le testament d’Amédée de Conzié.</p>
+ <p>Le 1<sup>er</sup> mars 1485, un parchemin du catalogue Coste, n° 18413, signé « Pingonis, notaire », porte la constitution de florins faite par Pierre d’Avrillac à sa mère Marie, et un bulletin de l’Ain, en 1927, appelle Amédée bourgeois de Poncin et notaire public. Plus tôt dans le siècle, le 11 février 1465, à Turin, les <em>Historiae Patriae Monumenta</em> nomment Symond de Pingon, de Poncin, procureur fiscal ducal ; cinq semaines plus tard, à Chambéry, il tient le même office. Le mémoire de 1660, au feuillet 181v, le dit fils de Christophle et de Jeanne Bolomier, « de Pencin en Bugey », c’est-à-dire de Poncin. De son union avec Ysabelle de Carrion naît Adriane, mariée en 1471 à Claude du Colombier. L’arbre trace ce lien d’après le mémoire de la maison.</p>
+ <p>Deux Antoine vivent ainsi dans les années 1430 : le fils de François, héritier en 1424 et époux de Jeanne de Lyobard en 1437, et le notaire, fils de Jean, mort avant 1451. Ce sont deux cousins, chacun à sa place dans l’arbre.</p>
+ <p class="src"><a href="https://archiviodistatotorino.cultura.gov.it/doc/Prot-Notai-Ducali_Inventari_P-Q.pdf">Répertoire des protocoles ducaux, lettre P</a> · <a href="https://www.shsr.ch/mdr/MDR39_02.html">Gremaud, Vallais, t. VIII, 31 août 1446</a> · <a href="https://archive.org/details/inventairesomma02rossgoog">Inventaire de la Côte-d’Or, série B, Poncin</a> · <a href="https://archive.org/details/memoiresetdocum32soci">Mémoires de la Société savoisienne, t. 32</a> · <a href="arbre.html#humbert-poncin">Humbert</a> · <a href="arbre.html#antoine-notaire-jean">Antoine le notaire</a> · <a href="arbre.html#amedee-poncin-1494">Amédée</a> · <a href="https://archive.org/details/p2cataloguedelab00costuoft">Coste, n° 18413, 1er mars 1485</a> · <a href="https://archive.org/details/HistoriaePatriaeMonumenta2">Historiae Patriae Monumenta, t. II, col. 579</a> · <a href="arbre.html#symond-pingon-1465">Symond</a></p>
+
+ <h3 id="louis-et-pierre">Louis I<sup>er</sup> et Pierre le secrétaire</h3>
+ <p>Guichenon fait de Louis II le petit-fils de Pierre de Pingon, premier maître d’hôtel d’Amédée VII, et de Gérarde de Boulte. Vers 1520, le secrétaire Louis note avoir trouvé, parmi les papiers de son aïeul, un privilège de l’empereur Venceslas, et la plaque de 1560 porte <em>PETRI FILIO NEP</em>. La tradition de la maison relie ainsi <a href="arbre.html#pierre-secretaire">Pierre le secrétaire</a> à <a href="arbre.html#louis-ier">Louis Ier</a>. Girarde du Rovenor, Gérarde de Boulte et la veuve de Pierre de Pingon, héritière de Guillaume de Boulo à Genève, sont une seule et même femme, et l’aïeul des preuves de Malte est bien le secrétaire.</p>
+ <p class="src"><a href="https://archive.org/details/bub_gb_aerTW-MKeNgC">Guichenon, Histoire de Bresse et de Bugey</a> · <a href="pieces/sources/plaque-pingon-louis-ier-1560-bourgogne.md">la plaque de 1560</a> · <a href="https://archive.org/details/memoiresetdocusocidarcgeninqu5">Les faubourgs de Genève au XVe siècle</a></p>
+
+ <h3 id="ponts-aranc">La lignée d’Aranc, de 1437 à 1644</h3>
+ <p>D’Antoine, marié le 3 janvier 1437 à Jeanne de Lyobard, à Jean-Antoine, marié à Boyeux en 1644, la cadette demeure à Aranc, et l’arbre la dessine en pointillé. Le 26 janvier 1635, noble Benoît, fils de feu noble Claude, achète dans sa maison d’Aranc. Le 30 août 1655, la visite pastorale, qui écrit le lieu Haranc et que l’index du registre range sous Harane, dit la chapelle Saint-Michel fondée par les aïeux de Claude François de Pingon ; Jean-Antoine en est recteur en 1661. En 1864, Baux tient la maison pour originaire d’Aix et voit encore à Aranc la branche qui nomme aux chapelles. L’arrêt dit la postérité de François toujours vivante à Dôle, et en 1790 Jacquet relève un écuyer demeurant à Aranc. La ligne se poursuit ainsi jusqu’aux vivants.</p>
+ <p>Tout près, à Poncin, Humbert est receveur en 1457 et Amédée notaire en 1494. Le mémoire de Cusy, vers 1660, fait d’Humbert le fils de Jean, l’époux de Magdelaine de la Balme et le père de Janette, mariée en 1488. Michel reçoit la donation du 29 janvier 1457, et un arbre de la famille dit un Jean enseveli à Saint-Michel en 1532. Au feuillet 196v, le mémoire nomme les branches de la maison titrée : Provence, Cusy, Moûtiers, Annecy, La Motte, Prengin. Toutes remontent à Aix en Provence, à Henry, chevalier et citoyen d’Aix en 1225.</p>
+ <p>Les quatre pièces de Montpellier se répartissent ainsi : la pièce 27-23 est le mémoire de Cusy, adressé à Guichenon vers 1660 ; la pièce 27-22 réunit des poèmes funèbres ; la pièce 27-21 contient le questionnaire de 1663 et la réponse de la famille ; la pièce 16-428 est l’arbre d’une page dressé par le référendaire. Pour le Bugey, l’arrêt cite le mariage de 1437, la vente de 1445 et la donation de 1457 ; pour la Savoie, le testament de 1534 et les preuves de 1548 et de 1573. Le manuscrit Coste 1178, qui réunit les copies faites pour cet arrêt, porte pour titre « originaire d’Aix en Provence ».</p>
+ <p>À la page 518, Révérend du Mesnil imprime la note de Curlando : Pierre et Antoine, fils de Jean, lettres de notaire ; Pierre, vice-secrétaire à Chambéry ; noble Antoine, commissaire du Bugey ; Pierre, de Poncin en Bresse, secrétaire ducal ; noble Humbert, receveur de Poncin et de Cerdon. Le commissaire de cette liste est le notaire, fils de Jean, déjà commissaire à Bâgé en 1449 ; l’Antoine du mariage de 1437 est, dans l’arrêt, le fils de François d’Arant. Baux, page 73, dit la branche d’Aranc maintenue par son droit de nomination à Saint-Michel et à Saint-Antoine, et la visite du 30 août 1655, entrée sous Haranc et indexée Harane, donne la chapelle Saint-Michel aux aïeux de Claude François de Pingon. Quant au frère Antoine de 1551, c’est le frère de Philibert, à La Motte.</p>
+ <p class="src"><a href="arbre.html#pont-1437-1644">L’arbre, la lignée d’Aranc</a> · <a href="https://archive.org/details/inventairesomma02rossgoog">Inventaire de la Côte-d’Or, série B, tome III</a> · <a href="https://archive.org/details/memoiresetdocum32soci">Société savoisienne, t. 32</a> · <a href="https://archive.org/details/bub_gb_NDQ1AAAAQAAJ">Baux, Nobiliaire de l’Ain, 1864</a> · <a href="guichenon.html">les manuscrits</a> · <a href="https://babel.hathitrust.org/cgi/pt?id=mdp.39015025953632&amp;seq=538&amp;view=plaintext">Armorial de Bresse, p. 518</a> · <a href="#ecuyer-1790">l’écuyer de 1790</a></p>
+
+ <p>Dans la maison de Cusy, les arbres de la famille connaissent aussi un Hugues II, en 1456, époux d’une Des Grans.</p>
+ <p class="src"><a href="https://gw.geneanet.org/ghisdiem?lang=en&amp;n=de+pingon&amp;p=hugues">l’arbre ghisdiem, Hugues</a> · <a href="https://gw.geneanet.org/dubreuil?lang=en&amp;n=de+pingon&amp;p=hugues">l’arbre dubreuil, Hugues</a> · <a href="pieces/sources/geneanet-cusy-geneve-2026-12-14.md">les arbres de Cusy</a></p>
+ <figure class="cite cite-text">
+ <blockquote>
+ <p>« testament de noble François de Pingon, d’Aranc, fils de Pierre de Pingon, damoiseau, par lequel, après avoir fait des legs à noble Pierre de Pingon, secrétaire ducal de Savoie, son neveu, et à Jean de Pingon, son frère, il nomme pour son héritier universel Antoine de Pingon, son fils (1424) »</p>
+ </blockquote>
+ <figcaption>Le même inventaire, dans sa présentation de la cote 1E2328.
+ <a href="https://archives.rhone.fr/media/3ec9b370-b9ff-4f06-9492-a74ccb89db1e.pdf">l’inventaire en PDF</a>
+ · <a href="pieces/sources/ad-rhone-1e2328-extrait-inventaire.md">l’extrait</a>
+ </figcaption>
+ </figure>
+ <figure class="cite cite-text">
+ <blockquote>
+ <p>« vente passée par Benoît Blanc, dit Barbier, laboureur d’Aranc, au profit de noble Benoît de Pingon, fils de feu noble Claude de Pingon, d’un curtil situé audit lieu ; d’un pré appelé “de Salagnye” ; d’une demi-sétive de pré appelé “de la Baratonière,” pour le prix de 87 livres tournois »</p>
+ </blockquote>
+ <figcaption>« Salagnye » est Salagnat, hameau d’Aranc et ancienne paroisse de Saliniac, d’après Guigue, en 1873, à la page 953. L’acte, reçu par le notaire royal Rival le 26 janvier 1635, forme la pièce 4. Source : <a href="https://archives.rhone.fr/media/3ec9b370-b9ff-4f06-9492-a74ccb89db1e.pdf">inventaire des Archives du Rhône, 1E2328</a> · <a href="#acquisition-1635">la vente</a>.</figcaption>
+ </figure>
+
+ <h3 id="acquisition-1635">26 janvier 1635, dans la maison de Benoît</h3>
+ <p>Le 26 janvier 1635, à Aranc, dans la maison de l’acheteur, le notaire royal Rival reçoit une vente. Benoît Blanc, dit Barbier, laboureur d’Aranc, cède pour 87 livres tournois à noble homme <a href="arbre.html#benoit-aranc">Benoît de Pingon</a>, fils de feu noble <a href="arbre.html#claude-benoit-pere">Claude de Pingon</a> dudit lieu, trois pièces de terre. La possession passe par le bail d’une plume, devant Pierre et François Galleyron, frères, d’Aranc, témoins. La copie, certifiée à Lyon le 6 octobre 1782 et contrôlée à Lyon le 18 octobre suivant, forme la pièce 4 du carton 1E2328.</p>
+ <p>Trois fonds entrent ainsi dans la maison. Le curtil de la Semaille, d’environ quatre douzains de chenevas, touche à l’est le pré de messire Claude de Pingon. Le pré de Salagnye, deux sétives tenues à tour avec Claude François Chitello, touche à l’est les prés du seigneur de Rougemont. Une demi-sétive du pré de la Barotonière, enfin, est bordée au midi par ledit noble Claude de Pingon et au nord par le pré de la chapelle Saint-Michel de Bize. Salagnye est Salagnat, hameau d’Aranc, ancienne paroisse de Saliniac.</p>
+ <p>Noble Benoît habite donc sa maison d’Aranc, et le pré qu’il acquiert touche à la fois la terre de noble Claude de Pingon et celui de la chapelle. Vingt ans plus tard, la <a href="#visite-1655">visite pastorale</a> décrit cette chapelle de Saint-Michel, en un lieu que le registre écrit Haranc.</p>
+ <p class="src"><a href="recherche.html?view=pieces#vente-1635">Archive, la vente de 1635</a> · <a href="https://archives.rhone.fr/ark:/28729/s1z8qkp2nwrg">Archives du Rhône, notice 1E2328</a> · <a href="https://archives.rhone.fr/media/3ec9b370-b9ff-4f06-9492-a74ccb89db1e.pdf">inventaire des fonds constitués</a> · Guigue, <em>Topographie historique de l’Ain</em>, 1873, p. 953 · <a href="pieces/sources/ad-rhone-vente-1635-visite-1655.md">la vente et la visite</a></p>
+ <figure class="cite cite-text">
+ <blockquote>
+ <p>« audit Aranc, maison dudit acheteur ». L’acheteur est « noble homme Benoît de Pingon, fils de feu noble Claude de Pingon dudit lieu ». La possession est remise « par le bail d’une plume ».</p>
+ </blockquote>
+ <figcaption>Notaire royal Rival, 26 janvier 1635. Copie certifiée à Lyon le 6 octobre 1782, contrôlée le 18 octobre 1782. Archives du Rhône, 1E2328, pièce 4. Témoins : Pierre et François Galleyron, frères, d’Aranc.
+ <a href="recherche.html?view=pieces#vente-1635">la pièce dans l’Archive</a>
+ · <a href="pieces/sources/ad-rhone-vente-1635-visite-1655.md">la transcription</a>
+ </figcaption>
+ </figure>
+
+ 
+
+<h2 id="savoie">Lignée savoisienne</h2>
+ <p>Après Aix et les nobles d’Aranc, la maison s’élève au service des ducs. La branche savoisienne tient Cusy, Prangin et Sallenôves ; la cadette de Dôle figure dans le même carton, autour du même Pierre. Les preuves de Malte, l’arrêt de 1779 et la seigneurie de Prangin reconnaissent la noblesse de la maison, et la <a href="#aranc">lignée d’Aranc</a>, que l’on suit nom par nom, en garde la mémoire au pays.</p>
+
+ <h3 id="savoy">B · Maison savoisienne</h3>
+ <p>Autour de Pierre le secrétaire se déploie la cadette savoisienne : barons de Cusy, comtes de Sallenôves, seigneurs de Prangin. Noble d’Aranc et neveu de François, Pierre sert le duc Louis I<sup>er</sup> de Savoie dès 1448. De lui part la ligne qui tient Prangin, à Lochieu, et le comté de Prangins.</p>
+
+ <h4 id="filiberto-naissance">Emmanuel-Philibert, à Chambéry</h4>
+ <p>Louis II, seigneur de Pingon à La Motte, secrétaire ducal et bourgeois de Chambéry, épouse en secondes noces Françoise de Chabeu, fille de Jean, seigneur de Feillens, et, d’après les arbres de la famille, de Louise de Ferlay ; elle meurt en 1551. De ce couple naît, le <strong>18 janvier 1525</strong>, dans la maison paternelle de la rue de la Grenaterie, <a href="arbre.html#emmanuel-philibert">Emmanuel-Philibert</a>, l’aîné d’une fratrie de huit, que l’on appellera Monsù Pingon.</p>
+ <p>Il fait son droit à Padoue, où il a pour condisciple Michel de l’Hospital. De Lucia Sensia, il a deux enfants naturels. Une fois établi, il devient président du conseil de Genevois, conseiller d’État, référendaire, <strong>historiographe</strong>, vice-chancelier et gouverneur d’Ivrée. Il réforme aussi les études à Turin, par lettres du 26 octobre 1562.</p>
+ <p class="src">Perrillat, 2018, p.&nbsp;55–72, <a href="https://hal.science/hal-04916109/document">HAL</a> · Treccani, Merlotti, <a href="https://www.treccani.it/enciclopedia/filiberto-pingone_(Dizionario-Biografico)/">notice</a> · <a href="https://fr.wikipedia.org/wiki/Emmanuel-Philibert_de_Pingon">Wikipédia</a> · <a href="arbre.html#louis-ii">Louis&nbsp;II</a> · <a href="pieces/sources/geneanet-cusy-geneve-2026-12-14.md">arbres colligés, Françoise et Louise de Ferlay</a></p>
+ <p>Louis II naît en juin 1483, d’après le mémoire de la maison, et son beau-père, Jean de Chabeu, vit de 1447 à 1494. Son père, Louis I<sup>er</sup>, époux de Bona de Gruet dans les preuves de Malte, meurt en 1492 : la plaque de 1560 en porte la date.</p>
+ <p class="src"><a href="guichenon.html#f184v">le mémoire de Cusy, feuillet 184v</a> · <a href="https://gw.geneanet.org/rsylvie74?lang=en&amp;n=de+pingon&amp;p=emmanuel+philibert">l’arbre rsylvie74, Emmanuel-Philibert</a> · <a href="pieces/sources/plaque-pingon-louis-ier-1560-bourgogne.md">la plaque de 1560</a> · <a href="pieces/sources/geneanet-cusy-geneve-2026-12-14.md">les arbres de Cusy</a></p>
+
+ <h4 id="filiberto-mariage">Le mariage et les enfants</h4>
+ <p>Le 23 avril 1560, à Labalme, dans l’Ain, il épouse <a href="arbre.html#philiberte-du-breul">Philiberte du Breul</a>, gouvernante des filles de Marguerite de France, qui meurt en 1571. De cette union naissent neuf enfants légitimes. <a href="arbre.html#berard">Jean-Bérold</a>, né le 4 janvier 1561, continue Cusy ; un Emmanuel-Philibert meurt en bas âge en 1573 ; <a href="arbre.html#charles-emmanuel-pingon">Charles-Emmanuel</a>, dont les parrains ducaux ont choisi les prénoms, est chevalier des Saints-Maurice-et-Lazare. <a href="arbre.html#marguerite-pingon-1562">Marguerite</a> épouse un Chevron-Villette, Françoise un Verdon : par ces alliances, la maison touche à la plus haute noblesse du duché.</p>
+ <p class="src"><a href="https://hal.science/hal-04916109/document">Perrillat, 2018</a> · <a href="https://www.treccani.it/enciclopedia/filiberto-pingone_(Dizionario-Biografico)/">Treccani, Merlotti</a> · <a href="https://fr.wikipedia.org/wiki/Emmanuel-Philibert_de_Pingon">Wikipédia, Emmanuel-Philibert de Pingon</a> · <a href="https://gw.geneanet.org/rsylvie74?lang=en&amp;n=de+pingon&amp;p=emmanuel+philibert">arbre rsylvie74</a> · <a href="https://gw.geneanet.org/dubreuil?lang=en&amp;n=de+pingon&amp;p=emmanuel+philibert">arbre dubreuil</a> · <a href="https://gw.geneanet.org/patrickscellie?lang=en&amp;n=de+pingon&amp;p=emmanuel+philibert">arbre patrickscellie</a>. Chaque enfant a sa notice dans l’arbre.</p>
+ <p>En 1566, il est baron de Cusy et seigneur de Premeyzel ; la médaille porte déjà le titre de baron. Les actes nomment encore Claudine-Lucrèce et, en 1567, Marie. L’alliance avec les Sales passe par sa petite-fille <a href="arbre.html#philiberte-pingon-sales">Philiberte</a>, en 1603.</p>
+
+ <h4 id="filiberto-oeuvre">L’historiographe</h4>
+ <p>Pour la maison, il n’est pas seulement un aïeul illustre : il en est l’historien, et l’une des sources premières. Prenant ses distances avec les chroniques, celles de Cabaret notamment, il travaille sur les archives et sur l’épigraphie. Il donne un index à l’<em>Augustae Taurinorum</em> (1577), écrit la <em>Sindon evangelica</em> et l’<em>Arbor gentilitia</em> (1581), et laisse <em>Hic vita mea</em>, que l’on joindra à l’arrêt de 1779. Grillet loue son érudition. À Turin, une <em>antichità di monsù Pingone</em> désigne encore une vieillerie : son nom est passé dans la langue, et Gramegna en a tiré un roman. Une médaille de Ruspagiari porte la légende <em>Sapienter aude</em>, et la Casa del Pingone lui est attribuée. Ami de Marc-Claude de Buttet, il meurt à Turin le <strong>18 janvier 1582</strong>, jour anniversaire de sa naissance.</p>
+ <p class="src"><a href="https://www.treccani.it/enciclopedia/filiberto-pingone_(Dizionario-Biografico)/">Treccani, Merlotti</a> · <a href="https://hal.science/hal-04916109/document">Perrillat, 2018</a> · <a href="https://gw.geneanet.org/rsylvie74?lang=en&amp;n=de+pingon&amp;p=emmanuel+philibert">l’arbre rsylvie74</a> · <a href="https://gw.geneanet.org/dubreuil?lang=en&amp;n=de+pingon&amp;p=emmanuel+philibert">l’arbre dubreuil</a> · <a href="https://gw.geneanet.org/patrickscellie?lang=en&amp;n=de+pingon&amp;p=emmanuel+philibert">l’arbre patrickscellie</a></p>
+ <p>Son frère <a href="arbre.html#pierre-marie-pingon">Pierre-Marie</a>, docteur ès droits et protonotaire apostolique, est pourvu par le duc du prieuré de Nantua, dit Guichenon dans la liste des prieurs : il en prend possession le 10 mars 1571, après avoir fait profession entre les mains de Dom Claude de Gramer, prieur de Talloires. Aumônier du duc le 20 février 1573, vicaire général de l’ordre de Cluny le 20 mars 1574, il succède à Emmanuel-Philibert comme historiographe le 19 janvier 1573. L’œuvre de l’historiographe se lit dans le <a href="chapitres.html#filiberto-historiographe">chapitre Emmanuel-Philibert</a>.</p>
+ <p class="src"><a href="https://archive.org/details/bub_gb_5Foq6N4zn6UC">Guichenon, Histoire de Bresse et de Bugey, prieurs de Nantua</a> · <a href="arbre.html#pierre-marie-pingon">la notice</a></p>
+
+ <h4 id="louis-ier-plaque">Louis I<sup>er</sup> et la plaque de 1560</h4>
+ <p><a href="arbre.html#louis-ier">Louis I<sup>er</sup></a>, secrétaire sous Amédée IX et sous Yolande, bâtit vers 1480 la maison-forte du lieu encore appelé Pingon, à La Motte-Servolex. Une plaque latine posée en <strong>1560</strong> par Philibert et Louis, barons de Cusy, le dit conseiller et <em>scutifer</em> des deux ducs, mort en <strong>1492</strong> à cinquante-deux ans, petit-fils de Pierre et arrière-arrière-petit-fils du chevalier Bermond. La famille garde le souvenir d’un exemplaire sauvé d’une décharge, dans un village de Bourgogne ; son jumeau se voit au fronton du Palais de l’Isle, à Annecy.</p>
+ <p class="src"><a href="pieces/sources/plaque-pingon-louis-ier-1560-bourgogne.md">Plaque de Louis Ier, 1560, texte latin</a> · <a href="recherche.html?view=pieces#armoiries">photographie dans l’archive</a></p>
+
+ <h4 id="malte-antoine-recit">Antoine à Malte</h4>
+ <p>Antoine, petit-fils de Louis I<sup>er</sup>, entre à Malte. Le chapitre se tient à Lyon le 1<sup>er</sup> juin 1548, l’enquête à Rumilly le 8 mai 1549, et les témoins le disent né au château de Pingon, paroisse de La Motte. L’arrêt de 1779 rattache cette réception à la famille d’Aranc, issue de la souche aixoise, et fait remonter Louis II jusqu’à Pierre le secrétaire.</p>
+ <p class="src"><a href="pieces/sources/arret-1779-extraits.md">Arrêt de 1779, passage sur Malte et sur Pierre</a> · <a href="https://mirador.scdi-montpellier.fr/?idmanifest=7058">Guichenon, preuves d’Anthoine, pièce 27-18bis</a></p>
+
+ <h4 id="cusy-achat">Le château de Cusy</h4>
+ <p>Le 10 mars 1560, l’année même de la plaque, Emmanuel-Philibert et Louis achètent le château de Cusy à Sébastien de Luxembourg pour 3&nbsp;500 écus. Le fief leur est donné le 12 mars 1563 et érigé en baronnie. L’inventaire du château, sous la cote IA74002481, portait déjà cette chronologie, que reprend la notice du château de Cusy.</p>
+ <p class="src"><a href="https://fr.wikipedia.org/wiki/Ch%C3%A2teau_de_Cusy">Wikipédia, château de Cusy, inventaire IA74002481</a></p>
+ <p><a href="arbre.html#ayme">Aymé</a>, fils de Jean-Bérold et baron de Cusy, est inhumé à Cusy en 1649. Son épouse, <a href="arbre.html#suzanne-montmayeur">Suzanne de Montmayeur</a>, morte en 1626, était fille de Jean-Marie de Montmayeur, seigneur de Monet et de Macognin, et de Claudine de La Palud. Ils ont trois fils. Jean-François-Dominique naît en 1617 et meurt en 1641. <a href="arbre.html#jacques-sylvestre-cusy">Jacques-Sylvestre</a>, né à Cusy le 31 décembre 1621, mort le 22 mars 1692, est baron de Cusy, de Montfort et de Bonvillard ; son blason écartelé de 1689 est celui que donne le Blasonario. Claude-Eugène, né le 22 août 1624, mort le 10 janvier 1699, est chevalier des Abeilles, baron de Cusy, de Saint-Ours, de Bonvillard et de Montfort, et membre de l’Académie royale de Turin. On ne connaît d’enfant ni à l’un ni à l’autre. Dans la branche de Prangin, Antoine, père du chanoine Gaspard, est le fils de Louis, écuyer, seigneur de Prangin.</p>
+ <p class="src"><a href="pieces/sources/geneanet-cusy-geneve-2026-12-14.md">Les arbres de Cusy</a> · <a href="https://gw.geneanet.org/blancpaf?lang=en&amp;n=de+pingon&amp;p=ayme">arbre blancpaf, Aymé</a> · <a href="https://gw.geneanet.org/blancpaf?lang=en&amp;n=de+pingon&amp;p=jacques+sylvestre">Jacques-Sylvestre</a> · <a href="https://gw.geneanet.org/blancpaf?lang=en&amp;n=de+pingon&amp;p=claude+eugene">Claude-Eugène</a> · <a href="https://gw.geneanet.org/gcolin74?lang=en&amp;n=de+pingon&amp;p=ayme">arbre gcolin74</a>. L’arbre de Jacques-Sylvestre cite la Société savoisienne d’histoire et d’archéologie, tome 4, 1893, et le registre de Cusy AD74 E DEPOT 97/GG 2, page 130.</p>
+
+ <h4 id="prangin-xviiie">Au XVIII<sup>e</sup> siècle</h4>
+ <p>Le fonds suit alors <a href="arbre.html#gaspard-chanoine-lyon">Gaspard</a>, né en 1718, chanoine-comte de Lyon et chamarier, que Giuseppe Dupra portraiture à Turin en 1774, et qui se réfugie en Savoie en décembre 1790.</p>
+ <p>En 1773, <a href="arbre.html#aime-vincent">Aimé-Vincent-Gaspard</a> est chevalier, cornette aux dragons du roi de Sardaigne, chevalier des Saints-Maurice-et-Lazare, seigneur de Pingon en Savoie et de Prangin en Bugey. Son père, <a href="arbre.html#hiacynthe-sallenoves">Hyacinthe</a>, comte de Sallenôves, reçoit le 22 mars 1761 une lettre que Voltaire lui adresse de Ferney au sujet de la Feuillasse : la maison titrée et le philosophe sont voisins, aux portes de Genève. La lettre se lit dans le <a href="chapitres.html#voltaire-feuillasse">chapitre</a>.</p>
+ <p>Le carton 1E2329 fait d’<a href="arbre.html#antoine-pere-gaspard">Antoine</a> le père de ce Gaspard, et le montre servant à son fils une pension de 300 livres de Savoie pour ses études à Valence. Antoine ne se confond pas avec Hyacinthe, l’époux de Malyvert. Le frère de Gaspard, <a href="arbre.html#marie-hyacinthe-malte">François-Marie-Hyacinthe</a>, que Moréri nomme Marie-Hyacinthe, est commandeur des Feuillets ; sa correspondance, cote 1E2394, court de 1754 à 1786.</p>
+ <p>Givors, Blaye, Lochieu et la fin de Cusy ont leur place dans les <a href="chapitres.html#lieux">chapitres des lieux</a>. L’écu du hangar du Colombier, pierre de <strong>1617</strong> aux noms de Louis et de Melchionne de Luyrieu, est présenté au chapitre <a href="chapitres.html#lochieu-1617">Lochieu</a>.</p>
+ <figure class="cite cite-text">
+ <blockquote>
+ <p>« en 1773, Aimé-Vincent Gaspard de Pingon est “chevalier, cornette au régiment des dragons du roi de Sardaigne, chevalier des SS. Maurice et Lazare, seigneur de Pingon en Savoie et de Prangin en Bugey”. »</p>
+ <p>« L’essentiel du fonds se rapporte au seul Gaspard de Pingon, né en 1718, chanoine-comte de Lyon […] en décembre 1790, il réussit à se réfugier en Savoie ».</p>
+ </blockquote>
+ <figcaption>Biographie 1E2328–1E2397, même inventaire.
+ <a href="https://archives.rhone.fr/ark:/28729/5nq1mgst6r7f">1E2329–2331</a>
+ · <a href="pieces/sources/gaspard-1e2329-2331-2377-note.md">Gaspard, baron de Givors</a>
+ </figcaption>
+ </figure>
+ <figure class="cite">
+ <a href="pieces/guichenon/preuves-p01.jpg"><img src="pieces/guichenon/preuves-p01.jpg" alt="Première page des preuves de Malte d’Anthoine, Guichenon H 97" /></a>
+ <blockquote>
+ <p>Les preuves d’Anthoine, chapitre tenu à Lyon le 1er juin 1548 et enquête à Rumilly le 8 mai 1549, le disent natif du château de Pingon, paroisse de La Motte, mandement de Chambéry : c’est l’ancrage du bras savoisien. L’arbre inventorié en 1560 et l’arrêt de 1779 y joignent les titres aixois, Equessery en 1332 et Germi en 1337.</p>
+ </blockquote>
+ <figcaption>Guichenon H 97, pièce 27-18bis, sur Foli@.
+ <a href="https://mirador.scdi-montpellier.fr/?idmanifest=7058&amp;mirador=124">la visionneuse de Montpellier</a>
+ · <a href="pieces/guichenon/preuves-p01.jpg">l’aperçu</a>
+ · <a href="pieces/sources/guichenon-h97-folia-note.md">la note sur le manuscrit</a>
+ · <a href="recherche.html?view=pieces#guichenon">la galerie</a>
+ </figcaption>
+ </figure>
+
+<span id="pignone"></span>
+ <figure class="cite">
+ <a href="pieces/pdfs/perrillat-2018.pdf"><img src="pieces/pdfs/perrillat-2018-cover.png" alt="Couverture Perrillat 2018" /></a>
+ <blockquote>
+ <p>« Des descendants […] établis en Franche-Comté demandent […] un arrêt […] 19 janvier 1779 ».</p>
+ </blockquote>
+ <figcaption>Laurent Perrillat, « Philibert de Pingon (1525-1582) », 2018, p. 55–72. Les requérants de l’arrêt sont les seigneurs de Prangin et le chanoine de Lyon ; la branche de Dôle en demande ensuite l’impression, le 10 avril 1779.
+ <a href="https://hal.science/hal-04916109/document">HAL</a>
+ · <a href="pieces/pdfs/perrillat-2018.pdf">PDF</a>
+ · <a href="pieces/sources/perrillat-2018-note.md">note</a>
+ </figcaption>
+ </figure>
+ <figure class="cite">
+ <a href="pieces/blason-pingon.png"><img src="pieces/blason-pingon.png" alt="Blason Pingon, d’azur à la fasce d’or" /></a>
+ <blockquote>
+ <p>L’arrêt autorise Gaspard-Vincent de Pingon de Prangin et Gaspard, chanoine, à faire peindre les armes pleines de la branche aînée : d’azur à la fasce d’or. Cusy, Prangin et Sallenôves sont les titres d’une seule et même ligne, dont Foras et Brocard placent la fin, pour Cusy, au début du XIX<sup>e</sup> siècle, entre 1819 et 1823.</p>
+ </blockquote>
+ <figcaption>
+ <a href="https://fr.wikipedia.org/wiki/Armorial_et_nobiliaire_de_Savoie">Armorial de Savoie</a>
+ · <a href="https://armorialdefrance.org/famille/france/savoie/famille-de-pingon">Armorial de France</a>
+ · <a href="http://abisbelley.blogspot.com/2014/08/a-propos-de-la-tuilerie-de-la-paliere.html">ABIS, La Palière, Cottin en 1818</a>
+ · <a href="pieces/sources/foras-iv-pingon-cote-note.md">Foras IV</a>
+ · <a href="pieces/sources/armorial-blason-pingon-note.md">Les armes</a>
+ </figcaption>
+ </figure>
+ <p>Aux Archives nationales, la cote F/7/4835/1 inscrit <a href="arbre.html#aime-vincent">Aimé Vincent Gaspard</a> parmi les émigrés de l’Ain, de 1791 à 1815 : c’est une demande de radiation et de main-levée de séquestre, dont la notice et la vignette sont dans l’archive. Trente ans plus tôt, en 1761, Voltaire écrivait de Ferney à son père, Hyacinthe, au sujet de la Feuillasse ; le passage se lit dans les chapitres.</p>
+ <p class="src"><a href="https://francearchives.gouv.fr/fr/facomponent/3458eaf113420eb9ed33f3c92c90b40de42db07e">Archives nationales, F/7/4835/1</a> · <a href="recherche.html?view=pieces#an-cultes">la galerie</a> · <a href="chapitres.html#voltaire-feuillasse">le chapitre de la Feuillasse</a></p>
+
+ <h2 id="dole">C · Cadette de Dôle et d’Étrepigney</h2>
+ <p>L’arrêt de 1779 suit François d’Aranc jusqu’à une postérité qui « subsiste encore à Dôle ». Le 10 avril 1779, <a href="arbre.html#augustin-charles-dole">Augustin-Charles</a>, <a href="arbre.html#francoise-magdeleine-dole">Françoise-Magdeleine</a> et <a href="arbre.html#anne-philippe-augustine-dole">Anne-Philippe-Augustine</a>, habitants de Dôle, demandent l’impression de l’arrêt, qui reconnaît leur agnation avec les seigneurs de Prangin et le chanoine de Lyon. Ils sont les enfants de <a href="arbre.html#claude-antoine-1698">Claude-Antoine</a>, baptisé en 1698 à Étrepigney, et d’<a href="arbre.html#anne-josephe-bietrix">Anne-Josèphe de Biétrix</a>. Françoise-Magdeleine épouse Jouffroy d’Abbans le 10 mai 1783 à Écully ; elle meurt en 1829.</p>
+ <p>Le carton 1E2328 conserve « la généalogie de la maison de Pingon établie à Dôle en Franche-Comté, fondatrice de la chapelle d’Aranc », avec l’extrait du baptême de Claude-Antoine, fils de Jean-Baptiste et de Françoise Leschenard. En 1864, Baux, page 73, dit les chapelles Saint-Michel et Saint-Antoine « fondées par ses auteurs ». La maison de Dôle porte ainsi la fondation de la chapelle du village, dont les Pingon d’Aranc sont la présence au clocher. Le 30 août 1655, la visite de Camille de Neuville, écrite à Haranc et indexée Harane, dit la chapelle Saint-Michel fondée par les aïeux de Claude François de Pingon.</p>
+ <p>Autour de Dôle, Charlotte est confirmée le 12 juin 1700, Jeanne épouse Lance à Falletans en 1749, et Élisabeth naît à Annoire le 23 juin 1754. Le détail se trouve dans le <a href="chapitres.html#fin-cusy">chapitre</a>.</p>
+ <p class="src"><a href="pieces/pdfs/arret-1779.pdf">Arrêt de 1779, imprimé Maireisse</a> · <a href="https://archive.org/details/bub_gb_NDQ1AAAAQAAJ">Baux, Nobiliaire de l’Ain, 1864, p. 73</a> · <a href="pieces/sources/dole-etrepigney-note.md">Dôle et Étrepigney</a> · <a href="https://fr.wikipedia.org/wiki/%C3%89cully">Écully</a> · Archives du Jura, 3 E 383</p>
+ <figure class="cite cite-text">
+ <blockquote>
+ <p>« généalogie de la maison de Pingon établie à Dôle en Franche-Comté, fondatrice de la chapelle d’Aranc »</p>
+ <p>« extrait de l’acte baptistaire de Claude-Antoine, fils de Jean-Baptiste de Pingon et de Françoise Leschenard, par le curé d’Etrépigney en Franche-Comté (1698) »</p>
+ </blockquote>
+ <figcaption>La présentation de la cote 1E2328. Dans l’imprimé, la supplique du 10 avril 1779 nomme Augustin Charles et ses sœurs, habitants de Dôle.
+ <a href="pieces/sources/dole-etrepigney-note.md">Dôle et Étrepigney</a>
+ · <a href="pieces/pdfs/arret-1779.pdf">arrêt</a>
+ </figcaption>
+ </figure>
+<h2 id="aranc">D · Lignée d’Aranc vivante</h2>
+ <p>Au même village, les générations se suivent de proche en proche : cultivateurs et marchands, recteurs de chapelle, un vice-châtelain, puis un industriel et un historien de la famille. Le registre paroissial écrit déjà la particule le 22 juin 1789, et Belley, en 1906, la rend à l’état civil. C’est la cadette restée au lieu d’origine : même maison, même clocher, même nom, jusqu’aux porteurs vivants. Dès le 30 août 1655, la visite pastorale inscrivait ce clocher sous le nom de Haranc, que l’index du registre range sous Harane.</p>
+
+ <h3>Ligne par dates</h3>
+ <p class="note">Dates de la ligne vivante, d’après les notices de la maison et les pièces citées plus bas.</p>
+ <ol class="ligne-datee" id="ligne-datee"><li>Chargement des dates…</li></ol>
+
+ <h3 id="aranc-living">De Jean [de] Pingon à 1789</h3>
+ <p>Au milieu du XVII<sup>e</sup> siècle, <a href="arbre.html#jean-antoine-pingon">Jean-Antoine [de] Pingon</a>, fils de <a href="arbre.html#jean-aranc-1644">Jean [de] Pingon</a>, épouse Anne Morrier à Boyeux-Saint-Jérôme. Le contrat est passé devant le notaire <strong>Charles Rivat</strong>, dans le registre <code>3 E 1774</code> des Archives de l’Ain, qui couvre les années 1644 à 1646 ; un testament suit dans le <code>3 E 1775</code>, de 1647 à 1649. Jean-Antoine est dit recteur de la chapelle en 1661, et dès le 30 août 1655 la visite de Camille de Neuville, entrée sous le nom Haranc et indexée Harane, disait la chapelle Saint-Michel fondée par les aïeux de Claude François de Pingon.</p>
+ <figure class="cite cite-text">
+ <blockquote>
+ <p>Notice <code>3 E 1774-1780</code>, Charles Rivat, notaire à Boyeux-Saint-Jérôme, 1644–1673. Le détail donne <code>3 E 1774</code> (1644–1646) et <code>3 E 1775</code> (1647–1649).</p>
+ </blockquote>
+ <figcaption>
+ <a href="https://www.archives.ain.fr/archive/catalogue/Communesdelain/boyeux-saint-jerome/n:312">Catalogue Boyeux-Saint-Jérôme</a>
+ · <a href="https://www.archives.ain.fr/archive/fonds/FRAD001_3E_NOTAIRES_005">fonds des notaires</a>
+ · <a href="recherche.html?view=pieces#ad-ain-notaires">Archive · notaires</a>
+ </figcaption>
+ </figure>
+ <p>Après Jean-Antoine, les actes paroissiaux prennent le relais. <a href="arbre.html#claude-alexis-pere">Claude</a>, laboureur de Rougemont, épouse Anne Jasseron le <strong>6 février 1691</strong>. De ce mariage vient <a href="arbre.html#joseph-mollie">Joseph</a>, marchand, qui épouse Thérèse Mollie à Vieu-d’Izenave le 18 juin 1725, d’après les registres de mairie. Autour d’eux, Étienne, mort en 1705, Nalliod et Galeroz étoffent la même maison au village.</p>
+ <p class="src"><a href="https://www.archives.ain.fr/ark:/22231/vtab1cb1898db87f8b5">mariage 1691, Archives de l’Ain</a> · registres de mairie de Vieu</p>
+ <figure class="cite cite-text">
+ <blockquote>
+ <p>Vieu-d’Izenave, séries <code>2 E 7433-7435</code>. Le mariage de Claude et d’Anne Jasseron, célébré à Aranc le 6 février 1691, se lit sur une autre vue.</p>
+ </blockquote>
+ <figcaption>
+ <a href="https://www.archives.ain.fr/ark:/22231/vta69c0384f74a50329">ark Vieu</a>
+ · <a href="https://www.archives.ain.fr/ark:/22231/vtab1cb1898db87f8b5">mariage 1691</a>
+ · relevés <a href="https://www.ain-genealogie.fr/liste_globale.pdf">REGAIN</a> (<code>441-M1665</code>, <code>012-B1643</code>, <code>056a-M1643</code>)
+ </figcaption>
+ </figure>
+ <p>Fils de Joseph et de Thérèse Mollie, <a href="arbre.html#claude-francois">Claude François</a>, cultivateur, est celui que le curé appelle sieur en 1789. Il avait épousé Suzanne Geneviève Cattin à Jujurieux, le 28 août 1758.</p>
+ <p class="src"><a href="https://www.archives.ain.fr/ark:/22231/vta7d28bbc748577246/daogrp/0/30">Archives de l’Ain, registre d’Aranc, 1643–1650, vue 30</a></p>
+
+ <h3 id="mariage-1789">22 juin 1789, à Aranc</h3>
+ <p>Ce jour-là, à la vue 108 sur 118 du registre paroissial d’Aranc pour les années 1787 à 1789, le curé consigne un mariage entre cousins. Il écrit la particule ; les époux, en signant, ne la reprennent pas. C’est le plus ancien <em>de</em> que la lignée vivante conserve sur une image.</p>
+ <p class="src">Archives de l’Ain, registre paroissial d’Aranc, 1787–1789, inventaire 2 E 126, vue 108.</p>
+ <figure class="cite">
+ <a href="pieces/mariage-aranc-1789-ouverture-a.png"><img src="pieces/mariage-aranc-1789-ouverture-a.png" alt="Ouverture de l’acte : Sr Augustin de pingon" /></a>
+ <blockquote>
+ <p>« Aujourd’huy vingt deux juin mil sept cent quatre vingt neuf… Sr Augustin de pingon… » Les parents de l’époux : « Sr Claude François de pingon » et « damoiselle Suzanne Geneviève Cattin ». L’épouse : « demoiselle Agathe de pingon ».</p>
+ </blockquote>
+ <figcaption>Le registre d’Aranc, au 22 juin 1789 : la particule de la main du curé, puis les signatures des époux et du père.
+ <a href="recherche.html?view=pieces#mariage">toutes les vues</a>
+ </figcaption>
+ </figure>
+ <figure class="cite">
+ <a href="pieces/mariage-aranc-1789-signatures.png"><img src="pieces/mariage-aranc-1789-signatures.png" alt="Signatures Augustin pingon et agathe pingon" /></a>
+ <blockquote>
+ <p>L’époux signe « Augustin pingon », l’épouse « agathe pingon », sans <em>de</em>.</p>
+ </blockquote>
+ <figcaption><a href="pieces/mariage-aranc-1789-signatures.png">les signatures</a></figcaption>
+ </figure>
+ <figure class="cite">
+ <a href="pieces/mariage-aranc-1789-de-pingon-pere-zoom.png"><img src="pieces/mariage-aranc-1789-de-pingon-pere-zoom.png" alt="Zoom sur la signature De Pingon père" /></a>
+ <blockquote>
+ <p>Le père signe « De Pingon père » ; un témoin signe « NITELON ».</p>
+ </blockquote>
+ <figcaption><a href="pieces/mariage-aranc-1789-de-pingon-pere-zoom.png">la signature du père, en détail</a> · la dispense du 3<sup>e</sup> degré, par lettres du 17 juin 1789 : <a href="pieces/mariage-aranc-1789-dispense.png">la vue</a></figcaption>
+ </figure>
+
+ <h3 id="belley-1906">9 mai 1906, à Belley</h3>
+ <p>Entre 1789 et 1906, la Révolution a fait tomber la particule de l’état civil, et <a href="arbre.html#jean-julien">Jean Julien</a> entreprend de la faire rétablir. Né à Aranc le 19 novembre 1860, d’après le fichier Cultes des Archives nationales, il est prêtre du diocèse de Belley : vicaire à Divonne en 1887, vicaire à Manziat puis desservant d’Asnières en 1891, desservant de Vescours en 1894. Il est le grand-oncle de <a href="arbre.html#pierre-joseph">Pierre-Joseph</a>. Le 10 novembre 1891, le préfet le note « hostile au Gouvernement de la République ».</p>
+ <p>Le 9 mai 1906, par le ministère de Me Zina, avoué, il saisit le tribunal civil de Belley en vertu des articles 99 et 101 du Code civil. Il demande que son acte de naissance soit rectifié en Jean Julien de Pingon, et qu’aucun extrait n’en soit plus délivré sans cette formule. À l’appui, il déroule sa filiation jusqu’au mariage de 1789 et nomme les frères Joseph Marie et Pierre, ainsi que le chanoine de Lagnieu.</p>
+ <p>Le second feuillet de la requête s’achève sur l’ordonnance du président, « Vu la requête » ; le dispositif du jugement est conservé en sous-série 3 U. Jean Julien meurt en 1945, curé de Bény, sous le nom DE PINGON, que portent sa tombe et la notice Geneawiki des curés de Bény.</p>
+ <p class="src"><a href="https://francearchives.gouv.fr/fr/facomponent/4287129cd1679bb7dc89de614ca00b46877fa24e">Archives nationales, cultes, Belley</a> · <a href="pieces/sources/an-cultes-belley-pingon.md">Jean-Julien et la rectification de 1906</a> · <a href="recherche.html?view=pieces#an-cultes">vignette</a> · <a href="recherche.html?view=pieces#requete">requête du 9 mai 1906</a></p>
+ <figure class="cite">
+ <a href="pieces/requete-belley-1906-p1.png"><img src="pieces/requete-belley-1906-p1.png" alt="Premier feuillet de la requête de Belley, 9 mai 1906" /></a>
+ <blockquote>
+ <p>À l’article 6, la requête dit le chanoine de Lagnieu « décédé en 1781 ». Le carton 1E2328 conserve de son côté l’extrait mortuaire de messire Augustin de Pingon, chanoine de Lagnieu.</p>
+ </blockquote>
+ <figcaption>
+ <a href="pieces/requete-belley-1906-p1.png">p. 1</a>
+ · <a href="pieces/requete-belley-1906-p2.png">p. 2</a>
+ · <a href="recherche.html?view=pieces#requete">galerie</a>
+ </figcaption>
+ </figure>
+
+ <h3 id="ecuyer-1790">1790, le style d’écuyer</h3>
+ <p>Un an après le mariage, le greffe de la curialité du marquisat de Rougemont connaît un « sieur C. F. Depingon, écuyer, demeurant à Aranc », en litige avec la demoiselle E. Grand, de Nantua. Gérard Jacquet le relève à l’automne 1990, dans son inventaire du patrimoine d’Aranc. Les initiales et le lieu désignent Claude François, le père d’Augustin dans l’acte de 1789.</p>
+ <p>De 1793 à 1799, un J. B. [de] Pingon est juge de paix du canton, et en prairial an VI un Pingon y est commissaire du Directoire. La maison Givaudan passe pour l’ancienne maison Pingon, et une inscription y porte « A. Pingon … 1798 ». Le style d’écuyer et les offices locaux disent la dignité de la maison au village, au moment même où l’état civil laisse tomber la particule.</p>
+ <p class="src"><a href="pieces/sources/aranc-revolution-jacquet-note.md">André Jacquet, Aranc sous la Révolution</a> · <a href="pieces/pdfs/aranc-inventaire-jacquet-1990.pdf">inventaire de 1990</a></p>
+ <figure class="cite">
+ <a href="pieces/pdfs/aranc-inventaire-jacquet-1990.pdf"><img src="pieces/pdfs/aranc-inventaire-jacquet-1990-cover.png" alt="Couverture de l’inventaire Jacquet, 1990" /></a>
+ <blockquote>
+ <p>Jacquet, 1990 : litige en 1790 entre « la demoiselle E. Grand de Nantua et le sieur C.F. Depingon, écuyer, demeurant à Aranc », greffe de la curialité du marquisat de Rougemont. J. B. [de] Pingon est juge de paix du canton en 1793–1799.</p>
+ </blockquote>
+ <figcaption>La compilation de Jacquet. Les initiales C. F. désignent Claude François, écuyer, à Aranc.
+ <a href="pieces/pdfs/aranc-inventaire-jacquet-1990.pdf">PDF</a>
+ · <a href="pieces/sources/aranc-revolution-jacquet-note.md">note</a>
+ </figcaption>
+ </figure>
+
+ <h3 id="collateral">E · Chapelle, recteurs, et ceux qui restent au pays</h3>
+ <h4 id="visite-1655">30 août 1655, la visite à Haranc</h4>
+ <p>Le 30 août 1655, Camille de Neuville, archevêque de Lyon, visite la paroisse. Le registre des visites, conservé aux Archives du Rhône sous la cote 1G51, folios 82 verso à 84, inscrit le lieu sous le nom de Haranc : « Haranc, le 30e aoust 1655 ». L’index du même registre range la paroisse sous Harane.</p>
+ <p>L’église paroissiale est Saint-Paul d’Aranc, où communient environ trois cents personnes, et la visite y décrit cinq chapelles. Du côté de l’Évangile, la seconde est celle de saint Michel, fondée par les aïeux de <a href="arbre.html#claude-francois-pingon-1655">Claude François [de] Pingon</a> de Haranc ; elle est dotée de quarante-cinq livres de rente en prés, terres et rentes, à charge d’une messe tous les lundis. Pour le patronage et les dîmes de la paroisse, la visite nomme « Mrs de St Paul de Lyon » : c’est le chapitre où <a href="arbre.html#humbert-chanoine-1307">Humbert de Pingon</a> était chanoine en 1307.</p>
+ <p>De siècle en siècle, les chartes portent le nom du lieu. Vers 1225, Longnon lit Arant, dans l’archiprêtré d’Ambronay ; en 1249, l’acte dit Capellanus de Aranc ; en 1284, l’obéance de Chazey écrit Arenc, et en 1350 le terrier de Sermoyer Arens. Le pouillé du diocèse de Lyon porte Ecclesia de Arant et Arenc, un compte de Bourgogne de 1495 De Aranco. En 1650, Guichenon place le château de Rougemont « en la Parroisse d’Aran ». La visite de 1655 écrit Haranc, l’index du registre Harane, et Philipon imprime aussi Huranc pour cette visite. En 1670, l’enquête Bouchu dit Aranc en Bugey. Salagnat, enfin, s’écrit Ecclesia de Siliniaco en 1492 et Saligniaco en 1587.</p>
+ <p class="src"><a href="https://archive.org/details/dictionnairetopo00philuoft">Philipon, Dictionnaire topographique de l’Ain, 1911</a> · Longnon, <em>Pouillés de la province de Lyon</em>, 1904, p. 28 et p. 54 · <a href="https://archive.org/details/bub_gb_5Foq6N4zn6UC">Guichenon, Bugey, p. 52, Rougemont, « en la Parroisse d’Aran »</a> · Archives de l’Ain, H 363 · Archives du Rhône, Saint-Paul, obéance de Chazey, chap. I, n° 4 · terrier de Sermoyer · Archives de la Côte-d’Or, B 894, f° 574 r° · <a href="chapitres.html#aranc-chartes">les mêmes noms dans les chapitres</a></p>
+ <p>Le 26 janvier 1635, noble <a href="arbre.html#benoit-aranc">Benoît de Pingon</a>, fils de feu noble Claude, habite sa maison d’Aranc. Le pré qu’il acquiert touche à la fois la terre de noble Claude de Pingon et le pré de la chapelle Saint-Michel de Bize, cette chapelle que la visite de 1655 dit fondée par les aïeux de Claude François de Pingon de Haranc. C’est, en Bugey, un établissement noble des Pingon sur plusieurs générations, avec le patronage de la chapellenie d’Aranc. Le fonds du Rhône appelle la maison de <a href="#dole">Dôle</a> « fondatrice de la chapelle d’Aranc », et <a href="arbre.html#jean-antoine-pingon">Jean-Antoine</a> en est recteur en 1661.</p>
+ <p>C’est la même chapelle, au même village, deux siècles après Michel, chapelain en 1457. De Jean, enseveli là en 1532 d’après l’arbre de la famille, aux recteurs du XVII<sup>e</sup> siècle, le nom ne quitte pas l’église.</p>
+ <p>En 1767, l’abbé de Pingon lègue aux habitants d’Arrens-en-Bugey, c’est-à-dire d’Aranc, une maison pour y loger un maître d’école, et le Parlement de Bourgogne homologue le testament. L’acte est aux Archives de la Côte-d’Or, B 12140, tome LXV, folio 13.</p>
+ <p class="src"><a href="https://archives.rhone.fr/ark:/28729/j6vrc170gkfz/46dd25e3-14ce-4e37-857c-d9351fc2ad28">Archives du Rhône, 1G51, folios 82v–84, visite du 30 août 1655</a> · <a href="recherche.html?view=pieces#visite-1655">Archive, la visite</a> · <a href="https://ain-bugey-histoire.com/ain-01/decouverte-villages-ain/histoire-village-ain/24-1-histoire-aranc">Ain Bugey Histoire, chapelle Saint-Michel</a> · arrêt de 1779 · <a href="https://francearchives.gouv.fr/fr/facomponent/f4e278e02494d3cbae6a747d38fb59065fa8f305">Archives de la Côte-d’Or, B 12140, abbé d’Arrens, 1767</a> · <a href="pieces/sources/abbe-pingon-arrens-1767-note.md">L’abbé d’Arrens, 1767</a> · <a href="pieces/sources/ad-rhone-vente-1635-visite-1655.md">la vente et la visite</a></p>
+ <figure class="cite cite-text">
+ <blockquote>
+ <p>« Haranc, le 30e aoust 1655. »</p>
+ <p>« La seconde est de St Michel fondée par les ayeuls de Claude François de Pingon dud. Haranc de 45 ll de rente consistant en prez, terres et rentes en divers lieux, à charge d’une messe tous les lundis. »</p>
+ </blockquote>
+ <figcaption>Camille de Neuville, visite pastorale, 30 août 1655. Le texte écrit Haranc. L’index du registre porte Harane. Archives du Rhône, 1G51, folios 82 verso à 84, images 86–87.
+ <a href="https://archives.rhone.fr/ark:/28729/j6vrc170gkfz/46dd25e3-14ce-4e37-857c-d9351fc2ad28">le registre</a>
+ · <a href="recherche.html?view=pieces#visite-1655">Archive</a>
+ </figcaption>
+ </figure>
+ <figure class="cite">
+ <a href="pieces/geneanet/ain-bugey-aranc-saint-michel-pingon.png"><img src="pieces/geneanet/ain-bugey-aranc-saint-michel-pingon.png" alt="Passage Saint-Michel / Pingon, Ain Bugey Histoire" /></a>
+ <blockquote>
+ <p>« La deuxième possession de la famille PINGON d’Aranc, dont le patron est saint Michel. » Ain Bugey Histoire reprend la visite d’août 1655. Le registre écrit Haranc, et l’index porte Harane.</p>
+ </blockquote>
+ <figcaption>
+ <a href="https://ain-bugey-histoire.com/ain-01/decouverte-villages-ain/histoire-village-ain/24-1-histoire-aranc">Histoire d’Aranc</a>
+ · <a href="pieces/geneanet/ain-bugey-aranc-saint-michel-pingon.png">la page reproduite</a>
+ · le registre écrit Haranc, l’index porte Harane
+ · l’inventaire dit la maison de Dôle « fondatrice de la chapelle d’Aranc ».
+ </figcaption>
+ </figure>
+ <p>Dans son inventaire du patrimoine d’Aranc, en 1990, Gérard Jacquet décrit l’ancienne chapelle Saint-Michel, aujourd’hui Saint-Antoine, comme « très belle et très ancienne », et la date, avec le chœur gothique, du milieu du XIV<sup>e</sup> siècle. C’est la fondation des aïeux, dans l’église même où la visite décrit Saint-Michel.</p>
+ <p>En 1864, dans le volume du Bugey de son <em>Nobiliaire du département de l’Ain</em>, à la page 73, Jules Baux décrit encore une <strong>cadette d’Aranc</strong>, établie « à Aranc, près Saint-Rambert en Bugey », et bien vivante au milieu du XIX<sup>e</sup> siècle. Elle conserve « le droit de nomination au rectorat des chapelles de saint Michel et de saint Antoine, fondées par ses auteurs dans l’église d’Aranc », et sera, écrit-il, « en droit de reprendre » la particule. La visite du 30 août 1655, à Haranc, indexée Harane, attribuait déjà Saint-Michel aux aïeux de Claude François de Pingon. Baux ajoute que cette cadette est alors représentée par un jeune ecclésiastique du diocèse de Belley et par un industriel établi à Mâcon.</p>
+ <p>Le fichier Cultes fait connaître <a href="arbre.html#louis-1828">Louis</a>, né le 15 mai 1828, desservant à Saint-Jean-de-Thurigneux puis à Cordieux : son âge répond au « jeune ecclésiastique » que Baux donne à la cadette d’Aranc. <a href="arbre.html#jean-julien">Jean Julien</a> portera ensuite la rectification de Belley.</p>
+ <p class="src"><a href="https://archive.org/details/bub_gb_NDQ1AAAAQAAJ?q=Pingon">André-Saturnin Morin, dit Baux, Nobiliaire de l’Ain, 1864, p. 73</a> · <a href="pieces/sources/baux-nobiliaire-ain-1864-pingon.md">article Pingon</a> · <a href="pieces/pdfs/aranc-inventaire-jacquet-1990.pdf">Jacquet, inventaire du patrimoine d’Aranc, 1990</a> · <a href="pieces/sources/an-cultes-belley-pingon.md">cultes de Belley</a></p>
+ <p>De 1424 à 1644, les pièces du village et de la cour se retrouvent dans le même carton : les nobles d’Aranc, les notaires Rivat et Barbier, la chapelle, puis la ligne ouverte par Jean-Antoine. Elles montrent le nom porté de génération en génération au même lieu, et l’arbre en trace la continuité d’un trait pointillé. On les retrouve dans l’<a href="recherche.html">Archive</a>.</p>
+ <p><a href="arbre.html#alexis-1702">Alexis</a>, vice-châtelain du marquisat de Rougemont et marchand, est le fils de Claude et d’Anne Jasseron, mariés en 1691. Thierry Faure David-Nillet le dit noyé en 1764 et place à son convoi un neveu, Augustin, chanoine ; la requête de 1906 et le carton 1E2328 nomment messire Augustin de Pingon, chanoine de Lagnieu. Agathe, l’épouse de 1789, est la petite-fille d’Alexis, et la dispense du troisième degré, par lettres du 17 juin 1789, réunit ainsi les deux branches issues des frères Joseph et Alexis.</p>
+ <p>À Saint-Romain-en-Gier, des maçons Pingon venus de Condrieu portent encore la particule en marge des registres. En 1778, un Claude [de] Pingon reçoit l’appui du chanoine Gaspard de Pingon, mansionnaire de Givors, seigneur de Prangin, né en 1718 : ce patronage écrit unit la maison titrée au nom rhodanien. Louis de Pingon (1894–1944) appartient à cette mémoire.</p>
+ <p class="src"><a href="https://saintromainengier.fr/louis-pingon">Saint-Romain-en-Gier, Louis de Pingon</a> · <a href="pieces/sources/saint-romain-gier-parallel-note.md">patronage de 1778</a></p>
+ <figure class="cite cite-text">
+ <blockquote>
+ <p>Notice municipale de Louis de Pingon (1894–1944), Gazette de Romain n° 5, 2015.</p>
+ </blockquote>
+ <figcaption>
+ <a href="https://saintromainengier.fr/louis-pingon">saintromainengier.fr</a>
+ · <a href="pieces/sources/saint-romain-gier-parallel-note.md">note</a>
+ · baronnie de Givors, cotes 1E2333–2336, <a href="pieces/sources/givors-baronie-1e2333-note.md">note</a>
+ </figcaption>
+ </figure>
+ <h3 id="xxe-vivants">Le XX<sup>e</sup> siècle et les vivants</h3>
+ <p>La lignée entre dans le XX<sup>e</sup> siècle avec <a href="arbre.html#pierre-joseph">Pierre-Joseph</a>, né à Lyon le 11 juin 1922, fils de Clément Jean et de Marie Deloble, et mort à Veyrier-du-Lac le 13 avril 1988. Ingénieur des Arts et Métiers, formé à Cluny puis à Toulouse et reçu 5<sup>e</sup> au concours national en 1945, il épouse en avril 1950 Gisèle Louise Dufournet. Après un bureau d’études ouvert à Annecy en 1949, il lance les grues Pingon : Tichauer achète ses brevets en 1952, et l’usine de la Société de Constructions Mécaniques du Bugey ouvre à Belley en janvier 1958. Les grues se vendent en France et à l’étranger, jusqu’au Brésil et à Moscou, et l’entreprise ajoute les pelles hydrauliques à sa production.</p>
+ <p>Viennent ensuite les remontées mécaniques, avec Transcâble, née en 1958 de son association avec Marcel Arnaud. En 1973, il quitte l’usine de Belley et crée à Annecy Mécalac, « Mécanique du Lac », fondée en 1974-1975 à Annecy-le-Vieux. En 1998, la ville de Belley donne son nom à une rue et y pose une plaque, « Pierre de Pingon, inventeur-constructeur ». Sa vie d’ingénieur est racontée dans le chapitre <a href="chapitres.html#xxe">De l’ingénieur à l’usine</a>. Trois ans après sa mort, <em>B.T.P. Matériels Magazine</em> lui consacre l’article « Pierre de Pingon, 40 ans de création » (mars–avril 1991, n° 38, p. 12–13), qui rappelle notamment la flèche triangulaire qu’il crée en 1956 et la grue sur portique conçue en 1963 pour la canalisation de la Moselle.</p>
+ <p>Il est le père de Claude, de <a href="arbre.html#pierre-1952">Pierre</a>, né en janvier 1952, et de <a href="arbre.html#jean-1952">Jean</a>, né le 7 janvier 1952 à Annecy. Pierre, avocat au barreau de Paris depuis son serment du 16 janvier 1981, exerce en droit fiscal ; de lui viennent <a href="arbre.html#anne-pierre">Anne</a>, magistrate, vice-présidente chargée de l’instruction au tribunal judiciaire de Paris, et <a href="arbre.html#julia-pierre">Julia</a>, avocate au barreau de Paris en droit fiscal. Jean fonde la Ligue savoisienne ; de lui viennent <a href="arbre.html#laureline">Laureline</a>, <a href="arbre.html#louis-jean">Louis</a>, <a href="arbre.html#charles-jean">Charles</a> et <a href="arbre.html#hugues">Hugues</a>, lead game designer et créateur de <em>The Discording Tales</em>.</p>
+ <p class="src"><a href="https://www.france-avocat.net/avocat/maitre-pierre-de-pingon/">annuaire du barreau de Paris</a> · <a href="https://www.legifrance.gouv.fr/jorf/texte_jo/JORFTEXT000044560868">Journal officiel, décret du 23 décembre 2021</a> · <a href="https://justice.pappers.fr/avocat/de-pingon-julia-75116">barreau de Paris, Julia de Pingon</a> · <a href="https://www.ligue-savoisienne.com/">Ligue savoisienne</a> · <a href="https://www.lebugey.org/la-revue?view=article&amp;id=131:le-bugey-109&amp;catid=19">Béatrice Vettier-Bondot, Le Bugey n° 109, 2022, p. 171–186</a> · <a href="pieces/sources/btp-materiels-magazine-1991-note.md">« Pierre de Pingon, 40 ans de création », B.T.P. Matériels Magazine, mars–avril 1991, n° 38, p. 12–13</a></p>
+
+ <h3 id="autres-aranc">Autour d’Aranc</h3>
+ <p><a href="arbre.html#antoine-1680">Antoine</a>, né le 28 février 1680, fils d’Estienne d’après Faure, est le vicaire de Corlier que l’on trouve aux obsèques Grenaud, le 6 avril 1736. La clouterie d’Annecy et les praticiens du Bugey ont leur place dans le chapitre <a href="chapitres.html#village">du village</a>.</p>
+ <p class="src"><a href="pieces/sources/aranc-bms-ark-note.md">Registres paroissiaux d’Aranc</a></p>
+
+
+
+
+ <h2 id="connexions">Ce qui relie les bras</h2>
+ <p>Relire la maison d’un seul trait, c’est partir d’<a href="#antiquite">Aix en 1225</a> et de <a href="arbre.html#bermond-aix-1332">Bermond</a> en 1332, passer par <a href="#medieval">Aranc en 1424</a>, suivre <a href="arbre.html#pierre-secretaire">Pierre</a> jusqu’à <a href="#savoy">Cusy</a>, laisser <a href="#dole">Dôle</a> fonder la chapelle que la visite de 1655 écrit à Haranc — l’index porte Harane — et que desservent encore les <a href="#visite-1655">recteurs du village</a>, entendre l’abbé de 1767 donner une école aux habitants, puis retrouver le nom sous la plume du curé en <a href="#mariage-1789">1789</a>, dans la requête de <a href="#belley-1906">1906</a>, et chez les porteurs vivants : <a href="arbre.html#pierre-1952">Pierre</a>, <a href="arbre.html#anne-pierre">Anne</a>, <a href="arbre.html#julia-pierre">Julia</a>, Jean, <a href="arbre.html#laureline">Laureline</a>, <a href="arbre.html#louis-jean">Louis</a>, <a href="arbre.html#charles-jean">Charles</a>, <a href="arbre.html#hugues">Hugues</a>. Une maison, plusieurs bras, une même continuité. Le reste du fonds se déploie dans les <a href="chapitres.html">chapitres</a>.</p>
+ <table style="width:100%;border-collapse:collapse;font-family:var(--font-ui);font-size:.92rem;margin-top:1rem">
+ <thead>
+ <tr style="text-align:left;border-bottom:1px solid var(--rule)">
+ <th style="padding:.5rem">Lien</th>
+ <th style="padding:.5rem">Les actes</th>
+ <th style="padding:.5rem">Pièce</th>
+ </tr>
+ </thead>
+ <tbody>
+ <tr style="border-bottom:1px solid var(--rule)">
+ <td style="padding:.55rem">D’Henry, en 1225, à Bermond, en 1332</td>
+ <td style="padding:.55rem">L’arrêt de 1779 donne cette antiquité, depuis Henry en 1225.</td>
+ <td style="padding:.55rem">Guichenon, pièce 27-23. Equessery, le 23 juillet 1332. Germi, le 9 janvier 1337. <a href="pieces/sources/arret-1779-extraits.md">Les extraits de l’arrêt</a>. <a href="pieces/sources/ad13-equessery-1332-germi-1337-map.md">Où chercher les originaux</a>.</td>
+ </tr>
+ <tr style="border-bottom:1px solid var(--rule)">
+ <td style="padding:.55rem">D’Aix vers Aranc, puis en Savoie, à Cusy et à Prangin</td>
+ <td style="padding:.55rem">Originaire d’Aix en Provence, la maison s’établit en Bugey, puis en Savoie.</td>
+ <td style="padding:.55rem">L’arrêt de 1779. <a href="https://archives.rhone.fr/media/3ec9b370-b9ff-4f06-9492-a74ccb89db1e.pdf">L’inventaire, cote 1 E 2328</a>, qui dit la famille « originaire d’Aranc ».</td>
+ </tr>
+ <tr style="border-bottom:1px solid var(--rule)">
+ <td style="padding:.55rem">Pierre le secrétaire et François d’Aranc</td>
+ <td style="padding:.55rem">L’arrêt et l’inventaire le disent neveu de François.</td>
+ <td style="padding:.55rem">Neveu de François dans le testament de 1424. Fils de Jean en 1457. De là, Louis II, puis ce Pierre. <a href="pieces/sources/arret-1779-extraits.md">Les extraits de l’arrêt</a>.</td>
+ </tr>
+ <tr style="border-bottom:1px solid var(--rule)">
+ <td style="padding:.55rem">Pierre le secrétaire et la ligne de Cusy</td>
+ <td style="padding:.55rem">L’arrêt et l’inventaire font de lui l’ascendant de Cusy.</td>
+ <td style="padding:.55rem">Neveu de François d’Aranc, secrétaire ducal, conseiller et chambellan. De Louis II à Emmanuel-Philibert. <a href="pieces/sources/arret-1779-extraits.md">L’arrêt</a>. Le missel de 1467.</td>
+ </tr>
+ <tr style="border-bottom:1px solid var(--rule)">
+ <td style="padding:.55rem">Malte et La Motte</td>
+ <td style="padding:.55rem">Les preuves de 1548 et 1549 et la souche d’Aix désignent la même maison.</td>
+ <td style="padding:.55rem">La Motte et Chambéry. <a href="pieces/sources/guichenon-h97-folia-note.md">Guichenon</a>. Treccani, article <em>Pingone</em>.</td>
+ </tr>
+ <tr style="border-bottom:1px solid var(--rule)">
+ <td style="padding:.55rem">De François à Dôle</td>
+ <td style="padding:.55rem">L’arrêt le dit. Le baptême de 1698 l’ancre au village franc-comtois.</td>
+ <td style="padding:.55rem"><a href="https://archive.org/details/VEAE082423">L’arrêt de 1779</a>. Le baptême d’Étrepigney, dans <a href="pieces/pdfs/1e2328-inventaire.pdf">l’inventaire 1 E 2328</a>. La chapelle dont cette maison se dit fondatrice.</td>
+ </tr>
+ <tr style="border-bottom:1px solid var(--rule)">
+ <td style="padding:.55rem">La chapelle Saint-Michel, à Haranc</td>
+ <td style="padding:.55rem">La visite du 30 août 1655 écrit Haranc ; l’index porte Harane. Les aïeux de Claude François de Pingon fondent la chapelle.</td>
+ <td style="padding:.55rem">Archives du Rhône, <a href="https://archives.rhone.fr/ark:/28729/j6vrc170gkfz/46dd25e3-14ce-4e37-857c-d9351fc2ad28">1G51</a>. La vente du 26 janvier 1635, pièce 4 de 1E2328, contre le pré de la chapelle. Dôle, qui se dit fondatrice. Les recteurs de 1661 et de 1709.</td>
+ </tr>
+ <tr style="border-bottom:1px solid var(--rule)">
+ <td style="padding:.55rem">De la maison titrée à Joseph, en 1725</td>
+ <td style="padding:.55rem">La cadette d’Aranc continue au village.</td>
+ <td style="padding:.55rem">Jean-Antoine en 1644. Claude en 1691. Joseph épouse Thérèse Mollie en 1725. <a href="recherche.html">L’archive</a>.</td>
+ </tr>
+ <tr style="border-bottom:1px solid var(--rule)">
+ <td style="padding:.55rem">L’abbé de Pingon et l’école d’Aranc, en 1767</td>
+ <td style="padding:.55rem">L’inventaire du Parlement le dit.</td>
+ <td style="padding:.55rem">Archives de la Côte-d’Or, <a href="https://francearchives.gouv.fr/fr/facomponent/f4e278e02494d3cbae6a747d38fb59065fa8f305">cote B 12140</a>. <a href="pieces/sources/abbe-pingon-arrens-1767-note.md">Le testament de 1767</a>.</td>
+ </tr>
+ <tr style="border-bottom:1px solid var(--rule)">
+ <td style="padding:.55rem">Gaspard et les Pingon de Saint-Romain, en 1778</td>
+ <td style="padding:.55rem">Le patronage de la maison titrée.</td>
+ <td style="padding:.55rem"><a href="pieces/sources/saint-romain-gier-parallel-note.md">Le patronage de 1778</a>.</td>
+ </tr>
+ <tr style="border-bottom:1px solid var(--rule)">
+ <td style="padding:.55rem">La particule en 1789, et l’écuyer en 1790</td>
+ <td style="padding:.55rem">Les actes du village donnent ce style.</td>
+ <td style="padding:.55rem"><a href="recherche.html?view=pieces#mariage">Le mariage de 1789</a>. <a href="pieces/sources/aranc-revolution-jacquet-note.md">Jacquet, Aranc sous la Révolution</a>.</td>
+ </tr>
+ <tr style="border-bottom:1px solid var(--rule)">
+ <td style="padding:.55rem">La lignée vivante et Alexis</td>
+ <td style="padding:.55rem">Le mariage de 1789, avec une dispense au troisième degré.</td>
+ <td style="padding:.55rem"><a href="pieces/mariage-aranc-1789-dispense.png">La dispense</a>. Joseph et Alexis sont de la même maison.</td>
+ </tr>
+ <tr>
+ <td style="padding:.55rem">Le chanoine de Lagnieu, dans le fonds de Prangin</td>
+ <td style="padding:.55rem">L’inventaire et la requête de 1906 le nomment.</td>
+ <td style="padding:.55rem">Cote 1 E 2328, « extrait mortuaire de messire Augustin de Pingon, chanoine de Lagnieu ». <a href="pieces/requete-belley-1906-p2.png">La requête de 1906</a>.</td>
+ </tr>
+ </tbody>
+ </table>
+</main>
+
+<footer class="site-footer">
+ <div class="wrap">Textes : <a href="Monographie-Maison-de-Pingon.md">monographie</a> · <a href="arbre.html">arbre</a> · <a href="recherche.html">archive</a>.</div>
+</footer>
+
+<script src="assets/i18n.js"></script>
+<script src="assets/dates.js"></script>
+<script>
+(function () {
+ var hash = (location.hash || "").replace("#", "");
+ if (!hash) {
+  if (history.replaceState) history.replaceState(null, "", "#antiquite");
+  hash = "antiquite";
+ }
+ var el = document.getElementById(hash);
+ if (el) {
+  requestAnimationFrame(function () { el.scrollIntoView(); });
+ }
+
+ Promise.all([
+  fetch("data/family.json").then(function (r) { return r.json(); }),
+  window.PingonI18n ? PingonI18n.ready : Promise.resolve()
+ ]).then(function (pair) {
+ var data = pair[0];
+ var en = window.PingonLang && PingonLang.lang === "en";
+ var by = {};
+ data.people.forEach(function (p) { by[p.id] = p; });
+ var unions = (data.dateAudit && data.dateAudit.unions) || [];
+ var line = document.getElementById("ligne-datee");
+ if (!line || !window.PingonDates) return;
+ var D = window.PingonDates;
+ function esc(s) {
+  return String(s || "").replace(/[&<>"]/g, function (c) {
+   return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" }[c];
+  });
+ }
+ function personName(p) {
+  var given = String(p.given || "").trim();
+  var family = String(p.family || "").trim();
+  var part = p.particle ? p.particle + " " : "";
+  if (family && given.toLocaleLowerCase("fr").endsWith(family.toLocaleLowerCase("fr"))) return given;
+  return (given + " " + part + family).replace(/\s+/g, " ").trim();
+ }
+ line.innerHTML = (data.focusLine || []).map(function (id) {
+ var p = by[id];
+ if (!p) return "";
+ var elle = p.sex === "F";
+ var pron = en ? (elle ? "She" : "He") : (elle ? "Elle" : "Il");
+ var bits = [];
+ var birth = D.whenPhrase(p.birth);
+ var death = D.whenPhrase(p.death);
+ var cal = data.dateAudit && data.dateAudit.calendar && data.dateAudit.calendar[id];
+ if (cal && cal.gregorian && /an\s+III/i.test(p.birth || "")) birth = (en ? "on 1 Prairial, Year III, that is " : "le 1er prairial an III, soit ") + D.whenPhrase(cal.gregorian);
+ if (en) {
+  if (birth && death) bits.push(pron + " was born " + birth + " and died " + death);
+  else if (birth) bits.push(pron + " was born " + birth);
+  else if (death) bits.push(pron + " died " + death);
+  else bits.push("Neither the birth nor the death is dated");
+ } else {
+  if (birth && death) bits.push(pron + " naît " + birth + " et meurt " + death);
+  else if (birth) bits.push(pron + " naît " + birth);
+  else if (death) bits.push(pron + " meurt " + death);
+  else bits.push("Ni la naissance ni le décès ne sont datés");
+ }
+ unions.filter(function (u) { return u.partners && u.partners.indexOf(id) !== -1 && u.date; }).forEach(function (u) {
+  var otherId = (u.partners || []).filter(function (x) { return x !== id; })[0];
+  var other = otherId && by[otherId] ? personName(by[otherId]) : "";
+  var when = D.whenPhrase(u.date);
+  var place = u.place ? (en ? ", at " : ", à ") + u.place : "";
+  if (en) bits.push(other ? pron + " marries " + other + " " + when + place : pron + " marries " + when + place);
+  else bits.push(other ? pron + " épouse " + other + " " + when + place : pron + " se marie " + when + place);
+ });
+ var src = (p.sources || []).map(function (s) {
+  if (s && typeof s === "object") {
+   var label = esc(D.speakSource(s.label || s.title || "Source"));
+   if (s.url) return "<a href=\"" + String(s.url).replace(/"/g, "%22") + "\">" + label + "</a>";
+   return label;
+  }
+  return esc(D.speakSource(s));
+ }).filter(Boolean).join(" · ");
+ return "<li><a href=\"personnes.html#" + id + "\">" + esc(personName(p)) + "</a>. " + esc(bits.join(". ")) + ". <a href=\"arbre.html#" + id + "\">" + (en ? "Where this person sits on the tree" : "Sa place dans l’arbre") + "</a>."
+ + (src ? "<br><small>Sources — " + src + "</small>" : "") + "</li>";
+ }).join("");
+ })
+ .catch(function () {
+ var line = document.getElementById("ligne-datee");
+ if (line) line.innerHTML = "<li>" + ((window.PingonLang && PingonLang.lang === "en") ? "The dates could not be loaded." : "Les dates n’ont pas pu être chargées.") + "</li>";
+ });
+})();
+</script>
+<script src="assets/site-ux.js" defer></script>
+</body>
+</html>
