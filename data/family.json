@@ -2176,13 +2176,13 @@
       "birth": "",
       "death": "",
       "dateDisplay": "après 1854, avant 1922",
-      "dateNote": "Fils de Jean-Aimé, né en 1854, mort en 1893. Père de Pierre-Joseph, né en 1922. Pas de millésime propre.",
+      "dateNote": "Fils de Jean-Aimé, né en 1854, mort en 1893. Père de Pierre-Joseph (1922), de Colette Marie (1923) et de Maurice. Pas de millésime propre.",
       "layoutYear": 1888,
       "place": "",
       "sex": "M",
       "branch": "aranc",
-      "occupation": "Père de Pierre-Joseph",
-      "summary": "Clément [de] Pingon, fils de Jean Aimé Élysée, est le père de Pierre-Joseph.",
+      "occupation": "Père de Maurice, de Pierre-Joseph et de Colette",
+      "summary": "Clément [de] Pingon, fils de Jean Aimé Élysée, est le père de Maurice, de Pierre-Joseph et de Colette Marie.",
       "tags": [],
       "parents": [
         "jean-aime",
@@ -2192,7 +2192,9 @@
         "marie-jeanne-deloble"
       ],
       "children": [
-        "pierre-joseph"
+        "pierre-joseph",
+        "colette-marie",
+        "maurice"
       ],
       "parentLinks": [
         {
@@ -2753,6 +2755,674 @@
           "id": "jean-1952",
           "status": "tradition",
           "source": "Fiche familiale : fils de Jean, né le 17 mars 1996."
+        }
+      ]
+    },
+    {
+      "birth": "",
+      "death": "",
+      "place": "Sevrier / Haute-Savoie",
+      "sex": "M",
+      "branch": "aranc",
+      "occupation": "Ingénieur ; président et directeur général de Transcâble SA",
+      "summary": "Maurice de Pingon, fils de Clément et de Marie Jeanne Deloble, est le frère de Pierre-Joseph et de Colette Marie. Ingénieur, il dirige Transcâble SA à Sevrier, dans la lignée des remontées mécaniques que Pierre-Joseph avait ouverte avec Marcel Arnaud. Il épouse Danièle Bonnemaison ; de leur union viennent Yannick Micheline et Pascal.",
+      "tags": [
+        "vivante"
+      ],
+      "parents": [
+        "clement",
+        "marie-jeanne-deloble"
+      ],
+      "spouses": [
+        "daniele-bonnemaison"
+      ],
+      "children": [
+        "yannick-micheline",
+        "pascal"
+      ],
+      "sources": [
+        {
+          "label": "Geneanet lucile1950  -  Maurice Pingon",
+          "url": "https://gw.geneanet.org/lucile1950?n=pingon&p=maurice",
+          "kind": "geneanet"
+        },
+        {
+          "label": "Pappers  -  Maurice Pingon (dirigeant, Transcâble SA)",
+          "url": "https://www.pappers.fr/dirigeant/maurice_pingon_1932-12",
+          "kind": "company"
+        },
+        {
+          "label": "remontees-mecaniques.net  -  Transcâble",
+          "url": "https://remontees-mecaniques.net/bdd/liste-6-55-transcable.html",
+          "kind": "company"
+        }
+      ],
+      "parentLinks": [
+        {
+          "id": "clement",
+          "status": "collige",
+          "source": "Geneanet lucile1950 : Maurice, fils de Clément Jean Marie César Pingon"
+        },
+        {
+          "id": "marie-jeanne-deloble",
+          "status": "collige",
+          "source": "Geneanet lucile1950 : Maurice, fils de Marie Jeanne Deloble"
+        }
+      ],
+      "particle": "de",
+      "id": "maurice",
+      "given": "Maurice",
+      "family": "Pingon",
+      "layoutYear": 1932,
+      "dateDisplay": "vers décembre 1932",
+      "dateNote": "Un Maurice Pingon né en décembre 1932 figure comme président et directeur général de Transcâble SA à Sevrier (Pappers). Identification retenue pour la place sur l’arbre.",
+      "links": [
+        {
+          "label": "Pappers  -  Maurice Pingon",
+          "url": "https://www.pappers.fr/dirigeant/maurice_pingon_1932-12",
+          "kind": "company"
+        },
+        {
+          "label": "Geneanet lucile1950  -  Maurice",
+          "url": "https://gw.geneanet.org/lucile1950?n=pingon&p=maurice",
+          "kind": "geneanet"
+        }
+      ],
+      "companies": [
+        {
+          "label": "Transcâble SA",
+          "place": "Sevrier",
+          "note": "Président et directeur général ; société de remontées mécaniques.",
+          "url": "https://www.pappers.fr/entreprise/transcable-sa-327120903"
+        }
+      ]
+    },
+    {
+      "birth": "1923-08-19",
+      "death": "2005-01-27",
+      "place": "Lyon → Veyrier-du-Lac",
+      "sex": "F",
+      "branch": "aranc",
+      "occupation": "Professeur de dessin",
+      "summary": "Colette Marie de Pingon naît à Lyon le 19 août 1923, fille de Clément et de Marie Jeanne Deloble, sœur de Pierre-Joseph et de Maurice. Professeur de dessin, elle épouse Henri Lucien Gilbert Gache ; de leur union naît François Clément Gache. Elle meurt à Veyrier-du-Lac le 27 janvier 2005.",
+      "tags": [
+        "vivante"
+      ],
+      "parents": [
+        "clement",
+        "marie-jeanne-deloble"
+      ],
+      "spouses": [
+        "henri-lucien-gilbert-gache"
+      ],
+      "children": [
+        "francois-clement-gache"
+      ],
+      "sources": [
+        {
+          "label": "Geneanet lucile1950  -  Colette Marie Pingon",
+          "url": "https://gw.geneanet.org/lucile1950?n=pingon&p=colette+marie",
+          "kind": "geneanet"
+        }
+      ],
+      "parentLinks": [
+        {
+          "id": "clement",
+          "status": "collige",
+          "source": "Geneanet lucile1950 : Colette Marie, fille de Clément Jean Marie César Pingon"
+        },
+        {
+          "id": "marie-jeanne-deloble",
+          "status": "collige",
+          "source": "Geneanet lucile1950 : Colette Marie, fille de Marie Jeanne Deloble"
+        }
+      ],
+      "particle": "de",
+      "id": "colette-marie",
+      "given": "Colette Marie",
+      "family": "Pingon",
+      "links": [
+        {
+          "label": "Geneanet lucile1950  -  Colette Marie",
+          "url": "https://gw.geneanet.org/lucile1950?n=pingon&p=colette+marie",
+          "kind": "geneanet"
+        }
+      ]
+    },
+    {
+      "birth": "",
+      "death": "",
+      "place": "",
+      "sex": "M",
+      "branch": "aranc",
+      "occupation": "Époux de Colette Marie de Pingon",
+      "summary": "Henri Lucien Gilbert Gache épouse Colette Marie de Pingon. De leur union naît François Clément Gache.",
+      "tags": [],
+      "parents": [],
+      "spouses": [
+        "colette-marie"
+      ],
+      "children": [
+        "francois-clement-gache"
+      ],
+      "sources": [
+        {
+          "label": "Geneanet lucile1950  -  Henri Lucien Gilbert Gache",
+          "url": "https://gw.geneanet.org/lucile1950?n=gache&p=henri+lucien+gilbert",
+          "kind": "geneanet"
+        }
+      ],
+      "parentLinks": [],
+      "particle": "",
+      "id": "henri-lucien-gilbert-gache",
+      "given": "Henri Lucien Gilbert",
+      "family": "Gache",
+      "layoutYear": 1920,
+      "dateDisplay": "marié à Colette Marie",
+      "dateNote": "Époux de Colette Marie, née en 1923. Pas de millésime propre sur la fiche."
+    },
+    {
+      "birth": "",
+      "death": "",
+      "place": "",
+      "sex": "M",
+      "branch": "aranc",
+      "occupation": "",
+      "summary": "François Clément Gache est le fils de Colette Marie de Pingon et de Henri Lucien Gilbert Gache.",
+      "tags": [
+        "vivante"
+      ],
+      "parents": [
+        "colette-marie",
+        "henri-lucien-gilbert-gache"
+      ],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Geneanet lucile1950  -  François Clément Gache",
+          "url": "https://gw.geneanet.org/lucile1950?n=gache&p=francois+clement",
+          "kind": "geneanet"
+        }
+      ],
+      "parentLinks": [
+        {
+          "id": "colette-marie",
+          "status": "collige",
+          "source": "Geneanet lucile1950 : François Clément Gache, fils de Colette Marie Pingon"
+        },
+        {
+          "id": "henri-lucien-gilbert-gache",
+          "status": "collige",
+          "source": "Geneanet lucile1950 : François Clément Gache, fils de Henri Lucien Gilbert Gache"
+        }
+      ],
+      "particle": "",
+      "id": "francois-clement-gache",
+      "given": "François Clément",
+      "family": "Gache",
+      "layoutYear": 1950,
+      "dateDisplay": "après 1923",
+      "dateNote": "Fils de Colette Marie, née en 1923. Pas de millésime propre."
+    },
+    {
+      "birth": "1900",
+      "death": "1969",
+      "place": "",
+      "sex": "M",
+      "branch": "aranc",
+      "occupation": "Père de Danièle Bonnemaison",
+      "summary": "Jean Marie Bonnemaison (1900-1969) épouse Germaine Frouin. Ils sont les parents de Danièle Bonnemaison, épouse de Maurice de Pingon.",
+      "tags": [],
+      "parents": [],
+      "spouses": [
+        "germaine-frouin"
+      ],
+      "children": [
+        "daniele-bonnemaison"
+      ],
+      "sources": [
+        {
+          "label": "Geneanet lucile1950  -  Jean Marie Bonnemaison",
+          "url": "https://gw.geneanet.org/lucile1950?n=bonnemaison&p=jean+marie",
+          "kind": "geneanet"
+        }
+      ],
+      "parentLinks": [],
+      "particle": "",
+      "id": "jean-marie-bonnemaison",
+      "given": "Jean Marie",
+      "family": "Bonnemaison"
+    },
+    {
+      "birth": "1898",
+      "death": "",
+      "place": "",
+      "sex": "F",
+      "branch": "aranc",
+      "occupation": "Mère de Danièle Bonnemaison",
+      "summary": "Germaine Frouin, née en 1898, épouse Jean Marie Bonnemaison. Elle est la mère de Danièle Bonnemaison.",
+      "tags": [],
+      "parents": [],
+      "spouses": [
+        "jean-marie-bonnemaison"
+      ],
+      "children": [
+        "daniele-bonnemaison"
+      ],
+      "sources": [
+        {
+          "label": "Geneanet lucile1950  -  Germaine Frouin",
+          "url": "https://gw.geneanet.org/lucile1950?n=frouin&p=germaine",
+          "kind": "geneanet"
+        }
+      ],
+      "parentLinks": [],
+      "particle": "",
+      "id": "germaine-frouin",
+      "given": "Germaine",
+      "family": "Frouin"
+    },
+    {
+      "birth": "",
+      "death": "",
+      "place": "",
+      "sex": "F",
+      "branch": "aranc",
+      "occupation": "Épouse de Maurice de Pingon",
+      "summary": "Danièle Bonnemaison, fille de Jean Marie Bonnemaison et de Germaine Frouin, épouse Maurice de Pingon. De leur union viennent Yannick Micheline et Pascal.",
+      "tags": [],
+      "parents": [
+        "jean-marie-bonnemaison",
+        "germaine-frouin"
+      ],
+      "spouses": [
+        "maurice"
+      ],
+      "children": [
+        "yannick-micheline",
+        "pascal"
+      ],
+      "sources": [
+        {
+          "label": "Geneanet lucile1950  -  Danièle Bonnemaison",
+          "url": "https://gw.geneanet.org/lucile1950?n=bonnemaison&p=daniele",
+          "kind": "geneanet"
+        }
+      ],
+      "parentLinks": [
+        {
+          "id": "jean-marie-bonnemaison",
+          "status": "collige",
+          "source": "Geneanet lucile1950 : Danièle, fille de Jean Marie Bonnemaison"
+        },
+        {
+          "id": "germaine-frouin",
+          "status": "collige",
+          "source": "Geneanet lucile1950 : Danièle, fille de Germaine Frouin"
+        }
+      ],
+      "particle": "",
+      "id": "daniele-bonnemaison",
+      "given": "Danièle",
+      "family": "Bonnemaison",
+      "layoutYear": 1935,
+      "dateDisplay": "épouse de Maurice",
+      "dateNote": "Épouse de Maurice. Fille de Jean Marie Bonnemaison (1900-1969) et de Germaine Frouin (1898). Pas de millésime propre."
+    },
+    {
+      "birth": "",
+      "death": "",
+      "place": "",
+      "sex": "F",
+      "branch": "aranc",
+      "occupation": "",
+      "summary": "Yannick Micheline de Pingon, fille de Maurice et de Danièle Bonnemaison, épouse Gilles Marie Claude Bonnel. De leur union viennent Guillaume Jean Marie Charles, Alice Marie Bénédicte Sophie et Claire Camille Frédérique.",
+      "tags": [
+        "vivante"
+      ],
+      "parents": [
+        "maurice",
+        "daniele-bonnemaison"
+      ],
+      "spouses": [
+        "gilles-marie-claude-bonnel"
+      ],
+      "children": [
+        "guillaume-jean-marie-charles-bonnel",
+        "alice-marie-benedicte-sophie-bonnel",
+        "claire-camille-frederique-bonnel"
+      ],
+      "sources": [
+        {
+          "label": "Geneanet lucile1950  -  Yannick Micheline Pingon",
+          "url": "https://gw.geneanet.org/lucile1950?n=pingon&p=yannick+micheline",
+          "kind": "geneanet"
+        }
+      ],
+      "parentLinks": [
+        {
+          "id": "maurice",
+          "status": "collige",
+          "source": "Geneanet lucile1950 : Yannick Micheline, fille de Maurice Pingon"
+        },
+        {
+          "id": "daniele-bonnemaison",
+          "status": "collige",
+          "source": "Geneanet lucile1950 : Yannick Micheline, fille de Danièle Bonnemaison"
+        }
+      ],
+      "particle": "de",
+      "id": "yannick-micheline",
+      "given": "Yannick Micheline",
+      "family": "Pingon",
+      "layoutYear": 1948,
+      "dateDisplay": "vers 1950",
+      "dateNote": "Fille de Maurice. Pas de millésime propre sur Geneanet ; placée avant Pascal (1959) pour la lisibilité de l'arbre."
+    },
+    {
+      "birth": "",
+      "death": "",
+      "place": "",
+      "sex": "M",
+      "branch": "aranc",
+      "occupation": "Époux de Yannick Micheline de Pingon",
+      "summary": "Gilles Marie Claude Bonnel épouse Yannick Micheline de Pingon. Ils ont trois enfants : Guillaume, Alice et Claire.",
+      "tags": [],
+      "parents": [],
+      "spouses": [
+        "yannick-micheline"
+      ],
+      "children": [
+        "guillaume-jean-marie-charles-bonnel",
+        "alice-marie-benedicte-sophie-bonnel",
+        "claire-camille-frederique-bonnel"
+      ],
+      "sources": [
+        {
+          "label": "Geneanet lucile1950  -  Gilles Marie Claude Bonnel",
+          "url": "https://gw.geneanet.org/lucile1950?n=bonnel&p=gilles+marie+claude",
+          "kind": "geneanet"
+        }
+      ],
+      "parentLinks": [],
+      "particle": "",
+      "id": "gilles-marie-claude-bonnel",
+      "given": "Gilles Marie Claude",
+      "family": "Bonnel",
+      "layoutYear": 1946,
+      "dateDisplay": "marié à Yannick Micheline",
+      "dateNote": "Époux de Yannick Micheline. Pas de millésime propre."
+    },
+    {
+      "birth": "",
+      "death": "",
+      "place": "",
+      "sex": "M",
+      "branch": "aranc",
+      "occupation": "",
+      "summary": "Guillaume Jean Marie Charles Bonnel est le fils de Yannick Micheline de Pingon et de Gilles Marie Claude Bonnel.",
+      "tags": [
+        "vivante"
+      ],
+      "parents": [
+        "yannick-micheline",
+        "gilles-marie-claude-bonnel"
+      ],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Geneanet lucile1950  -  bonnel guillaume+jean+marie+charles",
+          "url": "https://gw.geneanet.org/lucile1950?n=bonnel&p=guillaume+jean+marie+charles",
+          "kind": "geneanet"
+        }
+      ],
+      "parentLinks": [
+        {
+          "id": "yannick-micheline",
+          "status": "collige",
+          "source": "Geneanet lucile1950 : Guillaume, fils de Yannick Micheline Pingon"
+        },
+        {
+          "id": "gilles-marie-claude-bonnel",
+          "status": "collige",
+          "source": "Geneanet lucile1950 : Guillaume, fils de Gilles Marie Claude Bonnel"
+        }
+      ],
+      "particle": "",
+      "id": "guillaume-jean-marie-charles-bonnel",
+      "given": "Guillaume Jean Marie Charles",
+      "family": "Bonnel",
+      "layoutYear": 1988,
+      "dateDisplay": "après 1957",
+      "dateNote": "Fils de Yannick Micheline. Pas de millésime propre."
+    },
+    {
+      "birth": "",
+      "death": "",
+      "place": "",
+      "sex": "F",
+      "branch": "aranc",
+      "occupation": "",
+      "summary": "Alice Marie Bénédicte Sophie Bonnel est la fille de Yannick Micheline de Pingon et de Gilles Marie Claude Bonnel.",
+      "tags": [
+        "vivante"
+      ],
+      "parents": [
+        "yannick-micheline",
+        "gilles-marie-claude-bonnel"
+      ],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Geneanet lucile1950  -  bonnel alice+marie+benedicte+sophie",
+          "url": "https://gw.geneanet.org/lucile1950?n=bonnel&p=alice+marie+benedicte+sophie",
+          "kind": "geneanet"
+        }
+      ],
+      "parentLinks": [
+        {
+          "id": "yannick-micheline",
+          "status": "collige",
+          "source": "Geneanet lucile1950 : Alice, fille de Yannick Micheline Pingon"
+        },
+        {
+          "id": "gilles-marie-claude-bonnel",
+          "status": "collige",
+          "source": "Geneanet lucile1950 : Alice, fille de Gilles Marie Claude Bonnel"
+        }
+      ],
+      "particle": "",
+      "id": "alice-marie-benedicte-sophie-bonnel",
+      "given": "Alice Marie Bénédicte Sophie",
+      "family": "Bonnel",
+      "layoutYear": 1990,
+      "dateDisplay": "après 1957",
+      "dateNote": "Fille de Yannick Micheline. Pas de millésime propre."
+    },
+    {
+      "birth": "",
+      "death": "",
+      "place": "",
+      "sex": "F",
+      "branch": "aranc",
+      "occupation": "",
+      "summary": "Claire Camille Frédérique Bonnel est la fille de Yannick Micheline de Pingon et de Gilles Marie Claude Bonnel.",
+      "tags": [
+        "vivante"
+      ],
+      "parents": [
+        "yannick-micheline",
+        "gilles-marie-claude-bonnel"
+      ],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Geneanet lucile1950  -  bonnel claire+camille+frederique",
+          "url": "https://gw.geneanet.org/lucile1950?n=bonnel&p=claire+camille+frederique",
+          "kind": "geneanet"
+        }
+      ],
+      "parentLinks": [
+        {
+          "id": "yannick-micheline",
+          "status": "collige",
+          "source": "Geneanet lucile1950 : Claire, fille de Yannick Micheline Pingon"
+        },
+        {
+          "id": "gilles-marie-claude-bonnel",
+          "status": "collige",
+          "source": "Geneanet lucile1950 : Claire, fille de Gilles Marie Claude Bonnel"
+        }
+      ],
+      "particle": "",
+      "id": "claire-camille-frederique-bonnel",
+      "given": "Claire Camille Frédérique",
+      "family": "Bonnel",
+      "layoutYear": 1992,
+      "dateDisplay": "après 1957",
+      "dateNote": "Fille de Yannick Micheline. Pas de millésime propre."
+    },
+    {
+      "birth": "1959-11",
+      "death": "",
+      "place": "Paris / Lyon",
+      "sex": "M",
+      "branch": "aranc",
+      "occupation": "Architecte ; développement hôtelier ; co-gérant de PPINGON CONSEIL",
+      "summary": "Pascal de Pingon, architecte, mène le développement et la construction pour Suitehotel (Accor) autour de 2002 ; en 2023, il est nommé architecte du site hôtelier de Lyon Part-Dieu. Co-gérant de PPINGON CONSEIL à Paris avec Pierre de Pingon, il porte le métier de l’architecture et de l’hôtellerie dans la maison.",
+      "tags": [
+        "vivante",
+        "architecte"
+      ],
+      "parents": [
+        "maurice",
+        "daniele-bonnemaison"
+      ],
+      "spouses": [],
+      "children": [
+        "pierre-1992"
+      ],
+      "sources": [
+        {
+          "label": "Geneanet lucile1950  -  Pascal Pingon",
+          "url": "https://gw.geneanet.org/lucile1950?n=pingon&p=pascal",
+          "kind": "geneanet"
+        },
+        {
+          "label": "Batiactu  -  Pascal Pingon, Suitehotel / Accor (2002)",
+          "url": "https://www.batiactu.com/edito/accor-invente-hotel-pour-adulescent-13417.php",
+          "kind": "news"
+        },
+        {
+          "label": "Pappers  -  PPINGON CONSEIL",
+          "url": "https://www.pappers.fr/entreprise/ppingon-conseil-488922402",
+          "kind": "company"
+        }
+      ],
+      "parentLinks": [
+        {
+          "id": "maurice",
+          "status": "collige",
+          "source": "Geneanet lucile1950 : Pascal, fils de Maurice Pingon"
+        },
+        {
+          "id": "daniele-bonnemaison",
+          "status": "collige",
+          "source": "Geneanet lucile1950 : Pascal, fils de Danièle Bonnemaison"
+        }
+      ],
+      "particle": "de",
+      "id": "pascal",
+      "given": "Pascal",
+      "family": "Pingon",
+      "links": [
+        {
+          "label": "PPINGON CONSEIL (Pappers)",
+          "url": "https://www.pappers.fr/entreprise/ppingon-conseil-488922402",
+          "kind": "company"
+        },
+        {
+          "label": "Geneanet lucile1950  -  Pascal",
+          "url": "https://gw.geneanet.org/lucile1950?n=pingon&p=pascal",
+          "kind": "geneanet"
+        }
+      ],
+      "companies": [
+        {
+          "label": "PPINGON CONSEIL",
+          "place": "Paris",
+          "note": "Co-gérance ; conseil en montage et réalisation de projets immobiliers et hôteliers.",
+          "url": "https://www.pappers.fr/entreprise/ppingon-conseil-488922402"
+        }
+      ]
+    },
+    {
+      "birth": "1992-11",
+      "death": "",
+      "place": "Annecy → Londres",
+      "sex": "M",
+      "branch": "aranc",
+      "occupation": "Architecte ; co-fondateur de Blast Studio ; co-gérant de PPINGON CONSEIL",
+      "summary": "Pierre de Pingon, architecte français formé à Annecy et établi à Londres, co-fonde Blast Studio en 2018. Depuis 2021, il est co-gérant de PPINGON CONSEIL avec Pascal de Pingon. On ne le confond pas avec Pierre, né en janvier 1952, avocat au barreau de Paris.",
+      "tags": [
+        "vivante",
+        "architecte"
+      ],
+      "parents": [
+        "pascal"
+      ],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "LinkedIn  -  Pierre de Pingon",
+          "url": "https://www.linkedin.com/in/pierre-de-pingon-a740438a/",
+          "kind": "web"
+        },
+        {
+          "label": "Pappers  -  PPINGON CONSEIL",
+          "url": "https://www.pappers.fr/entreprise/ppingon-conseil-488922402",
+          "kind": "company"
+        }
+      ],
+      "parentLinks": [
+        {
+          "id": "pascal",
+          "status": "tradition",
+          "source": "Fiche familiale et co-gérance de PPINGON CONSEIL : Pierre, fils de Pascal de Pingon."
+        }
+      ],
+      "particle": "de",
+      "id": "pierre-1992",
+      "given": "Pierre",
+      "family": "Pingon",
+      "links": [
+        {
+          "label": "LinkedIn  -  Pierre de Pingon",
+          "url": "https://www.linkedin.com/in/pierre-de-pingon-a740438a/",
+          "kind": "web"
+        },
+        {
+          "label": "PPINGON CONSEIL (Pappers)",
+          "url": "https://www.pappers.fr/entreprise/ppingon-conseil-488922402",
+          "kind": "company"
+        }
+      ],
+      "companies": [
+        {
+          "label": "Blast Studio",
+          "place": "Londres",
+          "note": "Co-fondateur depuis 2018."
+        },
+        {
+          "label": "PPINGON CONSEIL",
+          "place": "Paris",
+          "note": "Co-gérant avec Pascal de Pingon depuis 2021.",
+          "url": "https://www.pappers.fr/entreprise/ppingon-conseil-488922402"
         }
       ]
     },
@@ -8052,7 +8722,7 @@
       "place": "Neyron / Lyon / Annecy",
       "sex": "F",
       "branch": "aranc",
-      "occupation": "Institutrice ; épouse de Clément (1922) ; mère de Pierre-Joseph",
+      "occupation": "Institutrice ; épouse de Clément (1922) ; mère de Maurice, de Pierre-Joseph et de Colette",
       "summary": "Marie Jeanne Deloble naît le 31 mars 1897 à Neyron, dans l’Ain, fille de François Alexandre Gillain Deloble et de Catherine Chaudy. Institutrice, elle épouse Clément [de] Pingon le 4 février 1922 à Lyon. Elle est la mère de Maurice, de Pierre-Joseph, né à Lyon en juin 1922, et de Colette. Elle meurt à Annecy le 25 octobre 1989.",
       "tags": [],
       "parents": [
@@ -8063,7 +8733,9 @@
         "clement"
       ],
       "children": [
-        "pierre-joseph"
+        "pierre-joseph",
+        "colette-marie",
+        "maurice"
       ],
       "sources": [
         {
