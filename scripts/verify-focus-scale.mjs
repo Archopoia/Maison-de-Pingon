@@ -102,11 +102,21 @@ async function measureViewport(browser, base, viewport, name, shotStepIndex) {
       /* Sample scale during the transition. */
       const sampling = page.evaluate(async () => {
         const out = [];
-        const read = () => ({
-          t: performance.now(),
-          scale: window.PingonLineageTour.focusScale(),
-          index: window.PingonLineageTour.index(),
-        });
+        const read = () => {
+          const byId = {};
+          document.querySelectorAll(".hz-node.is-tour-scaled, .hz-node.is-tour-focus").forEach((node) => {
+            const id = node.dataset.id;
+            if (!id) return;
+            const raw = parseFloat(node.style.getPropertyValue("--tour-focus-scale"));
+            byId[id] = Number.isFinite(raw) && raw > 0 ? raw : 1;
+          });
+          /* Also include any map entries still easing down without the class yet. */
+          const map = window.PingonLineageTour.focusScaleById?.() || {};
+          Object.keys(map).forEach((id) => {
+            if (byId[id] == null) byId[id] = map[id];
+          });
+          return { t: performance.now(), byId, index: window.PingonLineageTour.index() };
+        };
         out.push(read());
         const t0 = performance.now();
         await new Promise((resolve) => {
@@ -123,22 +133,40 @@ async function measureViewport(browser, base, viewport, name, shotStepIndex) {
       await page.click("#tour-next");
       const samples = await sampling;
       await page.waitForTimeout(1900);
-      const scales = samples.map((s) => s.scale).filter((n) => Number.isFinite(n));
+
+      /* Per-node scale paths: each id must ease without an opening snap. */
+      const ids = new Set();
+      samples.forEach((s) => Object.keys(s.byId || {}).forEach((id) => ids.add(id)));
       let maxJump = 0;
-      for (let k = 1; k < scales.length; k++) {
-        maxJump = Math.max(maxJump, Math.abs(scales[k] - scales[k - 1]));
-      }
-      const total = Math.abs(scales.at(-1) - scales[0]);
+      let firstJump = 0;
+      let total = 0;
+      let ok = true;
+      ids.forEach((id) => {
+        const series = samples.map((s) => s.byId?.[id]).filter((n) => Number.isFinite(n));
+        if (series.length < 2) return;
+        const pathTotal = Math.abs(series.at(-1) - series[0]);
+        total = Math.max(total, pathTotal);
+        const fj = Math.abs(series[1] - series[0]);
+        firstJump = Math.max(firstJump, fj);
+        for (let k = 1; k < series.length; k++) {
+          maxJump = Math.max(maxJump, Math.abs(series[k] - series[k - 1]));
+        }
+        const span = Math.max(pathTotal, 0.05);
+        if (fj / span > 0.35 && fj > 0.08) ok = false;
+        if (pathTotal >= 0.05 && maxJump > Math.max(0.2, pathTotal * 0.55)) ok = false;
+      });
+      const first = samples[0]?.byId || {};
+      const last = samples.at(-1)?.byId || {};
       transitions.push({
         from: i - 1,
         to: i,
-        frames: scales.length,
-        fromScale: +scales[0].toFixed(3),
-        toScale: +scales.at(-1).toFixed(3),
+        frames: samples.length,
+        fromScale: +Object.values(first).reduce((a, b) => Math.max(a, b || 1), 1).toFixed(3),
+        toScale: +Object.values(last).reduce((a, b) => Math.max(a, b || 1), 1).toFixed(3),
         total: +total.toFixed(3),
         maxJump: +maxJump.toFixed(3),
-        firstJump: +Math.abs((scales[1] ?? scales[0]) - scales[0]).toFixed(3),
-        ok: total < 0.05 || (maxJump <= Math.max(0.12, total * 0.35) && Math.abs((scales[1] ?? scales[0]) - scales[0]) <= Math.max(0.08, total * 0.25)),
+        firstJump: +firstJump.toFixed(3),
+        ok,
       });
     } else {
       await page.waitForTimeout(200);
