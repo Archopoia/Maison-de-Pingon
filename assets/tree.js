@@ -802,8 +802,18 @@ if (!hit || !hit.href) return label;
     floats.forEach((bridge) => {
       layoutParent[bridge.id] = null;
     });
+    /** Orphans attached only by a thematic / continuity edge (not filiation). */
+    const edgeLayoutChild = new Set();
     extraEdges.forEach((bridge) => {
-      if (!layoutParent[bridge.to]) layoutParent[bridge.to] = bridge.from;
+      if (layoutParent[bridge.to]) return;
+      const fromY = timelineYearOf(bridge.from);
+      const toY = timelineYearOf(bridge.to);
+      // Continuity edges may run backward in time (e.g. Bourgogne: Jean-Baptiste
+      // fl. 1698 → Nicolas prévôt de Mâcon ~1500). Never make an earlier person a
+      // layout child of a later one — that pulls the later card back on the axis.
+      if (fromY != null && toY != null && toY < fromY) return;
+      layoutParent[bridge.to] = bridge.from;
+      edgeLayoutChild.add(bridge.to);
     });
 
     const kids = {};
@@ -896,7 +906,7 @@ if (!hit || !hit.href) return label;
       if (!placed.has(person.id) && !spouseOnly.has(person.id) && !kinIds.has(person.id)) placed.add(person.id);
     });
 
-    return { bridges, extraEdges, layoutParent, kids, sideOf, placed, spouseOnly, kinOf, kinIds };
+    return { bridges, extraEdges, layoutParent, kids, sideOf, placed, spouseOnly, kinOf, kinIds, edgeLayoutChild };
   }
 
   function kinChips(id, model) {
@@ -949,7 +959,9 @@ if (!hit || !hit.href) return label;
         year: hint != null ? hint : locked,
       };
     });
-    const kidsOf = (id) => (model.kids[id] || []).filter((kid) => nodes[kid]);
+    const edgeKid = (id) => !!(model.edgeLayoutChild && model.edgeLayoutChild.has(id));
+    /** Filiation / claim / insert kids only — thematic edge orphans must not drag years. */
+    const kidsOf = (id) => (model.kids[id] || []).filter((kid) => nodes[kid] && !edgeKid(kid));
     /** Layout kids plus every recorded child — mothers who are not the layout parent still need the generation gap. */
     const recordedKidsOf = (id) => {
       const out = new Set(kidsOf(id));
