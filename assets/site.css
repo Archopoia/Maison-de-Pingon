@@ -541,7 +541,16 @@ main.wrap > p a,
   min-width: 0;
   min-height: 0;
 }
-.tree-svg { position: absolute; left: 0; top: 0; overflow: visible; pointer-events: none; }
+/* Lines sit above cards by default (may cross a name). Hover / selection
+   raises that card above crossing lines so the name stays readable. */
+.tree-svg {
+  position: absolute;
+  left: 0;
+  top: 0;
+  overflow: visible;
+  pointer-events: none;
+  z-index: 2;
+}
 .tree-svg .edge-bridge-hit,
 .tree-svg .edge-label-bridge {
   pointer-events: stroke;
@@ -577,8 +586,55 @@ main.wrap > p a,
   stroke: #f7f5f0;
   stroke-width: 3px;
 }
-.hz-node { position: absolute; }
+.hz-node {
+  position: absolute;
+  z-index: 1;
+}
+.hz-node:hover,
+.hz-node.is-raised,
+.hz-node.is-tour-focus {
+  z-index: 5;
+}
 .hz-node.is-dim { opacity: 0.28; }
+/* Family-line filter: keep everyone, mute the rest in greyish beige. */
+.hz-node.is-branch-dim {
+  opacity: 0.42;
+  filter: grayscale(0.45) sepia(0.22) brightness(0.97);
+}
+.hz-node.is-branch-dim .person-card,
+.hz-node.is-branch-dim .bridge-card {
+  background: #e6e1d7;
+  border-color: #c9c2b4;
+  color: #6b655c;
+}
+.hz-node.is-branch-dim .person-card .name,
+.hz-node.is-branch-dim .bridge-card .name {
+  color: #5c564d;
+}
+.hz-node.is-branch-dim .person-card .year-flag,
+.hz-node.is-branch-dim .bridge-card .bridge-kicker {
+  color: #8a8378;
+}
+.hz-node.is-branch-dim .person-card.is-spine,
+.hz-node.is-branch-dim .bridge-card.is-spine {
+  background: #8f897e;
+  border-color: #6f695f;
+  color: #f0ebe3;
+}
+.hz-node.is-branch-dim .person-card.is-spine .name,
+.hz-node.is-branch-dim .bridge-card.is-spine .name {
+  color: #f0ebe3;
+}
+.hz-node.is-branch-dim .person-card.is-spine .year-flag,
+.hz-node.is-branch-dim .bridge-card.is-spine .bridge-kicker {
+  color: #d6d0c6;
+}
+.hz-node.is-branch-dim .person-card.is-mini {
+  background: #ebe6dc;
+}
+.tree-svg .edge-branch-dim {
+  stroke: #a89f90 !important;
+}
 .hz-node.is-focus .person-card { box-shadow: inset 3px 0 0 var(--azure); }
 /* Click: selected card, its direct lines, and cards those lines touch. */
 .hz-tree.is-neighbour-focus .hz-node:not(.is-neighbour) {

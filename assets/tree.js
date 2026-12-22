@@ -421,8 +421,46 @@ if (!hit || !hit.href) return label;
     return data.branches.find((b) => b.id === id) || { id, label: id, color: "#5a675f" };
   }
 
+  /** Everyone stays on the canvas; branch chips only dim the rest. */
   function visible(p) {
-    return !!(p && activeBranches.has(p.branch));
+    return !!p;
+  }
+
+  function allBranchesActive() {
+    return !!(data && activeBranches.size >= (data.branches || []).length);
+  }
+
+  function branchOfPerson(id) {
+    const person = byId[id];
+    return person ? person.branch : null;
+  }
+
+  /** True when a family-line filter is on and this id is outside the selection. */
+  function branchDimmed(id) {
+    if (!data || allBranchesActive()) return false;
+    const person = byId[id];
+    if (person) return !activeBranches.has(person.branch);
+    const bridge = bridgeById[id];
+    if (!bridge) return false;
+    const fromOk = branchOfPerson(bridge.from) && activeBranches.has(branchOfPerson(bridge.from));
+    const toOk = branchOfPerson(bridge.to) && activeBranches.has(branchOfPerson(bridge.to));
+    return !fromOk && !toOk;
+  }
+
+  function edgeBranchDimmed(fromId, toId) {
+    if (!data || allBranchesActive()) return false;
+    return branchDimmed(fromId) || branchDimmed(toId);
+  }
+
+  function raiseSelectedNode() {
+    if (!stage) return;
+    stage.querySelectorAll(".hz-node").forEach((node) => {
+      const ids = [
+        node.dataset.id,
+        ...[...node.querySelectorAll("[data-id]")].map((el) => el.dataset.id),
+      ].filter(Boolean);
+      node.classList.toggle("is-raised", !!(selectedId && ids.includes(selectedId)));
+    });
   }
 
   function setStatus(msg) {
@@ -1404,7 +1442,9 @@ if (!hit || !hit.href) return label;
     wrap.style.top = `${g.y}px`;
     wrap.style.width = `${CARD_W}px`;
     if (dimmed(id, query)) wrap.classList.add("is-dim");
+    if (branchDimmed(id)) wrap.classList.add("is-branch-dim");
     if (focusSet.has(id)) wrap.classList.add("is-focus");
+    if (selectedId === id) wrap.classList.add("is-raised");
     if (bridgeById[id]) wrap.appendChild(bridgeButton(bridgeById[id]));
     else {
       const person = byId[id];
@@ -1530,6 +1570,13 @@ if (!hit || !hit.href) return label;
           path.dataset.revealOpacity = "0.18";
           inner.setAttribute("opacity", "0.18");
           inner.dataset.revealOpacity = "0.18";
+        } else if (edgeBranchDimmed(edge.from, edge.to)) {
+          path.setAttribute("class", "edge-marriage edge-branch-dim");
+          path.setAttribute("stroke", "#a89f90");
+          path.setAttribute("opacity", "0.28");
+          path.dataset.revealOpacity = "0.28";
+          inner.setAttribute("opacity", "0.22");
+          inner.dataset.revealOpacity = "0.22";
         }
         svg.appendChild(path);
         svg.appendChild(inner);
@@ -1540,12 +1587,18 @@ if (!hit || !hit.href) return label;
       path.setAttribute("stroke-width", String(style.width));
       if (style.dash) path.setAttribute("stroke-dasharray", style.dash);
       const fade = dimmed(edge.from, query) && dimmed(edge.to, query);
+      const branchFade = edgeBranchDimmed(edge.from, edge.to);
       if (fade) {
         path.setAttribute("opacity", "0.18");
         path.dataset.revealOpacity = "0.18";
+      } else if (branchFade) {
+        path.setAttribute("class", `${path.getAttribute("class") || ""} edge-branch-dim`.trim());
+        path.setAttribute("stroke", "#a89f90");
+        path.setAttribute("opacity", "0.28");
+        path.dataset.revealOpacity = "0.28";
       }
       const onSpine = SPINE.includes(edge.from) && SPINE.includes(edge.to);
-      if (onSpine) {
+      if (onSpine && !branchFade) {
         path.setAttribute("class", `${path.getAttribute("class") || ""} edge-spine`.trim());
         path.setAttribute("stroke", "#1c3568");
         path.setAttribute("stroke-width", String(Math.max(2.4, Number(path.getAttribute("stroke-width") || 1.5) + 0.6)));
@@ -1648,6 +1701,11 @@ if (!hit || !hit.href) return label;
         if (fade) {
           label.setAttribute("opacity", "0.25");
           label.dataset.revealOpacity = "0.25";
+        } else if (branchFade) {
+          label.setAttribute("class", `${label.getAttribute("class") || ""} edge-branch-dim`.trim());
+          label.setAttribute("fill", "#9a9184");
+          label.setAttribute("opacity", "0.35");
+          label.dataset.revealOpacity = "0.35";
         }
         tagEdgeEnds(label, edge.from, edge.to);
         label.textContent = tr(caption);
@@ -1742,6 +1800,8 @@ if (!hit || !hit.href) return label;
       el.classList.remove("is-selected");
       el.setAttribute("aria-selected", "false");
     });
+    /* Card being read stays above crossing lines. */
+    raiseSelectedNode();
   }
 
   function eventLine(mark, value, extra) {
@@ -1881,6 +1941,7 @@ if (!hit || !hit.href) return label;
       el.setAttribute("aria-selected", String(on));
     });
     paintNeighbourHighlight(bridge.id);
+    raiseSelectedNode();
     const from = byId[bridge.from];
     const to = byId[bridge.to];
     const isTie = TIE_KINDS.has(bridge.kind) || TIE_KINDS.has(bridge.status);
@@ -1958,6 +2019,7 @@ if (!hit || !hit.href) return label;
       el.setAttribute("aria-selected", "false");
     });
     paintNeighbourHighlight(id);
+    raiseSelectedNode();
 
     const parents = (p.parentLinks || [])
       .map((link) => {
