@@ -564,11 +564,10 @@ if (!hit || !hit.href) return label;
   }
 
   /**
-   * Year that anchors a card on the horizontal timeline. Prefer a real birth /
-   * marriage / death year, then layoutYear (explicit placement for undated
-   * people). dateDisplay strings like « après 1952 » stay on the card flag via
-   * yearFlag; they must not steal the layout year or undated siblings pile on
-   * the parent's year and cascade far down the column.
+   * Year that anchors a card on the horizontal timeline. Prefer a real birth,
+   * then layoutYear (explicit placement for undated people). Marriage / death /
+   * dateDisplay stay on the card flag via yearFlag — a marriage in the child's
+   * birth year must not pin an undated parent on the same column.
    */
   function timelineYearOf(id) {
     const bridge = bridgeById[id];
@@ -583,20 +582,23 @@ if (!hit || !hit.href) return label;
     if (birth && birth.prec === "range") return birth.y;
     if (birth && birth.prec === "approx") return birth.y;
     if (birth && birth.prec !== "bound") return birth.y;
+    const layout = Number(person.layoutYear);
+    if (layout) return layout;
     const marriageKey = marriagesOf(person)
       .map((union) => D.birthKey(union.date))
       .find((key) => key && key.prec !== "bound");
     if (marriageKey) return marriageKey.y;
     const death = D.birthKey(person.death);
     if (death) return death.y;
-    const layout = Number(person.layoutYear);
-    if (layout) return layout;
     if (person.dateDisplay) {
       const match = String(person.dateDisplay).match(/(\d{4})/);
       if (match) return +match[1];
     }
     return floruitOf(person);
   }
+
+  /** About one generation: undated parents sit this many years before their earliest child. */
+  const GENERATION_GAP = 20;
 
   function conflictFor(id) {
     return (audit().conflicts || []).filter((item) => item.personId === id);
@@ -837,15 +839,35 @@ if (!hit || !hit.href) return label;
     ids.forEach((id) => {
       const bridge = bridgeById[id];
       const person = byId[id];
-      const locked = timelineYearOf(id);
+      // Only a real birth year is hard-locked. Related dates (marriage, death,
+      // dateDisplay) and layoutYear are soft hints so undated parents can be
+      // nudged a generation before their children.
+      const birthLock = person ? lockedBirth(person) : null;
+      const bridgeLock = bridge ? Number(bridge.layoutYear) || null : null;
+      const locked = birthLock != null ? birthLock : bridgeLock;
+      const hint = timelineYearOf(id);
       nodes[id] = {
         id,
         locked,
         floruit: person ? floruitOf(person) : bridge ? bridge.layoutYear : null,
-        year: locked,
+        year: hint != null ? hint : locked,
       };
     });
     const kidsOf = (id) => (model.kids[id] || []).filter((kid) => nodes[kid]);
+    /** Layout kids plus every recorded child — mothers who are not the layout parent still need the generation gap. */
+    const recordedKidsOf = (id) => {
+      const out = new Set(kidsOf(id));
+      const person = byId[id];
+      if (person) {
+        (person.children || []).forEach((kid) => {
+          if (nodes[kid]) out.add(kid);
+        });
+        data.people.forEach((child) => {
+          if ((child.parents || []).includes(id) && nodes[child.id]) out.add(child.id);
+        });
+      }
+      return [...out];
+    };
     for (let pass = 0; pass < 40; pass += 1) {
       let changed = false;
       ids.forEach((id) => {
@@ -867,15 +889,56 @@ if (!hit || !hit.href) return label;
           const earliestChild = Math.min(...childYears);
           if (node.floruit != null && earliestChild < node.floruit) next = Math.round((parentYear + earliestChild) / 2);
           else if (node.floruit != null && node.floruit > parentYear && node.floruit < earliestChild) next = node.floruit;
-          else next = Math.max(parentYear + 26, earliestChild - 28);
+          else next = Math.max(parentYear + 26, earliestChild - GENERATION_GAP);
         } else if (parentYear != null) {
           next = node.floruit != null && node.floruit > parentYear + 8 ? node.floruit : parentYear + 32;
         } else if (childYears.length) {
           const earliestChild = Math.min(...childYears);
-          next = node.floruit != null && node.floruit < earliestChild ? node.floruit : earliestChild - 32;
+          next = node.floruit != null && node.floruit < earliestChild - GENERATION_GAP
+            ? node.floruit
+            : earliestChild - GENERATION_GAP;
         } else if (node.floruit != null) next = node.floruit;
         if (next !== node.year) {
           node.year = next;
+          changed = true;
+        }
+      });
+      if (!changed) break;
+    }
+    // Prefer an explicit layoutYear when it already leaves a generation before
+    // the children (e.g. Clément 1888 before Pierre-Joseph 1922).
+    ids.forEach((id) => {
+      const node = nodes[id];
+      if (node.locked != null) return;
+      const person = byId[id];
+      const layoutY = person ? Number(person.layoutYear) || null : null;
+      if (layoutY == null) return;
+      const childYears = recordedKidsOf(id)
+        .map((kid) => nodes[kid].year)
+        .filter((year) => year != null);
+      if (!childYears.length) {
+        node.year = layoutY;
+        return;
+      }
+      const earliestChild = Math.min(...childYears);
+      if (layoutY <= earliestChild - GENERATION_GAP) node.year = layoutY;
+    });
+    // Undated parents (no birth lock) must sit about a generation before their
+    // children — never on the same timeline column as a child.
+    for (let pass = 0; pass < 40; pass += 1) {
+      let changed = false;
+      ids.forEach((id) => {
+        const node = nodes[id];
+        if (node.locked != null) return;
+        if (!byId[id]) return;
+        const childYears = recordedKidsOf(id)
+          .map((kid) => nodes[kid].year)
+          .filter((year) => year != null);
+        if (!childYears.length) return;
+        const earliestChild = Math.min(...childYears);
+        const target = earliestChild - GENERATION_GAP;
+        if (node.year == null || node.year > target) {
+          node.year = target;
           changed = true;
         }
       });
