@@ -70,7 +70,7 @@ The house line the site follows is Aix → Aranc → bras savoisien → cadette 
 | `archive.html` | Alias → `recherche.html` |
 | `preuves.html` | Redirect → `recherche.html?view=pieces` |
 | `REGLE-ARCHIVES.md` | Permanent archive rule |
-| `branches.html` | Branch map (all ensembles) |
+| `branches.html` | Redirect → `monographie.html` (page retired; content lives in Histoire / Arbre) |
 | `data/family.json` | Source of truth for people |
 | `pieces/sources/dossier-anf-pingon.md` | **Agent-only** - chemin ANF / filiation (not linked on public pages) |
 | `Monographie-Maison-de-Pingon.md` | Long-form synthesis (keep exhaustive) |

@@ -9,7 +9,7 @@ Site statique sur la Maison de Pingon : information sourcée sur toutes les bran
 | `index.html` | Renvoie à l'histoire |
 | `monographie.html` | Histoire (onglets Savoie / Aranc) |
 | `chapitres.html` | Chapitres tirés de l’archive (Aix, lieux, village) |
-| `branches.html` | Carte des ensembles (antiquité → vivante) |
+| `branches.html` | Redirige vers l'histoire |
 | `arbre.html` | Canvas pan/zoom - **toutes** les lignes |
 | `personnes.html` | Annuaire ↔ `arbre.html#id` |
 | `recherche.html` | **Archive** - galerie pièces (public) ; journal agent-only sous `pieces/sources/archive-journal.html` |
@@ -22,7 +22,7 @@ Site statique sur la Maison de Pingon : information sourcée sur toutes les bran
 ## Live
 
 - https://archopoia.github.io/Maison-de-Pingon/ (dedicated public repo, Pages at root)
-- Histoire · Chapitres · Arbre · Personnes · Branches · Archive
+- Histoire · Chapitres · Arbre · Archive
 
 **One-time:** GitHub → Settings → Pages → Deploy from a branch → `main` / (root) - same as `villa-caroline`.
 
