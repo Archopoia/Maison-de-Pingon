@@ -23,6 +23,11 @@ Public `recherche.html` (nav **Archive** ; alias `archive.html`) = **galerie des
 - Crops Google Books / Gallica / Mirador  
 - Identifiants IA / Gallica / AD même si le dump shell est ensuite bloqué (Cloudflare)  
 - Négatifs utiles (« aucun Pingon dans B 1356–1361 ») - ce sont aussi des archives  
+- **Pistes jugées « hors sujet » ou non raccordées** (autre diocèse, autre siècle, homonyme) : les archiver quand même, avec citation, support et extrait, en disant clairement ce que la source dit et ce qu’elle ne dit pas — ne pas les effacer pour « simplifier »  
+- **Variantes de nom** relevées dans les actes (Picono, Pigone, Pigono, Pingonis, Pinconius…) : catalogue agent-only (`pieces/sources/`), citations sur les pages publiques seulement où la règle 9 d’AGENTS.md le permet  
+- **Histoire des lieux** (Aquae Sextiae, Auraiso, Prangin ≠ Prangins, Pigonnet…) et **parents / collatéraux** attestés ou seulement possibles : même traitement — archive cachée complète ; page publique en voix soft, sans filiation inventée  
+
+Ces points précisent l’obligation du 3 déc. 2026 ; ils ne remplacent aucune règle antérieure. Demande du propriétaire, 22 déc. 2026 : ne plus avoir à re-vérifier qu’une trouvaille a bien été versée.
 
 ## UX de `recherche.html` (Archive unifiée)
 

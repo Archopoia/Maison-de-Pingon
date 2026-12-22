@@ -1,0 +1,28 @@
+# Extraits — trois mentions Pingonis (Sion / Genève, 1446–1515)
+
+Pistes à connecter ; aucune filiation aixoise montrée. Rapprocher Humbertus de
+formes-latines-pingonis-2026-12-14.md (Humbertus Pingonis de Poncino, Gremaud).
+
+## 1. Humbertus Pingonis, Sion, 31 août 1446
+
+Source : Archiv für schweizerische Geschichte, t. 2.
+OCR (hits-archivfrschweize02zric.txt) :
+  Et me vero Humberto Pingonis cum notario supra scripto.
+  Humbertus Pingonis.
+
+Contexte : traité entre le duc Louis de Savoie, Berne, et l’évêque, le chapitre et le peuple
+du Valais, au château de la Majorie. Co-notaire.
+
+## 2. Veuve de Petrus Pingonis, Genève, 1477
+
+Source : Mémoires et documents… Genève, in-4°, t. 5 (cadastre des faubourgs).
+OCR :
+  Bouloz (de), Guillermi heredes, videlicet relicta Petri Pingonis
+  (paroisse Saint-Léger).
+
+## 3. Amedeus fils de feu Donatus Pingonis, Genève, 13 janvier 1515
+
+Source : Registres du Conseil de Genève, t. 8, p. 13.
+OCR :
+  Amedeus filius quondam Donati Pingonis, de Sancto Felice…
+  (bourgeois pour 8 florins ; tisserand ; originaire de Saint-Félix en Albanais).

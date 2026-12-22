@@ -9,4 +9,5 @@ Whenever a dig produces PDFs, images, Folia crops, or source notes for Pingon:
 5. Merge to `main` so GitHub Pages shows them.
 
 User request (2026-12-02 Europe/Paris): always fill the proof tabs with any pdfs and proofs and pictures.  
-User request (2026-12-03 Europe/Paris): merge Preuves + Archive + Recherche as **Archive**.
+User request (2026-12-03 Europe/Paris): merge Preuves + Archive + Recherche as **Archive**.  
+User request (2026-12-22): every find — including leads previously judged unrelated, spelling variants, place-name history, relatives, negative checks — goes into the hidden archives with citation and extracts; digitised proofs also into public Pièces. See `REGLE-ARCHIVES.md` § « Ce qui ne doit jamais se perdre ».

@@ -37,7 +37,10 @@
       "AD Rhône 1G51, folios 82v–84 — visite de Camille de Neuville, 30 août 1655, texte Haranc, index Harane, chapelle Saint-Michel",
       "Guichenon, Histoire de Bresse et de Bugey, Bresse p. 48 : Humbert de Pingon, chanoine de Saint-Paul, 7 décembre 1307",
       "Guichenon, prieurs de Nantua : Pierre-Marie de Pingon, possession le 10 mars 1571",
-      "Philipon, Dictionnaire topographique de l’Ain, 1911, et Longnon, Pouillés de la province de Lyon, 1904 : Arant, Arenc, Arens, Aran, Haranc"
+      "Philipon, Dictionnaire topographique de l’Ain, 1911, et Longnon, Pouillés de la province de Lyon, 1904 : Arant, Arenc, Arens, Aran, Haranc",
+      "Saint-Victor Guérard t. II n° 948 (16 VI 1244) et n° 1035 (1246) — Bertrand de Picono / de Pigone",
+      "AM Aix AA. 1 fol. 31 — Pierre de Pigon, syndic, 24 IX 1256 (inventaire Raimbault)",
+      "Goussancourt Martyrologe 1643 — Pinconius, Arbor gentilitia ; armes d’azur à fasce d’or et deux girons d’argent"
     ],
     "linkStatuses": [
       {
@@ -61,7 +64,7 @@
         "draw": "dashed"
       }
     ],
-    "peopleCount": 500
+    "peopleCount": 534
   },
   "branches": [
     {
@@ -5601,7 +5604,7 @@
       "sex": "M",
       "branch": "savoy-tradition",
       "occupation": "Chevalier, citoyen d’Aix (1225) - tête de la généalogie de la maison",
-      "summary": "Henry de Pingon est le premier ancêtre de la généalogie de la maison, pièce 27-23. Chevalier, citoyen d’Aix en 1225, il épouse Catherine d’Oraison, fille de Guillaume d’Oraison, par contrat dotal passé à Aix le 23 juillet 1239. Il teste en octobre 1253. Il eut quatre fils et une fille : Nicolas, Louis, Alexandre, Jacques et Artaude. Ses armes sont d’azur à une fasce d’or ; cimier, un cerf issant ; devise, Soli Deo Gloria. Il est la tête de l’arbre qu’Emmanuel-Philibert et la maison défendent, et que l’arrêt de 1779 et les chevaliers de Malte tiennent encore au XVIIIe siècle.\n\nLe mémoire, au feuillet 175, l’écrit en propres mots : Henry de Pingon, chevalier et citoyen d’Aix, en 1225, d’azur à une fasce d’or.",
+      "summary": "Henry de Pingon est le premier ancêtre de la généalogie de la maison, pièce 27-23. Chevalier, citoyen d’Aix en 1225, il épouse Catherine d’Oraison, fille de Guillaume d’Oraison, par contrat dotal passé à Aix le 23 juillet 1239. Il teste en octobre 1253. Il eut quatre fils et une fille : Nicolas, Louis, Alexandre, Jacques et Artaude. Ses armes sont d’azur à une fasce d’or ; cimier, un cerf issant ; devise, Soli Deo Gloria. Il est la tête de l’arbre qu’Emmanuel-Philibert et la maison défendent, et que l’arrêt de 1779 et les chevaliers de Malte tiennent encore au XVIIIᵉ siècle.\n\nLe mémoire, au feuillet 175, l’écrit en propres mots : Henry de Pingon, chevalier et citoyen d’Aix, en 1225, d’azur à une fasce d’or. L’arrêt de Turin du 19 janvier 1779 confirme cette souche et les armes.\n\nDu vivant d’Henry, les chartes aixoises nomment déjà le même nom sous d’autres formes : le 16 juin 1244, à Aix, dans la maison de l’avocat Valentin, la liste des témoins porte « fratris stephani . bertrandi . de picono » ; en 1246, Bertrand de Pigone, chanoine, signe encore dans le cartulaire de Saint-Victor. Le 24 septembre 1256, trois ans après le testament rapporté, Pierre de Pigon est nommé syndic d’Aix. Ces actes contemporains prouvent l’existence du nom à Aix au XIIIᵉ siècle ; ils ne disent pas le lien de parenté avec Henry.",
       "tags": [
         "tradition 27-23",
         "Aix",
@@ -5616,6 +5619,18 @@
         {
           "label": "Mémoire de Cusy, Montpellier BIU médecine, H 97, pièce 27-23",
           "url": "https://mirador.scdi-montpellier.fr/?idmanifest=7058&mirador=124"
+        },
+        {
+          "label": "Arrêt de Turin, 19 janvier 1779 (Gallica)",
+          "url": "https://gallica.bnf.fr/ark:/12148/bpt6k1505128b"
+        },
+        {
+          "label": "Saint-Victor, n° 948, témoins à Aix, 16 juin 1244 (Guérard, t. II)",
+          "url": "https://archive.org/details/cartulairedelabb02marsuoft"
+        },
+        {
+          "label": "Inventaire AA Aix — Pierre de Pigon, syndic, 24 septembre 1256",
+          "url": "https://www.citedulivre-aix.com/IMG/pdf/a.m_aix_raimbault_serie_aa_allegee.pdf"
         }
       ],
       "spouses": [
@@ -5645,7 +5660,7 @@
       "sex": "F",
       "branch": "savoy-tradition",
       "occupation": "Épouse d’Henry de Pingon (1239)",
-      "summary": "Catherine d’Oraison, fille de Guillaume d’Oraison, épouse Henry de Pingon par contrat dotal passé à Aix le 23 juillet 1239. Elle est, avec lui, au sommet de l’arbre aixois. Le mémoire de Cusy leur donne quatre fils et une fille : Nicolas, Louis, Alexandre, Jacques et Artaude.",
+      "summary": "Catherine d’Oraison, fille de Guillaume d’Oraison, épouse Henry de Pingon par contrat dotal passé à Aix le 23 juillet 1239, selon le mémoire de Cusy. Elle est, avec lui, au sommet de l’arbre aixois. Le mémoire leur donne quatre fils et une fille : Nicolas, Louis, Alexandre, Jacques et Artaude.\n\nDans les généalogies d’Oraison imprimées (Artefeuil, Gallian), la femme de Guillaume est souvent notée « N. » et une fille Catherine n’y figure pas : le contrat de 1239 reste attesté, pour l’heure, dans les papiers Pingon.",
       "tags": [
         "tradition 27-23",
         "1239"
@@ -11490,13 +11505,16 @@
       "particle": "d’",
       "birth": "",
       "death": "",
-      "place": "",
+      "place": "Oraison (Auraiso), Haute-Provence",
       "sex": "M",
       "branch": "savoy-tradition",
-      "occupation": "Seigneur d’Oraison ; père de Catherine d’Oraison",
-      "summary": "Guillaume d’Oraison, seigneur d’Oraison, est le père de Catherine d’Oraison, épouse de Henry de Pingon en 1239.",
+      "occupation": "Seigneur d’Oraison et de Clumans ; père de Catherine (papiers Pingon)",
+      "summary": "Guillaume d’Oraison, seigneur d’Oraison et de Clumans, est le père de Catherine d’Oraison dans le mémoire de Cusy (contrat dotal du 23 juillet 1239 à Aix). Les compilations provençales (Artefeuil ; Gallian) en font le fils de Hugues d’Oraison et de Laidette de la Tour, actif vers 1215–1245, père d’Imbert (× Garsende de Castellane, 1255). La forme médiévale du lieu est Auraiso.",
       "tags": [],
-      "parents": [],
+      "parents": [
+        "hugues-oraison",
+        "laidette-la-tour"
+      ],
       "spouses": [],
       "children": [
         "catherine-oraison"
@@ -11506,9 +11524,24 @@
           "label": "Geneanet, arbre makomai - Catherine d’Oraison",
           "url": "https://gw.geneanet.org/makomai?lang=fr&n=d+oraison&p=catherine",
           "kind": "geneanet"
+        },
+        {
+          "label": "Mémoire de Cusy, H 97, pièce 27-23 (Catherine, fille de Guillaume)",
+          "url": "https://mirador.scdi-montpellier.fr/?idmanifest=7064"
         }
       ],
-      "parentLinks": []
+      "parentLinks": [
+        {
+          "id": "hugues-oraison",
+          "status": "collige",
+          "source": "Artefeuil / Gallian — Hugues d’Oraison, père de Guillaume"
+        },
+        {
+          "id": "laidette-la-tour",
+          "status": "collige",
+          "source": "Artefeuil / Gallian — Laidette de la Tour, mère de Guillaume"
+        }
+      ]
     },
     {
       "id": "andre-joseph-delobbe",
@@ -20105,7 +20138,7 @@
       "sex": "M",
       "branch": "savoy-tradition",
       "occupation": "Premier consul, recteur et syndic d’Aix ; péager d’Aix (1289)",
-      "summary": "Pierre de Pingon, premier consul et recteur d’Aix, est chargé par la maison commune de recevoir les privilèges que Charles, comte de Provence, octroie à la ville (Nostredame, 1614, p. 219). Le 24 septembre 1256, les prud’hommes d’Aix le nomment syndic pour traiter des franchises de la ville avec Charles d’Anjou et Béatrix. Le 21 octobre 1289, péager d’Aix et fidèle du roi Charles II, il remet à la Chambre royale 30 livres et 12 sous de coronats. Perachino (1792) le dit « primo rettore della città di Aix » en 1255. La même maison angevine le rattache à Naples, où Pietro Pignone, fils de Giacomo, tient la collecte de San Gennaro en 1299–1300.",
+      "summary": "Pierre de Pigon, premier consul et recteur d’Aix selon Nostredame (1614, p. 219), est chargé par la maison commune de recevoir les privilèges que Charles, comte de Provence, octroie à la ville. Le 24 septembre 1256, les prud’hommes d’Aix le nomment syndic pour traiter des franchises avec Charles d’Anjou et Béatrix : l’inventaire de la série AA (Livre de la Chaîne, fol. 31) écrit Pigon ; la forme latine attendue est Petrus de Pigono. Le 21 octobre 1289, péager d’Aix et fidèle du roi Charles II, il remet à la Chambre royale 30 livres et 12 sous de coronats. Perachino (1792) le dit « primo rettore della città di Aix » en 1255.\n\nIl n’est pas parmi les fils nommés d’Henry dans le mémoire de Cusy (Nicolas, Louis, Alexandre, Jacques, Artaude). La tradition de maison le place dans la même souche aixoise ; un acte de filiation n’a pas encore été produit. La même maison angevine le rattache à Naples, où Pietro Pignone, fils de Giacomo, tient la collecte de San Gennaro en 1299–1300.",
       "tags": [
         "Aix",
         "Nostredame",
@@ -20131,6 +20164,10 @@
         {
           "label": "Perachino, Memorie… Emmanuele Filiberto di Pingon, 1792",
           "url": "https://archive.org/details/TO0E047504"
+        },
+        {
+          "label": "AD13 B 1402 — Liber Catene (ARCA)",
+          "url": "https://arca.irht.cnrs.fr/ark:/63955/md25k930f40b"
         }
       ],
       "parentLinks": [
@@ -20833,6 +20870,148 @@
       "given": "Gualtieri",
       "layoutYear": 1331,
       "dateDisplay": "justicier de Basilicate, 1331"
+    },
+    {
+      "id": "bertrand-picono-1244",
+      "given": "Bertrand",
+      "family": "Picono",
+      "particle": "de",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "témoin à Aix, 16 juin 1244 ; chanoine, 1246",
+      "dateNote": "Saint-Victor n° 948 (1244) et n° 1035 (1246). Graphies de Picono / de Pigone.",
+      "layoutYear": 1244,
+      "place": "Aix-en-Provence",
+      "sex": "M",
+      "branch": "savoy-tradition",
+      "occupation": "Chanoine (chapitre non nommé) ; témoin à Aix en 1244",
+      "summary": "Le 16 juin 1244, à Aix, dans la maison de l’avocat Valentin, un acte du cartulaire de Saint-Victor est passé « in presencia et testimonio fratris stephani . bertrandi . de picono ». En 1246, le même cartulaire nomme Bertrandi de Pigone, chanoine, parmi les témoins d’une sentence de bornage. L’index de Guérard joint les deux graphies sous un seul Bertrand. Le chapitre n’est pas nommé.\n\nCes deux mentions sont les plus anciennes attestations contemporaines du nom à Aix relevées dans l’enquête du 22 décembre 2026. Elles tombent du vivant d’Henry. Aucun acte ne dit qu’il fût son frère, son fils ou son parent : le partage du nom et de la ville ne suffit pas à poser une filiation.",
+      "tags": [
+        "Aix",
+        "1244",
+        "1246",
+        "Saint-Victor",
+        "primaire"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Cartulaire de Saint-Victor, t. II, n° 948, p. 385 (Guérard, 1857)",
+          "url": "https://archive.org/details/cartulairedelabb02marsuoft"
+        },
+        {
+          "label": "AD13 H(1) 630, Petit cartulaire, f. 125r — témoins de picono",
+          "url": "https://archive.org/details/cartulairedelabb02marsuoft"
+        },
+        {
+          "label": "Dig Henry, 22 décembre 2026",
+          "url": "pieces/sources/dig-henry-aix-ancestry-2026-12-22.md"
+        }
+      ],
+      "parentLinks": [],
+      "marks": []
+    },
+    {
+      "id": "hugues-oraison",
+      "given": "Hugues",
+      "family": "Oraison",
+      "particle": "d’",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "vers 1160–1200",
+      "layoutYear": 1180,
+      "place": "Oraison / Clumanc",
+      "sex": "M",
+      "branch": "savoy-tradition",
+      "occupation": "Seigneur d’Oraison ; père de Guillaume (compilations)",
+      "summary": "Hugues d’Oraison, époux de Laidette de la Tour, est donné par Artefeuil et par les généalogies d’Oraison colligées comme père de Guillaume d’Oraison, seigneur d’Oraison et de Clumans. C’est par Guillaume que le mémoire de Cusy rattache Catherine, épouse d’Henry en 1239. Les actes du XIIᵉ siècle restent à colliger aux archives de Digne et de Marseille.",
+      "tags": [
+        "Oraison",
+        "colligé"
+      ],
+      "parents": [],
+      "spouses": [
+        "laidette-la-tour"
+      ],
+      "children": [
+        "guillaume-oraison"
+      ],
+      "sources": [
+        {
+          "label": "Dig Henry — alliance d’Oraison, 22 décembre 2026",
+          "url": "pieces/sources/dig-henry-aix-ancestry-2026-12-22.md"
+        }
+      ],
+      "parentLinks": [],
+      "marks": []
+    },
+    {
+      "id": "laidette-la-tour",
+      "given": "Laidette",
+      "family": "la Tour",
+      "particle": "de",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "vers 1160–1200",
+      "layoutYear": 1185,
+      "place": "Sigoyer / Oraison",
+      "sex": "F",
+      "branch": "savoy-tradition",
+      "occupation": "Épouse de Hugues d’Oraison (compilations)",
+      "summary": "Laidette de la Tour, dite de Sigoyer dans les compilations, épouse Hugues d’Oraison. Elle est la mère de Guillaume d’Oraison dans Artefeuil et Gallian. Le lien avec Catherine, épouse d’Henry, passe par Guillaume et par le seul mémoire de Cusy pour le contrat de 1239.",
+      "tags": [
+        "Oraison",
+        "colligé"
+      ],
+      "parents": [],
+      "spouses": [
+        "hugues-oraison"
+      ],
+      "children": [
+        "guillaume-oraison"
+      ],
+      "sources": [
+        {
+          "label": "Dig Henry — alliance d’Oraison, 22 décembre 2026",
+          "url": "pieces/sources/dig-henry-aix-ancestry-2026-12-22.md"
+        }
+      ],
+      "parentLinks": [],
+      "marks": []
+    },
+    {
+      "id": "jacques-oraison-1264",
+      "given": "Jacques",
+      "family": "Oraison",
+      "particle": "d’",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "4–7 mars 1264 / 1265",
+      "dateNote": "Jacobus de Auraiso, co-seigneur ; AD13 B 363 ; Baratier.",
+      "layoutYear": 1264,
+      "place": "Oraison (Auraiso)",
+      "sex": "M",
+      "branch": "savoy-tradition",
+      "occupation": "Co-seigneur d’Oraison (1264)",
+      "summary": "Jacques d’Oraison, Jacobus de Auraiso dans les actes, apparaît comme co-seigneur d’Oraison les 4–7 mars 1264 ou 1265 (AD13 B 363 ; enquêtes de Charles Ier d’Anjou). Il appartient à la même maison que Guillaume ; le degré exact n’est pas posé ici. Il ancre le lieu Auraiso dans les actes contemporains de la génération qui suit le mariage de 1239.",
+      "tags": [
+        "Oraison",
+        "1264",
+        "primaire"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Dig Henry — Jacques d’Oraison, 1264",
+          "url": "pieces/sources/dig-henry-aix-ancestry-2026-12-22.md"
+        }
+      ],
+      "parentLinks": [],
+      "marks": []
     }
   ],
   "focusLine": [

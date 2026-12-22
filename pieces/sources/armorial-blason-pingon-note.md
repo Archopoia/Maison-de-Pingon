@@ -1,6 +1,10 @@
 # Blason Pingon (armorial public)
 
-Mise à jour : 3 déc. 2026 ~13h (Europe/Paris). Dig esthétique.
+Mise à jour : 22 déc. 2026 — Pinconius / Goussancourt 1643. Dig esthétique initial : 3 déc. 2026.
+
+## Goussancourt 1643 — Pinconius
+
+Catalogue des auteurs du *Martyrologe des chevaliers de Malte* (Mathieu de Goussancourt, 1643) : **Pinconius**, *Inclitorum Saxoniae, Sabaudiae, Principum Arbor Gentilitia*. Armes : d’azur à une fasce d’or et deux girons d’argent, l’un en chef, l’autre en pointe. C’est Emmanuel-Philibert de Pingon, sous une graphie latine avec **c**. OCR : [`extraits/goussancourt-1643-pinconius-ocr.txt`](extraits/goussancourt-1643-pinconius-ocr.txt). Source : [IA `bub_gb_-IwL8ntNeU8C`](https://archive.org/details/bub_gb_-IwL8ntNeU8C). L’entrée du chevalier Antoine (†1551) était déjà sur le site.
 
 ## Blasonnement (WP / Armorial de France / Foras)
 

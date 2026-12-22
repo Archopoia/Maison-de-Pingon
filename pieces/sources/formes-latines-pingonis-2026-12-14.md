@@ -1,5 +1,7 @@
 # Formes du nom : Pingon, Pingonis, Pingonius, Pingonio, Pigoz
 
+Complément 22 XII 2026 : catalogue élargi (Picono, Pigone, Pinconius…) dans [`variantes-nom-pingon-2026-12-22.md`](variantes-nom-pingon-2026-12-22.md). Goussancourt 1643 nomme l’auteur de l’*Arbor* **Pinconius** — voir [`extraits/goussancourt-1643-pinconius-ocr.txt`](extraits/goussancourt-1643-pinconius-ocr.txt). Mentions Sion / Genève 1446–1515 : [`extraits/henry-2026-12-22/pingonis-sion-geneve-1446-1515.txt`](extraits/henry-2026-12-22/pingonis-sion-geneve-1446-1515.txt).
+
 14 décembre 2026. Ce qui a été ouvert, ce qui n’a été vu qu’en catalogue, et ce qui est resté fermé. Aucune fiche nouvelle. Aix reste la souche de l'histoire. Pigoz reste une graphie de Pingon.
 
 ## Ce que les actes font du nom

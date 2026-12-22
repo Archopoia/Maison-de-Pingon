@@ -1,0 +1,29 @@
+# Extrait — Cartulaire de Saint-Victor de Marseille, t. II, n° 948 (16 juin 1244)
+
+Édition : Benjamin Guérard, Cartulaire de l’abbaye de Saint-Victor de Marseille, t. II, Paris, 1857, p. 385.
+URL imprimé : https://archive.org/details/cartulairedelabb02marsuoft
+Manuscrit : AD13 H(1) 630, Petit cartulaire, f. 125r (image ARCA / IRHT-CNRS, iipsrv ; versée pieces/aix-xiiie/).
+
+## Clause de date et de lieu (fin d’acte)
+
+actum aquis, in domo dicti valentini .i. in porticu, in presencia et testimonio fratris stephani .
+bertrandi . de picono . magistri bernardi prioris sancti cervi …
+
+Restitution : Acte passé à Aix (*Aquis*), dans la maison dudit Valentin (avocat), sous le porche,
+en présence et témoignage de frère Étienne, de Bertrand de Picono, du maître Bernard, prieur de
+Saint-Cyr…
+
+## Lecture des points
+
+Le manuscrit met un point après *stephani*, après *bertrandi* et après *picono*. Deux lectures :
+1. deux témoins — frère Étienne, et Bertrand de Picono ;
+2. un seul témoin — frère Étienne Bertrand de Picono.
+
+L’index de Guérard ne retient que « Bertrandus de » pour le n° 948 (pas de Stephanus), ce qui
+favorise Bertrand comme le porteur du nom. Le même index joint 948 et 1035 sous
+« Picono vel Pigone (Bertrandus de) ».
+
+## N° 1035 (1246)
+
+« Bertrandi de Pigone canonici » — chanoine, chapitre non nommé ; sentence de bornage près de
+l’église Saint-Sauveur (secteur Saint-Maximin). Parenté avec Henry ou Pierre de Pigon : non dite.

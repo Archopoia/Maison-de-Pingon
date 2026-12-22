@@ -1,0 +1,1472 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head data-captcha="recaptcha">
+                    
+
+    <!-- Matomo -->
+    <script type="text/javascript">
+        var _paq = _paq || [];
+
+        /* This code come from https://www.cnil.fr/sites/default/files/typo/document/Configuration_piwik.pdf */
+        _paq.push([function() {
+            var self = this;
+            function getOriginalVisitorCookieTimeout() {
+                var now = new Date(),
+                    nowTs = Math.round(now.getTime() / 1000),
+                    visitorInfo = self.getVisitorInfo();
+                var createTs = parseInt(visitorInfo[2]);
+                var cookieTimeout = 33696000; // 13 mois en secondes
+                return createTs + cookieTimeout - nowTs;
+            }
+            this.setVisitorCookieTimeout( getOriginalVisitorCookieTimeout() );
+        }]);
+
+        /* tracker methods like "setCustomDimension" should be called before "trackPageView" */
+        _paq.push(['disableCookies']);
+        _paq.push(['trackPageView']);
+        _paq.push(['enableLinkTracking']);
+        (function() {
+            var u="https://statistiques.rhone.fr/";
+            _paq.push(['setTrackerUrl', u+'piwik.php']);
+            _paq.push(['setSiteId', 11]);
+            var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];
+            g.type='text/javascript'; g.async=true; g.defer=true; g.src=u+'piwik.js'; s.parentNode.insertBefore(g,s);
+        })();
+    </script>
+    <!-- End Matomo Code -->
+
+        
+        <meta charset="utf-8">
+        <title>    Titres de famille.
+ - Archives du département du Rhône et de la métropole de Lyon</title>
+
+        <meta name="twitter:card" content="summary" /><meta property="og:url" content="https://archives.rhone.fr/ark:/28729/s1z8qkp2nwrg" /><meta property="og:title" content="    Titres de famille.
+" /><meta property="og:description" content="Reconnaissance de plusieurs terres passée par François de Pingon ou Pierre de Pingon, son père, du lieu d&#039;Aranc (Bugey), tant en son nom qu&#039;en celui de son neveu Pierre, secrétaire ducal de Savoie, au profit de noble Jean Caron ; testament de noble François de Pingon, d&#039;Aranc, fils de Pierre de Pingon, damoiseau, par lequel, après avoir fait des legs à noble Pierre de Pingon, secrétaire ducal de Savoie, son neveu, et à Jean de Pingon, son frère, il nomme pour son héritier universel Antoine de Pingon, son fils (1424) ; vente passée par Benoît Blanc, dit Barbier, laboureur d&#039;Aranc, au profit de noble Benoît de Pingon, fils de feu noble Claude de Pingon, d&#039;un curtil situé audit lieu ; d&#039;un pré appelé « de Salagnye ; » d&#039;une demi-sétive de pré appelé « de la Baratonière, » pour le prix de 87 livres tournois ; une seconde copie collationnée ; note non signée énumérant les « titres qui regardent la maison de Pingon, dont les originaux sont aux archives de la Chambre des comptes de Turin ; » extrait de l&#039;acte baptistaire de Claude-Antoine, fils de Jean-Baptiste de Pingon et de Françoise Leschenard, par le curé d&#039;Etrépigney en Franche-Comté (1698) ; contrat de mariage de messire Aimé-Vincent-Gaspard de Pingon, chevalier, cornette au régiment des dragons du roi de Sardaigne, chevalier des SS. Maurice et Lazare, seigneur de Pingon en Savoie, de Marlioz en Genevois, de Prangin en Bugey, etc., fils de feu messire Hiacynthe de Pingon, chevalier, comte de Sallenôves, et de dame Louise-Catherine de Malyvert, avec dame Marie-Catherine de Bernard de Montessus, « chanoinesse non professe du chapitre royal de Migette en Franche-Comté, » fille de messire Charles-François de Bernard de Montessus de Rully, et de dame Marie-Ferdinande-Agathange de Vauldrey (1773) ; extrait mortuaire de messire Augustin de Pingon, chanoine de Lagnieu en Bugey ; « généalogie de la maison de Pingon établie à Dôle en Franche-Comté, fondatrice de la chapelle d&#039;Aranc ; » acte sous seing privé portant acquisition d&#039;une prestation de 40 mesures de froment et de 60 mesures d&#039;avoine, par Aimé-Vincent-Gaspard de Pingon, comte de Sallenôves, chevalier des SS. Maurice et Lazare, capitaine dans la légion des campements à cheval du roi de Sardaigne, seigneur de Pingon, Marlioz, Prangin, etc., de messire Guy-Balthasar, marquis de Meximieux, pour le prix de 5,500 livres." />
+        <meta name="viewport" content="user-scalable=no, initial-scale=1, maximum-scale=1, minimum-scale=1, width=device-width, height=device-height"/>
+        <meta name="format-detection" content="telephone=no" />
+
+        
+                    <link rel="apple-touch-icon" sizes="180x180" href="/assets/src/application/Custom/assets/static/front/favicons/apple-touch-icon.02fc8a2ac4b4566524c367357679317a.png">
+<link rel="icon" type="image/png" sizes="32x32" href="/assets/src/application/Custom/assets/static/front/favicons/favicon-32x32.8935652045d29b8c8d6e2f2a80f9529c.png">
+<link rel="icon" type="image/png" sizes="16x16" href="/assets/src/application/Custom/assets/static/front/favicons/favicon-16x16.b3acb5248afd25f4591565929536aafd.png">
+<link rel="manifest" href="/assets/src/application/Custom/assets/static/front/favicons/site.webmanifest.6ad2bd6962b36ccd88e1e053531ed9d5.json">
+<link rel="mask-icon" href="/assets/src/application/Custom/assets/static/front/favicons/safari-pinned-tab.1d7c9f79c3fc83063da00f71b99fe8fc.svg" color="#5bbad5">
+
+<meta name="msapplication-TileColor" content="#da532c">
+<meta name="theme-color" content="#ffffff">
+        
+        <link rel="stylesheet" type="text/css" href="/assets/assets/front/scss/common.7d22d24428d21d12b999030cd9319a78.css" />
+        <link rel="stylesheet" type="text/css" href="/assets/assets/fonts/index.0e20f316ab6f0bba53f85722bccd5491.css">
+
+            
+    <link rel="stylesheet" type="text/css" href="/assets/assets/front/scss/notice-complete.89cf834608a5062925cb0ab6dbe6eb51.css" />
+
+        <link rel="stylesheet" type="text/css" href="/assets/src/application/Custom/assets/src/scss/index.a8292ec2c728ffb3d93a6e9be2a08db1.css" />
+        <link rel="stylesheet" type="text/css" href="/assets/node_modules/@knight-lab/timelinejs/dist/css/timeline.1f24a26632f1a70a920eae94a02df2a0.css" />
+
+    </head>
+    <body id="notice-complete">
+
+                    <header id="header" role="banner">
+    <div class="institutional-banner-desktop">
+        
+
+    </div>
+    <div id="main-header">
+        <a id="logo" href="/" title="Aller à la page d&#039;accueil">
+    <img class="logo-desktop" src="/assets/src/application/Custom/assets/static/front/img/icono-logo/logo-header.8309eaf4d47c6a0f15090abfda0973d7.png" alt="Archives du département du Rhône et de la métropole de Lyon"/>
+
+        
+    <img class="logo-mobile" src="/assets/src/application/Custom/assets/static/front/img/icono-logo/logo-header.8309eaf4d47c6a0f15090abfda0973d7.png" alt="Archives du département du Rhône et de la métropole de Lyon"/>
+
+    <span class="sr-only">Archives du département du Rhône et de la métropole de Lyon</span>
+</a>
+            
+<nav id="main-menu" role="navigation">
+            <ul aria-label="menu principal">
+                                    <li class="submenu-container"><a href="#">RECHERCHER ET CONSULTER</a>
+    <ul class="subnav">
+                    <li><a
+    href="/page/archives-consultables-en-ligne"
+    title="Aller à la page : &quot;Archives consultables en ligne&quot;"
+>Archives consultables en ligne</a>
+</li>
+                    <li><a
+    href="/page/inventaires-et-repertoires"
+    title="Aller à la page : &quot;Inventaires et répertoires&quot;"
+>Inventaires et répertoires</a>
+</li>
+                    <li><a
+    href="/page/conseils-pour-la-recherche"
+    title="Aller à la page : &quot;Conseils pour la recherche&quot;"
+>Conseils pour la recherche</a>
+</li>
+                    <li><a
+    href="/page/catalogue-de-la-bibliotheque"
+    title="Aller à la page : &quot;Catalogue de la bibliothèque&quot;"
+>Catalogue de la bibliothèque</a>
+</li>
+            </ul>
+</li>
+                                <li class="submenu-container"><a href="#">OFFRE CULTURELLE ET ÉDUCATIVE</a>
+    <ul class="subnav">
+                    <li><a
+    href="/page/programmation"
+    title="Aller à la page : &quot;Programmation&quot;"
+>Programmation</a>
+</li>
+                    <li><a
+    href="/page/expositions"
+    title="Aller à la page : &quot;Expositions&quot;"
+>Expositions</a>
+</li>
+                    <li><a
+    href="/page/evenements"
+    title="Aller à la page : &quot;Événements&quot;"
+>Événements</a>
+</li>
+                    <li><a
+    href="/page/scolaires-et-etudiants"
+    title="Aller à la page : &quot;Scolaires et étudiants&quot;"
+>Scolaires et étudiants</a>
+</li>
+                    <li><a
+    href="/page/ateliers-adultes"
+    title="Aller à la page : &quot;Ateliers adultes&quot;"
+>Ateliers adultes</a>
+</li>
+                    <li><a
+    href="/page/cours-de-paleographie"
+    title="Aller à la page : &quot;Paléographie&quot;"
+>Paléographie</a>
+</li>
+                    <li><a
+    href="/page/hors-les-murs"
+    title="Aller à la page : &quot;Hors les murs&quot;"
+>Hors les murs</a>
+</li>
+            </ul>
+</li>
+                                <li class="submenu-container"><a href="#">NOUS CONNAITRE</a>
+    <ul class="subnav">
+                    <li><a
+    href="/page/histoire"
+    title="Aller à la page : &quot;Histoire&quot;"
+>Histoire</a>
+</li>
+                    <li><a
+    href="/page/missions-et-activites"
+    title="Aller à la page : &quot;Missions et activités&quot;"
+>Missions et activités</a>
+</li>
+                    <li><a
+    href="/page/antiquites-et-objets-d-art"
+    title="Aller à la page : &quot;Antiquités et objets d&#039;art&quot;"
+>Antiquités et objets d&#039;art</a>
+</li>
+                    <li><a
+    href="/page/publications-videos-et-podcasts"
+    title="Aller à la page : &quot;Publications, vidéos et podcasts&quot;"
+>Publications, vidéos et podcasts</a>
+</li>
+                    <li><a
+    href="/page/devenir-archiviste"
+    title="Aller à la page : &quot;Devenir archiviste&quot;"
+>Devenir archiviste</a>
+</li>
+                    <li><a
+    href="/page/nous-rejoindre"
+    title="Aller à la page : &quot;Nous rejoindre&quot;"
+>Nous rejoindre</a>
+</li>
+            </ul>
+</li>
+                                <li class="submenu-container"><a href="#">INFORMATIONS PRATIQUES</a>
+    <ul class="subnav">
+                    <li><a
+    href="/page/horaires-et-acces"
+    title="Aller à la page : &quot;Horaires et accès&quot;"
+>Horaires et accès</a>
+</li>
+                    <li><a
+    href="/page/etre-lecteur"
+    title="Aller à la page : &quot;Être lecteur&quot;"
+>Être lecteur</a>
+</li>
+                    <li><a
+    href="/page/reservation-de-documents"
+    title="Aller à la page : &quot;Réservation de documents&quot;"
+>Réservation de documents</a>
+</li>
+                    <li><a
+    href="/page/prets-pour-expositions"
+    title="Aller à la page : &quot;Prêts pour expositions&quot;"
+>Prêts pour expositions</a>
+</li>
+                    <li><a
+    href="/page/remettre-vos-archives"
+    title="Aller à la page : &quot;Remettre vos archives&quot;"
+>Remettre vos archives</a>
+</li>
+                    <li><a
+    href="/page/conserver-vos-documents-personnels"
+    title="Aller à la page : &quot;Conserver vos documents personnels&quot;"
+>Conserver vos documents personnels</a>
+</li>
+            </ul>
+</li>
+            
+        </ul>
+    </nav>
+<nav id="burger-main-menu" class="left" role="navigation">
+            <div>
+            <label for="burger-sidebar" class="toggle" aria-label="Ouvrir le menu déroulant">
+                <span class="sr-only">Ouvrir le menu déroulant</span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+                <span class="icon-bar"></span>
+            </label>
+            <input type="checkbox" id="burger-sidebar" class="sidebartoggler">
+
+            <div class="page-wrap">
+                <div class="sidebar">
+                    <ul class="mainnav">
+                                                <li class="submenu-container"><a href="#">RECHERCHER ET CONSULTER</a>
+    <ul class="subnav">
+                    <li><a
+    href="/page/archives-consultables-en-ligne"
+    title="Aller à la page : &quot;Archives consultables en ligne&quot;"
+>Archives consultables en ligne</a>
+</li>
+                    <li><a
+    href="/page/inventaires-et-repertoires"
+    title="Aller à la page : &quot;Inventaires et répertoires&quot;"
+>Inventaires et répertoires</a>
+</li>
+                    <li><a
+    href="/page/conseils-pour-la-recherche"
+    title="Aller à la page : &quot;Conseils pour la recherche&quot;"
+>Conseils pour la recherche</a>
+</li>
+                    <li><a
+    href="/page/catalogue-de-la-bibliotheque"
+    title="Aller à la page : &quot;Catalogue de la bibliothèque&quot;"
+>Catalogue de la bibliothèque</a>
+</li>
+            </ul>
+</li>
+                                <li class="submenu-container"><a href="#">OFFRE CULTURELLE ET ÉDUCATIVE</a>
+    <ul class="subnav">
+                    <li><a
+    href="/page/programmation"
+    title="Aller à la page : &quot;Programmation&quot;"
+>Programmation</a>
+</li>
+                    <li><a
+    href="/page/expositions"
+    title="Aller à la page : &quot;Expositions&quot;"
+>Expositions</a>
+</li>
+                    <li><a
+    href="/page/evenements"
+    title="Aller à la page : &quot;Événements&quot;"
+>Événements</a>
+</li>
+                    <li><a
+    href="/page/scolaires-et-etudiants"
+    title="Aller à la page : &quot;Scolaires et étudiants&quot;"
+>Scolaires et étudiants</a>
+</li>
+                    <li><a
+    href="/page/ateliers-adultes"
+    title="Aller à la page : &quot;Ateliers adultes&quot;"
+>Ateliers adultes</a>
+</li>
+                    <li><a
+    href="/page/cours-de-paleographie"
+    title="Aller à la page : &quot;Paléographie&quot;"
+>Paléographie</a>
+</li>
+                    <li><a
+    href="/page/hors-les-murs"
+    title="Aller à la page : &quot;Hors les murs&quot;"
+>Hors les murs</a>
+</li>
+            </ul>
+</li>
+                                <li class="submenu-container"><a href="#">NOUS CONNAITRE</a>
+    <ul class="subnav">
+                    <li><a
+    href="/page/histoire"
+    title="Aller à la page : &quot;Histoire&quot;"
+>Histoire</a>
+</li>
+                    <li><a
+    href="/page/missions-et-activites"
+    title="Aller à la page : &quot;Missions et activités&quot;"
+>Missions et activités</a>
+</li>
+                    <li><a
+    href="/page/antiquites-et-objets-d-art"
+    title="Aller à la page : &quot;Antiquités et objets d&#039;art&quot;"
+>Antiquités et objets d&#039;art</a>
+</li>
+                    <li><a
+    href="/page/publications-videos-et-podcasts"
+    title="Aller à la page : &quot;Publications, vidéos et podcasts&quot;"
+>Publications, vidéos et podcasts</a>
+</li>
+                    <li><a
+    href="/page/devenir-archiviste"
+    title="Aller à la page : &quot;Devenir archiviste&quot;"
+>Devenir archiviste</a>
+</li>
+                    <li><a
+    href="/page/nous-rejoindre"
+    title="Aller à la page : &quot;Nous rejoindre&quot;"
+>Nous rejoindre</a>
+</li>
+            </ul>
+</li>
+                                <li class="submenu-container"><a href="#">INFORMATIONS PRATIQUES</a>
+    <ul class="subnav">
+                    <li><a
+    href="/page/horaires-et-acces"
+    title="Aller à la page : &quot;Horaires et accès&quot;"
+>Horaires et accès</a>
+</li>
+                    <li><a
+    href="/page/etre-lecteur"
+    title="Aller à la page : &quot;Être lecteur&quot;"
+>Être lecteur</a>
+</li>
+                    <li><a
+    href="/page/reservation-de-documents"
+    title="Aller à la page : &quot;Réservation de documents&quot;"
+>Réservation de documents</a>
+</li>
+                    <li><a
+    href="/page/prets-pour-expositions"
+    title="Aller à la page : &quot;Prêts pour expositions&quot;"
+>Prêts pour expositions</a>
+</li>
+                    <li><a
+    href="/page/remettre-vos-archives"
+    title="Aller à la page : &quot;Remettre vos archives&quot;"
+>Remettre vos archives</a>
+</li>
+                    <li><a
+    href="/page/conserver-vos-documents-personnels"
+    title="Aller à la page : &quot;Conserver vos documents personnels&quot;"
+>Conserver vos documents personnels</a>
+</li>
+            </ul>
+</li>
+            
+                    </ul>
+                    
+
+                </div>
+            </div>
+        </div>
+    </nav>
+<nav id="user-profile" role="navigation">
+    <ul>
+                    <li class="user-profile submenu-container">
+                            <a href="/user/login?targetRoute=identifiers.front.ark.routing.external&amp;targetRouteParameters%5BarkUrlPath%5D=28729/s1z8qkp2nwrg" class="user-profile-icon-container" title="Mon espace personnel">
+                <i class="fa fa-user-circle-o" aria-hidden="true"></i>
+            </a>
+            <ul class="subnav">
+                <li>
+                    <a href="/user/login?targetRoute=identifiers.front.ark.routing.external&amp;targetRouteParameters%5BarkUrlPath%5D=28729/s1z8qkp2nwrg" title="Se connecter">Se connecter</a>
+                </li>
+                                    <li>
+                        <a href="/register" title="S&#039;inscrire">S&#039;inscrire</a>
+                    </li>
+                            </ul>
+
+                </li>
+    
+    </ul>
+</nav>
+<nav id="burger-user-profile" class="right" role="navigation">
+    <label for="profile-sidebar" class="toggle">
+                    <i class="fa fa-user-circle-o user-profile-icon " aria-hidden="true"></i>
+    
+    </label>
+    <input type="checkbox" id="profile-sidebar" class="sidebartoggler">
+
+    <div class="page-wrap">
+        <div class="sidebar">
+            <ul class="mainnav">
+                                                <li>
+                <a href="/user/login?targetRoute=identifiers.front.ark.routing.external&amp;targetRouteParameters%5BarkUrlPath%5D=28729/s1z8qkp2nwrg" title="Se connecter">Se connecter</a>
+            </li>
+                            <li>
+                    <a href="/register" title="S&#039;inscrire">S&#039;inscrire</a>
+                </li>
+                        
+            </ul>
+        </div>
+    </div>
+</nav>
+
+
+    </div>
+</header>
+        
+        <div id="old-browsers" class="disclaimer">
+    <div class="text">
+        Ce portail est conçu pour être utilisé sur les navigateurs Chrome, Firefox, Safari et Edge. Pour une expérience optimale, nous vous invitons à utiliser l&#039;un de ces navigateurs.
+    </div>
+    <div class="buttons">
+        <button type="button" class="btn btn-primary" id="old-browsers-accept">J&#039;ai compris</button>
+    </div>
+</div>
+
+        <main role="main" id="page-top">
+
+                                        
+            
+            <section class="section-search wide no-print" style="background-image:url(/images/cb9f7a1a-83cc-40a5-a2ea-c9761baa23c2_global_search_banner.jpg)">
+    <div class="search-content clearfix" role="search">
+        <form id="search" action="https://archives.rhone.fr/search/results" method="GET" class="select-search">
+            <div class="search-content-field clearfix">
+                <i class="fal fa-search" aria-hidden="true"></i>
+                <label for="search-input">Moteur de recherche</label>
+                <input type="text"
+                       id="search-input"
+                       name="q"
+                       class="form-control"
+                       placeholder="Rechercher"
+                       value=""
+                       required pattern=".*\S.*"
+                       aria-label="Rechercher à travers le moteur de recherche"/>
+            </div>
+                        
+                <div class="scope-select">
+        <select name="scope" class="selectpicker" style="display: none">
+            <option value="all" selected>dans tout le site</option>
+            <option value="archival">dans les documents</option>
+            <option value="page">dans les pages</option>
+        </select>
+    </div>
+
+            <button type="submit" data-toggle="tooltip" data-placement="top" title="Rechercher" class="accent round fal fa-arrow-right"></button>
+        </form>
+        <form id="search-navigation" action="https://archives.rhone.fr/search/results" method="GET">
+                    </form>
+    </div>
+
+    <div class="help-search clearfix">
+        <i class="fas fa-info-circle" aria-hidden="true"></i>
+        <a data-toggle="modal" data-target="#searchHelp" href="" title="Plus d&#039;informations sur l&#039;aide à la recherche">Aide à la recherche</a>
+    </div>
+    <div class="modal fade" data-url="/search/help" id="searchHelp" aria-hidden="true">
+        <div class="modal-dialog" role="document">
+            <div class="modal-content">
+                <div class="modal-header">
+                    <h2 class="modal-title">Aide à la recherche</h2>
+                    <button type="button" class="close" data-dismiss="modal"><span aria-hidden="true">&times;</span></button>
+                </div>
+                <div class="modal-body"></div>
+            </div>
+        </div>
+    </div>
+</section>
+
+
+
+            
+                            
+<aside class="alert-container row">
+</aside>
+            
+            <div class="container">
+                
+<section class="notice clearfix row">
+    <div class="col-4 list-notice">
+        
+    <h2 id="finding-aid" title="1E - Personnes, familles et seigneuries de l&#039;Ancien Régime : fonds constitués">1E - Personnes, familles et seigneuries de l&#039;Ancien Régime : fonds constitués</h2>
+            <div id="classification-plan-navigation"
+             data-url="https://archives.rhone.fr/api/classificationPlan/v1/tree/d80fe094-cd7d-4d6f-b1a1-776160a95cdd_577b4cd2-8bf1-48d1-8315-b118810268bb"
+             data-record-content-target="notice-content"
+             data-current-node-id="d80fe094-cd7d-4d6f-b1a1-776160a95cdd_577b4cd2-8bf1-48d1-8315-b118810268bb"
+        ></div>
+    
+    </div>
+    <div id="notice-content" class="content-notice col-12 col-sm-8">
+        
+    
+<div
+    id="actionbar"
+            data-bookmark-url="https://archives.rhone.fr/user/api/v1/bookmark/record/s1z8qkp2nwrg"
+        data-bookmark-data="{}"
+        data-bookmark-list-url="https://archives.rhone.fr/user/bookmarks"
+        data-logged-in=""
+        data-bookmarked=""
+            data-social="1"     data-print="1"
+    data-site-name="Archives du département du Rhône et de la métropole de Lyon"
+    data-page-title="    Titres de famille.
+"
+    data-share-mail-body="Bonjour,
+Je vous recommande cette page :
+https%3A%2F%2Farchives.rhone.fr%2Fark%3A%2F28729%2Fs1z8qkp2nwrg
+Bonne consultation !
+"
+    ></div>
+
+
+
+        
+    
+            <div class="img-notice">
+            <p>
+                                <span>
+                                    1 media
+
+                            </span>
+            </p>
+
+            <ul>
+                                    <li>
+                        <a href="/media/3ec9b370-b9ff-4f06-9492-a74ccb89db1e.pdf" class="document-thumbnail" rel="noopener noreferrer" target="_blank">
+                            <span class="qs">Afficher</span>
+                            <img class="list-picture img-fluid" src="/pdf-preview/3ec9b370-b9ff-4f06-9492-a74ccb89db1e_img-notice" alt="Titres de famille.">
+                        </a>
+                    </li>
+                            </ul>
+        </div>
+    
+
+<div
+    class="collapse-toggle-all show"
+    data-parentRecords-fold="Replier"
+    data-parentRecords-unfold="Déplier"
+>
+    <span>Déplier</span> tous les niveaux
+</div>
+
+    
+<section class="notice-info notice-3">
+    <div class="intitup
+        collapsed                " data-target="#notice3"
+        data-toggle="collapse"        aria-expanded="true">
+
+                    <h2>    Personnes, familles et seigneuries de l&#039;Ancien Régime : fonds constitués.
+</h2>
+            </div>
+    <div class="clearfix detail collapse-await " id="notice3" aria-expanded="true">
+        <div class="groups">
+            
+    <div class="group">
+                
+            <div class="row ">
+            <div class="attribut-col col-xl-3 col-lg-5 col-md-5 col-sm-5">
+                <p class="attribut">Cote/Cotes extrêmes</p>
+            </div>
+            <div class="content-col col-xl-9 col-lg-7 col-md-7 col-sm-7 ">
+                <div class="content">        <div class="read-more" data-more="Afficher plus" data-less="Afficher moins">1E 1-1E2999</div>
+</div>
+            </div>
+        </div>
+    
+
+                                            
+    
+
+                                                                
+            <div class="row ">
+            <div class="attribut-col col-xl-3 col-lg-5 col-md-5 col-sm-5">
+                <p class="attribut">Date</p>
+            </div>
+            <div class="content-col col-xl-9 col-lg-7 col-md-7 col-sm-7 ">
+                <div class="content">        <div class="read-more" data-more="Afficher plus" data-less="Afficher moins"><span>1214-1805</span></div>
+</div>
+            </div>
+        </div>
+    
+
+
+                
+            <div class="row ">
+            <div class="attribut-col col-xl-3 col-lg-5 col-md-5 col-sm-5">
+                <p class="attribut">Organisme responsable de l&#039;accès intellectuel</p>
+            </div>
+            <div class="content-col col-xl-9 col-lg-7 col-md-7 col-sm-7 ">
+                <div class="content">        <div class="read-more" data-more="Afficher plus" data-less="Afficher moins"><span>Archives du département du Rhône et de la métropole de Lyon</span></div>
+</div>
+            </div>
+        </div>
+    
+
+
+                
+            <div class="row ">
+            <div class="attribut-col col-xl-3 col-lg-5 col-md-5 col-sm-5">
+                <p class="attribut">Description physique</p>
+            </div>
+            <div class="content-col col-xl-9 col-lg-7 col-md-7 col-sm-7 ">
+                <div class="content">        <div class="read-more" data-more="Afficher plus" data-less="Afficher moins"><span>26 ml</span></div>
+</div>
+            </div>
+        </div>
+    
+
+
+                            
+    
+
+    
+                    
+    
+
+
+                    
+    
+
+
+                    
+    
+
+
+
+                            
+    
+
+    
+                    
+    
+
+
+                    
+    
+
+
+
+                            
+    
+
+    
+                            
+    
+
+    
+    </div>
+
+
+    <div class="group">
+                            
+    
+
+    
+                            
+    
+
+    
+                                                    
+            <div class="row ">
+            <div class="attribut-col col-xl-3 col-lg-5 col-md-5 col-sm-5">
+                <p class="attribut">Histoire de la conservation</p>
+            </div>
+            <div class="content-col col-xl-9 col-lg-7 col-md-7 col-sm-7 ">
+                <div class="content">        <div class="read-more" data-more="Afficher plus" data-less="Afficher moins"><p>Les fonds ici présentés sont entrés pour partie par voie de séquestre lors de la Révolution française, pour partie par don ou acquisition au XIXe s.</p><p> </p><p>Le cadre de classement des archives départementales a été défini pour la première fois par une circulaire du 24 avril 1841. Celle-ci prescrivait de regrouper en série E les titres féodaux et les titres de famille saisis chez les émigrés, les déportés et les condamnés sous la Révolution. Ils devaient être classés par ordre alphabétique des noms des familles en une seule série. Mais, dans le Rhône comme dans toute la France, les archivistes utilisèrent aussi la série E « famille » comme une série « ouverte » pour placer les fonds entrés par voie de don ou d'acquisition, voire les documents individuels récupérés lors de collectes ultérieures (notamment dans les fonds judiciaires d'Ancien Régime). Ils mêlèrent ainsi des documents dont le mode d'entrée était très différent.</p><p> </p><p>Ce n'est que beaucoup plus tard qu'on jugea nécessaire de coter de manière distincte les fonds donnés, achetés ou déposés, en instituant (circulaire du 15 avril 1944) la série J. Depuis lors, la bonne pratique archivistique impose de réserver la série E aux titres saisis pendant la Révolution (circulaire AD 98-8 du 18 décembre 1998). Ces dernières dispositions, cependant, sont arrivées trop tard pour qu'on puisse se permettre de revenir en arrière.</p><p> </p><p>Si on voulait se conformer strictement à la réglementation, il faudrait en effet retirer de la série E tous les fonds de familles qui y sont entrés autrement que par saisie, pour les transférer en série J : René Lacour, archiviste du Rhône entre 1946 et 1976, semble avoir songé à un tel transfert, puisque dans son projet de Guide des archives du Rhône il présente les fonds de familles cotés en série E, dans le chapitre consacré à la série J ; mais il ne mit pas ce projet à exécution, et ses successeurs pas davantage. Cette opération considérable risquerait davantage de perturber les chercheurs puisqu'une partie de la série dispose d'un inventaire imprimé depuis le XIXe siècle et que les cotes ont été plusieurs fois citées ; de plus, son résultat serait de toute manière peu satisfaisant puisque, pour de nombreux fonds et documents, il est difficile de déterminer quand et comment ils sont entrés aux Archives départementales : on ne dispose de rapports d'activité satisfaisants qu'à partir de la fin du XIXe siècle. Ajoutons que dans l'intérêt des chercheurs, mieux vaut sans doute consacrer le temps et l'énergie des équipes à mettre de l'ordre dans des fonds non encore classés, plutôt que de désorganiser des ensembles déjà inventoriés.</p><p> </p><p>Dans ces conditions, on a maintenu dans la sous-série 1E la plupart des fonds et documents qui y avaient été intégrés jusqu'ici, y compris ceux pour lesquels on sait de manière certaine qu'ils ne sont entrés qu'au cours du XIXe siècle.</p><p> </p></div>
+</div>
+            </div>
+        </div>
+    
+
+    
+            
+                            
+    
+
+    
+    </div>
+
+
+    <div class="group">
+                                                    
+            <div class="row ">
+            <div class="attribut-col col-xl-3 col-lg-5 col-md-5 col-sm-5">
+                <p class="attribut">Présentation du contenu</p>
+            </div>
+            <div class="content-col col-xl-9 col-lg-7 col-md-7 col-sm-7 ">
+                <div class="content">        <div class="read-more" data-more="Afficher plus" data-less="Afficher moins"><p>1 E 1-2999 (en partie). Fonds de familles et de seigneuries : titres de familles, titres domaniaux, procédures.</p><p> </p><p>Les familles concernées sont les suivantes : Béraud-Amyot, seigneur de Bully, et familles d'Albigny et de Thorigny; Claude Bourbon, seigneur de Saint-Fonds et Limas; Chappuis, seigneurs de Condrieu; baronnie de Chasselay, familles Polverel et Regnauld; Châteauneuf de Rochebonne et alliés: La Baume de Suze, Laire, Oingt, Fougères, Montdor; Colabeau de Juliénas et alliés: Janin; Couzan et Lévis; Françoise Courvet, épouse de Jean Dussieux; Cuzieu et Saint-Lager et alliés: Laire, Crussol, Denis, Laye, Chardonnay, Jourdan et Berthelon de Brosses; Démia; Froment d'Argilliers, baron de Castille; Gagnières de Souvigny; Gervais, seigneurs de Combefort, Courbeville et Rapetour; Giraud de Varennes; Guillon de la Chaux; Jossard, coseigneur de Châtillon d'Azergues; Jussieu, seigneurs de Montluel; seigneurie de La Chassagne, familles d'Assier, de Marzé, Benoît; La Poype en Dauphiné; Loras, seigneurs de Pollionnay, et alliés : Du Pré, David; Margaron de Saint-Vérand; Maugiron et Pierregourde; Mignot de Bussy et alliés: Gaspard du Sou, Bussière, seigneurs de Lacenas; baronnie de Gourdans, familles Pillehotte et Montolivet; Peysson de Bacot et alliés: Testenoire, Sarron, Sacconay, André, Boyer, Quarré; Phélines, seigneurs de la Chartonnière; Pianello de Mascranny, seigneurs de la Valette; Pingon de Prangin; Pomey, seigneurs de Rochefort; Saint-Priest et Chalus; Sainte-Colombe et prédécesseurs: Luzy, Bussières, Busseul, Semur, seigneurs de l'Aubépin et de Sarry; Simiane, branche des seigneurs de Montcha; famille Taillandier et alliés : Bord, Michon; Vallin, seigneurs de Rosset et d'Hières; Varennes, seigneurs de Rapetour, Gleteins et Saint-Olive, et prédécesseurs : Palatin de Dyo (1214-1805).</p></div>
+</div>
+            </div>
+        </div>
+    
+
+    
+            
+                            
+    
+
+    
+                            
+    
+
+    
+                                                    
+            <div class="row ">
+            <div class="attribut-col col-xl-3 col-lg-5 col-md-5 col-sm-5">
+                <p class="attribut">Mode de classement</p>
+            </div>
+            <div class="content-col col-xl-9 col-lg-7 col-md-7 col-sm-7 ">
+                <div class="content">        <div class="read-more" data-more="Afficher plus" data-less="Afficher moins"><p><span class="bold">1. Le classement des fonds à l'intérieur de la sous-série 1E</span></p><p> </p><p>Le classement de la sous-série 1E s'est effectué en deux étapes principales.</p><p> </p><p><span class="italic">1°. L'inventaire Gauthier et son complément</span></p><p> </p><p>En 1864, 2388 articles ont été classés par Jean-Prosper Gauthier sous les cotes E-Familles 1-2388 ; la description analytique de ces articles figure dans l'inventaire imprimé des séries A à E des Archives du Rhône : Gauthier (Jean-Prosper), Inventaire sommaire des archives civiles (séries A à E), Paris, 1864.</p><p> </p><p>Le fonds des papiers de familles est classé par ordre alphabétique de Achard à Pingon de Prangon. Ce travail est resté inachevé, puisqu'il ne décrit pas les papiers de familles de R à Z. En 2006, à la faveur du reconditionnement des archives, plusieurs articles relatifs à la famille de Pingon et déjà décrits par Gauthier ont été redécouverts et ont été cotés logiquement E-Familles 2389-2397.</p><p> </p><p>Ces 2397 articles constituent la première partie de la sous-série 1E ; leur cotation réglementaire est désormais 1E 1 à 2397. On y trouve, cotés dans l'ordre alphabétique strict, des fonds constitués et des pièces isolées.</p><p> </p><p><span class="italic">2°. Les entrées complémentaires du XIXe et du XXe siècle</span></p><p> </p><p>Lorsqu'il succéda à Jean-Prosper Gauthier, Claude Guigue, archiviste départemental entre 1877 et 1889, constata que l'inventaire de la série E « Familles » avait été entrepris sans que tous les fonds aient été classés. Il suspendit donc l'impression de l'inventaire pour entreprendre l'identification des fonds et put constater, par exemple, que certains fonds n'avaient été que partiellement classés par Gauthier.</p><p> </p><p>George Guigue, son fils et successeur, archiviste départemental de 1889 à 1926, puis Claude Faure, qui resta en fonctions jusqu'en 1940, poursuivirent les classements.</p><p> </p><p>Dans son rapport d'activités de 1888, Claude Guigue décrivait ainsi dans la partie non inventoriée, pour la série E (familles), 223 cartons, 1 liasse et 64 registres (terriers) ; il y ajoute 6 cartons, 1 liasse et 2 registres intéressant la féodalité et relatifs à la vicomté d'Oingt et au marquisat de Miribel. Dans son rapport de 1897, Georges Guigue précise : « Il a été procédé au dépouillement des papiers de la famille de Châteauneuf de Rochebonne et de celles qui s'y rattachent : Pierregourde, Maugiron, Simiane-Montchat, Saint-Priest etc. » On conserve ainsi quelques notes manuscrites de Georges Guigue à l'occasion de ces travaux (Arch. dép. Rhône, 3 T 85).</p><p> </p><p>Ce faisant, Claude et Georges Guigue principalement, mais aussi Claude Faure, mêlèrent aux titres de familles qui restaient à classer dans la série E d'autres documents, entrés par dons ou acquisitions, voire classés dans d'autres séries.</p><p> </p><p>Pour identifier cet ensemble qui prenait de l'importance et dans lequel il devenait de plus en plus difficile de se retrouver, Gustave Duhem, archiviste-adjoint, décida de coter les dossiers de manière provisoire par la cote « EP » (E provisoire), en reprenant l'ordre alphabétique adopté par Gauthier au siècle précédent. A la suite, François Blanchet, également archiviste-adjoint, poursuivit cette cotation, mais sans respecter l'ordre alphabétique, complétant la sous série jusqu'en EP 524. De nouvelles cotes furent encore ajoutées par la suite, portant la série jusqu'au numéro EP 546.</p><p> </p><p>Enfin, en 2013, pour préparer le déménagement des Archives du Rhône et sous la direction de Benoît Van Reeth, archiviste départemental de 2003 à 2014, les pièces encore en vrac et non cotées furent conditionnées rapidement et cotées provisoirement en sous série 53 DEM 1-13.</p><p> </p><p>Cet ensemble (EP 1 à 546 et 53 DEM 1 à 13) a été complètement repris en 2016-2018 pour former la deuxième partie de la sous-série (1E 2400 et suivants). Les deux cotes vacantes (1E 2498 et 1E2499) matérialisent les deux étapes du classement. Quelques pièces qui avaient été cotées par Gauthier dans la première partie ont été déplacées pour rejoindre le fonds auquel elles appartenaient mais on s'est efforcé de limiter le plus possible ce type de mouvements.</p><p> </p><p>A l'occasion de ce reclassement, deux ensembles acquis au XIXe s. et n'intéressant pas directement le Lyonnais, le Beaujolais ou les provinces voisines du Forez et du Dauphiné ont été transférés dans d'autres services : il s'agit des papiers de la famille Fouchier intéressant la terre de l'Étoile (archives du Jura) et de ceux de la seigneurie de Masaribal (archives de la Lozère).</p><p> </p><p>Compte tenu de ces aléas de classement, l'instrument de recherche aujourd'hui proposé est méthodique. Il présente les fonds de familles constitués. Les pièces isolées, en cours de reclassement et de vérification, feront l'objet d'un deuxième instrument de recherche.</p><p> </p><p><span class="bold">2. Le classement des dossiers à l'intérieur de chaque fonds</span></p><p> </p><p>Les fonds de famille sont normalement classés selon un plan type largement appliqué dans les services d'archives (Direction des archives de France, Les archives privées, dir. C. Nougaret et P. Even, 2008) :</p><p> </p><p><span class="italic">Archives familiales</span></p><p> </p><p>Documents généraux : généalogies, titres honorifiques<br>Documents relatifs à chaque individu, en suivant la généalogie</p><p> </p><p><span class="italic">Archives domaniales et seigneuriales</span></p><p> </p><p>Titres de propriété<br>Droits seigneuriaux: banalités, guet, péage, tailles, corvées, bans<br>Fondations de chapelle<br>Droits féodaux : hommages, aveux, terriers, lièves<br>Droits fonciers</p><p> </p><p>Ce plan type n'a cependant pas été adopté de manière systématique pour plusieurs raisons. En premier lieu, les premiers classements ont été effectués à une époque où la doctrine archivistique n'était pas encore aussi élaborée, et c'est souvent un ordre strictement chronologique qui a été retenu par Jean-Prosper Gauthier, mais aussi par ses successeurs (Claude Faure pour le fonds Chappuis) ; il était vain de revenir dessus. De plus, dans certains cas, seuls certains types de documents sont représentés (ainsi pour la famille de Pomey : on ne dispose que de terriers). Enfin, pour les classements réalisés en 2016-2018, on a voulu tenir compte des classements déjà existants, à la fois par souci d'efficacité et pour rendre compte de l'histoire des fonds. Ainsi  a-t-on respecté l'ordre des inventaires anciens existants, lorsqu'ils sont conservés (Pierregourde, par exemple), ou le classement strictement chronologique des actes, qu'il s'agisse d'archives familiales, domaniales ou seigneuriales, lorsqu'il avait déjà été adopté.</p></div>
+</div>
+            </div>
+        </div>
+    
+
+    
+            
+    </div>
+
+
+    <div class="group">
+                                                    
+            <div class="row ">
+            <div class="attribut-col col-xl-3 col-lg-5 col-md-5 col-sm-5">
+                <p class="attribut">Conditions d&#039;accès</p>
+            </div>
+            <div class="content-col col-xl-9 col-lg-7 col-md-7 col-sm-7 ">
+                <div class="content">        <div class="read-more" data-more="Afficher plus" data-less="Afficher moins"><p>Librement communicable.</p></div>
+</div>
+            </div>
+        </div>
+    
+
+    
+            
+                            
+    
+
+    
+                            
+    
+
+    
+                            
+    
+
+    
+                                                    
+            <div class="row ">
+            <div class="attribut-col col-xl-3 col-lg-5 col-md-5 col-sm-5">
+                <p class="attribut">Autre instrument de recherche</p>
+            </div>
+            <div class="content-col col-xl-9 col-lg-7 col-md-7 col-sm-7 ">
+                <div class="content">        <div class="read-more" data-more="Afficher plus" data-less="Afficher moins"><p><a href="/media/3ec9b370-b9ff-4f06-9492-a74ccb89db1e.pdf" title="Voir l'inventaire 1E en PDF" data-role="media" rel="noopener noreferrer" target="_blank">Voir l'inventaire 1E en PDF</a></p></div>
+</div>
+            </div>
+        </div>
+    
+
+    
+                                        
+            <div class="row ">
+            <div class="attribut-col col-xl-3 col-lg-5 col-md-5 col-sm-5">
+                <p class="attribut"></p>
+            </div>
+            <div class="content-col col-xl-9 col-lg-7 col-md-7 col-sm-7 ">
+                <div class="content">        <div class="read-more" data-more="Afficher plus" data-less="Afficher moins"><p>Les cotes 1 E 1 à 2397, comprenant une partie des fonds de famille ici décrits, ainsi que des pièces isolées, sont également décrites dans l'inventaire analytique imprimé, consultable en salle de lecture : Gauthier (Jean-Prosper), <span class="italic">Inventaire sommaire des archives civiles (séries A à E)</span>, Paris, 1864.</p></div>
+</div>
+            </div>
+        </div>
+    
+
+    
+            
+    </div>
+
+
+
+
+
+
+    <div class="group">
+        
+                                                            
+    
+
+        
+                                                                                                                                                                                                                        
+            <div class="row ">
+            <div class="attribut-col col-xl-3 col-lg-5 col-md-5 col-sm-5">
+                <p class="attribut">Mots clés matières</p>
+            </div>
+            <div class="content-col col-xl-9 col-lg-7 col-md-7 col-sm-7 ">
+                <div class="content">        <div class="read-more" data-more="Afficher plus" data-less="Afficher moins"><a href="/search/results?target=controlledAccessSubject&amp;keyword=REGIME%20SEIGNEURIAL" rel="noopener noreferrer" target="_blank" title='Rechercher "REGIME SEIGNEURIAL"'>REGIME SEIGNEURIAL</a><span>, </span><a href="/search/results?target=controlledAccessSubject&amp;keyword=FAMILLE" rel="noopener noreferrer" target="_blank" title='Rechercher "FAMILLE"'>FAMILLE</a><span>, </span><a href="/search/results?target=controlledAccessSubject&amp;keyword=SEIGNEURIE" rel="noopener noreferrer" target="_blank" title='Rechercher "SEIGNEURIE"'>SEIGNEURIE</a></div>
+</div>
+            </div>
+        </div>
+    
+
+        
+                                                                                                                                                                                                                                                                            
+            <div class="row ">
+            <div class="attribut-col col-xl-3 col-lg-5 col-md-5 col-sm-5">
+                <p class="attribut">Mots clés personnes</p>
+            </div>
+            <div class="content-col col-xl-9 col-lg-7 col-md-7 col-sm-7 ">
+                <div class="content">        <div class="read-more" data-more="Afficher plus" data-less="Afficher moins"><a href="/search/results?target=controlledAccessPersonalName&amp;keyword=BERAUD-AMYOT%20%28ANDRE%29" rel="noopener noreferrer" target="_blank" title='Rechercher "BERAUD-AMYOT (ANDRE)"'>BERAUD-AMYOT (ANDRE)</a><span>, </span><a href="/search/results?target=controlledAccessPersonalName&amp;keyword=BOURBON%20%28CLAUDE%29" rel="noopener noreferrer" target="_blank" title='Rechercher "BOURBON (CLAUDE)"'>BOURBON (CLAUDE)</a><span>, </span><a href="/search/results?target=controlledAccessPersonalName&amp;keyword=FROMENT%20D%27ARGILLIER%20%28GABRIEL%20JOSEPH%20DE%29" rel="noopener noreferrer" target="_blank" title="Rechercher &quot;FROMENT D'ARGILLIER (GABRIEL JOSEPH DE)&quot;">FROMENT D'ARGILLIER (GABRIEL JOSEPH DE)</a><span>, </span><a href="/search/results?target=controlledAccessPersonalName&amp;keyword=JOSSARD%20%28JEAN%29" rel="noopener noreferrer" target="_blank" title='Rechercher "JOSSARD (JEAN)"'>JOSSARD (JEAN)</a></div>
+</div>
+            </div>
+        </div>
+    
+
+        
+                                                            
+    
+
+        
+                                                            
+    
+
+        
+                                                            
+    
+
+
+                
+                                                                                    
+    
+
+
+        
+                                                            
+    
+
+        
+                                                            
+    
+
+        
+                                                            
+    
+
+
+    </div>
+        </div>
+            </div>
+</section>
+    
+<section class="notice-info notice-2">
+    <div class="intitup
+        collapsed                " data-target="#notice2"
+        data-toggle="collapse"        aria-expanded="true">
+
+                    <h2>    Pingon de Prangin (famille).
+</h2>
+            </div>
+    <div class="clearfix detail collapse-await " id="notice2" aria-expanded="true">
+        <div class="groups">
+            
+    <div class="group">
+                
+            <div class="row ">
+            <div class="attribut-col col-xl-3 col-lg-5 col-md-5 col-sm-5">
+                <p class="attribut">Cote/Cotes extrêmes</p>
+            </div>
+            <div class="content-col col-xl-9 col-lg-7 col-md-7 col-sm-7 ">
+                <div class="content">        <div class="read-more" data-more="Afficher plus" data-less="Afficher moins">1E2328-1E2397</div>
+</div>
+            </div>
+        </div>
+    
+
+                                            
+    
+
+                                                                
+            <div class="row ">
+            <div class="attribut-col col-xl-3 col-lg-5 col-md-5 col-sm-5">
+                <p class="attribut">Date</p>
+            </div>
+            <div class="content-col col-xl-9 col-lg-7 col-md-7 col-sm-7 ">
+                <div class="content">        <div class="read-more" data-more="Afficher plus" data-less="Afficher moins"><span>1276-1790</span></div>
+</div>
+            </div>
+        </div>
+    
+
+
+                
+    
+
+
+                
+    
+
+
+                            
+    
+
+    
+                    
+    
+
+
+                    
+    
+
+
+                    
+    
+
+
+
+                            
+    
+
+    
+                    
+    
+
+
+                    
+    
+
+
+
+                            
+    
+
+    
+                            
+    
+
+    
+    </div>
+
+
+    <div class="group">
+                            
+    
+
+    
+                                                    
+            <div class="row ">
+            <div class="attribut-col col-xl-3 col-lg-5 col-md-5 col-sm-5">
+                <p class="attribut">Biographie ou Histoire</p>
+            </div>
+            <div class="content-col col-xl-9 col-lg-7 col-md-7 col-sm-7 ">
+                <div class="content">        <div class="read-more" data-more="Afficher plus" data-less="Afficher moins"><p>La famille est originaire d'Aranc, en Bugey, comme l'attestent les documents conservés dans le fonds. Elle s'élève au service du duc de Savoie : en 1773, Aimé-Vincent Gaspard de Pingon est « chevalier, cornette au régiment des dragons du roi de Sardaigne, chevalier des SS. Maurice et Lazare, seigneur de Pingon en Savoie et de Prangin en Bugey ».<br> <br>L'essentiel du fonds se rapporte au seul Gaspard de Pingon, né en 1718, chanoine-comte de Lyon, chamarier en 1779, vicaire général du diocèse de Vienne ; en décembre 1790, il réussit à se réfugier en Savoie après avoir été arrêté quelques jours.</p></div>
+</div>
+            </div>
+        </div>
+    
+
+    
+            
+                            
+    
+
+    
+                            
+    
+
+    
+    </div>
+
+
+
+
+
+
+
+
+
+
+    <div class="group">
+        
+                                                            
+    
+
+        
+                                                            
+    
+
+        
+                                                                                                                
+            <div class="row ">
+            <div class="attribut-col col-xl-3 col-lg-5 col-md-5 col-sm-5">
+                <p class="attribut">Mots clés personnes</p>
+            </div>
+            <div class="content-col col-xl-9 col-lg-7 col-md-7 col-sm-7 ">
+                <div class="content">        <div class="read-more" data-more="Afficher plus" data-less="Afficher moins"><a href="/search/results?target=controlledAccessPersonalName&amp;keyword=PINGON,%20Gaspard%20de" rel="noopener noreferrer" target="_blank" title='Rechercher "PINGON, Gaspard de"'>PINGON, Gaspard de</a></div>
+</div>
+            </div>
+        </div>
+    
+
+        
+                                                            
+    
+
+        
+                                                            
+    
+
+        
+                                                            
+    
+
+
+                
+                                                                                                                                        
+            <div class="row ">
+            <div class="attribut-col col-xl-3 col-lg-5 col-md-5 col-sm-5">
+                <p class="attribut">Mots clés producteurs</p>
+            </div>
+            <div class="content-col col-xl-9 col-lg-7 col-md-7 col-sm-7 ">
+                <div class="content">        <div class="read-more" data-more="Afficher plus" data-less="Afficher moins"><a href="/search/results?target=controlledAccessProducer&amp;keyword=Pingon%20de%20Prangin%20%28famille%29" rel="noopener noreferrer" target="_blank" title='Rechercher "Pingon de Prangin (famille)"'>Pingon de Prangin (famille)</a></div>
+</div>
+            </div>
+        </div>
+    
+
+
+        
+                                                            
+    
+
+        
+                                                            
+    
+
+        
+                                                            
+    
+
+
+    </div>
+        </div>
+            </div>
+</section>
+    
+<section class="notice-info notice-1">
+    <div class="intitup
+        collapsed                " data-target="#notice1"
+        data-toggle="collapse"        aria-expanded="true">
+
+                    <h2>    Titres personnels de Gaspard de Pingon.
+</h2>
+            </div>
+    <div class="clearfix detail collapse-await " id="notice1" aria-expanded="true">
+        <div class="groups">
+            
+    <div class="group">
+                
+            <div class="row ">
+            <div class="attribut-col col-xl-3 col-lg-5 col-md-5 col-sm-5">
+                <p class="attribut">Cote/Cotes extrêmes</p>
+            </div>
+            <div class="content-col col-xl-9 col-lg-7 col-md-7 col-sm-7 ">
+                <div class="content">        <div class="read-more" data-more="Afficher plus" data-less="Afficher moins">1E2328-1E2332</div>
+</div>
+            </div>
+        </div>
+    
+
+                                            
+    
+
+                                                                
+            <div class="row ">
+            <div class="attribut-col col-xl-3 col-lg-5 col-md-5 col-sm-5">
+                <p class="attribut">Date</p>
+            </div>
+            <div class="content-col col-xl-9 col-lg-7 col-md-7 col-sm-7 ">
+                <div class="content">        <div class="read-more" data-more="Afficher plus" data-less="Afficher moins"><span>1420-1780</span></div>
+</div>
+            </div>
+        </div>
+    
+
+
+                
+    
+
+
+                
+    
+
+
+                            
+    
+
+    
+                    
+    
+
+
+                    
+    
+
+
+                    
+    
+
+
+
+                            
+    
+
+    
+                    
+    
+
+
+                    
+    
+
+
+
+                            
+    
+
+    
+                            
+    
+
+    
+    </div>
+
+
+
+
+
+
+
+
+
+
+
+
+        </div>
+            </div>
+</section>
+
+<section class="notice-info notice-0">
+    <div class="intitup
+                        " data-target="#notice0"
+        data-toggle="collapse"        aria-expanded="true">
+
+                    <h2>    Titres de famille.
+</h2>
+            </div>
+    <div class="clearfix detail collapse-await show" id="notice0" aria-expanded="true">
+        <div class="groups">
+            
+    <div class="group">
+                
+            <div class="row ">
+            <div class="attribut-col col-xl-3 col-lg-5 col-md-5 col-sm-5">
+                <p class="attribut">Cote/Cotes extrêmes</p>
+            </div>
+            <div class="content-col col-xl-9 col-lg-7 col-md-7 col-sm-7 ">
+                <div class="content">        <div class="read-more" data-more="Afficher plus" data-less="Afficher moins">1E2328</div>
+</div>
+            </div>
+        </div>
+    
+
+                                            
+    
+
+                                                                
+            <div class="row ">
+            <div class="attribut-col col-xl-3 col-lg-5 col-md-5 col-sm-5">
+                <p class="attribut">Date</p>
+            </div>
+            <div class="content-col col-xl-9 col-lg-7 col-md-7 col-sm-7 ">
+                <div class="content">        <div class="read-more" data-more="Afficher plus" data-less="Afficher moins"><span>1420-1789</span></div>
+</div>
+            </div>
+        </div>
+    
+
+
+                
+    
+
+
+                
+    
+
+
+                            
+    
+
+    
+                    
+    
+
+
+                    
+    
+
+
+                    
+    
+
+
+
+                            
+    
+
+    
+                    
+    
+
+
+                    
+    
+
+
+
+                            
+    
+
+    
+                            
+    
+
+    
+    </div>
+
+
+
+
+    <div class="group">
+                                                    
+            <div class="row ">
+            <div class="attribut-col col-xl-3 col-lg-5 col-md-5 col-sm-5">
+                <p class="attribut">Présentation du contenu</p>
+            </div>
+            <div class="content-col col-xl-9 col-lg-7 col-md-7 col-sm-7 ">
+                <div class="content">        <div class="read-more" data-more="Afficher plus" data-less="Afficher moins"><p>Reconnaissance de plusieurs terres passée par François de Pingon ou Pierre de Pingon, son père, du lieu d'Aranc (Bugey), tant en son nom qu'en celui de son neveu Pierre, secrétaire ducal de Savoie, au profit de noble Jean Caron ; testament de noble François de Pingon, d'Aranc, fils de Pierre de Pingon, damoiseau, par lequel, après avoir fait des legs à noble Pierre de Pingon, secrétaire ducal de Savoie, son neveu, et à Jean de Pingon, son frère, il nomme pour son héritier universel Antoine de Pingon, son fils (1424) ; vente passée par Benoît Blanc, dit Barbier, laboureur d'Aranc, au profit de noble Benoît de Pingon, fils de feu noble Claude de Pingon, d'un curtil situé audit lieu ; d'un pré appelé « de Salagnye ; » d'une demi-sétive de pré appelé « de la Baratonière, » pour le prix de 87 livres tournois ; une seconde copie collationnée ; note non signée énumérant les « titres qui regardent la maison de Pingon, dont les originaux sont aux archives de la Chambre des comptes de Turin ; » extrait de l'acte baptistaire de Claude-Antoine, fils de Jean-Baptiste de Pingon et de Françoise Leschenard, par le curé d'Etrépigney en Franche-Comté (1698) ; contrat de mariage de messire Aimé-Vincent-Gaspard de Pingon, chevalier, cornette au régiment des dragons du roi de Sardaigne, chevalier des SS. Maurice et Lazare, seigneur de Pingon en Savoie, de Marlioz en Genevois, de Prangin en Bugey, etc., fils de feu messire Hiacynthe de Pingon, chevalier, comte de Sallenôves, et de dame Louise-Catherine de Malyvert, avec dame Marie-Catherine de Bernard de Montessus, « chanoinesse non professe du chapitre royal de Migette en Franche-Comté, » fille de messire Charles-François de Bernard de Montessus de Rully, et de dame Marie-Ferdinande-Agathange de Vauldrey (1773) ; extrait mortuaire de messire Augustin de Pingon, chanoine de Lagnieu en Bugey ; « généalogie de la maison de Pingon établie à Dôle en Franche-Comté, fondatrice de la chapelle d'Aranc ; » acte sous seing privé portant acquisition d'une prestation de 40 mesures de froment et de 60 mesures d'avoine, par Aimé-Vincent-Gaspard de Pingon, comte de Sallenôves, chevalier des SS. Maurice et Lazare, capitaine dans la légion des campements à cheval du roi de Sardaigne, seigneur de Pingon, Marlioz, Prangin, etc., de messire Guy-Balthasar, marquis de Meximieux, pour le prix de 5,500 livres.</p></div>
+</div>
+            </div>
+        </div>
+    
+
+    
+            
+                            
+    
+
+    
+                            
+    
+
+    
+                            
+    
+
+    
+    </div>
+
+
+
+
+
+
+
+
+        </div>
+                                <div class="record-actions">
+    </div>
+    
+            </div>
+</section>
+
+    </div>
+</section>
+
+            </div>
+
+        </main>
+
+        <div id="scrollup-anchor">
+            <a href="#page-top" id="scrollup" class="no-print" title="Revenir en haut de la page">
+                <i class="fa fa-angle-up" aria-hidden="true"></i>
+                <span class="sr-only">Revenir en haut de la page</span>
+            </a>
+        </div>
+
+                        
+    <footer id="footer" role="contentinfo">
+                                                            
+                                <div class="container default">
+        <div class="row">
+                            <div class="header-footer-col col-md-3 col-lg-2 header-footer-align-right">
+                    
+                    
+    <a href="https://www.rhone.fr/"
+                             rel="noopener noreferrer"            target="_blank"
+            >
+            <img
+        src="/assets/src/application/Custom/assets/static/front/img/icono-logo/logo-footer.a50a081c2743632f84fb79836590123a.png"
+        title="Site du département du Rhône"        alt="Site du département du Rhône"    />
+
+    </a>
+                </div>
+                            <div class="header-footer-col col-md-3 col-lg-2 header-footer-align-center">
+                    
+                    
+    <a href="https://www.grandlyon.com/"
+                             rel="noopener noreferrer"            target="_blank"
+            >
+            <img
+        src="/assets/src/application/Custom/assets/static/front/img/icono-logo/logo-grand-lyon.2445ea4d25682540191da6fe281a8277.svg"
+        title="Site de la métropole de Lyon"        alt="Site de la métropole de Lyon"    />
+
+    </a>
+                </div>
+                            <div class="header-footer-col col-md-3 col-lg-2 header-footer-align-left">
+                                            <span class="heading">CONTACT</span>
+                    
+                    <p>
+    <p class="mb-0">
+        <i class="fa fa-phone" aria-label="Téléphone" aria-hidden="true"></i>
+        <span class="sr-only">Numéro de téléphone</span>
+        04 72 35 35 00
+    </p>
+    <p class="mt-0">
+        <i class="fa fa-envelope" aria-label="Courriel" aria-hidden="true"></i>
+        <span class="sr-only">Courriel des archives départementales du Rhône</span>
+        archives@rhone.fr
+    </p>
+    <div class="mt-3">
+        <p class="mb-0">34 rue du général Mouton-Duvernet</p>
+        <p class="mb-0">69003 Lyon</p>
+    </div>
+</p>
+<p class="mt-4">
+    <a class="btn" href="/page/ecrivez-nous" title="ÉCRIVEZ-NOUS">ÉCRIVEZ-NOUS</a>
+</p>
+
+                </div>
+                            <div class="header-footer-col col-md-3 col-lg-2 header-footer-align-left">
+                                            <span class="heading">HORAIRES D&#039;OUVERTURE</span>
+                    
+                    <p>
+    Du mardi au vendredi de 8h30 à 17h et le jeudi jusqu'à 18h (hors vacances scolaires)
+    <span class="heading mt-4">SUIVEZ-NOUS</span>
+    <ul class="links">
+        <li>
+            <ul class="icon-list">
+                <li class="link icon-only">
+                    <a href="https://www.facebook.com/Archives69/" title="Page Facebook des Archives" target="_blank">
+                        <i class="nf nf-facebook-square nf-2x" aria-hidden="true"></i>
+                    </a>
+                </li>
+                <li class="link icon-only">
+                    <a href="https://www.youtube.com/channel/UCVXisPAtRorOzafc2l8vt4A" title="Page Youtube des Archives" target="_blank">
+                        <i class="nf nf-youtube-square nf-2x" aria-hidden="true"></i>
+                    </a>
+                </li>
+                <li class="link icon-only">
+                    <a href="https://www.instagram.com/archives_rhone_metropole/" title="Page Instagram des Archives" target="_blank">
+                        <i class="nf nf-instagram-square nf-2x" aria-hidden="true"></i>
+                    </a>
+                </li>
+            </ul>
+        </li>
+    </ul>
+</p>
+                </div>
+                            <div class="header-footer-col col-md-3 col-lg-2 header-footer-align-left">
+                                            <span class="heading">INFORMATIONS</span>
+                    
+                    <ul class="links">
+            <li class="link
+">
+    </li>
+            <li class="link
+">
+        <a href="/page/conditions-generales-d-utilisation"
+         title="Conditions Générales d&#039;Utilisation"                      rel="noopener noreferrer"            target="_blank"
+            >
+                            Conditions Générales d&#039;Utilisation
+            </a>
+    </li>
+            <li class="link
+">
+        <a href="/page/conditions-generales-d-utilisation"
+         title="Mentions légales"                      rel="noopener noreferrer"            target="_blank"
+            >
+                            Mentions légales
+            </a>
+    </li>
+            <li class="link
+">
+        <a href="/page/conditions-generales-d-utilisation"
+         title="Politique de confidentialité"             >
+                            Politique de confidentialité
+            </a>
+    </li>
+            <li class="link
+">
+    </li>
+            <li class="link
+">
+        <a href="/page/credits"
+         title="Crédits"                      rel="noopener noreferrer"            target="_blank"
+            >
+                            Crédits
+            </a>
+    </li>
+            <li class="link
+">
+    </li>
+    </ul>
+                </div>
+                            <div class="header-footer-col col-md-3 col-lg-2 header-footer-align-left">
+                                            <span class="heading">LETTRE D&#039;INFORMATION</span>
+                    
+                    <p>
+    <a
+        class="btn"
+        href="https://cloud1.eudonet.com/app/frm?tok=975064D5&cs=tcq6T0WAElGgKwKCcwT7U1CC3W349MgD&p=844ny_LauGGUb_TK9O4eL_Q8D8nf1DAihovEA7uHRe8%3d"
+        target="_blank"
+    >
+        INSCRIVEZ-VOUS
+    </a>
+</p>
+                </div>
+                    </div>
+    </div>
+
+                                    </footer>
+        
+                                    <script src="/assets/common.9810116a885a90cd2023.js"></script>
+                            <script src="/assets/vendor.front.043e0bca4791c29015a5.js"></script>
+                            <script src="/assets/front.e91c23dd8041d77f860b.js"></script>
+                    
+        <div id="rgpd-infos"
+     class="disclaimer"
+     >
+    <div class="text">
+        <p>
+            Ce site utilise des <span lang="en">cookies</span> techniques nécessaires à son bon fonctionnement. Ils ne contiennent aucune donnée personnelle et sont exemptés de consentements (Article 82 de la loi Informatique et Libertés).
+        </p>
+        <p>
+                            Vous pouvez consulter les conditions générales d’utilisation sur le lien ci-dessous.
+                    </p>
+    </div>
+    <div class="buttons">
+                                    <a href="/page/conditions-generales-d-utilisation" rel="noopener noreferrer" target="_blank" class="btn btn-secondary" title="En savoir plus sur les conditions générales d&#039;utilisation">
+            En savoir plus
+        </a>
+        <button type="button" class="btn btn-primary" id="rgpd-infos-understand">J&#039;ai compris</button>
+    </div>
+
+</div>
+        
+    </body>
+</html>

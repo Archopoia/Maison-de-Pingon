@@ -1,0 +1,32 @@
+# Extrait — Mathieu de Goussancourt, Martyrologe des chevaliers de Malte, 1643
+
+Citation : Internet Archive, identifiant `bub_gb_-IwL8ntNeU8C`
+URL : https://archive.org/details/bub_gb_-IwL8ntNeU8C
+Texte OCR (djvu) relu le 22 décembre 2026. Les fautes d’OCR sont laissées ; restitution entre crochets.
+
+## Catalogue des auteurs (entrée Pinconius)
+
+OCR :
+  Pinconius , Inclitorum Saxonix , Sabaudiar , Principtim Arbor GcnùLiua. Portoit d'azur à vne falcc
+  d'or Se deux girons d argent, vnen chef l'autre en poinûe.
+
+Restitution :
+  Pinconius, Inclitorum Saxoniae, Sabaudiae, Principum Arbor Gentilitia. Portait d’azur à une fasce
+  d’or et deux girons d’argent, l’un en chef, l’autre en pointe.
+
+Lecture : l’auteur de l’Arbor gentilitia est nommé Pinconius — forme latine avec c de Pingon —
+soit Emmanuel-Philibert de Pingon. Les armes décrites sont celles de la branche savoisienne
+(d’azur à une fasce d’or, brisée de deux pointes / girons d’argent).
+
+## Entrée Pingon (chevalier Antoine) — déjà sur le site
+
+OCR (martyrologe) :
+  PINGON.
+  FRERE Antoine Pingon de la langue d' Auuergnc …
+
+Voir fiches `antoine-malte-1549` et Archive · Notes. Ne pas dupliquer ; lier.
+
+## Remarque
+
+Pinconius / Pincon / Pinconus / Pinconio : verser au catalogue des variantes
+(pieces/sources/variantes-nom-pingon-2026-12-22.md). Sur les pages publiques : règle 9 AGENTS.md.

@@ -1,11 +1,13 @@
 # Sources PDF / articles - catalogue
 
-Mise à jour : 22 déc. 2026 - Antoine-Louis / Espagne ; note Pingón ; Claude-Eugène Catalogne.
+Mise à jour : 22 déc. 2026 - Henry d’Aix (preuves 1244–1256) ; Pinconius / Goussancourt ; Antoine-Louis / Espagne.
 
 ## Colligés (notes dans ce dossier)
 
 | Source | Lien | Note locale |
 |--------|------|-------------|
+| Henry d’Aix — ancestralité et preuves contemporaines, 22 XII 2026 | Histoire `#antiquite` ; Chapitres `#aix-xiiie` ; Pièces `#aix-xiiie` ; arbre Bertrand, Pierre, Oraison | [`dig-henry-aix-ancestry-2026-12-22.md`](dig-henry-aix-ancestry-2026-12-22.md) · bundle [`henry-investigation-2026-12-22/`](henry-investigation-2026-12-22/) · variantes [`variantes-nom-pingon-2026-12-22.md`](variantes-nom-pingon-2026-12-22.md) · lieux [`lieux-henry-aix-2026-12-22.md`](lieux-henry-aix-2026-12-22.md). Saint-Victor 948/1035 ; AA. 1 / 1256 ; Grimoardus Conques ; Pingonis Sion–Genève ; Pinconius 1643. |
+| Goussancourt 1643 — Pinconius / Arbor | Archive `#armoiries` · extrait OCR | [`extraits/goussancourt-1643-pinconius-ocr.txt`](extraits/goussancourt-1643-pinconius-ocr.txt). IA `bub_gb_-IwL8ntNeU8C`. Relier [`pincon-pinzon-pinson-pingon-2026-12-22.md`](pincon-pinzon-pinson-pingon-2026-12-22.md). |
 | Pinçón / Pinzón / Pinson (noms voisins), 22 XII 2026 | Journal agent `#alias-pigoz` ; agent-only | [`pincon-pinzon-pinson-pingon-2026-12-22.md`](pincon-pinzon-pinson-pingon-2026-12-22.md). Aucun lien documenté avec la maison ni les Pignone. *Pinconius* (Goussancourt 1643) = Emmanuel-Philibert ; OCR Pinçon/Pinson → Pingon. À côté de la note Pingón Espagne. |
 | Pingón en Espagne et en Amérique latine, 22 XII 2026 | Archive `#notes` / `#toponymie` ; arbre Antoine-Louis, Claude-Eugène | [`pingon-espagne-amerique-latine-2026-12-22.md`](pingon-espagne-amerique-latine-2026-12-22.md). INE, Forebears, Porto Rico indexés ; toponymes asturiens ; piège Pinçón / Pinzón. Maison : service et voyage vers l’Espagne (mémoire 27-23). Pas de filiation documentée hors maison. |
 | Antoine-Louis de Pingon (La Motte) + postérité, 22 XII 2026 | Arbre `savoy` ; `#antoine-louis-pingon` | Mémoire Cusy f. 197r–198v ([transcription](guichenon-h97-transcription-2026-12-14.md)). Lieutenant-colonel du régiment de Savoie pour le roi d’Espagne ; Isabelle d’Esprard ; Victor-Amédée. Claude-Eugène : Catalogne / Lérida, voyage d’Espagne. |

@@ -1,0 +1,639 @@
+import {
+  BulletList,
+  Callout,
+  Diagram,
+  Divider,
+  Grid,
+  Image,
+  LinkCards,
+  Properties,
+  Quote,
+  Rows,
+  Section,
+  Segmented,
+  Steps,
+  Table,
+  TableOfContents,
+  Text,
+  Page,
+  useState,
+} from "grok/canvas";
+
+type EvidenceCategory = "all" | "primary" | "secondary" | "negative";
+
+interface EvidenceItem {
+  person: string;
+  date: string;
+  place: string;
+  source: string;
+  spelling: string;
+  confidence: "Primary contemporary" | "Early modern / secondary" | "Negative check" | "Plausible / uncorroborated";
+  category: Exclude<EvidenceCategory, "all">;
+  tone?: "success" | "warning" | "danger";
+}
+
+const EVIDENCE: EvidenceItem[] = [
+  {
+    person: "Giraldus de Auraiso (Oraison lineage)",
+    date: "11th–12th c.",
+    place: "Provence (Marseille / Haute-Provence)",
+    source: "Cartulaire de l'abbaye de Saint-Victor de Marseille, t. II (Guérard, 1857), p. 318 — primary text checked",
+    spelling: "Auraiso",
+    confidence: "Primary contemporary",
+    category: "primary",
+    tone: "success",
+  },
+  {
+    person: "Hugues d'Oraison & Laidette de la Tour (parents of Guillaume)",
+    date: "c. 1160–1200",
+    place: "Oraison & Clumanc (Haute-Provence)",
+    source: "Artefeuil (1757); Jean Gallian, Généalogie d'Oraison — secondary compilation",
+    spelling: "d'Oraison",
+    confidence: "Early modern / secondary",
+    category: "secondary",
+  },
+  {
+    person: "Guillaume d'Oraison, seigneur d'Oraison & de Clumans",
+    date: "b. c. 1190, fl. 1215–1245",
+    place: "Oraison / Clumanc (dioc. Riez / Digne)",
+    source: "Artefeuil; Gallian (Oraison p1a.pdf); father of Imbert d'Oraison (m. Garsende de Castellane 1255) — secondary",
+    spelling: "d'Oraison / de Auraiso",
+    confidence: "Early modern / secondary",
+    category: "secondary",
+  },
+  {
+    person: "Henry de Pingon, chevalier & citoyen d'Aix",
+    date: "1225 (citoyen), 23 Jul 1239 (m. Catherine d'Oraison), Oct 1253 (will)",
+    place: "Aix-en-Provence (Aquis)",
+    source: "BU Médecine Montpellier, fonds Guichenon H 97, pièce 27-23, f. 175r (c. 1660); Arrêt de Turin (19 Jan 1779) — family/judicial copy; 13th-c. original not yet located",
+    spelling: "de Pingon",
+    confidence: "Early modern / secondary",
+    category: "secondary",
+    tone: "warning",
+  },
+  {
+    person: "Catherine d'Oraison (wife of Henry; dau. of Guillaume)",
+    date: "23 Jul 1239 (dotal contract at Aix)",
+    place: "Aix-en-Provence",
+    source: "Guichenon H 97, pièce 27-23 (c. 1660) — attested only in Pingon papers; absent from printed Oraison trees (where Guillaume's wife is 'N.')",
+    spelling: "d'Oraison",
+    confidence: "Plausible / uncorroborated",
+    category: "secondary",
+    tone: "warning",
+  },
+  {
+    person: "Brother Stephen and Bertrand de Picono (witnesses?), or brother Stephen Bertrand de Picono",
+    date: "16 Jun 1244",
+    place: "Aix-en-Provence, house of the advocate Valentinus",
+    source: "Saint-Victor cartulary, t. II, no. 948, p. 385; manuscript AD13 H(1) 630 (Petit cartulaire), f. 125r, checked: 'in presencia et testimonio fratris stephani . bertrandi . de picono . magistri bernardi prioris sancti cervi'. The manuscript puts a point after Stephani, after Bertrandi and after Picono, so it may be two witnesses (brother Stephen, and Bertrand de Picono); Guérard's index lists only 'Bertrandus de', so one witness is also possible. Not settled.",
+    spelling: "de Picono",
+    confidence: "Primary contemporary",
+    category: "primary",
+    tone: "success",
+  },
+  {
+    person: "Bertrand de Pigone, canon (chapter not named)",
+    date: "1246 (submission 10 Aug; boundary award witnessed 12 Sep)",
+    place: "Near the church of Saint-Sauveur (boundary church between Bersa and Castrum Regale, Saint-Maximin area, Var)",
+    source: "Saint-Victor cartulary, t. II, no. 1035, p. 500: 'Bertrandi de Pigone canonici'. Index: 'Picono vel Pigone (Bertrandus de). 948, 1035', so the editor treats him as the same Bertrand as in no. 948. Kinship with Henry or Pierre de Pigon is not documented.",
+    spelling: "de Pigone",
+    confidence: "Primary contemporary",
+    category: "primary",
+    tone: "success",
+  },
+  {
+    person: "Li Picont / Picon, tenant owing vineyard-guard dues",
+    date: "1252 inquiry",
+    place: "Saint-Maximin (Var)",
+    source: "Baratier, Enquêtes de Charles Ier d'Anjou, no. 358: a peasant byname ('Li Picont', 'Picon'), not a 'de' surname. No link to the Aix family shown.",
+    spelling: "Picont / Picon",
+    confidence: "Primary contemporary",
+    category: "primary",
+  },
+  {
+    person: "Pierre de Pigon (Petrus de Pigono), syndic of Aix",
+    date: "24 Sep 1256",
+    place: "Aix-en-Provence (Aquis)",
+    source: "AM Aix-en-Provence, Série AA, AA. 1 (Livre de la Chaîne / Liber Catene), fol. 31 (also AD13 B 1402) — primary archival text verified via Raimbault inventory",
+    spelling: "de Pigon / de Pigono",
+    confidence: "Primary contemporary",
+    category: "primary",
+    tone: "success",
+  },
+  {
+    person: "Jacques d'Oraison (Jacobus de Auraiso), co-lord of Oraison",
+    date: "4–7 Mar 1264 / 1265",
+    place: "Oraison (Auraiso)",
+    source: "AD13 B 363; Baratier, Enquêtes de Charles Ier d'Anjou (1252 & 1278), pp. 74, 107 — primary text checked",
+    spelling: "de Auraiso / d'Oraison",
+    confidence: "Primary contemporary",
+    category: "primary",
+    tone: "success",
+  },
+  {
+    person: "AD Rhône Pingon de Prangin fonds: start date 1276 belongs to the priory of Bard, not to the family",
+    date: "1276 (fonds span 1276–1790)",
+    place: "Priory of Bard (Forez); family papers from Aranc (Bugey)",
+    source: "AD Rhône inventory of 1E: 1276 is the start of 1E2342 'Droit de sépulture' (1276–1496), burial-rights acts of the priory of Bard in Forez, a benefice later held by canon Gaspard de Pingon; no Pingon is named in its description. Family titles (1E2328) are dated 1420–1789, the earliest dated item being the 1424 will of François de Pingon of Aranc. Not an attestation of the Pingon family in 1276.",
+    spelling: "Pingon",
+    confidence: "Negative check",
+    category: "negative",
+    tone: "danger",
+  },
+  {
+    person: "Jean de Pingon (inventoried letters)",
+    date: "1295",
+    place: "Aix-en-Provence",
+    source: "Guichenon H 97 / Arrêt de Turin (1779) — secondary mention; original not located",
+    spelling: "de Pingon",
+    confidence: "Early modern / secondary",
+    category: "secondary",
+  },
+  {
+    person: "Humbert de Pingon, canon of Saint-Paul of Lyon",
+    date: "7 Dec 1307",
+    place: "Lyon / Bugey",
+    source: "Maison de Pingon monograph; Polyptyque / Cartulaire de Saint-Paul de Lyon — contemporary Bugey-Lyonnais attestation",
+    spelling: "de Pingon / de Pingone",
+    confidence: "Primary contemporary",
+    category: "primary",
+    tone: "success",
+  },
+  {
+    person: "Bermond de Pingon, chevalier & consul d'Aix",
+    date: "23 Jul 1332 (reconnaissance, not. Equessery)",
+    place: "Aix-en-Provence",
+    source: "Guichenon H 97, f. 177v; Arrêt de Turin (1779); 1560 plaque (Louis Ier as 'abnepos') — secondary copy; AD13 pre-1361 minutes unindexed online",
+    spelling: "de Pingon",
+    confidence: "Early modern / secondary",
+    category: "secondary",
+  },
+  {
+    person: "Guillaume de Pingon, archdeacon of Orange & royal chancellor",
+    date: "1333",
+    place: "Orange / Provence / Savoy / Bohemia / Naples",
+    source: "César de Nostredame (1614, p. 360); Guichenon (Histoire de Savoie); Arrêt de Turin (1779) — printed early modern sources",
+    spelling: "de Pingon",
+    confidence: "Early modern / secondary",
+    category: "secondary",
+  },
+  {
+    person: "Louis & Peyret de Pingon (sons of Bermond)",
+    date: "9 Jan 1337 (sale, not. Germi)",
+    place: "Aix-en-Provence",
+    source: "Arrêt de Turin (1779) — secondary copy; AD13 pre-1361 minutes unindexed online",
+    spelling: "de Pingon",
+    confidence: "Early modern / secondary",
+    category: "secondary",
+  },
+  {
+    person: "Blacas de Pigon / de Pigono, damoiseau of Aix",
+    date: "28 Jul 1337 & 19 Feb 1348",
+    place: "Aix-en-Provence (rue Rifle-Rafle circle)",
+    source: "AM Aix AA. 1, fol. 75v (28 Jul 1337 acquittal); Roux-Alphéran, Les Rues d'Aix, t. I (19 Feb 1348 oath of Queen Jeanne) — primary archival records verified",
+    spelling: "de Pigon / de Pigono",
+    confidence: "Primary contemporary",
+    category: "primary",
+    tone: "success",
+  },
+  {
+    person: "Antoinette de Pigono ou Pingon (m. Guillaume d'Arbaud)",
+    date: "fl. 1389–1400",
+    place: "Aix-en-Provence / Aups",
+    source: "Artefeuil, Histoire héroïque de la noblesse de Provence, t. I (1757), pp. 46–47 — secondary citing Aups notarial acts (1389–1400)",
+    spelling: "de Pigono ou Pingon",
+    confidence: "Early modern / secondary",
+    category: "secondary",
+  },
+  {
+    person: "Catherine de Pigono (dau. of noble N. de Pigono, Maître Rational)",
+    date: "7 Sep 1434 (m. Jacques Duranty, 1er syndic d'Aix 1451)",
+    place: "Aix-en-Provence",
+    source: "Artefeuil, t. I, pp. 550–551 — secondary citing Aix marriage contract",
+    spelling: "de Pigono",
+    confidence: "Early modern / secondary",
+    category: "secondary",
+  },
+  {
+    person: "Jean de Pigono (Johanni de Pigono), nobilis vir & archivarius regius",
+    date: "26 Jul 1442",
+    place: "Aix-en-Provence / Marseille",
+    source: "Gallia Christiana Novissima, t. II (Marseille), col. 745, citing AD13 Reg. Dosit, fol. 294 — primary Latin text verified",
+    spelling: "de Pigono",
+    confidence: "Primary contemporary",
+    category: "primary",
+    tone: "success",
+  },
+  {
+    person: "Pre-1244 Pingon / Pigon / Picono / Pigone / Bigon in the downloaded printed sources",
+    date: "before 1244",
+    place: "Provence, Marseille, Arles, Aix, Lérins, Savigny, Royal Trésor, Geneva, Valais, Turin",
+    source: "Correction: the earlier statement that Saint-Victor vol. 2 had no pre-1256 mention was wrong. Re-search of all downloaded texts under Picono, Picon, Picone, Pigone, Pigonis, Pigo, Pingonis, Pingone and OCR-garbled forms found no mention of the name before 1244. Before 1256 there are only the 1244 and 1246 Bertrand entries above and the 1252 Saint-Maximin byname. Nothing earlier than 1225 names Henry, his parents or his siblings.",
+    spelling: "All variants",
+    confidence: "Negative check",
+    category: "negative",
+    tone: "danger",
+  },
+  {
+    person: "Grimoardus de Pigon / de Picon, witness",
+    date: "Apr 1074–1087 (no. 52); 1076 (no. 53)",
+    place: "Agenais / Périgord (Dordogne valley); Conques abbey charters",
+    source: "Cartulaire de Conques (Desjardins, 1879), nos. 52–53; geographical index identifies Picon as a place, commune of Eynesse (Gironde). A western place-name surname, no link to Aix.",
+    spelling: "de Pigon / de Picon",
+    confidence: "Primary contemporary",
+    category: "primary",
+  },
+  {
+    person: "Humbertus Pingonis, co-notary",
+    date: "31 Aug 1446",
+    place: "Sion (Sedunum), castle of the Majorie",
+    source: "Archiv für schweizerische Geschichte, vol. 2, treaty between Duke Louis of Savoy and Bern and the bishop, chapter and people of Valais: 'Et me vero Humberto Pingonis cum notario supra scripto'. 15th century, Valais; no link to Aix shown.",
+    spelling: "Pingonis",
+    confidence: "Primary contemporary",
+    category: "primary",
+  },
+  {
+    person: "Widow of Petrus Pingonis, heir of Guillermus de Boulo",
+    date: "1477",
+    place: "Geneva, faubourg, parish of Saint-Léger",
+    source: "MDG, in-4°, vol. 5 (cadastre of the Geneva suburbs, 1477): 'Bouloz (de), Guillermi heredes, videlicet relicta Petri Pingonis'. Late and Genevan; no link to Aix shown.",
+    spelling: "Pingonis",
+    confidence: "Primary contemporary",
+    category: "primary",
+  },
+  {
+    person: "Amedeus, son of the late Donatus Pingonis, weaver",
+    date: "13 Jan 1515 (council session)",
+    place: "Geneva; from Saint-Félix in the Albanais (Haute-Savoie)",
+    source: "Registres du Conseil de Genève, vol. 8, p. 13: admitted burgess for 8 florins, parish of Saint-Victor. 16th-century artisan; no link to Aix shown.",
+    spelling: "Pingonis",
+    confidence: "Primary contemporary",
+    category: "primary",
+  },
+];
+
+const PLACE_ROWS: string[][] = [
+  ["Aix-en-Provence", "Aquae Sextiae, Aquis, Aquis Sextiis", "Ays, Ais, Aix", "Souche of Henry (1225), Pierre de Pigon (1256), Blacas de Pigono (1337/1348); rue Rifle-Rafle; Dominican church (Prêcheurs / Saint-Pierre-Martyr); Pigonnet; hameau des Pigons (Aix–Éguilles boundary)"],
+  ["Provence", "Provincia, Comitatus Provinciae", "Proenza, Prouvenço", "County of Provence (House of Barcelona to 1245; House of Anjou from 1246); primary theatre of 13th–15th c. de Pigon / de Pigono"],
+  ["Oraison & Clumanc", "Auraiso, Castrum d'Auraisono, Aurayono, Auraysono", "Oraison, Orazon, Auraison", "Diocese of Riez / Haute-Provence (04); seat of Hugues, Guillaume (b. ~1190), Imbert, and Jacques d'Oraison (1264)"],
+  ["Aranc (Bugey)", "Aranco, Arencho, Haranc", "Aranc, Haranc, Arenc", "Ain (Bugey); documented cradle of the Bugiste-Savoyard Pingon (1424 will of François; AD Rhône 1E2328–1E2397, 1276–1790; Pingon family chapel)"],
+  ["Poncin (Bugey)", "Poncieto, Poncino", "Poncin, Pencin", "Ain (Bugey); notarial base of Pierre de Pingon (ducal secretary 1448), Jeanne Bolomier (1406), Simondus 'de Poncieto' (1465)"],
+  ["Prangin (Bugey) vs. Prangins (Vaud)", "Prangino (Vaud); Prangin (Bugey)", "Prangin, Prengin, Pringins", "Important distinction: AD Rhône 1E2328 styles the family 'seigneur de Pingon en Savoie et de Prangin en Bugey' — distinct from the Cossonay/Prangins barony in Pays de Vaud (1142–1394)"],
+  ["La Motte-Servolex & Pingon (Savoie)", "Mota, Pingon", "La Motte, château de Pingon", "Mandement of Chambéry; fief & maison-forte 'Pingon' held by Louis II (~1522), birthplace of Antoine (Malta proofs 1548–49)"],
+  ["Chambéry & Cusy (Savoie)", "Camberiacum, Cusiacum", "Chambéry, Cusy, Cusiano", "Ducal capital (Emmanuel-Philibert born 1525, rue de la Grenaterie; Saint-Dominique chapel) and barony/château of Cusy (Saint-Georges chapel)"],
+  ["Turin & Piedmont", "Augusta Taurinorum, Taurinum, Pedemontium", "Turin, Torino, Piemonte", "Savoyard court from 1563; burial/death of Emmanuel-Philibert (1582); AST archives & 1779 Chambre des Comptes Arrêt"],
+  ["Orange, Marseille, Arles, Lyon", "Arausio, Massilia, Arelate, Lugdunum", "Orange, Marseille, Arles, Lyon", "Guillaume archdeacon of Orange (1333); Jean de Pigono in Marseille/Aix register (1442); Humbert canon of Saint-Paul de Lyon (1307); Arles epigraphy"],
+  ["Pignone (Liguria) & Naples", "Pignone (Val di Vara, 1149)", "Pignone", "Liguria pieve attested 1149 (Fieschi/Genoa 1252–1276) and Pignone of Naples: homonymous Italian lines, no documentary link to Aix or Savoy"],
+];
+
+const SPELLING_ROWS: string[][] = [
+  ["de Pingon / Pingon", "French / Savoyard (15th–18th c.)", "Dominant in Bugey, Savoy, Guichenon H 97, and 1779 Arrêt; earliest Bugey/Lyon form: Humbert de Pingon (1307)."],
+  ["de Pigon / de Pigono / Pigoni", "Latin & Occitan/Provençal (13th–15th c.)", "ACTUAL medieval Aix spelling in primary archives: Pierre de Pigon (1256), Blacas de Pigon/Pigono (1337, 1348), Antoinette (1389–1400), Catherine (1434), Jean de Pigono (1442)."],
+  ["Pingone / Pingonius / Pingonus", "Italian & Humanist Latin (16th c.)", "Used by Philibert Pingone (1525–1582) in Turin and Treccani; humanist Latinization of Pingon."],
+  ["Pigonus / Pigo / de Pingone / Pingonis", "Medieval Latin (11th–14th c.)", "Saint-Victor vol. 2 has 'de Picono' (1244, Aix) and 'de Pigone' (1246) for the canon Bertrand; the 1252 inquiry has the byname 'Picont / Picon' at Saint-Maximin. No earlier Provençal hit found."],
+  ["Pignon / Pinione", "French / Latin variant", "Searched across all corpora; appears as unrelated common noun ('pignon') or Laurent Pignon (bishop of Auxerre, 15th c.), not Aix nobility."],
+  ["de Picono / Picon / Piconum", "Medieval Latin (13th c.) & place names", "Missed in the first pass. 'de Picono' (1244) is equated by Guérard's index with 'de Pigone' (1246), both for Bertrand. The same index lists 'Piconum, Pigo, Bégon', commune de la Selve (Aveyron), but no charter in the volume uses that place name, and nothing ties it to Bertrand. Conques identifies 'Picon' as Eynesse (Gironde), the place of Grimoardus de Pigon (11th c.)."],
+  ["Pingonis", "Medieval Latin genitive (15th–16th c.)", "Humbertus Pingonis, notary at Sion (1446); the widow of Petrus Pingonis at Geneva (1477); Amedeus son of Donatus Pingonis, weaver from the Albanais, Geneva (1515). All late and far from Aix; no link shown."],
+  ["Pignone", "Italian (Liguria & Naples)", "1149 Ligurian toponym (Val di Vara) and Neapolitan noble house; confirmed parallel/unrelated dossier."],
+  ["Bigon / Bigone / Bigo", "Carolingian / Burgundian / Italian", "9th-c. Count Bègues (Bigonem amatum, Ermold le Noir) and modern Italian surname; no phonetic or archival bridge to 13th-c. Aix Pigon."],
+];
+
+const TOC_ITEMS = [
+  { label: "Executive Verdict", id: "verdict" },
+  { label: "Kinship & Documentary Map", id: "diagram" },
+  { label: "Evidence Table (11th–15th c.)", id: "evidence" },
+  { label: "Archival Folios & Historical Sites", id: "gallery" },
+  { label: "Relatives, Oraison & Historiography", id: "relatives" },
+  { label: "Toponymy & Historical Place Names", id: "places" },
+  { label: "Spelling Variants Searched", id: "spellings" },
+  { label: "Next Archives & Methodologies", id: "next-steps" },
+];
+
+export default function App() {
+  const [filter, setFilter] = useState<EvidenceCategory>("all");
+
+  const filtered =
+    filter === "all"
+      ? EVIDENCE
+      : EVIDENCE.filter((e) => e.category === filter);
+
+  return (
+    <Page
+      title="Ancestry of Henry de Pingon (c. 1225): Deep Genealogical & Archival Investigation"
+      summary="Multi-archive investigation into Henry de Pingon's origins, parents, siblings and relatives. No record earlier than 1225 names Henry or his family. The earliest contemporary Aix record is now the 1244 witness list naming Bertrand de Picono, a canon also attested in 1246; his kinship with Henry is unproven."
+      width="wide"
+      sources={[
+        "Maison de Pingon (monographie.html, guichenon.html, arret-1779.pdf)",
+        "AM Aix-en-Provence Série AA (AA. 1, Livre de la Chaîne)",
+        "Gallia Christiana Novissima (vols. 1–3: Aix, Marseille, Arles)",
+        "Cartulaire de Saint-Victor de Marseille (vols. 1–2) & Cartulaire de Lérins",
+        "Enquêtes de Charles Ier d'Anjou en Provence (1252 & 1278)",
+        "Roux-Alphéran, Les Rues d'Aix (1846); Artefeuil (1757); AD Rhône 1E2328–1E2397",
+      ]}
+    >
+      <TableOfContents items={TOC_ITEMS} title="Investigation Map" />
+
+      <Section heading="1. Executive Verdict" id="verdict">
+        <Callout lead="Plain answer on pre-1225 ancestors" tone="warning">
+          No primary medieval document earlier than 1225 naming Henry de Pingon, his parents, or his siblings has been found in any digitized archive or printed cartulary searched. Henry's own dates (1225, 1239, 1253) currently rest on 17th- and 18th-century family and judicial copies (Guichenon H 97, pièce 27-23; Turin Arrêt of 1779), not yet on a located 13th-century original.
+        </Callout>
+
+        <Text>
+          However, searching under the authentic medieval Provençal spelling (de Pigon / de Pigono) rather than the later Savoyard form (de Pingon) yielded contemporary 13th-century records, and a follow-up check added the spellings de Picono and de Pigone:
+        </Text>
+
+        <BulletList
+          items={[
+            "1244 and 1246, within Henry's lifetime: a canon Bertrand de Picono / de Pigone appears as a witness, at Aix on 16 June 1244 (Saint-Victor no. 948) and in 1246 (no. 1035). These are now the earliest contemporary records of the surname in Provence found in this investigation. Whether he was related to Henry is not documented.",
+            "1256 contemporary discovery (3 years after Henry's reported 1253 will): Pierre de Pigon (Petrus de Pigono) was appointed by the prud'hommes of Aix as syndic of the city on 24 September 1256 to negotiate Aix's franchises with Charles I of Anjou and Countess Beatrice (AM Aix-en-Provence, Série AA, AA. 1, Livre de la Chaîne, fol. 31; also AD13 B 1402). He is the earliest independently verified primary record of a lay member of the family in Aix (Bertrand, a canon, is attested earlier, in 1244 and 1246) and the strongest candidate for Henry's brother, cousin, or elder kinsman.",
+            "1337 & 1348 Aix damoiseau: Blacas de Pigon / de Pigono appears in AM Aix AA. 1 fol. 75v (28 July 1337, the exact year of Louis and Peyret's Germi sale) and as a noble witness to Queen Jeanne's oath at Aix on 19 February 1348 (Roux-Alphéran, Les Rues d'Aix, t. I). The given name Blacas connects the Pigono directly to the Provençal aristocratic naming pool (Blacas / Pontevès / Oraison).",
+            "1389–1442 Aix magistracy & Chambre des Comptes: Antoinette de Pigono ou Pingon married Guillaume d'Arbaud (1389–1400, Artefeuil t. I, p. 46); Catherine de Pigono, daughter of a Maître Rational de Pigono, married Jacques Duranty on 7 September 1434 (Artefeuil t. I, p. 550); and noble Jean de Pigono appears as royal archivist (archivarius regius) of King René on 26 July 1442 (Gallia Christiana Novissima, t. II, col. 745, citing AD13 Reg. Dosit, fol. 294).",
+            "Medieval Aix physical footprint: The Pigono lived on rue Rifle-Rafle in the 14th–15th centuries and held their family burial in the Église des Dominicains (Couvent des Prêcheurs) of Aix (Roux-Alphéran, t. I) — independently corroborating the Guichenon H 97 mémoire's mention of the family chapel of Saint-Pierre-Martyr (the Dominican martyr) in Aix.",
+            "Two Aix-area toponyms: The quartier du Pigonnet in Aix (traditionally linked to de Pigon lands from the era of King René) and the hameau des Pigons on the road from Aix to Éguilles right on the ancient Roman boundary FINES ARELAT. (noted by Albanès, GCN t. I, col. 8, examined 23 Feb 1894).",
+            "Correction (22 Dec 2026): the earlier claim of zero pre-1256 mentions in the Cartulaire de Saint-Victor de Marseille was wrong. Volume 2 names Bertrand de Picono / de Pigone, a canon, in Aix on 16 June 1244 (no. 948) and near Saint-Maximin in 1246 (no. 1035). Both are contemporary records from Henry's lifetime, twelve years before Pierre de Pigon in 1256, but neither names Henry or says how Bertrand was related to him.",
+"Negative checks after re-search: all downloaded texts were searched again under Picono, Picon, Picone, Pigone, Pigonis, Pigo, Pingonis, Pingone and OCR-garbled forms. No mention of the name was found before 1244, and nothing earlier than 1225 names Henry, his parents or his siblings. The 1252 inquiry has a peasant byname 'Li Picont / Picon' at Saint-Maximin, and the Conques cartulary has Grimoardus de Pigon / de Picon (1074–1087) in the Agenais/Périgord, a western place-name surname with no link to Aix.",
+          ]}
+        />
+
+        <Properties
+          items={[
+            { label: "Earliest family-tradition date", value: "1225 — Henry de Pingon, chevalier & citoyen d'Aix (Guichenon H 97, f. 175r, c. 1660)" },
+            { label: "Earliest verified primary record (Aix)", value: "16 June 1244 — witness list at Aix naming 'fratris stephani . bertrandi . de picono' (Saint-Victor, no. 948; Petit cartulaire f. 125r); then Bertrand de Pigone, canon, 1246 (no. 1035); Pierre de Pigon, syndic of Aix, 24 September 1256 (AM Aix AA. 1, fol. 31)" },
+            { label: "AD Rhône Pingon de Prangin fonds", value: "Fonds span 1276–1790, but 1276 is a burial-rights act of the priory of Bard (Forez), 1E2342, which names no Pingon. The family titles (1E2328) run 1420–1789, earliest dated item the 1424 will of François de Pingon of Aranc. Humbert de Pingon, canon of Saint-Paul de Lyon, 7 Dec 1307" },
+            { label: "Key historiographical tension", value: "Family tradition & 1779 Arrêt derive Savoy Pingon from Aix de Pigono; Amédée de Foras (vol. 4, pp. 398–408) & modern scholarship treat the Bugey-Poncin line as distinct unless an original 14th-c. bridge act is proven" },
+          ]}
+        />
+      </Section>
+
+      <Divider />
+
+      <Section
+        heading="2. Kinship & Documentary Evidence Map (12th–15th c.)"
+        id="diagram"
+        caption="Solid arrows mark documented filiations or verified archival links; dashed arrows mark family-tradition claims or plausible hypotheses not yet proven by an extant medieval original."
+      >
+        <Diagram
+          direction="vertical"
+          nodes={[
+            { id: "hugues-oraison", label: "Hugues d'Oraison", detail: "fl. c. 1160–1190 · m. Laidette de la Tour (Sigoyer)", kind: "person", series: 1 },
+            { id: "guillaume-oraison", label: "Guillaume d'Oraison", detail: "b. c. 1190 · sg d'Oraison & Clumans · m. N.", kind: "person", series: 1 },
+            { id: "imbert-oraison", label: "Imbert d'Oraison", detail: "b. c. 1220, d. c. 1257 · m. Garsende de Castellane (1255)", kind: "person", series: 1 },
+            { id: "catherine-oraison", label: "Catherine d'Oraison", detail: "m. 23 Jul 1239 (Aix) · only in Pingon papers", kind: "person", series: 1 },
+                        { id: "bertrand-1244", label: "Bertrand de Picono / de Pigone (1244, 1246)", detail: "Canon, chapter not named · witness at Aix 1244 · Saint-Victor nos. 948, 1035 [PRIMARY]", kind: "person", series: 0 },
+            { id: "pierre-pigon-1256", label: "Pierre de Pigon (1256)", detail: "Syndic of Aix, 24 Sep 1256 · AM Aix AA. 1 f. 31 [PRIMARY]", kind: "person", series: 0 },
+            { id: "henry-1225", label: "Henry de Pingon (1225–1253)", detail: "Chevalier & citoyen d'Aix · will Oct 1253 · Guichenon H 97 f. 175r", kind: "person", series: 0 },
+            { id: "bermond-1332", label: "Bermond de Pingon (1332)", detail: "Chevalier & consul d'Aix · Equessery 23 Jul 1332", kind: "person", series: 0 },
+            { id: "blacas-1337", label: "Blacas de Pigono (1337, 1348)", detail: "Damoiseau of Aix · AA. 1 f. 75v & Queen Jeanne oath [PRIMARY]", kind: "person", series: 0 },
+            { id: "jean-1442", label: "Jean de Pigono (1442) & Aix kin", detail: "Archivarius regius (GCN II, 745); Antoinette (1389), Catherine (1434)", kind: "person", series: 0 },
+            { id: "humbert-1307", label: "Humbert de Pingon (1307)", detail: "Canon of Saint-Paul de Lyon · Bugey-Lyonnais [PRIMARY]", kind: "person", series: 2 },
+            { id: "aranc-1424", label: "Pierre, François & Pierre (Aranc / Poncin)", detail: "1424 will (AD Rhône 1E2328) · Ducal secretary 1448 -> Savoy", kind: "person", series: 2 },
+          ]}
+          edges={[
+            { from: "hugues-oraison", to: "guillaume-oraison", label: "son" },
+            { from: "guillaume-oraison", to: "imbert-oraison", label: "son (Oraison trees)" },
+            { from: "guillaume-oraison", to: "catherine-oraison", label: "claimed dau.", dashed: true },
+            { from: "catherine-oraison", to: "henry-1225", label: "m. 23 Jul 1239", dashed: true },
+            { from: "bertrand-1244", to: "henry-1225", label: "same surname & city; kinship not documented", dashed: true },
+            { from: "pierre-pigon-1256", to: "henry-1225", label: "possible brother / kinsman", dashed: true },
+            { from: "henry-1225", to: "bermond-1332", label: "via Nicolas (family tree)", dashed: true },
+            { from: "bermond-1332", to: "blacas-1337", label: "same Aix knightly circle (1337)", dashed: true },
+            { from: "blacas-1337", to: "jean-1442", label: "Aix de Pigono lineage (rue Rifle-Rafle)", dashed: true },
+            { from: "bermond-1332", to: "aranc-1424", label: "1560 plaque & 1779 Arrêt (disputed by Foras)", dashed: true },
+            { from: "humbert-1307", to: "aranc-1424", label: "Bugey-Lyonnais cluster", dashed: true },
+          ]}
+        />
+      </Section>
+
+      <Divider />
+
+      <Section
+        heading="3. Chronological Evidence Table (11th–15th Century)"
+        id="evidence"
+        caption="Filter by evidentiary status. Every entry distinguishes primary medieval texts verified in this investigation from early modern copies and negative checks."
+        actions={
+          <Segmented<EvidenceCategory>
+            value={filter}
+            onChange={(v: EvidenceCategory) => setFilter(v)}
+            options={[
+              { value: "all", label: "All", count: EVIDENCE.length },
+              { value: "primary", label: "Primary / Contemporary", count: EVIDENCE.filter((e) => e.category === "primary").length },
+              { value: "secondary", label: "Early Modern / Secondary", count: EVIDENCE.filter((e) => e.category === "secondary").length },
+              { value: "negative", label: "Negative Checks", count: EVIDENCE.filter((e) => e.category === "negative").length },
+            ]}
+          />
+        }
+      >
+        <Table
+          columns={["Person / Record", "Date", "Place", "Source & Verification", "Spelling", "Confidence"]}
+          rows={filtered.map((item) => [
+            item.person,
+            item.date,
+            item.place,
+            item.source,
+            item.spelling,
+            item.tone ? { text: item.confidence, tone: item.tone } : item.confidence,
+          ])}
+        />
+      </Section>
+
+      <Divider />
+
+      <Section
+        heading="4. Digitized Manuscripts, Decrees & Historical Sites"
+        id="gallery"
+        caption="Copies saved locally in /workspace/pingon-research/images/ and embedded directly in this Page."
+      >
+        <Grid columns={2}>
+          <Image
+            src="asset:guichenon-h97-f175r.jpg"
+            alt="Guichenon H 97 pièce 27-23 folio 175r naming Henry de Pingon in 1225"
+            ratio="1082/1599"
+            caption="BU Médecine Montpellier, ms. H 97, pièce 27-23, fol. 175r (c. 1660): 'Messire Henry de Pingon chevalier est le premier qui se trouve par tiltre avoir esté chevalier et citoyen d'Aix en Provence de l'an 1225.'"
+          />
+          <Image
+            src="asset:guichenon-h97-f177v.jpg"
+            alt="Guichenon H 97 pièce 27-23 folio 177v naming Bermond de Pingon consul of Aix"
+            ratio="1082/1599"
+            caption="BU Médecine Montpellier, ms. H 97, pièce 27-23, fol. 177v: 'Bermond de Pingon chevallier et consul de la ville d'Aix en Provence.'"
+          />
+          <Image
+            src="asset:guichenon-h97-f167r.jpg"
+            alt="Guichenon H 97 pièce 27-21 folio 167r questionnaire citing the Cusy archive and parchment tree"
+            ratio="1069/1600"
+            caption="BU Médecine Montpellier, ms. H 97, pièce 27-21, fol. 167r (1663): family reply citing the 'ancienne carte genealogique escritte en parchemin' and inventory in the Cusy archive."
+          />
+          <Image
+            src="asset:arret-1779-p-01.jpg"
+            alt="Title page of the 19 January 1779 Arrêt of the Royale Chambre des Comptes of Turin"
+            ratio="1144/1417"
+            caption="Arrêt de la Royale Chambre des Comptes de Turin (19 January 1779), confirming the Aix origin and undifferenced arms (d'azur à une fasce d'or) of the Maison de Pingon. Source: Gallica / Maison de Pingon."
+          />
+        </Grid>
+
+        <Grid columns={2}>
+          <Image
+            src="asset:st-victor-petit-f125r-948.jpg"
+            alt="Petit cartulaire de Saint-Victor, folio 125r, end of charter 948 with the witness list naming brother Stephen and Bertrand de Picono"
+            ratio="1485/1261"
+            caption="AD13 H(1) 630, Petit cartulaire de Saint-Victor, f. 125r: end of charter no. 948 (16 June 1244), 'actum aquis, in domo dicti valentini .i. in porticu, in presencia et testimonio fratris stephani . bertrandi . de picono . magistri bernardi prioris sancti cervi'. Image: ARCA / IRHT-CNRS."
+          />
+          <Image
+            src="asset:wm-precheurs_aix.jpg"
+            alt="Place et Église des Prêcheurs in Aix-en-Provence"
+            ratio="1280/960"
+            caption="Place & Église des Prêcheurs (Dominican convent), Aix-en-Provence — documented burial church of the Pigono family (Roux-Alphéran, t. I), matching the Guichenon H 97 chapel of Saint-Pierre-Martyr. Wikimedia Commons."
+          />
+          <Image
+            src="asset:wm-oraison.jpg"
+            alt="Aerial view of Oraison in Alpes-de-Haute-Provence"
+            ratio="1280/853"
+            caption="Oraison (castrum d'Auraisono, Alpes-de-Haute-Provence), seat of Guillaume d'Oraison (b. c. 1190) and Jacques d'Oraison (1264). Wikimedia Commons."
+          />
+          <Image
+            src="asset:wp-aranc.jpg"
+            alt="Village of Aranc in the Bugey (Ain)"
+            ratio="1280/853"
+            caption="Aranc (Haranc / Aranco, Ain, Bugey), documented seat of the Bugiste-Savoyard Pingon line (1424 will, AD Rhône 1E2328). Wikimedia Commons."
+          />
+          <Image
+            src="asset:wm-st_sauveur_aix.jpg"
+            alt="Cathédrale Saint-Sauveur in Aix-en-Provence"
+            ratio="1280/1920"
+            caption="Cathédrale Saint-Sauveur, Aix-en-Provence — focal point of Aix's medieval chapter obituaries (Chiama & Pécout, 2010), a priority untapped source for pre-1256 de Pigon entries. Wikimedia Commons."
+          />
+        </Grid>
+      </Section>
+
+      <Divider />
+
+      <Section heading="5. Relatives, the Oraison Alliance & Historiographical Critique" id="relatives">
+        <Rows
+          rows={[
+            {
+              lead: "1244–1246",
+              title: "Bertrand de Picono / de Pigone, canon — earlier than Pierre de Pigon, kinship unproven",
+              detail: "Documented: on 16 June 1244 a settlement between the prior of Saint-Antonin and the Templars of Bailles was made at Aix, in the house of the advocate Valentinus, 'in presencia et testimonio fratris stephani . bertrandi . de picono . magistri bernardi prioris sancti cervi' (Saint-Victor no. 948; Petit cartulaire, AD13 H(1) 630, f. 125r). In 1246 'Bertrandi de Pigone canonici' witnessed the boundary award between Bersa and Castrum Regale, 'juxta ecclesiam sancti Salvatoris' (no. 1035; the case opened on 10 August and the award is dated 12 September). Guérard's index joins the two spellings under one Bertrand. The chapter of which he was canon is not named in either act. Hypothesis only: he lived in Aix in Henry's lifetime and bears the same surname in its medieval Provençal form, so he could be a kinsman, perhaps a younger brother or son in the church; nothing states a relationship, and the shared name alone does not prove one. One person or two in 1244: the manuscript points after 'stephani', 'bertrandi' and 'depicono' allow a reading as two witnesses, brother Stephen and Bertrand de Picono, but a point also stands between 'bertrandi' and 'depicono', which belong together, so the points do not settle it. The printed index lists only Bertrandus for no. 948 and no Stephanus, which favours treating Bertrand as the witness named there.",
+              status: { label: "Documented person; kinship hypothetical", tone: "warning" },
+            },
+            {
+              lead: "1256",
+              title: "Pierre de Pigon — Prime Candidate for Henry's Brother or Kinsman",
+              detail: "On 24 September 1256 (AM Aix AA. 1, fol. 31), the prud'hommes of Aix named Pierre de Pigon syndic to treat with Charles I of Anjou and Countess Beatrice on the city's franchises. Because Henry de Pingon's reported will is dated October 1253 and none of Henry's four named sons (Nicolas, Louis, Alexandre, Jacques) is named Pierre, Pierre de Pigon is chronologically positioned to be Henry's brother, first cousin, or older kinsman — and represents the same elite Aix civic-knightly stratum. Inspecting the full Latin charter in AA. 1 / AD13 B 1402 for patronymics and co-witnesses is the single highest-leverage lead.",
+              status: { label: "High priority lead", tone: "success" },
+            },
+            {
+              lead: "1239",
+              title: "Catherine & Guillaume d'Oraison — Chronologically Consistent, Independently Unproven",
+              detail: "Guillaume d'Oraison, seigneur d'Oraison et de Clumans (b. c. 1190), son of Hugues d'Oraison and Laidette de la Tour de Sigoyer, is a real Provençal baron active in the exact right window (1215–1245) to have a daughter marrying in 1239; his son Imbert d'Oraison (b. c. 1220) married Garsende de Castellane in 1255. However, Guillaume's wife is recorded only as 'N.' in Artefeuil and Gallian, and no daughter Catherine appears in printed Oraison trees. While 13th-century daughters were routinely omitted from printed male-line genealogies, the 1239 dotal contract remains unverified outside the Pingon family papers.",
+              status: { label: "Plausible / uncorroborated", tone: "warning" },
+            },
+            {
+              lead: "1337–1442",
+              title: "The Confirmed Medieval Aix 'de Pigono' Network",
+              detail: "Independent primary and early modern Provençal sources establish a real, continuous noble family de Pigon / de Pigono in Aix: Blacas de Pigono (1337, 1348), Antoinette de Pigono ou Pingon (m. Guillaume d'Arbaud, 1389–1400), Catherine de Pigono (dau. of a Maître Rational, m. Jacques Duranty, 1434), and Jean de Pigono (royal archivist of King René, 1442). Their residence on rue Rifle-Rafle and burial in the Dominican church (Prêcheurs) confirm high civic and Angevin administrative standing.",
+              status: { label: "Verified in Provence", tone: "success" },
+            },
+            {
+              lead: "Critique",
+              title: "Amédée de Foras & Modern Historiography on the Aix–Savoy Link",
+              detail: "In his Armorial et nobiliaire de l'ancien duché de Savoie (vol. 4, pp. 398–408), Count Amédée de Foras — echoed by modern scholarship (HAL-04916109) — argued that the Savoyard Pingon descended from a Bugey notarial/noble family of Poncin and Aranc (Pierre de Pingon, ducal secretary in 1448), and rejected Emmanuel-Philibert de Pingon's (1525–1582) claim to the Provençal Pigon lineage, noting that Philibert's epigraphic manuscript (Antiquitatum Romanarum congeries, AST) contained forged inscriptions (CIL V 741*–761*). Conversely, the 1566 transfer of arms by Magdeleine de Pingon at Aix, the 1560 plaque, the Guichenon H 97 mémoire, and the 1779 Turin Arrêt all maintain the Aix–Savoy unity. Only a 14th-century primary bridge act (linking Bermond/Pierre Ier of Aix to Aranc/Poncin) or Y-DNA testing can settle this debate definitively.",
+              status: { label: "Open historiographical debate", tone: "warning" },
+            },
+          ]}
+        />
+
+        <Quote cite="Roux-Alphéran, Les Rues d'Aix, t. I (1846), verified full text">
+          Aux XIVe et XVe siècles, les Boutaric, les Littera, les Pigono et quelques autres familles nobles dont les noms reviennent si souvent dans nos fastes consulaires de cette époque, habitaient la rue Rifle-Rafle.
+        </Quote>
+      </Section>
+
+      <Divider />
+
+      <Section
+        heading="6. Toponymy & Historical Place-Name Variants Searched"
+        id="places"
+        caption="Historical Latin, Old Occitan/Provençal, Franco-Provençal, French, and Italian forms verified from primary charters and dictionaries."
+      >
+        <Table
+          columns={["Modern Place", "Latin / Medieval Forms", "Vernacular Variants", "Relevance to Pingon / Pigon Ancestry"]}
+          rows={PLACE_ROWS}
+        />
+
+        <Callout lead="Origin of the Surname: Toponymic vs. Personal Name" tone="info">
+          Two local Aix-area toponyms merit cadastral investigation: the quartier du Pigonnet (south of Aix, near Mont-Perrin and the Arc, linked by local tradition to de Pigon holdings) and the hameau des Pigons (west of Aix on the Éguilles road, right at the Roman FINES ARELAT. boundary stone, GCN t. I, col. 8 — compare modern Les Figons). In Savoy, the fief/château of Pingon at La Motte-Servolex took its name from the family (c. 1522), not vice versa. In Provence, medieval onomastic research (Noël Coulet) also notes Pigon as a personal/by-name, making either a small rural estate near Aix or an early personal nickname ('Pigo / Pigonus') the likeliest 12th-century origin.
+        </Callout>
+      </Section>
+
+      <Divider />
+
+      <Section heading="7. Spelling Variants Searched" id="spellings">
+        <Table
+          columns={["Variant Group", "Language / Era", "Findings & Assessment"]}
+          rows={SPELLING_ROWS}
+        />
+      </Section>
+
+      <Divider />
+
+      <Section
+        heading="8. Next Archives & Methodologies to Push Past 1225"
+        id="next-steps"
+        caption="Concrete, prioritized steps — including physical archives and specialized corpora not digitized in full text online."
+      >
+        <Steps
+          steps={[
+            {
+              title: "1. Read the full Latin text of AM Aix AA. 1 fol. 31 (24 Sep 1256) & AD13 B 1402, and look for Bertrand de Pigone in the Aix chapter records",
+              detail: "Request a high-resolution scan of fol. 31 of the Livre de la Chaîne from the Archives Municipales d'Aix-en-Provence (or inspect AD13 B 1402 via ARCA/IRHT). Check whether Pierre de Pigon is given a patronymic (e.g., 'filius quondam...'), a title (miles / domicellus), or co-witnesses from the Oraison or Aix knightly families.",
+            },
+            {
+              title: "2. Check the printed index of Chiama & Pécout (2010), Les Obituaires de Saint-Sauveur et Sainte-Marie de la Seds d'Aix",
+              detail: "Published in Recueil des Historiens de la France, Obituaires, série in-8°, vol. IX (De Boccard, 2010; not full-text online). Cathedral necrologies are the #1 source for 11th–13th century Aix knightly families, recording death anniversaries, parents, spouses, and pious donations.",
+            },
+            {
+              title: "3. Check the full index of Fernand Benoît (1925), Recueil des actes des comtes de Provence (1196–1245)",
+              detail: "Two volumes covering Alphonse II and Raimond Bérenger V — the exact reign of Henry de Pingon's 1225 and 1239 dates. Volume 2 is on Cinumed (MMSH Aix); consult both volumes' onomastic indexes for Pigon, Pigono, Pigonus, Pingon, and Auraiso (Oraison).",
+            },
+            {
+              title: "4. On-site search at AD Bouches-du-Rhône (Marseille, 18 rue Mirès): Série B & pre-1361 Notaries (300 E–302 E)",
+              detail: "Online notarial indexes at AD13 start only in 1361. Consult the reading-room paper inventories for 300 E / 301 E / 302 E (Aix studies covering 1300–1360) for Equessery (1332), Germi (1337), and earlier de Pigono contracts, plus Série B (Cour des Comptes homages, B 1–B 200, and Fonds Oraison).",
+            },
+            {
+              title: "5. AD Rhône 1E2328 & AD Ain medieval Bugey charters",
+              detail: "The inventory shows that the fonds start date of 1276 comes from 1E2342, burial-rights acts of the priory of Bard in Forez, not from a Pingon document. The family papers in 1E2328 begin in the 15th century (1424 will). Look instead at AD Ain and Bugey sources for the Aranc line before 1424.",
+            },
+            {
+              title: "6. Archivio di Stato di Torino (AST) — 1779 Arrêt dossier & Philibert de Pingon's manuscripts",
+              detail: "Request the full proofs annexed to the 19 January 1779 Chambre des Comptes Arrêt and any transumpts/vidimus of the 1225/1239/1253/1332/1337 acts, alongside Philibert de Pingon's genealogical notes (checking his cited sources against original Aix registers).",
+            },
+            {
+              title: "7. AD Alpes-de-Haute-Provence (Digne) & Dominican Archives of Aix",
+              detail: "Search Digne Série E (Seigneurie d'Oraison) for 13th-century marriage settlements of Guillaume d'Oraison, and AD13 Série H (Dominicans / Prêcheurs d'Aix, 11 H) for the foundation charter of the Saint-Pierre-Martyr chapel and medieval burial lists of the Pigono.",
+            },
+            {
+              title: "8. Genetic Genealogy (Big Y-700 Y-DNA)",
+              detail: "Because pre-1250 charters in Provence rarely survive for urban knightly families, a Big Y-700 test of a male-line Pingon compared against Provençal Pigon / Pignon / Aranc-area lineages can independently test deep paternal kinship across the 13th–15th century archival gap.",
+            },
+          ]}
+        />
+      </Section>
+
+      <Divider />
+
+      <Section heading="Key Primary & Digitized References">
+        <LinkCards
+          links={[
+            { title: "AM Aix-en-Provence — Inventaire Série AA (Livre de la Chaîne: Pierre de Pigon 1256, Blacas de Pigon 1337)", site: "Cité du Livre / Aix", href: "https://www.citedulivre-aix.com/IMG/pdf/a.m_aix_raimbault_serie_aa_allegee.pdf" },
+            { title: "AD13 B 1402 — Cartulaire de la ville d'Aix-en-Provence (Liber Catene)", site: "ARCA / IRHT-CNRS", href: "https://arca.irht.cnrs.fr/ark:/63955/md25k930f40b" },
+            { title: "Gallia Christiana Novissima, t. I (Aix, Riez — hameau des Pigons, Oraison)", site: "Internet Archive", href: "https://archive.org/details/galliachristiana01albauoft" },
+            { title: "Gallia Christiana Novissima, t. II (Marseille — Jean de Pigono, 1442)", site: "Internet Archive", href: "https://archive.org/details/galliachristiana02albauoft" },
+            { title: "Roux-Alphéran, Les Rues d'Aix, t. I (Blacas de Pigono 1348, rue Rifle-Rafle, Prêcheurs)", site: "Les Rues d'Aix", href: "http://clap.jac.free.fr/interface/images/tome1.PDF" },
+            { title: "Arrêt de la Royale Chambre des Comptes de Turin (19 janvier 1779)", site: "Gallica / BnF", href: "https://gallica.bnf.fr/ark:/12148/bpt6k1505128b" },
+            { title: "Philibert de Pingon (1525–1582) : autobiographe et historiographe", site: "HAL-SHS", href: "https://hal.science/hal-04916109" },
+            { title: "AD Rhône — Fonds Pingon de Prangin (1E2328–1E2397, 1276–1790)", site: "Archives du Rhône", href: "https://archives.rhone.fr/ark:/28729/s1z8qkp2nwrg" },
+          ]}
+        />
+      </Section>
+    </Page>
+  );
+}
