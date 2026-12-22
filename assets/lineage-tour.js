@@ -14,6 +14,11 @@
   const TOUR_MAX_SCALE_NARROW = 1.15;
   const FIT_PAD_DESKTOP = 28;
   const FIT_PAD_NARROW = 18;
+  /* Focus card enlargement: aim for readable on-screen width when zoomed out. */
+  const FOCUS_TARGET_W_DESKTOP = 150;
+  const FOCUS_TARGET_W_NARROW = 120;
+  const FOCUS_SCALE_CAP = 4.5;
+  const FOCUS_CLEAR_GAP_PX = 12;
 
   let tourData = null;
   let active = false;
@@ -29,6 +34,12 @@
   let vignetteDisplay = null;
   /** @type {{x:number,y:number,r:number}|null} blend origin for the active step transition */
   let vignetteBlendFrom = null;
+  /** @type {Map<string, number>} painted focus scales by person/node id */
+  let focusScaleById = new Map();
+  /** @type {Map<string, number>|null} scale blend origins for the active step transition */
+  let focusScaleBlendFrom = null;
+  /** @type {string|null} person id that should receive the enlarged focus */
+  let focusScaleFocusId = null;
   let panel = null;
   let panelShell = null;
   let progressEl = null;
@@ -169,6 +180,136 @@
     });
   }
 
+  function findTourNode(id) {
+    if (!id) return null;
+    const card = document.querySelector(
+      `.person-card[data-id="${CSS.escape(id)}"], .bridge-card[data-id="${CSS.escape(id)}"]`
+    );
+    return card?.closest(".hz-node") || document.querySelector(`.hz-node[data-id="${CSS.escape(id)}"]`);
+  }
+
+  function resolveNodePersonId(id) {
+    const node = findTourNode(id);
+    return node?.dataset?.id || id;
+  }
+
+  function applyFocusScale(id, scale) {
+    const node = findTourNode(id);
+    const key = resolveNodePersonId(id);
+    if (!node) {
+      if (scale <= 1.001) focusScaleById.delete(key);
+      else focusScaleById.set(key, scale);
+      return;
+    }
+    if (!Number.isFinite(scale) || scale <= 1.001) {
+      node.style.removeProperty("--tour-focus-scale");
+      node.classList.remove("is-tour-scaled");
+      focusScaleById.delete(key);
+      return;
+    }
+    node.style.setProperty("--tour-focus-scale", String(scale));
+    node.classList.add("is-tour-scaled");
+    focusScaleById.set(key, scale);
+  }
+
+  function clearFocusScales() {
+    const keys = [...focusScaleById.keys()];
+    keys.forEach((id) => applyFocusScale(id, 1));
+    focusScaleById.clear();
+    focusScaleBlendFrom = null;
+    focusScaleFocusId = null;
+    document.querySelectorAll(".hz-node.is-tour-scaled").forEach((node) => {
+      node.style.removeProperty("--tour-focus-scale");
+      node.classList.remove("is-tour-scaled");
+    });
+  }
+
+  /**
+   * Ideal local scale for the focused card at the current camera zoom.
+   * Grows when zoomed out so on-screen width stays readable; capped by neighbours.
+   */
+  function computeIdealFocusScale(focusId, neighbourIds) {
+    const t = tree();
+    if (!t || !focusId) return 1;
+    const box = t.cardScreenBox && t.cardScreenBox(focusId);
+    if (!box || box.w < 1) return 1;
+    const narrow = window.matchMedia("(max-width: 720px)").matches;
+    const targetW = narrow ? FOCUS_TARGET_W_NARROW : FOCUS_TARGET_W_DESKTOP;
+    let scale = Math.max(1, targetW / box.w);
+    scale = Math.min(FOCUS_SCALE_CAP, scale);
+
+    const focusCx = (box.left + box.right) / 2;
+    const focusCy = (box.top + box.bottom) / 2;
+    const focusR = Math.hypot(box.w / 2, box.h / 2);
+    const others = (neighbourIds || []).filter((id) => id && id !== focusId);
+    others.forEach((nid) => {
+      const nb = t.cardScreenBox(nid);
+      if (!nb) return;
+      const nx = (nb.left + nb.right) / 2;
+      const ny = (nb.top + nb.bottom) / 2;
+      const dist = Math.hypot(nx - focusCx, ny - focusCy);
+      if (dist < 1) {
+        scale = 1;
+        return;
+      }
+      const nearR = Math.hypot(nb.w / 2, nb.h / 2);
+      const maxS = (dist - nearR - FOCUS_CLEAR_GAP_PX) / Math.max(1, focusR);
+      if (Number.isFinite(maxS)) scale = Math.min(scale, Math.max(1, maxS));
+    });
+    return scale;
+  }
+
+  function beginFocusScaleBlend(focusId) {
+    focusScaleFocusId = focusId || null;
+    if (prefersReduced() || !focusId) {
+      focusScaleBlendFrom = null;
+      return;
+    }
+    const from = new Map(focusScaleById);
+    const key = resolveNodePersonId(focusId);
+    if (!from.has(key)) from.set(key, focusScaleById.get(key) || 1);
+    focusScaleBlendFrom = from;
+  }
+
+  /**
+   * @param {string} focusId
+   * @param {string[]} neighbourIds
+   * @param {number} [progress] eased 0…1; omit to snap
+   */
+  function updateFocusScale(focusId, neighbourIds, progress) {
+    if (!focusId) {
+      clearFocusScales();
+      return;
+    }
+    const key = resolveNodePersonId(focusId);
+    const ideal = computeIdealFocusScale(focusId, neighbourIds);
+    const snap =
+      progress == null ||
+      prefersReduced() ||
+      !focusScaleBlendFrom ||
+      !Number.isFinite(progress) ||
+      progress >= 1;
+
+    if (snap) {
+      const keep = new Set([key]);
+      [...focusScaleById.keys()].forEach((id) => {
+        if (!keep.has(id)) applyFocusScale(id, 1);
+      });
+      applyFocusScale(focusId, ideal);
+      if (progress == null || progress >= 1) focusScaleBlendFrom = null;
+      focusScaleFocusId = focusId;
+      return;
+    }
+
+    const e = Math.min(1, Math.max(0, progress));
+    const ids = new Set([...focusScaleBlendFrom.keys(), key]);
+    ids.forEach((id) => {
+      const from = focusScaleBlendFrom.get(id) || 1;
+      const to = id === key ? ideal : 1;
+      applyFocusScale(id, from + (to - from) * e);
+    });
+  }
+
   function clusterIds(focusId) {
     const t = tree();
     if (!t || !focusId) return [];
@@ -205,19 +346,48 @@
     vignette.style.setProperty("--tour-r", `${r}px`);
   }
 
+  /** Expand a screen box around its centre by a local CSS scale factor. */
+  function expandBoxByScale(box, scale) {
+    if (!box || !(scale > 1.001)) return box;
+    const cx = (box.left + box.right) / 2;
+    const cy = (box.top + box.bottom) / 2;
+    const halfW = ((box.right - box.left) / 2) * scale;
+    const halfH = ((box.bottom - box.top) / 2) * scale;
+    return {
+      left: cx - halfW,
+      top: cy - halfH,
+      right: cx + halfW,
+      bottom: cy + halfH,
+      w: halfW * 2,
+      h: halfH * 2,
+    };
+  }
+
   /** Screen-space target for the current cluster (moves as the camera pans). */
   function computeVignetteTarget(ids) {
     const t = tree();
     if (!t) return null;
     const list = Array.isArray(ids) ? ids : ids ? [ids] : [];
-    const boxes = list.map((id) => t.cardScreenBox && t.cardScreenBox(id)).filter(Boolean);
+    const boxes = list
+      .map((id) => {
+        const raw = t.cardScreenBox && t.cardScreenBox(id);
+        if (!raw) return null;
+        const key = resolveNodePersonId(id);
+        const s = focusScaleById.get(key) || focusScaleById.get(id) || 1;
+        return expandBoxByScale(raw, s);
+      })
+      .filter(Boolean);
     if (!boxes.length) {
       const center = list[0] && t.cardScreenCenter(list[0]);
       if (!center) return { x: null, y: null, r: 120, fallback: true };
+      const key = resolveNodePersonId(list[0]);
+      const s = focusScaleById.get(key) || 1;
+      const w = center.w * s;
+      const h = center.h * s;
       return {
         x: center.x,
         y: center.y,
-        r: Math.max(72, Math.max(center.w, center.h) * 0.95 + 36),
+        r: Math.max(72, Math.max(w, h) * 0.95 + 36),
       };
     }
     let left = Infinity;
@@ -480,9 +650,14 @@
     const narrow = window.matchMedia("(max-width: 720px)").matches;
     /* Camera always eases, including Précédent / left arrow. */
     const duration = camDuration(CAM_MS);
-    /* Ease vignette with the camera when a prior step left a painted position. */
+    /* Ease vignette + focus scale with the camera when a prior step left painted state. */
     beginVignetteBlend();
-    const onCamTick = (eased) => updateVignette(ids, vignetteBlendFrom ? eased : undefined);
+    beginFocusScaleBlend(step.id);
+    const onCamTick = (eased) => {
+      /* Focus scale eases whenever we captured a blend origin (incl. first step from 1). */
+      updateFocusScale(step.id, ids, focusScaleBlendFrom ? eased : undefined);
+      updateVignette(ids, vignetteBlendFrom ? eased : undefined);
+    };
     const fitOpts = {
       inset: panelInset(),
       pad: narrow ? FIT_PAD_NARROW : FIT_PAD_DESKTOP,
@@ -501,6 +676,7 @@
       });
     }
     if (token !== stepToken) return;
+    updateFocusScale(step.id, ids);
     updateVignette(ids);
     highlightCluster(step.id, ids);
 
@@ -558,12 +734,15 @@
     index: () => index,
     active: () => active,
     vignetteDisplay: () => (vignetteDisplay ? { ...vignetteDisplay } : null),
+    focusScale: () => (focusScaleFocusId ? focusScaleById.get(resolveNodePersonId(focusScaleFocusId)) || 1 : 1),
+    focusScaleById: () => Object.fromEntries(focusScaleById),
   };
 
   function stop() {
     stepToken += 1;
     clearAuto();
     clearTrace();
+    clearFocusScales();
     active = false;
     paused = false;
     vignetteDisplay = null;
@@ -628,7 +807,9 @@
   window.addEventListener("keyup", onKeyUp, true);
   window.addEventListener("resize", () => {
     if (!active || !tourData?.steps[index]) return;
-    const ids = clusterIds(tourData.steps[index].id);
+    const step = tourData.steps[index];
+    const ids = clusterIds(step.id);
+    updateFocusScale(step.id, ids);
     updateVignette(ids);
   });
 })();
