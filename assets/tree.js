@@ -87,7 +87,13 @@
     "jean-aime",
     "clement",
     "pierre-joseph",
+    "pierre-1952",
     "jean-1952",
+    "anne-pierre",
+    "julia-pierre",
+    "laureline",
+    "louis-jean",
+    "charles-jean",
     "hugues",
   ];
 
@@ -440,8 +446,11 @@ if (!hit || !hit.href) return label;
   }
 
   /**
-   * Year that anchors a card on the horizontal timeline. Prefer the year the card
-   * prints (same priority as yearFlag), then layoutYear / birth / floruit.
+   * Year that anchors a card on the horizontal timeline. Prefer a real birth /
+   * marriage / death year, then layoutYear (explicit placement for undated
+   * people). dateDisplay strings like « après 1952 » stay on the card flag via
+   * yearFlag; they must not steal the layout year or undated siblings pile on
+   * the parent's year and cascade far down the column.
    */
   function timelineYearOf(id) {
     const bridge = bridgeById[id];
@@ -462,12 +471,12 @@ if (!hit || !hit.href) return label;
     if (marriageKey) return marriageKey.y;
     const death = D.birthKey(person.death);
     if (death) return death.y;
+    const layout = Number(person.layoutYear);
+    if (layout) return layout;
     if (person.dateDisplay) {
       const match = String(person.dateDisplay).match(/(\d{4})/);
       if (match) return +match[1];
     }
-    const layout = Number(person.layoutYear);
-    if (layout) return layout;
     return floruitOf(person);
   }
 
@@ -995,6 +1004,9 @@ if (!hit || !hit.href) return label;
     resolveCardGaps();
 
     // Pull every card as high as its year column allows — reclaim empty vertical air.
+    // Binary search must use while (lo < hi): with while (hi - lo > 1), a free slot
+    // exactly at Jean's bottom + STACK_GAP (e.g. 152 under a card ending at 144) is
+    // left in `hi` while `lo` stays blocked, so siblings like Pierre stay stranded.
     const compactVertically = () => {
       const ids = Object.keys(positions).sort((a, b) => positions[a].y - positions[b].y);
       for (let round = 0; round < 32; round += 1) {
@@ -1009,7 +1021,7 @@ if (!hit || !hit.href) return label;
               if (oid === id) return false;
               return overlaps(other, { x: card.x, y: yy, w: card.w, h: card.h }, PACK_GAP_X, STACK_GAP);
             });
-          while (hi - lo > 1) {
+          while (lo < hi) {
             const mid = Math.floor((lo + hi) / 2);
             if (blocked(mid)) lo = mid + 1;
             else hi = mid;
