@@ -253,15 +253,16 @@
 
   function fitIds(ids, maxScale) {
     if (!viewport) return;
-    const b = boundsOf(ids);
-    const pad = 36;
-    const vw = Math.max(200, viewport.clientWidth - pad * 2);
-    const vh = Math.max(200, viewport.clientHeight - pad * 2);
-    const sw = Math.max(1, b.maxX - b.minX);
-    const sh = Math.max(1, b.maxY - b.minY);
-    view.scale = Math.min(maxScale || 1, Math.max(MIN_SCALE, Math.min(vw / sw, vh / sh)));
-    view.x = pad - b.minX * view.scale + Math.max(0, (vw - sw * view.scale) / 2);
-    view.y = pad - b.minY * view.scale;
+    const next = computeFitView(ids, {
+      pad: 36,
+      minScale: MIN_SCALE,
+      maxScale: maxScale || 1,
+      inset: { top: 0, right: 0, bottom: 0, left: 0 },
+      alignY: "top",
+    });
+    view.x = next.x;
+    view.y = next.y;
+    view.scale = next.scale;
     applyView();
   }
 
@@ -289,30 +290,68 @@
     return t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
   }
 
-  function animatePanTo(id, scale, durationMs, opts) {
+  /**
+   * Fit a set of cards into the viewport, honouring insets (e.g. tour panel)
+   * and clamping scale so few cards do not balloon and crowded clusters stay readable.
+   */
+  function computeFitView(ids, opts) {
+    const o = opts || {};
+    const b = boundsOf(ids);
+    const pad = o.pad != null ? o.pad : 48;
+    const minScale = o.minScale != null ? o.minScale : 0.55;
+    const maxScale = o.maxScale != null ? o.maxScale : 1.28;
+    const inset = o.inset || {};
+    const left = inset.left || 0;
+    const top = inset.top || 0;
+    const right = inset.right || 0;
+    const bottom = inset.bottom || 0;
+    const freeW = Math.max(160, (viewport ? viewport.clientWidth : 800) - left - right);
+    const freeH = Math.max(140, (viewport ? viewport.clientHeight : 600) - top - bottom);
+    const sw = Math.max(1, b.maxX - b.minX);
+    const sh = Math.max(1, b.maxY - b.minY);
+    const ideal = Math.min((freeW - pad * 2) / sw, (freeH - pad * 2) / sh);
+    // Prefer fitting the cluster; allow a little under minScale before clipping.
+    const floor = Math.max(MIN_SCALE, minScale * 0.88);
+    const scale = clampScale(Math.min(maxScale, Math.max(floor, ideal)));
+    const x = left + (freeW - sw * scale) / 2 - b.minX * scale;
+    let y;
+    if (o.alignY === "top") {
+      y = top + pad - b.minY * scale;
+    } else {
+      y = top + (freeH - sh * scale) / 2 - b.minY * scale;
+    }
+    return { x, y, scale, bounds: b };
+  }
+
+  function animateViewTo(end, durationMs, onTick) {
     cancelPanAnim();
-    const g = geom[id];
-    if (!g || !viewport) return Promise.resolve();
-    const rect = viewport.getBoundingClientRect();
+    if (!viewport || !end) return Promise.resolve();
     const start = { x: view.x, y: view.y, scale: view.scale };
-    const endScale = scale != null ? clampScale(scale) : view.scale;
-    const biasX = opts && opts.biasX != null ? opts.biasX : 0.5;
-    const biasY = opts && opts.biasY != null ? opts.biasY : 0.5;
-    const end = {
-      scale: endScale,
-      x: rect.width * biasX - (g.x + g.w / 2) * endScale,
-      y: rect.height * biasY - (g.y + g.h / 2) * endScale,
+    const endView = {
+      x: end.x,
+      y: end.y,
+      scale: clampScale(end.scale),
     };
-    const duration = Math.max(280, durationMs || 900);
+    const reduced = prefersReducedMotion();
+    const duration = reduced ? 0 : Math.max(200, durationMs || 780);
+    if (duration === 0) {
+      view.x = endView.x;
+      view.y = endView.y;
+      view.scale = endView.scale;
+      applyView();
+      if (typeof onTick === "function") onTick(1);
+      return Promise.resolve();
+    }
     const t0 = performance.now();
     return new Promise((resolve) => {
       const tick = (now) => {
         const t = Math.min(1, (now - t0) / duration);
         const e = easeInOutCubic(t);
-        view.x = start.x + (end.x - start.x) * e;
-        view.y = start.y + (end.y - start.y) * e;
-        view.scale = start.scale + (end.scale - start.scale) * e;
+        view.x = start.x + (endView.x - start.x) * e;
+        view.y = start.y + (endView.y - start.y) * e;
+        view.scale = start.scale + (endView.scale - start.scale) * e;
         applyView();
+        if (typeof onTick === "function") onTick(e);
         if (t < 1) {
           panAnimRaf = requestAnimationFrame(tick);
         } else {
@@ -324,6 +363,26 @@
     });
   }
 
+  function animateFitIds(ids, durationMs, opts) {
+    const end = computeFitView(ids, opts);
+    return animateViewTo(end, durationMs, opts && opts.onTick);
+  }
+
+  function animatePanTo(id, scale, durationMs, opts) {
+    const g = geom[id];
+    if (!g || !viewport) return Promise.resolve();
+    const rect = viewport.getBoundingClientRect();
+    const endScale = scale != null ? clampScale(scale) : view.scale;
+    const biasX = opts && opts.biasX != null ? opts.biasX : 0.5;
+    const biasY = opts && opts.biasY != null ? opts.biasY : 0.5;
+    const end = {
+      scale: endScale,
+      x: rect.width * biasX - (g.x + g.w / 2) * endScale,
+      y: rect.height * biasY - (g.y + g.h / 2) * endScale,
+    };
+    return animateViewTo(end, durationMs, opts && opts.onTick);
+  }
+
   function cardScreenCenter(id) {
     const g = geom[id];
     if (!g || !viewport) return null;
@@ -331,6 +390,20 @@
     return {
       x: rect.left + view.x + (g.x + g.w / 2) * view.scale,
       y: rect.top + view.y + (g.y + g.h / 2) * view.scale,
+      w: g.w * view.scale,
+      h: g.h * view.scale,
+    };
+  }
+
+  function cardScreenBox(id) {
+    const g = geom[id];
+    if (!g || !viewport) return null;
+    const rect = viewport.getBoundingClientRect();
+    return {
+      left: rect.left + view.x + g.x * view.scale,
+      top: rect.top + view.y + g.y * view.scale,
+      right: rect.left + view.x + (g.x + g.w) * view.scale,
+      bottom: rect.top + view.y + (g.y + g.h) * view.scale,
       w: g.w * view.scale,
       h: g.h * view.scale,
     };
@@ -1114,16 +1187,7 @@ if (!hit || !hit.href) return label;
     resolveCardGaps();
     compactVertically();
 
-    let bandTop = null;
-    if (others.length) {
-      let maxY = PAD_Y;
-      Object.values(positions).forEach((rect) => {
-        maxY = Math.max(maxY, rect.y + rect.h);
-      });
-      bandTop = maxY + 24;
-    }
-
-    return { positions, bandTop, inMain: mainSeen };
+    return { positions, inMain: mainSeen };
   }
 
   function edgeList(model, boxes = geom) {
@@ -1411,7 +1475,7 @@ if (!hit || !hit.href) return label;
     return wrap;
   }
 
-  function renderCanvas(model, bandTop, query) {
+  function renderCanvas(model, query) {
     if (treePaintRaf) {
       cancelAnimationFrame(treePaintRaf);
       treePaintRaf = null;
@@ -1448,17 +1512,6 @@ if (!hit || !hit.href) return label;
       svg.appendChild(text);
     }
     stage.appendChild(svg);
-
-    if (bandTop) {
-      const note = document.createElement("p");
-      note.className = "band-note";
-      note.style.left = "16px";
-      note.style.top = `${bandTop - 92}px`;
-      note.textContent = tr(
-        "D’autres porteurs du nom sont dessinés à la hauteur de leur temps : Michel, chapelain en 1457 ; Jean en 1532 ; Nicolas, prévôt de Mâcon ; Amédée, notaire à Poncin ; Claude à Saint-Romain en 1778 ; Charlotte à Dole ; Jeanne à Falletans ; Louis en 1828."
-      );
-      stage.appendChild(note);
-    }
 
     const orderedIds = Object.keys(geom).sort((a, b) => {
       const ga = geom[a];
@@ -1716,7 +1769,7 @@ if (!hit || !hit.href) return label;
     const laid = layoutPositions(model, years);
     geom = laid.positions;
     // Status, selection and highlight run when progressive paint finishes.
-    renderCanvas(model, laid.bandTop, query);
+    renderCanvas(model, query);
   }
 
   /** Clear tree highlight; keep the reading panel and selectedId as they are. */
@@ -1830,6 +1883,36 @@ if (!hit || !hit.href) return label;
         out.add(hostId);
         out.add(id);
       }
+    });
+    return out;
+  }
+
+  /** Parents, spouses, children, and any bridge card that joins them — for tour framing. */
+  function kinshipClusterIds(id) {
+    const out = new Set([id]);
+    if (!id) return out;
+    const bridge = bridgeById[id];
+    if (bridge) {
+      if (bridge.from) out.add(bridge.from);
+      if (bridge.to) out.add(bridge.to);
+      if (bridge.near) out.add(bridge.near);
+      return out;
+    }
+    const person = byId[id];
+    if (!person) return out;
+    (person.parents || []).forEach((pid) => out.add(pid));
+    spouseIds(person).forEach((sid) => out.add(sid));
+    (data.people || []).forEach((other) => {
+      if ((other.parents || []).includes(id)) out.add(other.id);
+      if ((other.spouses || []).includes(id)) out.add(other.id);
+    });
+    (data.bridges || []).forEach((item) => {
+      if (item.from === id || item.to === id || item.near === id) out.add(item.id);
+    });
+    // Include spouse/kin chips drawn on the same host card.
+    const host = stage.querySelector(`.hz-node[data-id="${CSS.escape(id)}"]`);
+    host?.querySelectorAll("[data-id]").forEach((el) => {
+      if (el.dataset.id) out.add(el.dataset.id);
     });
     return out;
   }
@@ -2146,8 +2229,14 @@ if (!hit || !hit.href) return label;
       window.PingonTree = {
         panTo,
         animatePanTo,
+        animateFitIds,
+        animateViewTo,
+        computeFitView,
         cancelPanAnim,
         cardScreenCenter,
+        cardScreenBox,
+        directNeighbourIds: (id) => directNeighbourIds(id),
+        kinshipClusterIds: (id) => kinshipClusterIds(id),
         findSpineEdge,
         setSpineLineMode,
         spine: () => SPINE.slice(),
