@@ -2470,7 +2470,7 @@ if (!hit || !hit.href) return label;
       ${sibling ? `<p class="summary">${escapeHtml(readableLabel(sibling))}</p>` : ""}
       ${(p.aliases || []).length ? `<p class="summary">${escapeHtml(tr("On le nomme aussi"))} ${(p.aliases || []).map((alias) => escapeHtml(typeof alias === "string" ? alias : alias.label || alias.name || "")).filter(Boolean).join(", ")}.</p>` : ""}
       ${p.place ? `<p class="summary">${escapeHtml(p.place)}</p>` : ""}
-      ${p.dateNote ? `<p class="summary">${escapeHtml(readableLabel(p.dateNote))}</p>` : ""}
+      ${p.dateNote ? `<p class="summary">${escapeHtml((inEnglish() && PingonI18n.person(p.id, "dateNote")) || readableLabel(p.dateNote))}</p>` : ""}
       ${markLine(p)}
       ${passagesHtml(p.id)}
       ${mediaHtml(p.media)}

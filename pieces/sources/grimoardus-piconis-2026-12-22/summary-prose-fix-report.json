@@ -1,0 +1,22 @@
+{
+  "people": 609,
+  "fixed_fr": 310,
+  "fixed_en": 381,
+  "bad_fr_left": [],
+  "bad_en_left": [],
+  "branch_id_left": [],
+  "samples": {
+    "daniele-bonnemaison": {
+      "fr": "Danièle Bonnemaison, fille de Jean Marie Bonnemaison et de Germaine Frouin, épouse Maurice de Pingon. De leur union viennent Yannick Micheline et Pascal.",
+      "en": "Danièle Bonnemaison. She is the daughter of Jean Marie Bonnemaison and Germaine Frouin. She marries Maurice de Pingon. She is the mother of Yannick Micheline de Pingon, Pascal de Pingon."
+    },
+    "pignone-banella": {
+      "fr": "Banella, première épouse de Pietro Pignone, à Naples. Genmarenostrum la range parmi les Pignone.",
+      "en": "Banella, first wife of Pietro Pignone, at Naples. Genmarenostrum names her among the Pignone."
+    },
+    "laureline": {
+      "fr": "Laureline de Pingon est la fille de Jean.",
+      "en": "Laureline de Pingon. She is the daughter of Jean de Pingon. She has siblings including Louis de Pingon, Charles de Pingon, Hugues William Brenthone de Pingon."
+    }
+  }
+}
