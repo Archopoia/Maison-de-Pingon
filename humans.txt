@@ -1,0 +1,7 @@
+/* TEAM */
+Site: Maison de Pingon
+URL: https://archopoia.github.io/Maison-de-Pingon/
+
+/* SITE */
+Language: Français
+Standards: HTML5, CSS3
