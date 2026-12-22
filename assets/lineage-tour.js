@@ -5,8 +5,15 @@
   if (!btn || !app || !viewport) return;
 
   const AUTO_MS = 11000;
-  const PAN_MS = 1100;
+  const CAM_MS = 780;
   const TRACE_MS = 900;
+  /* Zoom out as far as the tree allows when the cluster is wide; only cap zoom-in. */
+  const TOUR_MIN_SCALE = 0.08;
+  const TOUR_MAX_SCALE = 1.28;
+  const TOUR_MIN_SCALE_NARROW = 0.08;
+  const TOUR_MAX_SCALE_NARROW = 1.15;
+  const FIT_PAD_DESKTOP = 28;
+  const FIT_PAD_NARROW = 18;
 
   let tourData = null;
   let active = false;
@@ -19,6 +26,7 @@
   let overlay = null;
   let vignette = null;
   let panel = null;
+  let panelShell = null;
   let progressEl = null;
   let titleEl = null;
   let bodyEl = null;
@@ -43,6 +51,10 @@
 
   function tree() {
     return window.PingonTree || null;
+  }
+
+  function prefersReduced() {
+    return typeof matchMedia === "function" && matchMedia("(prefers-reduced-motion: reduce)").matches;
   }
 
   function waitTree() {
@@ -115,6 +127,7 @@
     `;
     document.body.appendChild(overlay);
     vignette = overlay.querySelector(".lineage-tour-vignette");
+    panelShell = overlay.querySelector(".lineage-tour-panel");
     panel = overlay.querySelector("#tour-scroll");
     progressEl = overlay.querySelector("#tour-progress");
     titleEl = overlay.querySelector("#tour-title");
@@ -145,30 +158,187 @@
       el.classList.remove("edge-tour-trace", "edge-tour-active");
       el.style.removeProperty("stroke-dasharray");
       el.style.removeProperty("stroke-dashoffset");
+      el.style.removeProperty("transition");
     });
-    document.querySelectorAll(".hz-node.is-tour-focus").forEach((el) => el.classList.remove("is-tour-focus"));
+    document.querySelectorAll(".hz-node.is-tour-focus, .hz-node.is-tour-near").forEach((el) => {
+      el.classList.remove("is-tour-focus", "is-tour-near");
+    });
   }
 
-  function updateVignette(id) {
+  function clusterIds(focusId) {
+    const t = tree();
+    if (!t || !focusId) return [];
+    const geom = t.geom() || {};
+    const raw =
+      typeof t.kinshipClusterIds === "function"
+        ? [...t.kinshipClusterIds(focusId)]
+        : typeof t.directNeighbourIds === "function"
+          ? [...t.directNeighbourIds(focusId)]
+          : [focusId];
+    if (!raw.includes(focusId)) raw.push(focusId);
+    const drawn = new Set();
+    raw.forEach((id) => {
+      if (geom[id]) {
+        drawn.add(id);
+        return;
+      }
+      /* Spouse/kin chip without its own geom → frame the host card. */
+      const el = document.querySelector(
+        `.person-card[data-id="${CSS.escape(id)}"], .bridge-card[data-id="${CSS.escape(id)}"], [data-id="${CSS.escape(id)}"]`
+      );
+      const hostId = el?.closest(".hz-node")?.dataset?.id;
+      if (hostId && geom[hostId]) drawn.add(hostId);
+    });
+    if (!drawn.size && geom[focusId]) drawn.add(focusId);
+    return [...drawn];
+  }
+
+  function updateVignette(ids) {
     const t = tree();
     if (!vignette || !t) return;
-    const center = t.cardScreenCenter(id);
-    if (!center) {
-      vignette.style.setProperty("--tour-x", "50%");
-      vignette.style.setProperty("--tour-y", "42%");
-      vignette.style.setProperty("--tour-r", "120px");
+    const list = Array.isArray(ids) ? ids : ids ? [ids] : [];
+    const boxes = list.map((id) => t.cardScreenBox && t.cardScreenBox(id)).filter(Boolean);
+    if (!boxes.length) {
+      const center = list[0] && t.cardScreenCenter(list[0]);
+      if (!center) {
+        vignette.style.setProperty("--tour-x", "50%");
+        vignette.style.setProperty("--tour-y", "42%");
+        vignette.style.setProperty("--tour-r", "120px");
+        return;
+      }
+      const r = Math.max(72, Math.max(center.w, center.h) * 0.95 + 36);
+      vignette.style.setProperty("--tour-x", `${center.x}px`);
+      vignette.style.setProperty("--tour-y", `${center.y}px`);
+      vignette.style.setProperty("--tour-r", `${r}px`);
       return;
     }
-    const r = Math.max(72, Math.max(center.w, center.h) * 0.95 + 36);
-    vignette.style.setProperty("--tour-x", `${center.x}px`);
-    vignette.style.setProperty("--tour-y", `${center.y}px`);
+    let left = Infinity;
+    let top = Infinity;
+    let right = -Infinity;
+    let bottom = -Infinity;
+    boxes.forEach((box) => {
+      left = Math.min(left, box.left);
+      top = Math.min(top, box.top);
+      right = Math.max(right, box.right);
+      bottom = Math.max(bottom, box.bottom);
+    });
+    const cx = (left + right) / 2;
+    const cy = (top + bottom) / 2;
+    const halfW = (right - left) / 2;
+    const halfH = (bottom - top) / 2;
+    const r = Math.max(88, Math.hypot(halfW, halfH) + 52);
+    vignette.style.setProperty("--tour-x", `${cx}px`);
+    vignette.style.setProperty("--tour-y", `${cy}px`);
     vignette.style.setProperty("--tour-r", `${r}px`);
   }
 
+  function highlightCluster(focusId, ids) {
+    document.querySelectorAll(".hz-node.is-tour-focus, .hz-node.is-tour-near").forEach((el) => {
+      el.classList.remove("is-tour-focus", "is-tour-near");
+    });
+    const mark = (id, focus) => {
+      const card = document.querySelector(
+        `.person-card[data-id="${CSS.escape(id)}"], .bridge-card[data-id="${CSS.escape(id)}"]`
+      );
+      const node = card?.closest(".hz-node") || document.querySelector(`.hz-node[data-id="${CSS.escape(id)}"]`);
+      if (!node) return;
+      if (focus) {
+        node.classList.add("is-tour-focus");
+        node.classList.remove("is-tour-near");
+      } else if (!node.classList.contains("is-tour-focus")) {
+        node.classList.add("is-tour-near");
+      }
+    };
+    (ids || []).forEach((id) => {
+      if (id !== focusId) mark(id, false);
+    });
+    mark(focusId, true);
+  }
+
   function highlightCard(id) {
-    document.querySelectorAll(".hz-node.is-tour-focus").forEach((el) => el.classList.remove("is-tour-focus"));
-    const card = document.querySelector(`.person-card[data-id="${CSS.escape(id)}"], .bridge-card[data-id="${CSS.escape(id)}"]`);
-    card?.closest(".hz-node")?.classList.add("is-tour-focus");
+    highlightCluster(id, [id]);
+  }
+
+  /**
+   * Free band inside the tree viewport, in viewport-local pixels: below the sticky
+   * header, left of the person drawer, above the tour panel, with a little margin.
+   */
+  function panelInset() {
+    const vp = viewport.getBoundingClientRect();
+    const narrow = window.matchMedia("(max-width: 720px)").matches;
+    const margin = narrow ? 10 : 14;
+
+    let freeTop = vp.top;
+    let freeBottom = vp.bottom;
+    let freeLeft = vp.left;
+    let freeRight = vp.right;
+
+    const header = document.querySelector(".site-header");
+    if (header) {
+      const hr = header.getBoundingClientRect();
+      freeTop = Math.max(freeTop, hr.bottom);
+    }
+
+    const chrome = document.querySelector(".tree-toolbar");
+    if (chrome) {
+      const cr = chrome.getBoundingClientRect();
+      if (cr.bottom > freeTop && cr.top < vp.bottom) {
+        freeTop = Math.max(freeTop, cr.bottom);
+      }
+    }
+
+    if (panelShell && !panelShell.closest("[hidden]")) {
+      const pr = panelShell.getBoundingClientRect();
+      if (pr.width > 0 && pr.height > 0 && pr.top < freeBottom && pr.bottom > freeTop) {
+        freeBottom = Math.min(freeBottom, pr.top);
+      }
+    }
+
+    const drawer = document.querySelector(".tree-drawer");
+    if (drawer) {
+      const dr = drawer.getBoundingClientRect();
+      const sideBySide = dr.left >= vp.left + vp.width * 0.4 && dr.top < vp.bottom - 40;
+      if (sideBySide && dr.width > 40) {
+        freeRight = Math.min(freeRight, dr.left);
+      } else if (narrow && dr.top < freeBottom && dr.bottom > freeTop && dr.height > 40) {
+        /* Phone: drawer stacks under the stage — ignore it; the tour panel is the occluder. */
+      }
+    }
+
+    freeTop += margin;
+    freeBottom -= margin;
+    freeLeft += margin;
+    freeRight -= margin;
+
+    if (freeBottom - freeTop < 120) {
+      freeBottom = freeTop + 120;
+    }
+    if (freeRight - freeLeft < 120) {
+      freeRight = freeLeft + 120;
+    }
+
+    return {
+      top: Math.max(0, Math.round(freeTop - vp.top)),
+      left: Math.max(0, Math.round(freeLeft - vp.left)),
+      right: Math.max(0, Math.round(vp.right - freeRight)),
+      bottom: Math.max(0, Math.round(vp.bottom - freeBottom)),
+    };
+  }
+
+  function freeRectScreen() {
+    const inset = panelInset();
+    const vp = viewport.getBoundingClientRect();
+    return {
+      left: vp.left + inset.left,
+      top: vp.top + inset.top,
+      right: vp.right - inset.right,
+      bottom: vp.bottom - inset.bottom,
+    };
+  }
+
+  function camDuration(base) {
+    if (prefersReduced()) return 0;
+    return base;
   }
 
   function traceEdge(fromId, toId) {
@@ -181,15 +351,20 @@
     path.style.strokeDasharray = String(len);
     path.style.strokeDashoffset = String(len);
     path.getBoundingClientRect();
+    const ms = camDuration(TRACE_MS);
     return new Promise((resolve) => {
       const done = () => {
         path.style.strokeDashoffset = "0";
         resolve();
       };
+      if (ms === 0) {
+        done();
+        return;
+      }
       requestAnimationFrame(() => {
-        path.style.transition = `stroke-dashoffset ${TRACE_MS}ms ease-in-out`;
+        path.style.transition = `stroke-dashoffset ${ms}ms ease-in-out`;
         path.style.strokeDashoffset = "0";
-        setTimeout(done, TRACE_MS + 40);
+        setTimeout(done, ms + 40);
       });
     });
   }
@@ -208,21 +383,19 @@
     if (panel) panel.scrollTop = 0;
   }
 
-  function focusBias() {
-    const narrow = window.matchMedia("(max-width: 720px)").matches;
-    // Keep the card in the upper band so the bottom panel does not cover it.
-    return { biasX: 0.5, biasY: narrow ? 0.28 : 0.32 };
-  }
-
   function ensureTreeInView() {
     const target = document.querySelector(".tree-app") || viewport;
-    if (!target) return;
+    if (!target) return Promise.resolve();
+    const header = document.querySelector(".site-header");
+    const headerH = header ? header.getBoundingClientRect().height : 0;
+    const topGap = Math.max(12, Math.round(headerH + 8));
     const rect = target.getBoundingClientRect();
-    const topGap = 12;
     if (rect.top < topGap || rect.bottom > window.innerHeight) {
       const y = window.scrollY + rect.top - topGap;
-      window.scrollTo({ top: Math.max(0, y), behavior: "smooth" });
+      /* Instant scroll so the free-rect measurement matches the settled page. */
+      window.scrollTo({ top: Math.max(0, y), behavior: "auto" });
     }
+    return new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r)));
   }
 
   async function showStep(i, { animateFrom } = {}) {
@@ -237,23 +410,39 @@
     const prevId = i > 0 ? steps[i - 1].id : null;
     fillStep(step, i, steps.length);
     t.select(step.id);
-    highlightCard(step.id);
-    ensureTreeInView();
+    const ids = clusterIds(step.id);
+    highlightCluster(step.id, ids);
+    await ensureTreeInView();
+    if (token !== stepToken) return;
 
     const narrow = window.matchMedia("(max-width: 720px)").matches;
-    const scale = narrow ? 1.12 : 1.22;
-    const bias = focusBias();
-    if (animateFrom && prevId) {
-      await t.animatePanTo(step.id, scale, PAN_MS, bias);
-      if (token !== stepToken) return;
-      updateVignette(step.id);
-      await traceEdge(prevId, step.id);
+    /* Camera always eases, including Précédent / left arrow. */
+    const duration = camDuration(CAM_MS);
+    const fitOpts = {
+      inset: panelInset(),
+      pad: narrow ? FIT_PAD_NARROW : FIT_PAD_DESKTOP,
+      minScale: narrow ? TOUR_MIN_SCALE_NARROW : TOUR_MIN_SCALE,
+      maxScale: narrow ? TOUR_MAX_SCALE_NARROW : TOUR_MAX_SCALE,
+      onTick: () => updateVignette(ids),
+    };
+
+    if (typeof t.animateFitIds === "function" && ids.length) {
+      await t.animateFitIds(ids, duration, fitOpts);
     } else {
-      await t.animatePanTo(step.id, scale, Math.min(PAN_MS, 700), bias);
+      await t.animatePanTo(step.id, narrow ? 1.05 : 1.15, duration, {
+        biasX: 0.5,
+        biasY: narrow ? 0.3 : 0.34,
+        onTick: () => updateVignette(ids),
+      });
     }
     if (token !== stepToken) return;
-    updateVignette(step.id);
-    highlightCard(step.id);
+    updateVignette(ids);
+    highlightCluster(step.id, ids);
+
+    if (animateFrom && prevId) {
+      await traceEdge(prevId, step.id);
+      if (token !== stepToken) return;
+    }
     scheduleAuto();
   }
 
@@ -280,8 +469,8 @@
       t.setSpineLineMode(true);
       // Let the tree reflow spine cards before camera work.
       await new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r)));
-      ensureTreeInView();
-      await new Promise((r) => setTimeout(r, 280));
+      await ensureTreeInView();
+      await new Promise((r) => setTimeout(r, 120));
       active = true;
       paused = false;
       setPaused(false);
@@ -296,6 +485,14 @@
       stop();
     }
   }
+
+  /** Test/debug: free rect + highlighted card boxes (screen coordinates). */
+  window.PingonLineageTour = {
+    freeRect: () => freeRectScreen(),
+    clusterIds,
+    index: () => index,
+    active: () => active,
+  };
 
   function stop() {
     stepToken += 1;
@@ -350,6 +547,8 @@
   });
   window.addEventListener("keydown", onKey);
   window.addEventListener("resize", () => {
-    if (active && tourData?.steps[index]) updateVignette(tourData.steps[index].id);
+    if (!active || !tourData?.steps[index]) return;
+    const ids = clusterIds(tourData.steps[index].id);
+    updateVignette(ids);
   });
 })();
