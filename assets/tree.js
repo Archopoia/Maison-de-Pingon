@@ -23,7 +23,8 @@
   const PX_MAX = 28;
   const PX_DEFAULT = 16;
   let PX = PX_DEFAULT;
-  const YEAR0 = 1180;
+  // Timeline origin before the earliest onomastic cards (Bino / Becco, Ve–VIe s.).
+  const YEAR0 = 430;
   const MIN_DX = 328;
   const PAD_X = 36;
   const PAD_Y = 40;
@@ -104,13 +105,24 @@
   ];
 
   const BRANCH_ORDER = [
+    "binningi-begnins",
+    "begon-paris",
+    "forstemann-attestations",
+    "begon-asti",
+    "begon-cluny-savigny",
+    "seigneurs-picon",
+    "dauphine-piconis",
     "savoy-tradition",
+    "aix-picono-witnesses",
+    "picon-savone",
+    "picco-houses",
     "aranc-medieval",
     "savoy",
     "aranc",
     "dole",
     "collateral",
     "pignone-del-carretto",
+    "begon-blois",
   ];
 
   const MERGED = {
@@ -806,6 +818,9 @@ if (!hit || !hit.href) return label;
     const edgeLayoutChild = new Set();
     extraEdges.forEach((bridge) => {
       if (layoutParent[bridge.to]) return;
+      // Thematic / onomastic reaches (e.g. Begnins → Henry) must draw a line
+      // without adopting the target into the source’s layout column.
+      if (bridge.reach) return;
       const fromY = timelineYearOf(bridge.from);
       const toY = timelineYearOf(bridge.to);
       // Continuity edges may run backward in time (e.g. Bourgogne: Jean-Baptiste
@@ -825,13 +840,25 @@ if (!hit || !hit.href) return label;
     Object.entries(layoutParent).forEach(([id, parentId]) => addKid(parentId, id));
 
     const full = new Set([...people.map((p) => p.id), ...bridgeIds]);
+    const hasOwnParents = (person) => (person.parents || []).some((id) => byId[id]);
+    const hasOwnChildren = (person) => people.some((other) => (other.parents || []).includes(person.id));
+    const isHostCard = (person) => {
+      if (!person) return false;
+      if (isPingon(person)) return true;
+      if (hasOwnParents(person) || hasOwnChildren(person)) return true;
+      return false;
+    };
+    // Chip a spouse only when a partner is actually drawn as a host card.
+    // Mutual orphan couples (both without parents/children) stay full cards,
+    // otherwise both vanish and the marriage link disappears with them.
     const spouseOnly = new Set(
       people
         .filter((person) => {
-          if ((person.parents || []).some((id) => byId[id])) return false;
-          if (people.some((other) => (other.parents || []).includes(person.id))) return false;
+          if (hasOwnParents(person) || hasOwnChildren(person)) return false;
           if (isPingon(person)) return false;
-          return spouseIds(person).length > 0;
+          const sps = spouseIds(person);
+          if (!sps.length) return false;
+          return sps.some((sid) => isHostCard(byId[sid]));
         })
         .map((person) => person.id)
     );
@@ -1758,7 +1785,8 @@ if (!hit || !hit.href) return label;
     svg.setAttribute("height", String(height));
     svg.setAttribute("aria-hidden", "true");
 
-    for (let year = 1200; year <= 2020; year += 50) {
+    const axisStart = Math.ceil(YEAR0 / 50) * 50;
+    for (let year = axisStart; year <= 2020; year += 50) {
       const x = xOfYear(year);
       const line = document.createElementNS("http://www.w3.org/2000/svg", "line");
       line.setAttribute("x1", String(x));

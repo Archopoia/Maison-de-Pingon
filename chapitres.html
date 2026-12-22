@@ -228,18 +228,31 @@ window.PingonLang = (function () {
  <p>Les liens de l’arbre se lisent à leur trait. Le trait plein bleu marque une identification donnée par une source, comme « <em>Piconum, Pigo, Bégon</em> » ou « <em>Picono vel Pigone</em> ». Le trait plein or réunit les graphies d’un même nom dans une même source, comme <em>Adpigo</em> et <em>ad Pigo</em>, ou <em>Bego</em>, <em>Bigo</em> et <em>Picco</em> pour le comte. Le trait tireté ocre suit une piste onomastique, proposée comme une lecture possible et curieuse : de <em>Bego</em> à <em>Begoin</em>, de <em>Bégon</em> à <em>Piconum</em>, de <em>Pigo</em> à <em>de Picono</em>, d’<em>ad Pigo</em> à <em>Pingo</em>, et de <em>Bingo</em> à <em>Pingon</em>.</p>
 
  <figure class="name-tree-figure" id="arbre-du-nom-visuel">
- <figcaption>Arbre taxonomique du nom, des formes germaniques à Pingon. Les siècles vont de gauche à droite ; les branches, de haut en bas. Cliquez un élément pour en lire la notice.</figcaption>
+ <figcaption>Arbre taxonomique du nom, des formes germaniques à Pingon. Les siècles vont de gauche à droite ; les branches, de haut en bas. Cliquez un élément pour en lire la notice. Molette, boutons ou pincement pour zoomer ; glisser pour déplacer.</figcaption>
  <ul class="legend name-tree-legend" aria-label="Légende de l’arbre du nom">
  <li><i class="leg-line preuve" aria-hidden="true"></i> Trait plein bleu : identification donnée par une source.</li>
  <li><i class="leg-line dashed" aria-hidden="true"></i> Trait plein or : graphies d’un même nom dans une même source ou un même dossier.</li>
  <li><i class="leg-line trad" aria-hidden="true"></i> Trait tireté ocre : piste onomastique, proposée comme lecture possible.</li>
  <li><i class="leg-line dotted" aria-hidden="true"></i> Trait pointillé gris : forme parallèle d’un autre dossier ou d’un lieu voisin.</li>
  </ul>
+ <div class="name-tree-toolbar" role="toolbar" aria-label="Zoom de l’arbre du nom">
+ <span class="zoom-controls">
+ <button type="button" class="btn btn-ghost" id="name-tree-zoom-out" title="Zoom arrière">−</button>
+ <span id="name-tree-zoom-label">100 %</span>
+ <button type="button" class="btn btn-ghost" id="name-tree-zoom-in" title="Zoom avant">+</button>
+ <button type="button" class="btn btn-ghost" id="name-tree-zoom-fit">Ajuster</button>
+ <button type="button" class="btn btn-ghost" id="name-tree-zoom-reset">1:1</button>
+ </span>
+ </div>
  <div class="name-tree-app" id="name-tree-app" aria-label="Arbre du nom interactif">
- <div class="name-tree-scroll" id="name-tree-host" data-src-fr="pieces/name-tree/arbre-du-nom.svg" data-src-en="pieces/name-tree/arbre-du-nom.en.svg" role="img" aria-label="Arbre taxonomique des graphies du nom Pingon à travers les siècles">
+ <div class="name-tree-viewport" id="name-tree-viewport" title="Glisser pour déplacer · pincer ou molette pour zoomer">
+ <div class="name-tree-stage" id="name-tree-stage">
+ <div id="name-tree-host" data-src-fr="pieces/name-tree/arbre-du-nom.svg" data-src-en="pieces/name-tree/arbre-du-nom.en.svg" role="img" aria-label="Arbre taxonomique des graphies du nom Pingon à travers les siècles">
  <noscript>
  <img class="name-tree-img" src="pieces/name-tree/arbre-du-nom.svg" width="2040" height="1360" alt="Arbre taxonomique des graphies du nom Pingon à travers les siècles" />
  </noscript>
+ </div>
+ </div>
  </div>
  <aside id="name-tree-drawer" class="tree-drawer name-tree-drawer" tabindex="-1" aria-live="polite">
  <p class="empty">Chargement de l’arbre du nom…</p>
