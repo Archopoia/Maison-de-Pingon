@@ -595,6 +595,12 @@ main.wrap > p a,
 .hz-node.is-tour-focus {
   z-index: 5;
 }
+/* Tour focus enlargement: scale around the card centre without shifting neighbours. */
+.hz-node.is-tour-scaled {
+  transform: scale(var(--tour-focus-scale, 1));
+  transform-origin: center center;
+  z-index: 8;
+}
 .hz-node.is-dim { opacity: 0.28; }
 /* Family-line filter: keep everyone, mute the rest in greyish beige. */
 .hz-node.is-branch-dim {
@@ -751,6 +757,10 @@ main.wrap > p a,
   box-shadow: 0 0 0 3px rgba(244, 230, 181, 0.85), 0 0 18px rgba(184, 151, 58, 0.45);
   z-index: 4;
 }
+.hz-node.is-tour-scaled .person-card,
+.hz-node.is-tour-scaled .bridge-card {
+  box-shadow: 0 0 0 3px rgba(244, 230, 181, 0.9), 0 0 22px rgba(184, 151, 58, 0.5);
+}
 .hz-node.is-tour-near .person-card,
 .hz-node.is-tour-near .bridge-card {
   box-shadow: 0 0 0 2px rgba(244, 230, 181, 0.42), 0 0 10px rgba(184, 151, 58, 0.22);
@@ -814,7 +824,7 @@ body.is-lineage-tour {
       rgba(2, 4, 10, 0.88) calc(var(--tour-r, 110px) * 1.55),
       rgba(0, 0, 0, 0.94) 100%
     );
-  transition: background 0.45s ease;
+  /* Gradient centre/radius are driven each frame from JS; CSS cannot ease custom props here. */
 }
 .lineage-tour-panel {
   position: absolute;

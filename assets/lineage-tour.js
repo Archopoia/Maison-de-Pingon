@@ -14,6 +14,11 @@
   const TOUR_MAX_SCALE_NARROW = 1.15;
   const FIT_PAD_DESKTOP = 28;
   const FIT_PAD_NARROW = 18;
+  /* Focus card enlargement: aim for readable on-screen width when zoomed out. */
+  const FOCUS_TARGET_W_DESKTOP = 150;
+  const FOCUS_TARGET_W_NARROW = 120;
+  const FOCUS_SCALE_CAP = 4.5;
+  const FOCUS_CLEAR_GAP_PX = 12;
 
   let tourData = null;
   let active = false;
@@ -25,6 +30,16 @@
   let savedLineMode = false;
   let overlay = null;
   let vignette = null;
+  /** @type {{x:number,y:number,r:number}|null} currently painted vignette (px) */
+  let vignetteDisplay = null;
+  /** @type {{x:number,y:number,r:number}|null} blend origin for the active step transition */
+  let vignetteBlendFrom = null;
+  /** @type {Map<string, number>} painted focus scales by person/node id */
+  let focusScaleById = new Map();
+  /** @type {Map<string, number>|null} scale blend origins for the active step transition */
+  let focusScaleBlendFrom = null;
+  /** @type {string[]} person ids that should receive the enlarged focus */
+  let focusScaleFocusIds = [];
   let panel = null;
   let panelShell = null;
   let progressEl = null;
@@ -165,6 +180,149 @@
     });
   }
 
+  function findTourNode(id) {
+    if (!id) return null;
+    const card = document.querySelector(
+      `.person-card[data-id="${CSS.escape(id)}"], .bridge-card[data-id="${CSS.escape(id)}"]`
+    );
+    return card?.closest(".hz-node") || document.querySelector(`.hz-node[data-id="${CSS.escape(id)}"]`);
+  }
+
+  function resolveNodePersonId(id) {
+    const node = findTourNode(id);
+    return node?.dataset?.id || id;
+  }
+
+  function applyFocusScale(id, scale) {
+    const node = findTourNode(id);
+    const key = resolveNodePersonId(id);
+    if (!node) {
+      if (scale <= 1.001) focusScaleById.delete(key);
+      else focusScaleById.set(key, scale);
+      return;
+    }
+    if (!Number.isFinite(scale) || scale <= 1.001) {
+      node.style.removeProperty("--tour-focus-scale");
+      node.classList.remove("is-tour-scaled");
+      focusScaleById.delete(key);
+      return;
+    }
+    node.style.setProperty("--tour-focus-scale", String(scale));
+    node.classList.add("is-tour-scaled");
+    focusScaleById.set(key, scale);
+  }
+
+  function clearFocusScales() {
+    const keys = [...focusScaleById.keys()];
+    keys.forEach((id) => applyFocusScale(id, 1));
+    focusScaleById.clear();
+    focusScaleBlendFrom = null;
+    focusScaleFocusIds = [];
+    document.querySelectorAll(".hz-node.is-tour-scaled").forEach((node) => {
+      node.style.removeProperty("--tour-focus-scale");
+      node.classList.remove("is-tour-scaled");
+    });
+  }
+
+  function normalizeFocusIds(focusIds) {
+    const list = Array.isArray(focusIds) ? focusIds : focusIds ? [focusIds] : [];
+    return [...new Set(list.filter(Boolean).map((id) => resolveNodePersonId(id)))];
+  }
+
+  /**
+   * Ideal local scale for the focused card at the current camera zoom.
+   * Grows when zoomed out so on-screen width stays readable; capped by neighbours.
+   */
+  function computeIdealFocusScale(focusId, neighbourIds) {
+    const t = tree();
+    if (!t || !focusId) return 1;
+    const box = t.cardScreenBox && t.cardScreenBox(focusId);
+    if (!box || box.w < 1) return 1;
+    const narrow = window.matchMedia("(max-width: 720px)").matches;
+    const targetW = narrow ? FOCUS_TARGET_W_NARROW : FOCUS_TARGET_W_DESKTOP;
+    let scale = Math.max(1, targetW / box.w);
+    scale = Math.min(FOCUS_SCALE_CAP, scale);
+
+    const focusCx = (box.left + box.right) / 2;
+    const focusCy = (box.top + box.bottom) / 2;
+    const focusR = Math.hypot(box.w / 2, box.h / 2);
+    const others = (neighbourIds || []).filter((id) => id && id !== focusId);
+    others.forEach((nid) => {
+      const nb = t.cardScreenBox(nid);
+      if (!nb) return;
+      const nx = (nb.left + nb.right) / 2;
+      const ny = (nb.top + nb.bottom) / 2;
+      const dist = Math.hypot(nx - focusCx, ny - focusCy);
+      if (dist < 1) {
+        scale = 1;
+        return;
+      }
+      const nearR = Math.hypot(nb.w / 2, nb.h / 2);
+      const maxS = (dist - nearR - FOCUS_CLEAR_GAP_PX) / Math.max(1, focusR);
+      if (Number.isFinite(maxS)) scale = Math.min(scale, Math.max(1, maxS));
+    });
+    return scale;
+  }
+
+  function beginFocusScaleBlend(focusIds) {
+    focusScaleFocusIds = normalizeFocusIds(focusIds);
+    if (prefersReduced() || !focusScaleFocusIds.length) {
+      focusScaleBlendFrom = null;
+      return;
+    }
+    const from = new Map(focusScaleById);
+    focusScaleFocusIds.forEach((key) => {
+      if (!from.has(key)) from.set(key, focusScaleById.get(key) || 1);
+    });
+    focusScaleBlendFrom = from;
+  }
+
+  /**
+   * @param {string|string[]} focusIds
+   * @param {string[]} neighbourIds
+   * @param {number} [progress] eased 0…1; omit to snap
+   */
+  function updateFocusScale(focusIds, neighbourIds, progress) {
+    const keys = normalizeFocusIds(focusIds);
+    if (!keys.length) {
+      clearFocusScales();
+      return;
+    }
+    focusScaleFocusIds = keys;
+    const keep = new Set(keys);
+    const snap =
+      progress == null ||
+      prefersReduced() ||
+      !focusScaleBlendFrom ||
+      !Number.isFinite(progress) ||
+      progress >= 1;
+
+    if (snap) {
+      [...focusScaleById.keys()].forEach((id) => {
+        if (!keep.has(id)) applyFocusScale(id, 1);
+      });
+      keys.forEach((id) => {
+        /* Other focus cards count as clearance neighbours too. */
+        const others = [...new Set([...(neighbourIds || []), ...keys])].filter((x) => x !== id);
+        applyFocusScale(id, computeIdealFocusScale(id, others));
+      });
+      if (progress == null || progress >= 1) focusScaleBlendFrom = null;
+      return;
+    }
+
+    const e = Math.min(1, Math.max(0, progress));
+    const ids = new Set([...focusScaleBlendFrom.keys(), ...keys]);
+    ids.forEach((id) => {
+      const from = focusScaleBlendFrom.get(id) || 1;
+      let to = 1;
+      if (keep.has(id)) {
+        const others = [...new Set([...(neighbourIds || []), ...keys])].filter((x) => x !== id);
+        to = computeIdealFocusScale(id, others);
+      }
+      applyFocusScale(id, from + (to - from) * e);
+    });
+  }
+
   function resolveDrawnIds(rawIds) {
     const t = tree();
     if (!t) return [];
@@ -211,24 +369,57 @@
     return clusterIds(step?.id);
   }
 
-  function updateVignette(ids) {
+  function paintVignette(x, y, r) {
+    if (!vignette) return;
+    vignetteDisplay = { x, y, r };
+    vignette.style.setProperty("--tour-x", `${x}px`);
+    vignette.style.setProperty("--tour-y", `${y}px`);
+    vignette.style.setProperty("--tour-r", `${r}px`);
+  }
+
+  /** Expand a screen box around its centre by a local CSS scale factor. */
+  function expandBoxByScale(box, scale) {
+    if (!box || !(scale > 1.001)) return box;
+    const cx = (box.left + box.right) / 2;
+    const cy = (box.top + box.bottom) / 2;
+    const halfW = ((box.right - box.left) / 2) * scale;
+    const halfH = ((box.bottom - box.top) / 2) * scale;
+    return {
+      left: cx - halfW,
+      top: cy - halfH,
+      right: cx + halfW,
+      bottom: cy + halfH,
+      w: halfW * 2,
+      h: halfH * 2,
+    };
+  }
+
+  /** Screen-space target for the current cluster (moves as the camera pans). */
+  function computeVignetteTarget(ids) {
     const t = tree();
-    if (!vignette || !t) return;
+    if (!t) return null;
     const list = Array.isArray(ids) ? ids : ids ? [ids] : [];
-    const boxes = list.map((id) => t.cardScreenBox && t.cardScreenBox(id)).filter(Boolean);
+    const boxes = list
+      .map((id) => {
+        const raw = t.cardScreenBox && t.cardScreenBox(id);
+        if (!raw) return null;
+        const key = resolveNodePersonId(id);
+        const s = focusScaleById.get(key) || focusScaleById.get(id) || 1;
+        return expandBoxByScale(raw, s);
+      })
+      .filter(Boolean);
     if (!boxes.length) {
       const center = list[0] && t.cardScreenCenter(list[0]);
-      if (!center) {
-        vignette.style.setProperty("--tour-x", "50%");
-        vignette.style.setProperty("--tour-y", "42%");
-        vignette.style.setProperty("--tour-r", "120px");
-        return;
-      }
-      const r = Math.max(72, Math.max(center.w, center.h) * 0.95 + 36);
-      vignette.style.setProperty("--tour-x", `${center.x}px`);
-      vignette.style.setProperty("--tour-y", `${center.y}px`);
-      vignette.style.setProperty("--tour-r", `${r}px`);
-      return;
+      if (!center) return { x: null, y: null, r: 120, fallback: true };
+      const key = resolveNodePersonId(list[0]);
+      const s = focusScaleById.get(key) || 1;
+      const w = center.w * s;
+      const h = center.h * s;
+      return {
+        x: center.x,
+        y: center.y,
+        r: Math.max(72, Math.max(w, h) * 0.95 + 36),
+      };
     }
     let left = Infinity;
     let top = Infinity;
@@ -244,10 +435,64 @@
     const cy = (top + bottom) / 2;
     const halfW = (right - left) / 2;
     const halfH = (bottom - top) / 2;
-    const r = Math.max(88, Math.hypot(halfW, halfH) + 52);
-    vignette.style.setProperty("--tour-x", `${cx}px`);
-    vignette.style.setProperty("--tour-y", `${cy}px`);
-    vignette.style.setProperty("--tour-r", `${r}px`);
+    return {
+      x: cx,
+      y: cy,
+      r: Math.max(88, Math.hypot(halfW, halfH) + 52),
+    };
+  }
+
+  function applyVignetteFallback() {
+    if (!vignette) return;
+    vignetteDisplay = null;
+    vignette.style.setProperty("--tour-x", "50%");
+    vignette.style.setProperty("--tour-y", "42%");
+    vignette.style.setProperty("--tour-r", "120px");
+  }
+
+  /**
+   * Paint the vignette for `ids`.
+   * @param {string[]|string} ids
+   * @param {number} [progress] eased 0…1 from the camera tick; omit to snap to target
+   */
+  function updateVignette(ids, progress) {
+    if (!vignette) return;
+    const target = computeVignetteTarget(ids);
+    if (!target) return;
+    if (target.fallback) {
+      applyVignetteFallback();
+      return;
+    }
+
+    const snap =
+      progress == null ||
+      prefersReduced() ||
+      !vignetteBlendFrom ||
+      !Number.isFinite(progress) ||
+      progress >= 1;
+
+    if (snap) {
+      paintVignette(target.x, target.y, target.r);
+      if (progress == null || progress >= 1) vignetteBlendFrom = null;
+      return;
+    }
+
+    const e = Math.min(1, Math.max(0, progress));
+    const from = vignetteBlendFrom;
+    paintVignette(
+      from.x + (target.x - from.x) * e,
+      from.y + (target.y - from.y) * e,
+      from.r + (target.r - from.r) * e
+    );
+  }
+
+  /** Capture the painted vignette so the next camera move eases from here. */
+  function beginVignetteBlend() {
+    if (vignetteDisplay && !prefersReduced()) {
+      vignetteBlendFrom = { ...vignetteDisplay };
+    } else {
+      vignetteBlendFrom = null;
+    }
   }
 
   function highlightCluster(focusIds, ids, { allFocus = false } = {}) {
@@ -439,6 +684,7 @@
     if (selectId) t.select(selectId);
     if (typeof t.clearTreeFocus === "function") t.clearTreeFocus();
     const ids = stepFocusIds(step);
+    const scaleFocusIds = explicitIds ? ids : [step.id];
     highlightCluster(explicitIds ? ids : step.id, ids, { allFocus: !!explicitIds });
     await ensureTreeInView();
     if (token !== stepToken) return;
@@ -446,12 +692,20 @@
     const narrow = window.matchMedia("(max-width: 720px)").matches;
     /* Camera always eases, including Précédent / left arrow. */
     const duration = camDuration(CAM_MS);
+    /* Ease vignette + focus scale with the camera when a prior step left painted state. */
+    beginVignetteBlend();
+    beginFocusScaleBlend(scaleFocusIds);
+    const onCamTick = (eased) => {
+      /* Focus scale eases whenever we captured a blend origin (incl. first step from 1). */
+      updateFocusScale(scaleFocusIds, ids, focusScaleBlendFrom ? eased : undefined);
+      updateVignette(ids, vignetteBlendFrom ? eased : undefined);
+    };
     const fitOpts = {
       inset: panelInset(),
       pad: narrow ? FIT_PAD_NARROW : FIT_PAD_DESKTOP,
       minScale: narrow ? TOUR_MIN_SCALE_NARROW : TOUR_MIN_SCALE,
       maxScale: narrow ? TOUR_MAX_SCALE_NARROW : TOUR_MAX_SCALE,
-      onTick: () => updateVignette(ids),
+      onTick: onCamTick,
     };
 
     if (typeof t.animateFitIds === "function" && ids.length) {
@@ -460,10 +714,11 @@
       await t.animatePanTo(selectId, narrow ? 1.05 : 1.15, duration, {
         biasX: 0.5,
         biasY: narrow ? 0.3 : 0.34,
-        onTick: () => updateVignette(ids),
+        onTick: onCamTick,
       });
     }
     if (token !== stepToken) return;
+    updateFocusScale(scaleFocusIds, ids);
     updateVignette(ids);
     highlightCluster(explicitIds ? ids : step.id, ids, { allFocus: !!explicitIds });
 
@@ -521,14 +776,23 @@
     stepFocusIds,
     index: () => index,
     active: () => active,
+    vignetteDisplay: () => (vignetteDisplay ? { ...vignetteDisplay } : null),
+    focusScale: () => {
+      if (!focusScaleFocusIds.length) return 1;
+      return focusScaleById.get(focusScaleFocusIds[0]) || 1;
+    },
+    focusScaleById: () => Object.fromEntries(focusScaleById),
   };
 
   function stop() {
     stepToken += 1;
     clearAuto();
     clearTrace();
+    clearFocusScales();
     active = false;
     paused = false;
+    vignetteDisplay = null;
+    vignetteBlendFrom = null;
     if (overlay) overlay.hidden = true;
     document.body.classList.remove("is-lineage-tour");
     app.classList.remove("is-lineage-tour");
@@ -542,7 +806,7 @@
     }
   }
 
-  function onKey(ev) {
+  function onKeyDown(ev) {
     if (!active) return;
     if (ev.key === "Escape") {
       ev.preventDefault();
@@ -560,7 +824,9 @@
       return;
     }
     if (ev.key === " " || ev.code === "Space") {
+      /* Capture: always advance, never also activate a focused tour control. */
       ev.preventDefault();
+      ev.stopPropagation();
       go(1);
       return;
     }
@@ -570,14 +836,27 @@
     }
   }
 
+  function onKeyUp(ev) {
+    if (!active) return;
+    if (ev.key === " " || ev.code === "Space") {
+      ev.preventDefault();
+      ev.stopPropagation();
+    }
+  }
+
   btn.addEventListener("click", () => {
     if (active) stop();
     else start();
   });
-  window.addEventListener("keydown", onKey);
+  /* Space in capture so it wins over focused buttons; other keys bubble. */
+  window.addEventListener("keydown", onKeyDown, true);
+  window.addEventListener("keyup", onKeyUp, true);
   window.addEventListener("resize", () => {
     if (!active || !tourData?.steps[index]) return;
-    const ids = stepFocusIds(tourData.steps[index]);
+    const step = tourData.steps[index];
+    const explicitIds = Array.isArray(step.ids) && step.ids.length;
+    const ids = stepFocusIds(step);
+    updateFocusScale(explicitIds ? ids : [step.id], ids);
     updateVignette(ids);
   });
 })();
