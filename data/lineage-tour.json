@@ -5,8 +5,8 @@
       "en": "Journey along the line"
     },
     "intro": {
-      "fr": "De Henry d’Aix, vers 1225, jusqu’à Jean et Pierre et à leurs enfants : la ligne directe de la maison, une personne après l’autre.",
-      "en": "From Henry of Aix, around 1225, to Jean and Pierre and their children: the house’s direct line, one person after another."
+      "fr": "De Henry d'Aix, vers 1225, jusqu'aux descendants vivants de Clément : la ligne directe de la maison, une personne après l'autre.",
+      "en": "From Henry of Aix, around 1225, to the living descendants of Clément: the house's direct line, one person after another."
     }
   },
   "steps": [
@@ -253,12 +253,12 @@
     {
       "id": "clement",
       "title": {
-        "fr": "Clément, père de Pierre-Joseph",
-        "en": "Clément, father of Pierre-Joseph"
+        "fr": "Clément, père de Maurice, de Pierre-Joseph et de Colette",
+        "en": "Clément, father of Maurice, Pierre-Joseph and Colette"
       },
       "body": {
-        "fr": "Clément [de] Pingon, fils de Jean Aimé Élysée et de Jeanne Marie Célestine Mathieu selon les arbres de la famille, est le père de Pierre-Joseph. Ni Noticia ni la requête de 1906 ne le nomment ; la maison le tient par tradition et par les fiches familiales.",
-        "en": "Clément [de] Pingon, son of Jean Aimé Élysée and of Jeanne Marie Célestine Mathieu according to the family trees, is the father of Pierre-Joseph. Neither Noticia nor the 1906 petition names him; the house holds him by tradition and by the family records."
+        "fr": "Clément [de] Pingon, fils de Jean Aimé Élysée et de Jeanne Marie Célestine Mathieu selon les arbres de la famille, est le père de Maurice, de Pierre-Joseph et de Colette Marie. Ni Noticia ni la requête de 1906 ne le nomment ; la maison le tient par tradition et par les fiches familiales.",
+        "en": "Clément [de] Pingon, son of Jean Aimé Élysée and of Jeanne Marie Célestine Mathieu according to the family trees, is the father of Maurice, Pierre-Joseph and Colette Marie. Neither Noticia nor the 1906 petition names him; the house holds him by tradition and by the family records."
       },
       "link": {
         "fr": "Pierre-Joseph de Pingon, ingénieur, ouvre le siècle des grues et de Mécalac.",
@@ -291,8 +291,8 @@
         "en": "Son of Pierre-Joseph, Jean de Pingon is born in Annecy on 7 January 1952. In 1994–1995 he founds the Ligue savoisienne; he leaves it in 2005 and announces its reactivation in 2025. Author and public figure, he is the father of Hugues."
       },
       "link": {
-        "fr": "Avec son frère Pierre, et tous leurs enfants, la lignée vivante se lit d’un seul regard.",
-        "en": "With his brother Pierre, and all their children, the living line is seen at a glance."
+        "fr": "Avec Pierre, avec Maurice et Colette, et avec tous leurs enfants, la lignée vivante se lit d'un seul regard.",
+        "en": "With Pierre, with Maurice and Colette, and with all their children, the living line is seen at a glance."
       }
     },
     {
@@ -305,15 +305,27 @@
         "laureline",
         "louis-jean",
         "charles-jean",
-        "hugues"
+        "hugues",
+        "maurice",
+        "daniele-bonnemaison",
+        "colette-marie",
+        "henri-lucien-gilbert-gache",
+        "francois-clement-gache",
+        "yannick-micheline",
+        "gilles-marie-claude-bonnel",
+        "guillaume-jean-marie-charles-bonnel",
+        "alice-marie-benedicte-sophie-bonnel",
+        "claire-camille-frederique-bonnel",
+        "pascal",
+        "pierre-1992"
       ],
       "title": {
-        "fr": "Jean et Pierre, et leurs enfants",
-        "en": "Jean and Pierre, and their children"
+        "fr": "La génération vivante",
+        "en": "The living generation"
       },
       "body": {
-        "fr": "Jean de Pingon et Pierre de Pingon, fils de Pierre-Joseph, portent ensemble la génération vivante. De Pierre viennent Anne, magistrate, et Julia, avocate. De Jean viennent Laureline, Louis, Charles et Hugues.",
-        "en": "Jean de Pingon and Pierre de Pingon, sons of Pierre-Joseph, carry the living generation together. From Pierre come Anne, a magistrate, and Julia, a lawyer. From Jean come Laureline, Louis, Charles and Hugues."
+        "fr": "Jean et Pierre, fils de Pierre-Joseph, portent la génération avec Anne, Julia, Laureline, Louis, Charles et Hugues. Maurice et Colette Marie, frère et sœur de Pierre-Joseph, y ouvrent la leur : Danièle, Yannick Micheline, Pascal, Pierre l'architecte, Henri Gache, François Clément, Gilles Bonnel, Guillaume, Alice et Claire. Toute la maison vivante, d'un seul regard.",
+        "en": "Jean and Pierre, sons of Pierre-Joseph, carry the generation with Anne, Julia, Laureline, Louis, Charles and Hugues. Maurice and Colette Marie, brother and sister of Pierre-Joseph, open theirs: Danièle, Yannick Micheline, Pascal, Pierre the architect, Henri Gache, François Clément, Gilles Bonnel, Guillaume, Alice and Claire. The whole living house, at a glance."
       },
       "link": {
         "fr": "Fin du parcours. Vous pouvez le reprendre, ou revenir à l’arbre entier.",

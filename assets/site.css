@@ -756,7 +756,11 @@ main.wrap > p a,
   box-shadow: 0 0 0 2px rgba(244, 230, 181, 0.42), 0 0 10px rgba(184, 151, 58, 0.22);
   z-index: 3;
 }
-/* Tour focus must stay bright even if a prior click left neighbour-focus on. */
+/* Tour focus must stay bright (spine line-mode and neighbour-focus both dim others). */
+body.is-lineage-tour .hz-node.is-tour-focus,
+body.is-lineage-tour .hz-node.is-tour-near {
+  opacity: 1;
+}
 body.is-lineage-tour .hz-tree.is-neighbour-focus .hz-node.is-tour-focus,
 body.is-lineage-tour .hz-tree.is-neighbour-focus .hz-node.is-tour-near {
   opacity: 1;

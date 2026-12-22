@@ -1,11 +1,12 @@
 # Sources PDF / articles - catalogue
 
-Mise à jour : 22 déc. 2026 - lignée Pignone del Carretto versée à l’arbre (199 + Pierre consul d’Aix) ; corpus Personnes = lignée Pierre-Joseph + maison titrée + Pignone.
+Mise à jour : 22 déc. 2026 - branche Maurice / Colette versée ; parcours élargi.
 
 ## Colligés (notes dans ce dossier)
 
 | Source | Lien | Note locale |
 |--------|------|-------------|
+| Branche Maurice / Colette, 22 XII 2026 | Arbre `aranc` ; parcours fin de lignée | [`branche-maurice-colette-2026-12-22.md`](branche-maurice-colette-2026-12-22.md). Fratrie de Pierre-Joseph ; Gache, Bonnel, Bonnemaison ; Pascal et Pierre (1992). Geneanet lucile1950 + Pappers / carrière. |
 | Pignone / Pignone del Carretto, 22 XII 2026 | Arbre, branche `pignone-del-carretto` ; ponts Aix et Naples | [`dossier-pignone-del-carretto-2026-12-22.md`](dossier-pignone-del-carretto-2026-12-22.md) · propositions [`propositions-pignone-del-carretto-2026-12-22.json`](propositions-pignone-del-carretto-2026-12-22.json). Souche provençale Giacomo ; princes d’Alessandria ; Pierre consul d’Aix 1255. Pas de Champeigni ni de Tadjikistan sur le site. |
 | Titres de la maison, 15 XII 2026 | Chapitres, `#titres` | [`titres-maison-2026-12-15.md`](titres-maison-2026-12-15.md). Comte, baron, seigneur, ordres, église, offices. Le relevé est dans les chapitres ; l’histoire n’en garde que le sommaire. |
 | Turin, Vie de 1779, 15 XII 2026 | lettre ASTO prot. 9581 ; inventaire 360834 ; arrêt 1779 p. 20–21, 53, 55–58 (IA) | [`turin-asto-et-vita-1779-2026-12-15.md`](turin-asto-et-vita-1779-2026-12-15.md). Autographe chez Gaspard, Curlando 12 I 1779 ; épitaphe 18 IV 1582 en regard. |

@@ -96,6 +96,11 @@
     "louis-jean",
     "charles-jean",
     "hugues",
+    "maurice",
+    "colette-marie",
+    "yannick-micheline",
+    "pascal",
+    "pierre-1992",
   ];
 
   const BRANCH_ORDER = [
