@@ -114,6 +114,11 @@ window.PingonLang = (function () {
  <button type="button" class="btn btn-ghost" id="btn-all">Tout</button>
  <button type="button" class="btn btn-ghost" id="btn-line">Ligne directe</button>
  <button type="button" class="btn btn-ghost" id="btn-expand">Vue d’ensemble</button>
+ <span class="timeline-scale" aria-label="Largeur de la frise">
+ <label for="timeline-scale">Frise</label>
+ <input id="timeline-scale" type="range" min="6" max="28" step="0.5" value="16" title="Compresser ou étendre les siècles" />
+ <span id="timeline-scale-label">16 px/an</span>
+ </span>
  <span class="zoom-controls" aria-label="Zoom">
  <button type="button" class="btn btn-ghost" id="btn-zoom-out" title="Zoom arrière">−</button>
  <span id="zoom-label">100 %</span>

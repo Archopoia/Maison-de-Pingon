@@ -848,6 +848,24 @@ main.wrap > p a,
 }
 .zoom-controls .btn { padding: .28rem .55rem; min-width: 2rem; justify-content: center; }
 #zoom-label { min-width: 3.2rem; text-align: center; }
+.timeline-scale {
+  display: inline-flex;
+  align-items: center;
+  gap: .35rem;
+  font-family: var(--font-ui);
+  font-size: .8rem;
+  color: var(--muted);
+}
+.timeline-scale label { margin: 0; }
+.timeline-scale input[type="range"] {
+  width: 7.5rem;
+  accent-color: var(--azure);
+  vertical-align: middle;
+}
+#timeline-scale-label {
+  min-width: 4.6rem;
+  font-variant-numeric: tabular-nums;
+}
 .gen-row {
   display: flex;
   justify-content: center;

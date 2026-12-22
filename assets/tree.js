@@ -16,16 +16,23 @@
   const SPOUSE_H = 28;
   const MARRIAGE_LINK_H = 14;
   // Timeline layout: wider centuries so nearby years sit side by side; tight vertical pack.
+  // PX is live — the timeline slider changes it and reflows without leaving dates.
   const ROW = 58;
-  const PX = 12.5;
+  const PX_MIN = 6;
+  const PX_MAX = 28;
+  const PX_DEFAULT = 16;
+  let PX = PX_DEFAULT;
   const YEAR0 = 1180;
   const MIN_DX = 328;
   const PAD_X = 36;
   const PAD_Y = 40;
-  const CARD_GAP_X = 20;
-  const CARD_GAP_Y = 10;
-  const PACK_STEP = 56;
-  const STACK_GAP = 12;
+  // Soft gaps for edge routing only. Vertical packing uses hard box tests so nearby
+  // years can share a row instead of cascading into deep columns.
+  const CARD_GAP_X = 8;
+  const CARD_GAP_Y = 8;
+  const PACK_STEP = 54;
+  const STACK_GAP = 8;
+  const PACK_GAP_X = 2;
 
   const STATUS_DRAW = {
     acte: { dash: "", color: "#1e3d6e", width: 3.2, label: "" },
@@ -889,7 +896,7 @@ if (!hit || !hit.href) return label;
       let y = Math.max(36, preferY);
       let step = 0;
       const hit = (yy) =>
-        placedRects.some((rect) => overlaps(rect, { x, y: yy, w: CARD_W, h }));
+        placedRects.some((rect) => overlaps(rect, { x, y: yy, w: CARD_W, h }, PACK_GAP_X, STACK_GAP));
       while (step < 320 && hit(y)) {
         step += 1;
         y = preferY + (direction < 0 ? -step : step) * PACK_STEP;
@@ -948,18 +955,11 @@ if (!hit || !hit.href) return label;
       put(id, Math.max(36, child.y), x, true, -1);
     });
 
-    let bandTop = PAD_Y;
-    placedRects.forEach((rect) => {
-      if (rect.main) bandTop = Math.max(bandTop, rect.y + rect.h);
-    });
+    // Other components share the same timeline ribbon as the main stem. Stacking
+    // each root in its own band below was what left long empty vertical tails.
     const others = sized.filter((item) => item.id !== mainRoot);
-    bandTop += others.length ? 36 : 0;
     others.forEach((item) => {
-      placeTree(item.id, bandTop, false);
-      Object.values(positions).forEach((rect) => {
-        if (!rect.main) bandTop = Math.max(bandTop, rect.y + rect.h);
-      });
-      bandTop += 28;
+      placeTree(item.id, PAD_Y, false);
     });
     Object.entries(model.sideOf).forEach(([id, childId]) => {
       if (positions[id] || !positions[childId]) return;
@@ -968,7 +968,7 @@ if (!hit || !hit.href) return label;
       put(id, Math.max(36, child.y), x, !!child.main, -1);
     });
 
-    // Overlaps only: stack tightly. Never shift a card off its timeline year.
+    // Hard overlaps only: stack tightly. Never shift a card off its timeline year.
     const resolveCardGaps = () => {
       for (let round = 0; round < 64; round += 1) {
         let moved = false;
@@ -977,7 +977,7 @@ if (!hit || !hit.href) return label;
           for (let j = i + 1; j < ids.length; j += 1) {
             const a = positions[ids[i]];
             const b = positions[ids[j]];
-            if (!overlaps(a, b)) continue;
+            if (!overlaps(a, b, PACK_GAP_X, STACK_GAP)) continue;
             const aMid = a.y + a.h / 2;
             const bMid = b.y + b.h / 2;
             const upper = aMid <= bMid ? a : b;
@@ -997,7 +997,7 @@ if (!hit || !hit.href) return label;
     // Pull every card as high as its year column allows — reclaim empty vertical air.
     const compactVertically = () => {
       const ids = Object.keys(positions).sort((a, b) => positions[a].y - positions[b].y);
-      for (let round = 0; round < 24; round += 1) {
+      for (let round = 0; round < 32; round += 1) {
         let moved = false;
         ids.forEach((id) => {
           const card = positions[id];
@@ -1007,7 +1007,7 @@ if (!hit || !hit.href) return label;
           const blocked = (yy) =>
             Object.entries(positions).some(([oid, other]) => {
               if (oid === id) return false;
-              return overlaps(other, { x: card.x, y: yy, w: card.w, h: card.h });
+              return overlaps(other, { x: card.x, y: yy, w: card.w, h: card.h }, PACK_GAP_X, STACK_GAP);
             });
           while (hi - lo > 1) {
             const mid = Math.floor((lo + hi) / 2);
@@ -1034,7 +1034,16 @@ if (!hit || !hit.href) return label;
     resolveCardGaps();
     compactVertically();
 
-    return { positions, bandTop: others.length ? bandTop : null, inMain: mainSeen };
+    let bandTop = null;
+    if (others.length) {
+      let maxY = PAD_Y;
+      Object.values(positions).forEach((rect) => {
+        maxY = Math.max(maxY, rect.y + rect.h);
+      });
+      bandTop = maxY + 24;
+    }
+
+    return { positions, bandTop, inMain: mainSeen };
   }
 
   function edgeList(model, boxes = geom) {
@@ -2060,6 +2069,8 @@ if (!hit || !hit.href) return label;
         fitIds: (ids, maxScale) => fitIds(ids, maxScale),
         fitSpine: () => fitIds(SPINE, 0.72),
         geom: () => geom,
+        timelinePx: () => PX,
+        setTimelinePx: (value) => applyTimelineScale(value, true),
         crossings: () => {
           const model = buildModel();
           const routes = edgeList(model, geom)
@@ -2149,6 +2160,34 @@ if (!hit || !hit.href) return label;
     applyView();
     panTo("henry-aix-1225", 0.86);
   });
+
+  const timelineScale = document.getElementById("timeline-scale");
+  const timelineScaleLabel = document.getElementById("timeline-scale-label");
+  const syncTimelineLabel = () => {
+    if (!timelineScaleLabel) return;
+    const unit = inEnglish() ? "px/yr" : "px/an";
+    timelineScaleLabel.textContent = `${PX} ${unit}`;
+  };
+  const applyTimelineScale = (raw, refit) => {
+    const next = Math.max(PX_MIN, Math.min(PX_MAX, Number(raw)));
+    if (!Number.isFinite(next)) return;
+    PX = Math.round(next * 2) / 2;
+    if (timelineScale && Number(timelineScale.value) !== PX) timelineScale.value = String(PX);
+    syncTimelineLabel();
+    // Slider reflows keep a full paint (no second progressive stream).
+    treePaintDone = true;
+    renderTree();
+    if (refit) requestAnimationFrame(() => fitIds(null, 0.95));
+  };
+  if (timelineScale) {
+    timelineScale.min = String(PX_MIN);
+    timelineScale.max = String(PX_MAX);
+    timelineScale.step = "0.5";
+    timelineScale.value = String(PX);
+    syncTimelineLabel();
+    timelineScale.addEventListener("input", () => applyTimelineScale(timelineScale.value, false));
+    timelineScale.addEventListener("change", () => applyTimelineScale(timelineScale.value, true));
+  }
 
   window.addEventListener("hashchange", () => {
     const raw = location.hash.replace(/^#/, "");
