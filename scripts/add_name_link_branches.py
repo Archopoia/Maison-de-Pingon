@@ -125,7 +125,7 @@ NEW_BRANCHES = [
         "id": "forstemann-attestations",
         "label": "Attestations Förstemann (radical BIG)",
         "color": "#7a5a3a",
-        "note": "Personnes réunies par Förstemann sous le radical BIG : Bicgo (659), Beccus (713), Bicco (731), Picho, Piccho, Pigo (866). Attestations du même stock onomastique que Bégon et Pingon.",
+        "note": "Personnes réunies par Förstemann sous le radical BIG : Bicgo (659), Beccus (713), Bicco (731), Picho, Piccho, Pigo (866). Attestations du même radical onomastique que Bégon et Pingon.",
     },
     {
         "id": "begon-asti",
@@ -223,7 +223,7 @@ def build_people():
                 "Bino est l’homme dont la famille peuple Begnins. Henry Suter et Théophile Perrenot "
                 "lisent dans le toponyme un *Binningos plus ancien, « chez les Binningi », la gens de Bino. "
                 "Le prénom court Bingo ou Bingon porte le même radical. Perrenot rattache Bino à la racine "
-                "burgonde bên / bīn, sobriquet de guerrier. C’est le stock burgonde du bassin de Prangins, "
+                "burgonde bên / bīn, sobriquet de guerrier. C’est la branche burgonde du bassin de Prangins, "
                 "où la maison de Pingon tiendra plus tard ses titres."
             ),
             sources=[
@@ -246,7 +246,7 @@ def build_people():
             occupation="Forme courte du radical Bino",
             summary=(
                 "Bingo, ou Bingon, est le nom court du radical de Bino. Ce n’est pas un autre village : "
-                "c’est la lecture du même stock burgonde que les chartes écrivent Bingins en 1145, "
+                "c’est la lecture du même branche burgonde que les chartes écrivent Bingins en 1145, "
                 "Binnins en 1204 et Bignins en 1226. Le passage de Bingo à Pingo se lit dans le même pays, "
                 "comme Bodo et Poto à Bottens. De Bingo à Pingon, le radical entre en roman avec le même éclat."
             ),
@@ -318,7 +318,7 @@ def build_people():
             summary=(
                 "Grégoire de Tours nomme le comte Becco de Clermont. Depoin retient la forme Becgo comes. "
                 "Le prénom ouvre, dès l’époque mérovingienne, la série illustre en Bego dont le comte "
-                "Bégon de 816 et le stock Pingon portent plus loin l’écho. Auvergne et Rouergue se "
+                "Bégon de 816 et la branche Pingon portent plus loin l’écho. Auvergne et Rouergue se "
                 "tiennent déjà sur la carte du radical."
             ),
             sources=[
@@ -341,7 +341,7 @@ def build_people():
             occupation="Attesté (Pardessus)",
             summary=(
                 "Förstemann range Bicgo, attesté en 659 (Pardessus), sous le radical germanique BIG. "
-                "C’est l’une des plus anciennes formes personnelles du stock qui unit plus tard Bégon, "
+                "C’est l’une des plus anciennes formes personnelles du radical qui unit plus tard Bégon, "
                 "Picco et Pigo. L’attestation donne au radical une profondeur mérovingienne."
             ),
             sources=[
@@ -421,7 +421,7 @@ def build_people():
             occupation="Attesté (Neugart, Kausler)",
             summary=(
                 "Piccho est attesté en 810 et 818. Förstemann le place avec Picho sous le radical BIG. "
-                "La graphie redoublée enrichit le dossier alamannique du stock en P, contemporain "
+                "La graphie redoublée enrichit le dossier alamannique du radical en P, contemporain "
                 "du comte Bégon."
             ),
             sources=[
@@ -497,7 +497,7 @@ def build_people():
             summary=(
                 "Pigo est nommé en 866. Förstemann le range sous le radical BIG, avec Picco et Picho. "
                 "La forme en P, un demi-siècle après le comte Picco et trente-quatre ans après le lieu "
-                "Adpigo du Lyonnais, prolonge la série personnelle du stock qui mène vers Pigon et Pingon."
+                "Adpigo du Lyonnais, prolonge la série personnelle du radical qui mène vers Pigon et Pingon."
             ),
             sources=[
                 src("Förstemann, Altdeutsches Namenbuch I, 1856, col. 257", IA_FORST),
@@ -908,7 +908,7 @@ def build_people():
             summary=(
                 "La maison Picco du Piémont, recensée par Manno dans Il Patriziato Subalpino, "
                 "paraît à Cuneo et Avigliana. Les armes jouent sur la picca. Parallèle onomastique "
-                "et héraldique avec le stock Picon / Pingon, sur l’axe piémontais voisin de Savone."
+                "et héraldique avec la branche Picon / Pingon, sur l’axe piémontais voisin de Savone."
             ),
             sources=[
                 src("Manno, Il Patriziato Subalpino, t. 26"),
@@ -1071,7 +1071,7 @@ def build_bridges():
         "becco-clermont-vie",
         "bicgo-659",
         659,
-        "Même stock Bego / BIG : comte de Clermont, puis attestation Förstemann 659.",
+        "Même radical Bego / BIG : comte de Clermont, puis attestation Förstemann 659.",
         "BIG",
     )
     t(
@@ -1131,7 +1131,7 @@ def build_bridges():
         "begon-paris-816",
         "pigo-866",
         866,
-        "Même stock en P : Picco 816, lieu Adpigo 832, Pigo 866 (Förstemann).",
+        "Même radical en P : Picco 816, lieu Adpigo 832, Pigo 866 (Förstemann).",
         "Pigo",
     )
     t(
@@ -1537,7 +1537,7 @@ EN = {
             "Bino is the man whose family peopled Begnins. Henry Suter and Théophile Perrenot "
             "read in the place-name an earlier *Binningos, “among the Binningi,” the gens of Bino. "
             "The short name Bingo or Bingon carries the same stem. Perrenot links Bino to the "
-            "Burgundian root bên / bīn, a warrior’s byname. This is the Burgundian stock of the "
+            "Burgundian root bên / bīn, a warrior’s byname. This is the Burgundian branch of the "
             "Prangins basin, where the house of Pingon later held its titles."
         ),
     },
@@ -1545,7 +1545,7 @@ EN = {
         "occupation": "Short form of the Bino stem",
         "summary": (
             "Bingo, or Bingon, is the short name of Bino’s stem. It is not another village: "
-            "it is the same Burgundian stock that the charters write Bingins in 1145, Binnins "
+            "it is the same Burgundian branch that the charters write Bingins in 1145, Binnins "
             "in 1204 and Bignins in 1226. The shift from Bingo to Pingo is read in the same country. "
             "From Bingo to Pingon, the stem enters Romance with the same lustre."
         ),
@@ -1572,14 +1572,14 @@ EN = {
         "summary": (
             "Gregory of Tours names Count Becco of Clermont. Depoin keeps the form Becgo comes. "
             "The given name opens, in Merovingian times, the illustrious Bego series that Count "
-            "Bégon of 816 and the Pingon stock carry further."
+            "Bégon of 816 and the Pingon branch carry further."
         ),
     },
     "bicgo-659": {
         "occupation": "Attested (Pardessus)",
         "summary": (
             "Förstemann places Bicgo, attested in 659 (Pardessus), under the Germanic stem BIG. "
-            "It is one of the earliest personal forms of the stock that later unites Bégon, Picco and Pigo."
+            "It is one of the earliest personal forms of the radical that later unites Bégon, Picco and Pigo."
         ),
     },
     "beccus-713": {
@@ -1766,7 +1766,7 @@ EN = {
         "occupation": "House of Picco (Manno)",
         "summary": (
             "The Picco house of Piedmont, listed by Manno in Il Patriziato Subalpino, appears at "
-            "Cuneo and Avigliana. An onomastic and heraldic parallel with the Picon / Pingon stock."
+            "Cuneo and Avigliana. An onomastic and heraldic parallel with the Picon / Pingon branch."
         ),
     },
     "maison-piccone-albissola": {
@@ -1929,16 +1929,16 @@ def main():
     data["meta"]["updated"] = "2026-12-22"
     # add key sources if missing
     extra_sources = [
-        "Förstemann, Altdeutsches Namenbuch I, 1856, col. 256-258 — radical BIG",
-        "Annales de Lorsch 816 — Picco / Elpheid",
-        "HPM Chartarum I n° LV — Ellirada et Begone, Casasco 899",
-        "Chartes de Cluny t. I n°s 192 et 300 — Begonis",
-        "Cartulaire de Savigny n° 572 — Begonis ; n° 18 — Adpigo 832",
-        "Cartulaire de Conques — Bego abbé 852, Grimoardus de Pigon, Begonem",
-        "Aldimari 1691 — Andrea Pinco, Naples 1347",
-        "Généalogie de la Maison de Picon (ms. 1698-1700) — Nicolas Piconis / Andrezel",
-        "DHS Begnins — nobles de Begnins, vassaux des Prangins",
-        "Name-links findings 22 XII 2026 — pieces/sources/name-links-2026-12-22/findings.md",
+        "Förstemann, Altdeutsches Namenbuch I, 1856, col. 256-258 : radical BIG",
+        "Annales de Lorsch 816 : Picco / Elpheid",
+        "HPM Chartarum I n° LV : Ellirada et Begone, Casasco 899",
+        "Chartes de Cluny t. I n°s 192 et 300 : Begonis",
+        "Cartulaire de Savigny n° 572 : Begonis ; n° 18 : Adpigo 832",
+        "Cartulaire de Conques : Bego abbé 852, Grimoardus de Pigon, Begonem",
+        "Aldimari 1691 : Andrea Pinco, Naples 1347",
+        "Généalogie de la Maison de Picon (ms. 1698-1700) : Nicolas Piconis / Andrezel",
+        "DHS Begnins : nobles de Begnins, vassaux des Prangins",
+        "Name-links findings 22 XII 2026 : pieces/sources/name-links-2026-12-22/findings.md",
     ]
     for s in extra_sources:
         if s not in data["meta"]["sources"]:

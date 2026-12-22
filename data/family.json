@@ -44,16 +44,16 @@
       "Goussancourt 1643 f. 22 Pinconius (image vérifiée) ; f. 947 armes Sales ; f. 829 Antoine 1552",
       "Vuillermus de Pinco, Saint-Hugon, mai 1247 (Acad. Savoie 2s XI)",
       "Guillelmus Picono, Castellane, 25 III 1256 (Lérins II Moris)",
-      "Förstemann, Altdeutsches Namenbuch I, 1856, col. 256-258 — radical BIG",
-      "Annales de Lorsch 816 — Picco / Elpheid",
-      "HPM Chartarum I n° LV — Ellirada et Begone, Casasco 899",
-      "Chartes de Cluny t. I n°s 192 et 300 — Begonis",
-      "Cartulaire de Savigny n° 572 — Begonis ; n° 18 — Adpigo 832",
-      "Cartulaire de Conques — Bego abbé 852, Grimoardus de Pigon, Begonem",
-      "Aldimari 1691 — Andrea Pinco, Naples 1347",
-      "Généalogie de la Maison de Picon (ms. 1698-1700) — Nicolas Piconis / Andrezel",
-      "DHS Begnins — nobles de Begnins, vassaux des Prangins",
-      "Name-links findings 22 XII 2026 — pieces/sources/name-links-2026-12-22/findings.md"
+      "Förstemann, Altdeutsches Namenbuch I, 1856, col. 256-258 : radical BIG",
+      "Annales de Lorsch 816 : Picco / Elpheid",
+      "HPM Chartarum I n° LV : Ellirada et Begone, Casasco 899",
+      "Chartes de Cluny t. I n°s 192 et 300 : Begonis",
+      "Cartulaire de Savigny n° 572 : Begonis ; n° 18 : Adpigo 832",
+      "Cartulaire de Conques : Bego abbé 852, Grimoardus de Pigon, Begonem",
+      "Aldimari 1691 : Andrea Pinco, Naples 1347",
+      "Généalogie de la Maison de Picon (ms. 1698-1700) : Nicolas Piconis / Andrezel",
+      "DHS Begnins : nobles de Begnins, vassaux des Prangins",
+      "Name-links findings 22 XII 2026 : pieces/sources/name-links-2026-12-22/findings.md"
     ],
     "linkStatuses": [
       {
@@ -138,7 +138,7 @@
       "id": "forstemann-attestations",
       "label": "Attestations Förstemann (radical BIG)",
       "color": "#7a5a3a",
-      "note": "Personnes réunies par Förstemann sous le radical BIG : Bicgo (659), Beccus (713), Bicco (731), Picho, Piccho, Pigo (866). Attestations du même stock onomastique que Bégon et Pingon."
+      "note": "Personnes réunies par Förstemann sous le radical BIG : Bicgo (659), Beccus (713), Bicco (731), Picho, Piccho, Pigo (866). Attestations du même radical onomastique que Bégon et Pingon."
     },
     {
       "id": "begon-asti",
@@ -21422,7 +21422,7 @@
       "sex": "M",
       "branch": "binningi-begnins",
       "occupation": "Éponyme burgonde des Binningi",
-      "summary": "Bino est l’homme dont la famille peuple Begnins. Henry Suter et Théophile Perrenot lisent dans le toponyme un *Binningos plus ancien, « chez les Binningi », la gens de Bino. Le prénom court Bingo ou Bingon porte le même radical. Perrenot rattache Bino à la racine burgonde bên / bīn, sobriquet de guerrier. C’est le stock burgonde du bassin de Prangins, où la maison de Pingon tiendra plus tard ses titres.",
+      "summary": "Bino est l’homme dont la famille peuple Begnins. Henry Suter et Théophile Perrenot lisent dans le toponyme un *Binningos plus ancien, « chez les Binningi », la gens de Bino. Le prénom court Bingo ou Bingon porte le même radical. Perrenot rattache Bino à la racine burgonde bên / bīn, sobriquet de guerrier. C’est la branche burgonde du bassin de Prangins, où la maison de Pingon tiendra plus tard ses titres.",
       "tags": [
         "Binningi",
         "Begnins",
@@ -21469,7 +21469,7 @@
       "sex": "M",
       "branch": "binningi-begnins",
       "occupation": "Forme courte du radical Bino",
-      "summary": "Bingo, ou Bingon, est le nom court du radical de Bino. Ce n’est pas un autre village : c’est la lecture du même stock burgonde que les chartes écrivent Bingins en 1145, Binnins en 1204 et Bignins en 1226. Le passage de Bingo à Pingo se lit dans le même pays, comme Bodo et Poto à Bottens. De Bingo à Pingon, le radical entre en roman avec le même éclat.",
+      "summary": "Bingo, ou Bingon, est le nom court du radical de Bino. Ce n’est pas un autre village : c’est la lecture du même branche burgonde que les chartes écrivent Bingins en 1145, Binnins en 1204 et Bignins en 1226. Le passage de Bingo à Pingo se lit dans le même pays, comme Bodo et Poto à Bottens. De Bingo à Pingon, le radical entre en roman avec le même éclat.",
       "tags": [
         "Bingo",
         "Begnins",
@@ -21596,7 +21596,7 @@
       "sex": "M",
       "branch": "begon-paris",
       "occupation": "Comte de Clermont",
-      "summary": "Grégoire de Tours nomme le comte Becco de Clermont. Depoin retient la forme Becgo comes. Le prénom ouvre, dès l’époque mérovingienne, la série illustre en Bego dont le comte Bégon de 816 et le stock Pingon portent plus loin l’écho. Auvergne et Rouergue se tiennent déjà sur la carte du radical.",
+      "summary": "Grégoire de Tours nomme le comte Becco de Clermont. Depoin retient la forme Becgo comes. Le prénom ouvre, dès l’époque mérovingienne, la série illustre en Bego dont le comte Bégon de 816 et la branche Pingon portent plus loin l’écho. Auvergne et Rouergue se tiennent déjà sur la carte du radical.",
       "tags": [
         "Becco",
         "Becgo",
@@ -21642,7 +21642,7 @@
       "sex": "M",
       "branch": "forstemann-attestations",
       "occupation": "Attesté (Pardessus)",
-      "summary": "Förstemann range Bicgo, attesté en 659 (Pardessus), sous le radical germanique BIG. C’est l’une des plus anciennes formes personnelles du stock qui unit plus tard Bégon, Picco et Pigo. L’attestation donne au radical une profondeur mérovingienne.",
+      "summary": "Förstemann range Bicgo, attesté en 659 (Pardessus), sous le radical germanique BIG. C’est l’une des plus anciennes formes personnelles du radical qui unit plus tard Bégon, Picco et Pigo. L’attestation donne au radical une profondeur mérovingienne.",
       "tags": [
         "Förstemann",
         "BIG",
@@ -21786,7 +21786,7 @@
       "sex": "M",
       "branch": "forstemann-attestations",
       "occupation": "Attesté (Neugart, Kausler)",
-      "summary": "Piccho est attesté en 810 et 818. Förstemann le place avec Picho sous le radical BIG. La graphie redoublée enrichit le dossier alamannique du stock en P, contemporain du comte Bégon.",
+      "summary": "Piccho est attesté en 810 et 818. Förstemann le place avec Picho sous le radical BIG. La graphie redoublée enrichit le dossier alamannique du radical en P, contemporain du comte Bégon.",
       "tags": [
         "Förstemann",
         "BIG",
@@ -21930,7 +21930,7 @@
       "sex": "M",
       "branch": "forstemann-attestations",
       "occupation": "Attesté (Förstemann)",
-      "summary": "Pigo est nommé en 866. Förstemann le range sous le radical BIG, avec Picco et Picho. La forme en P, un demi-siècle après le comte Picco et trente-quatre ans après le lieu Adpigo du Lyonnais, prolonge la série personnelle du stock qui mène vers Pigon et Pingon.",
+      "summary": "Pigo est nommé en 866. Förstemann le range sous le radical BIG, avec Picco et Picho. La forme en P, un demi-siècle après le comte Picco et trente-quatre ans après le lieu Adpigo du Lyonnais, prolonge la série personnelle du radical qui mène vers Pigon et Pingon.",
       "tags": [
         "Förstemann",
         "BIG",
@@ -22655,7 +22655,7 @@
       "sex": "M",
       "branch": "picco-houses",
       "occupation": "Maison Picco (Manno)",
-      "summary": "La maison Picco du Piémont, recensée par Manno dans Il Patriziato Subalpino, paraît à Cuneo et Avigliana. Les armes jouent sur la picca. Parallèle onomastique et héraldique avec le stock Picon / Pingon, sur l’axe piémontais voisin de Savone.",
+      "summary": "La maison Picco du Piémont, recensée par Manno dans Il Patriziato Subalpino, paraît à Cuneo et Avigliana. Les armes jouent sur la picca. Parallèle onomastique et héraldique avec la branche Picon / Pingon, sur l’axe piémontais voisin de Savone.",
       "tags": [
         "Picco",
         "Piémont",
@@ -24447,7 +24447,7 @@
       "to": "bicgo-659",
       "status": "tradition",
       "layoutYear": 659,
-      "source": "Même stock Bego / BIG : comte de Clermont, puis attestation Förstemann 659.",
+      "source": "Même radical Bego / BIG : comte de Clermont, puis attestation Förstemann 659.",
       "insert": false,
       "edge": true,
       "edgeLabel": "BIG"
@@ -24525,7 +24525,7 @@
       "to": "pigo-866",
       "status": "tradition",
       "layoutYear": 866,
-      "source": "Même stock en P : Picco 816, lieu Adpigo 832, Pigo 866 (Förstemann).",
+      "source": "Même radical en P : Picco 816, lieu Adpigo 832, Pigo 866 (Förstemann).",
       "insert": false,
       "edge": true,
       "edgeLabel": "Pigo"
