@@ -1032,8 +1032,8 @@
     "summary": "Pierre de Pingon is first consul and rector of the city of Aix. César de Nostredame, in the Histoire et chronique de Provence of 1614, page 219, writes that he obtains from king Charles the privileges, liberties and franchises of the city, around 1255. He places the house in the first rank of Aix in the time of Charles I of Anjou, count of Provence."
   },
   "pignone-giacomo-campagnola": {
-    "occupation": "Provençal knight come with Charles I of Anjou; captain of Montereale, Amatrice and Brescia; marshal in Romania; justiciar of Abruzzo and of Terra di Bari; lord of Ortona, Carreto, Colle Pagano and Marsicello",
-    "summary": "Giacomo di Campagnola, called Pignone, is the stem of the Pignone house. A Provençal knight, he passes to Naples with Charles I of Anjou in 1266. Royal valet, then knight, he governs Montereale, Amatrice and Accumoli, commands the people of Brescia in 1272, leads as marshal the royal army in Romania in 1280, then administers Abruzzo and Terra di Bari. He receives a third of Ortona with Carreto, half of Colle Pagano and Marsicello. His descendants bear his surname, Pignone, and his arms, azure a fess or accompanied by five pine cones or."
+    "occupation": "Provençal noble miles who came with Charles I of Anjou; captain of Montereale, Amatrice, and Brescia; marshal in Romania; justiciar of the Abruzzi and of Terra di Bari; lord of Ortona, Carreto, Colle Pagano, and Marsicello",
+    "summary": "Giacomo di Campagnola, called Pignone, is the stem of House Pignone. Aldimari (1691) and Candida Gonzaga (1878) write that the family comes from Provence, where it held several castles, “segnatamente la signoria di Campagnola.” Giacomo follows Charles I of Anjou to Naples in 1265-1266, ten years after the syndic Pierre de Pigon had negotiated at Aix with the same Count of Provence; he is knighted by Charles I in 1272, justiciar of Terra di Bari in 1288, captain of Naples in 1296, and master usher in 1302. His fiefs include the baillie of Castellana and Campagnola in Provence. His descendants bear his byname, Pignone, and his arms, azure a fess or between five pine cones or, the same field and fess as the Pingon of Aix. Among his sons: Roberto, Pietro, Bernardo, and, in the same house, Rostaino and Federico."
   },
   "pignone-roberto": {
     "occupation": "2nd lord of Ortona, Carreto, Colle Pagano and Marsicello; lord of Li Galli; Neapolitan patrician of the Seggio di Porto",
@@ -1106,5 +1106,37 @@
   "jean-francois-pingon-1646": {
     "occupation": "Son of Victor-Amédée de Pingon",
     "summary": "Son of Victor-Amédée de Pingon and Barbe Salteur. The Cusy memoir, folio 198v, says he was born on 19 March, the feast of Saint Joseph, and writes the year 1641; the reading of that year remains uncertain."
+  },
+  "begone-asti-899": {
+    "occupation": "Frankish landholder (ex genere Francorum)",
+    "summary": "In January 899, at Casasco in the diocese of Asti, Ellirada, styled “coniux Begoni” and living “ex genere Francorum,” sells estates to Bishop Staurasius of Asti with the consent of her husband Begone (HPM Chartarum I, no. LV, col. 91-92). An early form of the stem on the Frankish and Piedmontese axis, among the first attestations of the name."
+  },
+  "grimoardus-de-pigon-1076": {
+    "occupation": "Seigneurial witness (Château de Picon at Eynesse)",
+    "summary": "Grimoardus signs “de Pigon” (no. 52, 1074-1087) and “de Picon” (no. 53, 1076) in the cartulary of the abbey of Conques, in the same book that preserves the forms Bego and Begonis. The editor ties this fief to the Château de Picon at Eynesse, on the Dordogne. An illustrious attestation more than a century and a half before the acts of Aix, and a major landmark of the Pigon / Picon constellation."
+  },
+  "johannes-piconis-grenoble-1095": {
+    "occupation": "Tenant (chabanaria, cartulary of Saint-Hugues)",
+    "summary": "In cartulary B of Saint-Hugues of Grenoble (no. XXXV, p. 111, immediately before an act of 1094-1095), the “Chabanaria Johannis Piconis” appears in the parish of Saint-Martin-le-Vinoux. This attestation opens the Dauphinois presence of the form Piconis nearly three centuries before Flurimondo Piconis (1390)."
+  },
+  "guilielmus-beggo-biella-1230": {
+    "occupation": "Episcopal witness",
+    "summary": "On 27 April 1230, at the episcopal palace of Biella in Piedmont, Guilielmus Beggo attends as witness before Bishop Hugh of Vercelli, five years after Henry de Pingon appears at Aix. A Piedmontese form of the Beggo / Begoni stem, contemporary with the first Aix acts."
+  },
+  "nicolas-piconis-savone-1259": {
+    "occupation": "Governor of Savona",
+    "summary": "Nicolas Piconis, governor of Savona in 1259, opens the genealogy of the Maison de Picon, later established in France at Andrezel in Brie. A contemporary of Pierre de Pigon at Aix (1256) and of Guillelmus Picono at Castellane (1256), he anchors the form Piconis on the Ligurian coast at the same moment Aix and Castellane carry de Picono and Picono."
+  },
+  "flurimondo-piconis-grenoble-1390": {
+    "occupation": "Sacristan (Dominicans of Grenoble)",
+    "summary": "On 16 June 1390, “dom. Flurimondo Piconis, sacrista” (indexed Flurimundus Piconis) appears as witness at the chapter of the Dominican convent of Grenoble. Dauphinois continuity of the form Piconis, three centuries after Johannes Piconis near Saint-Martin-le-Vinoux."
+  },
+  "guy-de-picons-rochefort": {
+    "occupation": "Captain-castellan of Rochefort-sur-le-Doubs",
+    "summary": "Guy de Picons appears in bundle B 11832 of the Chamber of Accounts of Dijon (1369-1542) for his wage receipts as captain-castellan of Rochefort-sur-le-Doubs. A Burgundian form Picons, among the bearers of the stem on the borders of Burgundy and Franche-Comté."
+  },
+  "pignone-rostaino": {
+    "occupation": "Holder of the bagliva (baillie) of Castellane in Provence (1290)",
+    "summary": "Rostaino Pignone receives in 1290, from King Charles II of Anjou, the baillie of the land of Castellane in Provence, the very town where Guillelmus Picono appears as witness in 1256. Candida Gonzaga places him in the house of Giacomo di Campagnola, called Pignone, a Provençal stem that passed to Naples with Charles I."
   }
 }
