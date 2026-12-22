@@ -40,7 +40,10 @@
       "Philipon, Dictionnaire topographique de l’Ain, 1911, et Longnon, Pouillés de la province de Lyon, 1904 : Arant, Arenc, Arens, Aran, Haranc",
       "Saint-Victor Guérard t. II n° 948 (16 VI 1244) et n° 1035 (1246) — Bertrand de Picono / de Pigone",
       "AM Aix AA. 1 fol. 31 — Pierre de Pigon, syndic, 24 IX 1256 (inventaire Raimbault)",
-      "Goussancourt Martyrologe 1643 — Pinconius, Arbor gentilitia ; armes d’azur à fasce d’or et deux girons d’argent"
+      "Goussancourt Martyrologe 1643 — Pinconius, Arbor gentilitia ; armes d’azur à fasce d’or et deux girons d’argent",
+      "Goussancourt 1643 f. 22 Pinconius (image vérifiée) ; f. 947 armes Sales ; f. 829 Antoine 1552",
+      "Vuillermus de Pinco, Saint-Hugon, mai 1247 (Acad. Savoie 2s XI)",
+      "Guillelmus Picono, Castellane, 25 III 1256 (Lérins II Moris)"
     ],
     "linkStatuses": [
       {
@@ -64,7 +67,7 @@
         "draw": "dashed"
       }
     ],
-    "peopleCount": 534
+    "peopleCount": 536
   },
   "branches": [
     {
@@ -473,7 +476,15 @@
           "label": "Révérend du Mesnil, Armorial historique, 1874, p. 518, Humbert receveur",
           "url": "https://babel.hathitrust.org/cgi/pt?id=mdp.39015025953632&seq=538&view=plaintext"
         },
-        "Montpellier, BIU médecine, H 97, pièce 27-23, mémoire de la maison de Cusy envoyé à Guichenon, vers 1660. Transcription du 14 décembre 2026."
+        "Montpellier, BIU médecine, H 97, pièce 27-23, mémoire de la maison de Cusy envoyé à Guichenon, vers 1660. Transcription du 14 décembre 2026.",
+        {
+          "label": "Gremaud, Vallais, MDR XXXIX, p. 339 (IA documentsrelati01gremgoog)",
+          "url": "https://archive.org/details/documentsrelati01gremgoog"
+        },
+        {
+          "label": "Archiv für schweizerische Geschichte, t. 2, p. 242 (IA)",
+          "url": "https://archive.org/details/archivfrschweize02zric"
+        }
       ],
       "parentLinks": [
         {
@@ -5063,7 +5074,7 @@
       "sex": "M",
       "branch": "savoy",
       "occupation": "Chevalier de Malte (langue d’Auvergne)",
-      "summary": "Fils de Louis II de Pingon et de Françoise de Chabeu, et donc frère d’Emmanuel-Philibert, Antoine est le chevalier de Malte de la maison. E-rara et les Mémoires le disent : « Antoine de Pingon, Chevalier de Malte en 1549 ». Les preuves de Malte de la maison sont celles de 1548–1549, distinctes de la « preuve 1737 » de Marie-Hyacinthe. Le mémoire de Cusy le fait chevalier de Malte en 1548, sa preuve étant prononcée le 18 avril 1549, et le dit enseveli à Saint-Dominique de Chambéry.\n\nLe martyrologe de Goussancourt, en 1643, le range dans la langue d’Auvergne et dit le frère Antoine de Pingon tué contre les Turcs en 1551 ; le mémoire de Cusy ne parle ni de cette date ni d’une mort au combat, et l’année 1551 reste celle du martyrologe. La Vie imprimée avec l’arrêt le dit frère de Philibert, reçu chevalier de Rhodes, et rapporte la nouvelle de sa mort à Malte.\n\nUn dictionnaire féodal de 1911 écrit « Pingon (da Poncin) ». Antoine appartient à la branche de La Motte, auprès de son frère Philibert, et non à Aranc.",
+      "summary": "Fils de Louis II de Pingon et de Françoise de Chabeu, et donc frère d’Emmanuel-Philibert, Antoine est le chevalier de Malte de la maison. E-rara et les Mémoires le disent : « Antoine de Pingon, Chevalier de Malte en 1549 ». Les preuves de Malte de la maison sont celles de 1548–1549, distinctes de la « preuve 1737 » de Marie-Hyacinthe. Le mémoire de Cusy le fait chevalier de Malte en 1548, sa preuve étant prononcée le 18 avril 1549, et le dit enseveli à Saint-Dominique de Chambéry.\n\nLe martyrologe de Goussancourt, en 1643, le range dans la langue d’Auvergne et dit le frère Antoine de Pingon tué contre les Turcs en 1551 ; le mémoire de Cusy ne parle ni de cette date ni d’une mort au combat, et l’année 1551 reste celle du martyrologe. La Vie imprimée avec l’arrêt le dit frère de Philibert, reçu chevalier de Rhodes, et rapporte la nouvelle de sa mort à Malte.\n\nUn dictionnaire féodal de 1911 écrit « Pingon (da Poncin) ». Antoine appartient à la branche de La Motte, auprès de son frère Philibert, et non à Aranc.\n\nSur le feuillet 829 de l’édition de 1643, le même martyrologe écrit la mort « l’an 1552 » : cette lecture d’image s’ajoute à l’année 1551 déjà portée ici, sans trancher.",
       "tags": [
         "Malte",
         "1549",
@@ -5095,7 +5106,11 @@
           "label": "Arrêt de Turin, 1779, Vie de Philibert, mort du frère Antoine à Malte",
           "url": "https://archive.org/details/VEAE082423"
         },
-        "Montpellier, BIU médecine, H 97, pièce 27-23, mémoire de la maison de Cusy envoyé à Guichenon, vers 1660. Transcription du 14 décembre 2026."
+        "Montpellier, BIU médecine, H 97, pièce 27-23, mémoire de la maison de Cusy envoyé à Guichenon, vers 1660. Transcription du 14 décembre 2026.",
+        {
+          "label": "Goussancourt 1643, f. 829 — Frère Antoine Pingon (lecture 1552)",
+          "url": "https://archive.org/details/bub_gb_-IwL8ntNeU8C"
+        }
       ],
       "links": [
         {
@@ -5116,7 +5131,7 @@
           "source": "Preuves de Malte et Treccani : mère Françoise de Chabeu"
         }
       ],
-      "dateNote": "Il meurt en 1551, date du martyrologe de Goussancourt. Le mémoire de 1660 le dit reçu chevalier en 1548, preuve prononcée le 18 avril 1549, enseveli à Saint-Dominique de Chambéry.",
+      "dateNote": "Le martyrologe de Goussancourt, feuillet 829 (p. 117), écrit la mort « l’an 1552 » ; les notices du site tiennent 1551, année longtemps lue dans le même martyrologe. Les deux millésimes restent en regard. Le mémoire de 1660 le dit reçu chevalier en 1548, preuve prononcée le 18 avril 1549, enseveli à Saint-Dominique de Chambéry.",
       "marks": [
         "arret-nomme",
         "preuve"
@@ -21012,6 +21027,73 @@
       ],
       "parentLinks": [],
       "marks": []
+    },
+    {
+      "id": "vuillermus-pinco-1247",
+      "given": "Vuillermus",
+      "family": "Pinco",
+      "particle": "de",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "témoin, mai 1247",
+      "dateNote": "Cartulaire de Saint-Hugon, n° 42 ; Mémoires Acad. Savoie, 2e s., t. XI, 1869, p. 421.",
+      "layoutYear": 1247,
+      "place": "Chartreuse de Saint-Hugon (Arvillard)",
+      "sex": "M",
+      "branch": "savoy-tradition",
+      "occupation": "Témoin parmi le conventus de Saint-Hugon",
+      "summary": "En mai 1247, Vuillermus de Pinco figure parmi les témoins du conventus de la chartreuse de Saint-Hugon, lorsque Jean d’Arvillars confirme et augmente les donations de ses aïeux aux Chartreux (Mémoires de l’Académie de Savoie, 2e série, t. XI, 1869, n° 42, p. 421). La liste mêle religieux et laïcs ; son statut n’est pas dit.\n\nC’est une graphie avec c, en Savoie, du vivant d’Henry d’Aix. Aucun acte ne le rattache à la maison de Pingon.",
+      "tags": [
+        "1247",
+        "Saint-Hugon",
+        "piste",
+        "primaire"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Mémoires Acad. Savoie, 2e s., t. XI, 1869 — Saint-Hugon n° 42",
+          "url": "https://archive.org/details/memoiresocieteacadsavoie2s11"
+        }
+      ],
+      "parentLinks": [],
+      "marks": []
+    },
+    {
+      "id": "guillelmus-picono-1256",
+      "given": "Guillelmus",
+      "family": "Picono",
+      "particle": "",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "témoin à Castellane, 25 mars 1256",
+      "dateNote": "Cartulaire de Lérins, 2e partie, Moris 1905, n° CVII, p. 177. Index : Piconus (Guilielmus).",
+      "layoutYear": 1256,
+      "place": "Castellane (Haute-Provence)",
+      "sex": "M",
+      "branch": "savoy-tradition",
+      "occupation": "Témoin (acte de Lérins)",
+      "summary": "Le 25 mars 1256, à Castellane, Guillelmus Picono assiste comme témoin à un acte du cartulaire de Lérins (deuxième partie, Moris, 1905, n° CVII, p. 177 ; Archives des Alpes-Maritimes, H 1055). Le texte n’écrit pas « de » devant le nom.\n\nIl tombe la même année que le syndic Pierre de Pigon à Aix. Aucun acte ne montre un lien avec Aix ni avec Henry.",
+      "tags": [
+        "1256",
+        "Castellane",
+        "Lérins",
+        "piste",
+        "primaire"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Cartulaire de Lérins, 2e partie, Moris 1905, n° CVII, p. 177",
+          "url": "https://archive.org/details/cartulairedelab02natigoog"
+        }
+      ],
+      "parentLinks": [],
+      "marks": []
     }
   ],
   "focusLine": [
@@ -22146,6 +22228,17 @@
       "Mémoire de Cusy, vers 1660, pièce 27-23 : mort de Pierre le secrétaire en 1473, et 1468 sur l’arbre 16-428. Les actes attestent Pierre de 1433 à 1467. Amed meurt à Rhodes en 1463. Antoine de Malte : le mémoire ne dit pas 1551.",
       "Benoît d’Aranc : la vente est du 26 janvier 1635, notaire royal Rival, 1E2328 pièce 4. Claude, son père, est déjà feu à cette date. La visite du 30 août 1655 écrit Haranc et indexe Harane.",
       "Humbert de Pingon, chanoine de Saint-Paul : témoin le 7 décembre 1307, jeudi avant la Conception Notre-Dame. Pierre-Marie : possession du prieuré de Nantua le 10 mars 1571."
+    ],
+    "variants": [
+      {
+        "id": "antoine-malte-1549",
+        "field": "death",
+        "values": [
+          "1551",
+          "1552"
+        ],
+        "note": "Goussancourt 1643 f. 829 lit 1552 ; notices du site 1551. 22 XII 2026."
+      }
     ]
   },
   "bridges": [

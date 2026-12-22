@@ -1,11 +1,12 @@
 # Sources PDF / articles - catalogue
 
-Mise à jour : 22 déc. 2026 - Henry d’Aix (preuves 1244–1256) ; Pinconius / Goussancourt ; Antoine-Louis / Espagne.
+Mise à jour : 22 déc. 2026 - suite Picono / Pinconius / Pingonis (images vérifiées) ; Henry d’Aix ; Antoine-Louis / Espagne.
 
 ## Colligés (notes dans ce dossier)
 
 | Source | Lien | Note locale |
 |--------|------|-------------|
+| Suite de Picono / Pinconius / Pingonis, 22 XII 2026 | Histoire `#antiquite` (soft) ; Chapitres `#pistes-onomastiques` · `#memorie` ; Pièces `#picono-pistes` · `#armoiries` ; arbre Vuillermus / Guillelmus (sans parent) ; dateNote Antoine 1551/1552 | [`dig-picono-findings-2026-12-22.md`](dig-picono-findings-2026-12-22.md) · bundle [`picono-findings-2026-12-22/`](picono-findings-2026-12-22/) · crops publics `pieces/picono/`. Grimoardus (piste ouverte, Eynesse) ; Humbertus de Poncino (hyp. forte) ; Genève / Yverdon ; rien avant 1225 pour Henry. |
 | Henry d’Aix — ancestralité et preuves contemporaines, 22 XII 2026 | Histoire `#antiquite` ; Chapitres `#aix-xiiie` ; Pièces `#aix-xiiie` ; arbre Bertrand, Pierre, Oraison | [`dig-henry-aix-ancestry-2026-12-22.md`](dig-henry-aix-ancestry-2026-12-22.md) · bundle [`henry-investigation-2026-12-22/`](henry-investigation-2026-12-22/) · variantes [`variantes-nom-pingon-2026-12-22.md`](variantes-nom-pingon-2026-12-22.md) · lieux [`lieux-henry-aix-2026-12-22.md`](lieux-henry-aix-2026-12-22.md). Saint-Victor 948/1035 ; AA. 1 / 1256 ; Grimoardus Conques ; Pingonis Sion–Genève ; Pinconius 1643. |
 | Goussancourt 1643 — Pinconius / Arbor | Archive `#armoiries` · extrait OCR | [`extraits/goussancourt-1643-pinconius-ocr.txt`](extraits/goussancourt-1643-pinconius-ocr.txt). IA `bub_gb_-IwL8ntNeU8C`. Relier [`pincon-pinzon-pinson-pingon-2026-12-22.md`](pincon-pinzon-pinson-pingon-2026-12-22.md). |
 | Pinçón / Pinzón / Pinson (noms voisins), 22 XII 2026 | Journal agent `#alias-pigoz` ; agent-only | [`pincon-pinzon-pinson-pingon-2026-12-22.md`](pincon-pinzon-pinson-pingon-2026-12-22.md). Aucun lien documenté avec la maison ni les Pignone. *Pinconius* (Goussancourt 1643) = Emmanuel-Philibert ; OCR Pinçon/Pinson → Pingon. À côté de la note Pingón Espagne. |

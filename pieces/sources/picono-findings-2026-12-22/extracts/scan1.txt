@@ -1,0 +1,202 @@
+=== 8MSUP95_27.txt: 1
+  20902 [Pingon] quinto. — Subsignatum Pingon.
+=== bub_gb_UM5BAAAAcAAJ.txt: 4
+  1461 [pincensit] pincensit,  et  frater  meus  tk^iinniniis,  et  UKor  mea,  normiie  Petmnilla,
+  2686 [pincensi] pincensi,  in  territorio  villç  c|uç  dicitar  Uargallaua,  quemtKColithoMo
+  7442 [BigomUma] volveietnr.  Igitur  ego  Bcalm,  oonnlina  BigomUma,  jam  dkinm
+  62084 [Bigom] de  Tarbes,  canton  de  Vie-cn-Bigom,
+=== bub_gb_ldItJ9QpspEC.txt: 1
+  4286 [Piconis] Piconis (Flurimundus), ' 70.
+=== bub_gb_qaJYAAAAMAAJ.txt: 3
+  2935 [Pigono] Antoinette  de  Pigono  ou  Pingon ,  &  fijt  Père  de
+  2935 [Pingon] Antoinette  de  Pigono  ou  Pingon ,  &  fijt  Père  de
+  16335 [Pigono] ^ouGi  le  7.  Septembre  1434,  Catherine  de  Pigono  ,  fille  de-
+=== cartulairedelab00honogoog.txt: 1
+  22416 [picensis] picensis  prsepositus.  i3x.
+=== cartulairedelab02mars.txt: 12
+  1444 [pincensis] pincensis,  et  frater  meus  Bertrannus,  et  uxor  mea,  nomine  Petronilla,
+  2599 [pincensi] pincensi,  in  territorio  ville  que  dicitur  Margailana,  quem  excolitbomo
+  3270 [pincensium] pincensium  episcopo,  banc  cartam  manibus  suis  scripsit.
+  10401 [Bigemis] *  Edit.  Bigemis.  '"  Edit.  Rnrcliinonensi.
+  16732 [Picono] et  testimonio  fratris  Stephani  Bertrandi  de  Picono,  magislri  Bernardi
+  21657 [Pigone] de  Cannoso,  Bertrandi  de  Pigone  canonici,  Bonifacii  de  Anlrecastello*
+  39932 [Picono] Picono  vel  Pigone  (Bertrandus  de).  948,
+  39932 [Pigone] Picono  vel  Pigone  (Bertrandus  de).  948,
+  39947 [Pigone] Pigone  (Bertrandus  de).  Fide  Picono  (Ber-
+  39947 [Picono] Pigone  (Bertrandus  de).  Fide  Picono  (Ber-
+  58741 [PicoNUM] PicoNUM,  PiGO,  Bégnn,  commune  de  la
+  58749 [PiCONUM] PiGO.   F.  PiCONUM.
+=== cartulairedelab02natigoog.txt: 2
+  14638 [Picono] mino Cordello de Romulis, et Guiilelmo Picono, et P. Atenulpho,
+  20230 [Piconus] Piconus (Guilielmus). 177.
+=== cartulairedelab04frangoog.txt: 13
+  1885 [pincensis] pincensis, et frater meus Bertrunnus, et uxor mea, womine Petronilla,
+  3292 [pincensi] pincensi, in territorio ville que dicitur Margallana, quem excolit homo
+  4132 [pincensium] pincensium episcopo, hanc cartam manibus suis scripsit.
+  19656 [Picono] et testimonio fratris Stephani Bertrandi de Picono, magistri Bernardi
+  25385 [Pigone] de Cannoso, Bertrandi de Pigone canonici, Bonifacii de Antrecastello*
+  36327 [pincensis] pincensis. 692, 717.
+  47400 [Picono] Picono sel Pigone (Bertrandus de). 948,
+  47400 [Pigone] Picono sel Pigone (Bertrandus de). 948,
+  47415 [Pigone] Pigone (Bertrandus de). Pide Picono (Ber-
+  47415 [Picono] Pigone (Bertrandus de). Pide Picono (Ber-
+  63189 [BiconniTa] BiconniTanus (comitatus), /e Bigorre,
+  69091 [Piconux] Pico. P. Piconux.
+  73331 [Bicomsa] Sancri Savini png Bicomsa, vel Sawcri
+=== cartulairedelabb01sain_1.txt: 1
+  33269 [Bigomtani] *  CentuUus  IV,  vicecomcs  Benarnensis,  uxo-    mitis  Bigomtani.
+=== cartulairedelabb02marsuoft.txt: 12
+  2483 [pincensi] pincensi,  in  territorio  ville  que  dicitur  Margallana,  quem  excolithorao
+  3208 [pincensium] pincensium  episcopo,  banc  cartam  manibus  suis  scripsit.
+  7084 [Bigonitan] Bigonitano  videor  haljere,  nionasteiium  sancti  Severi  sue  religion!
+  16845 [Picono] et  testimonio  fratris  Stepbani  Bertrandi  de  Picono,  magistri  Bernardi
+  21837 [Pigone] de  Cannoso,  Bertrandi  de  Pigone  canonici,  Bonifacii  de  Antrecastello*
+  31579 [pincensis] pincensis.  692,  717.
+  40355 [Picono] Picono  vel  Pigone  (Bertrandus  de).  948,
+  40355 [Pigone] Picono  vel  Pigone  (Bertrandus  de).  948,
+  40370 [Pigone] Pigone  (Bertrandus  de).  Fide  Picono  (Ber-
+  40370 [Picono] Pigone  (Bertrandus  de).  Fide  Picono  (Ber-
+  59233 [PicoNUM] PicoNUM,  PiGO,  Bégon,  commune  de  la
+  59241 [PlCONUM] PiGO.    F.  PlCONUM.
+=== cartulairedelabb02sain_0.txt: 12
+  1563 [pincensis] pincensis,  et  frater  meus  Berlrannus,  et  uxor  mea,  nomine  Petronilla.
+  2748 [pincensi] pincensi,  in  territorio  ville  que  dicitur  Margallana,  quem  excolithomo
+  3466 [pincensium] pincensium  episcopo,  hanc  cartam  manibus  suis  scripsit.
+  17050 [Picono] et  testimonio  fratris  Stephani  Bertrandi  de  Picono ,  magistri  Bernardi
+  22119 [Pigone] de  Cannoso,  Bertrandi  de  Pigone  canonici,  Bonifacii  de  Antrecasteilo'
+  32067 [pincensis] pincensis.  692,  717.
+  40861 [Picono] Picono  vel  Pigone  (Bertrandus  de).  948,
+  40861 [Pigone] Picono  vel  Pigone  (Bertrandus  de).  948,
+  40877 [Pigone] Pigone  (Bertrandus  de).  Vide  Picono  (Ber-
+  40877 [Picono] Pigone  (Bertrandus  de).  Vide  Picono  (Ber-
+  59755 [Piconum] Piconum,  Pigo,  Bégon,  commune  de  la
+  59762 [PiCONUM] PlGO.  V,  PiCONUM.
+=== chartescommunal00foregoog.txt: 1
+  19104 [Pingon] quinto. — Subsignatum Pingon.
+=== documentsrelati00gremgoog.txt: 2
+  519 [Bicconfer] Bicconfer  ei  vna  parte  ei  lerram  hospilalis  de  Leuca  ex  al-
+  7696 [picem] liri  predictam  picem  et  oleam  per  modam  infrascriptam.  In
+=== documentsrelati01gremgoog.txt: 2
+  14569 [Pingonis] Ego  vero  Humberlus  Pingonis  de  Poncino  Lugdunen.  dyoce-
+  26274 [Pingonis] Pingonis,  Humbertus  de  Poncino,  Lug-
+=== documentsrelati03gremgoog.txt: 2
+  2302 [Pingon] trait ci-dessus,  reproduit  d'après  la  chronique  de  Pingon.
+  2415 [Pingon] triit  d-dessos  conservé  dans  1a  Chronique  de  Pingon.
+=== galliachristiana01albauoft.txt: 18
+  1026 [Pigons] portée à  une  faible  distance  de  son  site  primitif,  à  l'entrée  du  hameau  des  Pigons,  où  nous  l'avons
+  26926 [pincensium] pincensium,  civitas  Segestericorum  ».  Notitia  provinc.  des  décimes  du  diocèse  de  Cap  au  XIV  siècle  :    tv
+  27679 [pincensi] pincensi  in  Gallia».  Acta  SS.  aprilis.  II.  90.
+  29481 [pincensis] pincensis,  ecclesiam  beati  Dionysii  regebat».  Recueil
+  29753 [pincensi] pincensi  episcopo  régnante,  pontifleatus  sui  anno
+  30083 [pincensi] pincensi illatis.  eisdem  hominibus  omnia  predicta  do-
+  68955 [pincensis] pincensis, laudat  et  confirmai  bona  domus  de-
+  69065 [pincensem] pincensem  episcopum,  ut  banc  donationem  in  scriptis
+  71172 [pincensis] pincensis diocesis.
+  71581 [pincensi] pincensi ex  eo  pastoris  regimine  destituta  quod  nus
+  72096 [pincensem] pincensem Joannem  de  Sanctis,  cancellarium  ec-
+  72611 [pincensem] pincensem,  consideratis  grandium  virtutum  meritis
+  72758 [pincensem] pincensem  Leodegarium  Saporis,  decanum  Sancti
+  72807 [pincensis] pincensis episcopi,  in  Castro  Tarasconis,  deque
+  73377 [pincensem] pincensem Gabrielem  de  Sclafanaiis,  canonicum
+  74215 [pincenseni] pincenseni  Carolum  Benignum  Hervé,  presbyterum
+  74290 [pincensem] pincensem    Franciscum    Gaspardum    de   Jouffroy
+  74452 [pincente] juvenis  adamavil,  brachio  pincente  rapuit,  sibique
+=== galliachristiana02albauoft.txt: 2
+  33361 [bingentesi] qua(bingentesimo  tricesimo  sccuntlo  el  septima  mensis
+  34932 [Pigono] Uossclo.  ralionali,  Jolianni  de  Pigono,  et  miclii  Gnillelnio  de  Ros-
+=== galliachristiana03albauoft.txt: 2
+  48962 [picemincn] ccclcsiaslica,  nobilis  aiil  alin,  cujusciiniquc  picemincn-
+  61538 [pincen] pincen.,  gubernatore  et  vie.  gen.  totius  archiepiscopa-
+=== galliachristiana07unse.txt: 1
+  56660 [Picenum] à Sixto V. in agrum Picenum cum copiis ad. magnos
+=== memoiresdelasocisavoie10.txt: 8
+  14980 [Pingon] (160) Pingon, Sabaudiæ PAPOIRAES arbor gentililia, p.
+  17583 [Pingon] Louis de Pingon fit bâtir à la Motte près de Chambéry,
+  17597 [Pingon] manuel-Philibert de Pingon, appelle naïvement arz
+  17598 [pingoniana] pingoniana (355) ; de ce nombre fut encore cette autre
+  17617 [Pingonii] (335) Pingonii vita a semetipso conscripla.
+  21739 [Pingon] (167) Pingon, Augusta Taurinorum.
+  21853 [Pingon] (175) Pingon, Augusta Taurinorum.
+  21882 [Pingon] (177) Pingon, Aug. Taur.
+=== memoiresocieteacadsavoie2s11.txt: 1
+  11066 [picem] plantis illæsis, aut picem tangere nec inquinari.
+=== memoiresocieteacadsavoie2s3.txt: 5
+  8360 [Pingon] de Pingon parle de celte même inondation en ces termes :
+  8431 [Pingon] de’ Pingon parle aussi de cette grande inondation. « En
+  8634 [Pingon] 1553. — Emmanuel-Philibert de Pingon dit que, le
+  8646 [Pingon] Emmanuel-Phiibert de Pingon parle d'une nouvelle
+  13564 [Pingon] Savoisien, Philibert de Pingon, à qui, pour acquérir une
+=== memoiresocieteacadsavoie4s11.txt: 2
+  20289 [Pingone] parola di Lei: un bizzarro erudito nostro, Filiberto Pingone,
+  20323 [Pingone] 4350 *; il Guichenon ? s'accosta ancora al Pingone, e cosi in
+=== memoiresocieteacadsavoie4s4.txt: 46
+  2613 [Pingon] CHAL DE LUCIANE, intitulé Vieux papiers des Pingon, a été
+  2630 [Pingon] Pingon adressait à son fils Bérold, pendant que celui-ci était
+  2633 [Pingon] Nous connaissions d'Emmanuel-Philibert de Pingon, dit
+  2646 [Pigon] de Pigon eut risqué de confondre, dans une égale indif-
+  2673 [Pingon] d'Emmanuel-Philibert de Pingon avec son fils, une très
+  2697 [Pingon] le dos, revenant à pied de Paris à Pingon « eu égard aux
+  2734 [Pingon] Pingon, de cette place
+  2778 [Pingon] Pingon ?
+  3811 [Picon] « comte Picon, gouverneur de la Savoie, qui présenta les
+  26061 [PINGON] PINGON
+  26082 [PINGON] PINGON
+  26085 [Pingon] Lettres de Philibert de Pingon. — Lettre d'amour de son
+  26094 [Pingon] Parmi des papiers de la famille de Pingon, j'ai remarqué
+  26095 [Pingon] deux lettres de Philibert de Pingon, l’un de nos historiens
+  26100 [Pingon] de Pingon, baron de Cusy et seigneur de Prémeyzel en
+  26129 [Pingon] Je ne discuterai pas le mérite de Philibert de Pingon
+  26137 [Pingon] Pingon ‘. » Le baron Claretia dit qu’on ne peut lui contes-
+  26140 [Pingon] 1 Son grand-oncle, Jean-Michel de Pingon, docteur de l'Uni-
+  26147 [Pingon] bert Pingon ou de Pingon (et sa signature), excepté dans le
+  26147 [Pingon] bert Pingon ou de Pingon (et sa signature), excepté dans le
+  26149 [Pingon] deux fois par erreur M° Loys Pingon, docteur ès-droits, du 24
+  26152 [Pingon] dic en 1552-1553, Loys de Pingon au lieu de Philibert.
+  26163 [Pingon] que le baron Claretta s’est trop occupé de Pingon dans son
+  26167 [Pingon] crit laissé par Pingon*. M. le baron Carutti di Cantogno
+  26170 [Pingon] La mère de Philibert de Pingon, Françoise de Chabeu,
+  26179 [Pingon] légendaire que Philibert de Pingon, après les Anciennes
+  26189 [Pingon] de Pingon mon fils a Nessy. Bérold avait alors 12 ans et
+  26304 [Pingon] Du reste, Philibert de Pingon ne devait pas supposer que sa
+  26406 [PINGON] « P. DE PINGON Cusy »
+  26664 [PINGON] « Berold DE PINGON »
+  26693 [Pingon] 1 En tête de l'Augusta Taurinorum, de Philibert de Pingon,
+  26697 [Pingon] latino du frère de l'autour, Marie-Pierre de Pingon, prieur de
+  26715 [Pingon] Voici cette lettre de Bérold de Pingon, baron de Cusy.
+  26777 [PINGON] « B. DE PINGON Cusy »
+  26784 [Pingon] trouvée à Cusy le 30 janvier 1618 par A. Pingon bonvil-
+  26791 [Pingon] Bérold de Pingon a fait la déclaration de sa flamme à sa
+  26816 [Pingon] beau-frère de Bérold de Pingon, qui lui écrivit le 16 dé-
+  26820 [Pingon] du duc, qui avait épousé une sœur de Bérold de Pingon,
+  27036 [Pingon] Bérold de Pingon eut aussi un fils, Aymé, baron de Cusy
+  27092 [Pingon] « Nous Jacques-Sylvestre De Pingon, Baron de Cusy, de
+  27140 [PINGON] « DE PINGON Un Par ordre de nos
+  27141 [Pingon] Baron de Cusy » ‘ äes Pingon) « seigneurs barons
+  27232 [Pingon] Claude-Eugène de Pingon, baron de Saint-Ours, hérita
+  27274 [Pingon] Eugène de Pingon, baron de Saint-Ours, dont l'héritage
+  27278 [Pingon] frères de Pingon de faire établir un pont-levis à leur chà-
+  28041 [PINGON] QUELQUES VIEUX PAPIERS DES PINGON, par M. le
+=== memoiresocieteacadsavoie4s9.txt: 9
+  2412 [Pingon] parlé à Turin de l'historien Pingon, que l’on a cité aussi.
+  2425 [Pingon] Philibert de Pingon, né à Chambery en 14525, mourut à
+  2431 [Pingon] gulier rapprochement non exempt d'ironie, Pingon, qui fut
+  2456 [Pingon] Le nom de Pingon a été italianisé ; on dit et on écrit
+  2457 [Pingone] encore il Pingone, de même que l'on trouve il Pingonio
+  2457 [Pingonio] encore il Pingone, de même que l'on trouve il Pingonio
+  2458 [Pingonius] (en souvenir du latin Pingonius).
+  20618 [Pingon] 1773. — De Pingon, commandeur, mort le 22 mars.
+  20906 [Pingon] 1773. — François-Marie-Hyacinthe de Pingon.
+=== registresduconse01geneuoft.txt: 2
+  8252 [Bigonaz] lo.  Bigonaz,  lo.  Mermilliodi,  R.  de  Cresto,  R.  Boudet.
+  23694 [Bigonaz] Bigonaz,  lo.,  vigil,  168.
+=== registresduconse08geneuoft.txt: 3
+  751 [Pingonis] (Burgensis.)  —  Amedeus  filius  quondam  Donati  Pingonis,  de  Sancto
+  33176 [Pingonis] Pingonis,  Amedeus  filius  q.  Donati,
+  35941 [Pingonis] Pictet;  Pingonis;  Trotellini.
+=== conques-cartulairedelabb01sain.txt: 6
+  10173 [Pigon] lelmi  Gardone.  S.  Grimoardi  de  Pigon.  S.  Willelmi  Grimoardi.
+  10241 [Picon] S.  Falconis.  S.  Augerii  de  Gorzon.  S.  Grimoardi  de  Picon.
+  11607 [Pinconesca] tribus  suis,  et  dono  etiam  vinea  mea  de  Pinconesca  ad  alode.
+  41135 [Pigon] —  de  Pigon,  52,  54.
+  45272 [Picon] Picon,  com.   d'Eynesse   {Gironde),
+  45292 [Pinconesca] Pinconesca,  79,  ?  terril,  de  Balzac.

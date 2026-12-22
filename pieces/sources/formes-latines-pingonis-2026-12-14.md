@@ -2,6 +2,8 @@
 
 Complément 22 XII 2026 : catalogue élargi (Picono, Pigone, Pinconius…) dans [`variantes-nom-pingon-2026-12-22.md`](variantes-nom-pingon-2026-12-22.md). Goussancourt 1643 nomme l’auteur de l’*Arbor* **Pinconius** — voir [`extraits/goussancourt-1643-pinconius-ocr.txt`](extraits/goussancourt-1643-pinconius-ocr.txt). Mentions Sion / Genève 1446–1515 : [`extraits/henry-2026-12-22/pingonis-sion-geneve-1446-1515.txt`](extraits/henry-2026-12-22/pingonis-sion-geneve-1446-1515.txt).
 
+Suite du soir 22 XII 2026 (images vérifiées) : bundle [`picono-findings-2026-12-22/`](picono-findings-2026-12-22/) · dig [`dig-picono-findings-2026-12-22.md`](dig-picono-findings-2026-12-22.md). Crop Gremaud p. 339 lu sur IA `documentsrelati01gremgoog` ; Archiv t. 2 p. 242 ; Genève 1477 et 1515 ; Yverdon « Subsignatum Pingon ». Vuillermus de Pinco (1247) et Guillelmus Picono (1256) ajoutés à l’arbre **sans** parent.
+
 14 décembre 2026. Ce qui a été ouvert, ce qui n’a été vu qu’en catalogue, et ce qui est resté fermé. Aucune fiche nouvelle. Aix reste la souche de l'histoire. Pigoz reste une graphie de Pingon.
 
 ## Ce que les actes font du nom
