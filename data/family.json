@@ -60,7 +60,8 @@
         "label": "Arbre colligé",
         "draw": "dashed"
       }
-    ]
+    ],
+    "peopleCount": 500
   },
   "branches": [
     {
@@ -118,7 +119,7 @@
       "sex": "M",
       "branch": "aranc-medieval",
       "occupation": "Damoiseau d’Aranc ; Pierre Ier de l’arrêt (souche des cadettes)",
-      "summary": "Pierre de Pingon est le nœud qui unit l’antiquité aixoise de Guichenon aux nobles d’Aranc. Les actes le qualifient de noble et de damoiseau à Aranc, et le testament de 1424, inventorié sous la cote 1 E 2328, le donne pour père de François. L’arrêt de 1779 le place au rang de Pierre Ier, fils de Bermond et souche des deux cadettes : il est le père de Jean, chef de la branche de Savoie et des seigneurs de Prangin, et de François d’Aranc.\n\nLe mémoire que la maison de Cusy rédige vers 1660 le marie à Pernette d’Orlyé et lui donne un fils, Christophle, qui épouse en 1406 Jeanne Bolomier, de Pencin. Ce Christophle est donc le fils de Pierre Ier de l’arrêt. L’arbre d’une page, pièce 16-428, garde de lui une phrase qui résume tout le chemin de la maison : « Pierre de Pingon venu de Provence en la Cour de Savoye ».",
+      "summary": "Pierre de Pingon est le nœud qui unit l’antiquité aixoise de Guichenon aux nobles d’Aranc. Les actes le qualifient de noble et de damoiseau à Aranc, et le testament de 1424, inventorié sous la cote 1 E 2328, le donne pour père de François. L’arrêt de 1779 le place au rang de Pierre Ier, fils de Bermond et souche des deux cadettes : il est le père de Jean, chef de la branche de Savoie et des seigneurs de Prangin, et de François d’Aranc.\n\nLe mémoire que la maison de Cusy rédige vers 1660 le marie à Pernette d’Orlyé et lui donne un fils, Christophle, qui épouse en 1406 Jeanne Bolomier, de Pencin. Ce Christophle est donc le fils de Pierre Ier de l’arrêt. L’arbre d’une page, pièce 16-428, garde de lui une phrase qui résume tout le chemin de la maison : « Pierre de Pingon venu de Provence en la Cour de Savoye ».\n\nLe mémoire de Cusy dit que Pierre, fils de Bermond, continue la lignée en Savoie et est conseiller d’État du comte Amédée en 1356.",
       "tags": [
         "1424",
         "souche Aranc",
@@ -141,7 +142,11 @@
       ],
       "sources": [
         "AD Rhône 1E2328",
-        "Montpellier, BIU médecine, H 97, pièce 27-23, mémoire de la maison de Cusy envoyé à Guichenon, vers 1660. Transcription du 14 décembre 2026."
+        "Montpellier, BIU médecine, H 97, pièce 27-23, mémoire de la maison de Cusy envoyé à Guichenon, vers 1660. Transcription du 14 décembre 2026.",
+        {
+          "label": "Mémoire de Cusy, Montpellier BIU médecine, H 97, pièce 27-23",
+          "url": "https://mirador.scdi-montpellier.fr/?idmanifest=7058&mirador=124"
+        }
       ],
       "parentLinks": [
         {
@@ -529,7 +534,7 @@
       "sex": "M",
       "branch": "aranc-medieval",
       "occupation": "Procureur fiscal ; commissaire d’Amédée IX (1465)",
-      "summary": "Symond de Pingon sert la justice ducale des deux côtés des monts. Le 11 février 1465, à Turin, les Historiae Patriae Monumenta, au tome II, colonne 579, le nomment Symond de Pingon, de Poncin, procureur fiscal ducal pour le conseil deçà les monts, au serment de la ville. Cinq semaines plus tard, à Chambéry, les 15 et 16 mars, Amédée IX le nomme commissaire, avec Étienne Vannellat, procureur fiscal de Bugey, et Pierre de Brolio, pour informer sur la mort de Guigues de Féignies. Les lettres le disent Symond de Pingon, ultramontain, procureur fiscal, et la minute du 16 mars ajoute secrétaire. Le 20 mars, il visite la maison de Charvel. Le nom, l’office et l’année désignent un seul homme.\n\nLes actes de 1465 le nomment par son office, sans le dire frère de Pierre, d’Antoine ou d’Humbert. C’est le mémoire de Cusy, vers 1660, au feuillet 181v, qui dit sa famille : il est le fils de Christophle et de Jeanne Bolomier, de Pencin en Bugey, mariés le 5 novembre 1406, et Pencin est Poncin. Le mémoire le fait succéder en 1449 à Louis de Menthon comme procureur fiscal général en Piémont. Le 3 janvier 1442, il épouse Ysabelle de Carrion, de Chambéry, dont il n’a qu’une fille, Adriane, mariée en 1471 à Claude du Colombier.",
+      "summary": "Symond de Pingon sert la justice ducale des deux côtés des monts. Le 11 février 1465, à Turin, les Historiae Patriae Monumenta, au tome II, colonne 579, le nomment Symond de Pingon, de Poncin, procureur fiscal ducal pour le conseil deçà les monts, au serment de la ville. Cinq semaines plus tard, à Chambéry, les 15 et 16 mars, Amédée IX le nomme commissaire, avec Étienne Vannellat, procureur fiscal de Bugey, et Pierre de Brolio, pour informer sur la mort de Guigues de Féignies. Les lettres le disent Symond de Pingon, ultramontain, procureur fiscal, et la minute du 16 mars ajoute secrétaire. Le 20 mars, il visite la maison de Charvel. Le nom, l’office et l’année désignent un seul homme.\n\nLes actes de 1465 le nomment par son office, sans le dire frère de Pierre, d’Antoine ou d’Humbert. C’est le mémoire de Cusy, vers 1660, au feuillet 181v, qui dit sa famille : il est le fils de Christophle et de Jeanne Bolomier, de Pencin en Bugey, mariés le 5 novembre 1406, et Pencin est Poncin. Le mémoire le fait succéder en 1449 à Louis de Menthon comme procureur fiscal général en Piémont. Le 3 janvier 1442, il épouse Ysabelle de Carrion, de Chambéry, dont il n’a qu’une fille, Adriane, mariée en 1471 à Claude du Colombier.\n\nLe mémoire de Cusy (f. 181v) le dit héritier des biens de Chieri que possédait Ambroise, fils de Jacques. Procureur fiscal général en Piémont d’Amédée VIII, il succède à Louis de Menthon en 1449 (livre vert des fidélités de Turin, f. 99) ; il figure aussi au f. 88, dans la fidélité de Turin du 12 février.",
       "tags": [
         "1465",
         "Chambéry",
@@ -558,7 +563,11 @@
           "label": "Historiae Patriae Monumenta, t. II, col. 579, 11 février 1465",
           "url": "https://archive.org/details/HistoriaePatriaeMonumenta2"
         },
-        "Montpellier, BIU médecine, H 97, pièce 27-23, mémoire de la maison de Cusy envoyé à Guichenon, vers 1660. Transcription du 14 décembre 2026."
+        "Montpellier, BIU médecine, H 97, pièce 27-23, mémoire de la maison de Cusy envoyé à Guichenon, vers 1660. Transcription du 14 décembre 2026.",
+        {
+          "label": "Mémoire de Cusy, Montpellier BIU médecine, H 97, pièce 27-23",
+          "url": "https://mirador.scdi-montpellier.fr/?idmanifest=7058&mirador=124"
+        }
       ],
       "parentLinks": [
         {
@@ -4907,12 +4916,12 @@
       "family": "Pingon",
       "particle": "de",
       "birth": "",
-      "death": "après 1239",
+      "death": "après octobre 1253",
       "place": "Aix-en-Provence",
       "sex": "M",
       "branch": "savoy-tradition",
       "occupation": "Chevalier, citoyen d’Aix (1225) - tête de la généalogie de la maison",
-      "summary": "Henry de Pingon est le premier ancêtre de la généalogie de la maison, pièce 27-23. Chevalier, citoyen d’Aix en 1225, il épouse Catherine d’Oraison en 1239. Il est la tête de l’arbre qu’Emmanuel-Philibert et la maison défendent, et que l’arrêt de 1779 et les chevaliers de Malte tiennent encore au XVIIIe siècle.\n\nLe mémoire, au feuillet 175, l’écrit en propres mots : Henry de Pingon, chevalier et citoyen d’Aix, en 1225, d’azur à une fasce d’or. La phrase est celle de la maison elle-même, dans le mémoire qu’elle envoie à Guichenon vers 1660.",
+      "summary": "Henry de Pingon est le premier ancêtre de la généalogie de la maison, pièce 27-23. Chevalier, citoyen d’Aix en 1225, il épouse Catherine d’Oraison, fille de Guillaume d’Oraison, par contrat dotal passé à Aix le 23 juillet 1239. Il teste en octobre 1253. Il eut quatre fils et une fille : Nicolas, Louis, Alexandre, Jacques et Artaude. Ses armes sont d’azur à une fasce d’or ; cimier, un cerf issant ; devise, Soli Deo Gloria. Il est la tête de l’arbre qu’Emmanuel-Philibert et la maison défendent, et que l’arrêt de 1779 et les chevaliers de Malte tiennent encore au XVIIIe siècle.\n\nLe mémoire, au feuillet 175, l’écrit en propres mots : Henry de Pingon, chevalier et citoyen d’Aix, en 1225, d’azur à une fasce d’or.",
       "tags": [
         "tradition 27-23",
         "Aix",
@@ -4923,13 +4932,21 @@
       "sources": [
         "Guichenon H 97 pièce 27-23",
         "Monographie maison",
-        "Montpellier, BIU médecine, H 97, pièce 27-23, mémoire de la maison de Cusy envoyé à Guichenon, vers 1660. Transcription du 14 décembre 2026."
+        "Montpellier, BIU médecine, H 97, pièce 27-23, mémoire de la maison de Cusy envoyé à Guichenon, vers 1660. Transcription du 14 décembre 2026.",
+        {
+          "label": "Mémoire de Cusy, Montpellier BIU médecine, H 97, pièce 27-23",
+          "url": "https://mirador.scdi-montpellier.fr/?idmanifest=7058&mirador=124"
+        }
       ],
       "spouses": [
         "catherine-oraison"
       ],
       "children": [
-        "nicolas-aix"
+        "nicolas-aix",
+        "louis-religieux-henry",
+        "alexandre-fils-henry",
+        "jacques-pingon-chieri-1275",
+        "artaude-fille-henry"
       ],
       "parents": [],
       "parentLinks": []
@@ -4948,19 +4965,27 @@
       "sex": "F",
       "branch": "savoy-tradition",
       "occupation": "Épouse d’Henry de Pingon (1239)",
-      "summary": "Catherine d’Oraison épouse Henry de Pingon en 1239, dans la généalogie de la maison, pièce 27-23. Elle est ainsi, avec lui, au sommet de l’arbre aixois.",
+      "summary": "Catherine d’Oraison, fille de Guillaume d’Oraison, épouse Henry de Pingon par contrat dotal passé à Aix le 23 juillet 1239. Elle est, avec lui, au sommet de l’arbre aixois. Le mémoire de Cusy leur donne quatre fils et une fille : Nicolas, Louis, Alexandre, Jacques et Artaude.",
       "tags": [
         "tradition 27-23",
         "1239"
       ],
       "sources": [
-        "Guichenon H 97 pièce 27-23"
+        "Guichenon H 97 pièce 27-23",
+        {
+          "label": "Mémoire de Cusy, Montpellier BIU médecine, H 97, pièce 27-23",
+          "url": "https://mirador.scdi-montpellier.fr/?idmanifest=7058&mirador=124"
+        }
       ],
       "spouses": [
         "henry-aix-1225"
       ],
       "children": [
-        "nicolas-aix"
+        "nicolas-aix",
+        "louis-religieux-henry",
+        "alexandre-fils-henry",
+        "jacques-pingon-chieri-1275",
+        "artaude-fille-henry"
       ],
       "parents": [
         "guillaume-oraison"
@@ -4987,13 +5012,17 @@
       "sex": "M",
       "branch": "savoy-tradition",
       "occupation": "Descendant d’Henry - généalogie de la maison",
-      "summary": "Nicolas de Pingon prend place, dans la chaîne aixoise de la pièce 27-23, entre Henry et Bermond. La maison le garde dans sa généalogie.",
+      "summary": "Nicolas de Pingon, premier fils d’Henry et de Catherine d’Oraison, est nommé dans le testament de son père. Il épouse en 1254 Marie de Laval, d’Arles. Quatre fils : Bermond, Jean, Guillaume et Henry. Il prend place, dans la chaîne aixoise de la pièce 27-23, entre Henry et Bermond.",
       "tags": [
         "tradition 27-23",
         "Aix"
       ],
       "sources": [
-        "Guichenon H 97 pièce 27-23"
+        "Guichenon H 97 pièce 27-23",
+        {
+          "label": "Mémoire de Cusy, Montpellier BIU médecine, H 97, pièce 27-23",
+          "url": "https://mirador.scdi-montpellier.fr/?idmanifest=7058&mirador=124"
+        }
       ],
       "parents": [
         "henry-aix-1225",
@@ -5032,7 +5061,7 @@
       "sex": "M",
       "branch": "savoy-tradition",
       "occupation": "Chevalier d’Aix (lettres 23 VII 1332) ; consul d’Aix (tradition)",
-      "summary": "Bermond de Pingon, chevalier d’Aix, est l’homme des lettres du 23 juillet 1332. L’arrêt de Turin de 1779 et l’arbre inventorié dans la preuve de Malte de 1560 le citent, puis nomment Louis et Peyret, ses fils, au titre du 9 janvier 1337. Guichenon, pièce 27-23, en fait un consul d’Aix, et le feuillet 177v l’écrit chevalier et consul d’Aix.\n\nL’arrêt le place au-dessus de Pierre Ier, père de Jean et de François d’Aranc : il est la souche, et la maison le tient fermement. Pour d’autres titres, la famille cite une ancienne carte généalogique écrite en parchemin et un inventaire de l’archive de Cusy.",
+      "summary": "Bermond de Pingon, chevalier et consul d’Aix, est l’homme des lettres du 23 juillet 1332. Nostredame le dit présent quand Jean de Tulle reçoit la charge de sénéchal. Mari d’Alsacie (Alaface), fille d’Adrian. Reconnaissances de fiefs, dont une du 23 juillet 1332 (Equessery). Quittance du 23 octobre 1337 à sa veuve, pour un legs de 20 livres à Sainte-Marie-Madeleine d’Aix. Provincia le dit baile-clavaire de Villeneuve et Vence (3 mai 1318), viguier de Tarascon (14 novembre 1334), chambellan du roi Robert (1334), conseiller municipal d’Aix (1327), mort avant 1339. L’arrêt de Turin de 1779 et l’arbre de Malte de 1560 le citent, puis nomment Louis et Peyret au titre du 9 janvier 1337.\n\nL’arrêt le place au-dessus de Pierre Ier, père de Jean et de François d’Aranc : il est la souche, et la maison le tient fermement.",
       "tags": [
         "tradition 27-23",
         "arrêt 1779",
@@ -5044,7 +5073,19 @@
         "Arrêt Turin 19 I 1779",
         "Guichenon H 97",
         "Preuve Malte 1560 (inventaire)",
-        "Montpellier, BIU médecine, H 97, pièce 27-23, mémoire de la maison de Cusy envoyé à Guichenon, vers 1660. Transcription du 14 décembre 2026."
+        "Montpellier, BIU médecine, H 97, pièce 27-23, mémoire de la maison de Cusy envoyé à Guichenon, vers 1660. Transcription du 14 décembre 2026.",
+        {
+          "label": "Mémoire de Cusy, Montpellier BIU médecine, H 97, pièce 27-23",
+          "url": "https://mirador.scdi-montpellier.fr/?idmanifest=7058&mirador=124"
+        },
+        {
+          "label": "Nostredame, Histoire et chronique de Provence, 1614",
+          "url": "https://books.google.com/books?id=uErLFTZ_ThEC"
+        },
+        {
+          "label": "Provincia, catalogue des officiers du comte de Provence",
+          "url": "https://officiersgrepsomm.uqam.ca/page/biographie.php?tri=P"
+        }
       ],
       "parents": [
         "nicolas-aix"
@@ -5055,7 +5096,8 @@
       "children": [
         "pierre-damoiseau",
         "louis-fils-bermond",
-        "peyret-fils-bermond"
+        "peyret-fils-bermond",
+        "blacas-pigon-1337"
       ],
       "parentLinks": [
         {
@@ -5079,7 +5121,7 @@
       "sex": "M",
       "branch": "savoy-tradition",
       "occupation": "Fils aîné de Bermond (titre 9 I 1337) ; tête de l’aînée provençale",
-      "summary": "Louis de Pingon est nommé avec Peyret comme fils de Bermond, au titre du 9 janvier 1337, dans l’arbre inventorié de la preuve de Malte que reprend l’arrêt de 1779. Le mémoire de Cusy en fait l’aîné de Pierre Ier et la tête de la branche des aînés demeurée en Provence : il porte les armes sans brisure. L’acte du 4 novembre 1352, cité par l’arrêt, nomme Bermond et Hugue comme enfants de feu Louis, sous la tutelle de Pierre.",
+      "summary": "Louis de Pingon, aîné de Bermond, est nommé avec Peyret au titre du 9 janvier 1337. Tête de la branche des aînés de Provence, il porte les armes sans brisure. Le mémoire de Cusy le dit marié en 1337 à Anne. L’acte du 4 novembre 1352, cité par l’arrêt, nomme Bermond et Hugue comme enfants de feu Louis, sous la tutelle de Pierre.",
       "tags": [
         "tradition",
         "1337",
@@ -5088,7 +5130,11 @@
         "aînée"
       ],
       "sources": [
-        "Arrêt 1779 / preuve Malte 1560"
+        "Arrêt 1779 / preuve Malte 1560",
+        {
+          "label": "Mémoire de Cusy, Montpellier BIU médecine, H 97, pièce 27-23",
+          "url": "https://mirador.scdi-montpellier.fr/?idmanifest=7058&mirador=124"
+        }
       ],
       "parents": [
         "bermond-aix-1332",
@@ -5245,11 +5291,11 @@
       "particle": "de",
       "birth": "",
       "death": "après 1295",
-      "place": "Provence / Savoie (tradition)",
+      "place": "Pays de Vaud / Morges",
       "sex": "M",
       "branch": "savoy-tradition",
       "occupation": "Titulaire de lettres de 1295 (arbre Malte 1560)",
-      "summary": "Jean de Pingon ouvre l’arbre inventorié dans la preuve de Malte, rôle du 6 septembre 1560 : ses lettres de 1295 en sont le premier titre imprimé, placé avant Bermond en 1332. Il ancre l’ancienneté de la maison à la fin du XIIIe siècle.",
+      "summary": "Jean de Pingon, deuxième fils de Nicolas, ouvre l’arbre inventorié dans la preuve de Malte, rôle du 6 septembre 1560 : ses lettres de 1295 en sont le premier titre. Pour ses services, Louis de Savoie, baron de Vaud, lui donne 200 livres pour son équipement de chevalier, par lettres patentes données à Morges en 1295 (« et quam debemus facere militem »), scellées de cire rouge à l’aigle brisée d’un lambel. Son fils unique Aymon habite au pays de Vaud et est coseigneur de Nyons.",
       "tags": [
         "tradition",
         "1295",
@@ -5257,13 +5303,19 @@
       ],
       "sources": [
         "Arrêt 1779 OCR / preuve Malte 1560",
-        "Montpellier, BIU médecine, H 97, pièce 27-23, mémoire de la maison de Cusy envoyé à Guichenon, vers 1660."
+        "Montpellier, BIU médecine, H 97, pièce 27-23, mémoire de la maison de Cusy envoyé à Guichenon, vers 1660.",
+        {
+          "label": "Mémoire de Cusy, Montpellier BIU médecine, H 97, pièce 27-23",
+          "url": "https://mirador.scdi-montpellier.fr/?idmanifest=7058&mirador=124"
+        }
       ],
       "parents": [
         "nicolas-aix"
       ],
       "spouses": [],
-      "children": [],
+      "children": [
+        "aymon-fils-jean-1295"
+      ],
       "parentLinks": [
         {
           "id": "nicolas-aix",
@@ -5286,7 +5338,7 @@
       "sex": "M",
       "branch": "savoy-tradition",
       "occupation": "Grand chancelier du roi de Bohême ; archidiacre d’Orange ; chancelier de Robert à Naples (tradition)",
-      "summary": "Guillaume de Pingon est l’une des grandes figures de la généalogie de la maison, pièce 27-23. Originaire d’Aix, il est grand chancelier du roi de Bohême, archidiacre d’Orange et chancelier du roi Robert à Naples. Les renvois vont à Nostredame et aux archives de Cusy et de Nice.\n\nLa carte en parchemin et l’inventaire de Cusy donnent sa charge de chancelier ; Naples et la Hongrie viennent de Nostredame ; Orange et la Bohême viennent de Guichenon et de l’arrêt.",
+      "summary": "Guillaume de Pingon, troisième fils de Nicolas, « originaire de la ville d’Aix en Provence », est grand chancelier de Jean, roi de Bohême, puis archidiacre d’Orange (lettres du 7 mars 1337). Procureur pour le mariage Luxembourg-Savoie, puis grand chancelier de Savoie. Nostredame (p. 341 et 360) le place dans l’académie du Thoronet et le dit grand chancelier de Robert à Naples, puis du roi de Hongrie. Il est l’une des grandes figures de la généalogie de la maison.",
       "tags": [
         "tradition 27-23",
         "Naples",
@@ -5295,7 +5347,15 @@
       ],
       "sources": [
         "Guichenon H 97 pièces 27-21 et 27-23",
-        "Montpellier, BIU médecine, H 97, pièce 27-23, mémoire de la maison de Cusy envoyé à Guichenon, vers 1660."
+        "Montpellier, BIU médecine, H 97, pièce 27-23, mémoire de la maison de Cusy envoyé à Guichenon, vers 1660.",
+        {
+          "label": "Mémoire de Cusy, Montpellier BIU médecine, H 97, pièce 27-23",
+          "url": "https://mirador.scdi-montpellier.fr/?idmanifest=7058&mirador=124"
+        },
+        {
+          "label": "Nostredame, Histoire et chronique de Provence, 1614",
+          "url": "https://books.google.com/books?id=uErLFTZ_ThEC"
+        }
       ],
       "parents": [
         "nicolas-aix"
@@ -5759,7 +5819,7 @@
       "sex": "F",
       "branch": "savoy-tradition",
       "occupation": "Vente du 5 août 1433 ; procuration devant Mayol, 22 décembre 1439 (Lainé, p. 5)",
-      "summary": "Fille de noble Bernard de Pingon, Antoinette épouse Arbaud d’Arbaud, deuxième du nom, co-seigneur d’Aulps, comme l’écrit Lainé dans les Archives généalogiques et historiques de la noblesse de France, en 1828, à la page 5 de la notice d’Arbaud. Avec elle, Arbaud fait une vente le 5 août 1433, devant un notaire que la notice ne nomme pas. Le 22 décembre 1439, devant Mayol, notaire à Aix, il donne procuration à Jean Barthélemi, Jean Dedons, Jacques Durand, Bertrand de Boniface, Guillaume de Bernard et Louis de Valens. Il teste le 1er janvier 1455, et Antoinette lui survit au-delà de cette date.\n\nLa date « 5 août 1439 » et le nom « Arbaud d’Abbaco » viennent d’une coquille de l’imprimé en ligne, qui porte bien « d’Arbaud ». Artefeuil, à la page 47, écrit lui aussi « Arbaud d’Arbaud », sans citer Mayol ; il fait d’Antoinette de Pigono, ou Pingon, la femme de Guillaume d’Arbaud et la mère d’Arbaud d’Arbaud, là où Lainé en fait l’épouse d’Arbaud II. Les deux notices comptent les générations différemment.\n\nAux Archives des Bouches-du-Rhône, Olivier Gorse a identifié, le 4 décembre 2026, le notaire Michel Mayol : étude 308 E, registre 308 E 216, protocoles de 1411 à 1445, consultables en salle. Antoinette est une présence provençale dans la mémoire aixoise de la maison.",
+      "summary": "Fille de noble Bernard de Pingon, Antoinette épouse Arbaud d’Arbaud, deuxième du nom, co-seigneur d’Aulps, comme l’écrit Lainé dans les Archives généalogiques et historiques de la noblesse de France, en 1828, à la page 5 de la notice d’Arbaud. Avec elle, Arbaud fait une vente le 5 août 1433, devant un notaire que la notice ne nomme pas. Le 22 décembre 1439, devant Mayol, notaire à Aix, il donne procuration à Jean Barthélemi, Jean Dedons, Jacques Durand, Bertrand de Boniface, Guillaume de Bernard et Louis de Valens. Il teste le 1er janvier 1455, et Antoinette lui survit au-delà de cette date.\n\nLa date « 5 août 1439 » et le nom « Arbaud d’Abbaco » viennent d’une coquille de l’imprimé en ligne, qui porte bien « d’Arbaud ». Artefeuil, à la page 47, écrit lui aussi « Arbaud d’Arbaud », sans citer Mayol ; il fait d’Antoinette de Pigono, ou Pingon, la femme de Guillaume d’Arbaud et la mère d’Arbaud d’Arbaud, là où Lainé en fait l’épouse d’Arbaud II. Les deux notices comptent les générations différemment.\n\nAux Archives des Bouches-du-Rhône, Olivier Gorse a identifié, le 4 décembre 2026, le notaire Michel Mayol : étude 308 E, registre 308 E 216, protocoles de 1411 à 1445, consultables en salle. Antoinette est une présence provençale dans la mémoire aixoise de la maison.\n\nArtefeuil, p. 47, écrit « de Pigono ou Pingon » et la dit fille de noble Bernard.",
       "tags": [
         "Mayol",
         "1433",
@@ -5771,8 +5831,14 @@
       "sources": [
         "Lainé, Archives généalogiques, 1828, p. 5 (IA archivesgnalogi03laingoog, n14)",
         "Artefeuil, Histoire héroïque…, p. 47 (IA bub_gb_qaJYAAAAMAAJ) - autre génération",
-        "ad13-gorse-2026-12-04.md",
-        "ad13-gorse-2026-12-02.md"
+        {
+          "label": "Lainé, Archives généalogiques, 1828, p. 5",
+          "url": "https://archive.org/details/archivesgnalogi03laingoog"
+        },
+        {
+          "label": "Artefeuil, Histoire héroïque de la noblesse de Provence, p. 47",
+          "url": "https://archive.org/details/bub_gb_qaJYAAAAMAAJ"
+        }
       ],
       "parents": [
         "bernard-pingon-aix"
@@ -5806,7 +5872,10 @@
         "série B"
       ],
       "sources": [
-        "catalogues-hors-geneanet-2026-12-03.md"
+        {
+          "label": "AD Côte-d’Or, série B 11874 — prévôté de Mâcon",
+          "url": "recherche.html?view=pieces"
+        }
       ],
       "parents": [],
       "spouses": [],
@@ -5865,7 +5934,10 @@
         "cadette"
       ],
       "sources": [
-        "dole-etrepigney-note.md"
+        {
+          "label": "Cadette de Dôle et du Jura",
+          "url": "chapitres.html#lieux"
+        }
       ],
       "parents": [],
       "spouses": [],
@@ -5893,8 +5965,10 @@
         "3E/383"
       ],
       "sources": [
-        "dole-etrepigney-note.md",
-        "pieces/sources/README.md"
+        {
+          "label": "Cadette de Dôle et du Jura",
+          "url": "chapitres.html#lieux"
+        }
       ],
       "parents": [],
       "spouses": [
@@ -5931,8 +6005,10 @@
           "url": "https://francearchives.gouv.fr/fr/facomponent/dfd0fb5c3651a8f7edcce27877f23ff60cd98d99",
           "kind": "archive"
         },
-        "pieces/sources/an-cultes-belley-pingon.md",
-        "pieces/sources/baux-nobiliaire-ain-1864-pingon.md"
+        {
+          "label": "Baux, Nobiliaire de l’Ain, 1864",
+          "url": "https://archive.org/details/bub_gb_NDQ1AAAAQAAJ"
+        }
       ],
       "parentLinks": []
     },
@@ -6317,23 +6393,39 @@
       "sex": "M",
       "branch": "savoy-tradition",
       "occupation": "Noble d’Aix",
-      "summary": "Noble Bernard de Pingon, d’Aix, est nommé par Lainé dans les Archives généalogiques et historiques de la noblesse de France, en 1828, à la page 5. Sa fille Antoinette épouse Arbaud d’Arbaud, qui fait avec elle une vente le 5 août 1433.",
+      "summary": "Noble Bernard de Pingon, d’Aix, est nommé par Lainé dans les Archives généalogiques et historiques de la noblesse de France (1828, p. 5). Sa fille Antoinette épouse Arbaud d’Arbaud ; avec elle, Arbaud fait une vente le 5 août 1433. Bernard prend place dans la maison aixoise auprès de Jean de Pingon, secrétaire et archivaire de la reine Yolande.",
       "tags": [
         "Aix",
         "Lainé 1828"
       ],
-      "parents": [],
+      "parents": [
+        "jean-pingon-aix-1418"
+      ],
       "spouses": [],
       "children": [
         "antoinette-pingon-1439"
       ],
       "sources": [
-        "Lainé, Archives généalogiques, 1828, p. 5"
+        "Lainé, Archives généalogiques, 1828, p. 5",
+        {
+          "label": "Lainé, Archives généalogiques, 1828, p. 5",
+          "url": "https://archive.org/details/archivesgnalogi03laingoog"
+        },
+        {
+          "label": "Nostredame, Histoire et chronique de Provence, 1614",
+          "url": "https://books.google.com/books?id=uErLFTZ_ThEC"
+        }
       ],
-      "parentLinks": [],
+      "parentLinks": [
+        {
+          "id": "jean-pingon-aix-1418",
+          "status": "tradition",
+          "source": "Lainé, 1828, p. 5 : noble Bernard de Pingon, d’Aix ; Jean de Pingon, secrétaire et archivaire de la reine Yolande en 1418 (Nostredame, p. 560)."
+        }
+      ],
       "id": "bernard-pingon-aix",
       "dateDisplay": "noble d’Aix",
-      "layoutYear": 1410
+      "layoutYear": 1430
     },
     {
       "given": "Claude-Eugène",
@@ -6637,7 +6729,7 @@
       "sex": "F",
       "branch": "savoy-tradition",
       "occupation": "Épouse de Nicolas de Pingon (1254)",
-      "summary": "Marie de Laval, d’Arles, épouse Nicolas de Pingon en 1254, selon la généalogie de la maison, pièce 27-23, qui cite les titres de l’archive de Pingon. Elle est la mère de ses quatre fils.",
+      "summary": "Marie de Laval, d’Arles, épouse Nicolas de Pingon en 1254. Le mémoire de Cusy la place à la tête de la génération de Bermond, Jean, Guillaume et Henry.",
       "tags": [],
       "parents": [],
       "spouses": [
@@ -6645,11 +6737,15 @@
       ],
       "children": [],
       "sources": [
-        "Montpellier, BIU médecine, H 97, pièce 27-23, mémoire de la maison de Cusy envoyé à Guichenon, vers 1660"
+        "Montpellier, BIU médecine, H 97, pièce 27-23, mémoire de la maison de Cusy envoyé à Guichenon, vers 1660",
+        {
+          "label": "Mémoire de Cusy, Montpellier BIU médecine, H 97, pièce 27-23",
+          "url": "https://mirador.scdi-montpellier.fr/?idmanifest=7058&mirador=124"
+        }
       ],
       "parentLinks": [],
       "layoutYear": 1254,
-      "dateDisplay": "mariée en 1254"
+      "dateDisplay": "mariée en 1254, de Laval en Arles"
     },
     {
       "id": "pernette-orlye",
@@ -11104,8 +11200,10 @@
         "Brainans"
       ],
       "sources": [
-        "chapitres.html",
-        "pieces/sources/dole-etrepigney-note.md"
+        {
+          "label": "Chapitres — cadette de Dôle",
+          "url": "chapitres.html#lieux"
+        }
       ],
       "parents": [],
       "spouses": [],
@@ -11154,24 +11252,37 @@
       "sex": "F",
       "branch": "savoy-tradition",
       "occupation": "Veuve de Bermond ; mère de Louis et de Peyret (acte 1337)",
-      "summary": "L’arrêt de 1779 cite, au 9 janvier 1337, demoiselle Alaface, veuve de feu noble Bermond de Pingon, chevalier, mère et au nom de Louis et de Peyret, ses enfants. Le mémoire de Cusy écrit Alsacie.",
+      "summary": "L’arrêt de 1779 cite, au 9 janvier 1337, demoiselle Alaface, veuve de feu noble Bermond de Pingon, chevalier, mère et au nom de Louis et de Peyret, ses enfants. Le mémoire de Cusy écrit Alsacie, fille d’Adrian de Pingon et petite-fille d’Alexandre, héritière de son frère Blaise, cousine de son mari Bermond.",
       "tags": [
         "1337",
         "Aix",
         "arrêt 1779"
       ],
       "sources": [
-        "Arrêt de Turin, 19 janvier 1779, vente Germi du 9 janvier 1337"
+        "Arrêt de Turin, 19 janvier 1779, vente Germi du 9 janvier 1337",
+        {
+          "label": "Mémoire de Cusy, Montpellier BIU médecine, H 97, pièce 27-23",
+          "url": "https://mirador.scdi-montpellier.fr/?idmanifest=7058&mirador=124"
+        }
       ],
-      "parents": [],
+      "parents": [
+        "adrian-fils-alexandre"
+      ],
       "spouses": [
         "bermond-aix-1332"
       ],
       "children": [
         "louis-fils-bermond",
-        "peyret-fils-bermond"
+        "peyret-fils-bermond",
+        "blacas-pigon-1337"
       ],
-      "parentLinks": [],
+      "parentLinks": [
+        {
+          "id": "adrian-fils-alexandre",
+          "status": "tradition",
+          "source": "Mémoire de Cusy, f. 175v et 177v : Alsacie, fille d’Adrian de Pingon, épouse Bermond son cousin ; héritière de son frère Blaise."
+        }
+      ],
       "id": "alaface-veuve-bermond",
       "given": "Alaface",
       "family": "",
@@ -11186,7 +11297,7 @@
       "sex": "M",
       "branch": "savoy-tradition",
       "occupation": "Quatrième fils de Nicolas ; gouverneur de Valence et Die (mémoire)",
-      "summary": "Le mémoire de Cusy nomme Henry de Pingon quatrième fils de Nicolas. Il est le premier qui prend les girons d’argent pour brisure, et Moréri le dit gouverneur et lieutenant de Valence et de Die, vers 1340.",
+      "summary": "Henry de Pingon, quatrième fils de Nicolas, est le premier à porter les girons d’argent en brisure. Gouverneur de Valence et Die, bailli pour le comte Amédée (mandat de Chambéry, 8 mai 1360). Il épouse Barbe d’Alemands. Ses fils Blaise et Nicolas meurent sans enfants.",
       "tags": [
         "mémoire 27-23",
         "Valence",
@@ -11194,7 +11305,11 @@
       ],
       "sources": [
         "Mémoire 27-23",
-        "Moréri 1759"
+        "Moréri 1759",
+        {
+          "label": "Mémoire de Cusy, Montpellier BIU médecine, H 97, pièce 27-23",
+          "url": "https://mirador.scdi-montpellier.fr/?idmanifest=7058&mirador=124"
+        }
       ],
       "parents": [
         "nicolas-aix"
@@ -11237,7 +11352,8 @@
       ],
       "spouses": [],
       "children": [
-        "jean-pingon-aix-1418"
+        "jean-pingon-aix-1418",
+        "guillelme-pigono-1473"
       ],
       "parentLinks": [
         {
@@ -11260,21 +11376,38 @@
       "sex": "M",
       "branch": "savoy-tradition",
       "occupation": "Chevalier ; secrétaire et archiviste de la reine Yolande",
-      "summary": "Le mémoire de Cusy nomme Jean de Pingon, chevalier, fils d’Hugonet, secrétaire et archiviste de la reine Yolande en 1418. Il continue à Aix la ligne des aînés.",
+      "summary": "Le mémoire de Cusy nomme Jean de Pingon, chevalier, fils d’Hugonet, secrétaire et archiviste de la reine Yolande en 1418. Il continue à Aix la ligne des aînés. Jean de Pingon, archivaire royal à Aix, enregistre le 20 mars 1428 une sentence rendue le 4 mars 1428. Nostredame (p. 560) le dit gentilhomme d’Aix « la descendance et postérité duquel est pour le iourd’huy en lustre et authorité en Piedmont ». Père de Catherine (1434), de Bernard, et de Jean, époux d’Anthonette Guiran.",
       "tags": [
         "Provence",
         "mémoire 27-23",
         "1418"
       ],
       "sources": [
-        "Mémoire 27-23"
+        "Mémoire 27-23",
+        {
+          "label": "Chroniques du Fenouillet — Jean de Pigono, archivaire, 1428",
+          "url": "https://chroniques-du-fenouillet.grange.ovh/fontaine-saint-martin"
+        },
+        {
+          "label": "Nostredame, Histoire et chronique de Provence, 1614",
+          "url": "https://books.google.com/books?id=uErLFTZ_ThEC"
+        },
+        {
+          "label": "Anciennes familles de Provence, Duranti",
+          "url": "http://www.anciennesfamillesdeprovence.fr/provence/Duranti1.htm"
+        }
       ],
       "parents": [
         "hugonet-pingon-aix"
       ],
-      "spouses": [],
+      "spouses": [
+        "claire-vigouroux"
+      ],
       "children": [
-        "hugues-pingon-aix-1456"
+        "hugues-pingon-aix-1456",
+        "bernard-pingon-aix",
+        "catherine-pigono-1434",
+        "jean-pigono-guiran"
       ],
       "parentLinks": [
         {
@@ -11449,7 +11582,7 @@
       "sex": "M",
       "branch": "pignone-del-carretto",
       "occupation": "Noble milite provençal venu avec Charles Ier d'Anjou ; capitaine de Montereale, d'Amatrice et de Brescia ; maréchal en Romanie ; justicier des Abruzzes et de la Terre de Bari ; seigneur d'Ortona, Carreto, Colle Pagano et Marsicello",
-      "summary": "Giacomo di Campagnola, dit Pignone, est la souche de la maison Pignone. Noble milite provençal, il passe à Naples avec Charles Ier d'Anjou en 1266. Valet du roi, puis chevalier, il gouverne Montereale, Amatrice et Accumoli, commande le peuple de Brescia en 1272, conduit comme maréchal l'armée royale en Romanie en 1280, puis administre les Abruzzes et la Terre de Bari. Il reçoit le tiers d'Ortona avec Carreto, la moitié de Colle Pagano et Marsicello. Ses descendants portent son surnom, Pignone, et ses armes, d'azur à la fasce d'or accompagnée de cinq pommes de pin d'or.",
+      "summary": "Giacomo di Campagnola, dit Pignone, est la souche de la maison Pignone. Candida Gonzaga écrit que la famille vient de Provence, où elle possédait plusieurs châteaux, « segnatamente la signoria di Campagnola ». Giacomo suit Charles Ier en 1265, est armé chevalier par Charles Ier en 1272, justicier de Terre de Bari en 1288, capitaine de Naples en 1296 et maître huissier en 1302. Ses fiefs comprennent la baillie de Castellana et Campagnola en Provence. Ses descendants portent son surnom, Pignone, et ses armes, d’azur à la fasce d’or accompagnée de cinq pommes de pin d’or. Parmi ses fils : Roberto, Pietro, Bernardo, et, dans la même maison, Rostaino et Federico.",
       "tags": [
         "souche provençale",
         "Provence",
@@ -11464,13 +11597,27 @@
       "children": [
         "pignone-roberto",
         "pignone-pietro-fils-giacomo",
-        "pignone-bernardo"
+        "pignone-bernardo",
+        "pignone-rostaino",
+        "pignone-federico-1328"
       ],
       "sources": [
         "Genmarenostrum, PIGNONE",
         "nobili-napoletani.it, Famiglia Pignone",
         "Spreti, Enciclopedia storico-nobiliare italiana, vol. V",
-        "Registri della Cancelleria Angioina ricostruiti, Accademia Pontaniana, 1269-1294"
+        "Registri della Cancelleria Angioina ricostruiti, Accademia Pontaniana, 1269-1294",
+        {
+          "label": "Candida Gonzaga, Memorie delle famiglie nobili, vol. IV, 1878",
+          "url": "https://archive.org/details/MemorieDelleFamiglieNobiliDelleProv1"
+        },
+        {
+          "label": "nobili-napoletani.it, Famiglia Pignone",
+          "url": "https://www.nobili-napoletani.it/Pignone.htm"
+        },
+        {
+          "label": "Genmarenostrum, PIGNONE",
+          "url": "http://www.genmarenostrum.com/pagine-lettere/letterap/PIGNONE.htm"
+        }
       ],
       "parentLinks": [],
       "aliases": [
@@ -11520,7 +11667,7 @@
       "sex": "M",
       "branch": "pignone-del-carretto",
       "occupation": "2e seigneur d'Ortona, Carreto, Colle Pagano et Marsicello ; seigneur de Li Galli ; patrice napolitain du siège de Porto",
-      "summary": "Roberto Pignone, fils de Giacomo, succède à son père dans les seigneuries d'Ortona, Carreto, Colle Pagano et Marsicello, et tient Li Galli près de Nocera. Il suit Charles, duc de Calabre, en Toscane en 1320, et siège au patriciat napolitain du siège de Porto.",
+      "summary": "Roberto Pignone, fils de Giacomo, succède à son père dans les seigneuries d'Ortona, Carreto, Colle Pagano et Marsicello, et tient Li Galli près de Nocera. Il suit Charles, duc de Calabre, en Toscane en 1320, et siège au patriciat napolitain du siège de Porto. Parmi les barons du royaume, il suit en 1336 Charles, duc de Calabre, dans l’entreprise de Sicile.",
       "tags": [],
       "parents": [
         "pignone-giacomo-campagnola",
@@ -11531,10 +11678,15 @@
       ],
       "children": [
         "pignone-benedetto",
-        "pignone-arimanno-1415"
+        "pignone-arimanno-1415",
+        "pignone-gualtieri-1331"
       ],
       "sources": [
-        "Genmarenostrum, PIGNONE"
+        "Genmarenostrum, PIGNONE",
+        {
+          "label": "Candida Gonzaga, Memorie delle famiglie nobili, vol. IV, 1878",
+          "url": "https://archive.org/details/MemorieDelleFamiglieNobiliDelleProv1"
+        }
       ],
       "parentLinks": [
         {
@@ -11588,8 +11740,8 @@
       "place": "Naples",
       "sex": "M",
       "branch": "pignone-del-carretto",
-      "occupation": "Fils de Giacomo di Campagnola, dit Pignone",
-      "summary": "Pietro Pignone.",
+      "occupation": "Fils de Giacomo ; collecteur de la place de San Gennaro à Naples (1299–1300)",
+      "summary": "Pietro Pignone, fils de Giacomo di Campagnola, dit Pignone. Petrus Pignonus, collecteur de la place de San Gennaro à Naples, verse au capitaine de Naples le reliquat de la subvention générale de 1299–1300. La même administration angevine rattache sa charge à celle de Pierre de Pingon, péager d’Aix en 1289.",
       "tags": [],
       "parents": [
         "pignone-giacomo-campagnola",
@@ -11598,7 +11750,19 @@
       "spouses": [],
       "children": [],
       "sources": [
-        "Genmarenostrum, PIGNONE"
+        "Genmarenostrum, PIGNONE",
+        {
+          "label": "Genmarenostrum, PIGNONE",
+          "url": "http://www.genmarenostrum.com/pagine-lettere/letterap/PIGNONE.htm"
+        },
+        {
+          "label": "Cancelleria angioina, Fascicoli I, fasc. 9",
+          "url": "https://www.accademiapontaniana.it/wp-content/uploads/2017/06/Cancelleria-angioina-Fascicoli-1.pdf"
+        },
+        {
+          "label": "Candida Gonzaga, Memorie delle famiglie nobili, vol. IV, 1878",
+          "url": "https://archive.org/details/MemorieDelleFamiglieNobiliDelleProv1"
+        }
       ],
       "parentLinks": [
         {
@@ -11612,7 +11776,9 @@
           "source": "Genmarenostrum, PIGNONE"
         }
       ],
-      "marks": []
+      "marks": [],
+      "layoutYear": 1300,
+      "dateDisplay": "collecteur à Naples, 1299–1300"
     },
     {
       "id": "pignone-bernardo",
@@ -11661,16 +11827,32 @@
       "sex": "M",
       "branch": "pignone-del-carretto",
       "occupation": "Reçoit de Charles II d'Anjou la baillie de la terre de Castellana (1290)",
-      "summary": "Rostaino Pignone reçoit en 1290, du roi Charles II d'Anjou, la baillie de la terre de Castellana.",
+      "summary": "Rostaino Pignone reçoit en 1290, du roi Charles II d’Anjou, la baillie de la terre de Castellana en Provence. Candida Gonzaga le place dans la maison de Giacomo di Campagnola, dit Pignone, souche provençale passée à Naples avec Charles Ier.",
       "tags": [],
-      "parents": [],
+      "parents": [
+        "pignone-giacomo-campagnola"
+      ],
       "spouses": [],
       "children": [],
       "sources": [
         "nobili-napoletani.it, Famiglia Pignone",
-        "Spreti, Enciclopedia storico-nobiliare italiana, vol. V"
+        "Spreti, Enciclopedia storico-nobiliare italiana, vol. V",
+        {
+          "label": "Candida Gonzaga, Memorie delle famiglie nobili, vol. IV, 1878",
+          "url": "https://archive.org/details/MemorieDelleFamiglieNobiliDelleProv1"
+        },
+        {
+          "label": "nobili-napoletani.it, Famiglia Pignone",
+          "url": "https://www.nobili-napoletani.it/Pignone.htm"
+        }
       ],
-      "parentLinks": [],
+      "parentLinks": [
+        {
+          "id": "pignone-giacomo-campagnola",
+          "status": "tradition",
+          "source": "Candida Gonzaga, Memorie, vol. IV, p. 193 : Rostaino reçoit en 1290 la baillie de Castellana ; placé dans la maison de Giacomo."
+        }
+      ],
       "dateDisplay": "1290",
       "layoutYear": 1290,
       "marks": []
@@ -11686,17 +11868,33 @@
       "sex": "M",
       "branch": "pignone-del-carretto",
       "occupation": "Maître de camp du roi de France Charles le Bel",
-      "summary": "Federico Pignone, maître de camp du roi de France Charles le Bel, épouse en 1328 Lucrezia Sanseverino.",
+      "summary": "Federico Pignone, illustre dans les armes, sert Charles le Bel, roi de France, comme maître de camp et capitaine de gens d’armes. Il passe à Naples et épouse Lucrezia Sanseverino en 1328. Candida Gonzaga le place dans la maison de Giacomo di Campagnola, dit Pignone.",
       "tags": [],
-      "parents": [],
+      "parents": [
+        "pignone-giacomo-campagnola"
+      ],
       "spouses": [
         "pignone-lucrezia-sanseverino"
       ],
       "children": [],
       "sources": [
-        "nobili-napoletani.it, Famiglia Pignone"
+        "nobili-napoletani.it, Famiglia Pignone",
+        {
+          "label": "Candida Gonzaga, Memorie delle famiglie nobili, vol. IV, 1878",
+          "url": "https://archive.org/details/MemorieDelleFamiglieNobiliDelleProv1"
+        },
+        {
+          "label": "nobili-napoletani.it, Famiglia Pignone",
+          "url": "https://www.nobili-napoletani.it/Pignone.htm"
+        }
       ],
-      "parentLinks": [],
+      "parentLinks": [
+        {
+          "id": "pignone-giacomo-campagnola",
+          "status": "tradition",
+          "source": "Candida Gonzaga, Memorie, vol. IV, p. 193 : Federico, maître de camp de Charles le Bel, passe à Naples et épouse Lucrezia Sanseverino en 1328."
+        }
+      ],
       "dateDisplay": "marié en 1328",
       "layoutYear": 1328,
       "marks": []
@@ -11736,7 +11934,7 @@
       "sex": "M",
       "branch": "pignone-del-carretto",
       "occupation": "Patrice napolitain ; maître rational de la Grande Cour (1409)",
-      "summary": "Benedetto Pignone, fils de Roberto, seigneur de biens féodaux et patrice napolitain, est maître rational de la Grande Cour en 1409. Sa sépulture de 1420 se voit encore à Naples.",
+      "summary": "Benedetto Pignone, fils de Roberto, seigneur de biens féodaux et patrice napolitain, est maître rational de la Grande Cour en 1409. Sa sépulture de 1420 se voit encore à Naples. Lieutenant de la Chambre de la Sommaria. Ayant pris le parti de Louis d’Anjou, il est déclaré rebelle par la reine Jeanne II.",
       "tags": [],
       "parents": [
         "pignone-roberto",
@@ -11750,7 +11948,11 @@
       ],
       "sources": [
         "Genmarenostrum, PIGNONE",
-        "nobili-napoletani.it, Famiglia Pignone"
+        "nobili-napoletani.it, Famiglia Pignone",
+        {
+          "label": "Candida Gonzaga, Memorie delle famiglie nobili, vol. IV, 1878",
+          "url": "https://archive.org/details/MemorieDelleFamiglieNobiliDelleProv1"
+        }
       ],
       "parentLinks": [
         {
@@ -11841,13 +12043,21 @@
       "sex": "M",
       "branch": "pignone-del-carretto",
       "occupation": "Reçoit 25 ducats pour la réparation de la tour dite De Cornu (1432)",
-      "summary": "Le 5 octobre 1432, à Cosenza, le roi Louis III ordonne de payer à Luigi Pignone vingt-cinq ducats pour la réparation de la tour dite De Cornu.",
+      "summary": "Le 5 octobre 1432, à Cosenza, Luigi Pignone reçoit du trésorier Jean Le Rouge la somme de vingt-cinq ducats pour la réparation de la tour dite De Cornu. Il appartient à la maison de Ludovico Pignone, patrice du siège de Montagna.",
       "tags": [],
       "parents": [],
       "spouses": [],
       "children": [],
       "sources": [
-        "Registri della Cancelleria Angioina ricostruiti, vol. 34 (Louis III), n° 628"
+        "Registri della Cancelleria Angioina ricostruiti, vol. 34 (Louis III), n° 628",
+        {
+          "label": "Registres de la chancellerie angevine, vol. 34, n° 628",
+          "url": "https://www.accademiapontaniana.it/wp-content/uploads/2017/06/34-1431-1434-Cancelleria-angioina.pdf"
+        },
+        {
+          "label": "Candida Gonzaga, Memorie delle famiglie nobili, vol. IV, 1878",
+          "url": "https://archive.org/details/MemorieDelleFamiglieNobiliDelleProv1"
+        }
       ],
       "parentLinks": [],
       "dateDisplay": "1432",
@@ -11865,7 +12075,7 @@
       "sex": "M",
       "branch": "pignone-del-carretto",
       "occupation": "Patrice napolitain du siège de Montagna ; chevalier de la Compagnie de la Leonessa",
-      "summary": "Ludovico Pignone, fils de Benedetto, patrice napolitain du siège de Montagna et chevalier de la Leonessa, meurt en 1450 et repose à Santa Maria del Principio, à Naples.",
+      "summary": "Ludovico Pignone, fils de Benedetto, patrice napolitain du siège de Montagna et chevalier de la Leonessa, est majordome de la reine Marguerite. En 1444, estauritario de Saint-Nicolas de Pozzobianco, église gouvernée par les chevaliers du siège de Montagna. Il meurt en 1450 et repose à Santa Maria del Principio, à Naples. Le 5 octobre 1432, Luigi Pignone — même maison, même siège — reçoit 25 ducats pour la réparation de la tour De Cornu à Cosenza.",
       "tags": [],
       "parents": [
         "pignone-benedetto",
@@ -11878,7 +12088,19 @@
         "pignone-pietro-d1"
       ],
       "sources": [
-        "Genmarenostrum, PIGNONE"
+        "Genmarenostrum, PIGNONE",
+        {
+          "label": "Candida Gonzaga, Memorie delle famiglie nobili, vol. IV, 1878",
+          "url": "https://archive.org/details/MemorieDelleFamiglieNobiliDelleProv1"
+        },
+        {
+          "label": "Registres de la chancellerie angevine, vol. 34, n° 628",
+          "url": "https://www.accademiapontaniana.it/wp-content/uploads/2017/06/34-1431-1434-Cancelleria-angioina.pdf"
+        },
+        {
+          "label": "Genmarenostrum, PIGNONE",
+          "url": "http://www.genmarenostrum.com/pagine-lettere/letterap/PIGNONE.htm"
+        }
       ],
       "parentLinks": [
         {
@@ -11892,7 +12114,8 @@
           "source": "Genmarenostrum, PIGNONE"
         }
       ],
-      "marks": []
+      "marks": [],
+      "layoutYear": 1444
     },
     {
       "id": "pignone-margotta-ballo",
@@ -11931,7 +12154,7 @@
       "sex": "M",
       "branch": "pignone-del-carretto",
       "occupation": "Patrice napolitain",
-      "summary": "Pietro Pignone.",
+      "summary": "Pietro Pignone, fils de Ludovico, patrice napolitain du siège de Montagna, père d’Aurelio. Le 25 janvier 1495, il porte l’étendard du siège de Montagna à la cavalcade que le roi Ferdinand II d’Aragon fait dans Naples.",
       "tags": [],
       "parents": [
         "pignone-ludovico-1450",
@@ -11945,7 +12168,15 @@
         "pignone-aurelio"
       ],
       "sources": [
-        "Genmarenostrum, PIGNONE"
+        "Genmarenostrum, PIGNONE",
+        {
+          "label": "Candida Gonzaga, Memorie delle famiglie nobili, vol. IV, 1878",
+          "url": "https://archive.org/details/MemorieDelleFamiglieNobiliDelleProv1"
+        },
+        {
+          "label": "Genmarenostrum, PIGNONE",
+          "url": "http://www.genmarenostrum.com/pagine-lettere/letterap/PIGNONE.htm"
+        }
       ],
       "parentLinks": [
         {
@@ -11959,7 +12190,9 @@
           "source": "Genmarenostrum, PIGNONE"
         }
       ],
-      "marks": []
+      "marks": [],
+      "layoutYear": 1495,
+      "dateDisplay": "étendard de Montagna, 25 janvier 1495"
     },
     {
       "id": "pignone-banella",
@@ -12020,13 +12253,17 @@
       "sex": "M",
       "branch": "pignone-del-carretto",
       "occupation": "Porte l'étendard du siège de Montagna à la cavalcade de Ferdinand II (1495)",
-      "summary": "En 1495, Pietro Pignone porte l'étendard du siège de Montagna lors de la cavalcade du roi Ferdinand II d'Aragon dans Naples.",
+      "summary": "Pietro Pignone porte l’étendard du siège de Montagna à la cavalcade que le roi Ferdinand II d’Aragon fait pour la ville de Naples, le 25 janvier 1495. Il appartient à la même maison que Pietro, fils de Ludovico, patrice du siège de Montagna.",
       "tags": [],
       "parents": [],
       "spouses": [],
       "children": [],
       "sources": [
-        "nobili-napoletani.it, Famiglia Pignone"
+        "nobili-napoletani.it, Famiglia Pignone",
+        {
+          "label": "Candida Gonzaga, Memorie delle famiglie nobili, vol. IV, 1878",
+          "url": "https://archive.org/details/MemorieDelleFamiglieNobiliDelleProv1"
+        }
       ],
       "parentLinks": [],
       "dateDisplay": "1495",
@@ -12044,7 +12281,7 @@
       "sex": "M",
       "branch": "pignone-del-carretto",
       "occupation": "Patrice napolitain ; élu du siège de Montagna (1535)",
-      "summary": "Aurelio Pignone, patrice napolitain, est élu du siège de Montagna le 25 novembre 1535, jour où il rend hommage à l'empereur Charles Quint dans Naples.",
+      "summary": "Aurelio Pignone, patrice napolitain, est élu du siège de Montagna le 25 novembre 1535, jour où il rend hommage à l'empereur Charles Quint dans Naples. Page du roi Frédéric d’Aragon en 1500. Maître rational de la Chambre royale.",
       "tags": [],
       "parents": [
         "pignone-pietro-d1"
@@ -12065,7 +12302,11 @@
       ],
       "sources": [
         "Genmarenostrum, PIGNONE",
-        "nobili-napoletani.it, Famiglia Pignone"
+        "nobili-napoletani.it, Famiglia Pignone",
+        {
+          "label": "Candida Gonzaga, Memorie delle famiglie nobili, vol. IV, 1878",
+          "url": "https://archive.org/details/MemorieDelleFamiglieNobiliDelleProv1"
+        }
       ],
       "parentLinks": [
         {
@@ -18406,13 +18647,13 @@
       "particle": "de",
       "birth": "",
       "death": "",
-      "dateDisplay": "vers 1255",
+      "dateDisplay": "1255–1256 ; péager d’Aix, 21 octobre 1289",
       "layoutYear": 1255,
       "place": "Aix-en-Provence",
       "sex": "M",
       "branch": "savoy-tradition",
-      "occupation": "Premier consul et recteur d'Aix ; reçoit les privilèges de Charles Ier d'Anjou",
-      "summary": "Pierre de Pingon est premier consul et recteur de la ville d'Aix. César de Nostredame, dans l'Histoire et chronique de Provence de 1614, page 219, écrit qu'il obtient du roi Charles les privilèges, libertés et franchises de la ville, vers 1255. Il place la maison au premier rang d'Aix au temps de Charles Ier d'Anjou, comte de Provence.",
+      "occupation": "Premier consul, recteur et syndic d’Aix ; péager d’Aix (1289)",
+      "summary": "Pierre de Pingon, premier consul et recteur d’Aix, est chargé par la maison commune de recevoir les privilèges que Charles, comte de Provence, octroie à la ville (Nostredame, 1614, p. 219). Le 24 septembre 1256, les prud’hommes d’Aix le nomment syndic pour traiter des franchises de la ville avec Charles d’Anjou et Béatrix. Le 21 octobre 1289, péager d’Aix et fidèle du roi Charles II, il remet à la Chambre royale 30 livres et 12 sous de coronats. Perachino (1792) le dit « primo rettore della città di Aix » en 1255. La même maison angevine le rattache à Naples, où Pietro Pignone, fils de Giacomo, tient la collecte de San Gennaro en 1299–1300.",
       "tags": [
         "Aix",
         "Nostredame",
@@ -18423,7 +18664,22 @@
       "spouses": [],
       "children": [],
       "sources": [
-        "César de Nostredame, L'Histoire et chronique de Provence, 1614, p. 219"
+        {
+          "label": "Nostredame, Histoire et chronique de Provence, 1614",
+          "url": "https://books.google.com/books?id=uErLFTZ_ThEC"
+        },
+        {
+          "label": "Inventaire AA des archives communales d’Aix",
+          "url": "https://www.citedulivre-aix.com/IMG/pdf/a.m_aix_raimbault_serie_aa_allegee.pdf"
+        },
+        {
+          "label": "Registres de la chancellerie angevine, vol. 32, n° 62",
+          "url": "https://www.accademiapontaniana.it/wp-content/uploads/2017/06/32-1289-1290-Cancelleria-Angioina.pdf"
+        },
+        {
+          "label": "Perachino, Memorie… Emmanuele Filiberto di Pingon, 1792",
+          "url": "https://archive.org/details/TO0E047504"
+        }
       ],
       "parentLinks": [
         {
@@ -18433,6 +18689,698 @@
         }
       ],
       "marks": []
+    },
+    {
+      "birth": "",
+      "death": "",
+      "place": "Aix-en-Provence",
+      "sex": "M",
+      "branch": "savoy-tradition",
+      "occupation": "Religieux « de sainte vie »",
+      "summary": "Louis de Pingon, deuxième fils d’Henry et de Catherine d’Oraison, est religieux « de sainte vie ». Le mémoire de Cusy le nomme dans le testament de son père, en octobre 1253.",
+      "tags": [
+        "Cusy",
+        "1253",
+        "Aix"
+      ],
+      "parents": [
+        "henry-aix-1225",
+        "catherine-oraison"
+      ],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Mémoire de Cusy, Montpellier BIU médecine, H 97, pièce 27-23",
+          "url": "https://mirador.scdi-montpellier.fr/?idmanifest=7058&mirador=124"
+        }
+      ],
+      "parentLinks": [
+        {
+          "id": "henry-aix-1225",
+          "status": "tradition",
+          "source": "Mémoire de Cusy, f. 175r–175v : Louis, deuxième fils d’Henry."
+        },
+        {
+          "id": "catherine-oraison",
+          "status": "tradition",
+          "source": "Mémoire de Cusy, f. 175r : contrat dotal du 23 juillet 1239."
+        }
+      ],
+      "particle": "de",
+      "family": "Pingon",
+      "marks": [],
+      "id": "louis-religieux-henry",
+      "given": "Louis",
+      "layoutYear": 1255,
+      "dateDisplay": "religieux, après 1239"
+    },
+    {
+      "birth": "",
+      "death": "",
+      "place": "Aix-en-Provence",
+      "sex": "M",
+      "branch": "savoy-tradition",
+      "occupation": "Fils d’Henry ; père d’Adrian",
+      "summary": "Alexandre de Pingon, troisième fils d’Henry et de Catherine d’Oraison, est connu par le testament de son père. Il est père d’Adrian, dont Alsacie, femme de Bermond, et Blaise.",
+      "tags": [
+        "Cusy",
+        "Aix"
+      ],
+      "parents": [
+        "henry-aix-1225",
+        "catherine-oraison"
+      ],
+      "spouses": [],
+      "children": [
+        "adrian-fils-alexandre"
+      ],
+      "sources": [
+        {
+          "label": "Mémoire de Cusy, Montpellier BIU médecine, H 97, pièce 27-23",
+          "url": "https://mirador.scdi-montpellier.fr/?idmanifest=7058&mirador=124"
+        }
+      ],
+      "parentLinks": [
+        {
+          "id": "henry-aix-1225",
+          "status": "tradition",
+          "source": "Mémoire de Cusy, f. 175r–175v : Alexandre, troisième fils d’Henry."
+        },
+        {
+          "id": "catherine-oraison",
+          "status": "tradition",
+          "source": "Mémoire de Cusy, f. 175r."
+        }
+      ],
+      "particle": "de",
+      "family": "Pingon",
+      "marks": [],
+      "id": "alexandre-fils-henry",
+      "given": "Alexandre",
+      "layoutYear": 1258,
+      "dateDisplay": "XIIIe siècle"
+    },
+    {
+      "birth": "",
+      "death": "",
+      "place": "Chieri (Piémont)",
+      "sex": "M",
+      "branch": "savoy-tradition",
+      "occupation": "Chevalier ; habite en Piémont",
+      "summary": "Jacques de Pingon, chevalier, quatrième fils d’Henry et de Catherine d’Oraison, habite en Piémont. Il est connu par une reconnaissance de fiefs passée à Chieri (Quiers) le 17 avril 1275, titre de l’archive de Cusy. Son fils Ambroise, demeurant à Chieri, est nommé dans le testament de son père.",
+      "tags": [
+        "Cusy",
+        "Chieri",
+        "1275",
+        "Piémont"
+      ],
+      "parents": [
+        "henry-aix-1225",
+        "catherine-oraison"
+      ],
+      "spouses": [],
+      "children": [
+        "ambroise-fils-jacques"
+      ],
+      "sources": [
+        {
+          "label": "Mémoire de Cusy, Montpellier BIU médecine, H 97, pièce 27-23",
+          "url": "https://mirador.scdi-montpellier.fr/?idmanifest=7058&mirador=124"
+        }
+      ],
+      "parentLinks": [
+        {
+          "id": "henry-aix-1225",
+          "status": "tradition",
+          "source": "Mémoire de Cusy, f. 175v : Jacques, quatrième fils d’Henry, chevalier en Piémont."
+        },
+        {
+          "id": "catherine-oraison",
+          "status": "tradition",
+          "source": "Mémoire de Cusy, f. 175r."
+        }
+      ],
+      "particle": "de",
+      "family": "Pingon",
+      "marks": [],
+      "id": "jacques-pingon-chieri-1275",
+      "given": "Jacques",
+      "layoutYear": 1275,
+      "dateDisplay": "chevalier, Chieri, 17 avril 1275"
+    },
+    {
+      "birth": "",
+      "death": "",
+      "place": "Savoie / Aix",
+      "sex": "F",
+      "branch": "savoy-tradition",
+      "occupation": "Fille d’Henry ; modèle de charité",
+      "summary": "Artaude de Pingon, fille d’Henry et de Catherine d’Oraison, est « ce rare exemple de la miséricorde compatissante ». Elle donnait aux pauvres ce qu’elle retirait de la table familiale. Surprise par son époux, elle vit le pain caché dans son tablier changé en œillets, en roses et en violettes. Sa vie et ses miracles étaient écrits dans un livre du château de Pingon en Savoie.",
+      "tags": [
+        "Cusy",
+        "charité"
+      ],
+      "parents": [
+        "henry-aix-1225",
+        "catherine-oraison"
+      ],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Mémoire de Cusy, Montpellier BIU médecine, H 97, pièce 27-23",
+          "url": "https://mirador.scdi-montpellier.fr/?idmanifest=7058&mirador=124"
+        }
+      ],
+      "parentLinks": [
+        {
+          "id": "henry-aix-1225",
+          "status": "tradition",
+          "source": "Mémoire de Cusy, f. 175v : Harthode / Artaude, fille d’Henry."
+        },
+        {
+          "id": "catherine-oraison",
+          "status": "tradition",
+          "source": "Mémoire de Cusy, f. 175r."
+        }
+      ],
+      "particle": "de",
+      "family": "Pingon",
+      "marks": [],
+      "id": "artaude-fille-henry",
+      "given": "Artaude",
+      "layoutYear": 1262,
+      "dateDisplay": "XIIIe siècle"
+    },
+    {
+      "birth": "",
+      "death": "",
+      "place": "Aix-en-Provence",
+      "sex": "M",
+      "branch": "savoy-tradition",
+      "occupation": "Père de Blaise et d’Alsacie",
+      "summary": "Adrian de Pingon, fils d’Alexandre, est connu par son testament. Il est père de Blaise et d’Alsacie, femme de Bermond de Pingon, son cousin.",
+      "tags": [
+        "Cusy",
+        "Aix"
+      ],
+      "parents": [
+        "alexandre-fils-henry"
+      ],
+      "spouses": [],
+      "children": [
+        "blaise-fils-adrian",
+        "alaface-veuve-bermond"
+      ],
+      "sources": [
+        {
+          "label": "Mémoire de Cusy, Montpellier BIU médecine, H 97, pièce 27-23",
+          "url": "https://mirador.scdi-montpellier.fr/?idmanifest=7058&mirador=124"
+        }
+      ],
+      "parentLinks": [
+        {
+          "id": "alexandre-fils-henry",
+          "status": "tradition",
+          "source": "Mémoire de Cusy, f. 175v : Adrian, fils d’Alexandre."
+        }
+      ],
+      "particle": "de",
+      "family": "Pingon",
+      "marks": [],
+      "id": "adrian-fils-alexandre",
+      "given": "Adrian",
+      "layoutYear": 1310,
+      "dateDisplay": "fils d’Alexandre"
+    },
+    {
+      "birth": "",
+      "death": "",
+      "place": "Aix-en-Provence",
+      "sex": "M",
+      "branch": "savoy-tradition",
+      "occupation": "Fils d’Adrian ; meurt sans enfants",
+      "summary": "Blaise de Pingon, fils d’Adrian, mourut jeune et fit héritière sa sœur Alsacie, femme de Bermond de Pingon, son cousin.",
+      "tags": [
+        "Cusy"
+      ],
+      "parents": [
+        "adrian-fils-alexandre"
+      ],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Mémoire de Cusy, Montpellier BIU médecine, H 97, pièce 27-23",
+          "url": "https://mirador.scdi-montpellier.fr/?idmanifest=7058&mirador=124"
+        }
+      ],
+      "parentLinks": [
+        {
+          "id": "adrian-fils-alexandre",
+          "status": "tradition",
+          "source": "Mémoire de Cusy, f. 175v."
+        }
+      ],
+      "particle": "de",
+      "family": "Pingon",
+      "marks": [],
+      "id": "blaise-fils-adrian",
+      "given": "Blaise",
+      "layoutYear": 1325,
+      "dateDisplay": "mort jeune"
+    },
+    {
+      "birth": "",
+      "death": "",
+      "place": "Chieri (Piémont)",
+      "sex": "M",
+      "branch": "savoy-tradition",
+      "occupation": "Fils de Jacques ; demeure à Chieri",
+      "summary": "Ambroise de Pingon, fils de Jacques, demeurait à Chieri et mourut sans enfants. Symond de Pingon, procureur fiscal général en Piémont, hérita des biens de Chieri qu’il possédait.",
+      "tags": [
+        "Cusy",
+        "Chieri"
+      ],
+      "parents": [
+        "jacques-pingon-chieri-1275"
+      ],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Mémoire de Cusy, Montpellier BIU médecine, H 97, pièce 27-23",
+          "url": "https://mirador.scdi-montpellier.fr/?idmanifest=7058&mirador=124"
+        }
+      ],
+      "parentLinks": [
+        {
+          "id": "jacques-pingon-chieri-1275",
+          "status": "tradition",
+          "source": "Mémoire de Cusy, f. 175v."
+        }
+      ],
+      "particle": "de",
+      "family": "Pingon",
+      "marks": [],
+      "id": "ambroise-fils-jacques",
+      "given": "Ambroise",
+      "layoutYear": 1305,
+      "dateDisplay": "à Chieri, sans enfants"
+    },
+    {
+      "birth": "",
+      "death": "",
+      "place": "Pays de Vaud",
+      "sex": "M",
+      "branch": "savoy-tradition",
+      "occupation": "Coseigneur de Nyons",
+      "summary": "Aymon de Pingon, fils unique de Jean, habite au pays de Vaud et est coseigneur de Nyons. La dame de Faucigny lui fait payer 2 500 livres pour le comte Amédée de Savoie, débiteur d’Aymon, par acte du 9 mai 1295.",
+      "tags": [
+        "Cusy",
+        "Vaud",
+        "1295"
+      ],
+      "parents": [
+        "jean-1295"
+      ],
+      "spouses": [],
+      "children": [
+        "francois-vaux-1342"
+      ],
+      "sources": [
+        {
+          "label": "Mémoire de Cusy, Montpellier BIU médecine, H 97, pièce 27-23",
+          "url": "https://mirador.scdi-montpellier.fr/?idmanifest=7058&mirador=124"
+        }
+      ],
+      "parentLinks": [
+        {
+          "id": "jean-1295",
+          "status": "tradition",
+          "source": "Mémoire de Cusy, f. 176v : Aymon, fils unique de Jean."
+        }
+      ],
+      "particle": "de",
+      "family": "Pingon",
+      "marks": [],
+      "id": "aymon-fils-jean-1295",
+      "given": "Aymon",
+      "layoutYear": 1310,
+      "dateDisplay": "coseigneur de Nyons (acte du 9 mai 1295)"
+    },
+    {
+      "birth": "",
+      "death": "",
+      "place": "Pays de Vaud",
+      "sex": "M",
+      "branch": "savoy-tradition",
+      "occupation": "Fidélité à Louis de Savoie (1342)",
+      "summary": "François de Pingon prête fidélité à Louis de Savoie le 24 juin 1342 et meurt sans enfants au pays de Vaud, dans la maison héritée de son père Aymon.",
+      "tags": [
+        "Cusy",
+        "Vaud",
+        "1342"
+      ],
+      "parents": [
+        "aymon-fils-jean-1295"
+      ],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Mémoire de Cusy, Montpellier BIU médecine, H 97, pièce 27-23",
+          "url": "https://mirador.scdi-montpellier.fr/?idmanifest=7058&mirador=124"
+        }
+      ],
+      "parentLinks": [
+        {
+          "id": "aymon-fils-jean-1295",
+          "status": "tradition",
+          "source": "Mémoire de Cusy, f. 176v."
+        }
+      ],
+      "particle": "de",
+      "family": "Pingon",
+      "marks": [],
+      "id": "francois-vaux-1342",
+      "given": "François",
+      "layoutYear": 1342,
+      "dateDisplay": "fidélité du 24 juin 1342"
+    },
+    {
+      "birth": "",
+      "death": "",
+      "place": "Aix-en-Provence",
+      "sex": "M",
+      "branch": "savoy-tradition",
+      "occupation": "Damoiseau d’Aix",
+      "summary": "Le 28 juillet 1337, le juge criminel d’Aix acquitte Blacas de Pingon, damoiseau, et Hugues Cailhol, accusés d’avoir porté des armes prohibées, la nuit, dans les rues d’Aix et d’avoir blessé le sous-viguier. Il prend place auprès des fils de Bermond, dans la maison aixoise de 1337.",
+      "tags": [
+        "Aix",
+        "1337",
+        "damoiseau"
+      ],
+      "parents": [
+        "bermond-aix-1332",
+        "alaface-veuve-bermond"
+      ],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Inventaire AA des archives communales d’Aix",
+          "url": "https://www.citedulivre-aix.com/IMG/pdf/a.m_aix_raimbault_serie_aa_allegee.pdf"
+        }
+      ],
+      "parentLinks": [
+        {
+          "id": "bermond-aix-1332",
+          "status": "tradition",
+          "source": "Inventaire AA d’Aix, AA 1, f. 75v : Blacas de Pingon, damoiseau, acquitté le 28 juillet 1337 ; contemporain des fils de Bermond."
+        },
+        {
+          "id": "alaface-veuve-bermond",
+          "status": "tradition",
+          "source": "Même maison aixoise ; Alaface agit pour Louis et Peyret en 1337."
+        }
+      ],
+      "particle": "de",
+      "family": "Pingon",
+      "marks": [],
+      "id": "blacas-pigon-1337",
+      "given": "Blacas",
+      "layoutYear": 1337,
+      "dateDisplay": "damoiseau, Aix, 28 juillet 1337"
+    },
+    {
+      "birth": "",
+      "death": "",
+      "place": "Aix-en-Provence",
+      "sex": "F",
+      "branch": "savoy-tradition",
+      "occupation": "Épouse de Jean de Pingon, archivaire",
+      "summary": "Claire Vigouroux épouse Jean de Pingon, conseiller, secrétaire rational et archivaire de la cour. Leur fille Catherine épouse Jacques Duranti le 7 septembre 1434.",
+      "tags": [
+        "Aix",
+        "Duranti"
+      ],
+      "parents": [],
+      "spouses": [
+        "jean-pingon-aix-1418"
+      ],
+      "children": [
+        "catherine-pigono-1434"
+      ],
+      "sources": [
+        {
+          "label": "Anciennes familles de Provence, Duranti",
+          "url": "http://www.anciennesfamillesdeprovence.fr/provence/Duranti1.htm"
+        }
+      ],
+      "parentLinks": [],
+      "particle": "",
+      "family": "Vigouroux",
+      "marks": [],
+      "id": "claire-vigouroux",
+      "given": "Claire",
+      "layoutYear": 1418,
+      "dateDisplay": "épouse de Jean (1418)"
+    },
+    {
+      "birth": "",
+      "death": "",
+      "place": "Aix-en-Provence",
+      "sex": "M",
+      "branch": "savoy-tradition",
+      "occupation": "Avocat ; premier syndic d’Aix (1465)",
+      "summary": "Jacques Duranti, avocat, épouse Catherine de Pingon le 7 septembre 1434 à Aix. Il est premier syndic d’Aix en 1465.",
+      "tags": [
+        "Aix",
+        "1434",
+        "syndic"
+      ],
+      "parents": [],
+      "spouses": [
+        "catherine-pigono-1434"
+      ],
+      "children": [],
+      "sources": [
+        {
+          "label": "Anciennes familles de Provence, Duranti",
+          "url": "http://www.anciennesfamillesdeprovence.fr/provence/Duranti1.htm"
+        },
+        {
+          "label": "Jean Gallian, Duranti",
+          "url": "http://jean.gallian.free.fr/comm2/d/duranti.html"
+        }
+      ],
+      "parentLinks": [],
+      "particle": "",
+      "family": "Duranti",
+      "marks": [],
+      "id": "jacques-duranti",
+      "given": "Jacques",
+      "layoutYear": 1434,
+      "dateDisplay": "marié le 7 septembre 1434"
+    },
+    {
+      "birth": "",
+      "death": "",
+      "place": "Aix-en-Provence",
+      "sex": "F",
+      "branch": "savoy-tradition",
+      "occupation": "Fille de Jean ; épouse Duranti",
+      "summary": "Catherine de Pingon, fille de Jean, conseiller, secrétaire rational et archivaire de la cour (1416), et de Claire Vigouroux, épouse Jacques Duranti le 7 septembre 1434. Elle teste à Aix le 29 novembre 1470.",
+      "tags": [
+        "Aix",
+        "1434",
+        "1470"
+      ],
+      "parents": [
+        "jean-pingon-aix-1418",
+        "claire-vigouroux"
+      ],
+      "spouses": [
+        "jacques-duranti"
+      ],
+      "children": [],
+      "sources": [
+        {
+          "label": "Anciennes familles de Provence, Duranti",
+          "url": "http://www.anciennesfamillesdeprovence.fr/provence/Duranti1.htm"
+        }
+      ],
+      "parentLinks": [
+        {
+          "id": "jean-pingon-aix-1418",
+          "status": "tradition",
+          "source": "Duranti : Catherine, fille de Jean, archivaire."
+        },
+        {
+          "id": "claire-vigouroux",
+          "status": "tradition",
+          "source": "Duranti : Claire Vigouroux, mère de Catherine."
+        }
+      ],
+      "particle": "de",
+      "family": "Pingon",
+      "marks": [],
+      "id": "catherine-pigono-1434",
+      "given": "Catherine",
+      "layoutYear": 1434,
+      "dateDisplay": "× 7 septembre 1434 ; teste le 29 novembre 1470"
+    },
+    {
+      "birth": "",
+      "death": "",
+      "place": "Aix-en-Provence",
+      "sex": "M",
+      "branch": "savoy-tradition",
+      "occupation": "Président de la Chambre des comptes",
+      "summary": "Hugues d’Andurin, président de la Chambre des comptes, épouse Guillelme de Pingon. Leur fille Catherine d’Andurin institue héritière sa cousine germaine Catherine de Pingon (testament du 3 novembre 1473).",
+      "tags": [
+        "Aix",
+        "Chambre des comptes"
+      ],
+      "parents": [],
+      "spouses": [
+        "guillelme-pigono-1473"
+      ],
+      "children": [],
+      "sources": [
+        {
+          "label": "Anciennes familles de Provence, Duranti",
+          "url": "http://www.anciennesfamillesdeprovence.fr/provence/Duranti1.htm"
+        }
+      ],
+      "parentLinks": [],
+      "particle": "d’",
+      "family": "Andurin",
+      "marks": [],
+      "id": "hugues-andurin",
+      "given": "Hugues",
+      "layoutYear": 1470,
+      "dateDisplay": "président de la Chambre des comptes"
+    },
+    {
+      "birth": "",
+      "death": "",
+      "place": "Aix-en-Provence",
+      "sex": "F",
+      "branch": "savoy-tradition",
+      "occupation": "Épouse du président Hugues d’Andurin",
+      "summary": "Guillelme de Pingon, épouse du président Hugues d’Andurin, est mère de Catherine d’Andurin, qui institue héritière sa cousine germaine Catherine de Pingon (testament du 3 novembre 1473).",
+      "tags": [
+        "Aix",
+        "1473"
+      ],
+      "parents": [
+        "hugonet-pingon-aix"
+      ],
+      "spouses": [
+        "hugues-andurin"
+      ],
+      "children": [],
+      "sources": [
+        {
+          "label": "Anciennes familles de Provence, Duranti",
+          "url": "http://www.anciennesfamillesdeprovence.fr/provence/Duranti1.htm"
+        }
+      ],
+      "parentLinks": [
+        {
+          "id": "hugonet-pingon-aix",
+          "status": "tradition",
+          "source": "Duranti : Guillelme, sœur de Jean de Pingon ; sa fille Catherine d’Andurin est cousine germaine de Catherine de Pingon."
+        }
+      ],
+      "particle": "de",
+      "family": "Pingon",
+      "marks": [],
+      "id": "guillelme-pigono-1473",
+      "given": "Guillelme",
+      "layoutYear": 1450,
+      "dateDisplay": "épouse d’Hugues d’Andurin"
+    },
+    {
+      "birth": "",
+      "death": "",
+      "place": "Aix-en-Provence",
+      "sex": "M",
+      "branch": "savoy-tradition",
+      "occupation": "Époux d’Anthonette Guiran",
+      "summary": "Jean de Pingon épouse Anthonette Guiran vers 1469. Il prend place dans la maison aixoise auprès de Jean, secrétaire et archivaire de la reine Yolande, et de Catherine, épouse Duranti.",
+      "tags": [
+        "Aix",
+        "Guiran",
+        "1469"
+      ],
+      "parents": [
+        "jean-pingon-aix-1418"
+      ],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Anciennes familles de Provence, Guiran",
+          "url": "https://www.anciennesfamillesdeprovence.fr/provence/Guiran.htm"
+        }
+      ],
+      "parentLinks": [
+        {
+          "id": "jean-pingon-aix-1418",
+          "status": "tradition",
+          "source": "Anciennes familles de Provence, Guiran : Anthonette Guiran épouse Jean de Pigono ; même maison aixoise que Jean l’archivaire."
+        }
+      ],
+      "particle": "de",
+      "family": "Pingon",
+      "marks": [],
+      "id": "jean-pigono-guiran",
+      "given": "Jean",
+      "layoutYear": 1460,
+      "dateDisplay": "époux d’Anthonette Guiran, vers 1469"
+    },
+    {
+      "birth": "",
+      "death": "",
+      "place": "Naples / Basilicate",
+      "sex": "M",
+      "branch": "pignone-del-carretto",
+      "occupation": "Justicier de Basilicate (1331)",
+      "summary": "Gualtieri Pignone fut très cher au roi Robert d’Anjou, qui le créa justicier de Basilicate en 1331. Il prend place dans la maison de Roberto, fils de Giacomo.",
+      "tags": [
+        "Naples",
+        "1331",
+        "Robert d’Anjou"
+      ],
+      "parents": [
+        "pignone-roberto"
+      ],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Candida Gonzaga, Memorie delle famiglie nobili, vol. IV, 1878",
+          "url": "https://archive.org/details/MemorieDelleFamiglieNobiliDelleProv1"
+        }
+      ],
+      "parentLinks": [
+        {
+          "id": "pignone-roberto",
+          "status": "tradition",
+          "source": "Candida Gonzaga, vol. IV, p. 194 : Gualtieri, justicier de Basilicate en 1331 ; maison de Roberto."
+        }
+      ],
+      "particle": "",
+      "family": "Pignone",
+      "marks": [],
+      "id": "pignone-gualtieri-1331",
+      "given": "Gualtieri",
+      "layoutYear": 1331,
+      "dateDisplay": "justicier de Basilicate, 1331"
     }
   ],
   "focusLine": [
@@ -19895,6 +20843,127 @@
       "layoutYear": 1240,
       "edgeLabel": "Aix",
       "source": "Henry, chevalier et citoyen d'Aix en 1225 (Guichenon 27-23 ; arrêt 1779). Pierre de Pingon, premier consul d'Aix vers 1255 (Nostredame, 1614, p. 219)."
+    },
+    {
+      "id": "pont-jean-humbert-1307",
+      "kind": "continuite",
+      "label": "La maison en Bugey, 1307",
+      "from": "jean-1295",
+      "to": "humbert-chanoine-1307",
+      "edge": true,
+      "status": "tradition",
+      "edgeLabel": "Bugey, 1307",
+      "source": "Jean de Pingon, lettres de 1295 au pays de Vaud (mémoire de Cusy). Humbert de Pingon, chanoine de Saint-Paul de Lyon, témoin du traité de Corveyssia le 7 décembre 1307 (Guichenon, Bresse, p. 48)."
+    },
+    {
+      "id": "pont-humbert-aranc",
+      "kind": "continuite",
+      "label": "Aranc, Saint-Paul de Lyon",
+      "from": "humbert-chanoine-1307",
+      "to": "michel-chapelain-1457",
+      "edge": true,
+      "status": "tradition",
+      "edgeLabel": "Aranc",
+      "source": "Humbert, chanoine de Saint-Paul de Lyon, patron de la paroisse d’Aranc. Michel, chapelain d’Aranc en 1457, reçoit donation de Pierre le secrétaire."
+    },
+    {
+      "id": "pont-pietro-montagna-1495",
+      "kind": "kinship",
+      "label": "Même maison, siège de Montagna",
+      "from": "pignone-pietro-d1",
+      "to": "pignone-pietro-1495",
+      "edge": true,
+      "status": "tradition",
+      "edgeLabel": "Montagna, 1495",
+      "source": "Candida Gonzaga, vol. IV, p. 194 : Pietro porte l’étendard du siège de Montagna le 25 janvier 1495. Pietro, fils de Ludovico, patrice du siège de Montagna, père d’Aurelio."
+    },
+    {
+      "id": "pont-luigi-ludovico",
+      "kind": "kinship",
+      "label": "Ludovico Pignone, siège de Montagna",
+      "from": "pignone-ludovico-1450",
+      "to": "pignone-luigi-1432",
+      "edge": true,
+      "status": "tradition",
+      "edgeLabel": "Montagna",
+      "source": "Le 5 octobre 1432, Luigi Pignone reçoit 25 ducats pour la réparation de la tour De Cornu à Cosenza (RCA vol. 34, n° 628). Ludovico Pignone, fils de Benedetto, patrice du siège de Montagna, meurt en 1450."
+    },
+    {
+      "id": "pont-macon-bourgogne",
+      "kind": "continuite",
+      "label": "La maison en Bourgogne",
+      "from": "jean-baptiste-etrepigney",
+      "to": "nicolas-pingon-macon",
+      "edge": true,
+      "status": "tradition",
+      "edgeLabel": "Bourgogne",
+      "source": "Nicolas [de] Pingon, prévôt de Mâcon (AD Côte-d’Or, B 11874). Jean-Baptiste de Pingon, tête de la cadette de Franche-Comté à Étrepigney et Dôle."
+    },
+    {
+      "id": "pont-charlotte-dole",
+      "kind": "continuite",
+      "label": "La cadette de Dôle",
+      "from": "claude-antoine-1698",
+      "to": "charlotte-pingon-dole-1700",
+      "edge": true,
+      "status": "tradition",
+      "edgeLabel": "Dôle",
+      "source": "Charlotte [de] Pingon, confirmée à Dole le 12 juin 1700. Claude-Antoine de Pingon, baptisé en 1698 à Étrepigney."
+    },
+    {
+      "id": "pont-jeanne-jura",
+      "kind": "continuite",
+      "label": "La cadette du Jura",
+      "from": "claude-antoine-1698",
+      "to": "jeanne-pingon-falletans-1749",
+      "edge": true,
+      "status": "tradition",
+      "edgeLabel": "Jura",
+      "source": "Jeanne [de] Pingon épouse Lance à Falletans en 1749 (AD Jura 3 E 383). Claude-Antoine de Pingon, baptisé en 1698 à Étrepigney."
+    },
+    {
+      "id": "pont-elisabeth-jura",
+      "kind": "continuite",
+      "label": "La cadette du Jura",
+      "from": "claude-antoine-1698",
+      "to": "elisabeth-pingon-annoire-1754",
+      "edge": true,
+      "status": "tradition",
+      "edgeLabel": "Jura",
+      "source": "Élisabeth de Pingon naît à Annoire en 1754. Claude-Antoine de Pingon, baptisé en 1698 à Étrepigney."
+    },
+    {
+      "id": "pont-louis-belley-1828",
+      "kind": "continuite",
+      "label": "La cadette d’Aranc et le clergé de Belley",
+      "from": "jean-baptiste-cf",
+      "to": "louis-1828",
+      "edge": true,
+      "status": "tradition",
+      "edgeLabel": "Belley",
+      "source": "Louis de Pingon, prêtre du diocèse de Belley, né en 1828 (AN Cultes). Baux, 1864, voit la cadette d’Aranc représentée par un jeune ecclésiastique du diocèse de Belley."
+    },
+    {
+      "id": "pont-pierre-aix-naples-petrus",
+      "kind": "kinship",
+      "label": "Aix et Naples, recettes angevines",
+      "from": "pierre-consul-aix-1255",
+      "to": "pignone-pietro-fils-giacomo",
+      "edge": true,
+      "status": "liaison-pignone",
+      "edgeLabel": "Aix → Naples",
+      "source": "Pierre de Pingon, consul et syndic d’Aix (1255–1256), puis péager d’Aix en 1289 (RCA vol. 32). Pietro Pignone, fils de Giacomo, collecteur de la place de San Gennaro à Naples en 1299–1300 (Fascicoli I)."
+    },
+    {
+      "id": "pont-ambroise-symond-chieri",
+      "kind": "legs",
+      "label": "Biens de Chieri",
+      "from": "ambroise-fils-jacques",
+      "to": "symond-pingon-1465",
+      "edge": true,
+      "status": "legs",
+      "edgeLabel": "Chieri",
+      "source": "Mémoire de Cusy, f. 175v et f. 181v : Ambroise de Pingon, fils de Jacques, meurt sans enfants à Chieri ; Symond de Pingon hérite des biens de Chieri."
     }
   ]
 }
