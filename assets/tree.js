@@ -87,7 +87,13 @@
     "jean-aime",
     "clement",
     "pierre-joseph",
+    "pierre-1952",
     "jean-1952",
+    "anne-pierre",
+    "julia-pierre",
+    "laureline",
+    "louis-jean",
+    "charles-jean",
     "hugues",
   ];
 
@@ -415,8 +421,46 @@ if (!hit || !hit.href) return label;
     return data.branches.find((b) => b.id === id) || { id, label: id, color: "#5a675f" };
   }
 
+  /** Everyone stays on the canvas; branch chips only dim the rest. */
   function visible(p) {
-    return !!(p && activeBranches.has(p.branch));
+    return !!p;
+  }
+
+  function allBranchesActive() {
+    return !!(data && activeBranches.size >= (data.branches || []).length);
+  }
+
+  function branchOfPerson(id) {
+    const person = byId[id];
+    return person ? person.branch : null;
+  }
+
+  /** True when a family-line filter is on and this id is outside the selection. */
+  function branchDimmed(id) {
+    if (!data || allBranchesActive()) return false;
+    const person = byId[id];
+    if (person) return !activeBranches.has(person.branch);
+    const bridge = bridgeById[id];
+    if (!bridge) return false;
+    const fromOk = branchOfPerson(bridge.from) && activeBranches.has(branchOfPerson(bridge.from));
+    const toOk = branchOfPerson(bridge.to) && activeBranches.has(branchOfPerson(bridge.to));
+    return !fromOk && !toOk;
+  }
+
+  function edgeBranchDimmed(fromId, toId) {
+    if (!data || allBranchesActive()) return false;
+    return branchDimmed(fromId) || branchDimmed(toId);
+  }
+
+  function raiseSelectedNode() {
+    if (!stage) return;
+    stage.querySelectorAll(".hz-node").forEach((node) => {
+      const ids = [
+        node.dataset.id,
+        ...[...node.querySelectorAll("[data-id]")].map((el) => el.dataset.id),
+      ].filter(Boolean);
+      node.classList.toggle("is-raised", !!(selectedId && ids.includes(selectedId)));
+    });
   }
 
   function setStatus(msg) {
@@ -520,8 +564,10 @@ if (!hit || !hit.href) return label;
   }
 
   /**
-   * Year that anchors a card on the horizontal timeline. Prefer the year the card
-   * prints (same priority as yearFlag), then layoutYear / birth / floruit.
+   * Year that anchors a card on the horizontal timeline. Prefer a real birth,
+   * then layoutYear (explicit placement for undated people). Marriage / death /
+   * dateDisplay stay on the card flag via yearFlag — a marriage in the child's
+   * birth year must not pin an undated parent on the same column.
    */
   function timelineYearOf(id) {
     const bridge = bridgeById[id];
@@ -536,6 +582,8 @@ if (!hit || !hit.href) return label;
     if (birth && birth.prec === "range") return birth.y;
     if (birth && birth.prec === "approx") return birth.y;
     if (birth && birth.prec !== "bound") return birth.y;
+    const layout = Number(person.layoutYear);
+    if (layout) return layout;
     const marriageKey = marriagesOf(person)
       .map((union) => D.birthKey(union.date))
       .find((key) => key && key.prec !== "bound");
@@ -546,10 +594,11 @@ if (!hit || !hit.href) return label;
       const match = String(person.dateDisplay).match(/(\d{4})/);
       if (match) return +match[1];
     }
-    const layout = Number(person.layoutYear);
-    if (layout) return layout;
     return floruitOf(person);
   }
+
+  /** About one generation: undated parents sit this many years before their earliest child. */
+  const GENERATION_GAP = 20;
 
   function conflictFor(id) {
     return (audit().conflicts || []).filter((item) => item.personId === id);
@@ -790,15 +839,35 @@ if (!hit || !hit.href) return label;
     ids.forEach((id) => {
       const bridge = bridgeById[id];
       const person = byId[id];
-      const locked = timelineYearOf(id);
+      // Only a real birth year is hard-locked. Related dates (marriage, death,
+      // dateDisplay) and layoutYear are soft hints so undated parents can be
+      // nudged a generation before their children.
+      const birthLock = person ? lockedBirth(person) : null;
+      const bridgeLock = bridge ? Number(bridge.layoutYear) || null : null;
+      const locked = birthLock != null ? birthLock : bridgeLock;
+      const hint = timelineYearOf(id);
       nodes[id] = {
         id,
         locked,
         floruit: person ? floruitOf(person) : bridge ? bridge.layoutYear : null,
-        year: locked,
+        year: hint != null ? hint : locked,
       };
     });
     const kidsOf = (id) => (model.kids[id] || []).filter((kid) => nodes[kid]);
+    /** Layout kids plus every recorded child — mothers who are not the layout parent still need the generation gap. */
+    const recordedKidsOf = (id) => {
+      const out = new Set(kidsOf(id));
+      const person = byId[id];
+      if (person) {
+        (person.children || []).forEach((kid) => {
+          if (nodes[kid]) out.add(kid);
+        });
+        data.people.forEach((child) => {
+          if ((child.parents || []).includes(id) && nodes[child.id]) out.add(child.id);
+        });
+      }
+      return [...out];
+    };
     for (let pass = 0; pass < 40; pass += 1) {
       let changed = false;
       ids.forEach((id) => {
@@ -820,15 +889,56 @@ if (!hit || !hit.href) return label;
           const earliestChild = Math.min(...childYears);
           if (node.floruit != null && earliestChild < node.floruit) next = Math.round((parentYear + earliestChild) / 2);
           else if (node.floruit != null && node.floruit > parentYear && node.floruit < earliestChild) next = node.floruit;
-          else next = Math.max(parentYear + 26, earliestChild - 28);
+          else next = Math.max(parentYear + 26, earliestChild - GENERATION_GAP);
         } else if (parentYear != null) {
           next = node.floruit != null && node.floruit > parentYear + 8 ? node.floruit : parentYear + 32;
         } else if (childYears.length) {
           const earliestChild = Math.min(...childYears);
-          next = node.floruit != null && node.floruit < earliestChild ? node.floruit : earliestChild - 32;
+          next = node.floruit != null && node.floruit < earliestChild - GENERATION_GAP
+            ? node.floruit
+            : earliestChild - GENERATION_GAP;
         } else if (node.floruit != null) next = node.floruit;
         if (next !== node.year) {
           node.year = next;
+          changed = true;
+        }
+      });
+      if (!changed) break;
+    }
+    // Prefer an explicit layoutYear when it already leaves a generation before
+    // the children (e.g. Clément 1888 before Pierre-Joseph 1922).
+    ids.forEach((id) => {
+      const node = nodes[id];
+      if (node.locked != null) return;
+      const person = byId[id];
+      const layoutY = person ? Number(person.layoutYear) || null : null;
+      if (layoutY == null) return;
+      const childYears = recordedKidsOf(id)
+        .map((kid) => nodes[kid].year)
+        .filter((year) => year != null);
+      if (!childYears.length) {
+        node.year = layoutY;
+        return;
+      }
+      const earliestChild = Math.min(...childYears);
+      if (layoutY <= earliestChild - GENERATION_GAP) node.year = layoutY;
+    });
+    // Undated parents (no birth lock) must sit about a generation before their
+    // children — never on the same timeline column as a child.
+    for (let pass = 0; pass < 40; pass += 1) {
+      let changed = false;
+      ids.forEach((id) => {
+        const node = nodes[id];
+        if (node.locked != null) return;
+        if (!byId[id]) return;
+        const childYears = recordedKidsOf(id)
+          .map((kid) => nodes[kid].year)
+          .filter((year) => year != null);
+        if (!childYears.length) return;
+        const earliestChild = Math.min(...childYears);
+        const target = earliestChild - GENERATION_GAP;
+        if (node.year == null || node.year > target) {
+          node.year = target;
           changed = true;
         }
       });
@@ -1075,6 +1185,9 @@ if (!hit || !hit.href) return label;
     resolveCardGaps();
 
     // Pull every card as high as its year column allows — reclaim empty vertical air.
+    // Binary search must use while (lo < hi): with while (hi - lo > 1), a free slot
+    // exactly at Jean's bottom + STACK_GAP (e.g. 152 under a card ending at 144) is
+    // left in `hi` while `lo` stays blocked, so siblings like Pierre stay stranded.
     const compactVertically = () => {
       const ids = Object.keys(positions).sort((a, b) => positions[a].y - positions[b].y);
       for (let round = 0; round < 32; round += 1) {
@@ -1089,7 +1202,7 @@ if (!hit || !hit.href) return label;
               if (oid === id) return false;
               return overlaps(other, { x: card.x, y: yy, w: card.w, h: card.h }, PACK_GAP_X, STACK_GAP);
             });
-          while (hi - lo > 1) {
+          while (lo < hi) {
             const mid = Math.floor((lo + hi) / 2);
             if (blocked(mid)) lo = mid + 1;
             else hi = mid;
@@ -1392,7 +1505,9 @@ if (!hit || !hit.href) return label;
     wrap.style.top = `${g.y}px`;
     wrap.style.width = `${CARD_W}px`;
     if (dimmed(id, query)) wrap.classList.add("is-dim");
+    if (branchDimmed(id)) wrap.classList.add("is-branch-dim");
     if (focusSet.has(id)) wrap.classList.add("is-focus");
+    if (selectedId === id) wrap.classList.add("is-raised");
     if (bridgeById[id]) wrap.appendChild(bridgeButton(bridgeById[id]));
     else {
       const person = byId[id];
@@ -1518,6 +1633,13 @@ if (!hit || !hit.href) return label;
           path.dataset.revealOpacity = "0.18";
           inner.setAttribute("opacity", "0.18");
           inner.dataset.revealOpacity = "0.18";
+        } else if (edgeBranchDimmed(edge.from, edge.to)) {
+          path.setAttribute("class", "edge-marriage edge-branch-dim");
+          path.setAttribute("stroke", "#a89f90");
+          path.setAttribute("opacity", "0.28");
+          path.dataset.revealOpacity = "0.28";
+          inner.setAttribute("opacity", "0.22");
+          inner.dataset.revealOpacity = "0.22";
         }
         svg.appendChild(path);
         svg.appendChild(inner);
@@ -1528,12 +1650,18 @@ if (!hit || !hit.href) return label;
       path.setAttribute("stroke-width", String(style.width));
       if (style.dash) path.setAttribute("stroke-dasharray", style.dash);
       const fade = dimmed(edge.from, query) && dimmed(edge.to, query);
+      const branchFade = edgeBranchDimmed(edge.from, edge.to);
       if (fade) {
         path.setAttribute("opacity", "0.18");
         path.dataset.revealOpacity = "0.18";
+      } else if (branchFade) {
+        path.setAttribute("class", `${path.getAttribute("class") || ""} edge-branch-dim`.trim());
+        path.setAttribute("stroke", "#a89f90");
+        path.setAttribute("opacity", "0.28");
+        path.dataset.revealOpacity = "0.28";
       }
       const onSpine = SPINE.includes(edge.from) && SPINE.includes(edge.to);
-      if (onSpine) {
+      if (onSpine && !branchFade) {
         path.setAttribute("class", `${path.getAttribute("class") || ""} edge-spine`.trim());
         path.setAttribute("stroke", "#1c3568");
         path.setAttribute("stroke-width", String(Math.max(2.4, Number(path.getAttribute("stroke-width") || 1.5) + 0.6)));
@@ -1636,6 +1764,11 @@ if (!hit || !hit.href) return label;
         if (fade) {
           label.setAttribute("opacity", "0.25");
           label.dataset.revealOpacity = "0.25";
+        } else if (branchFade) {
+          label.setAttribute("class", `${label.getAttribute("class") || ""} edge-branch-dim`.trim());
+          label.setAttribute("fill", "#9a9184");
+          label.setAttribute("opacity", "0.35");
+          label.dataset.revealOpacity = "0.35";
         }
         tagEdgeEnds(label, edge.from, edge.to);
         label.textContent = tr(caption);
@@ -1730,6 +1863,8 @@ if (!hit || !hit.href) return label;
       el.classList.remove("is-selected");
       el.setAttribute("aria-selected", "false");
     });
+    /* Card being read stays above crossing lines. */
+    raiseSelectedNode();
   }
 
   function eventLine(mark, value, extra) {
@@ -1869,6 +2004,7 @@ if (!hit || !hit.href) return label;
       el.setAttribute("aria-selected", String(on));
     });
     paintNeighbourHighlight(bridge.id);
+    raiseSelectedNode();
     const from = byId[bridge.from];
     const to = byId[bridge.to];
     const isTie = TIE_KINDS.has(bridge.kind) || TIE_KINDS.has(bridge.status);
@@ -1946,6 +2082,7 @@ if (!hit || !hit.href) return label;
       el.setAttribute("aria-selected", "false");
     });
     paintNeighbourHighlight(id);
+    raiseSelectedNode();
 
     const parents = (p.parentLinks || [])
       .map((link) => {
