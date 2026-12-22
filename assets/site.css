@@ -2306,3 +2306,63 @@ main > h3,
   flex: 0 0 auto;
 }
 .stats-legend-label { color: var(--ink); line-height: 1.3; }
+
+/* Taxonomic name tree (chapitres.html#arbre-du-nom) */
+.name-tree-figure {
+  margin: 1.25rem 0 1.5rem;
+  padding: 0;
+  border: 0;
+  background: transparent;
+}
+.name-tree-figure > figcaption {
+  font-family: var(--font-ui);
+  font-size: .92rem;
+  color: var(--ink);
+  margin: 0 0 .65rem;
+  text-align: justify;
+  hyphens: auto;
+}
+.name-tree-legend {
+  margin: 0 0 .85rem;
+  gap: .65rem 1.1rem;
+}
+.name-tree-legend li {
+  display: inline-flex;
+  align-items: center;
+  gap: .35rem;
+  max-width: none;
+  list-style: none;
+}
+.name-tree-legend {
+  list-style: none;
+  padding: 0;
+}
+.name-tree-legend i.leg-line.nt-parallel,
+.name-tree-legend i.leg-line.dotted {
+  border-bottom-style: dotted;
+  border-bottom-color: #8a8f98;
+  border-bottom-width: 2px;
+}
+.name-tree-scroll {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  border: 1px solid var(--rule);
+  border-radius: 10px;
+  background:
+    linear-gradient(180deg, rgba(216, 226, 242, .35), transparent 40%),
+    var(--argent);
+  padding: .55rem .35rem .35rem;
+}
+.name-tree-img,
+.name-tree-svg {
+  display: block;
+  width: 1360px;
+  max-width: none;
+  height: auto;
+}
+@media (min-width: 1180px) {
+  .name-tree-img,
+  .name-tree-svg {
+    width: 100%;
+  }
+}

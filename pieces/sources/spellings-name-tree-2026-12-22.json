@@ -1,0 +1,668 @@
+[
+ {
+  "form": "Bego",
+  "date": "789, 814 to 816",
+  "place": "Paris / Frankish court",
+  "source": "Depoin, Comtes de Paris, lines 331 and 377; necrology 'Depositio Begonis comitis'",
+  "kind": "person",
+  "group": "bego",
+  "note": ""
+ },
+ {
+  "form": "Begonis",
+  "date": "816 (necrology)",
+  "place": "Saint-Germain-des-Prés",
+  "source": "Depoin note 19: 'Depositio Begonis comitis'",
+  "kind": "person",
+  "group": "bego",
+  "note": "Latin genitive"
+ },
+ {
+  "form": "Bego",
+  "date": "572 (Savigny charter)",
+  "place": "Lyonnais, Runneo villa",
+  "source": "Savigny cartulary, savigny-1.txt line 22811 'S. Begonis'; index 'Bego, testis, 572'",
+  "kind": "person",
+  "group": "bego",
+  "note": ""
+ },
+ {
+  "form": "Bego Jordani",
+  "date": "charter 892",
+  "place": "Vergna, prior",
+  "source": "Saint-Victor t. II, st-victor-2.txt line 37240",
+  "kind": "person",
+  "group": "bego",
+  "note": ""
+ },
+ {
+  "form": "Bigo",
+  "date": "9th c.",
+  "place": "Aquitaine / court of Louis",
+  "source": "Ermoldus Nigellus; Depoin line 332",
+  "kind": "person",
+  "group": "bego",
+  "note": "Count Bégon"
+ },
+ {
+  "form": "Bigonem",
+  "date": "9th c.",
+  "place": "Aquitaine / court of Louis",
+  "source": "Ermoldus Nigellus: 'Tum rex Bigonem verbis compellat amatum'",
+  "kind": "person",
+  "group": "bego",
+  "note": "accusative of Bigo"
+ },
+ {
+  "form": "Bicgo",
+  "date": "816",
+  "place": "Hildesheim annals",
+  "source": "Depoin line 333",
+  "kind": "person",
+  "group": "bego",
+  "note": ""
+ },
+ {
+  "form": "Bico",
+  "date": "793",
+  "place": "Aquitaine, diploma of Louis",
+  "source": "Depoin lines 337 to 338",
+  "kind": "person",
+  "group": "bego",
+  "note": ""
+ },
+ {
+  "form": "Picco",
+  "date": "816",
+  "place": "Lorsch annals",
+  "source": "Depoin note 21: 'Picco, primus de amicis Regis'",
+  "kind": "person",
+  "group": "bego",
+  "note": "P- form of Count Bégon"
+ },
+ {
+  "form": "Piccopinus",
+  "date": "later copy",
+  "place": "manuscript reading 'Pecco primus'",
+  "source": "Depoin lines 334 to 336 and note 21",
+  "kind": "person",
+  "group": "bego",
+  "note": "copyist's error for Picco primus; origin of Hugo's Pécopin"
+ },
+ {
+  "form": "Bègue / Bégon",
+  "date": "modern French usage",
+  "place": "France",
+  "source": "Depoin lines 343 to 346; earlier report row 'Count Bègues'",
+  "kind": "person",
+  "group": "bego",
+  "note": ""
+ },
+ {
+  "form": "Begoin",
+  "date": "1148; 1150",
+  "place": "Bégon, La Selve (Aveyron)",
+  "source": "'gleisa da Begoin ella vila' (Cercle généalogique de l'Aveyron); 'apendaria da Begoin', 'gleisa de Begoin' (Labit notebooks)",
+  "kind": "place",
+  "group": "begon-village",
+  "note": ""
+ },
+ {
+  "form": "Begonh",
+  "date": "1148 variant; 1299",
+  "place": "Bégon, La Selve",
+  "source": "'glieia de Begonh e la vila'; 'terrador de Begonh'",
+  "kind": "place",
+  "group": "begon-village",
+  "note": ""
+ },
+ {
+  "form": "Begon / Bégon",
+  "date": "1150 onward; modern",
+  "place": "Bégon, La Selve; also a given name and surname",
+  "source": "La Selve cartulary; Guérard dictionary; Wikipedia La Selve",
+  "kind": "both",
+  "group": "begon-village",
+  "note": "Guillaume Alaman, seigneur de Bégon, c. 1150"
+ },
+ {
+  "form": "Bego",
+  "date": "1150",
+  "place": "Rouergue",
+  "source": "'Bego de Las Salas', 'Bego de Vereiras', witnesses (Labit notebooks)",
+  "kind": "person",
+  "group": "bego",
+  "note": ""
+ },
+ {
+  "form": "Bégonhès",
+  "date": "modern",
+  "place": "Cassagnes-Bégonhès (Aveyron)",
+  "source": "Saint-Victor t. II dictionary, lines 55527 and 62715",
+  "kind": "place",
+  "group": "begon-village",
+  "note": ""
+ },
+ {
+  "form": "Bégounès, Bégonnière",
+  "date": "modern",
+  "place": "Palmas; Najac (Aveyron)",
+  "source": "Cercle généalogique de l'Aveyron",
+  "kind": "place",
+  "group": "begon-village",
+  "note": "derived place names"
+ },
+ {
+  "form": "Piconum",
+  "date": "Guérard 1857 (medieval Latin form)",
+  "place": "Bégon, La Selve (Aveyron)",
+  "source": "Saint-Victor t. II, Dictionnaire géographique p. 891, line 59233",
+  "kind": "place",
+  "group": "begon-village",
+  "note": "dictionary headword only; no charter occurrence found"
+ },
+ {
+  "form": "Pigo",
+  "date": "Guérard 1857 (medieval Latin form)",
+  "place": "Bégon, La Selve (Aveyron)",
+  "source": "Saint-Victor t. II, line 59233 and cross-reference line 59241",
+  "kind": "place",
+  "group": "begon-village",
+  "note": "dictionary headword only"
+ },
+ {
+  "form": "Adpigo",
+  "date": "July, 18th year of Louis the Pious (editors: 832)",
+  "place": "villa Tasiacus (Theizé), ager Tarnantensis, pagus Lugdunensis",
+  "source": "Savigny cartulary, charter 18, savigny-1.txt line 7729",
+  "kind": "place",
+  "group": "savigny",
+  "note": ""
+ },
+ {
+  "form": "ad Pigo",
+  "date": "same charter",
+  "place": "same",
+  "source": "Savigny charter 18 footnote 'Vel ad Pigo', line 7737",
+  "kind": "place",
+  "group": "savigny",
+  "note": ""
+ },
+ {
+  "form": "Pigotière (La)",
+  "date": "19th c. index",
+  "place": "hamlet of Oingt (Rhône)",
+  "source": "Savigny index, savigny-2.txt lines 11490 to 11491 '(Pigotière?)' and 73133",
+  "kind": "place",
+  "group": "savigny",
+  "note": "editorial identification"
+ },
+ {
+  "form": "Picotière (La)",
+  "date": "modern",
+  "place": "hamlet of Oingt / Val d'Oingt (Rhône)",
+  "source": "Wikipedia Oingt, list of lieux-dits; Mapcarta",
+  "kind": "place",
+  "group": "savigny",
+  "note": "modern spelling with c"
+ },
+ {
+  "form": "Tasiacus",
+  "date": "832 and later",
+  "place": "Theizé (Rhône)",
+  "source": "Savigny charter 18; index 'Theizé ... I. G. Tasiacus'",
+  "kind": "place",
+  "group": "savigny",
+  "note": "villa containing Adpigo"
+ },
+ {
+  "form": "Bingins",
+  "date": "1145",
+  "place": "Begnins, district of Nyon (Vaud)",
+  "source": "chapitres.html short paragraph; dig-bingo-binningi-etym-2026-12-09.md",
+  "kind": "place",
+  "group": "burgundian",
+  "note": ""
+ },
+ {
+  "form": "Binnins",
+  "date": "1204",
+  "place": "Begnins, district of Nyon (Vaud)",
+  "source": "chapitres.html short paragraph; dig-bingo-binningi-etym-2026-12-09.md",
+  "kind": "place",
+  "group": "burgundian",
+  "note": ""
+ },
+ {
+  "form": "Bignins",
+  "date": "1226",
+  "place": "Begnins, district of Nyon (Vaud)",
+  "source": "chapitres.html short paragraph; dig-bingo-binningi-etym-2026-12-09.md",
+  "kind": "place",
+  "group": "burgundian",
+  "note": ""
+ },
+ {
+  "form": "Begnins",
+  "date": "modern",
+  "place": "Begnins, district of Nyon (Vaud)",
+  "source": "chapitres.html short paragraph; dig-bingo-binningi-etym-2026-12-09.md",
+  "kind": "place",
+  "group": "burgundian",
+  "note": ""
+ },
+ {
+  "form": "*Binningos",
+  "date": "reconstructed",
+  "place": "Begnins",
+  "source": "Suter / Perrenot, via site note",
+  "kind": "place",
+  "group": "burgundian",
+  "note": "reconstructed form"
+ },
+ {
+  "form": "Binningi",
+  "date": "reconstructed clan name",
+  "place": "Begnins",
+  "source": "Suter / Perrenot, via site note",
+  "kind": "both",
+  "group": "burgundian",
+  "note": "the gens of Bino"
+ },
+ {
+  "form": "Bino",
+  "date": "reconstructed",
+  "place": "Begnins",
+  "source": "Perrenot via Suter",
+  "kind": "person",
+  "group": "burgundian",
+  "note": ""
+ },
+ {
+  "form": "Benno",
+  "date": "local reading",
+  "place": "Begnins",
+  "source": "begnins.ch",
+  "kind": "person",
+  "group": "burgundian",
+  "note": ""
+ },
+ {
+  "form": "Bingo / Bingon",
+  "date": "reconstructed short name",
+  "place": "Burgundian stock",
+  "source": "site note dig-bingo-binningi-etym",
+  "kind": "person",
+  "group": "burgundian",
+  "note": ""
+ },
+ {
+  "form": "Pingo",
+  "date": "reconstructed",
+  "place": "Burgundian stock",
+  "source": "site note, path alpha",
+  "kind": "person",
+  "group": "burgundian",
+  "note": ""
+ },
+ {
+  "form": "*Pinningos",
+  "date": "reconstructed",
+  "place": "Burgundian stock",
+  "source": "site note, path beta",
+  "kind": "place",
+  "group": "burgundian",
+  "note": ""
+ },
+ {
+  "form": "*Pingos / *Pingins / *Pingens",
+  "date": "reconstructed",
+  "place": "Burgundian stock",
+  "source": "site note, path beta",
+  "kind": "place",
+  "group": "burgundian",
+  "note": ""
+ },
+ {
+  "form": "Pionneins",
+  "date": "1567",
+  "place": "Illiat, Dombes (Ain)",
+  "source": "Suter, via site notes",
+  "kind": "place",
+  "group": "burgundian",
+  "note": "cousin with initial P"
+ },
+ {
+  "form": "Binges / Benges",
+  "date": "1283",
+  "place": "Binges (Côte-d'Or)",
+  "source": "site notes",
+  "kind": "place",
+  "group": "burgundian",
+  "note": "phonetic cousin of Bingo"
+ },
+ {
+  "form": "de Pigon / de Picon",
+  "date": "1074 to 1087",
+  "place": "Agenais, Conques charters; Picon = Eynesse (Gironde)",
+  "source": "Cartulaire de Conques nos. 52 and 53, 'Grimoardi de Pigon', 'Grimoardi de Picon'",
+  "kind": "both",
+  "group": "family",
+  "note": ""
+ },
+ {
+  "form": "de Picono",
+  "date": "16 June 1244",
+  "place": "Aix-en-Provence",
+  "source": "Saint-Victor t. II no. 948; Petit cartulaire AD13 H(1) 630 f. 125r",
+  "kind": "person",
+  "group": "family",
+  "note": "Bertrand, canon"
+ },
+ {
+  "form": "de Pigone",
+  "date": "1246",
+  "place": "near Saint-Sauveur (boundary of Bersa and Castrum Regale)",
+  "source": "Saint-Victor t. II no. 1035",
+  "kind": "person",
+  "group": "family",
+  "note": "Bertrand, canon"
+ },
+ {
+  "form": "Picont / Picon",
+  "date": "1252",
+  "place": "Saint-Maximin (Var)",
+  "source": "Baratier, Enquêtes, no. 358, peasant byname 'Li Picont'",
+  "kind": "person",
+  "group": "family",
+  "note": ""
+ },
+ {
+  "form": "Picono / Piconus",
+  "date": "25 March 1256",
+  "place": "Castellane",
+  "source": "Cartulaire de Lérins no. 177 (CVII), 'Guiilelmo Picono'; index 'Piconus (Guilielmus). 177.'",
+  "kind": "person",
+  "group": "family",
+  "note": ""
+ },
+ {
+  "form": "de Pigon / de Pigono",
+  "date": "24 September 1256",
+  "place": "Aix-en-Provence",
+  "source": "AM Aix AA. 1, Pierre de Pigon",
+  "kind": "person",
+  "group": "family",
+  "note": ""
+ },
+ {
+  "form": "Pignonus",
+  "date": "1299 to 1300",
+  "place": "Naples",
+  "source": "arbre.html, 'Petrus Pignonus' for Pietro Pignone",
+  "kind": "person",
+  "group": "pignone",
+  "note": ""
+ },
+ {
+  "form": "de Pingon",
+  "date": "1225, 1239, 1253 (reported); 1295; 1332; 1337",
+  "place": "Aix-en-Provence",
+  "source": "Guichenon H 97 27-23; arrêt 1779; AD13",
+  "kind": "person",
+  "group": "family",
+  "note": ""
+ },
+ {
+  "form": "de Pingon / de Pingone",
+  "date": "7 December 1307",
+  "place": "Lyon / Bugey",
+  "source": "Humbert de Pingon, canon of Saint-Paul de Lyon",
+  "kind": "person",
+  "group": "family",
+  "note": ""
+ },
+ {
+  "form": "de Pigon / de Pigono",
+  "date": "1337, 1348",
+  "place": "Aix, rue Rifle-Rafle",
+  "source": "Blacas de Pigon / de Pigono",
+  "kind": "person",
+  "group": "family",
+  "note": ""
+ },
+ {
+  "form": "de Pigono ou Pingon",
+  "date": "1389 to 1400",
+  "place": "Aix / Aups",
+  "source": "Artefeuil, Antoinette",
+  "kind": "person",
+  "group": "family",
+  "note": ""
+ },
+ {
+  "form": "de Pigono",
+  "date": "1434, 1442",
+  "place": "Aix / Marseille",
+  "source": "Catherine; Jean de Pigono, archivarius regius",
+  "kind": "person",
+  "group": "family",
+  "note": ""
+ },
+ {
+  "form": "Pingonis",
+  "date": "1446, 1465, 1477, 1494, 1515",
+  "place": "Sion, Poncin, Geneva",
+  "source": "Gremaud; HPM; Geneva cadastre and council",
+  "kind": "person",
+  "group": "family",
+  "note": "Humbertus Pingonis de Poncino; Symondus; Petrus; Guido; Amedeus"
+ },
+ {
+  "form": "Pingon",
+  "date": "1424 onward",
+  "place": "Aranc, Bugey",
+  "source": "testament of François; AD Rhône 1E2328",
+  "kind": "person",
+  "group": "family",
+  "note": ""
+ },
+ {
+  "form": "Pingon",
+  "date": "1480 onward; Malte 1548 to 1549",
+  "place": "La Motte-Servolex (Savoie)",
+  "source": "maison-forte and lieu de Pingon",
+  "kind": "both",
+  "group": "family",
+  "note": ""
+ },
+ {
+  "form": "Pingone / Pingonius / Pingonio / Pingonii / Pingonus",
+  "date": "1577 to 1582",
+  "place": "Turin",
+  "source": "Emmanuel-Philibert Pingone, Arbor gentilitia, Augusta Taurinorum",
+  "kind": "person",
+  "group": "family",
+  "note": ""
+ },
+ {
+  "form": "Pingonia / Pingoniam",
+  "date": "17th c.",
+  "place": "Guichenon H 97",
+  "source": "'Claudia Philiberta Pingonia', 'castam Pingoniam meam'",
+  "kind": "person",
+  "group": "family",
+  "note": "feminine Latin"
+ },
+ {
+  "form": "Pingoniano",
+  "date": "1792",
+  "place": "Memorie",
+  "source": "'sistema Pingoniano'",
+  "kind": "other",
+  "group": "family",
+  "note": "adjective"
+ },
+ {
+  "form": "Pinconius / Pinconus / Pinconio",
+  "date": "1643",
+  "place": "Martyrologe of Goussancourt",
+  "source": "authors' list, for Emmanuel-Philibert, author of the Arbor",
+  "kind": "person",
+  "group": "family",
+  "note": "Latin with c"
+ },
+ {
+  "form": "pigoz / pingoz / Pigoz",
+  "date": "1640s; Aranc registers",
+  "place": "Aranc (Ain)",
+  "source": "AD Ain, lot 2471, 'Joseph pigoz'; arbre.html 'Françoise Pigoz'",
+  "kind": "person",
+  "group": "family",
+  "note": "village graphie"
+ },
+ {
+  "form": "Pinjon",
+  "date": "1490 (doubtful reading)",
+  "place": "Poncin B 8984",
+  "source": "etymologie-pingon-burgonde-2026-12-03.md",
+  "kind": "person",
+  "group": "family",
+  "note": ""
+ },
+ {
+  "form": "Pingeon",
+  "date": "1628",
+  "place": "Lyon, 1E/2327",
+  "source": "etymologie-pingon-burgonde-2026-12-03.md",
+  "kind": "person",
+  "group": "family",
+  "note": ""
+ },
+ {
+  "form": "Depingon",
+  "date": "1790",
+  "place": "Aranc",
+  "source": "greffe of the marquisat de Rougemont, 'C.F. Depingon, écuyer'",
+  "kind": "person",
+  "group": "family",
+  "note": ""
+ },
+ {
+  "form": "Apingon",
+  "date": "1798",
+  "place": "Aranc, Maison Givaudan",
+  "source": "inscription 'Apingon, l'an 6 de la R 1798'",
+  "kind": "person",
+  "group": "family",
+  "note": ""
+ },
+ {
+  "form": "Pingón",
+  "date": "modern",
+  "place": "Spain",
+  "source": "pingon-espagne-amerique-latine note",
+  "kind": "person",
+  "group": "family",
+  "note": ""
+ },
+ {
+  "form": "Pigonnet",
+  "date": "18th c. onward",
+  "place": "Aix-en-Provence",
+  "source": "quarter tradition, king René; cadastre 1828",
+  "kind": "place",
+  "group": "places",
+  "note": ""
+ },
+ {
+  "form": "les Pigons",
+  "date": "",
+  "place": "Aix to Éguilles boundary",
+  "source": "GCN t. I col. 8, via lieux-henry note",
+  "kind": "place",
+  "group": "places",
+  "note": ""
+ },
+ {
+  "form": "Arpingon",
+  "date": "modern",
+  "place": "Saint-Rémy-de-Maurienne",
+  "source": "Suter after Gros",
+  "kind": "place",
+  "group": "places",
+  "note": ""
+ },
+ {
+  "form": "Mollard Pingon",
+  "date": "modern",
+  "place": "Villarembert (Savoie)",
+  "source": "OpenStreetMap; Gros",
+  "kind": "place",
+  "group": "places",
+  "note": ""
+ },
+ {
+  "form": "Le Pingon",
+  "date": "2021, 2023",
+  "place": "Montluel (Ain)",
+  "source": "Sitadel permits",
+  "kind": "place",
+  "group": "places",
+  "note": ""
+ },
+ {
+  "form": "Pinget",
+  "date": "",
+  "place": "Haute-Savoie",
+  "source": "fonds Langlet",
+  "kind": "person",
+  "group": "places",
+  "note": "neighbouring surname"
+ },
+ {
+  "form": "les Repingons / les Repingonnes",
+  "date": "modern",
+  "place": "Messery (Haute-Savoie); Founex (Vaud)",
+  "source": "chapitres.html; OSM",
+  "kind": "place",
+  "group": "places",
+  "note": ""
+ },
+ {
+  "form": "Pignone",
+  "date": "1149 onward",
+  "place": "Liguria (Val di Vara); Naples",
+  "source": "site dossiers",
+  "kind": "both",
+  "group": "pignone",
+  "note": "listed for completeness; no Tajikistan connection"
+ },
+ {
+  "form": "Pingon",
+  "date": "2017",
+  "place": "Rasht district, Tajikistan",
+  "source": "chapitres.html#pingon-tadjikistan",
+  "kind": "place",
+  "group": "places",
+  "note": "listed as a place name only; no link to the Pignone del Carretto, the princes of Alexandria or Alexander the Great"
+ },
+ {
+  "form": "Pignon / Pinione",
+  "date": "",
+  "place": "",
+  "source": "variantes-nom-pingon catalogue; common noun or other people",
+  "kind": "other",
+  "group": "family",
+  "note": ""
+ },
+ {
+  "form": "Bigon / Bigone / Bigo",
+  "date": "modern",
+  "place": "Italy (Venetian)",
+  "source": "variantes-nom-pingon catalogue; Cognomix",
+  "kind": "person",
+  "group": "bego",
+  "note": "modern Italian surname"
+ }
+]
