@@ -291,36 +291,48 @@
   }
 
   /**
-   * Fit a set of cards into the viewport, honouring insets (e.g. tour panel)
-   * and clamping scale so few cards do not balloon and crowded clusters stay readable.
+   * Fit a set of cards into the viewport, honouring insets (e.g. tour panel).
+   * Scale goes as low as MIN_SCALE when needed so the whole cluster fits;
+   * maxScale only caps zoom-in for tiny clusters.
    */
   function computeFitView(ids, opts) {
     const o = opts || {};
     const b = boundsOf(ids);
     const pad = o.pad != null ? o.pad : 48;
-    const minScale = o.minScale != null ? o.minScale : 0.55;
+    const minScale = o.minScale != null ? o.minScale : MIN_SCALE;
     const maxScale = o.maxScale != null ? o.maxScale : 1.28;
     const inset = o.inset || {};
     const left = inset.left || 0;
     const top = inset.top || 0;
     const right = inset.right || 0;
     const bottom = inset.bottom || 0;
-    const freeW = Math.max(160, (viewport ? viewport.clientWidth : 800) - left - right);
-    const freeH = Math.max(140, (viewport ? viewport.clientHeight : 600) - top - bottom);
+    const vpW = viewport ? viewport.clientWidth : 800;
+    const vpH = viewport ? viewport.clientHeight : 600;
+    const freeW = Math.max(64, vpW - left - right);
+    const freeH = Math.max(64, vpH - top - bottom);
     const sw = Math.max(1, b.maxX - b.minX);
     const sh = Math.max(1, b.maxY - b.minY);
-    const ideal = Math.min((freeW - pad * 2) / sw, (freeH - pad * 2) / sh);
-    // Prefer fitting the cluster; allow a little under minScale before clipping.
-    const floor = Math.max(MIN_SCALE, minScale * 0.88);
+    const usableW = Math.max(48, freeW - pad * 2);
+    const usableH = Math.max(48, freeH - pad * 2);
+    const ideal = Math.min(usableW / sw, usableH / sh);
+    const floor = Math.max(MIN_SCALE, minScale);
     const scale = clampScale(Math.min(maxScale, Math.max(floor, ideal)));
-    const x = left + (freeW - sw * scale) / 2 - b.minX * scale;
+    const contentW = sw * scale;
+    const contentH = sh * scale;
+    const x = left + (freeW - contentW) / 2 - b.minX * scale;
     let y;
     if (o.alignY === "top") {
       y = top + pad - b.minY * scale;
     } else {
-      y = top + (freeH - sh * scale) / 2 - b.minY * scale;
+      // Centre in the free band; if content is taller than freeH (should be rare
+      // after scale-to-fit), pin to the top of the free band so the header wins.
+      if (contentH + pad * 2 <= freeH) {
+        y = top + (freeH - contentH) / 2 - b.minY * scale;
+      } else {
+        y = top + pad - b.minY * scale;
+      }
     }
-    return { x, y, scale, bounds: b };
+    return { x, y, scale, bounds: b, freeW, freeH };
   }
 
   function animateViewTo(end, durationMs, onTick) {
