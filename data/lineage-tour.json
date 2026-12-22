@@ -5,8 +5,8 @@
       "en": "Journey along the line"
     },
     "intro": {
-      "fr": "De Henry d’Aix, vers 1225, à Hugues, né en 1996 : la ligne directe de la maison, une personne après l’autre.",
-      "en": "From Henry of Aix, around 1225, to Hugues, born in 1996: the house’s direct line, one person after another."
+      "fr": "De Henry d’Aix, vers 1225, jusqu’à Jean et Pierre et à leurs enfants : la ligne directe de la maison, une personne après l’autre.",
+      "en": "From Henry of Aix, around 1225, to Jean and Pierre and their children: the house’s direct line, one person after another."
     }
   },
   "steps": [
@@ -291,19 +291,29 @@
         "en": "Son of Pierre-Joseph, Jean de Pingon is born in Annecy on 7 January 1952. In 1994–1995 he founds the Ligue savoisienne; he leaves it in 2005 and announces its reactivation in 2025. Author and public figure, he is the father of Hugues."
       },
       "link": {
-        "fr": "Hugues, né en 1996, ferme aujourd’hui le parcours de la lignée.",
-        "en": "Hugues, born in 1996, closes today’s journey along the line."
+        "fr": "Avec son frère Pierre, et tous leurs enfants, la lignée vivante se lit d’un seul regard.",
+        "en": "With his brother Pierre, and all their children, the living line is seen at a glance."
       }
     },
     {
-      "id": "hugues",
+      "id": "jean-pierre-vivants",
+      "ids": [
+        "jean-1952",
+        "pierre-1952",
+        "anne-pierre",
+        "julia-pierre",
+        "laureline",
+        "louis-jean",
+        "charles-jean",
+        "hugues"
+      ],
       "title": {
-        "fr": "Hugues de Pingon",
-        "en": "Hugues de Pingon"
+        "fr": "Jean et Pierre, et leurs enfants",
+        "en": "Jean and Pierre, and their children"
       },
       "body": {
-        "fr": "Hugues de Pingon naît le 17 mars 1996. Il porte le nom « de Pingon ». Lead game designer chez OnceLost Games pour The Wayward Realms, créateur de The Discording Tales, il a soutenu à Linköping un mémoire de master en 2025. De Henry d’Aix à lui, la ligne directe de la maison s’est lue d’un bout à l’autre — actes, arrêt, tradition, registres, et la vie présente.",
-        "en": "Hugues de Pingon is born on 17 March 1996. He bears the name “de Pingon”. Lead game designer at OnceLost Games for The Wayward Realms, creator of The Discording Tales, he defended a master’s thesis at Linköping in 2025. From Henry of Aix to him, the house’s direct line has been read end to end — acts, judgment, tradition, registers, and the life of today."
+        "fr": "Jean de Pingon et Pierre de Pingon, fils de Pierre-Joseph, portent ensemble la génération vivante. De Pierre viennent Anne, magistrate, et Julia, avocate. De Jean viennent Laureline, Louis, Charles et Hugues.",
+        "en": "Jean de Pingon and Pierre de Pingon, sons of Pierre-Joseph, carry the living generation together. From Pierre come Anne, a magistrate, and Julia, a lawyer. From Jean come Laureline, Louis, Charles and Hugues."
       },
       "link": {
         "fr": "Fin du parcours. Vous pouvez le reprendre, ou revenir à l’arbre entier.",

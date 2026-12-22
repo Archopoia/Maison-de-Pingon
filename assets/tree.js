@@ -644,6 +644,9 @@ if (!hit || !hit.href) return label;
   }
 
   function lockedBirth(p) {
+    /* Birth still orders siblings; omitCardBirth softens the timeline lock so
+       layoutYear can place the card with undated siblings of the same generation. */
+    if (p.omitCardBirth) return null;
     const key = D.birthKey(p.birth);
     if (!key || key.prec === "bound") return null;
     return key.y;
@@ -663,11 +666,13 @@ if (!hit || !hit.href) return label;
     }
     const person = byId[id];
     if (!person) return null;
-    const birth = D.birthKey(person.birth);
-    if (birth && birth.prec === "republic") return birth.y;
-    if (birth && birth.prec === "range") return birth.y;
-    if (birth && birth.prec === "approx") return birth.y;
-    if (birth && birth.prec !== "bound") return birth.y;
+    if (!person.omitCardBirth) {
+      const birth = D.birthKey(person.birth);
+      if (birth && birth.prec === "republic") return birth.y;
+      if (birth && birth.prec === "range") return birth.y;
+      if (birth && birth.prec === "approx") return birth.y;
+      if (birth && birth.prec !== "bound") return birth.y;
+    }
     const layout = Number(person.layoutYear);
     if (layout) return layout;
     const marriageKey = marriagesOf(person)
@@ -2391,6 +2396,7 @@ if (!hit || !hit.href) return label;
         setSpineLineMode,
         spine: () => SPINE.slice(),
         select: (id) => selectPerson(id, false),
+        clearTreeFocus,
         fit: () => fitIds(null, 0.95),
         fitIds: (ids, maxScale) => fitIds(ids, maxScale),
         fitSpine: () => fitIds(SPINE, 0.72),
