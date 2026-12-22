@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<script>
+window.PingonLang = (function () {
+  var q = new URLSearchParams(location.search).get("lang");
+  var lang = q === "en" ? "en" : "fr";
+  document.documentElement.lang = lang;
+  if (lang === "en") document.documentElement.setAttribute("data-lang-loading", "en");
+  if (lang === "en") setTimeout(function () { document.documentElement.removeAttribute("data-lang-loading"); }, 4000);
+  function href(target) {
+    var u = new URL(location.href);
+    if (target === "fr") u.searchParams.delete("lang");
+    else u.searchParams.set("lang", "en");
+    return u.pathname + u.search + u.hash;
+  }
+  function go(ev, target) {
+    if (ev) ev.preventDefault();
+    location.href = href(target);
+    return false;
+  }
+  return { lang: lang, href: href, go: go };
+})();
+</script>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Branches · Maison de Pingon</title>
+<meta name="description" content="Carte des ensembles de la Maison de Pingon : antiquité, nobles d’Aranc, maison savoisienne, Dôle, Aranc vivante." />
+<meta name="robots" content="index,follow,max-image-preview:large" />
+<meta name="author" content="Maison de Pingon" />
+<meta name="theme-color" content="#1e3d6e" />
+<link rel="canonical" href="https://archopoia.github.io/Maison-de-Pingon/branches.html" />
+<link rel="alternate" hreflang="fr" href="https://archopoia.github.io/Maison-de-Pingon/branches.html" />
+<link rel="icon" type="image/svg+xml" href="pieces/aesthetics/Blason_famille_Pingon.svg" />
+<link rel="apple-touch-icon" href="pieces/aesthetics/blason-pingon-commons-500.png" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Maison de Pingon" />
+<meta property="og:locale" content="fr_FR" />
+<meta property="og:title" content="Branches · Maison de Pingon" />
+<meta property="og:description" content="Carte des ensembles de la Maison de Pingon : antiquité, nobles d’Aranc, maison savoisienne, Dôle, Aranc vivante." />
+<meta property="og:url" content="https://archopoia.github.io/Maison-de-Pingon/branches.html" />
+<meta property="og:image" content="https://archopoia.github.io/Maison-de-Pingon/pieces/aesthetics/blason-pingon-commons-500.png" />
+<meta property="og:image:alt" content="Blason de la Maison de Pingon" />
+<meta name="twitter:card" content="summary" />
+<meta name="twitter:title" content="Branches · Maison de Pingon" />
+<meta name="twitter:description" content="Carte des ensembles de la Maison de Pingon : antiquité, nobles d’Aranc, maison savoisienne, Dôle, Aranc vivante." />
+<meta name="twitter:image" content="https://archopoia.github.io/Maison-de-Pingon/pieces/aesthetics/blason-pingon-commons-500.png" />
+<script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://archopoia.github.io/Maison-de-Pingon/#website","name":"Maison de Pingon","url":"https://archopoia.github.io/Maison-de-Pingon/monographie.html","description":"Maison de Pingon : histoire familiale sourcée - souche aixoise, Aranc, maison savoisienne, arbre, personnes et archive des pièces.","inLanguage":"fr","publisher":{"@id":"https://archopoia.github.io/Maison-de-Pingon/#org"},"about":{"@id":"https://archopoia.github.io/Maison-de-Pingon/#org"}},{"@type":"Organization","@id":"https://archopoia.github.io/Maison-de-Pingon/#org","name":"Maison de Pingon","url":"https://archopoia.github.io/Maison-de-Pingon/monographie.html","logo":"https://archopoia.github.io/Maison-de-Pingon/pieces/aesthetics/blason-pingon-commons-500.png"},{"@type":"WebPage","@id":"https://archopoia.github.io/Maison-de-Pingon/branches.html#webpage","url":"https://archopoia.github.io/Maison-de-Pingon/branches.html","name":"Branches · Maison de Pingon","description":"Carte des ensembles de la Maison de Pingon : antiquité, nobles d’Aranc, maison savoisienne, Dôle, Aranc vivante.","isPartOf":{"@id":"https://archopoia.github.io/Maison-de-Pingon/#website"},"inLanguage":"fr"}]}</script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650&family=IBM+Plex+Sans:wght@400;500;650&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/site.css" />
+</head>
+<body>
+<a class="skip-link" href="#contenu">Aller au contenu</a>
+<header class="site-header">
+ <div class="wrap inner">
+ <div class="brand-lockup">
+ <a class="brand" href="monographie.html#antiquite">Maison de Pingon</a>
+ <p class="brand-rank"><a href="chapitres.html#titres">Comtes, barons, seigneurs, chevaliers</a></p>
+ </div>
+  <nav class="nav" aria-label="Principal">
+ <a href="monographie.html">Histoire</a>
+ <a href="arbre.html">Arbre</a>
+ <a href="branches.html" aria-current="page">Branches</a>
+ <a href="chapitres.html">Chapitres</a>
+ <a href="recherche.html">Archive</a>
+  <span class="lang-switch" role="navigation">
+ <a data-lang="fr" hreflang="fr" lang="fr" href="" onclick="return PingonLang.go(event,'fr')" aria-current="true">FR</a>
+ <a data-lang="en" hreflang="en" lang="en" href="" onclick="return PingonLang.go(event,'en')">EN</a>
+ </span>
+</nav>
+ </div>
+</header>
+
+<section class="hero">
+ <div class="wrap">
+ <h1>Six ensembles, une maison</h1>
+ <p class="lede">Six ensembles, du plus ancien au plus proche : la souche aixoise en 1225, les nobles d’Aranc, la maison savoisienne, Dôle, la lignée vivante et les collatéraux. Chaque carte renvoie à l’<a href="monographie.html#antiquite">histoire</a> et à l’arbre.</p>
+ </div>
+</section>
+
+<main id="contenu" class="wrap">
+ <div class="grid-2">
+ <article class="card" id="antiquite">
+ <h2>0 · Souche aixoise (Guichenon / Emmanuel-Philibert / arrêt)</h2>
+ <p>Henry, chevalier et citoyen d’Aix en 1225, épouse Catherine d’Oraison en 1239. Viennent ensuite Jean, dont des lettres datent de 1295, Bermond à Equessery le 23 juillet 1332, Louis et Peyret à Germi le 9 janvier 1337, puis Honorat. Les écritures de la maison font de Guillaume un chancelier, en Bohême, à Orange et à Naples. Amad meurt en 1463 ; avec Nicol, il compte parmi les chevaliers de Rhodes. Le contrat d’Aix, en 1566, rend les armes pleines. Telle est la souche que l’arrêt de 1779 donne à la maison, depuis Henry en 1225.</p>
+ <p class="src"><a href="arbre.html#henry-aix-1225">Henry</a> · <a href="monographie.html#antiquite">Histoire</a> · <a href="chapitres.html#aix">Chapitre d’Aix</a> · Guichenon, pièce 27-23 · arrêt de 1779</p>
+ </article>
+ <article class="card" id="medieval">
+ <h2>A · Nobles d’Aranc (XVe)</h2>
+ <p>Pierre, damoiseau, a pour fils François, qui teste en 1424, et Jean, notaire, que les protocoles de Turin nomment Giovannetto en 1433. De Jean naissent Pierre le secrétaire, Antoine le notaire, mort avant 1451, et Humbert : le 31 août 1446, Humbert de Pingon, de Poncin, habitant de Chambéry, souscrit à Sion, et en 1457 il est receveur de Poncin. Antoine, fils de François, qui épouse Jeanne de Lyobard en 1437, est un cousin du notaire. Michel est chapelain d’Aranc en 1457, Amédée notaire à Poncin en 1494. Symond de Pingon, de Poncin, nommé le 11 février 1465, est le même que celui de mars ; le mémoire de Cusy, vers 1660, le dit fils de Christophle et de Jeanne Bolomier, de Pencin, et père d’Adriane, comme il dit Humbert père de Janette. Dans la tradition de la maison, Louis Ier est le fils du secrétaire. La maison savoisienne établie à Prangin, la cadette de Dôle et la lignée restée au village procèdent toutes de ce bras, issu de la souche d’Aix.</p>
+ <p class="src">Archives du Rhône, inventaire 1 E 2328 · arrêt de 1779 · <a href="https://archiviodistatotorino.cultura.gov.it/doc/Prot-Notai-Ducali_Inventari_P-Q.pdf">protocoles ducaux</a> · <a href="https://www.shsr.ch/mdr/MDR39_02.html">Gremaud, 31 août 1446</a> · <a href="https://archive.org/details/memoiresetdocum32soci">Société savoisienne, t. 32</a> · <a href="https://archive.org/details/HistoriaePatriaeMonumenta2">Historiae Patriae Monumenta, t. II</a> · <a href="https://archive.org/details/p2cataloguedelab00costuoft">Coste, n° 18413</a> · <a href="https://calames.abes.fr/pub/ms/Calames-20192121722531924">Calames, 27-23</a> · <a href="https://babel.hathitrust.org/cgi/pt?id=mdp.39015025953632&amp;seq=538&amp;view=plaintext">Armorial, p. 518</a> · <a href="monographie.html#notaires-poncin">Histoire</a> · <a href="arbre.html#humbert-poncin">Arbre</a></p>
+ </article>
+ <article class="card" id="savoy">
+ <h2>B · Maison savoisienne</h2>
+ <p>Cadette savoisienne de la souche aixoise, elle compte Louis II, seigneur de Pingon, mort en 1539, et son fils Antoine, né à La Motte, reçu à Malte en 1548 et 1549. Emmanuel-Philibert tient Cusy, acheté en 1560 et érigé en 1563, et transmet l’arbre d’Aix. La même maison est à Prangin, dont Louis est seigneur et Hyacinthe comte ; Hyacinthe épouse Malyvert. François-Marie-Hyacinthe, chevalier de Malte, est commandeur des Feuillets en 1762 et en 1767, puis des Échelles en 1773.</p>
+ <p>Gaspard, chanoine, né en 1718, tient la baronnie de Givors ; en 1778, il appuie Claude [de] Pingon à Saint-Romain, et ce patronage est celui de la maison titrée. Aimé-Vincent-Gaspard meurt en 1819, d’après Devos, et La Palière passe à Cottin en 1818. L’arrêt de 1779 fait de cette branche l’aînée, par Jean.</p>
+ <p class="src">Archives du Rhône, 1 E 2328 à 1 E 2397, et le fonds de Malte 48 H · Guichenon, preuves du chevalier, pièce 27-18bis · <a href="arbre.html#emmanuel-philibert">Emmanuel-Philibert</a> · <a href="chapitres.html#lieux">Offices</a></p>
+ </article>
+ <article class="card" id="dole">
+ <h2>C · Cadette Dôle / Étrepigney</h2>
+ <p>L’arrêt de 1779 dit que la postérité de François « subsiste encore à Dôle ». Claude-Antoine est baptisé en 1698 à Étrepigney, fils de Jean-Baptiste et de Françoise Leschenard. Le 10 avril 1779, Augustin-Charles, Françoise-Magdeleine et Anne-Philippe-Augustine, enfants de Claude-Antoine et d’Anne-Josèphe de Biétrix, demandent l’impression de l’arrêt. Autour d’eux, Charlotte est confirmée en 1700 à Menotey, et Jeanne épouse Lance à Falletans en 1749 ; plus près de nous, le nom se lit à Baverans, à Brevans et à Authume. L’inventaire appelle cette maison fondatrice de la chapelle d’Aranc, dont les Pingon restés au village sont la présence au clocher.</p>
+ <p class="src">Arrêt de 1779 · Archives du Rhône, 1 E 2328, baptême de 1698 · <a href="chapitres.html#fin-cusy">Le Jura</a></p>
+ </article>
+ <article class="card" id="aranc-living">
+ <h2>D · Lignée vivante d’Aranc</h2>
+ <p>Jean-Antoine, fils de Jean, épouse Anne Morrier à Boyeux en 1644, par contrat devant le notaire Rivat ; de 1437 à cette noce, le trait pointillé porte la lignée. Noble Benoît, fils de Claude, achète à Salagnat, hameau que Guigue, en 1873, page 953, situe dans le finage, et la chapelle Saint-Michel est aux Pingon en 1655. La maison, originaire d’Aix en Provence, l’écrit elle-même dans le mémoire de Cusy, pièce 27-23, dont les feuillets sont sur la <a href="guichenon.html">page des manuscrits</a>. À la page 518, Curlando place un Antoine, commissaire du Bugey, parmi les fils de Jean : c’est le notaire. Le frère Antoine de 1551 est celui de La Motte, frère de Philibert. Claude épouse Anne Jasseron en 1691, Joseph Thérèse Mollie à Vieu, d’après les registres de la mairie, et Augustin Agathe en 1789 : le curé écrit alors la particule. En 1790, Jacquet qualifie Claude François d’écuyer ; de 1793 à 1799, J. B. [de] Pingon est juge de paix. En 1906, Belley rend le nom à l’état civil. Viennent ensuite les grues et Mécalac, Pierre et Jean, nés en 1952, Laureline et Hugues : la maison continue au village depuis les nobles d’Aranc.</p>
+ <p class="src"><a href="pieces/sources/lignee-aranc-2026-12-14.md">Archives de l’Ain, 3 E 1774, contrat Rivat</a> · <a href="chapitres.html#village">registre d’Aranc, mariage du 22 juin 1789</a> · <a href="monographie.html#aranc">Histoire</a> · <a href="chapitres.html#village">Le village</a></p>
+ </article>
+ <article class="card" id="collateral">
+ <h2>E · Collatéraux du même monde</h2>
+ <p>Alexis, vice-châtelain, meurt en 1764 ; sa petite-fille Agathe épouse Augustin en 1789, avec une dispense du troisième degré. <a href="arbre.html#antoine-1680">Antoine</a>, vicaire en 1736, est le frère de Claude, né en 1668. Félix, et le patronage de Gaspard vers Saint-Romain en 1778, appartiennent au même monde d’Aranc et du Bugey.</p>
+ <p class="src">Archives du Rhône, 1 E 2328 · <a href="chapitres.html#praticiens">Praticiens et registres</a></p>
+ </article>
+ </div>
+
+ <h2 style="font-family:var(--font-display);margin-top:2.2rem">Connexions</h2>
+ <p>La souche d’Aix mène à la maison savoisienne : Guichenon dans la pièce 27-23, l’arrêt de 1779, Equessery et Germi, et la preuve de Malte de 1560 en tiennent le passage.</p>
+ <p>Les nobles d’Aranc, au XV<sup>e</sup> siècle, mènent à la maison savoisienne, barons de Cusy et seigneurs de Prangin. Le fonds se dit originaire d’Aranc ; Pierre y est secrétaire et, dans la tradition de la maison, père de Louis Ier, tandis qu’Humbert, son frère, reste receveur à Poncin. L’inventaire des Archives du Rhône, 1 E 2328, l’arrêt de 1779 et le répertoire des protocoles ducaux en sont les pièces.</p>
+ <p>François mène à la cadette de Dôle, que l’inventaire dit fondatrice de la chapelle d’Aranc ; l’arrêt de 1779 et le baptême de 1698 en portent le lien.</p>
+ <p>La maison titrée mène à la lignée vivante d’Aranc, la cadette restée au village, que l’on suit du contrat Rivat, en 1644, à la chapelle de 1655, au mariage de 1789 et à la requête de Belley en 1906.</p>
+ <p>La lignée vivante et Alexis se rejoignent par le mariage de 1789 et par la fratrie de Joseph et d’Alexis, comme le montrent la dispense de 1789 et le mariage de Vieu dans les registres de la mairie.</p>
+ <p>De la maison titrée à Saint-Romain, le lien est le patronage de 1778 : Gaspard, mansionnaire, appuie Claude.</p>
+
+ <div class="btn-row" style="margin-top:1.4rem">
+ <a class="btn" href="arbre.html">Canvas arbre</a>
+ <a class="btn btn-ghost" href="recherche.html">Archive</a>
+ </div>
+</main>
+
+<footer class="site-footer">
+ <div class="wrap">Maison de Pingon - <a href="monographie.html">histoire</a>.</div>
+</footer>
+<script src="assets/i18n.js"></script>
+<script src="assets/site-ux.js" defer></script>
+</body>
+</html>
