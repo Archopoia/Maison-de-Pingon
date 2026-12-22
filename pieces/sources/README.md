@@ -1,11 +1,13 @@
 # Sources PDF / articles - catalogue
 
-Mise à jour : 22 déc. 2026 - branche Maurice / Colette versée ; parcours élargi.
+Mise à jour : 22 déc. 2026 - Antoine-Louis / Espagne ; note Pingón ; Claude-Eugène Catalogne.
 
 ## Colligés (notes dans ce dossier)
 
 | Source | Lien | Note locale |
 |--------|------|-------------|
+| Pingón en Espagne et en Amérique latine, 22 XII 2026 | Archive `#notes` / `#toponymie` ; arbre Antoine-Louis, Claude-Eugène | [`pingon-espagne-amerique-latine-2026-12-22.md`](pingon-espagne-amerique-latine-2026-12-22.md). INE, Forebears, Porto Rico indexés ; toponymes asturiens ; piège Pinçón / Pinzón. Maison : service et voyage vers l’Espagne (mémoire 27-23). Pas de filiation documentée hors maison. |
+| Antoine-Louis de Pingon (La Motte) + postérité, 22 XII 2026 | Arbre `savoy` ; `#antoine-louis-pingon` | Mémoire Cusy f. 197r–198v ([transcription](guichenon-h97-transcription-2026-12-14.md)). Lieutenant-colonel du régiment de Savoie pour le roi d’Espagne ; Isabelle d’Esprard ; Victor-Amédée. Claude-Eugène : Catalogne / Lérida, voyage d’Espagne. |
 | Branche Maurice / Colette, 22 XII 2026 | Arbre `aranc` ; parcours fin de lignée | [`branche-maurice-colette-2026-12-22.md`](branche-maurice-colette-2026-12-22.md). Fratrie de Pierre-Joseph ; Gache, Bonnel, Bonnemaison ; Pascal et Pierre (1992). Geneanet lucile1950 + Pappers / carrière. |
 | Pignone / Pignone del Carretto, 22 XII 2026 | Arbre, branche `pignone-del-carretto` ; ponts Aix et Naples | [`dossier-pignone-del-carretto-2026-12-22.md`](dossier-pignone-del-carretto-2026-12-22.md) · propositions [`propositions-pignone-del-carretto-2026-12-22.json`](propositions-pignone-del-carretto-2026-12-22.json). Souche provençale Giacomo ; princes d’Alessandria ; Pierre consul d’Aix 1255. Pas de Champeigni ni de Tadjikistan sur le site. |
 | Titres de la maison, 15 XII 2026 | Chapitres, `#titres` | [`titres-maison-2026-12-15.md`](titres-maison-2026-12-15.md). Comte, baron, seigneur, ordres, église, offices. Le relevé est dans les chapitres ; l’histoire n’en garde que le sommaire. |

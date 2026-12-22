@@ -516,8 +516,8 @@
     "summary": "The 1779 ruling, page 56, names her with Augustin-Charles and Françoise-Magdeleine, inhabitants of Dôle, children of Claude-Antoine and Anne-Josèphe de Biétrix."
   },
   "claude-eugene-cusy": {
-    "occupation": "Baron of Cusy; knight of the Bees",
-    "summary": "He is born on 22 August 1624 and dies on 10 January 1699. He is baron of Cusy and knight of the Bees, son of Aymé de Pingon and Suzanne de Montmayeur, and brother of Jacques-Sylvestre.\n\nOn 15 September 1689, at Cusy, his brother gives « the baron de St Ours » a passport that recommends him as an « Academician of the Royal Academy ». By will of 31 March 1694 he makes the Order of Malta his heir, on condition of a commandery of Saint Joseph at Cusy; a ruling of 1702 gives the succession to Marie de Montmayeur. In January 1699 [?], a minute opens his solemn will at the château of Cusy. On 1 April 1703, at Naples, five jurists give an opinion for the Order of Malta in that succession."
+    "occupation": "Baron of Cusy; knight of the Bees; Catalonia and Piedmont campaigns",
+    "summary": "He is born on 22 August 1624 and dies on 10 January 1699. He is baron of Cusy and knight of the Bees, son of Aymé de Pingon and Suzanne de Montmayeur, and brother of Jacques-Sylvestre. The Cusy memoir names him at folio 191v with Claude-Marine.\n\nThe memoir gives him three volunteer campaigns: the first in Catalonia, at the siege of Lérida, under the Prince of Condé; the second in Piedmont, at the siege of Cremona, under the duke of Modena; the third under the marquis du Sel. He then accompanies President de Chamollet, Savoy’s plenipotentiary, on the journey to Saint-Jean-de-Luz for the peace between France and Spain, and is present at the signing of the peace and at the marriage contract of Louis XIV and Marie-Thérèse. He travels widely in Spain and Italy: the memoir says he saw all of Navarre, Aragon, all of Valencia, and part of Castile, in the train of the courts of France and Spain.\n\nOn 15 September 1689, at Cusy, his brother gives « the baron de St Ours » a passport that recommends him as an « Academician of the Royal Academy ». By will of 31 March 1694 he makes the Order of Malta his heir, on condition of a commandery of Saint Joseph at Cusy; a ruling of 1702 gives the succession to Marie de Montmayeur. In January 1699, a minute opens his solemn will at the château of Cusy. On 1 April 1703, at Naples, five jurists give an opinion for the Order of Malta in that succession."
   },
   "bernard-pingon-aix": {
     "occupation": "Noble of Aix",
@@ -1042,5 +1042,69 @@
   "pignone-ettore-1971": {
     "occupation": "Prince of Alessandria; marquis of Oriolo",
     "summary": "Ettore Pignone del Carretto, prince of Alessandria, dies in 1971. The Elenco generale della nobiltà italiana of 1966 still names him among the princes of Alessandria and marquises of Oriolo."
+  },
+  "antoine-louis-pingon": {
+    "occupation": "Lord of Pingon; knight of Saints Maurice and Lazarus; lieutenant-colonel of the Savoy regiment in the King of Spain’s service",
+    "summary": "Eldest son of Louis de Pingon and Melchionne de Luyrieu, Antoine-Louis de Pingon — Anthoine Loüys in the Cusy memoir — is lord of Pingon in the parish of La Motte and head of that seigneurie’s posterity. The memoir places him at folio 197v, after brothers who died young and before François-Annet, lord of Prangin.\n\nKnight of the Orders of Saint Maurice and Lazarus, gentleman of the chamber and écuyer of Charles-Emmanuel, duke of Savoy, he serves long in the wars of France and Flanders. His courage wins him a captaincy of three hundred men; the marquis de la Chambre makes him lieutenant-colonel in his Savoy regiment for the King of Spain. He is later maréchal de camp at the relief of the Constable at Lons-le-Saunier, sergeant-major of the Savoy militia, colonel of five hundred under the marquis de Lans, and captain of the château of Chambéry.\n\nHe marries at Turin in 1607 Isabelle d’Esprard; the memoir gives them seven children. The first, Victor-Amédée, continues the seigneurie of Pingon."
+  },
+  "isabelle-esprard": {
+    "occupation": "Wife of Antoine-Louis de Pingon, lord of Pingon",
+    "summary": "Isabelle d’Esprard marries at Turin in 1607 Antoine-Louis de Pingon, lord of Pingon, knight of Saints Maurice and Lazarus. The Cusy memoir, folio 197v, writes d’Esprard and places the name in the margin. Seven children are born of the marriage, among them Victor-Amédée, who continues the seigneurie."
+  },
+  "victor-amedee-pingon": {
+    "occupation": "Lord of Pingon; godson of Victor-Amédée, duke of Savoy; lieutenant in don Félix de Savoie’s regiment",
+    "summary": "Eldest son of Antoine-Louis de Pingon and Isabelle d’Esprard, Victor-Amédée de Pingon becomes lord of Pingon after his father’s death. The Cusy memoir, folios 198r–198v, calls him godson in baptism of Victor-Amédée, duke of Savoy, and still living when the memoir is written. Don Félix de Savoie makes him lieutenant of a company in his regiment.\n\nOn 6 October 1636 he marries Barbe Salteur; the memoir gives them six children."
+  },
+  "charles-louis-pingon-enfant": {
+    "occupation": "Died in childhood",
+    "summary": "Son of Antoine-Louis de Pingon and Isabelle d’Esprard. The Cusy memoir, folio 198r, says he died in childhood."
+  },
+  "francois-pingon-jeunesse": {
+    "occupation": "Died in youth",
+    "summary": "Son of Antoine-Louis de Pingon and Isabelle d’Esprard. The Cusy memoir, folio 198r, says he died in youth."
+  },
+  "sygismond-pingon": {
+    "occupation": "Died in infancy",
+    "summary": "Son of Antoine-Louis de Pingon and Isabelle d’Esprard. The Cusy memoir, folio 198r, writes Sygismond and says he died in infancy."
+  },
+  "charlotte-blanche-pingon": {
+    "occupation": "Died soon after birth",
+    "summary": "Daughter of Antoine-Louis de Pingon and Isabelle d’Esprard. The Cusy memoir, folio 198r, says she died soon after birth."
+  },
+  "genevieve-philiberte-pingon": {
+    "occupation": "Nun at Sainte-Ursule of Chambéry, Sister Angelle of Saint Charles; superior",
+    "summary": "Daughter of Antoine-Louis de Pingon and Isabelle d’Esprard, Geneviève-Philiberte de Pingon takes vows at Sainte-Ursule of Chambéry under the name Sister Angelle of Saint Charles. The Cusy memoir, folio 198r, says she was long superior of her monastery and won the esteem of nearly two hundred nuns."
+  },
+  "lucresse-pingon-ursuline": {
+    "occupation": "Nun at Sainte-Ursule of Chambéry",
+    "summary": "Daughter of Antoine-Louis de Pingon and Isabelle d’Esprard, Lucrèce de Pingon takes vows at the monastery of Sainte-Ursule of Chambéry, where her sister Geneviève-Philiberte also lives. The Cusy memoir, folio 198r, still calls her a nun when the memoir is written."
+  },
+  "barbe-salteur": {
+    "occupation": "Wife of Victor-Amédée de Pingon, lord of Pingon",
+    "summary": "Barbe Salteur marries Victor-Amédée de Pingon on 6 October 1636, according to the Cusy memoir, folio 198v. The memoir gives them six children."
+  },
+  "claire-pingon-1637": {
+    "occupation": "Daughter of Victor-Amédée de Pingon",
+    "summary": "Daughter of Victor-Amédée de Pingon, lord of Pingon, and Barbe Salteur. The Cusy memoir, folio 198v, says she was born on 4 September 1637."
+  },
+  "marie-pingon-1638": {
+    "occupation": "Daughter of Victor-Amédée de Pingon",
+    "summary": "Daughter of Victor-Amédée de Pingon, lord of Pingon, and Barbe Salteur. The Cusy memoir, folio 198v, says she was born on 20 September 1638."
+  },
+  "jacques-louis-pingon-1640": {
+    "occupation": "Died in infancy",
+    "summary": "Son of Victor-Amédée de Pingon and Barbe Salteur. The Cusy memoir, folio 198v, says he was born on 9 September 1640 and died six months after his birth."
+  },
+  "philbert-pingon-1643": {
+    "occupation": "Died in infancy",
+    "summary": "Son of Victor-Amédée de Pingon and Barbe Salteur. The Cusy memoir, folio 198v, says he was born on 25 February 1643 and died six months later."
+  },
+  "anne-marie-pingon-1644": {
+    "occupation": "Daughter of Victor-Amédée de Pingon",
+    "summary": "Daughter of Victor-Amédée de Pingon, lord of Pingon, and Barbe Salteur. The Cusy memoir, folio 198v, says she was born on 2 February 1644, the feast of the Purification."
+  },
+  "jean-francois-pingon-1646": {
+    "occupation": "Son of Victor-Amédée de Pingon",
+    "summary": "Son of Victor-Amédée de Pingon and Barbe Salteur. The Cusy memoir, folio 198v, says he was born on 19 March, the feast of Saint Joseph, and writes the year 1641; the reading of that year remains uncertain."
   }
 }

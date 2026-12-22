@@ -3583,6 +3583,7 @@
         "melchionne-luyrieu"
       ],
       "children": [
+        "antoine-louis-pingon",
         "francois-annet-prangin"
       ],
       "links": [
@@ -3668,6 +3669,7 @@
         "louis-prangin"
       ],
       "children": [
+        "antoine-louis-pingon",
         "francois-annet-prangin"
       ],
       "links": [
@@ -6692,6 +6694,766 @@
       "parentLinks": []
     },
     {
+      "id": "antoine-louis-pingon",
+      "given": "Antoine-Louis",
+      "family": "Pingon",
+      "particle": "de",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "marié à Turin en 1607",
+      "dateNote": "Mémoire de Cusy, f. 197v : mariage à Turin en 1607 ; carrière sous Charles-Emmanuel.",
+      "layoutYear": 1607,
+      "place": "Pingon (La Motte) / Turin / Chambéry",
+      "sex": "M",
+      "branch": "savoy",
+      "occupation": "Seigneur de Pingon ; chevalier des Saints-Maurice-et-Lazare ; lieutenant-colonel du régiment de Savoie au service du roi d’Espagne",
+      "summary": "Fils aîné de Louis de Pingon et de Melchionne de Luyrieu, Antoine-Louis de Pingon, que le mémoire de Cusy écrit Anthoine Loüys, est seigneur de Pingon dans la paroisse de La Motte et chef de la postérité de cette seigneurie. Le mémoire le place au feuillet 197v, après les frères morts jeunes et avant François-Annet, seigneur de Prangin.\n\nChevalier des Ordres de Saint-Maurice et Lazare, gentilhomme de la chambre et écuyer des écuries de Charles-Emmanuel, duc de Savoie, il suit longtemps les guerres de France et de Flandre. Son courage lui vaut la charge de capitaine de trois cents hommes ; le marquis de la Chambre lui donne l’emploi de lieutenant-colonel dans son régiment de Savoie pour le roi d’Espagne. Il est ensuite maréchal de camp au secours du Connétable à Lons-le-Saunier, sergent-major de la milice de Savoie, colonel de cinq cents hommes sous le marquis de Lans, et capitaine au château de Chambéry.\n\nIl épouse à Turin, en 1607, Isabelle d’Esprard, dont le mémoire lui donne sept enfants. Le premier, Victor-Amédée, continue la seigneurie de Pingon.",
+      "tags": [
+        "La Motte",
+        "Pingon",
+        "1607",
+        "Espagne",
+        "Maurice-Lazare",
+        "Chambéry",
+        "Turin",
+        "Luyrieu"
+      ],
+      "parents": [
+        "louis-prangin",
+        "melchionne-luyrieu"
+      ],
+      "spouses": [
+        "isabelle-esprard"
+      ],
+      "children": [
+        "victor-amedee-pingon",
+        "charles-louis-pingon-enfant",
+        "francois-pingon-jeunesse",
+        "sygismond-pingon",
+        "charlotte-blanche-pingon",
+        "genevieve-philiberte-pingon",
+        "lucresse-pingon-ursuline"
+      ],
+      "links": [
+        {
+          "label": "Archive · transcription Guichenon H 97",
+          "url": "pieces/sources/guichenon-h97-transcription-2026-12-14.md",
+          "kind": "note"
+        },
+        {
+          "label": "Note Pingón en Espagne et en Amérique latine",
+          "url": "pieces/sources/pingon-espagne-amerique-latine-2026-12-22.md",
+          "kind": "note"
+        }
+      ],
+      "sources": [
+        "Montpellier, BIU médecine, H 97, pièce 27-23, mémoire de la maison de Cusy envoyé à Guichenon, vers 1660.",
+        {
+          "label": "Mémoire de Cusy, Guichenon H 97, pièce 27-23 (transcription)",
+          "url": "pieces/sources/guichenon-h97-transcription-2026-12-14.md",
+          "kind": "note"
+        },
+        {
+          "label": "Mémoire de Cusy, f. 197r–197v (Anthoine Loüys, carrière et Espagne)",
+          "url": "pieces/sources/guichenon-h97-transcription-2026-12-14.md",
+          "kind": "note"
+        }
+      ],
+      "parentLinks": [
+        {
+          "id": "louis-prangin",
+          "status": "tradition",
+          "source": "Mémoire 27-23, f. 197v : Anthoine Loüys, filz ayné de Loüys et de dame Malchione de Luyrieux."
+        },
+        {
+          "id": "melchionne-luyrieu",
+          "status": "tradition",
+          "source": "Mémoire 27-23, f. 197v : fils de dame Melchionne de Luyrieu."
+        }
+      ]
+    },
+    {
+      "id": "isabelle-esprard",
+      "given": "Isabelle",
+      "family": "d’Esprard",
+      "particle": "",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "mariée à Turin en 1607",
+      "dateNote": "Mémoire de Cusy, f. 197v : mariage à Turin en 1607 ; lecture Esprard en marge.",
+      "layoutYear": 1607,
+      "place": "Turin / Pingon (La Motte)",
+      "sex": "F",
+      "branch": "savoy",
+      "occupation": "Épouse d’Antoine-Louis de Pingon, seigneur de Pingon",
+      "summary": "Isabelle d’Esprard épouse à Turin, en 1607, Antoine-Louis de Pingon, seigneur de Pingon, chevalier des Saints-Maurice-et-Lazare. Le mémoire de Cusy, au feuillet 197v, écrit d’Esprard et place le nom en marge. De ce mariage naissent sept enfants, dont Victor-Amédée, qui continue la seigneurie.",
+      "tags": [
+        "1607",
+        "Turin",
+        "Esprard",
+        "La Motte"
+      ],
+      "parents": [],
+      "spouses": [
+        "antoine-louis-pingon"
+      ],
+      "children": [
+        "victor-amedee-pingon",
+        "charles-louis-pingon-enfant",
+        "francois-pingon-jeunesse",
+        "sygismond-pingon",
+        "charlotte-blanche-pingon",
+        "genevieve-philiberte-pingon",
+        "lucresse-pingon-ursuline"
+      ],
+      "sources": [
+        "Montpellier, BIU médecine, H 97, pièce 27-23, mémoire de la maison de Cusy envoyé à Guichenon, vers 1660.",
+        {
+          "label": "Mémoire de Cusy, Guichenon H 97, pièce 27-23 (transcription)",
+          "url": "pieces/sources/guichenon-h97-transcription-2026-12-14.md",
+          "kind": "note"
+        }
+      ],
+      "parentLinks": []
+    },
+    {
+      "id": "victor-amedee-pingon",
+      "given": "Victor-Amédée",
+      "family": "Pingon",
+      "particle": "de",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "marié le 6 octobre 1636",
+      "dateNote": "Mémoire de Cusy, f. 198r–198v : vivant vers 1660 ; mariage le 6 octobre 1636.",
+      "layoutYear": 1636,
+      "place": "Pingon (La Motte)",
+      "sex": "M",
+      "branch": "savoy",
+      "occupation": "Seigneur de Pingon ; filleul de Victor-Amédée, duc de Savoie ; lieutenant dans le régiment de don Félix de Savoie",
+      "summary": "Fils aîné d’Antoine-Louis de Pingon et d’Isabelle d’Esprard, Victor-Amédée de Pingon devient seigneur de Pingon après la mort de son père. Le mémoire de Cusy, aux feuillets 198r–198v, le dit filleul en baptême de Victor-Amédée, duc de Savoie, et encore vivant lorsque le mémoire est écrit. Don Félix de Savoie le fait lieutenant d’une compagnie dans son régiment.\n\nLe 6 octobre 1636, il épouse Barbe Salteur, dont le mémoire lui donne six enfants.",
+      "tags": [
+        "La Motte",
+        "1636",
+        "Victor-Amédée",
+        "Savoie"
+      ],
+      "parents": [
+        "antoine-louis-pingon",
+        "isabelle-esprard"
+      ],
+      "spouses": [
+        "barbe-salteur"
+      ],
+      "children": [
+        "claire-pingon-1637",
+        "marie-pingon-1638",
+        "jacques-louis-pingon-1640",
+        "philbert-pingon-1643",
+        "anne-marie-pingon-1644",
+        "jean-francois-pingon-1646"
+      ],
+      "sources": [
+        "Montpellier, BIU médecine, H 97, pièce 27-23, mémoire de la maison de Cusy envoyé à Guichenon, vers 1660.",
+        {
+          "label": "Mémoire de Cusy, f. 198r–198v (Victor-Amédée et sa postérité)",
+          "url": "pieces/sources/guichenon-h97-transcription-2026-12-14.md",
+          "kind": "note"
+        }
+      ],
+      "parentLinks": [
+        {
+          "id": "antoine-louis-pingon",
+          "status": "tradition",
+          "source": "Mémoire 27-23, f. 198r : Victor Amed, fils d’Anthoine Loüys."
+        },
+        {
+          "id": "isabelle-esprard",
+          "status": "tradition",
+          "source": "Mémoire 27-23, f. 197v–198r : fils d’Isabelle d’Esprard."
+        }
+      ]
+    },
+    {
+      "id": "charles-louis-pingon-enfant",
+      "given": "Charles-Louis",
+      "family": "Pingon",
+      "particle": "de",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "mort en enfance",
+      "layoutYear": 1610,
+      "place": "Pingon (La Motte)",
+      "sex": "M",
+      "branch": "savoy",
+      "occupation": "Mort en enfance",
+      "summary": "Fils d’Antoine-Louis de Pingon et d’Isabelle d’Esprard. Le mémoire de Cusy, au feuillet 198r, le dit mort en enfance.",
+      "tags": [
+        "La Motte"
+      ],
+      "parents": [
+        "antoine-louis-pingon",
+        "isabelle-esprard"
+      ],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        "Montpellier, BIU médecine, H 97, pièce 27-23, mémoire de la maison de Cusy envoyé à Guichenon, vers 1660.",
+        {
+          "label": "Mémoire de Cusy, Guichenon H 97, pièce 27-23 (transcription)",
+          "url": "pieces/sources/guichenon-h97-transcription-2026-12-14.md",
+          "kind": "note"
+        }
+      ],
+      "parentLinks": [
+        {
+          "id": "antoine-louis-pingon",
+          "status": "tradition",
+          "source": "Mémoire 27-23, f. 198r."
+        },
+        {
+          "id": "isabelle-esprard",
+          "status": "tradition",
+          "source": "Mémoire 27-23, f. 197v–198r."
+        }
+      ]
+    },
+    {
+      "id": "francois-pingon-jeunesse",
+      "given": "François",
+      "family": "Pingon",
+      "particle": "de",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "décédé en jeunesse",
+      "layoutYear": 1612,
+      "place": "Pingon (La Motte)",
+      "sex": "M",
+      "branch": "savoy",
+      "occupation": "Décédé en jeunesse",
+      "summary": "Fils d’Antoine-Louis de Pingon et d’Isabelle d’Esprard. Le mémoire de Cusy, au feuillet 198r, le dit décédé en jeunesse.",
+      "tags": [
+        "La Motte"
+      ],
+      "parents": [
+        "antoine-louis-pingon",
+        "isabelle-esprard"
+      ],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        "Montpellier, BIU médecine, H 97, pièce 27-23, mémoire de la maison de Cusy envoyé à Guichenon, vers 1660.",
+        {
+          "label": "Mémoire de Cusy, Guichenon H 97, pièce 27-23 (transcription)",
+          "url": "pieces/sources/guichenon-h97-transcription-2026-12-14.md",
+          "kind": "note"
+        }
+      ],
+      "parentLinks": [
+        {
+          "id": "antoine-louis-pingon",
+          "status": "tradition",
+          "source": "Mémoire 27-23, f. 198r."
+        },
+        {
+          "id": "isabelle-esprard",
+          "status": "tradition",
+          "source": "Mémoire 27-23, f. 197v–198r."
+        }
+      ]
+    },
+    {
+      "id": "sygismond-pingon",
+      "given": "Sigismond",
+      "family": "Pingon",
+      "particle": "de",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "trépassé en bas âge",
+      "layoutYear": 1614,
+      "place": "Pingon (La Motte)",
+      "sex": "M",
+      "branch": "savoy",
+      "occupation": "Trépassé en bas âge",
+      "summary": "Fils d’Antoine-Louis de Pingon et d’Isabelle d’Esprard. Le mémoire de Cusy, au feuillet 198r, écrit Sygismond et le dit trépassé en bas âge.",
+      "tags": [
+        "La Motte"
+      ],
+      "parents": [
+        "antoine-louis-pingon",
+        "isabelle-esprard"
+      ],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        "Montpellier, BIU médecine, H 97, pièce 27-23, mémoire de la maison de Cusy envoyé à Guichenon, vers 1660.",
+        {
+          "label": "Mémoire de Cusy, Guichenon H 97, pièce 27-23 (transcription)",
+          "url": "pieces/sources/guichenon-h97-transcription-2026-12-14.md",
+          "kind": "note"
+        }
+      ],
+      "parentLinks": [
+        {
+          "id": "antoine-louis-pingon",
+          "status": "tradition",
+          "source": "Mémoire 27-23, f. 198r."
+        },
+        {
+          "id": "isabelle-esprard",
+          "status": "tradition",
+          "source": "Mémoire 27-23, f. 197v–198r."
+        }
+      ]
+    },
+    {
+      "id": "charlotte-blanche-pingon",
+      "given": "Charlotte-Blanche",
+      "family": "Pingon",
+      "particle": "de",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "morte peu après la naissance",
+      "layoutYear": 1616,
+      "place": "Pingon (La Motte)",
+      "sex": "F",
+      "branch": "savoy",
+      "occupation": "Morte peu après la naissance",
+      "summary": "Fille d’Antoine-Louis de Pingon et d’Isabelle d’Esprard. Le mémoire de Cusy, au feuillet 198r, dit qu’elle mourut bientôt après la naissance.",
+      "tags": [
+        "La Motte"
+      ],
+      "parents": [
+        "antoine-louis-pingon",
+        "isabelle-esprard"
+      ],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        "Montpellier, BIU médecine, H 97, pièce 27-23, mémoire de la maison de Cusy envoyé à Guichenon, vers 1660.",
+        {
+          "label": "Mémoire de Cusy, Guichenon H 97, pièce 27-23 (transcription)",
+          "url": "pieces/sources/guichenon-h97-transcription-2026-12-14.md",
+          "kind": "note"
+        }
+      ],
+      "parentLinks": [
+        {
+          "id": "antoine-louis-pingon",
+          "status": "tradition",
+          "source": "Mémoire 27-23, f. 198r."
+        },
+        {
+          "id": "isabelle-esprard",
+          "status": "tradition",
+          "source": "Mémoire 27-23, f. 197v–198r."
+        }
+      ]
+    },
+    {
+      "id": "genevieve-philiberte-pingon",
+      "given": "Geneviève-Philiberte",
+      "family": "Pingon",
+      "particle": "de",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "religieuse à Sainte-Ursule de Chambéry",
+      "layoutYear": 1620,
+      "place": "Chambéry (Sainte-Ursule)",
+      "sex": "F",
+      "branch": "savoy",
+      "occupation": "Religieuse à Sainte-Ursule de Chambéry, sœur Angelle de Saint-Charles ; supérieure",
+      "summary": "Fille d’Antoine-Louis de Pingon et d’Isabelle d’Esprard, Geneviève-Philiberte de Pingon fait profession à Sainte-Ursule de Chambéry sous le nom de sœur Angelle de Saint-Charles. Le mémoire de Cusy, au feuillet 198r, dit qu’elle a été longtemps supérieure de son monastère, et qu’elle a acquis l’estime de près de deux cents religieuses.",
+      "tags": [
+        "Ursulines",
+        "Chambéry",
+        "La Motte"
+      ],
+      "parents": [
+        "antoine-louis-pingon",
+        "isabelle-esprard"
+      ],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        "Montpellier, BIU médecine, H 97, pièce 27-23, mémoire de la maison de Cusy envoyé à Guichenon, vers 1660.",
+        {
+          "label": "Mémoire de Cusy, Guichenon H 97, pièce 27-23 (transcription)",
+          "url": "pieces/sources/guichenon-h97-transcription-2026-12-14.md",
+          "kind": "note"
+        }
+      ],
+      "parentLinks": [
+        {
+          "id": "antoine-louis-pingon",
+          "status": "tradition",
+          "source": "Mémoire 27-23, f. 198r."
+        },
+        {
+          "id": "isabelle-esprard",
+          "status": "tradition",
+          "source": "Mémoire 27-23, f. 197v–198r."
+        }
+      ]
+    },
+    {
+      "id": "lucresse-pingon-ursuline",
+      "given": "Lucrèce",
+      "family": "Pingon",
+      "particle": "de",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "religieuse à Sainte-Ursule de Chambéry",
+      "layoutYear": 1622,
+      "place": "Chambéry (Sainte-Ursule)",
+      "sex": "F",
+      "branch": "savoy",
+      "occupation": "Religieuse à Sainte-Ursule de Chambéry",
+      "summary": "Fille d’Antoine-Louis de Pingon et d’Isabelle d’Esprard, Lucrèce de Pingon fait profession au monastère de Sainte-Ursule de Chambéry, où vit aussi sa sœur Geneviève-Philiberte. Le mémoire de Cusy, au feuillet 198r, la dit encore religieuse lorsque le mémoire est écrit.",
+      "tags": [
+        "Ursulines",
+        "Chambéry",
+        "La Motte"
+      ],
+      "parents": [
+        "antoine-louis-pingon",
+        "isabelle-esprard"
+      ],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        "Montpellier, BIU médecine, H 97, pièce 27-23, mémoire de la maison de Cusy envoyé à Guichenon, vers 1660.",
+        {
+          "label": "Mémoire de Cusy, Guichenon H 97, pièce 27-23 (transcription)",
+          "url": "pieces/sources/guichenon-h97-transcription-2026-12-14.md",
+          "kind": "note"
+        }
+      ],
+      "parentLinks": [
+        {
+          "id": "antoine-louis-pingon",
+          "status": "tradition",
+          "source": "Mémoire 27-23, f. 198r."
+        },
+        {
+          "id": "isabelle-esprard",
+          "status": "tradition",
+          "source": "Mémoire 27-23, f. 197v–198r."
+        }
+      ]
+    },
+    {
+      "id": "barbe-salteur",
+      "given": "Barbe",
+      "family": "Salteur",
+      "particle": "",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "mariée le 6 octobre 1636",
+      "layoutYear": 1636,
+      "place": "Pingon (La Motte)",
+      "sex": "F",
+      "branch": "savoy",
+      "occupation": "Épouse de Victor-Amédée de Pingon, seigneur de Pingon",
+      "summary": "Barbe Salteur épouse Victor-Amédée de Pingon le 6 octobre 1636, d’après le mémoire de Cusy, au feuillet 198v. Le mémoire lui donne six enfants.",
+      "tags": [
+        "1636",
+        "Salteur",
+        "La Motte"
+      ],
+      "parents": [],
+      "spouses": [
+        "victor-amedee-pingon"
+      ],
+      "children": [
+        "claire-pingon-1637",
+        "marie-pingon-1638",
+        "jacques-louis-pingon-1640",
+        "philbert-pingon-1643",
+        "anne-marie-pingon-1644",
+        "jean-francois-pingon-1646"
+      ],
+      "sources": [
+        "Montpellier, BIU médecine, H 97, pièce 27-23, mémoire de la maison de Cusy envoyé à Guichenon, vers 1660.",
+        {
+          "label": "Mémoire de Cusy, Guichenon H 97, pièce 27-23 (transcription)",
+          "url": "pieces/sources/guichenon-h97-transcription-2026-12-14.md",
+          "kind": "note"
+        }
+      ],
+      "parentLinks": []
+    },
+    {
+      "id": "claire-pingon-1637",
+      "given": "Claire",
+      "family": "Pingon",
+      "particle": "de",
+      "birth": "1637-09-04",
+      "death": "",
+      "dateDisplay": "née le 4 septembre 1637",
+      "layoutYear": 1637,
+      "place": "Pingon (La Motte)",
+      "sex": "F",
+      "branch": "savoy",
+      "occupation": "Fille de Victor-Amédée de Pingon",
+      "summary": "Fille de Victor-Amédée de Pingon, seigneur de Pingon, et de Barbe Salteur. Le mémoire de Cusy, au feuillet 198v, la dit née le 4 septembre 1637.",
+      "tags": [
+        "La Motte",
+        "1637"
+      ],
+      "parents": [
+        "victor-amedee-pingon",
+        "barbe-salteur"
+      ],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        "Montpellier, BIU médecine, H 97, pièce 27-23, mémoire de la maison de Cusy envoyé à Guichenon, vers 1660.",
+        {
+          "label": "Mémoire de Cusy, Guichenon H 97, pièce 27-23 (transcription)",
+          "url": "pieces/sources/guichenon-h97-transcription-2026-12-14.md",
+          "kind": "note"
+        }
+      ],
+      "parentLinks": [
+        {
+          "id": "victor-amedee-pingon",
+          "status": "tradition",
+          "source": "Mémoire 27-23, f. 198v."
+        },
+        {
+          "id": "barbe-salteur",
+          "status": "tradition",
+          "source": "Mémoire 27-23, f. 198v."
+        }
+      ]
+    },
+    {
+      "id": "marie-pingon-1638",
+      "given": "Marie",
+      "family": "Pingon",
+      "particle": "de",
+      "birth": "1638-09-20",
+      "death": "",
+      "dateDisplay": "née le 20 septembre 1638",
+      "layoutYear": 1638,
+      "place": "Pingon (La Motte)",
+      "sex": "F",
+      "branch": "savoy",
+      "occupation": "Fille de Victor-Amédée de Pingon",
+      "summary": "Fille de Victor-Amédée de Pingon, seigneur de Pingon, et de Barbe Salteur. Le mémoire de Cusy, au feuillet 198v, la dit née le 20 septembre 1638.",
+      "tags": [
+        "La Motte",
+        "1638"
+      ],
+      "parents": [
+        "victor-amedee-pingon",
+        "barbe-salteur"
+      ],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        "Montpellier, BIU médecine, H 97, pièce 27-23, mémoire de la maison de Cusy envoyé à Guichenon, vers 1660.",
+        {
+          "label": "Mémoire de Cusy, Guichenon H 97, pièce 27-23 (transcription)",
+          "url": "pieces/sources/guichenon-h97-transcription-2026-12-14.md",
+          "kind": "note"
+        }
+      ],
+      "parentLinks": [
+        {
+          "id": "victor-amedee-pingon",
+          "status": "tradition",
+          "source": "Mémoire 27-23, f. 198v."
+        },
+        {
+          "id": "barbe-salteur",
+          "status": "tradition",
+          "source": "Mémoire 27-23, f. 198v."
+        }
+      ]
+    },
+    {
+      "id": "jacques-louis-pingon-1640",
+      "given": "Jacques-Louis",
+      "family": "Pingon",
+      "particle": "de",
+      "birth": "1640-09-09",
+      "death": "",
+      "dateDisplay": "né le 9 septembre 1640 ; mort six mois après",
+      "layoutYear": 1640,
+      "place": "Pingon (La Motte)",
+      "sex": "M",
+      "branch": "savoy",
+      "occupation": "Mort en bas âge",
+      "summary": "Fils de Victor-Amédée de Pingon et de Barbe Salteur. Le mémoire de Cusy, au feuillet 198v, le dit né le 9 septembre 1640 et mort six mois après sa naissance.",
+      "tags": [
+        "La Motte",
+        "1640"
+      ],
+      "parents": [
+        "victor-amedee-pingon",
+        "barbe-salteur"
+      ],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        "Montpellier, BIU médecine, H 97, pièce 27-23, mémoire de la maison de Cusy envoyé à Guichenon, vers 1660.",
+        {
+          "label": "Mémoire de Cusy, Guichenon H 97, pièce 27-23 (transcription)",
+          "url": "pieces/sources/guichenon-h97-transcription-2026-12-14.md",
+          "kind": "note"
+        }
+      ],
+      "parentLinks": [
+        {
+          "id": "victor-amedee-pingon",
+          "status": "tradition",
+          "source": "Mémoire 27-23, f. 198v."
+        },
+        {
+          "id": "barbe-salteur",
+          "status": "tradition",
+          "source": "Mémoire 27-23, f. 198v."
+        }
+      ]
+    },
+    {
+      "id": "philbert-pingon-1643",
+      "given": "Philibert",
+      "family": "Pingon",
+      "particle": "de",
+      "birth": "1643-02-25",
+      "death": "",
+      "dateDisplay": "né le 25 février 1643 ; mort six mois après",
+      "layoutYear": 1643,
+      "place": "Pingon (La Motte)",
+      "sex": "M",
+      "branch": "savoy",
+      "occupation": "Mort en bas âge",
+      "summary": "Fils de Victor-Amédée de Pingon et de Barbe Salteur. Le mémoire de Cusy, au feuillet 198v, le dit né le 25 février 1643 et sorti six mois après.",
+      "tags": [
+        "La Motte",
+        "1643"
+      ],
+      "parents": [
+        "victor-amedee-pingon",
+        "barbe-salteur"
+      ],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        "Montpellier, BIU médecine, H 97, pièce 27-23, mémoire de la maison de Cusy envoyé à Guichenon, vers 1660.",
+        {
+          "label": "Mémoire de Cusy, Guichenon H 97, pièce 27-23 (transcription)",
+          "url": "pieces/sources/guichenon-h97-transcription-2026-12-14.md",
+          "kind": "note"
+        }
+      ],
+      "parentLinks": [
+        {
+          "id": "victor-amedee-pingon",
+          "status": "tradition",
+          "source": "Mémoire 27-23, f. 198v."
+        },
+        {
+          "id": "barbe-salteur",
+          "status": "tradition",
+          "source": "Mémoire 27-23, f. 198v."
+        }
+      ]
+    },
+    {
+      "id": "anne-marie-pingon-1644",
+      "given": "Anne-Marie",
+      "family": "Pingon",
+      "particle": "de",
+      "birth": "1644-02-02",
+      "death": "",
+      "dateDisplay": "née le 2 février 1644, jour de la Purification",
+      "layoutYear": 1644,
+      "place": "Pingon (La Motte)",
+      "sex": "F",
+      "branch": "savoy",
+      "occupation": "Fille de Victor-Amédée de Pingon",
+      "summary": "Fille de Victor-Amédée de Pingon, seigneur de Pingon, et de Barbe Salteur. Le mémoire de Cusy, au feuillet 198v, la dit née le 2 février 1644, jour de la Purification.",
+      "tags": [
+        "La Motte",
+        "1644"
+      ],
+      "parents": [
+        "victor-amedee-pingon",
+        "barbe-salteur"
+      ],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        "Montpellier, BIU médecine, H 97, pièce 27-23, mémoire de la maison de Cusy envoyé à Guichenon, vers 1660.",
+        {
+          "label": "Mémoire de Cusy, Guichenon H 97, pièce 27-23 (transcription)",
+          "url": "pieces/sources/guichenon-h97-transcription-2026-12-14.md",
+          "kind": "note"
+        }
+      ],
+      "parentLinks": [
+        {
+          "id": "victor-amedee-pingon",
+          "status": "tradition",
+          "source": "Mémoire 27-23, f. 198v."
+        },
+        {
+          "id": "barbe-salteur",
+          "status": "tradition",
+          "source": "Mémoire 27-23, f. 198v."
+        }
+      ]
+    },
+    {
+      "id": "jean-francois-pingon-1646",
+      "given": "Jean-François",
+      "family": "Pingon",
+      "particle": "de",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "né le 19 mars, jour de saint Joseph ; le mémoire écrit 1641",
+      "layoutYear": 1646,
+      "place": "Pingon (La Motte)",
+      "sex": "M",
+      "branch": "savoy",
+      "occupation": "Fils de Victor-Amédée de Pingon",
+      "summary": "Fils de Victor-Amédée de Pingon et de Barbe Salteur. Le mémoire de Cusy, au feuillet 198v, le dit né le 19 mars, jour de saint Joseph, et écrit l’année 1641 ; la lecture de cette année reste incertaine.",
+      "tags": [
+        "La Motte",
+        "1646"
+      ],
+      "parents": [
+        "victor-amedee-pingon",
+        "barbe-salteur"
+      ],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        "Montpellier, BIU médecine, H 97, pièce 27-23, mémoire de la maison de Cusy envoyé à Guichenon, vers 1660.",
+        {
+          "label": "Mémoire de Cusy, Guichenon H 97, pièce 27-23 (transcription)",
+          "url": "pieces/sources/guichenon-h97-transcription-2026-12-14.md",
+          "kind": "note"
+        }
+      ],
+      "parentLinks": [
+        {
+          "id": "victor-amedee-pingon",
+          "status": "tradition",
+          "source": "Mémoire 27-23, f. 198v."
+        },
+        {
+          "id": "barbe-salteur",
+          "status": "tradition",
+          "source": "Mémoire 27-23, f. 198v."
+        }
+      ],
+      "dateNote": "Mémoire de Cusy, f. 198v : « né le 19 de mars iour de Sainct Joseph de l’an 1641 » ; la lecture de l’année est incertaine (1641 ou 1646)."
+    },
+    {
       "given": "François-Annet",
       "family": "Pingon",
       "particle": "de",
@@ -7115,12 +7877,17 @@
       "place": "Cusy",
       "sex": "M",
       "branch": "savoy",
-      "occupation": "Baron de Cusy ; chevalier des Abeilles",
-      "summary": "Fils d’Aymé de Pingon et de Suzanne de Montmayeur, et frère de Jacques-Sylvestre, Claude-Eugène de Pingon naît le 22 août 1624 et meurt le 10 janvier 1699. Baron de Cusy et chevalier des Abeilles, il est nommé par le mémoire de Cusy, au feuillet 191v, avec Claude-Marine.\n\nLe 15 septembre 1689, à Cusy, son frère délivre au « baron de St Ours » un passeport qui le recommande comme « Académicien de l’Académie Royale ». Par testament du 31 mars 1694, il institue l’ordre de Malte héritier, à charge d’une commanderie de Saint-Joseph à Cusy. En janvier 1699, un procès-verbal ouvre son testament solennel au château de Cusy ; le 1er avril 1703, à Naples, cinq jurisconsultes donnent une consultation pour l’ordre de Malte dans cette succession, qu’un arrêt de 1702 attribue à Marie de Montmayeur.",
+      "occupation": "Baron de Cusy ; chevalier des Abeilles ; campagnes de Catalogne et de Piémont",
+      "summary": "Fils d’Aymé de Pingon et de Suzanne de Montmayeur, et frère de Jacques-Sylvestre, Claude-Eugène de Pingon naît le 22 août 1624 et meurt le 10 janvier 1699. Baron de Cusy et chevalier des Abeilles, il est nommé par le mémoire de Cusy, au feuillet 191v, avec Claude-Marine.\n\nLe mémoire lui donne trois campagnes volontaires : la première en Catalogne, au siège de Lérida, sous le prince de Condé ; la deuxième en Piémont, au siège de Crémone, sous le duc de Modène ; la troisième sous le marquis du Sel. Il accompagne ensuite le président de Chamollet, plénipotentiaire de Savoie, au voyage de Saint-Jean-de-Luz pour la paix entre la France et l’Espagne, et assiste à la signature de la paix et au contrat de mariage de Louis XIV et de Marie-Thérèse. Il voyage largement en Espagne et en Italie : le mémoire dit qu’il a vu tout le royaume de Navarre, d’Aragon, tout le royaume de Valence, et une partie de celui de Castille, à la suite des cours de France et d’Espagne.\n\nLe 15 septembre 1689, à Cusy, son frère délivre au « baron de St Ours » un passeport qui le recommande comme « Académicien de l’Académie Royale ». Par testament du 31 mars 1694, il institue l’ordre de Malte héritier, à charge d’une commanderie de Saint-Joseph à Cusy. En janvier 1699, un procès-verbal ouvre son testament solennel au château de Cusy ; le 1er avril 1703, à Naples, cinq jurisconsultes donnent une consultation pour l’ordre de Malte dans cette succession, qu’un arrêt de 1702 attribue à Marie de Montmayeur.",
       "tags": [
         "Cusy",
         "1624",
-        "1699"
+        "1699",
+        "Catalogne",
+        "Lérida",
+        "Espagne",
+        "Saint-Jean-de-Luz",
+        "1659"
       ],
       "parents": [
         "ayme",
@@ -7130,6 +7897,11 @@
       "children": [],
       "sources": [
         "Montpellier, BIU médecine, H 97, pièce 27-23, mémoire de la maison de Cusy envoyé à Guichenon, vers 1660.",
+        {
+          "label": "Mémoire de Cusy, f. 191v–192r (campagnes et voyage d’Espagne)",
+          "url": "pieces/sources/guichenon-h97-transcription-2026-12-14.md",
+          "kind": "note"
+        },
         "Blasonario transalpino",
         "Foras",
         {
