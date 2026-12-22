@@ -810,5 +810,16 @@
   "Aix, Provence": "Aix, Provence",
   "Naples": "Naples",
   "Aix": "Aix",
-  "Lien Pingon et Pignone": "Pingon and Pignone link"
+  "Lien Pingon et Pignone": "Pingon and Pignone link",
+  "Parcourir la lignée": "Walk the line",
+  "Parcours de la lignée": "Journey along the line",
+  "Fermer": "Close",
+  "Contrôles du parcours": "Tour controls",
+  "Précédent": "Previous",
+  "Pause": "Pause",
+  "Suivant": "Next",
+  "Reprendre": "Resume",
+  "Terminer": "Finish",
+  "Étape {n} sur {total}": "Step {n} of {total}",
+  "← → pour avancer · Espace pour passer · Esc pour quitter": "← → to move · Space to advance · Esc to leave"
 }

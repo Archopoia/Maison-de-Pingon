@@ -275,6 +275,86 @@
     applyView();
   }
 
+  /** @type {number|null} */
+  let panAnimRaf = null;
+
+  function cancelPanAnim() {
+    if (panAnimRaf != null) {
+      cancelAnimationFrame(panAnimRaf);
+      panAnimRaf = null;
+    }
+  }
+
+  function easeInOutCubic(t) {
+    return t < 0.5 ? 4 * t * t * t : 1 - Math.pow(-2 * t + 2, 3) / 2;
+  }
+
+  function animatePanTo(id, scale, durationMs, opts) {
+    cancelPanAnim();
+    const g = geom[id];
+    if (!g || !viewport) return Promise.resolve();
+    const rect = viewport.getBoundingClientRect();
+    const start = { x: view.x, y: view.y, scale: view.scale };
+    const endScale = scale != null ? clampScale(scale) : view.scale;
+    const biasX = opts && opts.biasX != null ? opts.biasX : 0.5;
+    const biasY = opts && opts.biasY != null ? opts.biasY : 0.5;
+    const end = {
+      scale: endScale,
+      x: rect.width * biasX - (g.x + g.w / 2) * endScale,
+      y: rect.height * biasY - (g.y + g.h / 2) * endScale,
+    };
+    const duration = Math.max(280, durationMs || 900);
+    const t0 = performance.now();
+    return new Promise((resolve) => {
+      const tick = (now) => {
+        const t = Math.min(1, (now - t0) / duration);
+        const e = easeInOutCubic(t);
+        view.x = start.x + (end.x - start.x) * e;
+        view.y = start.y + (end.y - start.y) * e;
+        view.scale = start.scale + (end.scale - start.scale) * e;
+        applyView();
+        if (t < 1) {
+          panAnimRaf = requestAnimationFrame(tick);
+        } else {
+          panAnimRaf = null;
+          resolve();
+        }
+      };
+      panAnimRaf = requestAnimationFrame(tick);
+    });
+  }
+
+  function cardScreenCenter(id) {
+    const g = geom[id];
+    if (!g || !viewport) return null;
+    const rect = viewport.getBoundingClientRect();
+    return {
+      x: rect.left + view.x + (g.x + g.w / 2) * view.scale,
+      y: rect.top + view.y + (g.y + g.h / 2) * view.scale,
+      w: g.w * view.scale,
+      h: g.h * view.scale,
+    };
+  }
+
+  function findSpineEdge(fromId, toId) {
+    if (!fromId || !toId) return null;
+    const paths = [...stage.querySelectorAll("path.edge-spine, path.edge-bridge")];
+    return (
+      paths.find(
+        (path) =>
+          (path.dataset.edgeFrom === fromId && path.dataset.edgeTo === toId) ||
+          (path.dataset.edgeFrom === toId && path.dataset.edgeTo === fromId)
+      ) || null
+    );
+  }
+
+  function setSpineLineMode(on) {
+    lineMode = !!on;
+    activeBranches = new Set(data.branches.map((b) => b.id));
+    renderChips();
+    renderTree();
+  }
+
   function audit() {
     return data.dateAudit || {};
   }
@@ -2065,10 +2145,25 @@ if (!hit || !hit.href) return label;
       requestAnimationFrame(() => panTo(selectedId, 0.55));
       window.PingonTree = {
         panTo,
+        animatePanTo,
+        cancelPanAnim,
+        cardScreenCenter,
+        findSpineEdge,
+        setSpineLineMode,
+        spine: () => SPINE.slice(),
+        select: (id) => selectPerson(id, false),
         fit: () => fitIds(null, 0.95),
         fitIds: (ids, maxScale) => fitIds(ids, maxScale),
         fitSpine: () => fitIds(SPINE, 0.72),
         geom: () => geom,
+        getView: () => ({ ...view }),
+        setView: (next) => {
+          if (!next) return;
+          if (next.scale != null) view.scale = clampScale(next.scale);
+          if (next.x != null) view.x = next.x;
+          if (next.y != null) view.y = next.y;
+          applyView();
+        },
         timelinePx: () => PX,
         setTimelinePx: (value) => applyTimelineScale(value, true),
         crossings: () => {
@@ -2102,6 +2197,7 @@ if (!hit || !hit.href) return label;
         },
         cards: () => [...stage.querySelectorAll(".person-card")].map((card) => card.dataset.id),
       };
+      window.dispatchEvent(new CustomEvent("pingon-tree-ready"));
     } catch (err) {
       drawer.innerHTML = `<p class="empty">${escapeHtml(tr("Impossible de charger l’arbre"))} (${escapeHtml(err.message)}).</p>`;
       setStatus(tr("Erreur de chargement"));
