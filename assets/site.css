@@ -806,7 +806,7 @@ body.is-lineage-tour {
       rgba(2, 4, 10, 0.88) calc(var(--tour-r, 110px) * 1.55),
       rgba(0, 0, 0, 0.94) 100%
     );
-  transition: background 0.45s ease;
+  /* Gradient centre/radius are driven each frame from JS; CSS cannot ease custom props here. */
 }
 .lineage-tour-panel {
   position: absolute;

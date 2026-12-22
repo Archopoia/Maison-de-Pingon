@@ -25,6 +25,10 @@
   let savedLineMode = false;
   let overlay = null;
   let vignette = null;
+  /** @type {{x:number,y:number,r:number}|null} currently painted vignette (px) */
+  let vignetteDisplay = null;
+  /** @type {{x:number,y:number,r:number}|null} blend origin for the active step transition */
+  let vignetteBlendFrom = null;
   let panel = null;
   let panelShell = null;
   let progressEl = null;
@@ -193,24 +197,28 @@
     return [...drawn];
   }
 
-  function updateVignette(ids) {
+  function paintVignette(x, y, r) {
+    if (!vignette) return;
+    vignetteDisplay = { x, y, r };
+    vignette.style.setProperty("--tour-x", `${x}px`);
+    vignette.style.setProperty("--tour-y", `${y}px`);
+    vignette.style.setProperty("--tour-r", `${r}px`);
+  }
+
+  /** Screen-space target for the current cluster (moves as the camera pans). */
+  function computeVignetteTarget(ids) {
     const t = tree();
-    if (!vignette || !t) return;
+    if (!t) return null;
     const list = Array.isArray(ids) ? ids : ids ? [ids] : [];
     const boxes = list.map((id) => t.cardScreenBox && t.cardScreenBox(id)).filter(Boolean);
     if (!boxes.length) {
       const center = list[0] && t.cardScreenCenter(list[0]);
-      if (!center) {
-        vignette.style.setProperty("--tour-x", "50%");
-        vignette.style.setProperty("--tour-y", "42%");
-        vignette.style.setProperty("--tour-r", "120px");
-        return;
-      }
-      const r = Math.max(72, Math.max(center.w, center.h) * 0.95 + 36);
-      vignette.style.setProperty("--tour-x", `${center.x}px`);
-      vignette.style.setProperty("--tour-y", `${center.y}px`);
-      vignette.style.setProperty("--tour-r", `${r}px`);
-      return;
+      if (!center) return { x: null, y: null, r: 120, fallback: true };
+      return {
+        x: center.x,
+        y: center.y,
+        r: Math.max(72, Math.max(center.w, center.h) * 0.95 + 36),
+      };
     }
     let left = Infinity;
     let top = Infinity;
@@ -226,10 +234,64 @@
     const cy = (top + bottom) / 2;
     const halfW = (right - left) / 2;
     const halfH = (bottom - top) / 2;
-    const r = Math.max(88, Math.hypot(halfW, halfH) + 52);
-    vignette.style.setProperty("--tour-x", `${cx}px`);
-    vignette.style.setProperty("--tour-y", `${cy}px`);
-    vignette.style.setProperty("--tour-r", `${r}px`);
+    return {
+      x: cx,
+      y: cy,
+      r: Math.max(88, Math.hypot(halfW, halfH) + 52),
+    };
+  }
+
+  function applyVignetteFallback() {
+    if (!vignette) return;
+    vignetteDisplay = null;
+    vignette.style.setProperty("--tour-x", "50%");
+    vignette.style.setProperty("--tour-y", "42%");
+    vignette.style.setProperty("--tour-r", "120px");
+  }
+
+  /**
+   * Paint the vignette for `ids`.
+   * @param {string[]|string} ids
+   * @param {number} [progress] eased 0…1 from the camera tick; omit to snap to target
+   */
+  function updateVignette(ids, progress) {
+    if (!vignette) return;
+    const target = computeVignetteTarget(ids);
+    if (!target) return;
+    if (target.fallback) {
+      applyVignetteFallback();
+      return;
+    }
+
+    const snap =
+      progress == null ||
+      prefersReduced() ||
+      !vignetteBlendFrom ||
+      !Number.isFinite(progress) ||
+      progress >= 1;
+
+    if (snap) {
+      paintVignette(target.x, target.y, target.r);
+      if (progress == null || progress >= 1) vignetteBlendFrom = null;
+      return;
+    }
+
+    const e = Math.min(1, Math.max(0, progress));
+    const from = vignetteBlendFrom;
+    paintVignette(
+      from.x + (target.x - from.x) * e,
+      from.y + (target.y - from.y) * e,
+      from.r + (target.r - from.r) * e
+    );
+  }
+
+  /** Capture the painted vignette so the next camera move eases from here. */
+  function beginVignetteBlend() {
+    if (vignetteDisplay && !prefersReduced()) {
+      vignetteBlendFrom = { ...vignetteDisplay };
+    } else {
+      vignetteBlendFrom = null;
+    }
   }
 
   function highlightCluster(focusId, ids) {
@@ -418,12 +480,15 @@
     const narrow = window.matchMedia("(max-width: 720px)").matches;
     /* Camera always eases, including Précédent / left arrow. */
     const duration = camDuration(CAM_MS);
+    /* Ease vignette with the camera when a prior step left a painted position. */
+    beginVignetteBlend();
+    const onCamTick = (eased) => updateVignette(ids, vignetteBlendFrom ? eased : undefined);
     const fitOpts = {
       inset: panelInset(),
       pad: narrow ? FIT_PAD_NARROW : FIT_PAD_DESKTOP,
       minScale: narrow ? TOUR_MIN_SCALE_NARROW : TOUR_MIN_SCALE,
       maxScale: narrow ? TOUR_MAX_SCALE_NARROW : TOUR_MAX_SCALE,
-      onTick: () => updateVignette(ids),
+      onTick: onCamTick,
     };
 
     if (typeof t.animateFitIds === "function" && ids.length) {
@@ -432,7 +497,7 @@
       await t.animatePanTo(step.id, narrow ? 1.05 : 1.15, duration, {
         biasX: 0.5,
         biasY: narrow ? 0.3 : 0.34,
-        onTick: () => updateVignette(ids),
+        onTick: onCamTick,
       });
     }
     if (token !== stepToken) return;
@@ -492,6 +557,7 @@
     clusterIds,
     index: () => index,
     active: () => active,
+    vignetteDisplay: () => (vignetteDisplay ? { ...vignetteDisplay } : null),
   };
 
   function stop() {
@@ -500,6 +566,8 @@
     clearTrace();
     active = false;
     paused = false;
+    vignetteDisplay = null;
+    vignetteBlendFrom = null;
     if (overlay) overlay.hidden = true;
     document.body.classList.remove("is-lineage-tour");
     app.classList.remove("is-lineage-tour");
@@ -513,7 +581,7 @@
     }
   }
 
-  function onKey(ev) {
+  function onKeyDown(ev) {
     if (!active) return;
     if (ev.key === "Escape") {
       ev.preventDefault();
@@ -531,7 +599,9 @@
       return;
     }
     if (ev.key === " " || ev.code === "Space") {
+      /* Capture: always advance, never also activate a focused tour control. */
       ev.preventDefault();
+      ev.stopPropagation();
       go(1);
       return;
     }
@@ -541,11 +611,21 @@
     }
   }
 
+  function onKeyUp(ev) {
+    if (!active) return;
+    if (ev.key === " " || ev.code === "Space") {
+      ev.preventDefault();
+      ev.stopPropagation();
+    }
+  }
+
   btn.addEventListener("click", () => {
     if (active) stop();
     else start();
   });
-  window.addEventListener("keydown", onKey);
+  /* Space in capture so it wins over focused buttons; other keys bubble. */
+  window.addEventListener("keydown", onKeyDown, true);
+  window.addEventListener("keyup", onKeyUp, true);
   window.addEventListener("resize", () => {
     if (!active || !tourData?.steps[index]) return;
     const ids = clusterIds(tourData.steps[index].id);
