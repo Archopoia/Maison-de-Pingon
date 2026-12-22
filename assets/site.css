@@ -2356,11 +2356,11 @@ main > h3,
 .name-tree-img,
 .name-tree-svg {
   display: block;
-  width: 1360px;
+  width: 1560px;
   max-width: none;
   height: auto;
 }
-@media (min-width: 1180px) {
+@media (min-width: 1340px) {
   .name-tree-img,
   .name-tree-svg {
     width: 100%;
