@@ -17,11 +17,13 @@ Versés dans `#plus-loin-quaix`, `#arbre-du-nom` et la branche SVG « Seigneurie
 
 Équessery, Germi, Aix, Pigonnet, château / maison-forte / Ferme de Pingon (La Motte-Servolex), Cusy, Prangin / Prangins, Marlioz, Sallenôves, Culoz, Premeyzel, Montfort, Bonvillaret, Crest, Aranc, Salagnat, Poncin, Lochieu, Feuillasse, Feuillets / Échelles, Givors / Saint-Cyr, Dôle, Theizé, La Selve, Conques, Arpingon, Mollard Pingon, Repingons / Repingonnes, Le Pingon (Montluel), Pionneins, Begnins, Pinget, Pingon (Rasht, parallèle de lieu seulement).
 
+Ajouts Hugues (même dig) : Feuillan, Saint-Ours, Saint-Ange, La Cueille, Étrepigney, Rougemont, Nantua, La Palière, Saint-Sauveur-de-Blaye, Lyon (canonicat), Turin / Casa del Pingone, Chambéry, Annecy, Moûtiers, Villarembert. Labels de branches : Branche germanique ; Branche Provence et Aix ; Branche Savoie, Bugey, Turin (EN : Germanic branch ; Provence and Aix branch ; Savoy, Bugey, Turin branch). Notices cliquables : `pieces/name-tree/notices.json` + `assets/name-tree.js` (tiroir façon `arbre.html`).
+
 Grimoardus de Pigon / de Picon : témoin rouergate antérieur aux actes d’Aix (même graphie) ; pas de nœud ni de phrase publique qui tire la piste vers Eynesse.
 
-Pas de reconnexion Rasht ↔ Pignone del Carretto / Alexandrie / Alexandre. Nœud `de Pingone 1307` inchangé. Pas de phrase-checklist des graphies.
+Pas de reconnexion Rasht ↔ Pignone del Carretto / Alexandrie / Alexandre. Nœud `de Pingone 1307` inchangé. Pas de phrase-checklist des graphies. Texte Binningi restauré inchangé. `data/family.json` et comportement de `arbre.html` inchangés.
 
 ## Fichiers
 
-- Public : `chapitres.html` (`#plus-loin-quaix`, ajouts `#begon-piconum`, `#bego-bigon`, `#adpigo`, `#arbre-du-nom`, pointeur `#pistes-onomastiques` / `#aix`) ; `pieces/name-tree/arbre-du-nom.svg` + `.en.svg` ; `scripts/build_name_tree_svg.py` ; `assets/site.css` ; `locales/en/html.json` + `hashes.json`.
+- Public : `chapitres.html` (`#plus-loin-quaix`, ajouts `#begon-piconum`, `#bego-bigon`, `#adpigo`, `#arbre-du-nom`, pointeur `#pistes-onomastiques` / `#aix`) ; `pieces/name-tree/arbre-du-nom.svg` + `.en.svg` + `notices.json` ; `scripts/build_name_tree_svg.py` ; `assets/name-tree.js` ; `assets/site.css` ; `locales/en/html.json` + `hashes.json`.
 - Brochures de recherche (hors dépôt site) : chapter-additions-fr, tree-updates, chain, spellings-audit (uploads agent).

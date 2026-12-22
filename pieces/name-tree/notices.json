@@ -1,0 +1,1382 @@
+{
+  "branch-germanique": {
+    "kind": "branch",
+    "title": {
+      "fr": "Branche germanique",
+      "en": "Germanic branch"
+    },
+    "summary": {
+      "fr": "À la racine de l’arbre du nom, un vieux prénom germanique, Bego, déjà porté au VIᵉ siècle par le comte Becco de Clermont, puis par le comte Bégon. Les sources l’écrivent Begonis, Bigo, Bigonem, Bigon, Bicgo, Bico, Picco, Bègue et Bègues. C’est de ce tronc que partent les branches qui mènent, plus loin qu’Aix, jusqu’à Pingon.",
+      "en": "At the root of the name tree sits an old Germanic forename, Bego, already borne in the sixth century by Count Becco of Clermont, then by Count Bégon. The sources write Begonis, Bigo, Bigonem, Bigon, Bicgo, Bico, Picco, Bègue and Bègues. From this stem the branches that lead, further than Aix, to Pingon."
+    },
+    "href": "chapitres.html#arbre-du-nom"
+  },
+  "branch-burgonde": {
+    "kind": "branch",
+    "title": {
+      "fr": "Branche burgonde",
+      "en": "Burgundian branch"
+    },
+    "summary": {
+      "fr": "La branche burgonde part de Bino, de Bingo et des Binningi de Begnins, avec ses châteaux et le bassin de Prangins, et mène à Pingo, puis à Pingon. Le cousin de Dombes, Pionneins et son château, et la commune de Binges, tiennent le même stock.",
+      "en": "The Burgundian branch starts from Bino, Bingo and the Binningi of Begnins, with its castles and the Prangins basin, and leads to Pingo, then to Pingon. The Dombes cousin, Pionneins and its castle, and the commune of Binges, hold the same stock."
+    },
+    "href": "chapitres.html#begnins-binningi"
+  },
+  "branch-rouergate": {
+    "kind": "branch",
+    "title": {
+      "fr": "Branche rouergate",
+      "en": "Rouergue branch"
+    },
+    "summary": {
+      "fr": "La branche rouergate part du même prénom, devenu le village de Begoin, puis Bégon, à La Selve, que le latin des cartulaires rend par Piconum et Pigo, avec la commanderie templière et le voisinage de Cassagnes-Bégonhès.",
+      "en": "The Rouergue branch starts from the same forename, become the village of Begoin, then Bégon, at La Selve, which the Latin of the cartularies renders as Piconum and Pigo, with the Templar commandery and the neighbourhood of Cassagnes-Bégonhès."
+    },
+    "href": "chapitres.html#begon-piconum"
+  },
+  "branch-conques": {
+    "kind": "branch",
+    "title": {
+      "fr": "Branche de Conques",
+      "en": "Conques branch"
+    },
+    "summary": {
+      "fr": "La branche de Conques, en Rouergue, porte le prénom Bego dès 852, puis Begonis et Begonem, et, dans les mêmes décennies, le surnom « de Pigon » et « de Picon » de Grimoardus, au XIᵉ siècle, plus d’un siècle et demi avant les actes d’Aix.",
+      "en": "The Conques branch, in the Rouergue, bears the forename Bego from 852, then Begonis and Begonem, and, in the same decades, the surname “de Pigon” and “de Picon” of Grimoardus, in the eleventh century, more than a century and a half before the acts of Aix."
+    },
+    "href": "chapitres.html#plus-loin-quaix"
+  },
+  "branch-lyonnaise": {
+    "kind": "branch",
+    "title": {
+      "fr": "Branche lyonnaise",
+      "en": "Lyonnais branch"
+    },
+    "summary": {
+      "fr": "La branche lyonnaise garde, en 832, Adpigo ou ad Pigo, à Theizé, que les éditeurs lisent dans La Pigotière d’Oingt. Le IXᵉ siècle réunit ainsi le comte en B et en P, le lieu Pigo du Lyonnais et l’abbé Bego du Rouergue.",
+      "en": "The Lyonnais branch keeps, in 832, Adpigo or ad Pigo, at Theizé, which the editors read in La Pigotière of Oingt. The ninth century thus gathers the count in B and in P, the place Pigo of the Lyonnais and Abbot Bego of the Rouergue."
+    },
+    "href": "chapitres.html#adpigo"
+  },
+  "branch-provence": {
+    "kind": "branch",
+    "title": {
+      "fr": "Branche Provence et Aix",
+      "en": "Provence and Aix branch"
+    },
+    "summary": {
+      "fr": "La branche provençale porte le nom à Aix : de Picono en 1244, de Pigone en 1246, de Pigon et de Pigono en 1256, puis de Pingon, avec les fiefs d’Equessery et de Germi. C’est la souche que Guichenon, Emmanuel-Philibert et l’arrêt de 1779 retiennent pour la maison.",
+      "en": "The Provençal branch carries the name at Aix: de Picono in 1244, de Pigone in 1246, de Pigon and de Pigono in 1256, then de Pingon, with the fiefs of Equessery and Germi. It is the stem that Guichenon, Emmanuel-Philibert and the judgment of 1779 retain for the house."
+    },
+    "href": "chapitres.html#aix"
+  },
+  "branch-savoie": {
+    "kind": "branch",
+    "title": {
+      "fr": "Branche Savoie, Bugey, Turin",
+      "en": "Savoy, Bugey, Turin branch"
+    },
+    "summary": {
+      "fr": "De Provence, la maison passe en Bugey et en Savoie, où les notaires écrivent Pingonis, et à Turin, où Emmanuel-Philibert signe Pingone et Pingonius. Poncin, Aranc, La Motte-Servolex et la Casa del Pingone tiennent le bras savoisien et la lignée vivante.",
+      "en": "From Provence, the house passes into Bugey and Savoy, where the notaries write Pingonis, and to Turin, where Emmanuel-Philibert signs Pingone and Pingonius. Poncin, Aranc, La Motte-Servolex and the Casa del Pingone hold the Savoyard arm and the living line."
+    },
+    "href": "monographie.html#savoy"
+  },
+  "branch-seigneuries": {
+    "kind": "branch",
+    "title": {
+      "fr": "Seigneuries et demeures",
+      "en": "Lordships and seats"
+    },
+    "summary": {
+      "fr": "Sur l’arbre, les lieux de la maison prennent place à leur tour : Cusy, Prangin, Marlioz, Sallenôves, Culoz, Premeyzel, Montfort, Bonvillaret, le Crest, Feuillan, Saint-Ours, Lochieu, la Feuillasse, les Feuillets et Givors, avec les demeures de La Motte et les toponymes qui multiplient le nom.",
+      "en": "On the tree, the seats of the house take their place in turn: Cusy, Prangin, Marlioz, Sallenôves, Culoz, Premeyzel, Montfort, Bonvillaret, Crest, Feuillan, Saint-Ours, Lochieu, Feuillasse, the Feuillets and Givors, with the dwellings of La Motte and the toponyms that multiply the name."
+    },
+    "href": "chapitres.html#titres"
+  },
+  "becco": {
+    "kind": "person",
+    "title": {
+      "fr": "Becco / Becgo (VIᵉ s.)",
+      "en": "Becco / Becgo (6th c.)"
+    },
+    "summary": {
+      "fr": "Le comte Becco, ou Becgo, de Clermont apparaît au VIᵉ siècle chez Grégoire de Tours. Il ouvre, dans l’arbre du nom, la série des formes germaniques en Bego dont Pingon peut se lire comme une continuation illustre.",
+      "en": "Count Becco, or Becgo, of Clermont appears in the sixth century in Gregory of Tours. He opens, on the name tree, the series of Germanic Bego forms of which Pingon may be read as an illustrious continuation."
+    },
+    "href": "chapitres.html#bego-bigon"
+  },
+  "bego": {
+    "kind": "person",
+    "title": {
+      "fr": "Bego / Beggo",
+      "en": "Bego / Beggo"
+    },
+    "summary": {
+      "fr": "Bego, ou Beggo, est le prénom germanique que les chartes déclinent en Begonis, Bigo, Bicgo et Picco. Depoin et le cartulaire de Savigny le placent parmi les comtes de Paris ; l’arbre du nom le tient pour le tronc commun des branches qui mènent à Pingon.",
+      "en": "Bego, or Beggo, is the Germanic forename that the charters decline as Begonis, Bigo, Bicgo and Picco. Depoin and the Savigny cartulary place him among the counts of Paris; the name tree holds him as the common stem of the branches that lead to Pingon."
+    },
+    "href": "chapitres.html#bego-bigon"
+  },
+  "begonis": {
+    "kind": "person",
+    "title": {
+      "fr": "Begonis",
+      "en": "Begonis"
+    },
+    "summary": {
+      "fr": "Begonis est la forme latine du génitif de Bego, fréquente dans les chartes carolingiennes. Elle annonce les écritures Begonem et Begonh que le Rouergue et Conques portent ensuite.",
+      "en": "Begonis is the Latin genitive form of Bego, frequent in Carolingian charters. It foreshadows the writings Begonem and Begonh that the Rouergue and Conques later bear."
+    },
+    "href": "chapitres.html#bego-bigon"
+  },
+  "bigo": {
+    "kind": "person",
+    "title": {
+      "fr": "Bigo / Bigonem / Bigon",
+      "en": "Bigo / Bigonem / Bigon"
+    },
+    "summary": {
+      "fr": "Bigo, Bigonem et Bigon sont les graphies du même comte dans les sources parisiennes et lyonnaises. Ermold le Noir et les traductions françaises retiennent Bigon ; l’Italie connaît aussi un Bigon parallèle.",
+      "en": "Bigo, Bigonem and Bigon are spellings of the same count in the Parisian and Lyonnais sources. Ermold the Black and the French translations keep Bigon; Italy also knows a parallel Bigon."
+    },
+    "href": "chapitres.html#bego-bigon"
+  },
+  "bicgo": {
+    "kind": "person",
+    "title": {
+      "fr": "Bicgo",
+      "en": "Bicgo"
+    },
+    "summary": {
+      "fr": "Bicgo est une graphie rare du même dossier Bego, conservée dans les variantes que l’arbre du nom réunit sous le trait or des formes d’une même source.",
+      "en": "Bicgo is a rare spelling of the same Bego dossier, kept among the variants that the name tree gathers under the gold stroke of forms from one source."
+    },
+    "href": "chapitres.html#bego-bigon"
+  },
+  "bico": {
+    "kind": "person",
+    "title": {
+      "fr": "Bico (793)",
+      "en": "Bico (793)"
+    },
+    "summary": {
+      "fr": "Bico apparaît en 793 dans le dossier germanique du prénom. Avec Becco et Bego, il nourrit la piste qui, de siècle en siècle, mène aux graphies en Pi- de Pingon.",
+      "en": "Bico appears in 793 in the Germanic dossier of the forename. With Becco and Bego, it feeds the lead that, century by century, reaches the Pi- spellings of Pingon."
+    },
+    "href": "chapitres.html#bego-bigon"
+  },
+  "picco": {
+    "kind": "person",
+    "title": {
+      "fr": "Picco (816)",
+      "en": "Picco (816)"
+    },
+    "summary": {
+      "fr": "Le comte Picco meurt en 816. Seize ans plus tard, Adpigo paraît à Theizé : le IXᵉ siècle réunit ainsi, dans un même temps, le comte en B et en P et le lieu Pigo du Lyonnais.",
+      "en": "Count Picco dies in 816. Sixteen years later, Adpigo appears at Theizé: the ninth century thus gathers, in the same time, the count in B and in P and the place Pigo of the Lyonnais."
+    },
+    "href": "chapitres.html#adpigo"
+  },
+  "bigon-fr": {
+    "kind": "person",
+    "title": {
+      "fr": "Bigon (Ermold, trad.)",
+      "en": "Bigon (Ermold, tr.)"
+    },
+    "summary": {
+      "fr": "Les traductions d’Ermold le Noir écrivent Bigon pour le comte. Cette forme française rapproche déjà Bego des graphies en -gon que Pingon portera.",
+      "en": "The translations of Ermold the Black write Bigon for the count. This French form already brings Bego close to the -gon spellings that Pingon will bear."
+    },
+    "href": "chapitres.html#bego-bigon"
+  },
+  "bego-wit": {
+    "kind": "person",
+    "title": {
+      "fr": "Bego (Savigny, SV)",
+      "en": "Bego (Savigny, SV)"
+    },
+    "summary": {
+      "fr": "Le cartulaire de Savigny, charte 18, et Saint-Victor de Marseille nomment Bego dans le même dossier comtal. L’arbre le place à côté de Picco et de Bigon.",
+      "en": "The Savigny cartulary, charter 18, and Saint-Victor of Marseille name Bego in the same comital dossier. The tree places him beside Picco and Bigon."
+    },
+    "href": "chapitres.html#bego-bigon"
+  },
+  "begue": {
+    "kind": "person",
+    "title": {
+      "fr": "Bègue / Bègues / Bégon",
+      "en": "Bègue / Bègues / Bégon"
+    },
+    "summary": {
+      "fr": "Bègue, Bègues et Bégon sont les formes romanes du prénom. Ferdinand Lot, dans Romania en 1897, les étudie ; de là descend la branche rouergate de Begoin et de Bégon à La Selve.",
+      "en": "Bègue, Bègues and Bégon are the Romance forms of the forename. Ferdinand Lot, in Romania in 1897, studies them; from there descends the Rouergue branch of Begoin and of Bégon at La Selve."
+    },
+    "href": "chapitres.html#begon-piconum"
+  },
+  "begues": {
+    "kind": "person",
+    "title": {
+      "fr": "Bègues (Lot, 1897)",
+      "en": "Bègues (Lot, 1897)"
+    },
+    "summary": {
+      "fr": "L’article de Ferdinand Lot sur « Bègues » (Romania, 1897) fixe la lecture romane du prénom. L’arbre du nom le place entre Bègue et le Bigon d’Italie, en parallèle.",
+      "en": "Ferdinand Lot’s article on “Bègues” (Romania, 1897) fixes the Romance reading of the forename. The name tree places it between Bègue and the Bigon of Italy, in parallel."
+    },
+    "href": "chapitres.html#begon-piconum"
+  },
+  "bigon-it": {
+    "kind": "person",
+    "title": {
+      "fr": "Bigon (Italie)",
+      "en": "Bigon (Italy)"
+    },
+    "summary": {
+      "fr": "Un Bigon d’Italie paraît en parallèle du dossier français. L’arbre le relie en trait pointillé : forme voisine, autre dossier, sans filiation inventée.",
+      "en": "A Bigon of Italy appears in parallel with the French dossier. The tree links it with a dotted stroke: a neighbouring form, another dossier, with no invented filiation."
+    },
+    "href": "chapitres.html#arbre-du-nom"
+  },
+  "bino": {
+    "kind": "person",
+    "title": {
+      "fr": "Bino / Benno",
+      "en": "Bino / Benno"
+    },
+    "summary": {
+      "fr": "Bino, ou Benno, ouvre la branche burgonde. De lui partent Bingo et les Binningi, dont Begnins garde le souvenir toponymique jusqu’au XIIᵉ siècle.",
+      "en": "Bino, or Benno, opens the Burgundian branch. From him come Bingo and the Binningi, of which Begnins keeps the toponymic memory into the twelfth century."
+    },
+    "href": "chapitres.html#begnins-binningi"
+  },
+  "bingo": {
+    "kind": "person",
+    "title": {
+      "fr": "Bingo / Bingon",
+      "en": "Bingo / Bingon"
+    },
+    "summary": {
+      "fr": "Bingo, ou Bingon, est la lecture reconstruite qui mène des Binningi à Pingo, puis à Pingon. L’arbre la propose comme une piste onomastique possible et curieuse, non comme un acte de filiation.",
+      "en": "Bingo, or Bingon, is the reconstructed reading that leads from the Binningi to Pingo, then to Pingon. The tree offers it as a possible and curious onomastic lead, not as an act of filiation."
+    },
+    "href": "chapitres.html#begnins-binningi"
+  },
+  "pingo": {
+    "kind": "person",
+    "title": {
+      "fr": "Pingo",
+      "en": "Pingo"
+    },
+    "summary": {
+      "fr": "Pingo est l’étape reconstruite entre Bingo et Pingon (α). Elle tient la piste burgonde, à côté de Begnins et de Prangins.",
+      "en": "Pingo is the reconstructed step between Bingo and Pingon (α). It holds the Burgundian lead, beside Begnins and Prangins."
+    },
+    "href": "chapitres.html#begnins-binningi"
+  },
+  "pingon-a": {
+    "kind": "person",
+    "title": {
+      "fr": "Pingon (α)",
+      "en": "Pingon (α)"
+    },
+    "summary": {
+      "fr": "Pingon (α) désigne, sur l’arbre, l’aboutissement de la piste Bingo → Pingo. C’est une lecture onomastique, proposée à côté de la chaîne documentée d’Aix.",
+      "en": "Pingon (α) marks, on the tree, the outcome of the Bingo → Pingo lead. It is an onomastic reading, offered beside the documented chain of Aix."
+    },
+    "href": "chapitres.html#arbre-du-nom"
+  },
+  "pingon-b": {
+    "kind": "person",
+    "title": {
+      "fr": "Pingon (β)",
+      "en": "Pingon (β)"
+    },
+    "summary": {
+      "fr": "Pingon (β) suit la piste *Pinningos → *Pingos, cousine de Begnins. Pionneins et son château, en Dombes, tiennent le même stock.",
+      "en": "Pingon (β) follows the *Pinningos → *Pingos lead, cousin to Begnins. Pionneins and its castle, in the Dombes, hold the same stock."
+    },
+    "href": "chapitres.html#autres-pingon"
+  },
+  "conques-bego": {
+    "kind": "person",
+    "title": {
+      "fr": "Bego, abbé de Conques 852",
+      "en": "Bego, abbot of Conques 852"
+    },
+    "summary": {
+      "fr": "En 852, Bego est abbé de Conques. Le cartulaire, édité par Desjardins, ouvre ainsi la branche rouergate du prénom, un siècle avant Begonis de Conchas.",
+      "en": "In 852, Bego is abbot of Conques. The cartulary, edited by Desjardins, thus opens the Rouergue branch of the forename, a century before Begonis de Conchas."
+    },
+    "href": "chapitres.html#plus-loin-quaix"
+  },
+  "conques-begonis": {
+    "kind": "person",
+    "title": {
+      "fr": "Begonis de Conchas 1078",
+      "en": "Begonis de Conchas 1078"
+    },
+    "summary": {
+      "fr": "Begonis de Conchas paraît en 1078 dans le cartulaire de Conques. La forme rejoint Begonem et, bientôt, le surnom de Pigon porté par Grimoardus.",
+      "en": "Begonis de Conchas appears in 1078 in the Conques cartulary. The form joins Begonem and, soon, the surname de Pigon borne by Grimoardus."
+    },
+    "href": "chapitres.html#plus-loin-quaix"
+  },
+  "conques-begonem": {
+    "kind": "person",
+    "title": {
+      "fr": "abbatem Begonem 1087–1108",
+      "en": "abbatem Begonem 1087–1108"
+    },
+    "summary": {
+      "fr": "L’abbé Begonem tient Conques de 1087 à 1108. Dans les mêmes décennies, Grimoardus s’écrit de Pigon et de Picon : le Rouergue porte déjà le nom plus d’un siècle et demi avant Aix.",
+      "en": "Abbot Begonem holds Conques from 1087 to 1108. In the same decades, Grimoardus writes himself de Pigon and de Picon: the Rouergue already bears the name more than a century and a half before Aix."
+    },
+    "href": "chapitres.html#plus-loin-quaix"
+  },
+  "grimoard": {
+    "kind": "person",
+    "title": {
+      "fr": "de Pigon / de Picon",
+      "en": "de Pigon / de Picon"
+    },
+    "summary": {
+      "fr": "Grimoardus, au XIᵉ siècle, s’écrit de Pigon et de Picon dans le cartulaire de Conques. Ce n’est pas une correction d’Eynesse : c’est un surnom rouergat, piste illustre vers de Picono d’Aix.",
+      "en": "Grimoardus, in the eleventh century, writes himself de Pigon and de Picon in the Conques cartulary. This is not a correction of Eynesse: it is a Rouergue surname, an illustrious lead toward de Picono of Aix."
+    },
+    "href": "chapitres.html#plus-loin-quaix"
+  },
+  "picono": {
+    "kind": "person",
+    "title": {
+      "fr": "de Picono 1244",
+      "en": "de Picono 1244"
+    },
+    "summary": {
+      "fr": "Le 16 juin 1244, à Aix, un témoin s’écrit de Picono dans le cartulaire de Saint-Victor. C’est l’une des plus anciennes graphies aixoises du nom de la maison.",
+      "en": "On 16 June 1244, at Aix, a witness writes himself de Picono in the Saint-Victor cartulary. It is one of the oldest Aix spellings of the house’s name."
+    },
+    "href": "chapitres.html#aix"
+  },
+  "pigone": {
+    "kind": "person",
+    "title": {
+      "fr": "de Pigone 1246",
+      "en": "de Pigone 1246"
+    },
+    "summary": {
+      "fr": "En 1246, la même main aixoise s’écrit de Pigone. Les éditeurs lisent Picono vel Pigone : identification de source, trait bleu sur l’arbre.",
+      "en": "In 1246, the same Aix hand writes itself de Pigone. The editors read Picono vel Pigone: a source identification, blue stroke on the tree."
+    },
+    "href": "chapitres.html#aix"
+  },
+  "pinco": {
+    "kind": "person",
+    "title": {
+      "fr": "de Pinco 1247",
+      "en": "de Pinco 1247"
+    },
+    "summary": {
+      "fr": "En mai 1247, Vuillermus de Pinco témoigne pour la chartreuse de Saint-Hugon. Le c de Pinco annonce le Pinconius que Goussancourt latinise en 1643.",
+      "en": "In May 1247, Vuillermus de Pinco witnesses for the charterhouse of Saint-Hugon. The c of Pinco foreshadows the Pinconius that Goussancourt latinizes in 1643."
+    },
+    "href": "chapitres.html#arbre-du-nom"
+  },
+  "picont": {
+    "kind": "person",
+    "title": {
+      "fr": "Picont / Picon",
+      "en": "Picont / Picon"
+    },
+    "summary": {
+      "fr": "Picont et Picon sont des graphies aixoises du même dossier. Elles rejoignent Picono et Piconus avant que la maison n’écrive de Pingon.",
+      "en": "Picont and Picon are Aix spellings of the same dossier. They join Picono and Piconus before the house writes de Pingon."
+    },
+    "href": "chapitres.html#aix"
+  },
+  "piconus": {
+    "kind": "person",
+    "title": {
+      "fr": "Picono / Piconus",
+      "en": "Picono / Piconus"
+    },
+    "summary": {
+      "fr": "Picono et Piconus déclinent le nom à Aix au XIIIᵉ siècle. De là sortent de Pigon, Pigono, puis de Pingon, avec Equessery et Germi.",
+      "en": "Picono and Piconus decline the name at Aix in the thirteenth century. From there come de Pigon, Pigono, then de Pingon, with Equessery and Germi."
+    },
+    "href": "chapitres.html#aix"
+  },
+  "pierre-pigon": {
+    "kind": "person",
+    "title": {
+      "fr": "de Pigon / Pigono",
+      "en": "de Pigon / Pigono"
+    },
+    "summary": {
+      "fr": "De Pigon et Pigono paraissent à Aix en 1256. La tradition du Pigonnet tient de la famille de Pigon, présente autour d’Aix depuis l’époque du roi René.",
+      "en": "De Pigon and Pigono appear at Aix in 1256. The tradition of the Pigonnet holds from the de Pigon family, present around Aix since the time of King René."
+    },
+    "href": "chapitres.html#pigonnet"
+  },
+  "pingon-aix": {
+    "kind": "person",
+    "title": {
+      "fr": "de Pingon",
+      "en": "de Pingon"
+    },
+    "summary": {
+      "fr": "De Pingon est la forme que la maison porte à Aix, puis en Bugey et en Savoie. Guichenon, Emmanuel-Philibert et l’arrêt de 1779 en font la souche reconnue.",
+      "en": "De Pingon is the form the house bears at Aix, then in Bugey and Savoy. Guichenon, Emmanuel-Philibert and the judgment of 1779 make it the recognised stem."
+    },
+    "href": "monographie.html#antiquite"
+  },
+  "pigono-ou": {
+    "kind": "person",
+    "title": {
+      "fr": "Pigono ou Pingon",
+      "en": "Pigono ou Pingon"
+    },
+    "summary": {
+      "fr": "Pigono ou Pingon : les deux écritures se côtoient dans le dossier aixois avant que Pingon ne l’emporte dans les actes savoyards.",
+      "en": "Pigono or Pingon: the two writings sit side by side in the Aix dossier before Pingon prevails in the Savoyard acts."
+    },
+    "href": "chapitres.html#aix"
+  },
+  "pignone": {
+    "kind": "person",
+    "title": {
+      "fr": "Pignone (Naples)",
+      "en": "Pignone (Naples)"
+    },
+    "summary": {
+      "fr": "À Naples, la maison Pignone, venue de Provence avec Charles Iᵉʳ d’Anjou, porte un nom voisin. L’arbre la place en parallèle : graphie parallèle seulement, sans fusion avec Pingon du Rasht ni avec d’autres dossiers.",
+      "en": "At Naples, the Pignone house, come from Provence with Charles I of Anjou, bears a neighbouring name. The tree places it in parallel: a parallel spelling only, with no merger with Pingon of Rasht or with other dossiers."
+    },
+    "href": "chapitres.html#arbre-du-nom"
+  },
+  "pignonus": {
+    "kind": "person",
+    "title": {
+      "fr": "Petrus Pignonus 1299",
+      "en": "Petrus Pignonus 1299"
+    },
+    "summary": {
+      "fr": "Petrus Pignonus paraît en 1299-1300 dans le dossier napolitain. Forme latine de Pignone, elle reste une parallèle du nom, non une filiation de la maison de Pingon.",
+      "en": "Petrus Pignonus appears in 1299-1300 in the Neapolitan dossier. A Latin form of Pignone, it remains a parallel of the name, not a filiation of the house of Pingon."
+    },
+    "href": "chapitres.html#arbre-du-nom"
+  },
+  "humbert": {
+    "kind": "person",
+    "title": {
+      "fr": "de Pingone 1307",
+      "en": "de Pingone 1307"
+    },
+    "summary": {
+      "fr": "Humbert de Pingon, chanoine de Saint-Paul de Lyon, témoigne le 7 décembre 1307 du traité entre Jean de Chabut et Humbert, sire de Thoire et de Villars. L’acte écrit de Pingone : forme savoisienne déjà fixée.",
+      "en": "Humbert de Pingon, canon of Saint-Paul of Lyon, witnesses on 7 December 1307 the treaty between Jean de Chabut and Humbert, lord of Thoire and Villars. The act writes de Pingone: a Savoyard form already fixed."
+    },
+    "href": "chapitres.html#titres"
+  },
+  "pingonis": {
+    "kind": "person",
+    "title": {
+      "fr": "Pingonis",
+      "en": "Pingonis"
+    },
+    "summary": {
+      "fr": "Pingonis est la forme latine des notaires de Poncin et de Chambéry. Humbertus Pingonis de Poncino souscrit à Sion le 31 août 1446 ; les protocoles ducaux la reprennent.",
+      "en": "Pingonis is the Latin form of the notaries of Poncin and Chambéry. Humbertus Pingonis de Poncino signs at Sion on 31 August 1446; the ducal protocols take it up."
+    },
+    "href": "chapitres.html#poncin-notaires"
+  },
+  "pingon-aranc": {
+    "kind": "person",
+    "title": {
+      "fr": "Pingon (Aranc)",
+      "en": "Pingon (Aranc)"
+    },
+    "summary": {
+      "fr": "À Aranc, la maison écrit Pingon dans les registres et sur la porte de grange (« A. Pingon », 1798). La lignée vivante part de Jean-Antoine, marié à Boyeux en 1644.",
+      "en": "At Aranc, the house writes Pingon in the registers and on the barn door (“A. Pingon”, 1798). The living line starts from Jean-Antoine, married at Boyeux in 1644."
+    },
+    "href": "monographie.html#aranc"
+  },
+  "pingone": {
+    "kind": "person",
+    "title": {
+      "fr": "Pingone / Pingonius",
+      "en": "Pingone / Pingonius"
+    },
+    "summary": {
+      "fr": "À Turin, Emmanuel-Philibert signe Pingone et Pingonius. Historien de la maison de Savoie, il fixe dans ses ouvrages la graphie savoisienne du nom.",
+      "en": "At Turin, Emmanuel-Philibert signs Pingone and Pingonius. Historian of the house of Savoy, he fixes in his works the Savoyard spelling of the name."
+    },
+    "href": "monographie.html#savoy"
+  },
+  "pinconius": {
+    "kind": "person",
+    "title": {
+      "fr": "Pinconius 1643",
+      "en": "Pinconius 1643"
+    },
+    "summary": {
+      "fr": "Goussancourt, en 1643, latinise le nom en Pinconius. La forme rejoint le de Pinco de 1247 et les Pincon / Pinconus / Pinconio des registres.",
+      "en": "Goussancourt, in 1643, latinizes the name as Pinconius. The form joins the de Pinco of 1247 and the Pincon / Pinconus / Pinconio of the registers."
+    },
+    "href": "chapitres.html#arbre-du-nom"
+  },
+  "pincon-forms": {
+    "kind": "person",
+    "title": {
+      "fr": "Pincon / Pinconus / Pinconio",
+      "en": "Pincon / Pinconus / Pinconio"
+    },
+    "summary": {
+      "fr": "Pincon, Pinconus et Pinconio sont les variantes que les notaires et les latinistes écrivent au XVIIᵉ siècle, autour de Pinconius.",
+      "en": "Pincon, Pinconus and Pinconio are the variants that notaries and Latinists write in the seventeenth century, around Pinconius."
+    },
+    "href": "chapitres.html#arbre-du-nom"
+  },
+  "pigoz": {
+    "kind": "person",
+    "title": {
+      "fr": "pigoz / Depingon",
+      "en": "pigoz / Depingon"
+    },
+    "summary": {
+      "fr": "Les registres d’Aranc écrivent pigoz ; Depingon apparaît aussi. Ce sont des graphies locales de Pingon, non un second nom de maison.",
+      "en": "The registers of Aranc write pigoz; Depingon also appears. These are local spellings of Pingon, not a second house name."
+    },
+    "href": "monographie.html#aranc"
+  },
+  "binges": {
+    "kind": "place",
+    "title": {
+      "fr": "Binges / Benges",
+      "en": "Binges / Benges"
+    },
+    "summary": {
+      "fr": "La commune de Binges, autrefois Benges, tient le même stock burgonde que Begnins et Bingo. L’arbre la place à côté de la branche des Binningi.",
+      "en": "The commune of Binges, formerly Benges, holds the same Burgundian stock as Begnins and Bingo. The tree places it beside the Binningi branch."
+    },
+    "href": "chapitres.html#autres-pingon"
+  },
+  "binningos": {
+    "kind": "place",
+    "title": {
+      "fr": "*Binningos",
+      "en": "*Binningos"
+    },
+    "summary": {
+      "fr": "*Binningos est la forme reconstruite dont dérivent Bingins, Binnins, Bignins et Begnins. L’arbre la propose en italique, comme une étape possible de la piste burgonde.",
+      "en": "*Binningos is the reconstructed form from which Bingins, Binnins, Bignins and Begnins derive. The tree offers it in italics, as a possible step of the Burgundian lead."
+    },
+    "href": "chapitres.html#begnins-binningi"
+  },
+  "binningi": {
+    "kind": "place",
+    "title": {
+      "fr": "Binningi",
+      "en": "Binningi"
+    },
+    "summary": {
+      "fr": "Les Binningi sont le peuple ou le groupe dont Begnins garde le nom. La piste Bingo → Pingon s’appuie sur cette continuité toponymique du bassin de Prangins.",
+      "en": "The Binningi are the people or group of which Begnins keeps the name. The Bingo → Pingon lead rests on this toponymic continuity of the Prangins basin."
+    },
+    "href": "chapitres.html#begnins-binningi"
+  },
+  "bingins": {
+    "kind": "place",
+    "title": {
+      "fr": "Bingins 1145",
+      "en": "Bingins 1145"
+    },
+    "summary": {
+      "fr": "Bingins apparaît en 1145. C’est la première écriture datée de la série qui mène à Begnins.",
+      "en": "Bingins appears in 1145. It is the first dated writing of the series that leads to Begnins."
+    },
+    "href": "chapitres.html#begnins-binningi"
+  },
+  "binnins": {
+    "kind": "place",
+    "title": {
+      "fr": "Binnins 1204",
+      "en": "Binnins 1204"
+    },
+    "summary": {
+      "fr": "Binnins, en 1204, poursuit la chaîne Bingins → Bignins → Begnins.",
+      "en": "Binnins, in 1204, continues the chain Bingins → Bignins → Begnins."
+    },
+    "href": "chapitres.html#begnins-binningi"
+  },
+  "bignins": {
+    "kind": "place",
+    "title": {
+      "fr": "Bignins 1226",
+      "en": "Bignins 1226"
+    },
+    "summary": {
+      "fr": "Bignins, en 1226, est l’avant-dernière forme avant Begnins.",
+      "en": "Bignins, in 1226, is the penultimate form before Begnins."
+    },
+    "href": "chapitres.html#begnins-binningi"
+  },
+  "begnins": {
+    "kind": "place",
+    "title": {
+      "fr": "Begnins",
+      "en": "Begnins"
+    },
+    "summary": {
+      "fr": "Begnins, sur le Léman, garde le nom des Binningi. Ses châteaux et le bassin de Prangins ancrent la branche burgonde de l’arbre du nom.",
+      "en": "Begnins, on Lake Geneva, keeps the name of the Binningi. Its castles and the Prangins basin anchor the Burgundian branch of the name tree."
+    },
+    "href": "chapitres.html#begnins-binningi"
+  },
+  "pinningos": {
+    "kind": "place",
+    "title": {
+      "fr": "*Pinningos",
+      "en": "*Pinningos"
+    },
+    "summary": {
+      "fr": "*Pinningos est la lecture reconstruite parallèle à *Binningos, sur la piste qui mène à Pingon (β) et à Pionneins.",
+      "en": "*Pinningos is the reconstructed reading parallel to *Binningos, on the lead that reaches Pingon (β) and Pionneins."
+    },
+    "href": "chapitres.html#begnins-binningi"
+  },
+  "pingos": {
+    "kind": "place",
+    "title": {
+      "fr": "*Pingos / *Pingins",
+      "en": "*Pingos / *Pingins"
+    },
+    "summary": {
+      "fr": "*Pingos et *Pingins prolongent *Pinningos vers Pingon (β), à côté du château de Pionneins.",
+      "en": "*Pingos and *Pingins extend *Pinningos toward Pingon (β), beside the castle of Pionneins."
+    },
+    "href": "chapitres.html#autres-pingon"
+  },
+  "pionneins": {
+    "kind": "place",
+    "title": {
+      "fr": "Pionneins / château",
+      "en": "Pionneins / castle"
+    },
+    "summary": {
+      "fr": "Pionneins, en Dombes, et son château tiennent le même stock que Begnins. L’arbre les place au bout de la piste Pingon (β).",
+      "en": "Pionneins, in the Dombes, and its castle hold the same stock as Begnins. The tree places them at the end of the Pingon (β) lead."
+    },
+    "href": "chapitres.html#autres-pingon"
+  },
+  "begoin": {
+    "kind": "place",
+    "title": {
+      "fr": "Begoin 1148",
+      "en": "Begoin 1148"
+    },
+    "summary": {
+      "fr": "Begoin apparaît en 1148. Le village rouergat porte le prénom Bego devenu lieu, avant Begonin et Bégon.",
+      "en": "Begoin appears in 1148. The Rouergue village bears the forename Bego become place, before Begonin and Bégon."
+    },
+    "href": "chapitres.html#begon-piconum"
+  },
+  "begonin": {
+    "kind": "place",
+    "title": {
+      "fr": "Begonin 1150",
+      "en": "Begonin 1150"
+    },
+    "summary": {
+      "fr": "Begonin, en 1150, continue Begoin vers Begonh et Bégon à La Selve.",
+      "en": "Begonin, in 1150, continues Begoin toward Begonh and Bégon at La Selve."
+    },
+    "href": "chapitres.html#begon-piconum"
+  },
+  "begonh": {
+    "kind": "place",
+    "title": {
+      "fr": "Begonh",
+      "en": "Begonh"
+    },
+    "summary": {
+      "fr": "Begonh est la forme occitane qui mène à Bégon et à Bégonhès. Le latin des cartulaires rend le même lieu par Piconum et Pigo.",
+      "en": "Begonh is the Occitan form that leads to Bégon and to Bégonhès. The Latin of the cartularies renders the same place as Piconum and Pigo."
+    },
+    "href": "chapitres.html#begon-piconum"
+  },
+  "begon": {
+    "kind": "place",
+    "title": {
+      "fr": "Bégon",
+      "en": "Bégon"
+    },
+    "summary": {
+      "fr": "Bégon, à La Selve, est le village que les cartulaires écrivent aussi Piconum et Pigo. Identification de source, trait bleu : un même lieu, deux écritures.",
+      "en": "Bégon, at La Selve, is the village that the cartularies also write as Piconum and Pigo. Source identification, blue stroke: one place, two writings."
+    },
+    "href": "chapitres.html#begon-piconum"
+  },
+  "piconum": {
+    "kind": "place",
+    "title": {
+      "fr": "Piconum / Pigo",
+      "en": "Piconum / Pigo"
+    },
+    "summary": {
+      "fr": "Piconum et Pigo sont les formes latines de Bégon dans les cartulaires. Elles rejoignent Adpigo du Lyonnais et de Picono d’Aix dans la piste du nom.",
+      "en": "Piconum and Pigo are the Latin forms of Bégon in the cartularies. They join Adpigo of the Lyonnais and de Picono of Aix in the lead of the name."
+    },
+    "href": "chapitres.html#begon-piconum"
+  },
+  "begonhes": {
+    "kind": "place",
+    "title": {
+      "fr": "Bégonhès…",
+      "en": "Bégonhès…"
+    },
+    "summary": {
+      "fr": "Cassagnes-Bégonhès et les lieux en Bégonhès prolongent le radical autour de La Selve et de la commanderie templière.",
+      "en": "Cassagnes-Bégonhès and the places in Bégonhès extend the radical around La Selve and the Templar commandery."
+    },
+    "href": "chapitres.html#begon-piconum"
+  },
+  "la-selve": {
+    "kind": "place",
+    "title": {
+      "fr": "La Selve",
+      "en": "La Selve"
+    },
+    "summary": {
+      "fr": "La Selve, en Rouergue, porte le village de Bégon / Piconum. C’est le siège de la branche rouergate sur l’arbre du nom.",
+      "en": "La Selve, in the Rouergue, bears the village of Bégon / Piconum. It is the seat of the Rouergue branch on the name tree."
+    },
+    "href": "chapitres.html#begon-piconum"
+  },
+  "conques-place": {
+    "kind": "place",
+    "title": {
+      "fr": "Conques",
+      "en": "Conques"
+    },
+    "summary": {
+      "fr": "Conques, en Rouergue, accueille les abbés Bego, Begonis et Begonem, puis le surnom de Pigon. Le cartulaire de Desjardins en est la source.",
+      "en": "Conques, in the Rouergue, receives abbots Bego, Begonis and Begonem, then the surname de Pigon. Desjardins’s cartulary is the source."
+    },
+    "href": "chapitres.html#plus-loin-quaix"
+  },
+  "adpigo": {
+    "kind": "place",
+    "title": {
+      "fr": "Adpigo (832)",
+      "en": "Adpigo (832)"
+    },
+    "summary": {
+      "fr": "Adpigo, en 832, est un lieu de Theizé que les éditeurs lisent aussi ad Pigo. Seize ans après Picco, vingt ans avant l’abbé Bego de Conques, le IXᵉ siècle fixe déjà Pigo sur la carte.",
+      "en": "Adpigo, in 832, is a place at Theizé that the editors also read as ad Pigo. Sixteen years after Picco, twenty years before Abbot Bego of Conques, the ninth century already fixes Pigo on the map."
+    },
+    "href": "chapitres.html#adpigo"
+  },
+  "ad-pigo": {
+    "kind": "place",
+    "title": {
+      "fr": "ad Pigo",
+      "en": "ad Pigo"
+    },
+    "summary": {
+      "fr": "Ad Pigo est la lecture alternative d’Adpigo. De là, la piste mène à La Pigotière d’Oingt.",
+      "en": "Ad Pigo is the alternative reading of Adpigo. From there, the lead leads to La Pigotière of Oingt."
+    },
+    "href": "chapitres.html#adpigo"
+  },
+  "theize": {
+    "kind": "place",
+    "title": {
+      "fr": "Theizé",
+      "en": "Theizé"
+    },
+    "summary": {
+      "fr": "Theizé, dans le Lyonnais, porte Adpigo en 832. C’est le cadre de la branche lyonnaise de l’arbre.",
+      "en": "Theizé, in the Lyonnais, bears Adpigo in 832. It is the setting of the Lyonnais branch of the tree."
+    },
+    "href": "chapitres.html#adpigo"
+  },
+  "pigotiere": {
+    "kind": "place",
+    "title": {
+      "fr": "La Pigotière",
+      "en": "La Pigotière"
+    },
+    "summary": {
+      "fr": "La Pigotière d’Oingt est la lecture moderne que les éditeurs donnent d’Adpigo / ad Pigo.",
+      "en": "La Pigotière of Oingt is the modern reading that the editors give of Adpigo / ad Pigo."
+    },
+    "href": "chapitres.html#adpigo"
+  },
+  "picotiere": {
+    "kind": "place",
+    "title": {
+      "fr": "La Picotière",
+      "en": "La Picotière"
+    },
+    "summary": {
+      "fr": "La Picotière est la variante en Pi- de La Pigotière, sur la même piste lyonnaise.",
+      "en": "La Picotière is the Pi- variant of La Pigotière, on the same Lyonnais lead."
+    },
+    "href": "chapitres.html#adpigo"
+  },
+  "aix-place": {
+    "kind": "place",
+    "title": {
+      "fr": "Aix",
+      "en": "Aix"
+    },
+    "summary": {
+      "fr": "Aix-en-Provence est la souche de la maison. Henry y est chevalier et citoyen en 1225 ; les chartes y écrivent de Picono, de Pigone, puis de Pingon ; Equessery et Germi y tiennent les fiefs.",
+      "en": "Aix-en-Provence is the stem of the house. Henry is knight and citizen there in 1225; the charters write de Picono, de Pigone, then de Pingon; Equessery and Germi hold the fiefs there."
+    },
+    "href": "chapitres.html#aix"
+  },
+  "equessery": {
+    "kind": "place",
+    "title": {
+      "fr": "Equessery",
+      "en": "Equessery"
+    },
+    "summary": {
+      "fr": "Equessery est le fief que Bermond reconnaît en 1332. Avec Germi, il ancre la souche aixoise dans l’arrêt de 1779.",
+      "en": "Equessery is the fief that Bermond acknowledges in 1332. With Germi, it anchors the Aix stem in the judgment of 1779."
+    },
+    "href": "chapitres.html#aix"
+  },
+  "germi": {
+    "kind": "place",
+    "title": {
+      "fr": "Germi",
+      "en": "Germi"
+    },
+    "summary": {
+      "fr": "Germi est le fief de Louis et de Peyret en 1337. Avec Equessery, il figure parmi les preuves que l’arrêt de 1779 retient.",
+      "en": "Germi is the fief of Louis and Peyret in 1337. With Equessery, it figures among the proofs that the judgment of 1779 retains."
+    },
+    "href": "chapitres.html#aix"
+  },
+  "pigonnet": {
+    "kind": "place",
+    "title": {
+      "fr": "Pigonnet",
+      "en": "Pigonnet"
+    },
+    "summary": {
+      "fr": "Le quartier du Pigonnet, au sud-est d’Aix, garde le nom sur la carte. La tradition le tient de la famille de Pigon, présente depuis l’époque du roi René.",
+      "en": "The Pigonnet quarter, south-east of Aix, keeps the name on the map. Tradition holds it from the de Pigon family, present since the time of King René."
+    },
+    "href": "chapitres.html#pigonnet"
+  },
+  "poncin": {
+    "kind": "place",
+    "title": {
+      "fr": "Poncin",
+      "en": "Poncin"
+    },
+    "summary": {
+      "fr": "Poncin, en Bugey, est le siège des notaires et receveurs Pingon. Humbert y est institué receveur en 1457 ; les protocoles écrivent Pingonis de Poncino.",
+      "en": "Poncin, in Bugey, is the seat of the Pingon notaries and receivers. Humbert is instituted receiver there in 1457; the protocols write Pingonis de Poncino."
+    },
+    "href": "chapitres.html#poncin-notaires"
+  },
+  "aranc-place": {
+    "kind": "place",
+    "title": {
+      "fr": "Aranc",
+      "en": "Aranc"
+    },
+    "summary": {
+      "fr": "Aranc est le pays de la lignée vivante. Les chartes l’écrivent Arant, Arenc, Arans ; Salagnat est son hameau ; Rougemont touche sa paroisse ; la porte Givaudan porte « A. Pingon » en 1798.",
+      "en": "Aranc is the country of the living line. The charters write it Arant, Arenc, Arans; Salagnat is its hamlet; Rougemont touches its parish; the Givaudan door bears “A. Pingon” in 1798."
+    },
+    "href": "monographie.html#aranc"
+  },
+  "salagnat": {
+    "kind": "place",
+    "title": {
+      "fr": "Salagnat",
+      "en": "Salagnat"
+    },
+    "summary": {
+      "fr": "Salagnat, hameau d’Aranc, est le lieu du pré acheté en 1635. Les pouillés l’écrivent Siliniaco et Saligniaco.",
+      "en": "Salagnat, a hamlet of Aranc, is the place of the meadow bought in 1635. The pouillés write it Siliniaco and Saligniaco."
+    },
+    "href": "chapitres.html#aranc-chartes"
+  },
+  "chambery": {
+    "kind": "place",
+    "title": {
+      "fr": "Chambéry",
+      "en": "Chambéry"
+    },
+    "summary": {
+      "fr": "Chambéry est la ville des secrétaires et de la maison paternelle. Pierre y est secrétaire dès 1448 ; Fenouillet rattache Pingon au château voisin ; le Chemin Louis de Pingon mène vers La Motte.",
+      "en": "Chambéry is the city of the secretaries and of the paternal house. Pierre is secretary there from 1448; Fenouillet links Pingon to the neighbouring castle; the Chemin Louis de Pingon leads toward La Motte."
+    },
+    "href": "chapitres.html#maison-forte-pingon"
+  },
+  "turin": {
+    "kind": "place",
+    "title": {
+      "fr": "Turin / Casa del Pingone",
+      "en": "Turin / Casa del Pingone"
+    },
+    "summary": {
+      "fr": "À Turin, Emmanuel-Philibert signe Pingone et Pingonius ; la Casa del Pingone lui est attribuée. La capitale savoisienne porte le nom dans la pierre et dans l’œuvre de l’historiographe.",
+      "en": "At Turin, Emmanuel-Philibert signs Pingone and Pingonius; the Casa del Pingone is attributed to him. The Savoyard capital bears the name in stone and in the historiographer’s work."
+    },
+    "href": "monographie.html#savoy"
+  },
+  "annecy": {
+    "kind": "place",
+    "title": {
+      "fr": "Annecy",
+      "en": "Annecy"
+    },
+    "summary": {
+      "fr": "Annecy apparaît dans le mémoire de Cusy parmi les citoyens, et la Maison Pingon y a sa rue. Le capitaine Antoine François y meurt en 1662.",
+      "en": "Annecy appears in the Cusy memoir among the citizens, and the Maison Pingon has its street there. Captain Antoine François dies there in 1662."
+    },
+    "href": "monographie.html#medieval"
+  },
+  "moutiers": {
+    "kind": "place",
+    "title": {
+      "fr": "Moûtiers",
+      "en": "Moûtiers"
+    },
+    "summary": {
+      "fr": "Le mémoire de Cusy nomme les seigneurs de Moûtiers en Tarentaise parmi les alliances et les titres que la maison relie à son histoire savoisienne.",
+      "en": "The Cusy memoir names the lords of Moûtiers in Tarentaise among the alliances and titles that the house links to its Savoyard history."
+    },
+    "href": "monographie.html#medieval"
+  },
+  "la-motte": {
+    "kind": "place",
+    "title": {
+      "fr": "La Motte-Servolex",
+      "en": "La Motte-Servolex"
+    },
+    "summary": {
+      "fr": "La Motte-Servolex porte le château et la maison-forte de Pingon, la Ferme de Pingon, le quartier Pingon et le Chemin Louis de Pingon. Les preuves de Malte disent Antoine né au château ou au lieu de Pingon, paroisse de La Motte.",
+      "en": "La Motte-Servolex bears the château and fortified house of Pingon, the Ferme de Pingon, the Pingon quarter and the Chemin Louis de Pingon. The Malta proofs say Antoine was born at the château or place of Pingon, parish of La Motte."
+    },
+    "href": "chapitres.html#maison-forte-pingon"
+  },
+  "chateau-pingon": {
+    "kind": "place",
+    "title": {
+      "fr": "Château de Pingon",
+      "en": "Château de Pingon"
+    },
+    "summary": {
+      "fr": "Le château et la maison-forte à quatre tours que Louis Iᵉʳ bâtit vers 1480 restent à la maison jusqu’au XIXᵉ siècle, puis passent au séminaire et aux Buttet-Boigne. C’est le siège savoisien du nom.",
+      "en": "The château and four-tower fortified house that Louis I built around 1480 stay with the house until the nineteenth century, then pass to the seminary and to the Buttet-Boigne. It is the Savoyard seat of the name."
+    },
+    "href": "chapitres.html#maison-forte-pingon"
+  },
+  "ferme-pingon": {
+    "kind": "place",
+    "title": {
+      "fr": "Ferme de Pingon",
+      "en": "Ferme de Pingon"
+    },
+    "summary": {
+      "fr": "La Ferme de Pingon, à La Motte-Servolex, prolonge le domaine du château. Avec le quartier et le chemin, elle ancre le toponyme sur le cadastre.",
+      "en": "The Ferme de Pingon, at La Motte-Servolex, extends the château’s estate. With the quarter and the road, it anchors the toponym on the cadastre."
+    },
+    "href": "chapitres.html#maison-forte-pingon"
+  },
+  "cusy": {
+    "kind": "place",
+    "title": {
+      "fr": "Cusy (baronnie)",
+      "en": "Cusy (barony)"
+    },
+    "summary": {
+      "fr": "La baronnie de Cusy entre dans la maison par la vente de 1559 et l’investiture du 12 mars 1563. Emmanuel-Philibert, Jean-Bérold, Aymé, Jacques-Sylvestre et Claude-Eugène la portent jusqu’à la fin du XVIIᵉ siècle.",
+      "en": "The barony of Cusy enters the house by the sale of 1559 and the investiture of 12 March 1563. Emmanuel-Philibert, Jean-Bérold, Aymé, Jacques-Sylvestre and Claude-Eugène bear it until the end of the seventeenth century."
+    },
+    "href": "chapitres.html#cusy-barons"
+  },
+  "prangin": {
+    "kind": "place",
+    "title": {
+      "fr": "Prangin / Prangins",
+      "en": "Prangin / Prangins"
+    },
+    "summary": {
+      "fr": "Prangin, aussi écrit Prangins, est le titre que portent Louis, François-Annet, Jacques-Louis, Antoine et Aimé-Vincent. Hyacinthe est comte de Prangins dans sa requête de 1753.",
+      "en": "Prangin, also written Prangins, is the title borne by Louis, François-Annet, Jacques-Louis, Antoine and Aimé-Vincent. Hyacinthe is count of Prangins in his petition of 1753."
+    },
+    "href": "chapitres.html#titres"
+  },
+  "marlioz": {
+    "kind": "place",
+    "title": {
+      "fr": "Marlioz",
+      "en": "Marlioz"
+    },
+    "summary": {
+      "fr": "Marlioz figure parmi les seigneuries d’Aimé-Vincent, avec Pingon, Feuillan, Prangin et la coseigneurie de Culoz.",
+      "en": "Marlioz figures among the lordships of Aimé-Vincent, with Pingon, Feuillan, Prangin and the co-lordship of Culoz."
+    },
+    "href": "chapitres.html#titres"
+  },
+  "sallenoves": {
+    "kind": "place",
+    "title": {
+      "fr": "Sallenôves",
+      "en": "Sallenôves"
+    },
+    "summary": {
+      "fr": "Hyacinthe est comte de Sallenôves : Voltaire le nomme ainsi le 22 mars 1761, et l’inventaire de 1773 le confirme.",
+      "en": "Hyacinthe is count of Sallenôves: Voltaire names him so on 22 March 1761, and the inventory of 1773 confirms it."
+    },
+    "href": "chapitres.html#titres"
+  },
+  "culoz": {
+    "kind": "place",
+    "title": {
+      "fr": "Culoz",
+      "en": "Culoz"
+    },
+    "summary": {
+      "fr": "Culoz est la coseigneurie que porte Aimé-Vincent avec Pingon, Marlioz, Feuillan et Prangin.",
+      "en": "Culoz is the co-lordship that Aimé-Vincent bears with Pingon, Marlioz, Feuillan and Prangin."
+    },
+    "href": "chapitres.html#titres"
+  },
+  "premeyzel": {
+    "kind": "place",
+    "title": {
+      "fr": "Premeyzel",
+      "en": "Premeyzel"
+    },
+    "summary": {
+      "fr": "Premeyzel, aussi écrit Premeysel, est la seigneurie d’Emmanuel-Philibert en 1566, puis de Louis-Ange, seigneur de Premeysel et de Saint-Ange.",
+      "en": "Premeyzel, also written Premeysel, is the lordship of Emmanuel-Philibert in 1566, then of Louis-Ange, lord of Premeysel and of Saint-Ange."
+    },
+    "href": "chapitres.html#titres"
+  },
+  "montfort": {
+    "kind": "place",
+    "title": {
+      "fr": "Montfort",
+      "en": "Montfort"
+    },
+    "summary": {
+      "fr": "Montfort est parmi les baronnies de Jacques-Sylvestre et de Claude-Eugène, avec Cusy et Bonvillaret, que les quittances de 1684 nomment.",
+      "en": "Montfort is among the baronies of Jacques-Sylvestre and Claude-Eugène, with Cusy and Bonvillaret, which the quittances of 1684 name."
+    },
+    "href": "chapitres.html#titres"
+  },
+  "bonvillaret": {
+    "kind": "place",
+    "title": {
+      "fr": "Bonvillaret",
+      "en": "Bonvillaret"
+    },
+    "summary": {
+      "fr": "Bonvillaret, aussi écrit Bonvillard, est la baronnie de Jacques-Sylvestre et de Claude-Eugène, à côté de Cusy et de Montfort.",
+      "en": "Bonvillaret, also written Bonvillard, is the barony of Jacques-Sylvestre and Claude-Eugène, beside Cusy and Montfort."
+    },
+    "href": "chapitres.html#titres"
+  },
+  "crest": {
+    "kind": "place",
+    "title": {
+      "fr": "Crest",
+      "en": "Crest"
+    },
+    "summary": {
+      "fr": "Jean-Bérold porte le Crest, que Charlotte de Vautravers lui apporte en dot, avec Montfort, Bonvillaret et La Cueille.",
+      "en": "Jean-Bérold bears Crest, which Charlotte de Vautravers brings him as dowry, with Montfort, Bonvillaret and La Cueille."
+    },
+    "href": "chapitres.html#titres"
+  },
+  "lochieu": {
+    "kind": "place",
+    "title": {
+      "fr": "Lochieu (Colombier)",
+      "en": "Lochieu (Colombier)"
+    },
+    "summary": {
+      "fr": "Le manoir du Colombier à Lochieu appartient à la maison. Antoine y naît en 1674 ; la tuilerie de La Palière touche les terres de la dame de Prangin.",
+      "en": "The Colombier manor at Lochieu belongs to the house. Antoine is born there in 1674; the La Palière tileworks touches the lands of the lady of Prangin."
+    },
+    "href": "chapitres.html#lochieu-1617"
+  },
+  "feuillasse": {
+    "kind": "place",
+    "title": {
+      "fr": "Feuillasse",
+      "en": "Feuillasse"
+    },
+    "summary": {
+      "fr": "Le château de la Feuillasse garde la mémoire de la maison dans la correspondance de Voltaire, qui écrit à Hyacinthe le 22 mars 1761.",
+      "en": "The château of Feuillasse keeps the memory of the house in Voltaire’s correspondence, who writes to Hyacinthe on 22 March 1761."
+    },
+    "href": "chapitres.html#voltaire-feuillasse"
+  },
+  "dole": {
+    "kind": "place",
+    "title": {
+      "fr": "Dôle",
+      "en": "Dôle"
+    },
+    "summary": {
+      "fr": "Dôle porte la cadette jurassienne de la maison, avec Étrepigney. Claude-Antoine y est baptisé en 1698.",
+      "en": "Dôle bears the Jura cadet line of the house, with Étrepigney. Claude-Antoine is baptised there in 1698."
+    },
+    "href": "monographie.html#dole"
+  },
+  "feuillets": {
+    "kind": "place",
+    "title": {
+      "fr": "Feuillets / Échelles",
+      "en": "Feuillets / Échelles"
+    },
+    "summary": {
+      "fr": "François-Marie-Hyacinthe est commandeur des Feuillets, puis des Échelles en 1773. Les titres occupent les cotes 48H1864 à 48H1903 du fonds de Malte.",
+      "en": "François-Marie-Hyacinthe is commander of the Feuillets, then of the Échelles in 1773. The titles occupy cotes 48H1864 to 48H1903 of the Malta fonds."
+    },
+    "href": "chapitres.html#malte-offices"
+  },
+  "givors": {
+    "kind": "place",
+    "title": {
+      "fr": "Givors / Saint-Cyr",
+      "en": "Givors / Saint-Cyr"
+    },
+    "summary": {
+      "fr": "Gaspard est mansionnaire de Givors et dernier seigneur mansionnaire de Saint-Cyr, de 1753 à 1790, au château de la baronnie.",
+      "en": "Gaspard is mansionary of Givors and last mansionary lord of Saint-Cyr, from 1753 to 1790, at the château of the barony."
+    },
+    "href": "chapitres.html#gaspard-reseau"
+  },
+  "feuillan": {
+    "kind": "place",
+    "title": {
+      "fr": "Feuillan",
+      "en": "Feuillan"
+    },
+    "summary": {
+      "fr": "Feuillan figure parmi les titres d’Aimé-Vincent, avec Pingon, Marlioz, Prangin et la coseigneurie de Culoz. Distinct de la Feuillasse.",
+      "en": "Feuillan figures among the titles of Aimé-Vincent, with Pingon, Marlioz, Prangin and the co-lordship of Culoz. Distinct from Feuillasse."
+    },
+    "href": "chapitres.html#titres"
+  },
+  "saint-ours": {
+    "kind": "place",
+    "title": {
+      "fr": "Saint-Ours",
+      "en": "Saint-Ours"
+    },
+    "summary": {
+      "fr": "Claude-Eugène est baron de Saint-Ours dans le passeport du 15 septembre 1689, à côté de Cusy, Bonvillaret et Montfort.",
+      "en": "Claude-Eugène is baron of Saint-Ours in the passport of 15 September 1689, beside Cusy, Bonvillaret and Montfort."
+    },
+    "href": "chapitres.html#titres"
+  },
+  "saint-ange": {
+    "kind": "place",
+    "title": {
+      "fr": "Saint-Ange",
+      "en": "Saint-Ange"
+    },
+    "summary": {
+      "fr": "Louis-Ange, fils d’Emmanuel-Philibert, est seigneur de Premeysel et de Saint-Ange. L’arbre le place auprès de Premeyzel.",
+      "en": "Louis-Ange, son of Emmanuel-Philibert, is lord of Premeysel and of Saint-Ange. The tree places it beside Premeyzel."
+    },
+    "href": "chapitres.html#titres"
+  },
+  "la-cueille": {
+    "kind": "place",
+    "title": {
+      "fr": "La Cueille",
+      "en": "La Cueille"
+    },
+    "summary": {
+      "fr": "Jean-Bérold porte La Cueille avec le Crest, Montfort et Bonvillaret, dans le dossier de ses titres.",
+      "en": "Jean-Bérold bears La Cueille with Crest, Montfort and Bonvillaret, in the dossier of his titles."
+    },
+    "href": "chapitres.html#titres"
+  },
+  "etrepigney": {
+    "kind": "place",
+    "title": {
+      "fr": "Étrepigney",
+      "en": "Étrepigney"
+    },
+    "summary": {
+      "fr": "Étrepigney est l’ancre documentaire de la cadette de Dôle : Claude-Antoine y est baptisé en 1698.",
+      "en": "Étrepigney is the documentary anchor of the Dôle cadet line: Claude-Antoine is baptised there in 1698."
+    },
+    "href": "monographie.html#dole"
+  },
+  "rougemont": {
+    "kind": "place",
+    "title": {
+      "fr": "Rougemont",
+      "en": "Rougemont"
+    },
+    "summary": {
+      "fr": "Guichenon place le château de Rougemont « en la Parroisse d’Aran ». Alexis est vice-châtelain du marquisat ; les comptes de Côte-d’Or lient Aranc à la vallée de Rougemont.",
+      "en": "Guichenon places the château of Rougemont “in the parish of Aran”. Alexis is vice-castellan of the marquisate; the Côte-d’Or accounts link Aranc to the valley of Rougemont."
+    },
+    "href": "chapitres.html#aranc-chartes"
+  },
+  "nantua": {
+    "kind": "place",
+    "title": {
+      "fr": "Nantua",
+      "en": "Nantua"
+    },
+    "summary": {
+      "fr": "Pierre-Marie de Pingon prend possession du prieuré de Nantua le 10 mars 1571, avant d’être nommé historiographe.",
+      "en": "Pierre-Marie de Pingon takes possession of the priory of Nantua on 10 March 1571, before being named historiographer."
+    },
+    "href": "chapitres.html#titres"
+  },
+  "la-paliere": {
+    "kind": "place",
+    "title": {
+      "fr": "La Palière",
+      "en": "La Palière"
+    },
+    "summary": {
+      "fr": "La tuilerie de La Palière, à Lochieu, touche les terres de la dame de Prangin ; un bail de 1779 en parle.",
+      "en": "The La Palière tileworks, at Lochieu, touches the lands of the lady of Prangin; a lease of 1779 mentions it."
+    },
+    "href": "chapitres.html#fin-cusy"
+  },
+  "blaye": {
+    "kind": "place",
+    "title": {
+      "fr": "Saint-Sauveur-de-Blaye",
+      "en": "Saint-Sauveur-de-Blaye"
+    },
+    "summary": {
+      "fr": "Gaspard écrit comme abbé de Saint-Sauveur-de-Blaye de 1773 à 1790, dans le carton 1E2377 : fermiers, chapitre, bulles, et l’effervescence de Sainte-Luce.",
+      "en": "Gaspard writes as abbot of Saint-Sauveur-de-Blaye from 1773 to 1790, in carton 1E2377: farmers, chapter, bulls, and the unrest of Sainte-Luce."
+    },
+    "href": "chapitres.html#gaspard-reseau"
+  },
+  "lyon-canonica": {
+    "kind": "place",
+    "title": {
+      "fr": "Lyon (canonicat)",
+      "en": "Lyon (canonry)"
+    },
+    "summary": {
+      "fr": "Gaspard est chanoine-comte de Lyon, grand-prêtre et chamarier en 1779. La maison canoniale et les rues Saint-Romain et de l’Archevêché portent sa charge.",
+      "en": "Gaspard is count-canon of Lyon, high priest and chamberlain in 1779. The canonical house and the streets Saint-Romain and de l’Archevêché bear his office."
+    },
+    "href": "chapitres.html#gaspard-reseau"
+  },
+  "mollard": {
+    "kind": "place",
+    "title": {
+      "fr": "Mollard Pingon",
+      "en": "Mollard Pingon"
+    },
+    "summary": {
+      "fr": "Le Mollard Pingon est un sommet d’environ 1451 m au-dessus de Villarembert, près du Corbier. Gros et les terriers le nomment ; la mare figure à l’inventaire des zones humides.",
+      "en": "Mollard Pingon is a summit of about 1451 m above Villarembert, near Le Corbier. Gros and the terriers name it; the pond figures in the wetland inventory."
+    },
+    "href": "chapitres.html#mollard-pingon"
+  },
+  "villarembert": {
+    "kind": "place",
+    "title": {
+      "fr": "Villarembert",
+      "en": "Villarembert"
+    },
+    "summary": {
+      "fr": "Villarembert, près du Corbier, porte le Mollard Pingon sur ses terriers. Le toponyme ancre le nom dans les Sybelles.",
+      "en": "Villarembert, near Le Corbier, bears Mollard Pingon on its terriers. The toponym anchors the name in the Sybelles."
+    },
+    "href": "chapitres.html#mollard-pingon"
+  },
+  "arpingon": {
+    "kind": "place",
+    "title": {
+      "fr": "Arpingon",
+      "en": "Arpingon"
+    },
+    "summary": {
+      "fr": "Arpingon est un toponyme de la carte savoisienne qui multiplie le radical Pingon, à côté du Mollard et de Pinget.",
+      "en": "Arpingon is a toponym of the Savoyard map that multiplies the Pingon radical, beside the Mollard and Pinget."
+    },
+    "href": "chapitres.html#arpingon"
+  },
+  "pinget": {
+    "kind": "place",
+    "title": {
+      "fr": "Pinget",
+      "en": "Pinget"
+    },
+    "summary": {
+      "fr": "Pinget, près de Chambéry, et les Pinget de Villard-sur-Boëge, Thonon et Habères, portent un nom voisin. Fenouillet rattache Pingon au château voisin de Chambéry.",
+      "en": "Pinget, near Chambéry, and the Pinget of Villard-sur-Boëge, Thonon and Habères, bear a neighbouring name. Fenouillet links Pingon to the castle near Chambéry."
+    },
+    "href": "chapitres.html#pinget"
+  },
+  "repingons": {
+    "kind": "place",
+    "title": {
+      "fr": "Repingons",
+      "en": "Repingons"
+    },
+    "summary": {
+      "fr": "Les Repingons multiplient le radical sur la carte, avec les Repingonnes, autour du même stock toponymique.",
+      "en": "The Repingons multiply the radical on the map, with the Repingonnes, around the same toponymic stock."
+    },
+    "href": "chapitres.html#repingons"
+  },
+  "repingonnes": {
+    "kind": "place",
+    "title": {
+      "fr": "Repingonnes",
+      "en": "Repingonnes"
+    },
+    "summary": {
+      "fr": "Les Repingonnes accompagnent les Repingons comme formes féminines du même toponyme.",
+      "en": "The Repingonnes accompany the Repingons as feminine forms of the same toponym."
+    },
+    "href": "chapitres.html#repingons"
+  },
+  "montluel-pingon": {
+    "kind": "place",
+    "title": {
+      "fr": "Le Pingon (Montluel)",
+      "en": "Le Pingon (Montluel)"
+    },
+    "summary": {
+      "fr": "Le Pingon de Montluel est un lieu qui porte le nom hors de la seigneurie de La Motte, en parallèle du village Pingon du Rasht.",
+      "en": "Le Pingon of Montluel is a place that bears the name outside the lordship of La Motte, in parallel with the Pingon village of Rasht."
+    },
+    "href": "chapitres.html#autres-pingon"
+  },
+  "pingon-rasht": {
+    "kind": "place",
+    "title": {
+      "fr": "Pingon (Rasht)",
+      "en": "Pingon (Rasht)"
+    },
+    "summary": {
+      "fr": "Pingon, dans le Rasht, est un village qui porte le même nom de lieu. L’arbre le place en parallèle seulement : un toponyme, sans lien avec Pignone de Naples ni avec d’autres dossiers.",
+      "en": "Pingon, in Rasht, is a village that bears the same place-name. The tree places it in parallel only: a toponym, with no link to Pignone of Naples or to other dossiers."
+    },
+    "href": "chapitres.html#pingon-tadjikistan"
+  }
+}
