@@ -6,6 +6,7 @@ Mise à jour : 22 déc. 2026 - Antoine-Louis / Espagne ; note Pingón ; Claude-E
 
 | Source | Lien | Note locale |
 |--------|------|-------------|
+| Pinçón / Pinzón / Pinson (noms voisins), 22 XII 2026 | Journal agent `#alias-pigoz` ; agent-only | [`pincon-pinzon-pinson-pingon-2026-12-22.md`](pincon-pinzon-pinson-pingon-2026-12-22.md). Aucun lien documenté avec la maison ni les Pignone. *Pinconius* (Goussancourt 1643) = Emmanuel-Philibert ; OCR Pinçon/Pinson → Pingon. À côté de la note Pingón Espagne. |
 | Pingón en Espagne et en Amérique latine, 22 XII 2026 | Archive `#notes` / `#toponymie` ; arbre Antoine-Louis, Claude-Eugène | [`pingon-espagne-amerique-latine-2026-12-22.md`](pingon-espagne-amerique-latine-2026-12-22.md). INE, Forebears, Porto Rico indexés ; toponymes asturiens ; piège Pinçón / Pinzón. Maison : service et voyage vers l’Espagne (mémoire 27-23). Pas de filiation documentée hors maison. |
 | Antoine-Louis de Pingon (La Motte) + postérité, 22 XII 2026 | Arbre `savoy` ; `#antoine-louis-pingon` | Mémoire Cusy f. 197r–198v ([transcription](guichenon-h97-transcription-2026-12-14.md)). Lieutenant-colonel du régiment de Savoie pour le roi d’Espagne ; Isabelle d’Esprard ; Victor-Amédée. Claude-Eugène : Catalogne / Lérida, voyage d’Espagne. |
 | Branche Maurice / Colette, 22 XII 2026 | Arbre `aranc` ; parcours fin de lignée | [`branche-maurice-colette-2026-12-22.md`](branche-maurice-colette-2026-12-22.md). Fratrie de Pierre-Joseph ; Gache, Bonnel, Bonnemaison ; Pascal et Pierre (1992). Geneanet lucile1950 + Pappers / carrière. |
