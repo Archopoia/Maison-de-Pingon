@@ -5904,7 +5904,7 @@
       "sex": "M",
       "branch": "savoy-tradition",
       "occupation": "Chevalier d’Aix (lettres 23 VII 1332) ; consul d’Aix (tradition)",
-      "summary": "Bermond de Pingon, chevalier et consul d’Aix, est l’homme des lettres du 23 juillet 1332. Nostredame le dit présent quand Jean de Tulle reçoit la charge de sénéchal. Mari d’Alsacie (Alaface), fille d’Adrian. Reconnaissances de fiefs, dont une du 23 juillet 1332 (Equessery). Quittance du 23 octobre 1337 à sa veuve, pour un legs de 20 livres à Sainte-Marie-Madeleine d’Aix. Provincia le dit baile-clavaire de Villeneuve et Vence (3 mai 1318), viguier de Tarascon (14 novembre 1334), chambellan du roi Robert (1334), conseiller municipal d’Aix (1327), mort avant 1339. L’arrêt de Turin de 1779 et l’arbre de Malte de 1560 le citent, puis nomment Louis et Peyret au titre du 9 janvier 1337.\n\nL’arrêt le place au-dessus de Pierre Ier, père de Jean et de François d’Aranc : il est la souche, et la maison le tient fermement.\n\nLes actes d’Aix l’écrivent aussi de Pigono (AD13 B 1518, 1318 et 1334). Emmanuel-Philibert se dit trisaïeul de Bermondi a Pingon Equitis Aquensis.",
+      "summary": "Bermond de Pingon, chevalier et consul d’Aix, est l’homme des lettres du 23 juillet 1332. Nostredame le dit présent quand Jean de Tulle reçoit la charge de sénéchal. Mari d’Alsacie (Alaface), fille d’Adrian. Reconnaissances de fiefs, dont une du 23 juillet 1332 (Equessery). Quittance du 23 octobre 1337 à sa veuve, pour un legs de 20 livres à Sainte-Marie-Madeleine d’Aix. Provincia le dit baile-clavaire de Villeneuve et Vence (3 mai 1318), viguier de Tarascon (14 novembre 1334), chambellan du roi Robert (1334), conseiller municipal d’Aix (1327), mort avant 1339. L’arrêt de Turin de 1779 et l’arbre de Malte de 1560 le citent, puis nomment Louis et Peyret au titre du 9 janvier 1337.\n\nL’arrêt le place au-dessus de Pierre Ier, père de Jean et de François d’Aranc : il est la souche, et la maison le tient fermement.\n\nLes actes d’Aix l’écrivent aussi de Pigono (AD13 B 1518, 1318 et 1334). Emmanuel-Philibert se dit trinepos (arrière-arrière-petit-fils) de Bermond de Pingon, chevalier d’Aix.",
       "tags": [
         "tradition 27-23",
         "arrêt 1779",
@@ -13174,7 +13174,7 @@
       "sex": "M",
       "branch": "savoy-tradition",
       "occupation": "Dernier père de l’aînée provençale",
-      "summary": "Le mémoire de Cusy nomme Claude de Pingon, d’Aix, fils de Pierre, époux de Clemence Bille (ou Ritte), mort en 1540 et inhumé à Saint-Dominique d’Aix. Il est le père d’Honorat, mort sans enfants, de Françoise, femme de Louis de Bologne, et de Magdeléne, qui traite des armes en 1566.\n\nEmmanuel-Philibert reçoit de la veuve de Claude, Clementia Ricia (Bille ou Ritte), les contrats anciens de la maison. Dans Hic vita mea : « Non praetermittendum [quid] reditu per Aquas-Sextias ea in civitate de majoribus nostris observarim: vidi in Dominicanorum Templo Pingoniae antiquae familiae sacellum Divo Petro Ma… » Les Dominicains et les Carmes d’Aix lui montrent les armes fascées d’or et d’azur, avant les pyramides savoisiennes.",
+      "summary": "Le mémoire de Cusy nomme Claude de Pingon, d’Aix, fils de Pierre, époux de Clemence Bille (ou Ritte), mort en 1540 et inhumé à Saint-Dominique d’Aix. Il est le père d’Honorat, mort sans enfants, de Françoise, femme de Louis de Bologne, et de Magdeléne, qui traite des armes en 1566.\n\nEmmanuel-Philibert reçoit de la veuve de Claude, Clementia Ricia (Bille ou Ritte), les contrats anciens de la maison. Dans Hic vita mea : « Non praetermittendum [quid] reditu per Aquas-Sextias ea in civitate de majoribus nostris observarim: vidi in Dominicanorum Templo Pingoniae antiquae familiae sacellum Divo Petro Ma… » Les Dominicains et les Carmes d’Aix montrent à Emmanuel-Philibert les armes fascées d’or et d’azur, avant les pyramides savoisiennes.",
       "tags": [
         "Provence",
         "mémoire 27-23",
@@ -26968,7 +26968,7 @@
       "insert": false,
       "status": "tradition",
       "layoutYear": 1471,
-      "source": "Les actes aixoais écrivent Pigono pour Jean (vers 1469) et Guillelme (1473).",
+      "source": "Les actes aixois écrivent Pigono pour Jean (vers 1469) et Guillelme (1473).",
       "edgeLabel": ""
     }
   ]
