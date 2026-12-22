@@ -539,7 +539,7 @@
     },
     "seigneurs-picon": {
       "label": "Lords of Picon and Conques",
-      "note": "Abbots Bego of Conques, Grimoardus de Pigon or de Picon (1074-1087), the seigneur de Picon at Eynesse (1272), and the village of Bégon at La Selve (Piconum, Pigo). Grimoardi kin (Willelmus, Arnaldus), Montravel (Isarn, Boson, Arman), Bretenord (Grimoardus Aimoynus, Aurigunda, Aalauda), earlier Grimoardus landmarks 943-1013, Grimoardus de Pico 1274, Guiraut and Bernat Picon in the fourteenth century."
+      "note": "Abbots Bego of Conques, Grimoardus de Pigon or de Picon (1074-1087), the seigneur de Picon at Eynesse (1272), and the village of Bégon at La Selve (Piconum, Pigo). Grimoardi kin (Willelmus, Arnaldus), Montravel (Isarn, Boson, wife of Grimoardus), Grimoardus de Pico 1274, Guiraut and Bernat Picon in the fourteenth century."
     },
     "dauphine-piconis": {
       "label": "Piconis of the Dauphiné",
@@ -1401,66 +1401,9 @@
     "occupation": "Lord de Montravel; Father of Boson and Arman",
     "summary": "Isarn de Montravel is named as father of Boson in Saint-Florent XLII: “Boso de Mont Revel, filius Isarn.” From him descend Boson, Arman (made a monk by his brother) and, through the avunculus of act IX, the mother of Willelmus and Arnaldus Grimoardi. He heads the Montravel line that allies with Grimoardus de Pigon."
   },
-  "arman-montravel": {
-    "occupation": "Brother of Boson; fait moine par son frère",
-    "summary": "Arman de Montravel is Boson’s brother. Saint-Florent XLII says that Boson, son of Isarn, “fratrem suum Armannum fecit monacum.” A monk of the generation that also sees Aimericus and Grimoardus de Montravel in the same cartulary, he belongs to the kin allied with the Grimoards de Pigon. His unnamed sister is the wife of Grimoardus de Pigon and the mother of Willelmus and Arnaldus Grimoardi."
-  },
-  "grimoardus-aimoynus-1080": {
-    "occupation": "Co-donor de Sainte-Marie de Bretenord",
-    "summary": "Grimoardus Aimoynus appears in Saint-Florent no. IX as co-donor of Sainte-Marie de Bretenord, beside Willelmus and Arnaldus Grimoardi and Boson de Montravel. His wife is Aurigunda and his sister Aalauda. A collateral of the Grimoard group on the Dordogne, he shows that the forename Grimoardus and the Bretenord network reach beyond the sole Pigon / Picon line."
-  },
-  "aurigunda-aimoynus": {
-    "occupation": "Wife of Grimoardus Aimoynus; Co-donor",
-    "summary": "Aurigunda is the wife of Grimoardus Aimoynus. Saint-Florent IX places her in the gift of Sainte-Marie de Bretenord with her husband, Aalauda, the Grimoardi brothers and Boson de Montravel. She gives a woman’s name to the lordly network around Grimoardus de Pigon."
-  },
-  "aalauda-aimoynus": {
-    "occupation": "Sister of Grimoardus Aimoynus; Co-donor",
-    "summary": "Aalauda, sister of Grimoardus Aimoynus, co-donor of Sainte-Marie de Bretenord in the Saint-Florent cartulary no. IX. She shares the act with Aurigunda, her brother’s wife, with Willelmus and Arnaldus Grimoardi, and with Boson de Montravel, maternal uncle of the Grimoardi. She thus anchors the women’s presence of the Bretenord / Montravel network beside Grimoardus de Pigon and the Pigon / Picon constellation that later meets Aix."
-  },
-  "aimericus-montravel": {
-    "occupation": "Witness seigneurial (Montravel)",
-    "summary": "Aimericus de Montravel witnesses Conques no. 54 (gift of Willelmus and Arnaldus Grimoardi) and appears again in Saint-Florent XLII. A collateral of the Montravel network tied to the Grimoards and to Grimoardus de Pigon."
-  },
-  "grimoardus-montravel": {
-    "occupation": "Lord de Montravel; Father of Garnerius",
-    "summary": "Grimoardus de Montravel appears in Saint-Florent XLII with his son Garnerius, in the same dossier as Boson, Arman and Aimericus. The forename Grimoardus thus runs in the Montravel kin as among the Grimoardi de Pigon / Picon."
-  },
-  "garnerius-montravel": {
-    "occupation": "Son of Grimoardus de Montravel",
-    "summary": "Garnerius is the son of Grimoardus de Montravel named in Saint-Florent XLII. He extends by one generation the Montravel group neighbouring the Grimoardi and Grimoardus de Pigon."
-  },
-  "grimoardus-perigord-943": {
-    "occupation": "Lord en Périgord; allodiaire",
-    "summary": "Grimoardus, a lord in Périgord, appears on 1 July 943 and in August 963/964 in the BnF Collection Périgord (vol. 77) and the cartulary of Saint-Cybar of Angoulême. His wife is Aladaudis (Alaas) and his son Hebrardus. The vicarius Bego attends. Depoin, in his Études sur les familles palatines, notes that Grimoard, Hebrard and Bégon appear together, an interesting echo of Count Bégon of Paris (816). An early lead for the forename Grimoardus in Périgord, upstream of Grimoardus de Pigon.",
-    "dateNote": "Chartes de 943 et 963/964 ; Depoin."
-  },
-  "aladaudis-perigord": {
-    "occupation": "Wife of Grimoardus; Mother of Hebrardus",
-    "summary": "Aladaudis, also written Alaas, is the wife of Grimoardus, lord in Périgord in the mid-tenth century, and the mother of Hebrardus. The charters of 943 and 963/964 place her in the allodium of the pago Petragorico. She names the generation that precedes Grimoardus de Pigon by a century."
-  },
-  "hebrardus-grimoardi": {
-    "occupation": "Son of Grimoardus and Aladaudis",
-    "summary": "Hebrardus is the son of Grimoardus and Aladaudis in the Périgord charters of 943 and 963/964. Depoin reads him beside Grimoard and the vicarius Bego, a trio that recalls Count Bégon of Paris. An onomastic continuity lead toward the Grimoardus de Pigon group."
-  },
   "bego-vicarius-perigord": {
     "occupation": "Vicarius; Witness de chartes de Grimoardus",
     "summary": "Bego, “Begone vicario,” attends the charters of Grimoardus in Périgord. Depoin stresses the meeting of Grimoard, Hebrard and Bégon, which echoes Count Bégon of Paris. A collated lead between the Bégon stem and the Grimoardus network, before Conques and Aix."
-  },
-  "grimoardus-arvernico-955": {
-    "occupation": "Witness (Auvergne / Conques)",
-    "summary": "A Grimoardus witnesses between 955 and 986 in the Conques cartulary no. 341, in the pago Arvernico, vicaria Cartlatense. Same forename and same abbey as Grimoardus de Pigon a century later: a collated lead toward the Pigon / Picon constellation."
-  },
-  "grimoardus-vicecomes-1013": {
-    "occupation": "Viscount; Brother of Raimundus",
-    "summary": "Grimoardus vicecomes appears in 1013 in a charter for Saint-Astier (BnF Périgord vol. 77), with his brother Raimundus, in the orbit of Fronsac and Mussidan. Same generation as Grimoardus bishop of Angoulême (991-1018). A collated lead for the lordly forename upstream of Pigon / Picon."
-  },
-  "raimundus-fronsac-1013": {
-    "occupation": "Brother of Grimoardus vicecomes",
-    "summary": "Raimundus is the brother of Grimoardus vicecomes in the 1013 charter for Saint-Astier. He fixes the viscomital fraternity of Fronsac / Mussidan in the same basin as the later Grimoards."
-  },
-  "grimoardus-episcopus-angouleme": {
-    "occupation": "Bishop de Angoulême (991-1018)",
-    "summary": "Grimoardus episcopus holds the see of Angoulême from 991 to 1018. A contemporary of the viscount Grimoardus of 1013, he carries the same illustrious forename in the South-West, a generation before Grimoardus de Pigon in the Conques cartulary."
   },
   "grimoardus-de-pico-1274": {
     "occupation": "Lord; homme lige Édouard Ier pour Puyguilhem and Clanexer",
@@ -1474,14 +1417,6 @@
   "bernat-picon-1351": {
     "occupation": "Notary royal baylie de Monpazier",
     "summary": "Bernat Picon (Pitone), royal notary, is confirmed in January 1351 and in June 1358 for the writing office of the baillie of Monpazier (Gascon Rolls C61/70). A regional namesake of the form Picon, collated beside the seigneurs de Picon and Grimoardus de Pigon."
-  },
-  "petrus-grimoardi-1274": {
-    "occupation": "Tenant nommé au rouleau de 1274",
-    "summary": "Petrus Grimoardi appears in the Wolfenbüttel roll of 1274 in the Bouglon and Marmande sector. An onomastic collateral of the Grimoard group, contemporary with Grimoardus de Pico and the seigneur de Picon of Eynesse."
-  },
-  "grimoardus-de-galenx-1274": {
-    "occupation": "Tenant in honore Podii-Willelmi",
-    "summary": "Grimoardus de Galenx holds land in honore Podii-Willelmi in the 1274 roll. The same honour of Puyguilhem as Grimoardus de Pico in the homage to Edward I: a collateral of the Grimoard / Picon network in the Agenais. Bémont prints “Grimoardus de Pico” (1274) and translates “Grimoard du Pic,” while the Bulletin of the SHAP, vol. 47 (1920), reads the same Wolfenbüttel manuscript “Grimoart de Picon”: a nasal stroke over the final o stands for n, so Pico reads Picon."
   },
   "pico-picon-1055": {
     "occupation": "Father onomastique of Johannes Piconis",
