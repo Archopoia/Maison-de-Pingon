@@ -46,6 +46,8 @@ Disallow: /pieces/sources/lieux-henry-aix-2026-12-22.md
 Disallow: /pieces/sources/dig-henry-aix-ancestry-2026-12-22.md
 Disallow: /pieces/sources/dig-plus-loin-quaix-2026-12-22.md
 Disallow: /pieces/sources/dig-begon-piconum-adpigo-2026-12-22.md
+Disallow: /pieces/sources/dig-name-links-2026-12-22.md
+Disallow: /pieces/sources/name-links-2026-12-22/
 Disallow: /pieces/sources/dig-1566-nostredame-2026-12-03.md
 Disallow: /pieces/sources/dig-memorie-pingon-1792-2026-12-03.md
 Disallow: /pieces/sources/ad13-gorse-2026-12-02.md

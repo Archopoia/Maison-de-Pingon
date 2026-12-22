@@ -67,7 +67,7 @@
         "draw": "dashed"
       }
     ],
-    "peopleCount": 536
+    "peopleCount": 543
   },
   "branches": [
     {
@@ -13082,7 +13082,7 @@
       "sex": "M",
       "branch": "pignone-del-carretto",
       "occupation": "Noble milite provençal venu avec Charles Ier d'Anjou ; capitaine de Montereale, d'Amatrice et de Brescia ; maréchal en Romanie ; justicier des Abruzzes et de la Terre de Bari ; seigneur d'Ortona, Carreto, Colle Pagano et Marsicello",
-      "summary": "Giacomo di Campagnola, dit Pignone, est la souche de la maison Pignone. Candida Gonzaga écrit que la famille vient de Provence, où elle possédait plusieurs châteaux, « segnatamente la signoria di Campagnola ». Giacomo suit Charles Ier en 1265, est armé chevalier par Charles Ier en 1272, justicier de Terre de Bari en 1288, capitaine de Naples en 1296 et maître huissier en 1302. Ses fiefs comprennent la baillie de Castellana et Campagnola en Provence. Ses descendants portent son surnom, Pignone, et ses armes, d’azur à la fasce d’or accompagnée de cinq pommes de pin d’or. Parmi ses fils : Roberto, Pietro, Bernardo, et, dans la même maison, Rostaino et Federico.",
+      "summary": "Giacomo di Campagnola, dit Pignone, est la souche de la maison Pignone. Aldimari (1691) et Candida Gonzaga (1878) écrivent que la famille vient de Provence, où elle possédait plusieurs châteaux, « segnatamente la signoria di Campagnola ». Giacomo suit Charles Ier d’Anjou à Naples en 1265-1266, dix ans après que le syndic Pierre de Pigon eût négocié à Aix avec le même comte de Provence ; il est armé chevalier par Charles Ier en 1272, justicier de Terre de Bari en 1288, capitaine de Naples en 1296 et maître huissier en 1302. Ses fiefs comprennent la baillie de Castellana et Campagnola en Provence. Ses descendants portent son surnom, Pignone, et ses armes, d’azur à la fasce d’or accompagnée de cinq pommes de pin d’or, le même champ et la même fasce que les Pingon d’Aix. Parmi ses fils : Roberto, Pietro, Bernardo, et, dans la même maison, Rostaino et Federico.",
       "tags": [
         "souche provençale",
         "Provence",
@@ -13323,11 +13323,11 @@
       "particle": "",
       "birth": "",
       "death": "",
-      "place": "Castellana",
+      "place": "Castellane (Haute-Provence)",
       "sex": "M",
       "branch": "pignone-del-carretto",
-      "occupation": "Reçoit de Charles II d'Anjou la baillie de la terre de Castellana (1290)",
-      "summary": "Rostaino Pignone reçoit en 1290, du roi Charles II d’Anjou, la baillie de la terre de Castellana en Provence. Candida Gonzaga le place dans la maison de Giacomo di Campagnola, dit Pignone, souche provençale passée à Naples avec Charles Ier.",
+      "occupation": "Titulaire de la bagliva (baillie) de Castellane en Provence (1290)",
+      "summary": "Rostaino Pignone reçoit en 1290, du roi Charles II d’Anjou, la baillie de la terre de Castellane en Provence, la ville même où Guillelmus Picono paraît comme témoin en 1256. Candida Gonzaga le place dans la maison de Giacomo di Campagnola, dit Pignone, souche provençale passée à Naples avec Charles Ier.",
       "tags": [],
       "parents": [
         "pignone-giacomo-campagnola"
@@ -21090,6 +21090,242 @@
         {
           "label": "Cartulaire de Lérins, 2e partie, Moris 1905, n° CVII, p. 177",
           "url": "https://archive.org/details/cartulairedelab02natigoog"
+        }
+      ],
+      "parentLinks": [],
+      "marks": []
+    },
+    {
+      "id": "begone-asti-899",
+      "given": "Begone",
+      "family": "Begoni",
+      "particle": "",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "Casasco (Asti), janvier 899",
+      "dateNote": "HPM Chartarum I, 1836, n° LV, col. 91-92. Époux d’Ellirada, ex genere Francorum.",
+      "layoutYear": 899,
+      "place": "Casasco (diocèse d’Asti, Piémont)",
+      "sex": "M",
+      "branch": "savoy-tradition",
+      "occupation": "Propriétaire franc (ex genere Francorum)",
+      "summary": "En janvier 899, à Casasco dans le diocèse d’Asti, Ellirada, qualifiée de « coniux Begoni » et vivant « ex genere Francorum », vend des biens à l’évêque Staurasius d’Asti avec le consentement de son époux Begone (HPM Chartarum I, n° LV, col. 91-92). Forme ancienne du radical sur l’axe franc et piémontais, parmi les premières attestations du nom.",
+      "tags": [
+        "899",
+        "Begoni",
+        "Piémont",
+        "piste"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "HPM Chartarum tomus I, 1836, n° LV, col. 91-92",
+          "url": "https://archive.org/details/HistoriaePatriaeMonumenta1"
+        }
+      ],
+      "parentLinks": [],
+      "marks": []
+    },
+    {
+      "id": "grimoardus-de-pigon-1076",
+      "given": "Grimoardus",
+      "family": "Pigon / Picon",
+      "particle": "de",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "témoin à Conques, 1074-1087",
+      "dateNote": "Cartulaire de Conques, n° 52 (de Pigon, 1074-1087) et n° 53 (de Picon, 1076). Lié au château de Picon à Eynesse (Gironde).",
+      "layoutYear": 1076,
+      "place": "Conques (Rouergue) / Eynesse (Gironde)",
+      "sex": "M",
+      "branch": "savoy-tradition",
+      "occupation": "Témoin seigneurial (château de Picon à Eynesse)",
+      "summary": "Grimoardus signe « de Pigon » (n° 52, 1074-1087) et « de Picon » (n° 53, 1076) au cartulaire de l’abbaye de Conques, dans le même livre qui conserve les formes Bego et Begonis. L’éditeur rattache ce fief au château de Picon à Eynesse, sur la Dordogne. Attestation illustre antérieure d’un siècle et demi aux actes d’Aix, et jalon majeur de la constellation Pigon / Picon.",
+      "tags": [
+        "1076",
+        "Pigon",
+        "Picon",
+        "Conques",
+        "Eynesse",
+        "piste"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Cartulaire de l’abbaye de Conques (Desjardins, 1879), n°s 52-53",
+          "url": "https://archive.org/details/cartulairedelabb01sain"
+        }
+      ],
+      "parentLinks": [],
+      "marks": []
+    },
+    {
+      "id": "johannes-piconis-grenoble-1095",
+      "given": "Johannes",
+      "family": "Piconis",
+      "particle": "",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "Saint-Martin-le-Vinoux (Grenoble), v. 1090-1095",
+      "dateNote": "Cartulaires de Saint-Hugues de Grenoble, Cartularium B, n° XXXV, p. 111.",
+      "layoutYear": 1095,
+      "place": "Saint-Martin-le-Vinoux (Grenoble, Dauphiné)",
+      "sex": "M",
+      "branch": "savoy-tradition",
+      "occupation": "Tenancier (chabanaria, cartulaire de Saint-Hugues)",
+      "summary": "Dans le cartulaire B de Saint-Hugues de Grenoble (n° XXXV, p. 111, immédiatement avant un acte de 1094-1095), la « Chabanaria Johannis Piconis » figure dans la paroisse de Saint-Martin-le-Vinoux. Cette attestation ouvre la présence dauphinoise de la forme Piconis près de trois siècles avant Flurimondo Piconis (1390).",
+      "tags": [
+        "1095",
+        "Piconis",
+        "Grenoble",
+        "Dauphiné",
+        "piste"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Cartulaires de Saint-Hugues de Grenoble (Marion, 1869), p. 111",
+          "url": "https://archive.org/details/cartulairedel00grenuoft"
+        }
+      ],
+      "parentLinks": [],
+      "marks": []
+    },
+    {
+      "id": "guilielmus-beggo-biella-1230",
+      "given": "Guilielmus",
+      "family": "Beggo",
+      "particle": "",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "témoin à Biella, 27 avril 1230",
+      "dateNote": "HPM Chartarum II, 1853, n° MDCCCX.",
+      "layoutYear": 1230,
+      "place": "Biella (Piémont)",
+      "sex": "M",
+      "branch": "savoy-tradition",
+      "occupation": "Témoin épiscopal",
+      "summary": "Le 27 avril 1230, au palais épiscopal de Biella en Piémont, Guilielmus Beggo assiste comme témoin devant l’évêque Hugues de Verceil, cinq ans après l’apparition d’Henry de Pingon à Aix. Forme piémontaise du radical Beggo / Begoni, contemporaine des premiers actes aixoises.",
+      "tags": [
+        "1230",
+        "Beggo",
+        "Piémont",
+        "piste"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "HPM Chartarum tomus II, 1853, n° MDCCCX",
+          "url": "https://archive.org/details/HistoriaePatriaeMonumenta6"
+        }
+      ],
+      "parentLinks": [],
+      "marks": []
+    },
+    {
+      "id": "nicolas-piconis-savone-1259",
+      "given": "Nicolas",
+      "family": "Piconis",
+      "particle": "",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "gouverneur de Savone, 1259",
+      "dateNote": "Généalogie de la Maison de Picon (ms. 1698-1700, 28 titres 1259-1698). Souche des Picon d’Andrezel.",
+      "layoutYear": 1259,
+      "place": "Savone (Ligurie)",
+      "sex": "M",
+      "branch": "savoy-tradition",
+      "occupation": "Gouverneur de Savone",
+      "summary": "Nicolas Piconis, gouverneur de Savone en 1259, ouvre la généalogie de la Maison de Picon, passée en France à Andrezel en Brie. Contemporain de Pierre de Pigon à Aix (1256) et de Guillelmus Picono à Castellane (1256), il ancre la forme Piconis sur la côte ligure au même moment où Aix et Castellane portent de Picono et Picono.",
+      "tags": [
+        "1259",
+        "Piconis",
+        "Savone",
+        "Andrezel",
+        "piste"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Généalogie de la Maison de Picon (ms. 1698-1700, notice Ariane Adeline)",
+          "url": "https://www.adeline-livresanciens.fr/items/genealogie-de-la-maison-de-picon/"
+        }
+      ],
+      "parentLinks": [],
+      "marks": []
+    },
+    {
+      "id": "flurimondo-piconis-grenoble-1390",
+      "given": "Flurimondo",
+      "family": "Piconis",
+      "particle": "",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "Grenoble, 16 juin 1390",
+      "dateNote": "Nécrologe et cartulaire des Dominicains de Grenoble (Chevalier, 1870), p. 70 : « dom. Flurimondo Piconis, sacrista ».",
+      "layoutYear": 1390,
+      "place": "Grenoble (Dauphiné)",
+      "sex": "M",
+      "branch": "savoy-tradition",
+      "occupation": "Sacristain (Dominicains de Grenoble)",
+      "summary": "Le 16 juin 1390, « dom. Flurimondo Piconis, sacrista » (indexé Flurimundus Piconis) paraît comme témoin au chapitre du couvent des Dominicains de Grenoble. Continuité dauphinoise de la forme Piconis, trois siècles après Johannes Piconis près de Saint-Martin-le-Vinoux.",
+      "tags": [
+        "1390",
+        "Piconis",
+        "Grenoble",
+        "Dauphiné",
+        "piste"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Nécrologe et cartulaire des Dominicains de Grenoble (1870), p. 70",
+          "url": "https://archive.org/details/bub_gb_ldItJ9QpspEC"
+        }
+      ],
+      "parentLinks": [],
+      "marks": []
+    },
+    {
+      "id": "guy-de-picons-rochefort",
+      "given": "Guy",
+      "family": "Picons",
+      "particle": "de",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "Rochefort-sur-le-Doubs, liasse 1369-1542",
+      "dateNote": "AD Côte-d’Or, B 11832 (Inventaire sommaire, 1878, p. 182).",
+      "layoutYear": 1450,
+      "place": "Rochefort-sur-le-Doubs (Franche-Comté / Bourgogne)",
+      "sex": "M",
+      "branch": "savoy-tradition",
+      "occupation": "Capitaine-châtelain de Rochefort-sur-le-Doubs",
+      "summary": "Guy de Picons figure dans la liasse B 11832 de la Chambre des comptes de Dijon (1369-1542) pour ses quittances de gages comme capitaine-châtelain de Rochefort-sur-le-Doubs. Forme bourguignonne Picons, parmi les porteurs du radical aux confins de la Bourgogne et de la Franche-Comté.",
+      "tags": [
+        "Picons",
+        "Rochefort-sur-le-Doubs",
+        "Bourgogne",
+        "piste"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Inventaire sommaire AD Côte-d’Or, Série B, B 11832, p. 182",
+          "url": "https://archive.org/details/inventairesomma01rossgoog"
         }
       ],
       "parentLinks": [],

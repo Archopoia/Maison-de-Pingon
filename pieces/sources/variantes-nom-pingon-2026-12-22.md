@@ -8,11 +8,13 @@
 | de Pigon / de Pigono / Pigoni | latin & provençal, XIII<sup>e</sup>–XV<sup>e</sup> | Forme aixoise des archives : Pierre 1256, Blacas 1337/1348, Antoinette, Catherine, Jean 1442 |
 | Pingone / Pingonius / Pingonus / Pingonio | italien & latin humaniste, XVI<sup>e</sup> | Emmanuel-Philibert (*Arbor*, Treccani) |
 | Pigonus / Pigo / de Pingone / Pingonis | latin médiéval | Pingonis : Humbertus (Sion 1446), veuve Petri (Genève 1477), Amedeus (1515) |
-| de Picono / de Pigone / Picon / Picone / Piconis | latin, XIII<sup>e</sup> | Bertrand, Saint-Victor 948 (1244) et 1035 (1246) ; Guillelmus Picono, Castellane 1256 (Lérins II) — pas de lien Aix ; Florimundus Piconis, Grenoble 1390 (agent-only) |
-| de Pinco | latin avec **c**, XIII<sup>e</sup> | Vuillermus de Pinco, Saint-Hugon, mai 1247 — pas de lien documenté |
-| de Pigon / de Picon (Conques) | latin, XI<sup>e</sup> | Grimoardus, Conques n°s 52–53 ; éditeur = Eynesse (Gironde) ; piste ouverte vers Aix 1244/1246 |
-| de Picons | français, XIV<sup>e</sup>–XVI<sup>e</sup> | Guy de Picons, Rochefort-sur-le-Doubs (B 11832) — pas de lien |
-| Maison de Picon (Savone) | italien, XIII<sup>e</sup> | Nicolas Piconis 1259 ; autres armes — autre maison (agent-only) |
+| de Picono / de Pigone / Picon / Picone / Piconis | latin, XI<sup>e</sup>–XIV<sup>e</sup> | Bertrand, Saint-Victor 948 (1244) et 1035 (1246) ; Guillelmus Picono, Castellane 1256 (Lérins II) ; Johannes Piconis, Grenoble v. 1095 ; Flurimondo / Flurimundus Piconis, Grenoble 1390 ; Nicolas Piconis, Savone 1259 |
+| de Pinco | latin avec **c**, XIII<sup>e</sup>–XIV<sup>e</sup> | Vuillermus de Pinco, Saint-Hugon, mai 1247 ; Andrea Pinco, Naples 1347 (Aldimari) ; forme famille et/ou lieu |
+| de Pigon / de Picon (Conques) | latin, XI<sup>e</sup> | Grimoardus, Conques n°s 52–53 ; éditeur = Eynesse (Gironde) ; château de Picon |
+| de Picons | français, XIV<sup>e</sup>–XVI<sup>e</sup> | Guy de Picons, Rochefort-sur-le-Doubs (B 11832) |
+| Maison de Picon (Savone / Andrezel) | italien / français, XIII<sup>e</sup>–XVIII<sup>e</sup> | Nicolas Piconis 1259 ; vicomté d’Andrezel ; autres armes |
+| Begone / Begoni / Beggo | latin, IX<sup>e</sup>–XIII<sup>e</sup> | Begone / Begoni, Asti 899 (HPM I) ; Guilielmus Beggo, Biella 1230 (HPM II) |
+| Picho / Picco / Pigo / Adpigo | germanique / latin, VIII<sup>e</sup>–IX<sup>e</sup> | Förstemann stem BIG ; Picco = comte Bégon 816 ; Adpigo / ad Pigo, Savigny 832 |
 | Pinconius / Pincon / Pinconus / Pinconio | latin avec **c**, XVII<sup>e</sup> | Goussancourt 1643, catalogue des auteurs (image vérifiée) : auteur de l’*Arbor gentilitia* = Emmanuel-Philibert ; armes d’azur à fasce d’or et deux girons d’argent ; Sales f. 947 « deux poinctes » |
 | Pignon / Pinione | français / latin | Sobriquet ou homonyme (ex. Laurent Pignon) — pas la noblesse d’Aix dans les corpus lus |
 | Pignone | italien (Ligurie, Naples) | Dossier parallèle, pas de pont documenté vers Aix/Savoie |

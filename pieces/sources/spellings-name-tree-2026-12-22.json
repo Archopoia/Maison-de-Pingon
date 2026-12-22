@@ -664,5 +664,86 @@
   "kind": "person",
   "group": "bego",
   "note": "modern Italian surname"
+ },
+ {
+  "form": "de Pinco",
+  "date": "May 1247",
+  "place": "Saint-Hugon (Savoy)",
+  "source": "Cartulaire Saint-Hugon n° 42; Mém. Acad. Savoie 2e s. t. XI 1869",
+  "kind": "person",
+  "group": "pinco",
+  "note": "Family and/or place form; Vuillermus"
+ },
+ {
+  "form": "Pinco",
+  "date": "1347",
+  "place": "Naples",
+  "source": "Aldimari, Memorie historiche, 1691, liv. III, p. 686",
+  "kind": "person",
+  "group": "pinco",
+  "note": "Andrea Pinco, milite"
+ },
+ {
+  "form": "Begone",
+  "date": "January 899",
+  "place": "Casasco (Asti)",
+  "source": "HPM Chartarum I, 1836, n° LV, col. 91-92",
+  "kind": "person",
+  "group": "bego",
+  "note": "coniux Begoni; ex genere Francorum"
+ },
+ {
+  "form": "Begoni",
+  "date": "January 899",
+  "place": "Casasco (Asti)",
+  "source": "HPM Chartarum I, 1836, n° LV, col. 91-92",
+  "kind": "person",
+  "group": "bego",
+  "note": "Latin genitive / dative in charter"
+ },
+ {
+  "form": "Beggo",
+  "date": "27 April 1230",
+  "place": "Biella (Piedmont)",
+  "source": "HPM Chartarum II, 1853, n° MDCCCX",
+  "kind": "person",
+  "group": "bego",
+  "note": "Guilielmus Beggo, witness"
+ },
+ {
+  "form": "Picho",
+  "date": "760, 816, 824, 853",
+  "place": "Alemannia / Swabia",
+  "source": "Förstemann, Altdeutsches Namenbuch, 1856, col. 257",
+  "kind": "person",
+  "group": "big",
+  "note": "Stem BIG"
+ },
+ {
+  "form": "Piconis",
+  "date": "c. 1095; 1259; 1390",
+  "place": "Grenoble; Savona",
+  "source": "Saint-Hugues Grenoble p. 111; Maison de Picon ms.; Dominicains Grenoble 1870 p. 70",
+  "kind": "person",
+  "group": "piconis",
+  "note": "Johannes; Nicolas; Flurimondo / Flurimundus"
+ },
+ {
+  "form": "Flurimondo Piconis",
+  "date": "16 June 1390",
+  "place": "Grenoble",
+  "source": "Nécrologe et cartulaire des Dominicains de Grenoble, 1870, p. 70",
+  "kind": "person",
+  "group": "piconis",
+  "note": "Indexed Flurimundus"
+ },
+ {
+  "form": "Picons",
+  "date": "1369-1542 bundle",
+  "place": "Rochefort-sur-le-Doubs",
+  "source": "AD Côte-d’Or B 11832; inventairesomma01rossgoog",
+  "kind": "person",
+  "group": "picons",
+  "note": "Guy de Picons"
  }
 ]
