@@ -1302,5 +1302,16 @@
   "group.chevaliers-rhodes.note": "0b0a94d24464f818",
   "Frise": "f90913fc2b8c0448",
   "Largeur de la frise": "81161708ad792b15",
-  "Compresser ou étendre les siècles": "a8fad7babdc80a7c"
+  "Compresser ou étendre les siècles": "a8fad7babdc80a7c",
+  "Parcourir la lignée": "6858e895f80150d9",
+  "Parcours de la lignée": "3dcf1ad1f2264ba3",
+  "Fermer": "711e5f2e198df1b6",
+  "Contrôles du parcours": "2f50b94fe6774067",
+  "Précédent": "30b0e9a45aba4d16",
+  "Pause": "858e4ba7a29fd38b",
+  "Suivant": "df2df3bc713a7906",
+  "Reprendre": "ddd913203fe2d993",
+  "Terminer": "b4d92528f877cff1",
+  "Étape {n} sur {total}": "dbace50996a3e530",
+  "← → pour avancer · Espace pour passer · Esc pour quitter": "8670dff0fd0a79cb"
 }
