@@ -38,8 +38,8 @@
   let focusScaleById = new Map();
   /** @type {Map<string, number>|null} scale blend origins for the active step transition */
   let focusScaleBlendFrom = null;
-  /** @type {string|null} person id that should receive the enlarged focus */
-  let focusScaleFocusId = null;
+  /** @type {string[]} person ids that should receive the enlarged focus */
+  let focusScaleFocusIds = [];
   let panel = null;
   let panelShell = null;
   let progressEl = null;
@@ -217,11 +217,16 @@
     keys.forEach((id) => applyFocusScale(id, 1));
     focusScaleById.clear();
     focusScaleBlendFrom = null;
-    focusScaleFocusId = null;
+    focusScaleFocusIds = [];
     document.querySelectorAll(".hz-node.is-tour-scaled").forEach((node) => {
       node.style.removeProperty("--tour-focus-scale");
       node.classList.remove("is-tour-scaled");
     });
+  }
+
+  function normalizeFocusIds(focusIds) {
+    const list = Array.isArray(focusIds) ? focusIds : focusIds ? [focusIds] : [];
+    return [...new Set(list.filter(Boolean).map((id) => resolveNodePersonId(id)))];
   }
 
   /**
@@ -259,30 +264,32 @@
     return scale;
   }
 
-  function beginFocusScaleBlend(focusId) {
-    focusScaleFocusId = focusId || null;
-    if (prefersReduced() || !focusId) {
+  function beginFocusScaleBlend(focusIds) {
+    focusScaleFocusIds = normalizeFocusIds(focusIds);
+    if (prefersReduced() || !focusScaleFocusIds.length) {
       focusScaleBlendFrom = null;
       return;
     }
     const from = new Map(focusScaleById);
-    const key = resolveNodePersonId(focusId);
-    if (!from.has(key)) from.set(key, focusScaleById.get(key) || 1);
+    focusScaleFocusIds.forEach((key) => {
+      if (!from.has(key)) from.set(key, focusScaleById.get(key) || 1);
+    });
     focusScaleBlendFrom = from;
   }
 
   /**
-   * @param {string} focusId
+   * @param {string|string[]} focusIds
    * @param {string[]} neighbourIds
    * @param {number} [progress] eased 0…1; omit to snap
    */
-  function updateFocusScale(focusId, neighbourIds, progress) {
-    if (!focusId) {
+  function updateFocusScale(focusIds, neighbourIds, progress) {
+    const keys = normalizeFocusIds(focusIds);
+    if (!keys.length) {
       clearFocusScales();
       return;
     }
-    const key = resolveNodePersonId(focusId);
-    const ideal = computeIdealFocusScale(focusId, neighbourIds);
+    focusScaleFocusIds = keys;
+    const keep = new Set(keys);
     const snap =
       progress == null ||
       prefersReduced() ||
@@ -291,38 +298,38 @@
       progress >= 1;
 
     if (snap) {
-      const keep = new Set([key]);
       [...focusScaleById.keys()].forEach((id) => {
         if (!keep.has(id)) applyFocusScale(id, 1);
       });
-      applyFocusScale(focusId, ideal);
+      keys.forEach((id) => {
+        /* Other focus cards count as clearance neighbours too. */
+        const others = [...new Set([...(neighbourIds || []), ...keys])].filter((x) => x !== id);
+        applyFocusScale(id, computeIdealFocusScale(id, others));
+      });
       if (progress == null || progress >= 1) focusScaleBlendFrom = null;
-      focusScaleFocusId = focusId;
       return;
     }
 
     const e = Math.min(1, Math.max(0, progress));
-    const ids = new Set([...focusScaleBlendFrom.keys(), key]);
+    const ids = new Set([...focusScaleBlendFrom.keys(), ...keys]);
     ids.forEach((id) => {
       const from = focusScaleBlendFrom.get(id) || 1;
-      const to = id === key ? ideal : 1;
+      let to = 1;
+      if (keep.has(id)) {
+        const others = [...new Set([...(neighbourIds || []), ...keys])].filter((x) => x !== id);
+        to = computeIdealFocusScale(id, others);
+      }
       applyFocusScale(id, from + (to - from) * e);
     });
   }
 
-  function clusterIds(focusId) {
+  function resolveDrawnIds(rawIds) {
     const t = tree();
-    if (!t || !focusId) return [];
+    if (!t) return [];
     const geom = t.geom() || {};
-    const raw =
-      typeof t.kinshipClusterIds === "function"
-        ? [...t.kinshipClusterIds(focusId)]
-        : typeof t.directNeighbourIds === "function"
-          ? [...t.directNeighbourIds(focusId)]
-          : [focusId];
-    if (!raw.includes(focusId)) raw.push(focusId);
     const drawn = new Set();
-    raw.forEach((id) => {
+    (rawIds || []).forEach((id) => {
+      if (!id) return;
       if (geom[id]) {
         drawn.add(id);
         return;
@@ -334,8 +341,32 @@
       const hostId = el?.closest(".hz-node")?.dataset?.id;
       if (hostId && geom[hostId]) drawn.add(hostId);
     });
-    if (!drawn.size && geom[focusId]) drawn.add(focusId);
     return [...drawn];
+  }
+
+  function clusterIds(focusId) {
+    const t = tree();
+    if (!t || !focusId) return [];
+    const raw =
+      typeof t.kinshipClusterIds === "function"
+        ? [...t.kinshipClusterIds(focusId)]
+        : typeof t.directNeighbourIds === "function"
+          ? [...t.directNeighbourIds(focusId)]
+          : [focusId];
+    if (!raw.includes(focusId)) raw.push(focusId);
+    const drawn = resolveDrawnIds(raw);
+    const geom = t.geom() || {};
+    if (!drawn.length && geom[focusId]) return [focusId];
+    return drawn;
+  }
+
+  /** Explicit step.ids: frame and highlight exactly that set (all as focus). */
+  function stepFocusIds(step) {
+    if (Array.isArray(step?.ids) && step.ids.length) {
+      const drawn = resolveDrawnIds(step.ids);
+      return drawn.length ? drawn : [...step.ids];
+    }
+    return clusterIds(step?.id);
   }
 
   function paintVignette(x, y, r) {
@@ -464,10 +495,13 @@
     }
   }
 
-  function highlightCluster(focusId, ids) {
+  function highlightCluster(focusIds, ids, { allFocus = false } = {}) {
     document.querySelectorAll(".hz-node.is-tour-focus, .hz-node.is-tour-near").forEach((el) => {
       el.classList.remove("is-tour-focus", "is-tour-near");
     });
+    const focuses = new Set(
+      Array.isArray(focusIds) ? focusIds.filter(Boolean) : focusIds ? [focusIds] : []
+    );
     const mark = (id, focus) => {
       const card = document.querySelector(
         `.person-card[data-id="${CSS.escape(id)}"], .bridge-card[data-id="${CSS.escape(id)}"]`
@@ -482,9 +516,10 @@
       }
     };
     (ids || []).forEach((id) => {
-      if (id !== focusId) mark(id, false);
+      if (allFocus || focuses.has(id)) mark(id, true);
+      else mark(id, false);
     });
-    mark(focusId, true);
+    focuses.forEach((id) => mark(id, true));
   }
 
   function highlightCard(id) {
@@ -639,11 +674,18 @@
     clearTrace();
     index = i;
     const step = steps[i];
-    const prevId = i > 0 ? steps[i - 1].id : null;
+    const prevStep = i > 0 ? steps[i - 1] : null;
+    const prevId = prevStep?.id || null;
+    const explicitIds = Array.isArray(step.ids) && step.ids.length;
+    const selectId = explicitIds ? step.ids[0] : step.id;
     fillStep(step, i, steps.length);
-    t.select(step.id);
-    const ids = clusterIds(step.id);
-    highlightCluster(step.id, ids);
+    /* Neighbour dimming would hide multi-focus cards (e.g. Jean + Pierre). */
+    if (typeof t.clearTreeFocus === "function") t.clearTreeFocus();
+    if (selectId) t.select(selectId);
+    if (typeof t.clearTreeFocus === "function") t.clearTreeFocus();
+    const ids = stepFocusIds(step);
+    const scaleFocusIds = explicitIds ? ids : [step.id];
+    highlightCluster(explicitIds ? ids : step.id, ids, { allFocus: !!explicitIds });
     await ensureTreeInView();
     if (token !== stepToken) return;
 
@@ -652,10 +694,10 @@
     const duration = camDuration(CAM_MS);
     /* Ease vignette + focus scale with the camera when a prior step left painted state. */
     beginVignetteBlend();
-    beginFocusScaleBlend(step.id);
+    beginFocusScaleBlend(scaleFocusIds);
     const onCamTick = (eased) => {
       /* Focus scale eases whenever we captured a blend origin (incl. first step from 1). */
-      updateFocusScale(step.id, ids, focusScaleBlendFrom ? eased : undefined);
+      updateFocusScale(scaleFocusIds, ids, focusScaleBlendFrom ? eased : undefined);
       updateVignette(ids, vignetteBlendFrom ? eased : undefined);
     };
     const fitOpts = {
@@ -669,19 +711,19 @@
     if (typeof t.animateFitIds === "function" && ids.length) {
       await t.animateFitIds(ids, duration, fitOpts);
     } else {
-      await t.animatePanTo(step.id, narrow ? 1.05 : 1.15, duration, {
+      await t.animatePanTo(selectId, narrow ? 1.05 : 1.15, duration, {
         biasX: 0.5,
         biasY: narrow ? 0.3 : 0.34,
         onTick: onCamTick,
       });
     }
     if (token !== stepToken) return;
-    updateFocusScale(step.id, ids);
+    updateFocusScale(scaleFocusIds, ids);
     updateVignette(ids);
-    highlightCluster(step.id, ids);
+    highlightCluster(explicitIds ? ids : step.id, ids, { allFocus: !!explicitIds });
 
-    if (animateFrom && prevId) {
-      await traceEdge(prevId, step.id);
+    if (animateFrom && prevId && selectId && !explicitIds) {
+      await traceEdge(prevId, selectId);
       if (token !== stepToken) return;
     }
     scheduleAuto();
@@ -731,10 +773,14 @@
   window.PingonLineageTour = {
     freeRect: () => freeRectScreen(),
     clusterIds,
+    stepFocusIds,
     index: () => index,
     active: () => active,
     vignetteDisplay: () => (vignetteDisplay ? { ...vignetteDisplay } : null),
-    focusScale: () => (focusScaleFocusId ? focusScaleById.get(resolveNodePersonId(focusScaleFocusId)) || 1 : 1),
+    focusScale: () => {
+      if (!focusScaleFocusIds.length) return 1;
+      return focusScaleById.get(focusScaleFocusIds[0]) || 1;
+    },
     focusScaleById: () => Object.fromEntries(focusScaleById),
   };
 
@@ -808,8 +854,9 @@
   window.addEventListener("resize", () => {
     if (!active || !tourData?.steps[index]) return;
     const step = tourData.steps[index];
-    const ids = clusterIds(step.id);
-    updateFocusScale(step.id, ids);
+    const explicitIds = Array.isArray(step.ids) && step.ids.length;
+    const ids = stepFocusIds(step);
+    updateFocusScale(explicitIds ? ids : [step.id], ids);
     updateVignette(ids);
   });
 })();

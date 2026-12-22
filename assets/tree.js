@@ -15,9 +15,10 @@
   const BRIDGE_H = 76;
   const SPOUSE_H = 28;
   const MARRIAGE_LINK_H = 14;
-  // Timeline layout: wider centuries so nearby years sit side by side; tight vertical pack.
+  // Timeline layout: wider centuries so nearby years sit side by side.
   // PX is live — the timeline slider changes it and reflows without leaving dates.
-  const ROW = 58;
+  // Vertical packing keeps a clear gap between stacked cards (not tight).
+  const ROW = 74;
   const PX_MIN = 6;
   const PX_MAX = 28;
   const PX_DEFAULT = 16;
@@ -29,9 +30,9 @@
   // Soft gaps for edge routing only. Vertical packing uses hard box tests so nearby
   // years can share a row instead of cascading into deep columns.
   const CARD_GAP_X = 8;
-  const CARD_GAP_Y = 8;
-  const PACK_STEP = 54;
-  const STACK_GAP = 8;
+  const CARD_GAP_Y = 22;
+  const PACK_STEP = 74;
+  const STACK_GAP = 22;
   const PACK_GAP_X = 2;
 
   const STATUS_DRAW = {
@@ -643,6 +644,9 @@ if (!hit || !hit.href) return label;
   }
 
   function lockedBirth(p) {
+    /* Birth still orders siblings; omitCardBirth softens the timeline lock so
+       layoutYear can place the card with undated siblings of the same generation. */
+    if (p.omitCardBirth) return null;
     const key = D.birthKey(p.birth);
     if (!key || key.prec === "bound") return null;
     return key.y;
@@ -662,11 +666,13 @@ if (!hit || !hit.href) return label;
     }
     const person = byId[id];
     if (!person) return null;
-    const birth = D.birthKey(person.birth);
-    if (birth && birth.prec === "republic") return birth.y;
-    if (birth && birth.prec === "range") return birth.y;
-    if (birth && birth.prec === "approx") return birth.y;
-    if (birth && birth.prec !== "bound") return birth.y;
+    if (!person.omitCardBirth) {
+      const birth = D.birthKey(person.birth);
+      if (birth && birth.prec === "republic") return birth.y;
+      if (birth && birth.prec === "range") return birth.y;
+      if (birth && birth.prec === "approx") return birth.y;
+      if (birth && birth.prec !== "bound") return birth.y;
+    }
     const layout = Number(person.layoutYear);
     if (layout) return layout;
     const marriageKey = marriagesOf(person)
@@ -2390,6 +2396,7 @@ if (!hit || !hit.href) return label;
         setSpineLineMode,
         spine: () => SPINE.slice(),
         select: (id) => selectPerson(id, false),
+        clearTreeFocus,
         fit: () => fitIds(null, 0.95),
         fitIds: (ids, maxScale) => fitIds(ids, maxScale),
         fitSpine: () => fitIds(SPINE, 0.72),

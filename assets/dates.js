@@ -358,7 +358,8 @@
   }
 
   function yearFlag(person, marriages) {
-    const k = birthKey(person.birth);
+    /* omitCardBirth: keep birth in data / ordering, but do not show it on the card flag. */
+    const k = person.omitCardBirth ? null : birthKey(person.birth);
     if (k && k.prec === "republic") return "an III";
     if (k && k.prec === "range") return `${k.y}/${String(k.y2).slice(2)}`;
     if (k && k.prec === "approx") return inEnglish() ? `c. ${k.y}` : `v. ${k.y}`;

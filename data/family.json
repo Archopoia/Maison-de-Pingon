@@ -2679,6 +2679,10 @@
       "family": "Pingon",
       "particle": "de",
       "birth": "1996-03-17",
+      "omitCardBirth": true,
+      "dateDisplay": "après 1952",
+      "dateNote": "Fils de Jean, né le 17 mars 1996. Pas de millésime sur la carte, avec ses frères et sœurs.",
+      "layoutYear": 1986,
       "death": "",
       "place": "Suisse",
       "sex": "M",
@@ -2697,8 +2701,13 @@
       "children": [],
       "links": [
         {
-          "label": "The Discording Tales",
-          "url": "https://www.thediscordingtales.com/",
+          "label": "www.thediscordingtales.com",
+          "url": "https://www.thediscordingtales.com",
+          "kind": "news"
+        },
+        {
+          "label": "hugues-de-pingon.com",
+          "url": "https://hugues-de-pingon.com",
           "kind": "news"
         },
         {
