@@ -770,6 +770,11 @@ main.wrap > p a,
   border-bottom-color: #7a4558;
   border-bottom-width: 2px;
 }
+.legend i.leg-line.leg-liaison-pignone {
+  border-bottom-style: dashed;
+  border-bottom-color: #3d9fd6;
+  border-bottom-width: 3px;
+}
 .legend i.leg-line.leg-office {
   border-bottom-style: dashed;
   border-bottom-color: #2f6a7a;

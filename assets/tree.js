@@ -38,6 +38,8 @@
     chapel: { dash: "6 2 1.4 2", color: "#8a5a28", width: 1.85, label: "" },
     patronage: { dash: "1.4 2.4 4 2.4", color: "#5c6d86", width: 1.75, label: "" },
     "acte-nomme": { dash: "7 2.8", color: "#2a5a5a", width: 1.95, label: "" },
+    /* Pingon ↔ Pignone house links: a lighter blue, distinct from filiation navy. */
+    "liaison-pignone": { dash: "2.6 2.4", color: "#3d9fd6", width: 2.45, label: "" },
   };
 
   const STATUS_LABEL = {
@@ -52,6 +54,7 @@
     chapel: "Chapelle",
     patronage: "Appui",
     "acte-nomme": "Acte nommé",
+    "liaison-pignone": "Lien Pingon et Pignone",
   };
 
   const TIE_KINDS = new Set(["donation", "legs", "kinship", "office", "chapel", "patronage", "acte", "acte-nomme"]);
@@ -508,18 +511,13 @@ if (!hit || !hit.href) return label;
         layoutParent[person.id] = inserted.id;
         return;
       }
-      const claim = cards.find((bridge) => !bridge.insert && !bridge.reach && bridge.to === person.id);
+      /* Recorded parent always wins layout. A tradition / kinship bridge never replaces a father or mother. */
       const father = agnaticParentId(person);
-      if (claim && father) {
-        const recorded = byId[father];
-        const fatherHasAncestor = (recorded.parents || []).some((id) => byId[id]);
-        layoutParent[person.id] = fatherHasAncestor ? father : claim.id;
-        return;
-      }
       if (father) {
         layoutParent[person.id] = father;
         return;
       }
+      const claim = cards.find((bridge) => !bridge.insert && !bridge.reach && bridge.to === person.id);
       layoutParent[person.id] = claim ? claim.id : null;
     });
     cards.forEach((bridge) => {
@@ -1080,9 +1078,20 @@ if (!hit || !hit.href) return label;
         push(bridge.from, bridge.to, bridge.status, bridge.source, "ligne", bridge.edgeLabel, bridge.id);
         return;
       }
-      if (bridge.reach && boxes[bridge.id] && boxes[bridge.to]) {
+      /* Card bridge already owning the child is drawn via layoutParent. Otherwise keep the extra link. */
+      const ownsChild = model.layoutParent[bridge.to] === bridge.id;
+      if (!ownsChild && boxes[bridge.id] && boxes[bridge.to]) {
         push(bridge.id, bridge.to, bridge.status, bridge.source, "ligne", bridge.edgeLabel, bridge.id);
       }
+    });
+    /* Every recorded parent–child pair with both cards placed gets a line. */
+    data.people.filter(visible).forEach((person) => {
+      (person.parents || []).forEach((pid) => {
+        if (!byId[pid] || !visible(byId[pid])) return;
+        if (!boxes[person.id] || !boxes[pid]) return;
+        const link = evidenceLink(person, pid);
+        push(pid, person.id, link.status, link.source, "parent", link.edgeLabel);
+      });
     });
     const seenUnion = new Set();
     data.people.filter(visible).forEach((person) => {

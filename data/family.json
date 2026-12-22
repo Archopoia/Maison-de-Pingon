@@ -19868,7 +19868,7 @@
       "label": "Souche provençale, Aix, temps de Charles Ier d'Anjou",
       "from": "pierre-consul-aix-1255",
       "to": "pignone-giacomo-campagnola",
-      "status": "tradition",
+      "status": "liaison-pignone",
       "edgeLabel": "Aix, Provence",
       "source": "Henry de Pingon, chevalier et citoyen d'Aix en 1225 ; Pierre de Pingon, premier consul d'Aix, reçoit les privilèges de Charles Ier vers 1255 (Nostredame, 1614, p. 219). Giacomo di Campagnola, dit Pignone, noble milite provençal, passe à Naples avec Charles Ier d'Anjou en 1266. Même ville, même prince, même siècle, même fasce d'or sur azur.",
       "layoutYear": 1260
@@ -19879,10 +19879,11 @@
       "label": "Aix et Naples au temps du roi Robert",
       "from": "guillaume-pingon",
       "to": "pignone-roberto",
-      "status": "tradition",
+      "status": "liaison-pignone",
       "edgeLabel": "Naples",
       "source": "Nostredame, 1614, p. 360 : Guillaume de Pingon, originaire d'Aix, archidiacre d'Orange, grand chancelier de Robert à Naples. Roberto Pignone, fils de Giacomo, patrice napolitain, vit alors à Naples.",
-      "layoutYear": 1320
+      "layoutYear": 1320,
+      "reach": true
     },
     {
       "id": "pont-henry-pierre-consul",
