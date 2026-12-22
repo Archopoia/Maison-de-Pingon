@@ -15,15 +15,24 @@
   const BRIDGE_H = 76;
   const SPOUSE_H = 28;
   const MARRIAGE_LINK_H = 14;
-  // Roomier layout so cards and edge labels stay readable (no per-line route exceptions).
-  const ROW = 86;
-  const PX = 6.35;
+  // Timeline layout: wider centuries so nearby years sit side by side; tight vertical pack.
+  // PX is live — the timeline slider changes it and reflows without leaving dates.
+  const ROW = 58;
+  const PX_MIN = 6;
+  const PX_MAX = 28;
+  const PX_DEFAULT = 16;
+  let PX = PX_DEFAULT;
   const YEAR0 = 1180;
   const MIN_DX = 328;
   const PAD_X = 36;
-  const PAD_Y = 56;
-  const CARD_GAP_X = 32;
-  const CARD_GAP_Y = 22;
+  const PAD_Y = 40;
+  // Soft gaps for edge routing only. Vertical packing uses hard box tests so nearby
+  // years can share a row instead of cascading into deep columns.
+  const CARD_GAP_X = 8;
+  const CARD_GAP_Y = 8;
+  const PACK_STEP = 54;
+  const STACK_GAP = 8;
+  const PACK_GAP_X = 2;
 
   const STATUS_DRAW = {
     acte: { dash: "", color: "#1e3d6e", width: 3.2, label: "" },
@@ -114,10 +123,10 @@
   let focusSet = new Set();
   let selectedId = null;
   let lineMode = false;
-  /** First paint only: cards fade in left→right along the timeline. */
-  let treeRevealDone = false;
+  /** First paint streams cards left→right; later re-renders paint at once. */
+  let treePaintDone = false;
   /** @type {number|null} */
-  let treeRevealTimer = null;
+  let treePaintRaf = null;
   /** After the first card click, quiet non-neighbours on selection. */
   let neighbourFocusActive = false;
   /** @type {Record<string, any>} */
@@ -129,6 +138,10 @@
   let view = { x: 24, y: 16, scale: 0.82 };
   let dragging = false;
   let dragOrigin = null;
+  let panMoved = false;
+  let panFromEmpty = false;
+  /** @type {{ x: number, y: number }|null} */
+  let panStart = null;
   /** @type {Map<number, { x: number, y: number }>} */
   const activePointers = new Map();
   /** @type {{ lastDist: number, lastMidX: number, lastMidY: number } | null} */
@@ -877,16 +890,17 @@ if (!hit || !hit.href) return label;
     const positions = {};
     const placedRects = [];
     // Cards stay on their timeline year: never nudge x for parent/sibling gaps.
+    // Prefer the parent's row; only step down when that year column is taken.
     const put = (id, preferY, x, main, direction) => {
       const h = nodeHeight(id, model.spouseOnly, model);
-      let y = preferY;
+      let y = Math.max(36, preferY);
       let step = 0;
       const hit = (yy) =>
-        placedRects.some((rect) => overlaps(rect, { x, y: yy, w: CARD_W, h }));
-      while (step < 240 && hit(y)) {
+        placedRects.some((rect) => overlaps(rect, { x, y: yy, w: CARD_W, h }, PACK_GAP_X, STACK_GAP));
+      while (step < 320 && hit(y)) {
         step += 1;
-        y = preferY + (direction < 0 ? -step : step) * ROW;
-        if (y < 36) y = preferY + step * ROW;
+        y = preferY + (direction < 0 ? -step : step) * PACK_STEP;
+        if (y < 36) y = preferY + step * PACK_STEP;
       }
       positions[id] = { x, y, w: CARD_W, h, main };
       placedRects.push(positions[id]);
@@ -908,7 +922,8 @@ if (!hit || !hit.href) return label;
         const parentId = model.layoutParent[id];
         const yearX = Math.max(PAD_X, xOfYear(years[id] && years[id].year));
         const parent = parentId && positions[parentId] && seen.has(parentId) ? positions[parentId] : null;
-        const prefer = parent ? parent.y + ROW : originY;
+        // Same horizontal band as the parent when the year column is free.
+        const prefer = parent ? parent.y : originY;
         put(id, prefer, yearX, main, 1);
       });
       return seen;
@@ -937,41 +952,37 @@ if (!hit || !hit.href) return label;
       if (!positions[childId] || !mainSeen.has(childId)) return;
       const child = positions[childId];
       const x = Math.max(PAD_X, xOfYear(years[id] && years[id].year));
-      put(id, Math.max(36, child.y - ROW), x, true, -1);
+      put(id, Math.max(36, child.y), x, true, -1);
     });
 
-    let bandTop = PAD_Y;
-    placedRects.forEach((rect) => {
-      if (rect.main) bandTop = Math.max(bandTop, rect.y + rect.h);
-    });
+    // Other components share the same timeline ribbon as the main stem. Stacking
+    // each root in its own band below was what left long empty vertical tails.
     const others = sized.filter((item) => item.id !== mainRoot);
-    bandTop += others.length ? 118 : 0;
     others.forEach((item) => {
-      placeTree(item.id, bandTop, false);
+      placeTree(item.id, PAD_Y, false);
     });
     Object.entries(model.sideOf).forEach(([id, childId]) => {
       if (positions[id] || !positions[childId]) return;
       const child = positions[childId];
       const x = Math.max(PAD_X, xOfYear(years[id] && years[id].year));
-      put(id, Math.max(36, child.y - ROW), x, !!child.main, -1);
+      put(id, Math.max(36, child.y), x, !!child.main, -1);
     });
 
-    // Overlaps only: stack vertically. Never shift a card off its timeline year.
+    // Hard overlaps only: stack tightly. Never shift a card off its timeline year.
     const resolveCardGaps = () => {
-      const MIN_COL_GAP = Math.max(CARD_GAP_Y, 52);
-      for (let round = 0; round < 48; round += 1) {
+      for (let round = 0; round < 64; round += 1) {
         let moved = false;
         const ids = Object.keys(positions);
         for (let i = 0; i < ids.length; i += 1) {
           for (let j = i + 1; j < ids.length; j += 1) {
             const a = positions[ids[i]];
             const b = positions[ids[j]];
-            if (!overlaps(a, b)) continue;
+            if (!overlaps(a, b, PACK_GAP_X, STACK_GAP)) continue;
             const aMid = a.y + a.h / 2;
             const bMid = b.y + b.h / 2;
             const upper = aMid <= bMid ? a : b;
             const lower = aMid <= bMid ? b : a;
-            const need = upper.y + upper.h + MIN_COL_GAP;
+            const need = upper.y + upper.h + STACK_GAP;
             if (lower.y < need) {
               lower.y = need;
               moved = true;
@@ -983,21 +994,56 @@ if (!hit || !hit.href) return label;
     };
     resolveCardGaps();
 
-    // Continuity / jalon cards keep the seat placeTree gave them on their year.
-    // Long edges stay long: do not pull endpoints horizontally off the timeline.
+    // Pull every card as high as its year column allows — reclaim empty vertical air.
+    const compactVertically = () => {
+      const ids = Object.keys(positions).sort((a, b) => positions[a].y - positions[b].y);
+      for (let round = 0; round < 32; round += 1) {
+        let moved = false;
+        ids.forEach((id) => {
+          const card = positions[id];
+          let lo = 36;
+          let hi = card.y;
+          if (hi <= lo) return;
+          const blocked = (yy) =>
+            Object.entries(positions).some(([oid, other]) => {
+              if (oid === id) return false;
+              return overlaps(other, { x: card.x, y: yy, w: card.w, h: card.h }, PACK_GAP_X, STACK_GAP);
+            });
+          while (hi - lo > 1) {
+            const mid = Math.floor((lo + hi) / 2);
+            if (blocked(mid)) lo = mid + 1;
+            else hi = mid;
+          }
+          const next = blocked(lo) ? card.y : lo;
+          if (next < card.y) {
+            card.y = next;
+            moved = true;
+          }
+        });
+        if (!moved) break;
+      }
+    };
+    compactVertically();
 
-    // Clear cubic×card crossings by moving cards vertically only (x stays on year).
-    clearPathCrossings(positions, model, resolveCardGaps);
-
-    // Re-pin every card to its timeline year in case path clearing drifted x.
+    // Keep timeline x pinned; hard overlaps only — no deep path-clear cascades.
     Object.keys(positions).forEach((id) => {
       const year = years[id] && years[id].year;
       if (year == null) return;
       positions[id].x = Math.max(PAD_X, xOfYear(year));
     });
     resolveCardGaps();
+    compactVertically();
 
-    return { positions, bandTop: others.length ? bandTop : null, inMain: mainSeen };
+    let bandTop = null;
+    if (others.length) {
+      let maxY = PAD_Y;
+      Object.values(positions).forEach((rect) => {
+        maxY = Math.max(maxY, rect.y + rect.h);
+      });
+      bandTop = maxY + 24;
+    }
+
+    return { positions, bandTop, inMain: mainSeen };
   }
 
   function edgeList(model, boxes = geom) {
@@ -1080,13 +1126,12 @@ if (!hit || !hit.href) return label;
   }
 
   /**
-   * Move each blocking card to a nearby seat that clears every non-union cubic at once
-   * (endpoints of an edge are never treated as blockers of that edge). Same search for
-   * every card; curve formula unchanged. Soft gaps run once after, then a short
-   * re-clear without soft pushback.
+   * Nudge cards off cubic crossings. Timeline x stays fixed. Light mode only
+   * tries a short vertical hop so the tree stays compact.
    */
-  function clearPathCrossings(positions, model, resolveCardGaps) {
-    const PATH_PAD = 8;
+  function clearPathCrossings(positions, model, resolveCardGaps, opts = {}) {
+    const light = !!opts.light;
+    const PATH_PAD = light ? 4 : 8;
     const buildRoutes = () => {
       const routes = [];
       edgeList(model, positions)
@@ -1120,14 +1165,13 @@ if (!hit || !hit.href) return label;
           const bMid = b.y + b.h / 2;
           const lower = aMid <= bMid ? b : a;
           const upper = aMid <= bMid ? a : b;
-          lower.y = upper.y + upper.h + CARD_GAP_Y;
+          lower.y = upper.y + upper.h + STACK_GAP;
           moved = true;
         }
       }
       return moved;
     };
-    // Vertical seats only: timeline x stays fixed for every card.
-    const spiralClear = (maxRing) => {
+    const spiralClear = (maxRing, maxTravel) => {
       let moved = false;
       const routes = buildRoutes();
       Object.entries(positions).forEach(([id, card]) => {
@@ -1138,7 +1182,7 @@ if (!hit || !hit.href) return label;
         let best = null;
         let bestHits = before;
         let bestCost = Infinity;
-        const stepY = Math.max(ROW / 2, CARD_GAP_Y + 6);
+        const stepY = Math.max(PACK_STEP / 2, CARD_GAP_Y + 4);
         for (let ring = 1; ring <= maxRing; ring += 1) {
           const coords = [
             { x: originX, y: originY - ring * stepY },
@@ -1147,6 +1191,7 @@ if (!hit || !hit.href) return label;
           for (let c = 0; c < coords.length; c += 1) {
             const xx = originX;
             const yy = Math.max(36, coords[c].y);
+            if (Math.abs(yy - originY) > maxTravel) continue;
             const hits = hitCount(id, { x: xx, y: yy, w: card.w, h: card.h }, routes);
             if (hits > bestHits) continue;
             if (hits === bestHits && hits === before) continue;
@@ -1170,60 +1215,21 @@ if (!hit || !hit.href) return label;
       return moved;
     };
 
+    if (light) {
+      for (let round = 0; round < 6; round += 1) {
+        if (!spiralClear(4, PACK_STEP * 3)) break;
+      }
+      if (typeof resolveCardGaps === "function") resolveCardGaps();
+      hardOverlapFix();
+      return;
+    }
+
     for (let round = 0; round < 48; round += 1) {
-      if (!spiralClear(28)) break;
+      if (!spiralClear(28, MIN_DX * 3.5)) break;
     }
     if (typeof resolveCardGaps === "function") resolveCardGaps();
     for (let round = 0; round < 24; round += 1) {
-      if (!spiralClear(42)) break;
-    }
-    // Residual blockers: step vertically only so timeline x stays fixed.
-    for (let pass = 0; pass < 14; pass += 1) {
-      const routes = buildRoutes();
-      let moved = false;
-      Object.entries(positions).forEach(([id, card]) => {
-        const offenders = routes.filter((item) => {
-          if (id === item.from || id === item.to) return false;
-          return routeHitsCard(item.route, card, PATH_PAD).hit;
-        });
-        if (!offenders.length) return;
-        const originX = card.x;
-        const originY = card.y;
-        const candidates = [];
-        for (let step = 1; step <= 28; step += 1) {
-          const dy = step * (CARD_GAP_Y + 8);
-          candidates.push(
-            { x: originX, y: originY + dy },
-            { x: originX, y: originY - dy }
-          );
-        }
-        let best = null;
-        let bestHits = offenders.length;
-        let bestCost = Infinity;
-        candidates.forEach((seat) => {
-          const xx = originX;
-          const yy = Math.max(36, seat.y);
-          const travel = Math.abs(yy - originY);
-          if (travel > MIN_DX * 3.5) return;
-          const trial = { x: xx, y: yy, w: card.w, h: card.h };
-          const still = offenders.filter((item) => routeHitsCard(item.route, trial, PATH_PAD).hit).length;
-          if (still < bestHits || (still === bestHits && travel < bestCost)) {
-            bestHits = still;
-            bestCost = travel;
-            best = { x: xx, y: yy };
-          }
-        });
-        if (best && bestHits < offenders.length) {
-          card.x = best.x;
-          card.y = best.y;
-          moved = true;
-        }
-      });
-      if (hardOverlapFix()) moved = true;
-      if (!moved) break;
-    }
-    for (let round = 0; round < 12; round += 1) {
-      if (!spiralClear(40)) break;
+      if (!spiralClear(42, MIN_DX * 3.5)) break;
     }
     hardOverlapFix();
   }
@@ -1292,12 +1298,49 @@ if (!hit || !hit.href) return label;
     return btn;
   }
 
+  function prefersReducedMotion() {
+    return typeof matchMedia === "function" && matchMedia("(prefers-reduced-motion: reduce)").matches;
+  }
+
+  function makeNodeWrap(id, model, query) {
+    const g = geom[id];
+    if (!g) return null;
+    const wrap = document.createElement("div");
+    wrap.className = "hz-node";
+    wrap.dataset.id = id;
+    wrap.style.left = `${g.x}px`;
+    wrap.style.top = `${g.y}px`;
+    wrap.style.width = `${CARD_W}px`;
+    if (dimmed(id, query)) wrap.classList.add("is-dim");
+    if (focusSet.has(id)) wrap.classList.add("is-focus");
+    if (bridgeById[id]) wrap.appendChild(bridgeButton(bridgeById[id]));
+    else {
+      const person = byId[id];
+      wrap.appendChild(cardButton(person, "primary"));
+      chipsFor(person.id, model).forEach((chip) => {
+        if (chip.role === "spouse") {
+          const link = document.createElement("span");
+          link.className = "marriage-link";
+          link.setAttribute("aria-hidden", "true");
+          link.title = tr("Mariage");
+          wrap.appendChild(link);
+        }
+        wrap.appendChild(cardButton(byId[chip.id], chip.role));
+      });
+    }
+    return wrap;
+  }
+
   function renderCanvas(model, bandTop, query) {
+    if (treePaintRaf) {
+      cancelAnimationFrame(treePaintRaf);
+      treePaintRaf = null;
+    }
     stage.innerHTML = "";
     stage.classList.add("hz-tree");
+    stage.classList.remove("is-painting");
     const b = boundsOf();
     const width = Math.max(900, b.maxX + 80);
-    const drawnEdges = edgeList(model);
     const height = Math.max(640, b.maxY + 72);
     stage.style.width = `${width}px`;
     stage.style.height = `${height}px`;
@@ -1324,8 +1367,29 @@ if (!hit || !hit.href) return label;
       text.textContent = String(year);
       svg.appendChild(text);
     }
+    stage.appendChild(svg);
 
+    if (bandTop) {
+      const note = document.createElement("p");
+      note.className = "band-note";
+      note.style.left = "16px";
+      note.style.top = `${bandTop - 92}px`;
+      note.textContent = tr(
+        "D’autres porteurs du nom sont dessinés à la hauteur de leur temps : Michel, chapelain en 1457 ; Jean en 1532 ; Nicolas, prévôt de Mâcon ; Amédée, notaire à Poncin ; Claude à Saint-Romain en 1778 ; Charlotte à Dole ; Jeanne à Falletans ; Louis en 1828."
+      );
+      stage.appendChild(note);
+    }
+
+    const orderedIds = Object.keys(geom).sort((a, b) => {
+      const ga = geom[a];
+      const gb = geom[b];
+      if (ga.x !== gb.x) return ga.x - gb.x;
+      return ga.y - gb.y || a.localeCompare(b, "fr");
+    });
+    const pendingEdges = edgeList(model).slice();
+    const painted = new Set();
     const labelBoxes = [];
+
     const bindBridgeEdge = (el, bridgeId) => {
       if (!bridgeId || !bridgeById[bridgeId]) return;
       el.dataset.bridgeId = bridgeId;
@@ -1347,7 +1411,8 @@ if (!hit || !hit.href) return label;
       el.dataset.edgeFrom = fromId;
       el.dataset.edgeTo = toId;
     };
-    drawnEdges.forEach((edge) => {
+
+    const drawEdge = (edge) => {
       const a = geom[edge.from];
       const b2 = geom[edge.to];
       if (!a || !b2) return;
@@ -1358,7 +1423,6 @@ if (!hit || !hit.href) return label;
       path.setAttribute("fill", "none");
       tagEdgeEnds(path, edge.from, edge.to);
       if (edge.kind === "union") {
-        // Marriage between two full cards: a solid double line in muted gold, distinct from the parent-child lines.
         path.setAttribute("stroke", "#b8922f");
         path.setAttribute("stroke-width", "7");
         path.setAttribute("class", "edge-marriage");
@@ -1378,12 +1442,11 @@ if (!hit || !hit.href) return label;
         svg.appendChild(path);
         svg.appendChild(inner);
         return;
-      } else {
-        const style = statusDraw(edge.status);
-        path.setAttribute("stroke", style.color);
-        path.setAttribute("stroke-width", String(style.width));
-        if (style.dash) path.setAttribute("stroke-dasharray", style.dash);
       }
+      const style = statusDraw(edge.status);
+      path.setAttribute("stroke", style.color);
+      path.setAttribute("stroke-width", String(style.width));
+      if (style.dash) path.setAttribute("stroke-dasharray", style.dash);
       const fade = dimmed(edge.from, query) && dimmed(edge.to, query);
       if (fade) {
         path.setAttribute("opacity", "0.18");
@@ -1499,125 +1562,71 @@ if (!hit || !hit.href) return label;
         if (bridgeId) bindBridgeEdge(label, bridgeId);
         svg.appendChild(label);
       }
-    });
-    stage.appendChild(svg);
+    };
 
-    if (bandTop) {
-      const note = document.createElement("p");
-      note.className = "band-note";
-      note.style.left = "16px";
-      note.style.top = `${bandTop - 92}px`;
-      note.textContent = tr(
-        "D’autres porteurs du nom sont dessinés à la hauteur de leur temps : Michel, chapelain en 1457 ; Jean en 1532 ; Nicolas, prévôt de Mâcon ; Amédée, notaire à Poncin ; Claude à Saint-Romain en 1778 ; Charlotte à Dole ; Jeanne à Falletans ; Louis en 1828."
-      );
-      stage.appendChild(note);
-    }
-
-    Object.keys(geom).forEach((id) => {
-      const g = geom[id];
-      const wrap = document.createElement("div");
-      wrap.className = "hz-node";
-      wrap.dataset.id = id;
-      wrap.style.left = `${g.x}px`;
-      wrap.style.top = `${g.y}px`;
-      wrap.style.width = `${CARD_W}px`;
-      if (dimmed(id, query)) wrap.classList.add("is-dim");
-      if (focusSet.has(id)) wrap.classList.add("is-focus");
-      if (bridgeById[id]) wrap.appendChild(bridgeButton(bridgeById[id]));
-      else {
-        const person = byId[id];
-        wrap.appendChild(cardButton(person, "primary"));
-        chipsFor(person.id, model).forEach((chip) => {
-          if (chip.role === "spouse") {
-            const link = document.createElement("span");
-            link.className = "marriage-link";
-            link.setAttribute("aria-hidden", "true");
-            link.title = tr("Mariage");
-            wrap.appendChild(link);
-          }
-          wrap.appendChild(cardButton(byId[chip.id], chip.role));
-        });
+    const flushReadyEdges = () => {
+      for (let i = pendingEdges.length - 1; i >= 0; i -= 1) {
+        const edge = pendingEdges[i];
+        if (!painted.has(edge.from) || !painted.has(edge.to)) continue;
+        pendingEdges.splice(i, 1);
+        drawEdge(edge);
       }
+    };
+
+    const finishPaint = () => {
+      stage.classList.remove("is-painting");
+      treePaintRaf = null;
+      treePaintDone = true;
+      for (let i = pendingEdges.length - 1; i >= 0; i -= 1) {
+        const edge = pendingEdges[i];
+        if (painted.has(edge.from) && painted.has(edge.to)) {
+          pendingEdges.splice(i, 1);
+          drawEdge(edge);
+        }
+      }
+      const peopleCount = new Set(
+        [...stage.querySelectorAll(".person-card")].map((card) => card.dataset.id)
+      ).size;
+      const jalons = stage.querySelectorAll(".bridge-card").length;
+      setStatus(
+        inEnglish()
+          ? `${peopleCount} people · ${jalons} gaps`
+          : `${peopleCount} personnes · ${jalons} jalons`
+      );
+      if (selectedId) selectPerson(selectedId, false);
+      else if (byId["henry-aix-1225"]) selectPerson("henry-aix-1225", false);
+      paintNeighbourHighlight(selectedId);
+    };
+
+    const paintOne = (id) => {
+      const wrap = makeNodeWrap(id, model, query);
+      if (!wrap) return;
       stage.appendChild(wrap);
-    });
-    scheduleTreeReveal();
-  }
+      painted.add(id);
+      flushReadyEdges();
+    };
 
-  function prefersReducedMotion() {
-    return typeof matchMedia === "function" && matchMedia("(prefers-reduced-motion: reduce)").matches;
-  }
-
-  /** Reveal cards left→right (timeline order); edges follow once both ends are visible. */
-  function scheduleTreeReveal() {
-    if (treeRevealTimer) {
-      clearTimeout(treeRevealTimer);
-      treeRevealTimer = null;
-    }
-    const nodes = [...stage.querySelectorAll(".hz-node")];
-    const edgeParts = [...stage.querySelectorAll(".tree-svg [data-edge-from]")];
-    if (treeRevealDone || prefersReducedMotion() || !nodes.length) {
-      treeRevealDone = true;
-      stage.classList.remove("is-revealing");
-      nodes.forEach((node) => node.classList.remove("tree-pending", "tree-in"));
-      edgeParts.forEach((el) => el.classList.remove("tree-edge-pending", "tree-edge-in"));
+    // First visit: stream cards left→right as each DOM node is built.
+    // Later re-renders paint at once. Reduced motion also paints at once.
+    const progressive = !treePaintDone && !prefersReducedMotion() && orderedIds.length > 0;
+    if (!progressive) {
+      orderedIds.forEach(paintOne);
+      finishPaint();
       return;
     }
-    treeRevealDone = true;
-    stage.classList.add("is-revealing");
-    nodes
-      .slice()
-      .sort((a, b) => {
-        const ax = parseFloat(a.style.left) || 0;
-        const bx = parseFloat(b.style.left) || 0;
-        if (ax !== bx) return ax - bx;
-        return (parseFloat(a.style.top) || 0) - (parseFloat(b.style.top) || 0);
-      })
-      .forEach((node) => {
-        node.classList.add("tree-pending");
-        node.classList.remove("tree-in");
-      });
-    edgeParts.forEach((el) => {
-      el.classList.add("tree-edge-pending");
-      el.classList.remove("tree-edge-in");
-    });
-    const ordered = [...stage.querySelectorAll(".hz-node.tree-pending")].sort((a, b) => {
-      const ax = parseFloat(a.style.left) || 0;
-      const bx = parseFloat(b.style.left) || 0;
-      if (ax !== bx) return ax - bx;
-      return (parseFloat(a.style.top) || 0) - (parseFloat(b.style.top) || 0);
-    });
-    const revealed = new Set();
-    const STEP_MS = 14;
-    const EDGE_LAG_MS = 40;
+
+    stage.classList.add("is-painting");
     let index = 0;
-    const revealEdgesFor = () => {
-      edgeParts.forEach((el) => {
-        if (!el.classList.contains("tree-edge-pending")) return;
-        const fromId = el.dataset.edgeFrom;
-        const toId = el.dataset.edgeTo;
-        if (!revealed.has(fromId) || !revealed.has(toId)) return;
-        el.classList.remove("tree-edge-pending");
-        window.setTimeout(() => el.classList.add("tree-edge-in"), EDGE_LAG_MS);
-      });
-    };
     const tick = () => {
-      if (index >= ordered.length) {
-        treeRevealTimer = null;
-        window.setTimeout(() => stage.classList.remove("is-revealing"), 500);
+      if (index < orderedIds.length) {
+        paintOne(orderedIds[index]);
+        index += 1;
+        treePaintRaf = requestAnimationFrame(tick);
         return;
       }
-      const node = ordered[index];
-      index += 1;
-      node.classList.remove("tree-pending");
-      node.classList.add("tree-in");
-      const id = node.dataset.id;
-      if (id) {
-        revealed.add(id);
-        revealEdgesFor();
-      }
-      treeRevealTimer = window.setTimeout(tick, STEP_MS);
+      finishPaint();
     };
-    treeRevealTimer = window.setTimeout(tick, 40);
+    treePaintRaf = requestAnimationFrame(tick);
   }
 
   function renderTree() {
@@ -1626,19 +1635,21 @@ if (!hit || !hit.href) return label;
     const years = assignYears(model);
     const laid = layoutPositions(model, years);
     geom = laid.positions;
+    // Status, selection and highlight run when progressive paint finishes.
     renderCanvas(model, laid.bandTop, query);
-    const peopleCount = new Set(
-      [...stage.querySelectorAll(".person-card")].map((card) => card.dataset.id)
-    ).size;
-    const jalons = stage.querySelectorAll(".bridge-card").length;
-    setStatus(
-      inEnglish()
-        ? `${peopleCount} people · ${jalons} gaps`
-        : `${peopleCount} personnes · ${jalons} jalons`
-    );
-    if (selectedId) selectPerson(selectedId, false);
-    else if (byId["henry-aix-1225"]) selectPerson("henry-aix-1225", false);
-    paintNeighbourHighlight(selectedId);
+  }
+
+  /** Clear tree highlight; keep the reading panel and selectedId as they are. */
+  function clearTreeFocus() {
+    neighbourFocusActive = false;
+    paintNeighbourHighlight(null);
+    stage.querySelectorAll(".person-card, .bridge-card").forEach((card) => {
+      card.setAttribute("aria-selected", "false");
+    });
+    stage.querySelectorAll(".edge-bridge-hit, .edge-label-bridge, .edge-bridge").forEach((el) => {
+      el.classList.remove("is-selected");
+      el.setAttribute("aria-selected", "false");
+    });
   }
 
   function eventLine(mark, value, extra) {
@@ -2058,6 +2069,8 @@ if (!hit || !hit.href) return label;
         fitIds: (ids, maxScale) => fitIds(ids, maxScale),
         fitSpine: () => fitIds(SPINE, 0.72),
         geom: () => geom,
+        timelinePx: () => PX,
+        setTimelinePx: (value) => applyTimelineScale(value, true),
         crossings: () => {
           const model = buildModel();
           const routes = edgeList(model, geom)
@@ -2148,6 +2161,34 @@ if (!hit || !hit.href) return label;
     panTo("henry-aix-1225", 0.86);
   });
 
+  const timelineScale = document.getElementById("timeline-scale");
+  const timelineScaleLabel = document.getElementById("timeline-scale-label");
+  const syncTimelineLabel = () => {
+    if (!timelineScaleLabel) return;
+    const unit = inEnglish() ? "px/yr" : "px/an";
+    timelineScaleLabel.textContent = `${PX} ${unit}`;
+  };
+  const applyTimelineScale = (raw, refit) => {
+    const next = Math.max(PX_MIN, Math.min(PX_MAX, Number(raw)));
+    if (!Number.isFinite(next)) return;
+    PX = Math.round(next * 2) / 2;
+    if (timelineScale && Number(timelineScale.value) !== PX) timelineScale.value = String(PX);
+    syncTimelineLabel();
+    // Slider reflows keep a full paint (no second progressive stream).
+    treePaintDone = true;
+    renderTree();
+    if (refit) requestAnimationFrame(() => fitIds(null, 0.95));
+  };
+  if (timelineScale) {
+    timelineScale.min = String(PX_MIN);
+    timelineScale.max = String(PX_MAX);
+    timelineScale.step = "0.5";
+    timelineScale.value = String(PX);
+    syncTimelineLabel();
+    timelineScale.addEventListener("input", () => applyTimelineScale(timelineScale.value, false));
+    timelineScale.addEventListener("change", () => applyTimelineScale(timelineScale.value, true));
+  }
+
   window.addEventListener("hashchange", () => {
     const raw = location.hash.replace(/^#/, "");
     const id = MERGED[raw] || raw;
@@ -2178,8 +2219,11 @@ if (!hit || !hit.href) return label;
     viewport.addEventListener("pointerdown", (ev) => {
       if (ev.pointerType !== "touch" && ev.button !== 0) return;
       const point = localPoint(ev.clientX, ev.clientY);
-      const onCard = !!ev.target.closest("button, a, input, .person-card, .bridge-card");
+      const onCard = !!ev.target.closest("button, a, input, .person-card, .bridge-card, .edge-bridge-hit, .edge-label-bridge");
       activePointers.set(ev.pointerId, point);
+      panMoved = false;
+      panFromEmpty = !onCard;
+      panStart = point;
       if (activePointers.size >= 2) {
         ev.preventDefault();
         window.getSelection()?.removeAllRanges();
@@ -2205,6 +2249,7 @@ if (!hit || !hit.href) return label;
     viewport.addEventListener("pointermove", (ev) => {
       if (!activePointers.has(ev.pointerId)) return;
       const point = localPoint(ev.clientX, ev.clientY);
+      if (panStart && Math.hypot(point.x - panStart.x, point.y - panStart.y) > 5) panMoved = true;
       activePointers.set(ev.pointerId, point);
       if (activePointers.size >= 2) {
         ev.preventDefault();
@@ -2228,11 +2273,15 @@ if (!hit || !hit.href) return label;
         endPinch(true);
       }
       if (activePointers.size === 0) {
+        const clearFocus = panFromEmpty && !panMoved && !pinchState;
         dragging = false;
         dragOrigin = null;
         pinchState = null;
+        panFromEmpty = false;
+        panStart = null;
         viewport.classList.remove("is-panning");
         viewport.classList.remove("is-pinching");
+        if (clearFocus) clearTreeFocus();
       }
     };
     // Window-level so a tap that starts on a card still clears the pointer map.

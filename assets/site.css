@@ -619,50 +619,6 @@ main.wrap > p a,
 .hz-tree.is-neighbour-focus .hz-node.is-neighbour .marriage-link {
   opacity: 1;
 }
-/* First load: cards and edges enter left→right (earliest→latest). */
-.hz-tree.is-revealing .hz-node.tree-pending {
-  opacity: 0;
-  transform: translateY(8px);
-  pointer-events: none;
-}
-.hz-tree.is-revealing .hz-node.tree-in {
-  animation: tree-card-in 0.42s ease forwards;
-}
-.hz-tree.is-revealing .hz-node.is-dim.tree-in {
-  animation-name: tree-card-in-dim;
-}
-.tree-svg .tree-edge-pending {
-  opacity: 0 !important;
-}
-.tree-svg .tree-edge-in {
-  animation: tree-edge-in 0.34s ease forwards;
-}
-.tree-svg .tree-edge-in[data-reveal-opacity="0.18"] {
-  animation-name: tree-edge-in-dim;
-}
-.tree-svg .tree-edge-in[data-reveal-opacity="0.25"] {
-  animation-name: tree-edge-in-label-dim;
-}
-@keyframes tree-card-in {
-  from { opacity: 0; transform: translateY(8px); }
-  to { opacity: 1; transform: translateY(0); }
-}
-@keyframes tree-card-in-dim {
-  from { opacity: 0; transform: translateY(8px); }
-  to { opacity: 0.28; transform: translateY(0); }
-}
-@keyframes tree-edge-in {
-  from { opacity: 0; }
-  to { opacity: 1; }
-}
-@keyframes tree-edge-in-dim {
-  from { opacity: 0; }
-  to { opacity: 0.18; }
-}
-@keyframes tree-edge-in-label-dim {
-  from { opacity: 0; }
-  to { opacity: 0.25; }
-}
 .person-card.is-compact {
   width: 168px;
   min-height: 50px;
@@ -892,6 +848,24 @@ main.wrap > p a,
 }
 .zoom-controls .btn { padding: .28rem .55rem; min-width: 2rem; justify-content: center; }
 #zoom-label { min-width: 3.2rem; text-align: center; }
+.timeline-scale {
+  display: inline-flex;
+  align-items: center;
+  gap: .35rem;
+  font-family: var(--font-ui);
+  font-size: .8rem;
+  color: var(--muted);
+}
+.timeline-scale label { margin: 0; }
+.timeline-scale input[type="range"] {
+  width: 7.5rem;
+  accent-color: var(--azure);
+  vertical-align: middle;
+}
+#timeline-scale-label {
+  min-width: 4.6rem;
+  font-variant-numeric: tabular-nums;
+}
 .gen-row {
   display: flex;
   justify-content: center;
