@@ -35,10 +35,17 @@
   const PACK_STEP = 74;
   const STACK_GAP = 22;
   const PACK_GAP_X = 2;
-  /** Extra vertical air between distinct hypothesis / family / house tracks. */
-  const TRACK_LANE_GAP = 120;
+  /**
+   * Vertical air between distinct tracks — enough to read as separate rows,
+   * not so large that the early tree forces a tiny overview zoom.
+   */
+  const TRACK_LANE_GAP = 56;
+  /** Pitch from one early home-row lane to the next (card + gap). */
+  const EARLY_LANE_PITCH = CARD_H + TRACK_LANE_GAP + 12;
   /** Minimum gap when siblings share a timeline column. */
-  const SIBLING_STACK_GAP = 36;
+  const SIBLING_STACK_GAP = 44;
+  /** Parallel offset between house-stem ribbons (Aix / Savoie / Aranc…). */
+  const HOUSE_BAND = 220;
 
   const STATUS_DRAW = {
     acte: { dash: "", color: "#1e3d6e", width: 3.2, label: "" },
@@ -1608,7 +1615,7 @@ if (!hit || !hit.href) return label;
         y = preferY + (direction < 0 ? -step : step) * Math.max(PACK_STEP, gapY + CARD_H);
         if (y < floor) y = floor + step * Math.max(PACK_STEP, gapY + CARD_H);
       }
-      positions[id] = { x, y, w: CARD_W, h, main, floorY: floor, track: floor };
+      positions[id] = { x, y, w: CARD_W, h, main, floorY: floor, track: floor, lockLane: false };
       placedRects.push(positions[id]);
     };
 
@@ -1644,6 +1651,9 @@ if (!hit || !hit.href) return label;
         const floor = originY;
         const gap = homeRow ? SIBLING_STACK_GAP : STACK_GAP;
         put(id, prefer, yearX, main, 1, floor, gap);
+        // Early home-row tracks keep their Y — path-clear must not scramble them
+        // (that is what crushed Vereiras / Deusde and swapped their order).
+        if (homeRow && positions[id]) positions[id].lockLane = true;
       });
       return seen;
     };
@@ -1685,10 +1695,6 @@ if (!hit || !hit.href) return label;
     const mainSeen = new Set();
     let earlyLaneY = PAD_Y;
     let houseBand = 0;
-    // Parallel bands for house stems (Aix / Savoie / Aranc / Dôle / Pignone):
-    // enough air that their ribbons stay distinct without stacking each full tree
-    // under the previous one's max depth (which made canvas tails and long diagonals).
-    const HOUSE_BAND = Math.max(TRACK_LANE_GAP * 4, 480);
     lanes.forEach((lane) => {
       const originY = lane.house ? PAD_Y + houseBand * HOUSE_BAND : earlyLaneY;
       if (lane.house) houseBand += 1;
@@ -1702,13 +1708,14 @@ if (!hit || !hit.href) return label;
       });
       const laneCards = Object.entries(positions).filter(([id]) => !before.has(id));
       if (!lane.house) {
-        // Next early track starts below this lane — clear air between hypotheses.
+        // Fixed pitch between early tracks — keeps Alaman / Las Salas / Vereiras /
+        // Begoin evenly spaced and stops the canvas stretching thousands of px.
         if (!laneCards.length) {
-          earlyLaneY = Math.max(earlyLaneY + PACK_STEP, earlyLaneY + TRACK_LANE_GAP);
+          earlyLaneY = originY + EARLY_LANE_PITCH;
           return;
         }
         const maxBottom = Math.max(...laneCards.map(([, card]) => card.y + card.h));
-        earlyLaneY = Math.max(earlyLaneY + PACK_STEP, maxBottom + TRACK_LANE_GAP);
+        earlyLaneY = Math.max(originY + EARLY_LANE_PITCH, maxBottom + TRACK_LANE_GAP);
       }
       // House stems keep dense sibling columns inside their band; Aranc living
       // line is one family and is not split further on purpose.
@@ -1736,7 +1743,9 @@ if (!hit || !hit.href) return label;
             if ((a.floorY || 0) !== (b.floorY || 0)) {
               const upper = (a.floorY || 0) <= (b.floorY || 0) ? a : b;
               const lower = (a.floorY || 0) <= (b.floorY || 0) ? b : a;
-              const need = upper.y + upper.h + Math.max(gap, TRACK_LANE_GAP / 2);
+              // Keep track order; use the lane gap so early singles (Alaman chain)
+              // stay clearly separated without a half-gap crush.
+              const need = upper.y + upper.h + Math.max(gap, TRACK_LANE_GAP);
               if (lower.y < need) {
                 lower.y = need;
                 moved = true;
@@ -1931,10 +1940,26 @@ if (!hit || !hit.href) return label;
           if (!overlaps(a, b, 0, 0)) continue;
           const aMid = a.y + a.h / 2;
           const bMid = b.y + b.h / 2;
-          const lower = aMid <= bMid ? b : a;
-          const upper = aMid <= bMid ? a : b;
-          lower.y = upper.y + upper.h + STACK_GAP;
-          moved = true;
+          let lower = aMid <= bMid ? b : a;
+          let upper = aMid <= bMid ? a : b;
+          // Prefer moving an unlocked card so early home-row lanes stay put.
+          if (lower.lockLane && !upper.lockLane) {
+            const swap = lower;
+            lower = upper;
+            upper = swap;
+          }
+          if (lower.lockLane && upper.lockLane) {
+            // Same-track stack: still separate, keep floor order when possible.
+            if ((a.floorY || 0) !== (b.floorY || 0)) {
+              upper = (a.floorY || 0) <= (b.floorY || 0) ? a : b;
+              lower = (a.floorY || 0) <= (b.floorY || 0) ? b : a;
+            }
+          }
+          const need = upper.y + upper.h + STACK_GAP;
+          if (lower.y < need) {
+            lower.y = need;
+            moved = true;
+          }
         }
       }
       return moved;
@@ -1943,6 +1968,8 @@ if (!hit || !hit.href) return label;
       let moved = false;
       const routes = buildRoutes();
       Object.entries(positions).forEach(([id, card]) => {
+        // Early home-row lanes stay put — nudging them re-crushes Alaman / Grimoardi bands.
+        if (card.lockLane) return;
         const before = hitCount(id, card, routes);
         if (!before) return;
         const originX = card.x;
@@ -2866,7 +2893,9 @@ if (!hit || !hit.href) return label;
       selectedId = hashed ? hash : "henry-aix-1225";
       if (hashed && (MERGED[asked] || location.search.includes("person="))) history.replaceState(null, "", `#${hash}`);
       renderTree();
-      requestAnimationFrame(() => panTo(selectedId, 0.55));
+      // Readable default (~82 %), not a tiny fit-everything scale — early tracks
+      // are separated but stay legible without zooming out to 8–40 %.
+      requestAnimationFrame(() => panTo(selectedId, 0.82));
       window.PingonTree = {
         panTo,
         animatePanTo,
