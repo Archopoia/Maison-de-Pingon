@@ -133,7 +133,11 @@
 
   function displayName(p) {
     if (!p) return "";
-    const given = String(p.given || "").trim();
+    let given = String(p.given || "").trim();
+    if (window.PingonI18n && PingonI18n.lang === "en" && p.id) {
+      const givenEn = PingonI18n.person(p.id, "given");
+      if (givenEn) given = givenEn;
+    }
     const family = String(p.family || "").trim();
     const part = p.particle ? `${p.particle} ` : "";
     const already =

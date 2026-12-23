@@ -388,6 +388,53 @@ def strip_urls(text: str) -> str:
     return re.sub(r"https?://[^\s\"'<>]+", "", text)
 
 
+def strip_quoted(text: str) -> str:
+    """Drop French archival quotations so surrounding prose can be checked."""
+    text = re.sub(r"«[^»]*»", " ", text)
+    text = re.sub(r"“[^”]*”", " ", text)
+    text = re.sub(r'"[^"]*"', " ", text)
+    return text
+
+
+# French (or FR/EN mixture) that must not remain as the English value.
+# Deliberate keepers: écuyer, damoiseau, damoiselle; proper names with de;
+# place names; Latin/Italian; French publication titles inside quotes / italics.
+FRENCH_IN_EN = re.compile(
+    r"(?i)(?<![\w’'-])("
+    r"pas de millésime|pas une naissance|aucun millésime|"
+    r"baptême|mariage avec|contrat de mariage|testament de |"
+    r"inhumé|inhumée|enseveli|décédé|trépassé|"
+    r"chanoine|châtelain|patrice napolitain|"
+    r"mort-né|mort-née|mort en enfance|mort en bas âge|morte peu|"
+    r"décédé en jeunesse|trépassé en|"
+    r"knight de |lord de |witness de |son aîné of |"
+    r"co-seigneur|coseigneur|"
+    r"épouse |époux |veuve |compagne de |"
+    r"laboureur|cultivateur|"
+    r"prévôt|commandeur |protonotaire|"
+    r"janvier|février|août|septembre|octobre|novembre|décembre|"
+    r"père de |mère de |fils de |fille de |"
+    r"juge de paix|vice-présidente|tribunal judiciaire|"
+    r"† après |aussi listé|"
+    r"Il épouse |Elle épouse |Il est le |Elle est la |"
+    r"Genmarenostrum le |Genmarenostrum la |"
+    r"branche éteinte|monument funèbre|majordome de|"
+    r"4e prince|6e marquis|2e seigneur|2e marquis|fils aîné|"
+    r"Noble d’Aranc|Chevalier d’Aix|tête de la|"
+    r"Titulaire de lettres|Baron de Cusy|valet du roi|"
+    r"consul d’Aix|capitaine de galères|commandeur des|"
+    r"Chanoinesse|Fille mort-née|Fils mort-né|"
+    r"Patrice napolitain|Mort en enfance|Witness de |"
+    r"de ducs de |des ducs de |Des princes |Des barons |"
+    r"anoblissement|Graphies |Cartulaire de |"
+    r"La tradition|Le registre|L’index |La requête|"
+    r"n’est pas|pas sa date|pas un acte|"
+    r"Visite de |Mère d’|Père d’|Fils d’|Fille d’|"
+    r"apostolique\b|before la |Souche des "
+    r")(?![\w’'-])"
+)
+
+
 def walk_english(obj, where, found):
     if isinstance(obj, dict):
         for key, value in obj.items():
@@ -399,6 +446,20 @@ def walk_english(obj, where, found):
         hit = LEAK.search(strip_urls(obj))
         if hit:
             found.append(f"en {where}: {hit.group(0)}")
+
+
+def french_leftovers(obj, where, found):
+    if isinstance(obj, dict):
+        for key, value in obj.items():
+            french_leftovers(value, f"{where}.{key}" if where else key, found)
+    elif isinstance(obj, list):
+        for i, value in enumerate(obj):
+            french_leftovers(value, f"{where}[{i}]", found)
+    elif isinstance(obj, str):
+        probe = strip_quoted(strip_urls(obj))
+        hit = FRENCH_IN_EN.search(probe)
+        if hit:
+            found.append(f"french {where}: {hit.group(0)!r} :: {obj[:120]}")
 
 
 def rendered_gaps(strings_en, html_en, people_en):
@@ -455,7 +516,7 @@ def main():
 
     family = json.loads((ROOT / "data/family.json").read_text(encoding="utf-8"))
     for person in family["people"]:
-        for field in ("summary", "occupation"):
+        for field in ("summary", "occupation", "dateNote"):
             text = (person.get(field) or "").strip()
             if not text:
                 continue
@@ -464,6 +525,15 @@ def main():
             if not got:
                 missing.append(f"person {key}")
             elif hashes.get(key) and hashes.get(key) != sha(text):
+                stale.append(f"person {key}")
+        # Descriptive given labels (stillborn, etc.) need an English given when set.
+        given = (person.get("given") or "").strip()
+        if re.search(r"(?i)mort-né|mort-née|témoin de |Witness de ", given):
+            key = f"{person['id']}.given"
+            got = (people_en.get(person["id"]) or {}).get("given") or ""
+            if not got:
+                missing.append(f"person {key}")
+            elif hashes.get(key) and hashes.get(key) != sha(given):
                 stale.append(f"person {key}")
     for branch in family["branches"]:
         for field in ("label", "note"):
@@ -484,16 +554,32 @@ def main():
 
     missing.extend(rendered_gaps(strings_en, html_en, people_en))
 
+    french = []
+    french_leftovers(people_en, "people", french)
+    french_leftovers(html_en, "html", french)
+    french_leftovers(strings_en, "strings", french)
+    notices = load_json(ROOT / "pieces/name-tree/notices.json")
+    for nid, rec in notices.items():
+        if not isinstance(rec, dict):
+            continue
+        for field in ("title", "summary"):
+            block = rec.get(field) or {}
+            if isinstance(block, dict) and isinstance(block.get("en"), str):
+                french_leftovers(block["en"], f"notices.{nid}.{field}", french)
+
     if dump:
         dump.write_text(json.dumps(dumped, ensure_ascii=False, indent=2), encoding="utf-8")
         print(f"wrote {dump}")
     print(f"missing {len(missing)}")
     print(f"stale {len(stale)}")
+    print(f"french_in_en {len(french)}")
     for line in missing[:80]:
         print("MISSING", line)
     for line in stale[:40]:
         print("STALE", line)
-    return 1 if missing or stale else 0
+    for line in french[:80]:
+        print("FRENCH", line)
+    return 1 if missing or stale or french else 0
 
 
 if __name__ == "__main__":

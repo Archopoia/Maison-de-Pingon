@@ -519,7 +519,11 @@ if (!hit || !hit.href) return label;
 
   function displayName(p) {
     if (!p) return "";
-    const given = String(p.given || "").trim();
+    let given = String(p.given || "").trim();
+    if (inEnglish() && p.id && window.PingonI18n) {
+      const givenEn = PingonI18n.person(p.id, "given");
+      if (givenEn) given = givenEn;
+    }
     const family = String(p.family || "").trim();
     const part = p.particle ? `${p.particle} ` : "";
     const already = family && given.toLocaleLowerCase("fr").endsWith(family.toLocaleLowerCase("fr"));

@@ -27,9 +27,43 @@ PEOPLE_EN = ROOT / "locales" / "en" / "people.json"
 HASHES = ROOT / "locales" / "en" / "hashes.json"
 
 
-def dates(person: dict) -> str:
+# French date fragments that must not leak into the English meta line.
+_DATE_FR = (
+    ("après ", "after "),
+    ("avant ", "before "),
+    ("vers ", "about "),
+    ("janvier", "January"),
+    ("février", "February"),
+    ("fevrier", "February"),
+    ("mars", "March"),
+    ("avril", "April"),
+    ("mai", "May"),
+    ("juin", "June"),
+    ("juillet", "July"),
+    ("août", "August"),
+    ("aout", "August"),
+    ("septembre", "September"),
+    ("octobre", "October"),
+    ("novembre", "November"),
+    ("décembre", "December"),
+    ("decembre", "December"),
+    ("1er ", "1st "),
+)
+
+
+def en_date_fragment(s: str) -> str:
+    out = (s or "").strip()
+    for fr, en in _DATE_FR:
+        out = re.sub(re.escape(fr), en, out, flags=re.IGNORECASE)
+    return out
+
+
+def dates(person: dict, *, english: bool = False) -> str:
     birth = (person.get("birth") or "").strip()
     death = (person.get("death") or "").strip()
+    if english:
+        birth = en_date_fragment(birth)
+        death = en_date_fragment(death)
     if birth and death:
         return f"{birth} – {death}"
     if birth:
@@ -37,6 +71,20 @@ def dates(person: dict) -> str:
     if death:
         return f"† {death}"
     return ""
+
+
+def en_display_name(person: dict) -> str:
+    """Translate descriptive labels (stillborn, etc.); keep real forenames."""
+    given = (person.get("given") or "").strip()
+    particle = (person.get("particle") or "").strip()
+    family = (person.get("family") or "").strip()
+    given_en = given
+    given_en = re.sub(r"(?i)^fille mort-née\b", "Stillborn daughter", given_en)
+    given_en = re.sub(r"(?i)^fils mort-né\b", "Stillborn son", given_en)
+    given_en = re.sub(r"(?i)^enfant mort-né\b", "Stillborn child", given_en)
+    given_en = re.sub(r"(?i)^enfant mort-née\b", "Stillborn child", given_en)
+    fam = " ".join(p for p in (particle, family) if p)
+    return " ".join(p for p in (given_en, fam) if p) or person.get("id", "")
 
 
 def put(catalog: dict, hashes: dict, fr: str, en: str) -> bool:
@@ -83,28 +131,31 @@ def main() -> int:
         occ_fr = (person.get("occupation") or "").strip()
         occ_en = (pe.get("occupation") or "").strip() or occ_fr
         meta_fr_bits = [b for b in (dates(person), place, occ_fr) if b]
-        meta_en_bits = [b for b in (dates(person), place, occ_en) if b]
+        meta_en_bits = [b for b in (dates(person, english=True), place, occ_en) if b]
         if meta_fr_bits:
             if put(html_en, hashes, " · ".join(meta_fr_bits), " · ".join(meta_en_bits)):
                 added += 1
 
         summary_fr = (person.get("summary") or "").strip()
         summary_en = (pe.get("summary") or "").strip()
+        display_fr_bits = []
+        if person.get("given"):
+            display_fr_bits.append(person["given"])
+        fam = []
+        if person.get("particle"):
+            fam.append(person["particle"].strip())
+        if person.get("family"):
+            fam.append(person["family"].strip())
+        if fam:
+            display_fr_bits.append(" ".join(fam))
+        display_fr = " ".join(display_fr_bits) or pid
+        display_en = en_display_name(person)
+        link_fr = f'<a href="arbre.html#{pid}">{html.escape(display_fr)}</a>'
+        link_en = f'<a href="arbre.html#{pid}">{html.escape(display_en)}</a>'
+
         if not summary_fr or not summary_en:
             # Identity for name-only cards still helps the status script.
-            name_parts = []
-            if person.get("given"):
-                name_parts.append(person["given"])
-            fam = []
-            if person.get("particle"):
-                fam.append(person["particle"].strip())
-            if person.get("family"):
-                fam.append(person["family"].strip())
-            if fam:
-                name_parts.append(" ".join(fam))
-            display = " ".join(name_parts) or pid
-            link = f'<a href="arbre.html#{pid}">{html.escape(display)}</a>'
-            put(html_en, hashes, link, link)
+            put(html_en, hashes, link_fr, link_en)
             continue
 
         fr_paras = [p.strip() for p in re.split(r"\n\s*\n", summary_fr) if p.strip()]
@@ -114,19 +165,7 @@ def main() -> int:
             if put(html_en, hashes, fp, ep):
                 added += 1
 
-        display_bits = []
-        if person.get("given"):
-            display_bits.append(person["given"])
-        fam = []
-        if person.get("particle"):
-            fam.append(person["particle"].strip())
-        if person.get("family"):
-            fam.append(person["family"].strip())
-        if fam:
-            display_bits.append(" ".join(fam))
-        display = " ".join(display_bits) or pid
-        link = f'<a href="arbre.html#{pid}">{html.escape(display)}</a>'
-        put(html_en, hashes, link, link)
+        put(html_en, hashes, link_fr, link_en)
 
     HTML_EN.write_text(json.dumps(html_en, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
     HASHES.write_text(json.dumps(hashes, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
