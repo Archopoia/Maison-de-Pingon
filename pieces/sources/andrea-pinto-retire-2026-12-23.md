@@ -10,6 +10,8 @@ Pour Johannes Piconis, le cartulaire de Saint-Hugues (B, n° XXXV, p. 111) porte
 
 Les crops publics `aldimari-1691-p689-andrea-pinto-crop.jpg` et `marion-1869-p467-pics-johannes-crop.jpg` sont versés dans `pieces/sources/archive-proofs-2026-12-23/` (déjà Disallow), à côté des full pages.
 
+Vérification du 23 XII 2026 : aucun lien trouvé entre les Pinto de Salerne et de Naples et les Pignone de Naples ou la maison de Pingon. Candida Gonzaga (t. IV, 1878, p. 199) enregistre « Andrea e Guglielmo — Militi nel 1347 » parmi les Pinto. Ne pas réintroduire cette fiche. Dossier : [`pinto-verification-2026-12-23/README.md`](pinto-verification-2026-12-23/README.md).
+
 ## Carte retirée
 
 ```json
