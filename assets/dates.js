@@ -59,13 +59,37 @@
 
   function glossBounds(s) {
     if (!inEnglish()) return s;
-    return String(s)
+    let out = String(s)
       .replace(/\baprès\b/gi, "after")
       .replace(/\bapres\b/gi, "after")
       .replace(/\bavant\b/gi, "before")
       .replace(/\bvers\b/gi, "about")
       .replace(/\bv\.\s*/gi, "about ")
-      .replace(/\benviron\b/gi, "about");
+      .replace(/\benviron\b/gi, "about")
+      .replace(/\bteste\b/gi, "will")
+      .replace(/\bmort enfant\b/gi, "died in childhood")
+      .replace(/\bannées\b/gi, "");
+    const monthPairs = [
+      ["janvier", "January"],
+      ["février", "February"],
+      ["fevrier", "February"],
+      ["mars", "March"],
+      ["avril", "April"],
+      ["mai", "May"],
+      ["juin", "June"],
+      ["juillet", "July"],
+      ["août", "August"],
+      ["aout", "August"],
+      ["septembre", "September"],
+      ["octobre", "October"],
+      ["novembre", "November"],
+      ["décembre", "December"],
+      ["decembre", "December"],
+    ];
+    for (const [fr, en] of monthPairs) {
+      out = out.replace(new RegExp(`\\b${fr}\\b`, "gi"), en);
+    }
+    return out.replace(/\s+/g, " ").trim();
   }
 
   function whenPhrase(raw) {
@@ -372,23 +396,10 @@
     return "";
   }
 
-  /** English gloss for a display span. The stored French string stays in the data. */
+  /** Card flag text. French stays in the data; English comes from tr() / locales. */
   function glossFlag(s) {
     if (!s) return "";
-    if (!inEnglish()) return s;
-    return String(s)
-      .replace(/\battestée\b/g, "attested")
-      .replace(/\battesté\b/g, "attested")
-      .replace(/\bavant\b/g, "before")
-      .replace(/\baprès\b/g, "after")
-      .replace(/\bvers\b/g, "c.")
-      .replace(/\bnommée en\b/g, "named in")
-      .replace(/\bnommé en\b/g, "named in")
-      .replace(/\bcité avec\b/g, "named with")
-      .replace(/\btradition\b/g, "tradition")
-      .replace(/\bmorte en\b/g, "died")
-      .replace(/\bmort en\b/g, "died")
-      .replace(/\bprob\./g, "prob.");
+    return String(s);
   }
 
   /**

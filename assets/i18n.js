@@ -57,7 +57,7 @@
   }
 
   const BLOCK =
-    "h1,h2,h3,h4,p,li,figcaption,button,label,td,th,summary,.skip-link,nav a,.legend span,footer .wrap,footer .wrap-wide";
+    "h1,h2,h3,h4,p,li,figcaption,button,label,td,th,summary,.skip-link,nav a,.legend span,.archive-cat-label,footer .wrap,footer .wrap-wide";
 
   function translateTree(root) {
     if (lang !== "en" || !root) return;
@@ -68,6 +68,14 @@
       let nested = false;
       for (const child of el.querySelectorAll(BLOCK)) {
         if (set.has(child)) {
+          // Seal marks inside a legend line are ornaments, not nested copy.
+          if (
+            el.closest(".legend") &&
+            child.classList &&
+            (child.classList.contains("seal") || child.classList.contains("seal-preuve"))
+          ) {
+            continue;
+          }
           nested = true;
           break;
         }
@@ -77,8 +85,8 @@
       const next = htmlMap[key] || stringMap[key];
       if (next) el.innerHTML = next;
     }
-    root.querySelectorAll("[placeholder],[title],[aria-label]").forEach((el) => {
-      ["placeholder", "title", "aria-label"].forEach((attr) => {
+    root.querySelectorAll("[placeholder],[title],[aria-label],[alt]").forEach((el) => {
+      ["placeholder", "title", "aria-label", "alt"].forEach((attr) => {
         const value = el.getAttribute(attr);
         if (!value) return;
         const next = stringMap[norm(value)] || htmlMap[norm(value)];

@@ -152,6 +152,7 @@ NODES: dict[str, tuple[float, float, str, str, bool]] = {
 }
 
 LABELS_EN: dict[str, str] = {
+    "pigono-ou": "Pigono or Pingon",
     "becco": "Becco / Becgo (6th c.)",
     "bigo": "Bigo / Bigonem / Bigon",
     "bigon-fr": "Bigon (Ermold, tr.)",
@@ -580,8 +581,8 @@ def _build_notices() -> None:
         "branch",
         "Branche burgonde",
         "Burgundian branch",
-        "La branche burgonde part de Bino, de Bingo et des Binningi de Begnins, avec ses châteaux et le bassin de Prangins, et mène à Pingo, puis à Pingon. Le cousin de Dombes, Pionneins et son château, et la commune de Binges, tiennent le même stock.",
-        "The Burgundian branch starts from Bino, Bingo and the Binningi of Begnins, with its castles and the Prangins basin, and leads to Pingo, then to Pingon. The Dombes cousin, Pionneins and its castle, and the commune of Binges, hold the same stock.",
+        "La branche burgonde part de Bino, de Bingo et des Binningi de Begnins, avec ses châteaux et le bassin de Prangins. Hugues de Pingon y a vu une hypothèse possible vers Pingo, puis Pingon ; aucune source n’établit ce lien, et la voie la plus probable reste Bego / Bigo / Bigon. Le cousin de Dombes, Pionneins et son château, et la commune de Binges, tiennent un stock voisin.",
+        "The Burgundian branch starts from Bino, Bingo and the Binningi of Begnins, with its castles and the Prangins basin. Hugues de Pingon saw there a possible hypothesis toward Pingo, then Pingon; no source establishes that link, and the more probable path remains Bego / Bigo / Bigon. The Dombes cousin, Pionneins and its castle, and the commune of Binges, hold a neighbouring stock.",
         "chapitres.html#begnins-binningi",
     )
     _n(
@@ -727,29 +728,29 @@ def _build_notices() -> None:
         "bino": (
             "Bino / Benno",
             "Bino / Benno",
-            "Bino, ou Benno, ouvre la branche burgonde. De lui partent Bingo et les Binningi, dont Begnins garde le souvenir toponymique jusqu’au XIIᵉ siècle.",
-            "Bino, or Benno, opens the Burgundian branch. From him come Bingo and the Binningi, of which Begnins keeps the toponymic memory into the twelfth century.",
+            "Bino, ou Benno, ouvre la branche burgonde. De lui partent Bingo et les Binningi, dont Begnins garde le souvenir toponymique jusqu’au XIIᵉ siècle. Le lien vers Pingon reste une hypothèse de Hugues de Pingon, non une filiation établie.",
+            "Bino, or Benno, opens the Burgundian branch. From him come Bingo and the Binningi, of which Begnins keeps the toponymic memory into the twelfth century. The link toward Pingon remains a hypothesis of Hugues de Pingon, not an established filiation.",
             "chapitres.html#begnins-binningi",
         ),
         "bingo": (
             "Bingo / Bingon",
             "Bingo / Bingon",
-            "Bingo, ou Bingon, est la lecture reconstruite qui mène des Binningi à Pingo, puis à Pingon. L’arbre la propose comme une piste onomastique possible et curieuse, non comme un acte de filiation.",
-            "Bingo, or Bingon, is the reconstructed reading that leads from the Binningi to Pingo, then to Pingon. The tree offers it as a possible and curious onomastic lead, not as an act of filiation.",
+            "Bingo, ou Bingon, est la lecture reconstruite qu’Hugues de Pingon a proposée des Binningi à Pingo, puis à Pingon. L’arbre la garde comme une hypothèse onomastique possible, qu’aucune source n’établit ; la voie la plus probable reste Bego / Bigo / Bigon.",
+            "Bingo, or Bingon, is the reconstructed reading that Hugues de Pingon proposed from the Binningi to Pingo, then to Pingon. The tree keeps it as a possible onomastic hypothesis, which no source establishes; the more probable path remains Bego / Bigo / Bigon.",
             "chapitres.html#begnins-binningi",
         ),
         "pingo": (
             "Pingo",
             "Pingo",
-            "Pingo est l’étape reconstruite entre Bingo et Pingon (α). Elle tient la piste burgonde, à côté de Begnins et de Prangins.",
-            "Pingo is the reconstructed step between Bingo and Pingon (α). It holds the Burgundian lead, beside Begnins and Prangins.",
+            "Pingo est l’étape reconstruite, hypothétique, entre Bingo et Pingon (α). Elle tient une piste burgonde proposée par Hugues de Pingon, à côté de Begnins et de Prangins, sans source qui l’établisse.",
+            "Pingo is the reconstructed, hypothetical step between Bingo and Pingon (α). It holds a Burgundian lead proposed by Hugues de Pingon, beside Begnins and Prangins, with no source that establishes it.",
             "chapitres.html#begnins-binningi",
         ),
         "pingon-a": (
             "Pingon (α)",
             "Pingon (α)",
-            "Pingon (α) désigne, sur l’arbre, l’aboutissement de la piste Bingo → Pingo. C’est une lecture onomastique, proposée à côté de la chaîne documentée d’Aix.",
-            "Pingon (α) marks, on the tree, the outcome of the Bingo → Pingo lead. It is an onomastic reading, offered beside the documented chain of Aix.",
+            "Pingon (α) désigne, sur l’arbre, l’aboutissement hypothétique de la piste Bingo → Pingo proposée par Hugues de Pingon. C’est une lecture onomastique possible, à côté de la chaîne documentée d’Aix et de la voie plus probable Bego / Bigo / Bigon.",
+            "Pingon (α) marks, on the tree, the hypothetical outcome of the Bingo → Pingo lead proposed by Hugues de Pingon. It is a possible onomastic reading, beside the documented chain of Aix and the more probable path Bego / Bigo / Bigon.",
             "chapitres.html#arbre-du-nom",
         ),
         "pingon-b": (
@@ -984,8 +985,8 @@ def _build_notices() -> None:
         "binningi": (
             "Binningi",
             "Binningi",
-            "Les Binningi sont le peuple ou le groupe dont Begnins garde le nom. La piste Bingo → Pingon s’appuie sur cette continuité toponymique du bassin de Prangins.",
-            "The Binningi are the people or group of which Begnins keeps the name. The Bingo → Pingon lead rests on this toponymic continuity of the Prangins basin.",
+            "Les Binningi sont le peuple ou le groupe dont Begnins garde le nom. L’hypothèse Bingo → Pingon, proposée par Hugues de Pingon, s’appuie sur cette continuité toponymique du bassin de Prangins ; aucune source ne l’établit.",
+            "The Binningi are the people or group of which Begnins keeps the name. The Bingo → Pingon hypothesis, proposed by Hugues de Pingon, rests on this toponymic continuity of the Prangins basin; no source establishes it.",
             "chapitres.html#begnins-binningi",
         ),
         "bingins": (
@@ -1019,8 +1020,8 @@ def _build_notices() -> None:
         "pinningos": (
             "*Pinningos",
             "*Pinningos",
-            "*Pinningos est la lecture reconstruite parallèle à *Binningos, sur la piste qui mène à Pingon (β) et à Pionneins.",
-            "*Pinningos is the reconstructed reading parallel to *Binningos, on the lead that reaches Pingon (β) and Pionneins.",
+            "*Pinningos est la lecture reconstruite parallèle à *Binningos, sur une piste hypothétique vers Pingon (β) et Pionneins, proposée par Hugues de Pingon.",
+            "*Pinningos is the reconstructed reading parallel to *Binningos, on a hypothetical lead toward Pingon (β) and Pionneins, proposed by Hugues de Pingon.",
             "chapitres.html#begnins-binningi",
         ),
         "pingos": (

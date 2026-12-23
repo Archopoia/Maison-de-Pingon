@@ -1813,9 +1813,9 @@ if (!hit || !hit.href) return label;
     if (marks.includes("preuve")) btn.classList.add("is-preuve");
     const flag = D.yearFlag(person, marriagesOf(person));
     const bits = [];
-    if (marks.includes("arret")) bits.push(`<span class="seal" title="Filiation reconnue par l’arrêt de 1779">1779</span>`);
-    else if (marks.includes("arret-nomme")) bits.push(`<span class="seal" title="Nommé dans l’arrêt de 1779">1779</span>`);
-    if (marks.includes("preuve")) bits.push(`<span class="seal seal-preuve" title="Preuve de noblesse">preuve</span>`);
+    if (marks.includes("arret")) bits.push(`<span class="seal" title="${escapeHtml(tr("Filiation reconnue par l’arrêt de 1779"))}">1779</span>`);
+    else if (marks.includes("arret-nomme")) bits.push(`<span class="seal" title="${escapeHtml(tr("Nommé dans l’arrêt de 1779"))}">1779</span>`);
+    if (marks.includes("preuve")) bits.push(`<span class="seal seal-preuve" title="${escapeHtml(tr("Preuve de noblesse"))}">${escapeHtml(tr("preuve"))}</span>`);
     const seal = bits.join("");
     btn.innerHTML = `${armsCardHtml(person)}<span class="year-flag">${seal}${escapeHtml(tr(flag))}</span><span class="name">${escapeHtml(displayName(person))}</span>`;
     btn.addEventListener("click", (ev) => {
@@ -2227,10 +2227,12 @@ if (!hit || !hit.href) return label;
   function factRows(p) {
     const places = placesOf(p);
     const rows = [];
-    const anchor = p.dateDisplay ? D.glossFlag(p.dateDisplay) : "";
-    const cited = firstSource(p);
+    const anchor = p.dateDisplay ? tr(D.glossFlag(p.dateDisplay)) : "";
+    const cited = readableLabel(firstSource(p));
+    const dateNoteEn =
+      (inEnglish() && PingonI18n.person(p.id, "dateNote")) || tr(p.dateNote || "");
     if (!birthText(p) && anchor) {
-      rows.push([tr("Repère"), anchor, "", p.dateNote || ""]);
+      rows.push([tr("Repère"), anchor, "", dateNoteEn]);
     } else {
       rows.push([tr("Naissance"), birthText(p) || "—", places.birth || "", cited]);
     }
@@ -2239,14 +2241,14 @@ if (!hit || !hit.href) return label;
       tr("Décès"),
       deathText(p) || "-",
       places.death || "",
-      refined ? refined.note : cited,
+      refined ? readableLabel(refined.note) : cited,
     ]);
     marriagesOf(p).forEach((union) => {
       rows.push([
         tr("Mariage"),
         union.date ? D.formatDate(union.date) : "—",
         [union.place, union.otherName].filter(Boolean).join(" · "),
-        union.source || "",
+        readableLabel(union.source || ""),
       ]);
     });
     ((audit().cardEvents || {})[p.id] || []).forEach((item) => {
@@ -2517,8 +2519,8 @@ if (!hit || !hit.href) return label;
       const figs = media
         .map((m) => {
           const src = escapeHtml(hrefOf(m.src) || "");
-          const cap = escapeHtml(m.caption || "");
-          const credit = m.credit ? `<span class="media-credit">${escapeHtml(m.credit)}</span>` : "";
+          const cap = escapeHtml(tr(m.caption || ""));
+          const credit = m.credit ? `<span class="media-credit">${escapeHtml(tr(m.credit))}</span>` : "";
           const link = m.url ? `<a href="${escapeHtml(hrefOf(m.url))}" target="_blank" rel="noopener noreferrer">source</a>` : "";
           return `<figure class="drawer-media"><img src="${src}" alt="${cap}" loading="lazy" /><figcaption>${cap}${credit ? " · " + credit : ""}${link ? " · " + link : ""}</figcaption></figure>`;
         })
@@ -2530,8 +2532,8 @@ if (!hit || !hit.href) return label;
       const lis = items
         .map((it) => {
           const label = escapeHtml(readableLabel(it.label || it.title || "Lien"));
-          const kind = it.kind ? `<span class="src-kind">${escapeHtml(it.kind)}</span>` : "";
-          const extra = [it.place, it.note].filter(Boolean).map(escapeHtml).join(" - ");
+          const kind = it.kind ? `<span class="src-kind">${escapeHtml(tr(it.kind))}</span>` : "";
+          const extra = [it.place, it.note].filter(Boolean).map((bit) => escapeHtml(tr(bit))).join(" - ");
           const url = hrefOf(it.url);
           const head = url ? `<a href="${escapeHtml(url)}" target="_blank" rel="noopener noreferrer">${label}</a>` : label;
           return `<li>${kind}${head}${extra ? `<span class="link-note"> - ${extra}</span>` : ""}</li>`;

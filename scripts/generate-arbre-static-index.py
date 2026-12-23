@@ -4,6 +4,9 @@
 Inserts (or replaces) the marked block between:
   <!-- BEGIN arbre-static-index --> … <!-- END arbre-static-index -->
 The block is visually hidden so the interactive tree is unchanged.
+
+After regenerating, run scripts/sync_static_index_i18n.py so English mode
+keeps translating the index from locales/en/people.json.
 """
 from __future__ import annotations
 
