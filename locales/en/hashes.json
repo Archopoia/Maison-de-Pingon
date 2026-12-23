@@ -1434,7 +1434,6 @@
   "<a href=\"chapitres.html#pistes-onomastiques\">Pistes onomastiques</a> · <a href=\"chapitres.html#plus-loin-quaix\">Plus loin qu’Aix</a> · <a href=\"recherche.html?view=pieces#picono-pistes\">Pièces vérifiées</a> · Förstemann, <em>Altdeutsches Namenbuch</em>, 1856 · <a href=\"https://archive.org/details/cartulairedelabb01saviuoft\">Cartulaire de Savigny, 1853</a> · <a href=\"https://archive.org/details/HistoriaePatriaeMonumenta1\">HPM Chartarum I, 1836</a> · <a href=\"https://archive.org/details/cartulairedel00grenuoft\">Cartulaires de Saint-Hugues de Grenoble</a> · <a href=\"https://archive.org/details/cartulairedelabb01sain\">Conques, Desjardins 1879</a>": "8f18e59630a9b426",
   "<a href=\"recherche.html?view=pieces#picono-pistes\">Galerie des pièces</a> · <a href=\"pieces/sources/formes-latines-pingonis-2026-12-14.md\">Formes latines du nom</a> · <a href=\"#arbre-du-nom\">L’arbre du nom à travers les siècles</a> · <a href=\"#plus-loin-quaix\">Plus loin qu’Aix</a> · <a href=\"#de-pinco\">de Pinco</a> · <a href=\"#pignone-provence-naples\">Pignone</a> · <a href=\"#picon-savone-dauphine-bourgogne\">Piconis et Picons</a> · <a href=\"https://archive.org/details/cartulairedelabb01sain\">Conques, Desjardins 1879</a> · <a href=\"https://archive.org/details/memoiresocieteacadsavoie2s11\">Saint-Hugon, Acad. Savoie</a> · <a href=\"https://archive.org/details/cartulairedelab02natigoog\">Lérins II, Moris 1905</a> · <a href=\"https://archive.org/details/documentsrelati01gremgoog\">Gremaud, Vallais</a>": "713482017ff18ee1",
   "La forme <em>de Pinco</em> : famille et lieu": "1777cf78bc199343",
-  "En mai 1247, au cartulaire de la chartreuse de <a href=\"#plus-loin-quaix\">Saint-Hugon</a> en Savoie, paraît <a href=\"arbre.html#vuillermus-pinco-1247\">Vuillermus de Pinco</a>, trois ans seulement après <em>Bertrandus de Picono</em> à Aix. Dans les chartes médiévales, la préposition <em>de</em> unit souvent le nom d’une famille et celui de sa terre ou de son fief d’origine. La graphie <em>de Pinco</em> s’inscrit ainsi de plein droit parmi les formes anciennes du nom, entre <em>de Picono</em>, <em>de Pigone</em> et <em>de Pingon</em>, tout comme le chevalier napolitain <strong>Andrea Pinco</strong>, cité en 1347 par Biagio Aldimari à la suite des maisons Pignone et Pinelli.": "d879be6fcf8ff4e2",
   "Cartulaire de Saint-Hugon, n° 42, mai 1247 (<em>Mém. Acad. Savoie</em>, 2e s., t. XI, 1869) · Biagio Aldimari, <em>Memorie historiche</em>, Naples, 1691, liv. III, p. 686 · <a href=\"recherche.html?view=pieces#vuillermus-pinco-1247\">pièce</a> · <a href=\"arbre.html#vuillermus-pinco-1247\">notice</a>": "a2f73f8d530f9878",
   "Les Pignone : de la Provence et de Castellane à Naples": "cb9957d1c8cbd152",
   "Parmi toutes les maisons qui partagent le radical du nom, la maison patricienne des <strong>Pignone</strong> de Naples, devenue <strong>Pignone del Carretto</strong> et marquis d’Oriolo (1558), présente la convergence la plus remarquable avec les Pingon d’Aix. Deux généalogistes majeurs du royaume de Naples, Biagio Aldimari (1691) et Berardo Candida Gonzaga (1878), affirment expressément que cette maison est <em>originaria della Provenza</em>, où elle tenait plusieurs châteaux, notamment la seigneurie de Campagnola. En 1265 et 1266, <a href=\"arbre.html#pignone-giacomo-campagnola\">Giacomo di Campagnola detto Pignone</a> passe à Naples à la suite de Charles I<sup>er</sup> d’Anjou, le comte de Provence même avec lequel le syndic d’Aix <a href=\"arbre.html#pierre-consul-aix-1255\">Pierre de Pigon</a> avait négocié les franchises de la ville dix ans plus tôt, en septembre 1256.": "5bb8db0b3c11bd86",
@@ -1499,7 +1498,7 @@
   "guiraut-de-picon-1342.occupation": "24fb990737e55352",
   "bernat-picon-1351.summary": "8ca257615bede31a",
   "bernat-picon-1351.occupation": "cc7b6911525f2a54",
-  "pico-picon-1055.summary": "2b9ca57cb42db56f",
+  "pico-picon-1055.summary": "300e9215e98d8a35",
   "pico-picon-1055.occupation": "371f162e970d07f0",
   "jean-piconis-valence-1332.summary": "b28050864cfc3b67",
   "jean-piconis-valence-1332.occupation": "69a6347787e2c0fa",
@@ -2089,8 +2088,6 @@
   "deusde-de-begoin-1150.occupation": "c675749f78f93e6b",
   "jean-baptiste-louis-picon-1727.summary": "1d5ee292e1961b6e",
   "jean-baptiste-louis-picon-1727.occupation": "6ae8c01ab014c036",
-  "andrea-pinco-naples-1347.summary": "9935535614df27e5",
-  "andrea-pinco-naples-1347.occupation": "534f580f4efa591f",
   "maison-picco-cuneo.summary": "46274051b59373a7",
   "maison-picco-cuneo.occupation": "c41b34de4c197e62",
   "maison-piccone-albissola.summary": "2efce386b706128b",
@@ -2134,5 +2131,6 @@
   "Savoie": "ed138a4bd54f9f36",
   "Aranc": "d85c667a25f1370c",
   "Dôle": "7d2aa64bf4c2db64",
-  "Pignone": "063ad817aaf2ea42"
+  "Pignone": "063ad817aaf2ea42",
+  "En mai 1247, au cartulaire de la chartreuse de <a href=\"#plus-loin-quaix\">Saint-Hugon</a> en Savoie, paraît <a href=\"arbre.html#vuillermus-pinco-1247\">Vuillermus de Pinco</a>, trois ans seulement après <em>Bertrandus de Picono</em> à Aix. Dans les chartes médiévales, la préposition <em>de</em> unit souvent le nom d’une famille et celui de sa terre ou de son fief d’origine. La graphie <em>de Pinco</em> s’inscrit ainsi de plein droit parmi les formes anciennes du nom, entre <em>de Picono</em>, <em>de Pigone</em> et <em>de Pingon</em>.": "e09beaaa7e4a7c49"
 }

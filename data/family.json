@@ -50,7 +50,6 @@
       "Chartes de Cluny t. I n°s 192 et 300 : Begonis",
       "Cartulaire de Savigny n° 572 : Begonis ; n° 18 : Adpigo 832",
       "Cartulaire de Conques : Bego abbé 852, Grimoardus de Pigon, Begonem",
-      "Aldimari 1691 : Andrea Pinco, Naples 1347",
       "Généalogie de la Maison de Picon (ms. 1698-1700) : Nicolas Piconis / Andrezel",
       "DHS Begnins : nobles de Begnins, vassaux des Prangins",
       "Name-links findings 22 XII 2026 : pieces/sources/name-links-2026-12-22/findings.md"
@@ -77,7 +76,7 @@
         "draw": "dashed"
       }
     ],
-    "peopleCount": 593
+    "peopleCount": 592
   },
   "branches": [
     {
@@ -22022,7 +22021,7 @@
         {
           "id": "pico-picon-1055",
           "status": "tradition",
-          "source": "Patronyme Piconis ; index Marion : Pico (Johannes), xxxv B ; l’imprimé porte « Pics (Johannes), xxxv B. »"
+          "source": "Patronyme Piconis"
         }
       ],
       "marks": [],
@@ -23431,46 +23430,6 @@
       ]
     },
     {
-      "id": "andrea-pinco-naples-1347",
-      "given": "Andrea",
-      "family": "Pinco",
-      "particle": "",
-      "birth": "",
-      "death": "",
-      "dateDisplay": "1347 · chevalier de Naples",
-      "layoutYear": 1347,
-      "place": "Naples",
-      "sex": "M",
-      "branch": "aix-picono-witnesses",
-      "occupation": "Chevalier (Milite)",
-      "summary": "Andrea Pinco, chevalier de Naples, vivait en 1347. Aldimari le place immédiatement après les chapitres Pignone et Pinelli. La forme Pinco répond à Vuillermus de Pinco (1247) et voisine les Pignone venus de Provence avec Charles Ier d’Anjou. Sur l’exemplaire numérisé, à la page 689, sous le titre « Della Famiglia Pinto », l’imprimé porte « Andrea Pinto di Napoli, Milite, viveva nel 1347. »",
-      "tags": [
-        "Pinco",
-        "Naples",
-        "1347",
-        "piste"
-      ],
-      "parents": [],
-      "spouses": [],
-      "children": [],
-      "sources": [
-        {
-          "label": "Aldimari, Memorie historiche, 1691, liv. III, p. 689",
-          "url": "https://archive.org/details/bub_gb_VY3PDPSSSFcC/page/n706"
-        },
-        {
-          "label": "Chapitres · de Pinco",
-          "url": "chapitres.html#de-pinco"
-        },
-        {
-          "label": "Name-links findings",
-          "url": "pieces/sources/name-links-2026-12-22/findings.md"
-        }
-      ],
-      "parentLinks": [],
-      "marks": []
-    },
-    {
       "id": "maison-picco-cuneo",
       "given": "Picco",
       "family": "",
@@ -24122,7 +24081,7 @@
       "sex": "M",
       "branch": "dauphine-piconis",
       "occupation": "Père onomastique de Johannes Piconis",
-      "summary": "Pico, ou Picon, est le père que le génitif patronymique Piconis fait lire derrière Johannes Piconis. L’index de Marion au cartulaire de Saint-Hugues porte « Pico (Johannes), xxxv B. » L’index de Marion, à la page 467, imprime « Pics (Johannes), xxxv B. » Il ouvre la branche dauphinoise du nom, une génération avant la chabanaria de Saint-Martin-le-Vinoux, et oriente vers les formes de Picono / de Pigone d’Aix et vers Henry de Pingon.",
+      "summary": "Pico, ou Picon, est le père que le génitif patronymique Piconis fait lire derrière Johannes Piconis. Il ouvre la branche dauphinoise du nom, une génération avant la chabanaria de Saint-Martin-le-Vinoux, et oriente vers les formes de Picono / de Pigone d’Aix et vers Henry de Pingon.",
       "tags": [
         "Pico",
         "Piconis",
@@ -24146,9 +24105,8 @@
       ],
       "parentLinks": [],
       "marks": [],
-      "dateNote": "Père inféré du patronyme ; index Marion.",
+      "dateNote": "Père inféré du patronyme Piconis.",
       "aliases": [
-        "Pico (Johannes)",
         "Picon"
       ]
     },
@@ -26419,33 +26377,6 @@
       "insert": false,
       "edge": true,
       "edgeLabel": "Castellane",
-      "reach": true
-    },
-    {
-      "id": "pont-vuillermus-andrea",
-      "kind": "continuite",
-      "label": "de Pinco et Andrea Pinco",
-      "from": "vuillermus-pinco-1247",
-      "to": "andrea-pinco-naples-1347",
-      "status": "tradition",
-      "layoutYear": 1347,
-      "source": "Forme Pinco : Vuillermus de Pinco (1247), Andrea Pinco chevalier de Naples (1347).",
-      "insert": false,
-      "edge": true,
-      "edgeLabel": "Pinco"
-    },
-    {
-      "id": "pont-andrea-pignone",
-      "kind": "continuite",
-      "label": "Andrea Pinco et la maison Pignone",
-      "from": "andrea-pinco-naples-1347",
-      "to": "pignone-giacomo-campagnola",
-      "status": "tradition",
-      "layoutYear": 1347,
-      "source": "Aldimari place Andrea Pinco après les Pignone ; même Naples, formes voisines.",
-      "insert": false,
-      "edge": true,
-      "edgeLabel": "Naples",
       "reach": true
     },
     {
