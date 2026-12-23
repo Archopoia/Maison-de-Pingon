@@ -35,6 +35,8 @@
   const PACK_STEP = 74;
   const STACK_GAP = 22;
   const PACK_GAP_X = 2;
+  /** Extra vertical air between distinct hypothesis / family tracks. */
+  const TRACK_LANE_GAP = 64;
 
   const STATUS_DRAW = {
     acte: { dash: "", color: "#1e3d6e", width: 3.2, label: "" },
@@ -1429,23 +1431,98 @@ if (!hit || !hit.href) return label;
     });
   }
 
+  /** Recorded / insert parent only — continuity edges do not own the row. */
+  function hardParentOf(id, model) {
+    if (!id || !model) return null;
+    if (model.edgeLayoutChild && model.edgeLayoutChild.has(id)) return null;
+    const parentId = model.layoutParent[id];
+    if (!parentId || !model.placed.has(parentId)) return null;
+    return parentId;
+  }
+
+  function hardKidsOf(id, model) {
+    return (model.kids[id] || []).filter(
+      (kid) => model.placed.has(kid) && !model.sideOf[kid] && !(model.edgeLayoutChild && model.edgeLayoutChild.has(kid))
+    );
+  }
+
+  /**
+   * Placement roots: true orphans plus people only attached by a continuity edge.
+   * Soft (edge) children keep their drawn link but get their own vertical track.
+   */
+  function placementRoots(model) {
+    return [...model.placed].filter((id) => {
+      if (model.sideOf[id] || model.spouseOnly.has(id)) return false;
+      return !hardParentOf(id, model);
+    });
+  }
+
+  function filterGroupIdOf(branchId) {
+    if (!branchId) return null;
+    const group = FILTER_GROUPS.find((g) => g.branches.includes(branchId));
+    return group ? group.id : null;
+  }
+
+  /**
+   * Lane key for a hard-component root: filter group, with early hypothesis
+   * tracks (Bégon / Picon / Begnins) subdivided so distinct families and
+   * branches do not share a row.
+   */
+  function trackAffinityOf(id, model) {
+    const person = byId[id];
+    if (!person) {
+      const bridge = bridgeById[id];
+      if (bridge && bridge.from && byId[bridge.from]) return trackAffinityOf(bridge.from, model);
+      if (bridge && bridge.to && byId[bridge.to]) return trackAffinityOf(bridge.to, model);
+      return `bridge:${id}`;
+    }
+    const branch = person.branch || "other";
+    const groupId = filterGroupIdOf(branch) || branch;
+    if (groupId === "aix" || groupId === "savoie" || groupId === "aranc" || groupId === "dole" || groupId === "pignone") {
+      return groupId;
+    }
+    if (groupId === "begnins") return "begnins";
+    // One Begon ribbon: Paris / Cluny / Asti / Förstemann stay a single track.
+    if (groupId === "begon") return "begon";
+    if (groupId === "picon") {
+      // Seigneurs de Picon holds several parallel attestations (Grimoardi,
+      // Alaman, Las Salas…) — split by family so they stop sharing a row.
+      if (branch === "seigneurs-picon") {
+        const fam = String(person.family || "")
+          .trim()
+          .toLocaleLowerCase("fr");
+        return `picon::${branch}::${fam || person.id}`;
+      }
+      return `picon::${branch}`;
+    }
+    return `${groupId}::${branch}`;
+  }
+
+  function trackSortKey(affinity) {
+    const group = String(affinity).split("::")[0];
+    const idx = FILTER_GROUPS.findIndex((g) => g.id === group);
+    return [idx >= 0 ? idx : FILTER_GROUPS.length, affinity];
+  }
+
   function layoutPositions(model, years) {
     const positions = {};
     const placedRects = [];
     // Cards stay on their timeline year: never nudge x for parent/sibling gaps.
-    // Prefer the parent's row; only step down when that year column is taken.
-    const put = (id, preferY, x, main, direction) => {
+    // Prefer the parent's row within a hard filiation; distinct tracks get their own lane.
+    const put = (id, preferY, x, main, direction, floorY) => {
       const h = nodeHeight(id, model.spouseOnly, model);
-      let y = Math.max(36, preferY);
+      const floor = Math.max(36, floorY == null ? 36 : floorY);
+      let y = Math.max(floor, preferY);
       let step = 0;
       const hit = (yy) =>
         placedRects.some((rect) => overlaps(rect, { x, y: yy, w: CARD_W, h }, PACK_GAP_X, STACK_GAP));
       while (step < 320 && hit(y)) {
         step += 1;
         y = preferY + (direction < 0 ? -step : step) * PACK_STEP;
-        if (y < 36) y = preferY + step * PACK_STEP;
+        if (y < floor) y = preferY + step * PACK_STEP;
+        if (y < floor) y = floor + step * PACK_STEP;
       }
-      positions[id] = { x, y, w: CARD_W, h, main };
+      positions[id] = { x, y, w: CARD_W, h, main, floorY: floor };
       placedRects.push(positions[id]);
     };
 
@@ -1456,7 +1533,7 @@ if (!hit || !hit.href) return label;
         if (!id || seen.has(id) || !model.placed.has(id) || model.sideOf[id]) return;
         seen.add(id);
         order.push(id);
-        const kids = (model.kids[id] || []).filter((kid) => model.placed.has(kid) && !model.sideOf[kid]);
+        const kids = hardKidsOf(id, model);
         // Same column after sibling averaging: stack by solo year (birth order), then id.
         kids.sort(
           (a, b) =>
@@ -1467,56 +1544,87 @@ if (!hit || !hit.href) return label;
       };
       walk(rootId);
       order.forEach((id) => {
-        const parentId = model.layoutParent[id];
+        const parentId = hardParentOf(id, model);
         const yearX = Math.max(PAD_X, xOfYear(years[id] && years[id].year));
         const parent = parentId && positions[parentId] && seen.has(parentId) ? positions[parentId] : null;
-        // Same horizontal band as the parent when the year column is free.
+        // Same horizontal band as the hard parent when the year column is free.
         const prefer = parent ? parent.y : originY;
-        put(id, prefer, yearX, main, 1);
+        const floor = parent && parent.floorY != null ? parent.floorY : originY;
+        put(id, prefer, yearX, main, 1, floor);
       });
       return seen;
     };
 
-    const roots = componentRoots(model).sort((a, b) => {
-      if (a === "henry-aix-1225") return -1;
-      if (b === "henry-aix-1225") return 1;
-      return (years[a].year ?? 9999) - (years[b].year ?? 9999);
-    });
+    const roots = placementRoots(model);
     const sized = roots.map((id) => {
       const ids = new Set();
       const walk = (cur) => {
         if (!cur || ids.has(cur) || !model.placed.has(cur) || model.sideOf[cur]) return;
         ids.add(cur);
-        (model.kids[cur] || []).forEach(walk);
+        hardKidsOf(cur, model).forEach(walk);
       };
       walk(id);
-      return { id, n: ids.size };
-    });
-    sized.sort((a, b) => b.n - a.n || (a.id === "henry-aix-1225" ? -1 : 1));
-    const mainRoot = sized.length ? sized[0].id : null;
-    const mainSeen = mainRoot ? placeTree(mainRoot, PAD_Y, true) : new Set();
-
-    Object.entries(model.sideOf).forEach(([id, childId]) => {
-      if (!positions[childId] || !mainSeen.has(childId)) return;
-      const child = positions[childId];
-      const x = Math.max(PAD_X, xOfYear(years[id] && years[id].year));
-      put(id, Math.max(36, child.y), x, true, -1);
+      const affinity = trackAffinityOf(id, model);
+      const minYear = Math.min(
+        ...[...ids].map((nid) => years[nid]?.year ?? years[nid]?.soloYear ?? 9999)
+      );
+      return { id, n: ids.size, affinity, minYear };
     });
 
-    // Other components share the same timeline ribbon as the main stem. Stacking
-    // each root in its own band below was what left long empty vertical tails.
-    const others = sized.filter((item) => item.id !== mainRoot);
-    others.forEach((item) => {
-      placeTree(item.id, PAD_Y, false);
+    // Group placement roots into vertical lanes by track affinity.
+    const isEarlyHypothesis = (affinity) =>
+      affinity === "begnins" || affinity === "begon" || String(affinity).startsWith("picon::");
+    const laneMap = new Map();
+    sized.forEach((item) => {
+      if (!laneMap.has(item.affinity)) laneMap.set(item.affinity, []);
+      laneMap.get(item.affinity).push(item);
     });
+    const lanes = [...laneMap.entries()]
+      .map(([affinity, items]) => ({
+        affinity,
+        early: isEarlyHypothesis(affinity),
+        items: items.sort(
+          (a, b) => a.minYear - b.minYear || b.n - a.n || a.id.localeCompare(b.id, "fr")
+        ),
+        minYear: Math.min(...items.map((it) => it.minYear)),
+        n: items.reduce((sum, it) => sum + it.n, 0),
+      }))
+      .sort((a, b) => {
+        // Early hypotheses first (own stacked lanes); house stems share the top ribbon afterward.
+        if (a.early !== b.early) return a.early ? -1 : 1;
+        const ka = trackSortKey(a.affinity);
+        const kb = trackSortKey(b.affinity);
+        return ka[0] - kb[0] || a.minYear - b.minYear || ka[1].localeCompare(kb[1], "fr");
+      });
+
+    const mainSeen = new Set();
+    let earlyLaneY = PAD_Y;
+    lanes.forEach((lane) => {
+      // House stems (Aix, Savoie, Aranc…) keep the shared top ribbon — their years rarely
+      // collide with the early attestation tracks on the left of the timeline.
+      const originY = lane.early ? earlyLaneY : PAD_Y;
+      const before = new Set(Object.keys(positions));
+      lane.items.forEach((item) => {
+        const isMain = item.affinity === "aix" || item.id === "henry-aix-1225";
+        const seen = placeTree(item.id, originY, isMain);
+        if (isMain) seen.forEach((id) => mainSeen.add(id));
+      });
+      if (!lane.early) return;
+      // Next early track starts below this lane — clear air between hypotheses / families.
+      const laneCards = Object.entries(positions).filter(([id]) => !before.has(id));
+      if (!laneCards.length) return;
+      const maxBottom = Math.max(...laneCards.map(([, card]) => card.y + card.h));
+      earlyLaneY = Math.max(earlyLaneY + PACK_STEP, maxBottom + TRACK_LANE_GAP);
+    });
+
     Object.entries(model.sideOf).forEach(([id, childId]) => {
       if (positions[id] || !positions[childId]) return;
       const child = positions[childId];
       const x = Math.max(PAD_X, xOfYear(years[id] && years[id].year));
-      put(id, Math.max(36, child.y), x, !!child.main, -1);
+      put(id, Math.max(child.floorY || 36, child.y), x, !!child.main, -1, child.floorY || child.y);
     });
 
-    // Hard overlaps only: stack tightly. Never shift a card off its timeline year.
+    // Hard overlaps only: stack within a column. Never shift a card off its timeline year.
     const resolveCardGaps = () => {
       for (let round = 0; round < 64; round += 1) {
         let moved = false;
@@ -1542,7 +1650,7 @@ if (!hit || !hit.href) return label;
     };
     resolveCardGaps();
 
-    // Pull every card as high as its year column allows — reclaim empty vertical air.
+    // Pull cards up only as far as their track floor — do not collapse distinct lanes.
     // Binary search must use while (lo < hi): with while (hi - lo > 1), a free slot
     // exactly at Jean's bottom + STACK_GAP (e.g. 152 under a card ending at 144) is
     // left in `hi` while `lo` stays blocked, so siblings like Pierre stay stranded.
@@ -1552,7 +1660,7 @@ if (!hit || !hit.href) return label;
         let moved = false;
         ids.forEach((id) => {
           const card = positions[id];
-          let lo = 36;
+          let lo = card.floorY != null ? card.floorY : 36;
           let hi = card.y;
           if (hi <= lo) return;
           const blocked = (yy) =>
