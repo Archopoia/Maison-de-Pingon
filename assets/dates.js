@@ -269,23 +269,57 @@
     text = text.replace(/arrêt \/ Malte(?: 1560)?/g, "l’arrêt et la preuve de Malte, 1560");
     text = text.replace(/\bAD Ain\b,?/g, "Archives de l’Ain,");
     text = text.replace(/\bAD Rhône\b/g, "Archives du Rhône");
-    text = text.replace(/\bWP\b/g, "Wikipédia");
-    text = text.replace(/Wikipedia FR - /g, "Wikipédia, ");
-    text = text.replace(/Archive locale - \S+/g, "la copie conservée avec le site");
-    text = text.replace(/^Mariage ([A-Za-zÀ-ÿ'’.\- ]+?) (\d{1,2} \S+ \d{4})$/, "Mariage à $1, le $2");
-    text = text.replace(/notice \(l’arbre de ([^)]+)\)/g, "d’après l’arbre de $1");
-    text = text.replace(/l’arbre de ([A-Za-zéèêàùûôîï]+) \(notice\)/g, "l’arbre de $1");
-    text = text.replace(/l’arbre de l’arbre de /g, "l’arbre de ");
+    text = text.replace(/\bWP\b/g, inEnglish() ? "Wikipedia" : "Wikipédia");
+    text = text.replace(/Wikipedia FR - /g, inEnglish() ? "French Wikipedia, " : "Wikipédia, ");
+    text = text.replace(/Archive locale - \S+/g, inEnglish() ? "the copy kept with the site" : "la copie conservée avec le site");
+    text = text.replace(/^Mariage ([A-Za-zÀ-ÿ'’.\- ]+?) (\d{1,2} \S+ \d{4})$/, (_, place, when) =>
+      inEnglish() ? `Marriage at ${place}, ${when}` : `Mariage à ${place}, le ${when}`
+    );
+    text = text.replace(/notice \(l’arbre de ([^)]+)\)/g, inEnglish() ? "after the tree of $1" : "d’après l’arbre de $1");
+    text = text.replace(/l’arbre de ([A-Za-zéèêàùûôîï]+) \(notice\)/g, inEnglish() ? "the tree of $1" : "l’arbre de $1");
+    text = text.replace(/l’arbre de l’arbre de /g, inEnglish() ? "the tree of " : "l’arbre de ");
     text = text.replace(/(^|[.!?…]\s+)(l’arbre de |un arbre en ligne|une fiche )/g, (_, lead, phrase) => {
       return lead + phrase.charAt(0).toUpperCase() + phrase.slice(1);
     });
+    if (inEnglish()) {
+      text = text
+        .replace(/\bWikipédia\b/g, "Wikipedia")
+        .replace(/\bUn arbre en ligne\b/g, "An online tree")
+        .replace(/\bun arbre en ligne\b/g, "an online tree")
+        .replace(/\bL’arbre de /g, "The tree of ")
+        .replace(/\bl’arbre de /g, "the tree of ")
+        .replace(/\bRequête Belley\b/g, "Belley petition")
+        .replace(/\bRequête de Belley\b/g, "Belley petition")
+        .replace(/\bNoticia, fiche Pingon\b/g, "Noticia, Pingon entry")
+        .replace(/\bfiche Pingon\b/g, "Pingon entry")
+        .replace(/\bMémoire 27-23\b/g, "Memoir 27-23")
+        .replace(/\bArrêt Turin\b/g, "Ruling of Turin")
+        .replace(/\bArrêt de Turin\b/g, "Ruling of Turin")
+        .replace(/\bArrêt de 1779\b/g, "Ruling of 1779")
+        .replace(/\bArrêt 1779\b/g, "Ruling of 1779")
+        .replace(/\bMonographie maison\b/g, "House monograph")
+        .replace(/\bCadette de Dôle\b/g, "Cadet line of Dôle")
+        .replace(/\bcadette de Dôle\b/g, "cadet line of Dôle")
+        .replace(/\bChapitres · /g, "Chapters · ")
+        .replace(/\bChapitres — /g, "Chapters — ")
+        .replace(/\bpièce 27-/g, "piece 27-")
+        .replace(/\bpreuve Malte\b/g, "Malta proof")
+        .replace(/\bserment du\b/g, "oath of")
+        .replace(/\bBarreau de Paris\b/g, "Paris Bar")
+        .replace(/\bextrait de l’inventaire\b/g, "inventory extract")
+        .replace(/\bfamille Bégon\b/g, "Bégon family")
+        .replace(/\bconvoi d’Alexis\b/g, "Alexis’s funeral procession")
+        .replace(/\bSource :/g, "Source:");
+    }
     return window.PingonI18n ? PingonI18n.tr(text) : text;
   }
 
   function speakEvent(label, date, place) {
     const when = whenPhrase(date);
     const en = inEnglish();
-    const where = place ? (en ? `, at ${place}` : `, à ${place}`) : "";
+    const placeShown =
+      place && en && window.PingonI18n ? PingonI18n.tr(place) || place : place;
+    const where = placeShown ? (en ? `, at ${placeShown}` : `, à ${placeShown}`) : "";
     const known = en
       ? {
           lettres: when ? `Letters, ${when}${where}` : `Letters${where}`,

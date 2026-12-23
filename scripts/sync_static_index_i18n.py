@@ -32,6 +32,8 @@ _DATE_FR = (
     ("après ", "after "),
     ("avant ", "before "),
     ("vers ", "about "),
+    ("v. ", "c. "),
+    ("teste ", "will "),
     ("mort enfant", "died in childhood"),
     ("mort jeune", "died young"),
     ("janvier", "January"),
@@ -61,6 +63,19 @@ _PLACE_FR = (
     ("diocèse de ", "diocese of "),
     ("diocèse ", "diocese "),
     ("Piémont", "Piedmont"),
+    ("Pays de Vaud", "Vaud region"),
+    ("Francie mérovingienne", "Merovingian Francia"),
+    ("Alamannie / Souabe", "Alamannia / Swabia"),
+    ("Alamannie", "Alamannia"),
+    ("Souabe", "Swabia"),
+    ("Padoue", "Padua"),
+    ("Bologne", "Bologna"),
+    ("Ligurie", "Liguria"),
+    ("Bourgogne", "Burgundy"),
+    ("Rhénanie", "Rhineland"),
+    ("Septimanie", "Septimania"),
+    ("Genève", "Geneva"),
+    ("Savoie", "Savoy"),
 )
 
 
@@ -73,9 +88,11 @@ def en_date_fragment(s: str) -> str:
 
 def en_place_fragment(s: str) -> str:
     out = (s or "").strip()
+    # Keep Haute-Savoie as a proper département name.
+    out = out.replace("Haute-Savoie", "\0HS\0")
     for fr, en in _PLACE_FR:
         out = out.replace(fr, en)
-    return out
+    return out.replace("\0HS\0", "Haute-Savoie")
 
 
 def dates(person: dict, *, english: bool = False) -> str:

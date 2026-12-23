@@ -651,16 +651,20 @@ if (location.hash === "#titres") location.replace("chapitres.html" + location.se
   if (en) bits.push(other ? pron + " marries " + other + " " + when + place : pron + " marries " + when + place);
   else bits.push(other ? pron + " épouse " + other + " " + when + place : pron + " se marie " + when + place);
  });
+ var trSrc = function (raw) {
+  var spoken = D.speakSource(raw);
+  return (window.PingonI18n && en) ? PingonI18n.tr(spoken) : spoken;
+ };
  var src = (p.sources || []).map(function (s) {
   if (s && typeof s === "object") {
-   var label = esc(D.speakSource(s.label || s.title || "Source"));
+   var label = esc(trSrc(s.label || s.title || "Source"));
    if (s.url) return "<a href=\"" + String(s.url).replace(/"/g, "%22") + "\">" + label + "</a>";
    return label;
   }
-  return esc(D.speakSource(s));
+  return esc(trSrc(s));
  }).filter(Boolean).join(" · ");
  return "<li><a href=\"personnes.html#" + id + "\">" + esc(personName(p)) + "</a>. " + esc(bits.join(". ")) + ". <a href=\"arbre.html#" + id + "\">" + (en ? "Where this person sits on the tree" : "Sa place dans l’arbre") + "</a>."
- + (src ? "<br><small>Sources — " + src + "</small>" : "") + "</li>";
+ + (src ? "<br><small>" + (en ? "Sources — " : "Sources — ") + src + "</small>" : "") + "</li>";
  }).join("");
  })
  .catch(function () {

@@ -29,6 +29,7 @@ PAGES = [
     "recherche.html",
     "preuves.html",
     "archive.html",
+    "guichenon.html",
 ]
 BLOCK = {
     "h1", "h2", "h3", "h4", "p", "li", "figcaption", "button", "label",

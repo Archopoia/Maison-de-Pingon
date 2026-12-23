@@ -14,7 +14,8 @@
     var person = new URLSearchParams(location.search).get("person");
     if (person) id = person;
   }
-  location.replace("arbre.html" + (id ? "#" + encodeURIComponent(id) : ""));
+  var search = location.search || "";
+  location.replace("arbre.html" + search + (id ? "#" + encodeURIComponent(id) : ""));
 })();
 </script>
 </head>

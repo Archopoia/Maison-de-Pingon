@@ -306,9 +306,9 @@
         ${markHtml(p)}
         <p class="feat-headline">${escapeHtml(featHeadline(p))}</p>
         <p class="muted">${escapeHtml(yearSpan(p))}${
-          p.place ? ` · ${escapeHtml(p.place)}` : ""
-        }${places.birth ? ` · ${escapeHtml(inEnglish() ? "born" : "né(e)")} ${escapeHtml(places.birth)}` : ""}${
-          places.death ? ` · † ${escapeHtml(places.death)}` : ""
+          p.place ? ` · ${escapeHtml(tr(p.place))}` : ""
+        }${places.birth ? ` · ${escapeHtml(inEnglish() ? "born" : "né(e)")} ${escapeHtml(tr(places.birth))}` : ""}${
+          places.death ? ` · † ${escapeHtml(tr(places.death))}` : ""
         }</p>
         <div class="pill-list">
           ${(p.tags || []).map((tag) => `<span class="pill">${escapeHtml(readableLabel(tag))}</span>`).join("")}
@@ -410,7 +410,7 @@
           <p class="name">${escapeHtml(displayName(p))}</p>
           <p class="feat-headline">${escapeHtml(featHeadline(p))}</p>
           <p class="muted">${escapeHtml(yearSpan(p))}${
-            p.place ? ` · ${escapeHtml(p.place)}` : ""
+            p.place ? ` · ${escapeHtml(tr(p.place))}` : ""
           }</p>
           ${cardLead(p)}
           ${

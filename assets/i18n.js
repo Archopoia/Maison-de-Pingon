@@ -146,6 +146,37 @@
       const locale = document.querySelector('meta[property="og:locale"]');
       if (locale) locale.setAttribute("content", "en_GB");
       document.documentElement.lang = "en";
+      document.querySelectorAll('script[type="application/ld+json"]').forEach((el) => {
+        const raw = el.textContent;
+        if (!raw) return;
+        try {
+          const data = JSON.parse(raw);
+          const walk = (node) => {
+            if (Array.isArray(node)) {
+              node.forEach(walk);
+              return;
+            }
+            if (!node || typeof node !== "object") return;
+            for (const key of Object.keys(node)) {
+              const val = node[key];
+              if (typeof val === "string") {
+                if (key === "inLanguage" && val === "fr") {
+                  node[key] = "en";
+                  continue;
+                }
+                const next = tr(val);
+                if (next && next !== val) node[key] = next;
+              } else if (val && typeof val === "object") {
+                walk(val);
+              }
+            }
+          };
+          walk(data);
+          el.textContent = JSON.stringify(data);
+        } catch (_) {
+          /* leave malformed JSON-LD alone */
+        }
+      });
     }
     markSwitch();
     document.documentElement.removeAttribute("data-lang-loading");
