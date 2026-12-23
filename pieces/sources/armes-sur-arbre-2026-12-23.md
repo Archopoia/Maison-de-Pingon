@@ -14,7 +14,7 @@ Demande du propriétaire : montrer les écus existants sur les cartes de `arbre.
 | `pingon-bologna-ce` | `pingon-bologna-1589.jpg` | Charles-Emmanuel |
 | `pingon-bologna-beraud` | `archiginnasio-beraud-pingon-688.jpg` | Jean-Bérold (`berard`) |
 | `oraison` | `oraison-armes.png` | Maison d’Oraison |
-| `grimoard` | `grimoard-armes.png` | Grimoard / Conques ; aussi `grimoardus-de-pico-1274` (Grimoart de Picon, Agenais) |
+| `grimoard` | `grimoard-armes.png` | Maison Grimoard (cartes `willelmus-grimoardi-1074`, `arnaldus-grimoardi-1074`). Pas sur `grimoardus-de-pigon-1076` ni `grimoardus-de-pico-1274` (nom de Picon / Pigon, pas de blason retenu pour Eynesse). |
 | `begon-blois` | `begon-blois-armes.png` | Michel Bégon |
 | `picco-*` / `piccone-*` / `pico` | planches Blasonario | Maisons Picco / Piccone / Pico |
 | `begnins` | `begnins-armes.png` | Nobles de Begnins |
