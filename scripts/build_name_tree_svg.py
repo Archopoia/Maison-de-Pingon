@@ -152,7 +152,7 @@ NODES: dict[str, tuple[float, float, str, str, bool]] = {
 }
 
 LABELS_EN: dict[str, str] = {
-    "pigono-ou": "Pigono or Pingon",
+    "pigono-ou": "Pigono ou Pingon",
     "becco": "Becco / Becgo (6th c.)",
     "bigo": "Bigo / Bigonem / Bigon",
     "bigon-fr": "Bigon (Ermold, tr.)",
@@ -862,7 +862,7 @@ def _build_notices() -> None:
             "Pigono ou Pingon",
             "Pigono ou Pingon",
             "Pigono ou Pingon : les deux écritures se côtoient dans le dossier aixois avant que Pingon ne l’emporte dans les actes savoyards.",
-            "Pigono or Pingon: the two writings sit side by side in the Aix dossier before Pingon prevails in the Savoyard acts.",
+            "Pigono ou Pingon: the two writings sit side by side in the Aix dossier before Pingon prevails in the Savoyard acts.",
             "chapitres.html#aix",
         ),
         "de-pigono": (

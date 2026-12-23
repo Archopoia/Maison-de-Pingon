@@ -340,8 +340,11 @@ def simple_units(path: Path):
 
 # Account handles and ordinals the English page must not show.
 # URLs are stripped first, so a Geneanet link may keep faust3.
+# Bare tree usernames without a Geneanet citation are leaks; "Geneanet, tree lucile1950" is the desired form.
 LEAK = re.compile(
-    r"Lucile1950|\bFaust3\b|\bfaust3\b|Man8rove|\bdb8912\b|aimemarchal|"
+    r"(?<!Geneanet, tree )(?<!Geneanet, arbre )(?<!Geneanet )(?<!tree )"
+    r"(?:Lucile1950|\bFaust3\b|\bfaust3\b|\bdb8912\b)|"
+    r"Man8rove|aimemarchal|"
     r"\bLOT\d+\b|I<sup>st</sup>|Louis Ist|Fiche complète|The record an ",
     re.I,
 )
@@ -487,6 +490,19 @@ def _deliberate_french(text: str) -> bool:
     if re.search(r"(?i)<em>[^<]*Cartulaire[^<]*</em>", text):
         return True
     if re.search(r"(?i)Généalogie de la Mayson de Picon", text):
+        return True
+    if re.search(r"(?i)Mémoires et documents(?: de Genève)?", text):
+        return True
+    if re.search(r"(?i)Archives généalogiques et historiques", text):
+        return True
+    if re.search(r"(?i)Histoire de Bresse et de Bugey", text):
+        return True
+    if re.search(r"(?i)Dictionnaire historique de la Suisse", text):
+        return True
+    if re.search(r"(?i)Savoie française, histoire", text):
+        return True
+    # Source phrase kept with French office title, as on the deed.
+    if "abbé de Pingon, comte de Lyon" in text:
         return True
     return False
 
