@@ -56,6 +56,11 @@ _PLACE_FR = (
     (", puis ", ", then "),
     (" puis ", " then "),
     (" et ", " and "),
+    ("diocèse d’", "diocese of "),
+    ("diocèse d'", "diocese of "),
+    ("diocèse de ", "diocese of "),
+    ("diocèse ", "diocese "),
+    ("Piémont", "Piedmont"),
 )
 
 

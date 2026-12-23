@@ -462,7 +462,14 @@ FRENCH_IN_EN = re.compile(
     r"Fidélité|\bcomte\s+[A-Z]|"
     r"Wife of comte|Daughter of comte|of comte|"
     r"Wife of président|duc of Savoy|lieutenant régiment|"
-    r"meurt sans"
+    r"meurt sans|"
+    r"inventeur|desservant|sans descendance|"
+    r"parmi le|Prioré|généalogie maison|"
+    r"Titulaire bagliva|archiviste reine|"
+    r"Bishop de|Prior de Aspres|castellan de|"
+    r"Pierre le secrétaire|diocèse |"
+    r"en religion (?!fra )|confesseur duke|théologien|"
+    r"selon nobili-napoletani"
     r")(?![\w’'-])"
 )
 
