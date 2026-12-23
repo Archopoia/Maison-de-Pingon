@@ -1,0 +1,251 @@
+{
+  "generated": "2026-12-23T01:54:55Z",
+  "captures": [
+    {
+      "slug": "suter-begnins-binningos",
+      "url": "http://henrysuter.ch/glossaires/topoB1.html",
+      "full_path": "pieces/sources/archive-proofs-2026-12-23/suter-begnins-binningos-full.png",
+      "crop_path": "pieces/name-links/suter-begnins-binningos-crop.jpg",
+      "related_card_ids": [
+        "bino-burgonde",
+        "bingo-burgonde",
+        "binningi-gens",
+        "nobles-begnins-1145"
+      ],
+      "transcribed_name_form": "Begnins … primitif *Binningos*, « chez les Binningi » (Henry Suter topoB1)",
+      "success": true,
+      "fail_reason": ""
+    },
+    {
+      "slug": "hls-begnins-1145",
+      "url": "https://hls-dhs-dss.ch/fr/articles/002496/2004-05-10/",
+      "full_path": "pieces/sources/archive-proofs-2026-12-23/hls-begnins-1145-full.png",
+      "crop_path": "pieces/name-links/hls-begnins-1145-crop.jpg",
+      "related_card_ids": [
+        "nobles-begnins-1145",
+        "binningi-gens"
+      ],
+      "transcribed_name_form": "",
+      "success": false,
+      "fail_reason": "OCR error: Command '['tesseract', '/tmp/ocr-t.png', 'stdout', '-l', 'fra+eng', '--psm', '6']' timed out after 45 seconds"
+    },
+    {
+      "slug": "guyenne-saint-florent",
+      "url": "https://guyenne.fr/ArchivesPerigord/Cartulaires/cartulaire_saint-florent.htm",
+      "full_path": "pieces/sources/archive-proofs-2026-12-23/guyenne-saint-florent-full.png",
+      "crop_path": "pieces/name-links/guyenne-saint-florent-crop.jpg",
+      "related_card_ids": [
+        "aimericus-montravel",
+        "grimoardus-montravel",
+        "grimoardus-aimoynus-1080"
+      ],
+      "transcribed_name_form": "",
+      "success": false,
+      "fail_reason": "OCR error: Command '['tesseract', '/tmp/ocr-t.png', 'stdout', '-l', 'fra+eng', '--psm', '6']' timed out after 45 seconds"
+    },
+    {
+      "slug": "guyenne-bnf-perigord-77",
+      "url": "https://guyenne.fr/ArchivesPerigord/BNF/Tome77/BnF_Tome77_Chartes.htm",
+      "full_path": "pieces/sources/archive-proofs-2026-12-23/guyenne-bnf-perigord-77-full.png",
+      "crop_path": "pieces/name-links/guyenne-bnf-perigord-77-crop.jpg",
+      "related_card_ids": [
+        "grimoardus-perigord-943",
+        "bego-vicarius-perigord"
+      ],
+      "transcribed_name_form": "",
+      "success": false,
+      "fail_reason": "OCR error: Command '['tesseract', '/tmp/ocr-t.png', 'stdout', '-l', 'fra+eng', '--psm', '6']' timed out after 45 seconds"
+    },
+    {
+      "slug": "guyenne-depoin-palatines",
+      "url": "https://www.guyenne.fr/Publications/Chronique_Guitres/etudes_familles_palatines_JDepoin.htm",
+      "full_path": "pieces/sources/archive-proofs-2026-12-23/guyenne-depoin-palatines-full.png",
+      "crop_path": "pieces/name-links/guyenne-depoin-palatines-crop.jpg",
+      "related_card_ids": [
+        "begon-paris-816",
+        "becco-clermont-vie",
+        "grimoardus-perigord-943"
+      ],
+      "transcribed_name_form": "",
+      "success": false,
+      "fail_reason": "OCR: Command '['tesseract', '/tmp/ocr-t.png', 'stdout', '-l', 'fra+eng']' timed out after 20 seconds"
+    },
+    {
+      "slug": "guyenne-bemont-recogniciones",
+      "url": "https://guyenne.fr/ArchivesPerigord/Wolfenbuttel/recogniciones_feodorum_bemont.htm",
+      "full_path": "pieces/sources/archive-proofs-2026-12-23/guyenne-bemont-recogniciones-full.png",
+      "crop_path": "pieces/name-links/guyenne-bemont-recogniciones-crop.jpg",
+      "related_card_ids": [
+        "grimoardus-de-pico-1274"
+      ],
+      "transcribed_name_form": "",
+      "success": false,
+      "fail_reason": "OCR error: Command '['tesseract', '/tmp/ocr-t.png', 'stdout', '-l', 'fra+eng', '--psm', '6']' timed out after 45 seconds"
+    },
+    {
+      "slug": "guyenne-recognitiones",
+      "url": "https://www.guyenne.fr/ArchivesPerigord/Wolfenbuttel/Recognitiones.htm",
+      "full_path": "pieces/sources/archive-proofs-2026-12-23/guyenne-recognitiones-full.png",
+      "crop_path": "pieces/name-links/guyenne-recognitiones-crop.jpg",
+      "related_card_ids": [
+        "petrus-grimoardi-1274",
+        "grimoardus-de-galenx-1274"
+      ],
+      "transcribed_name_form": "",
+      "success": false,
+      "fail_reason": "OCR error: Command '['tesseract', '/tmp/ocr-t.png', 'stdout', '-l', 'fra+eng', '--psm', '6']' timed out after 45 seconds"
+    },
+    {
+      "slug": "gasconrolls-guiraut",
+      "url": "https://www.gasconrolls.org/indexes/entity-027953.html",
+      "full_path": "pieces/sources/archive-proofs-2026-12-23/gasconrolls-guiraut-full.png",
+      "crop_path": "pieces/name-links/gasconrolls-guiraut-crop.jpg",
+      "related_card_ids": [
+        "guiraut-de-picon-1342"
+      ],
+      "transcribed_name_form": "con, Guiraut de (person)",
+      "success": true,
+      "fail_reason": ""
+    },
+    {
+      "slug": "gasconrolls-bernat",
+      "url": "https://gasconrolls.org/en/edition/calendars/C61_70/chronological.html",
+      "full_path": "pieces/sources/archive-proofs-2026-12-23/gasconrolls-bernat-full.png",
+      "crop_path": "pieces/name-links/gasconrolls-bernat-crop.jpg",
+      "related_card_ids": [
+        "bernat-picon-1351"
+      ],
+      "transcribed_name_form": "",
+      "success": false,
+      "fail_reason": "OCR: Command '['tesseract', '/tmp/ocr-t.png', 'stdout', '-l', 'fra+eng']' timed out after 20 seconds"
+    },
+    {
+      "slug": "adeline-maison-picon",
+      "url": "https://www.adeline-livresanciens.fr/items/genealogie-de-la-maison-de-picon/",
+      "full_path": "pieces/sources/archive-proofs-2026-12-23/adeline-maison-picon-full.png",
+      "crop_path": "pieces/name-links/adeline-maison-picon-crop.jpg",
+      "related_card_ids": [
+        "nicolas-piconis-savone-1259",
+        "jean-baptiste-louis-picon-1727"
+      ],
+      "transcribed_name_form": "Soe ¥ [GENEALOGIE]. [PICON]",
+      "success": true,
+      "fail_reason": ""
+    },
+    {
+      "slug": "genmarenostrum-pignone",
+      "url": "http://www.genmarenostrum.com/pagine-lettere/letterap/PIGNONE.htm",
+      "full_path": "pieces/sources/archive-proofs-2026-12-23/genmarenostrum-pignone-full.png",
+      "crop_path": "pieces/name-links/genmarenostrum-pignone-crop.jpg",
+      "related_card_ids": [
+        "pignone-pietro-fils-giacomo",
+        "pignone-giacomo-campagnola",
+        "pignone-rostaino"
+      ],
+      "transcribed_name_form": "PIGNONE",
+      "success": true,
+      "fail_reason": ""
+    },
+    {
+      "slug": "nobili-napoletani-pignone",
+      "url": "https://www.nobili-napoletani.it/Pignone.htm",
+      "full_path": "pieces/sources/archive-proofs-2026-12-23/nobili-napoletani-pignone-full.png",
+      "crop_path": "pieces/name-links/nobili-napoletani-pignone-crop.jpg",
+      "related_card_ids": [
+        "pignone-pietro-fils-giacomo",
+        "pignone-giacomo-campagnola",
+        "pignone-rostaino"
+      ],
+      "transcribed_name_form": "Famiglia Pignone",
+      "success": true,
+      "fail_reason": ""
+    },
+    {
+      "slug": "cozee-laselve-labit",
+      "url": "https://cozee.jimdoweb.com/histoire-de-1150-%C3%A0-1900/cahiers-abb%C3%A9-labit/texte-des-cahiers-1-et-2/",
+      "full_path": "pieces/sources/archive-proofs-2026-12-23/cozee-laselve-labit-full.png",
+      "crop_path": "pieces/name-links/cozee-laselve-labit-crop.jpg",
+      "related_card_ids": [
+        "bego-las-salas-1150",
+        "deusde-de-begoin-1150"
+      ],
+      "transcribed_name_form": "",
+      "success": false,
+      "fail_reason": "OCR: Command '['tesseract', '/tmp/ocr-t.png', 'stdout', '-l', 'fra+eng']' timed out after 20 seconds"
+    },
+    {
+      "slug": "genealogie-aveyron-496",
+      "url": "https://genealogie-aveyron.fr/spip.php?article496",
+      "full_path": "pieces/sources/archive-proofs-2026-12-23/genealogie-aveyron-496-full.png",
+      "crop_path": "pieces/name-links/genealogie-aveyron-496-crop.jpg",
+      "related_card_ids": [
+        "bego-las-salas-1150",
+        "deusde-de-begoin-1150"
+      ],
+      "transcribed_name_form": "",
+      "success": false,
+      "fail_reason": "OCR: Command '['tesseract', '/tmp/ocr-t.png', 'stdout', '-l', 'fra+eng']' timed out after 20 seconds"
+    },
+    {
+      "slug": "gallica-bemont",
+      "url": "https://gallica.bnf.fr/ark:/12148/bpt6k6215585b.texteImage",
+      "full_path": "pieces/sources/archive-proofs-2026-12-23/gallica-bemont-full.png",
+      "crop_path": "pieces/name-links/gallica-bemont-crop.jpg",
+      "related_card_ids": [
+        "grimoardus-de-pico-1274"
+      ],
+      "transcribed_name_form": "",
+      "success": false,
+      "fail_reason": "Gallica Cloudflare block; full/crop show access-denied page (not Bémont facsimile)"
+    },
+    {
+      "slug": "cancelleria-angioina-p36",
+      "url": "https://www.accademiapontaniana.it/wp-content/uploads/2017/06/Cancelleria-angioina-Fascicoli-1.pdf",
+      "full_path": "pieces/sources/archive-proofs-2026-12-23/cancelleria-angioina-p36-full.png",
+      "crop_path": "pieces/name-links/cancelleria-angioina-p36-crop.jpg",
+      "related_card_ids": [
+        "pignone-pietro-fils-giacomo"
+      ],
+      "transcribed_name_form": "",
+      "success": false,
+      "fail_reason": "OCR: Command '['tesseract', '/tmp/ocr-t.png', 'stdout', '-l', 'fra+eng']' timed out after 20 seconds"
+    }
+  ],
+  "extra_source_searches": [
+    {
+      "slug": "gregory-tours-becco-liber16",
+      "description": "Gregory of Tours Liber de passione S. Juliani c.16 Becco",
+      "success": false,
+      "fail_reason": "archive.org: no matching digitised text",
+      "url": ""
+    },
+    {
+      "slug": "lorsch-annals-816-picco",
+      "description": "Lorsch Annals 816 Picco / Elpheid",
+      "success": false,
+      "fail_reason": "archive.org: no Annales Laureshamenses 816 scan",
+      "url": ""
+    },
+    {
+      "slug": "ferdinand-lot-begues-1897",
+      "description": "Ferdinand Lot Romania 1897 Bègues",
+      "success": false,
+      "fail_reason": "archive.org: no Lot Romania 1897 hit",
+      "url": ""
+    },
+    {
+      "slug": "michel-begon-1710",
+      "description": "Michel Bégon 1710 biographical source",
+      "success": false,
+      "fail_reason": "archive.org EST86RES_P53 unrelated",
+      "url": "https://archive.org/details/EST86RES_P53"
+    },
+    {
+      "slug": "manno-patriziato-26-picco",
+      "description": "Manno Patriziato Subalpino t.26 Picco",
+      "success": false,
+      "fail_reason": "IA TO01235276 located; t.26 page not captured",
+      "url": "https://archive.org/details/TO01235276"
+    }
+  ]
+}

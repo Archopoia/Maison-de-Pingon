@@ -1,0 +1,349 @@
+{
+  "ok": [
+    {
+      "work": "Förstemann, Altdeutsches Namenbuch I, 1856",
+      "page": "col. 256",
+      "url": "https://archive.org/details/bub_gb_rw4JAAAAQAAJ",
+      "forms": "Bicgo … Pd. a. 659 ; Bicco Pd. a. 731",
+      "cards": [
+        "bicgo-659",
+        "bicco-731"
+      ],
+      "slug": "forstemann-1856-col256-bicgo-bicco",
+      "crop": "pieces/name-links/forstemann-1856-col256-bicgo-bicco-crop.jpg",
+      "full": "pieces/sources/archive-proofs-2026-12-23/forstemann-1856-col256-bicgo-bicco-full.jpg",
+      "box": [
+        893,
+        0,
+        1847,
+        2430
+      ],
+      "size_full": [
+        1847,
+        2500
+      ],
+      "size_crop": [
+        954,
+        2430
+      ]
+    },
+    {
+      "work": "Aldimari, Memorie historiche, 1691, liv. III",
+      "page": "p. 689",
+      "url": "https://archive.org/details/bub_gb_VY3PDPSSSFcC/page/n706",
+      "forms": "Andrea Pinto di Napoli, Milite, viveva nel 1347.",
+      "cards": [
+        "andrea-pinco-naples-1347"
+      ],
+      "slug": "aldimari-1691-p689-andrea-pinto",
+      "crop": "pieces/name-links/aldimari-1691-p689-andrea-pinto-crop.jpg",
+      "full": "pieces/sources/archive-proofs-2026-12-23/aldimari-1691-p689-andrea-pinto-full.jpg",
+      "box": [
+        66,
+        179,
+        605,
+        1074
+      ],
+      "size_full": [
+        686,
+        1074
+      ],
+      "size_crop": [
+        539,
+        895
+      ]
+    },
+    {
+      "work": "Marion, Cartulaires de Saint-Hugues, 1869, index",
+      "page": "p. 467",
+      "url": "https://archive.org/details/cartulairesdeleg00gren/page/n570",
+      "forms": "Pics (Johannes), xxxv B.",
+      "cards": [
+        "pico-picon-1055"
+      ],
+      "slug": "marion-1869-p467-pics-johannes",
+      "crop": "pieces/name-links/marion-1869-p467-pics-johannes-crop.jpg",
+      "full": "pieces/sources/archive-proofs-2026-12-23/marion-1869-p467-pics-johannes-full.jpg",
+      "box": [
+        118,
+        0,
+        1355,
+        1657
+      ],
+      "size_full": [
+        2464,
+        3475
+      ],
+      "size_crop": [
+        1237,
+        1657
+      ]
+    },
+    {
+      "work": "Guérard, Cartulaire de Saint-Victor, t. II, 1857",
+      "page": "n° 1035, p. 500",
+      "url": "https://archive.org/details/cartulairedelabb02marsuoft/page/n507",
+      "forms": "Bertrandi de Pigone",
+      "cards": [
+        "bertrand-picono-1244"
+      ],
+      "slug": "saint-victor-1857-t2-p500-n1035-pigone",
+      "crop": "pieces/name-links/saint-victor-1857-t2-p500-n1035-pigone-crop.jpg",
+      "full": "pieces/sources/archive-proofs-2026-12-23/saint-victor-1857-t2-p500-n1035-pigone-full.jpg",
+      "box": [
+        696,
+        1892,
+        1463,
+        2909
+      ],
+      "size_full": [
+        2307,
+        3244
+      ],
+      "size_crop": [
+        767,
+        1017
+      ]
+    },
+    {
+      "work": "Guérard, Cartulaire de Saint-Victor, t. II, index",
+      "page": "p. 742",
+      "url": "https://archive.org/details/cartulairedelabb02marsuoft/page/n749",
+      "forms": "Picono vel Pigone (Bertrandus de)",
+      "cards": [
+        "bertrand-picono-1244"
+      ],
+      "slug": "saint-victor-1857-t2-index-picono-pigone",
+      "crop": "pieces/name-links/saint-victor-1857-t2-index-picono-pigone-crop.jpg",
+      "full": "pieces/sources/archive-proofs-2026-12-23/saint-victor-1857-t2-index-picono-pigone-full.jpg",
+      "box": [
+        1174,
+        633,
+        2138,
+        2014
+      ],
+      "size_full": [
+        2307,
+        3244
+      ],
+      "size_crop": [
+        964,
+        1381
+      ]
+    },
+    {
+      "work": "Guérard, Saint-Victor t. II, dictionnaire géographique",
+      "page": "p. 891",
+      "url": "https://archive.org/details/cartulairedelabb02marsuoft/page/n898",
+      "forms": "La Selve / Bego (voir image)",
+      "cards": [
+        "guillaume-alaman-begon-1150",
+        "bego-las-salas-1150",
+        "bego-vereiras-1150",
+        "deusde-de-begoin-1150"
+      ],
+      "slug": "saint-victor-1857-t2-p891-laselve",
+      "crop": "pieces/name-links/saint-victor-1857-t2-p891-laselve-crop.jpg",
+      "full": "pieces/sources/archive-proofs-2026-12-23/saint-victor-1857-t2-p891-laselve-full.jpg",
+      "box": [
+        0,
+        486,
+        2307,
+        1784
+      ],
+      "size_full": [
+        2307,
+        3244
+      ],
+      "size_crop": [
+        2307,
+        1298
+      ]
+    },
+    {
+      "work": "Chartes de Cluny, t. I, 1876",
+      "page": "n° 192, p. 180",
+      "url": "https://archive.org/details/recueildescharte01clunuoft",
+      "forms": "S. … Begonis … Actum Anaziaci",
+      "cards": [
+        "begonis-cluny-912"
+      ],
+      "slug": "cluny-1876-t1-n192-p180-begonis",
+      "crop": "pieces/name-links/cluny-1876-t1-n192-p180-begonis-crop.jpg",
+      "full": "pieces/sources/archive-proofs-2026-12-23/cluny-1876-t1-n192-p180-begonis-full.jpg",
+      "box": [
+        296,
+        507,
+        2251,
+        1887
+      ],
+      "size_full": [
+        2644,
+        3854
+      ],
+      "size_crop": [
+        1955,
+        1380
+      ]
+    },
+    {
+      "work": "Chartes de Cluny, t. I, 1876",
+      "page": "n° 300, p. 301",
+      "url": "https://archive.org/details/recueildescharte01clunuoft",
+      "forms": "S. Arlebaldi. S. Begonis, fratris ejus.",
+      "cards": [
+        "begonis-maconnais-930",
+        "arlebaldus-maconnais-930"
+      ],
+      "slug": "cluny-1876-t1-n300-p301-begonis-arlebaldi",
+      "crop": "pieces/name-links/cluny-1876-t1-n300-p301-begonis-arlebaldi-crop.jpg",
+      "full": "pieces/sources/archive-proofs-2026-12-23/cluny-1876-t1-n300-p301-begonis-arlebaldi-full.jpg",
+      "box": [
+        593,
+        0,
+        2433,
+        1164
+      ],
+      "size_full": [
+        2644,
+        3854
+      ],
+      "size_crop": [
+        1840,
+        1164
+      ]
+    },
+    {
+      "work": "Cartulaire de Savigny, t. I, 1853",
+      "page": "n° 572, p. 282",
+      "url": "https://archive.org/details/cartulairedelabb01saviuoft",
+      "forms": "S. Begonis",
+      "cards": [
+        "begonis-savigny-1000"
+      ],
+      "slug": "savigny-1853-n572-p282-begonis",
+      "crop": "pieces/name-links/savigny-1853-n572-p282-begonis-crop.jpg",
+      "full": "pieces/sources/archive-proofs-2026-12-23/savigny-1853-n572-p282-begonis-full.jpg",
+      "box": [
+        0,
+        451,
+        2106,
+        1657
+      ],
+      "size_full": [
+        2106,
+        3013
+      ],
+      "size_crop": [
+        2106,
+        1206
+      ]
+    },
+    {
+      "work": "Desjardins, Cartulaire de Conques, 1879",
+      "page": "n° 84, p. 79",
+      "url": "https://archive.org/details/cartulairedelabb01sain/page/n117",
+      "forms": "abbatem Begonem ; vinea mea de Pinconesca",
+      "cards": [
+        "begon-iii-conques"
+      ],
+      "slug": "conques-1879-n84-p79-begonem-pinconesca",
+      "crop": "pieces/name-links/conques-1879-n84-p79-begonem-pinconesca-crop.jpg",
+      "full": "pieces/sources/archive-proofs-2026-12-23/conques-1879-n84-p79-begonem-pinconesca-full.jpg",
+      "box": [
+        4378,
+        867,
+        7184,
+        3701
+      ],
+      "size_full": [
+        7864,
+        6191
+      ],
+      "size_crop": [
+        2806,
+        2834
+      ]
+    },
+    {
+      "work": "Desjardins, Cartulaire de Conques, 1879",
+      "page": "n° 341, p. 266",
+      "url": "https://archive.org/details/cartulairedelabb01sain/page/n211",
+      "forms": "in pago Arvernico … Frontis (voir image)",
+      "cards": [
+        "grimoardus-arvernico-955"
+      ],
+      "slug": "conques-1879-n341-p266-arvernico",
+      "crop": "pieces/name-links/conques-1879-n341-p266-arvernico-crop.jpg",
+      "full": "pieces/sources/archive-proofs-2026-12-23/conques-1879-n341-p266-arvernico-full.jpg",
+      "box": [
+        1381,
+        1025,
+        3710,
+        4656
+      ],
+      "size_full": [
+        7864,
+        6111
+      ],
+      "size_crop": [
+        2329,
+        3631
+      ]
+    },
+    {
+      "work": "HPM Chartarum II, 1853",
+      "page": "n° MDCCCX, p. 1362",
+      "url": "https://archive.org/details/HistoriaePatriaeMonumenta6/page/n828",
+      "forms": "guilielmo beggo",
+      "cards": [
+        "guilielmus-beggo-biella-1230"
+      ],
+      "slug": "hpm2-1853-n1810-p1362-guilielmo-beggo",
+      "crop": "pieces/name-links/hpm2-1853-n1810-p1362-guilielmo-beggo-crop.jpg",
+      "full": "pieces/sources/archive-proofs-2026-12-23/hpm2-1853-n1810-p1362-guilielmo-beggo-full.jpg",
+      "box": [
+        1297,
+        467,
+        2146,
+        4196
+      ],
+      "size_full": [
+        2918,
+        4829
+      ],
+      "size_crop": [
+        849,
+        3729
+      ]
+    },
+    {
+      "work": "Candida Gonzaga, Memorie, t. IV, 1878",
+      "page": "p. 192",
+      "url": "https://archive.org/details/MemorieDelleFamiglieNobiliDelleProv1",
+      "forms": "Pignone (voir image)",
+      "cards": [
+        "pignone-pietro-fils-giacomo",
+        "pignone-giacomo-campagnola"
+      ],
+      "slug": "candida-gonzaga-1878-v4-p192-pignone-extra",
+      "crop": "pieces/name-links/candida-gonzaga-1878-v4-p192-pignone-extra-crop.jpg",
+      "full": "pieces/sources/archive-proofs-2026-12-23/candida-gonzaga-1878-v4-p192-pignone-extra-full.jpg",
+      "box": [
+        923,
+        259,
+        4076,
+        6931
+      ],
+      "size_full": [
+        5453,
+        7475
+      ],
+      "size_crop": [
+        3153,
+        6672
+      ]
+    }
+  ],
+  "errors": []
+}

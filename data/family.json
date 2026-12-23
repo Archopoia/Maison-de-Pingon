@@ -22022,7 +22022,7 @@
         {
           "id": "pico-picon-1055",
           "status": "tradition",
-          "source": "Patronyme Piconis ; index Marion : Pico (Johannes), xxxv B."
+          "source": "Patronyme Piconis ; index Marion : Pico (Johannes), xxxv B ; l’imprimé porte « Pics (Johannes), xxxv B. »"
         }
       ],
       "marks": [],
@@ -23443,7 +23443,7 @@
       "sex": "M",
       "branch": "aix-picono-witnesses",
       "occupation": "Chevalier (Milite)",
-      "summary": "Andrea Pinco, chevalier de Naples, vivait en 1347. Aldimari le place immédiatement après les chapitres Pignone et Pinelli. La forme Pinco répond à Vuillermus de Pinco (1247) et voisine les Pignone venus de Provence avec Charles Ier d’Anjou.",
+      "summary": "Andrea Pinco, chevalier de Naples, vivait en 1347. Aldimari le place immédiatement après les chapitres Pignone et Pinelli. La forme Pinco répond à Vuillermus de Pinco (1247) et voisine les Pignone venus de Provence avec Charles Ier d’Anjou. Sur l’exemplaire numérisé, à la page 689, sous le titre « Della Famiglia Pinto », l’imprimé porte « Andrea Pinto di Napoli, Milite, viveva nel 1347. »",
       "tags": [
         "Pinco",
         "Naples",
@@ -23455,8 +23455,8 @@
       "children": [],
       "sources": [
         {
-          "label": "Aldimari, Memorie historiche, 1691, liv. III, p. 686",
-          "url": "https://archive.org/details/bub_gb_VY3PDPSSSFcC"
+          "label": "Aldimari, Memorie historiche, 1691, liv. III, p. 689",
+          "url": "https://archive.org/details/bub_gb_VY3PDPSSSFcC/page/n706"
         },
         {
           "label": "Chapitres · de Pinco",
@@ -24122,7 +24122,7 @@
       "sex": "M",
       "branch": "dauphine-piconis",
       "occupation": "Père onomastique de Johannes Piconis",
-      "summary": "Pico, ou Picon, est le père que le génitif patronymique Piconis fait lire derrière Johannes Piconis. L’index de Marion au cartulaire de Saint-Hugues porte « Pico (Johannes), xxxv B. » Il ouvre la branche dauphinoise du nom, une génération avant la chabanaria de Saint-Martin-le-Vinoux, et oriente vers les formes de Picono / de Pigone d’Aix et vers Henry de Pingon.",
+      "summary": "Pico, ou Picon, est le père que le génitif patronymique Piconis fait lire derrière Johannes Piconis. L’index de Marion au cartulaire de Saint-Hugues porte « Pico (Johannes), xxxv B. » L’index de Marion, à la page 467, imprime « Pics (Johannes), xxxv B. » Il ouvre la branche dauphinoise du nom, une génération avant la chabanaria de Saint-Martin-le-Vinoux, et oriente vers les formes de Picono / de Pigone d’Aix et vers Henry de Pingon.",
       "tags": [
         "Pico",
         "Piconis",
