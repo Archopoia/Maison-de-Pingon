@@ -83,7 +83,7 @@ NODES: dict[str, tuple[float, float, str, str, bool]] = {
     "piconus": (1180, 760, "Picono / Piconus", "person", False),
     "pierre-pigon": (1360, 760, "de Pigon / Pigono", "person", False),
     "pingon-aix": (1540, 710, "de Pingon", "person", False),
-    "pigono-ou": (1540, 760, "Pigono or Pingon", "person", False),
+    "pigono-ou": (1540, 760, "Pigono ou Pingon", "person", False),
     "de-pigono": (1700, 760, "de Pigono", "person", False),
     "pignone": (1720, 710, "Pignone (Naples)", "person", False),
     "pignonus": (1720, 665, "Petrus Pignonus 1299", "person", False),
