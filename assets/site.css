@@ -392,7 +392,7 @@ p.src::before {
   background: #fff;
   min-width: 10rem;
 }
-.chip-group { display: flex; flex-wrap: wrap; gap: .35rem; }
+.chip-group { display: flex; flex-wrap: wrap; gap: .35rem; align-items: center; }
 .chip {
   border: 1px solid var(--rule);
   background: #fff;
@@ -408,6 +408,10 @@ p.src::before {
   background: var(--azure);
   border-color: var(--azure);
   color: #fff;
+}
+/* Soft break between branch groups and Tout / Ligne / Parcourir */
+#branch-chips > #btn-all {
+  margin-left: .2rem;
 }
 .histoire-jump {
   position: static;
@@ -688,14 +692,45 @@ main.wrap > p a,
   padding: .38rem .5rem .42rem;
   border-left-width: 4px;
 }
+.person-card .card-arms {
+  position: absolute;
+  top: .28rem;
+  right: .32rem;
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  pointer-events: none;
+  z-index: 1;
+}
+.person-card .card-arms-img {
+  width: 16px;
+  height: 18px;
+  object-fit: contain;
+  display: block;
+  border-radius: 2px;
+  background: rgba(255, 255, 255, 0.92);
+  box-shadow: 0 0 0 1px rgba(20, 40, 72, 0.18);
+}
+.person-card.is-spine .card-arms-img {
+  background: rgba(247, 248, 252, 0.95);
+  box-shadow: 0 0 0 1px rgba(247, 248, 252, 0.35);
+}
+.person-card.is-mini .card-arms-img {
+  width: 13px;
+  height: 15px;
+}
 .person-card.is-compact .name {
   display: block;
   font-size: .86rem;
   line-height: 1.2;
   margin: 0;
+  padding-right: 1.35rem;
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
+}
+.person-card.is-compact.has-dual-arms .name {
+  padding-right: 2.2rem;
 }
 .person-card.is-compact .year-flag {
   display: block;
@@ -2079,6 +2114,69 @@ main > h3,
   vertical-align: middle;
 }
 .link-note { color: var(--muted); }
+.drawer-arms {
+  display: flex;
+  flex-wrap: wrap;
+  gap: .75rem 1rem;
+  margin: .15rem 0 .55rem;
+  align-items: flex-start;
+}
+.drawer-arms-fig {
+  margin: 0;
+  max-width: 11rem;
+  flex: 0 1 11rem;
+}
+.drawer-arms-fig img {
+  display: block;
+  width: 100%;
+  max-width: 9.5rem;
+  height: auto;
+  max-height: 11rem;
+  object-fit: contain;
+  background: #fff;
+  border: 1px solid var(--rule);
+  border-radius: 6px;
+  padding: .25rem;
+}
+.drawer-arms-fig figcaption {
+  margin-top: .35rem;
+  font-size: .78rem;
+  line-height: 1.35;
+  color: var(--ink);
+}
+.drawer-arms-fig figcaption strong {
+  display: block;
+  font-size: .8rem;
+  color: var(--azure-deep);
+  margin-bottom: .15rem;
+}
+.drawer-arms-fig .arms-blazon {
+  display: block;
+  font-family: var(--font-body);
+  font-style: italic;
+  color: var(--ink);
+}
+.drawer-arms-fig .arms-note {
+  display: block;
+  margin-top: .25rem;
+  color: var(--muted);
+  font-style: normal;
+}
+@media (max-width: 720px) {
+  .drawer-arms-fig {
+    max-width: 100%;
+    flex: 1 1 100%;
+  }
+  .drawer-arms-fig img {
+    max-width: 7.5rem;
+    max-height: 8.5rem;
+  }
+  .person-card .card-arms-img {
+    width: 14px;
+    height: 16px;
+  }
+}
+
 .drawer-media-grid {
   display: grid;
   grid-template-columns: repeat(auto-fill, minmax(140px, 1fr));

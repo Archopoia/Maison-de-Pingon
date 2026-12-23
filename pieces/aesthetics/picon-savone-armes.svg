@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="660" viewBox="0 0 600 660" role="img" aria-label="Armes Picon de Savone">
+  <title>Armes de Picon de Savone: d'azur au bras armé d'argent, chef de gueules à trois couronnes d'or</title>
+  <desc>D'azur au bras armé d'argent tenant une demi-pique d'or ferrée d'argent, au chef de gueules chargé de trois couronnes d'or.</desc>
+  <defs>
+    <clipPath id="shield">
+      <path d="M300,658.5 C300,658.5 598.5,546.18 598.5,260.73 C598.5,-24.72 598.5,2.18 598.5,2.18 L1.5,2.18 L1.5,260.73 C1.5,546.18 300,658.5 300,658.5 Z"/>
+    </clipPath>
+    <!-- Heraldic open crown: circlet + three tall fleurons + two short -->
+    <g id="crown">
+      <path d="M8,62 H92 V78 H8 Z" fill="#fcef3c" stroke="#111" stroke-width="3"/>
+      <path d="M12,62 L20,28 L28,62 Z" fill="#fcef3c" stroke="#111" stroke-width="2.5"/>
+      <path d="M36,62 L50,14 L64,62 Z" fill="#fcef3c" stroke="#111" stroke-width="2.5"/>
+      <path d="M72,62 L80,28 L88,62 Z" fill="#fcef3c" stroke="#111" stroke-width="2.5"/>
+      <circle cx="20" cy="24" r="5" fill="#fcef3c" stroke="#111" stroke-width="2"/>
+      <circle cx="50" cy="10" r="6" fill="#fcef3c" stroke="#111" stroke-width="2"/>
+      <circle cx="80" cy="24" r="5" fill="#fcef3c" stroke="#111" stroke-width="2"/>
+      <path d="M8,78 H92" fill="none" stroke="#111" stroke-width="3"/>
+      <rect x="14" y="68" width="10" height="6" fill="#c41e3a" stroke="none"/>
+      <rect x="45" y="68" width="10" height="6" fill="#c41e3a" stroke="none"/>
+      <rect x="76" y="68" width="10" height="6" fill="#c41e3a" stroke="none"/>
+    </g>
+  </defs>
+
+  <g clip-path="url(#shield)">
+    <!-- Field azure -->
+    <rect x="0" y="0" width="600" height="660" fill="#2b5df2"/>
+    <!-- Chief gules -->
+    <rect x="0" y="0" width="600" height="168" fill="#c41e3a"/>
+    <line x1="0" y1="168" x2="600" y2="168" stroke="#111" stroke-width="4"/>
+
+    <!-- Three crowns or -->
+    <use href="#crown" x="70" y="42"/>
+    <use href="#crown" x="250" y="42"/>
+    <use href="#crown" x="430" y="42"/>
+
+    <!-- Armed arm argent, issuant from sinister, holding demi-pike -->
+    <g transform="translate(70,230)">
+      <!-- Demi-pike shaft (or), diagonal -->
+      <g transform="rotate(-32 280 200)">
+        <rect x="248" y="40" width="22" height="290" rx="3" fill="#fcef3c" stroke="#111" stroke-width="3"/>
+        <!-- Socket / langets -->
+        <rect x="242" y="40" width="34" height="28" rx="2" fill="#e8e0a0" stroke="#111" stroke-width="2"/>
+        <!-- Pike head (argent) -->
+        <path d="M259,42 L270,-55 L281,42 Z" fill="#f2f2f2" stroke="#111" stroke-width="3"/>
+        <path d="M259,42 L270,-20 L281,42" fill="none" stroke="#bbb" stroke-width="2"/>
+      </g>
+
+      <!-- Upper arm / pauldron -->
+      <ellipse cx="165" cy="310" rx="78" ry="58" fill="#efefef" stroke="#111" stroke-width="4"/>
+      <!-- Arm plates -->
+      <path d="M95,300
+               C110,240 150,210 210,225
+               C250,235 285,250 310,280
+               C290,310 250,335 200,345
+               C150,355 110,340 95,300 Z"
+            fill="#f7f7f7" stroke="#111" stroke-width="4"/>
+      <!-- Elbow articulation -->
+      <circle cx="210" cy="268" r="22" fill="#e8e8e8" stroke="#111" stroke-width="3"/>
+      <path d="M195,255 Q210,248 225,255" fill="none" stroke="#999" stroke-width="2"/>
+      <!-- Gauntlet / hand gripping shaft -->
+      <path d="M285,255
+               C310,245 340,250 355,275
+               C360,295 345,315 320,320
+               C300,324 285,310 280,290
+               C278,272 280,260 285,255 Z"
+            fill="#f0f0f0" stroke="#111" stroke-width="3.5"/>
+      <!-- Gauntlet fingers -->
+      <path d="M330,268 C345,262 360,268 368,280" fill="none" stroke="#111" stroke-width="5" stroke-linecap="round"/>
+      <path d="M328,282 C348,280 362,290 366,302" fill="none" stroke="#111" stroke-width="5" stroke-linecap="round"/>
+      <path d="M322,296 C340,300 350,312 352,324" fill="none" stroke="#111" stroke-width="5" stroke-linecap="round"/>
+      <!-- Plate seams -->
+      <path d="M130,280 Q180,255 230,270" fill="none" stroke="#aaa" stroke-width="2.5"/>
+      <path d="M140,310 Q190,295 240,305" fill="none" stroke="#aaa" stroke-width="2.5"/>
+    </g>
+  </g>
+
+  <!-- Contour -->
+  <path d="M300,658.5 C300,658.5 1.5,546.18 1.5,260.73 C1.5,-24.72 1.5,2.18 1.5,2.18 L598.5,2.18 L598.5,260.73 C598.5,546.18 300,658.5 300,658.5 Z" fill="none" stroke="#000" stroke-width="3"/>
+</svg>

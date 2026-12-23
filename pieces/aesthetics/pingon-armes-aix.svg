@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="660" viewBox="0 0 600 660" role="img" aria-label="Armes antiques Pingon d'Aix">
+  <title>Armes antiques de Pingon (Aix): d'azur à une fasce d'or</title>
+  <desc>Écu d'azur à une fasce d'or, sans les pointes d'argent ajoutées plus tard par la branche savoisienne.</desc>
+  <!-- Shield outline -->
+  <path id="ecu" d="M300,658.5 C300,658.5 598.5,546.18 598.5,260.73 C598.5,-24.72 598.5,2.18 598.5,2.18 L1.5,2.18 L1.5,260.73 C1.5,546.18 300,658.5 300,658.5 Z" fill="#2b5df2"/>
+  <!-- Gold fess -->
+  <path d="M1.46,213.23 C155.8,213.01 263.64,213.05 347.8,213.01 C557.53,213.11 592.32,213.76 598.11,213.98 L598.11,260.68 C598.11,328.03 581.5,385.75 556.11,434.64 L43.05,434.52 C21.83,393.63 6.78,346.58 2.43,292.86 C1.52,266.14 1.93,239.56 1.46,213.23 Z" fill="#fcef3c" stroke="#000" stroke-width="3"/>
+  <!-- Contour -->
+  <path d="M300,658.5 C300,658.5 1.5,546.18 1.5,260.73 C1.5,-24.72 1.5,2.18 1.5,2.18 L598.5,2.18 L598.5,260.73 C598.5,546.18 300,658.5 300,658.5 Z" fill="none" stroke="#000" stroke-width="3"/>
+</svg>

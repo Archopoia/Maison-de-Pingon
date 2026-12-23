@@ -104,25 +104,36 @@
     "pierre-1992",
   ];
 
-  const BRANCH_ORDER = [
-    "binningi-begnins",
-    "begon-paris",
-    "forstemann-attestations",
-    "begon-asti",
-    "begon-cluny-savigny",
-    "seigneurs-picon",
-    "dauphine-piconis",
-    "savoy-tradition",
-    "aix-picono-witnesses",
-    "picon-savone",
-    "picco-houses",
-    "aranc-medieval",
-    "savoy",
-    "aranc",
-    "dole",
-    "collateral",
-    "pignone-del-carretto",
-    "begon-blois",
+  /** Filter chips: one short label per group of branch ids (person pills keep full branch labels). */
+  const FILTER_GROUPS = [
+    { id: "begnins", label: "Begnins", branches: ["binningi-begnins"] },
+    {
+      id: "begon",
+      label: "Bégon",
+      branches: [
+        "begon-paris",
+        "forstemann-attestations",
+        "begon-asti",
+        "begon-cluny-savigny",
+        "begon-blois",
+      ],
+    },
+    {
+      id: "picon",
+      label: "Picon",
+      branches: [
+        "seigneurs-picon",
+        "dauphine-piconis",
+        "aix-picono-witnesses",
+        "picon-savone",
+        "picco-houses",
+      ],
+    },
+    { id: "aix", label: "Aix", branches: ["savoy-tradition"] },
+    { id: "savoie", label: "Savoie", branches: ["savoy"] },
+    { id: "aranc", label: "Aranc", branches: ["aranc-medieval", "aranc", "collateral"] },
+    { id: "dole", label: "Dôle", branches: ["dole"] },
+    { id: "pignone", label: "Pignone", branches: ["pignone-del-carretto"] },
   ];
 
   const MERGED = {
@@ -579,6 +590,65 @@ if (!hit || !hit.href) return label;
     return !!person && !isPingon(person);
   }
 
+  function armsCatalog() {
+    return (data && data.armsCatalog) || {};
+  }
+
+  function armsEntries(person) {
+    const ids = (person && person.arms) || [];
+    if (!ids.length) return [];
+    const cat = armsCatalog();
+    return ids
+      .map((id) => {
+        const row = cat[id];
+        if (!row || !row.src) return null;
+        return { id, ...row };
+      })
+      .filter(Boolean);
+  }
+
+  function armsCaption(entry) {
+    if (!entry) return "";
+    const label = inEnglish() ? entry.labelEn || entry.label || "" : entry.label || "";
+    const blazon = inEnglish() ? entry.blazonEn || entry.blazon || "" : entry.blazon || "";
+    return [label, blazon].filter(Boolean).join(" · ");
+  }
+
+  function armsCardHtml(person) {
+    const entries = armsEntries(person);
+    if (!entries.length) return "";
+    const imgs = entries
+      .slice(0, 2)
+      .map((entry) => {
+        const alt = escapeHtml(armsCaption(entry) || entry.label || tr("Armoiries"));
+        return `<img class="card-arms-img" src="${escapeHtml(entry.src)}" alt="${alt}" title="${alt}" width="18" height="20" loading="lazy" decoding="async" draggable="false" />`;
+      })
+      .join("");
+    return `<span class="card-arms" aria-hidden="true">${imgs}</span>`;
+  }
+
+  function armsDrawerHtml(person) {
+    const entries = armsEntries(person);
+    if (!entries.length) return "";
+    const figs = entries
+      .map((entry) => {
+        const label = inEnglish() ? entry.labelEn || entry.label || "" : entry.label || "";
+        const blazon = inEnglish() ? entry.blazonEn || entry.blazon || "" : entry.blazon || "";
+        const note = entry.note ? `<span class="arms-note">${escapeHtml(tr(entry.note))}</span>` : "";
+        const alt = escapeHtml(label || tr("Armoiries"));
+        return `<figure class="drawer-arms-fig">
+          <img src="${escapeHtml(entry.src)}" alt="${alt}" loading="lazy" decoding="async" />
+          <figcaption>
+            <strong>${escapeHtml(label)}</strong>
+            ${blazon ? `<span class="arms-blazon">${escapeHtml(blazon)}</span>` : ""}
+            ${note}
+          </figcaption>
+        </figure>`;
+      })
+      .join("");
+    return `<p class="section-title">${escapeHtml(tr("Armoiries"))}</p><div class="drawer-arms">${figs}</div>`;
+  }
+
   function marriagesOf(p) {
     const out = [];
     for (const union of audit().unions || []) {
@@ -750,26 +820,65 @@ if (!hit || !hit.href) return label;
     return male || ids[0];
   }
 
+  function knownBranchIds(ids) {
+    const have = new Set((data.branches || []).map((b) => b.id));
+    return ids.filter((id) => have.has(id));
+  }
+
+  function groupIsOn(group) {
+    const ids = knownBranchIds(group.branches);
+    return ids.length > 0 && ids.every((id) => activeBranches.has(id));
+  }
+
+  function otherGroupOn(exceptId) {
+    return FILTER_GROUPS.some((g) => g.id !== exceptId && groupIsOn(g));
+  }
+
+  /** Re-enable every branch in the filter group that owns this branch id. */
+  function enableBranchGroup(branchId) {
+    if (!branchId || !data) return;
+    const group = FILTER_GROUPS.find((g) => g.branches.includes(branchId));
+    if (group) knownBranchIds(group.branches).forEach((id) => activeBranches.add(id));
+    else activeBranches.add(branchId);
+  }
+
+  function syncActionChips() {
+    const allBtn = document.getElementById("btn-all");
+    const lineBtn = document.getElementById("btn-line");
+    if (allBtn) allBtn.setAttribute("aria-pressed", String(allBranchesActive() && !lineMode));
+    if (lineBtn) lineBtn.setAttribute("aria-pressed", String(!!lineMode));
+  }
+
   function renderChips() {
     if (!branchChips || !data) return;
-    branchChips.innerHTML = "";
-    const ordered = BRANCH_ORDER.map((id) => data.branches.find((b) => b.id === id)).filter(Boolean);
-    ordered.forEach((b) => {
+    branchChips.querySelectorAll("[data-filter-group]").forEach((el) => el.remove());
+    const frag = document.createDocumentFragment();
+    FILTER_GROUPS.forEach((group) => {
+      const ids = knownBranchIds(group.branches);
+      if (!ids.length) return;
+      const on = groupIsOn(group);
       const btn = document.createElement("button");
       btn.type = "button";
       btn.className = "chip";
-      btn.textContent = branchOf(b.id);
-      btn.setAttribute("aria-pressed", String(activeBranches.has(b.id)));
+      btn.dataset.filterGroup = group.id;
+      btn.textContent = tr(group.label);
+      btn.setAttribute("aria-pressed", String(on));
       btn.addEventListener("click", () => {
-        if (activeBranches.has(b.id)) {
-          if (activeBranches.size === 1) return;
-          activeBranches.delete(b.id);
-        } else activeBranches.add(b.id);
+        if (on) {
+          if (!otherGroupOn(group.id)) return;
+          ids.forEach((id) => activeBranches.delete(id));
+        } else {
+          ids.forEach((id) => activeBranches.add(id));
+        }
         renderChips();
         renderTree();
       });
-      branchChips.appendChild(btn);
+      frag.appendChild(btn);
     });
+    const before = document.getElementById("btn-all");
+    if (before) branchChips.insertBefore(frag, before);
+    else branchChips.appendChild(frag);
+    syncActionChips();
   }
 
   function bridgeVisible(bridge) {
@@ -1688,6 +1797,7 @@ if (!hit || !hit.href) return label;
     if (person.allieNotable) btn.classList.add("is-ally-notable");
     /* Full house line (Ligne directe / SPINE): invert fill and text. Spouses and kin stay normal. */
     if (role === "primary" && SPINE.includes(person.id)) btn.classList.add("is-spine");
+    if (((person.arms || []).length) > 1) btn.classList.add("has-dual-arms");
     btn.dataset.id = person.id;
     btn.dataset.role = role;
     btn.dataset.branch = person.branch;
@@ -1703,7 +1813,7 @@ if (!hit || !hit.href) return label;
     else if (marks.includes("arret-nomme")) bits.push(`<span class="seal" title="Nommé dans l’arrêt de 1779">1779</span>`);
     if (marks.includes("preuve")) bits.push(`<span class="seal seal-preuve" title="Preuve de noblesse">preuve</span>`);
     const seal = bits.join("");
-    btn.innerHTML = `<span class="year-flag">${seal}${escapeHtml(tr(flag))}</span><span class="name">${escapeHtml(displayName(person))}</span>`;
+    btn.innerHTML = `${armsCardHtml(person)}<span class="year-flag">${seal}${escapeHtml(tr(flag))}</span><span class="name">${escapeHtml(displayName(person))}</span>`;
     btn.addEventListener("click", (ev) => {
       ev.stopPropagation();
       selectPerson(person.id, true);
@@ -2458,6 +2568,7 @@ if (!hit || !hit.href) return label;
         ${(p.tags || []).map((tag) => `<span class="pill">${escapeHtml(readableLabel(tag))}</span>`).join("")}
         ${""}
       </div>
+      ${armsDrawerHtml(p)}
       <p class="section-title">${escapeHtml(tr("Faits datés"))}</p>
       <table class="facts"><thead><tr><th>${escapeHtml(tr("Fait"))}</th><th>${escapeHtml(tr("Date"))}</th><th>${escapeHtml(tr("Lieu"))}</th><th>${escapeHtml(tr("Source"))}</th></tr></thead><tbody>${facts}</tbody></table>
       ${conflictHtml}
@@ -2493,7 +2604,7 @@ if (!hit || !hit.href) return label;
         const gid = btn.getAttribute("data-goto");
         const target = byId[gid];
         if (target && !activeBranches.has(target.branch)) {
-          activeBranches.add(target.branch);
+          enableBranchGroup(target.branch);
           renderChips();
           renderTree();
         }
@@ -2502,17 +2613,6 @@ if (!hit || !hit.href) return label;
       });
     });
     if (scrollDrawer) drawer.focus?.();
-  }
-
-  function setBranches(ids, select, scale) {
-    lineMode = false;
-    activeBranches = new Set(ids);
-    renderChips();
-    renderTree();
-    if (select) {
-      selectPerson(select, false);
-      panTo(select, scale || 0.9);
-    }
   }
 
   async function init() {
@@ -2592,7 +2692,7 @@ if (!hit || !hit.href) return label;
           const next = id && byId[id] ? id : null;
           if (!next) return;
           if (!activeBranches.has(byId[next].branch)) {
-            activeBranches.add(byId[next].branch);
+            enableBranchGroup(byId[next].branch);
             renderChips();
             renderTree();
           }
@@ -2617,18 +2717,6 @@ if (!hit || !hit.href) return label;
     if (hit) panTo(hit.id, Math.max(view.scale, 0.9));
   });
 
-  document.getElementById("btn-focus-aix")?.addEventListener("click", () => {
-    setBranches(["savoy-tradition", "aranc-medieval", "savoy", "dole"], "henry-aix-1225", 0.8);
-  });
-  document.getElementById("btn-focus-aranc")?.addEventListener("click", () => {
-    setBranches(["aranc", "collateral", "aranc-medieval", "dole"], "augustin-1761", 0.9);
-  });
-  document.getElementById("btn-focus-savoy")?.addEventListener("click", () => {
-    setBranches(["savoy-tradition", "savoy", "aranc-medieval"], "emmanuel-philibert", 0.9);
-  });
-  document.getElementById("btn-focus-pignone")?.addEventListener("click", () => {
-    setBranches(["pignone-del-carretto", "savoy-tradition"], "pignone-giacomo-campagnola", 0.75);
-  });
   document.getElementById("btn-all")?.addEventListener("click", () => {
     lineMode = false;
     activeBranches = new Set(data.branches.map((b) => b.id));
@@ -2694,7 +2782,7 @@ if (!hit || !hit.href) return label;
     if (!id || (!byId[id] && !(data.bridges || []).some((bridge) => bridge.id === id))) return;
     if (MERGED[raw]) history.replaceState(null, "", `#${id}`);
     if (byId[id] && !activeBranches.has(byId[id].branch)) {
-      activeBranches.add(byId[id].branch);
+      enableBranchGroup(byId[id].branch);
       renderChips();
     }
     renderTree();
