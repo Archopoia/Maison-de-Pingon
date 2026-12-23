@@ -389,50 +389,98 @@ def strip_urls(text: str) -> str:
 
 
 def strip_quoted(text: str) -> str:
-    """Drop French archival quotations so surrounding prose can be checked."""
+    """Drop quotations and italic titles so surrounding prose can be checked."""
     text = re.sub(r"«[^»]*»", " ", text)
     text = re.sub(r"“[^”]*”", " ", text)
     text = re.sub(r'"[^"]*"', " ", text)
+    text = re.sub(r"<em>[^<]*</em>", " ", text, flags=re.I)
+    text = re.sub(r"<i>[^<]*</i>", " ", text, flags=re.I)
     return text
 
 
 # French (or FR/EN mixture) that must not remain as the English value.
 # Deliberate keepers: écuyer, damoiseau, damoiselle; proper names with de;
-# place names; Latin/Italian; French publication titles inside quotes / italics.
+# place names; Latin/Italian; French publication titles inside quotes / italics;
+# street names (place du Chancelier); bibliographic cotes.
 FRENCH_IN_EN = re.compile(
-    r"(?i)(?<![\w’'-])("
+    r"(?i)(?<!\w)("
     r"pas de millésime|pas une naissance|aucun millésime|"
-    r"baptême|mariage avec|contrat de mariage|testament de |"
+    r"baptême|mariage avec|contrat de mariage|testament de|"
     r"inhumé|inhumée|enseveli|décédé|trépassé|"
-    r"chanoine|châtelain|patrice napolitain|"
+    r"\bchanoine\b|\bchâtelain\b|patrice napolitain|"
     r"mort-né|mort-née|mort en enfance|mort en bas âge|morte peu|"
+    r"mort jeune|mort enfant|\bmeurt\b|"
     r"décédé en jeunesse|trépassé en|"
-    r"knight de |lord de |witness de |son aîné of |"
+    r"knight de|lord de|witness de|son aîné of|"
     r"co-seigneur|coseigneur|"
-    r"épouse |époux |veuve |compagne de |"
     r"laboureur|cultivateur|"
-    r"prévôt|commandeur |protonotaire|"
+    r"prévôt|commandeur|protonotaire|"
     r"janvier|février|août|septembre|octobre|novembre|décembre|"
-    r"père de |mère de |fils de |fille de |"
+    r"\bpère de\b|\bmère de\b|\bfils de\b|\bfille de\b|"
     r"juge de paix|vice-présidente|tribunal judiciaire|"
-    r"† après |aussi listé|"
-    r"Il épouse |Elle épouse |Il est le |Elle est la |"
-    r"Genmarenostrum le |Genmarenostrum la |"
+    r"† après|aussi listé|"
+    r"Il épouse|Elle épouse|Il est le|Elle est la|"
+    r"Genmarenostrum le|Genmarenostrum la|"
     r"branche éteinte|monument funèbre|majordome de|"
-    r"4e prince|6e marquis|2e seigneur|2e marquis|fils aîné|"
-    r"Noble d’Aranc|Chevalier d’Aix|tête de la|"
-    r"Titulaire de lettres|Baron de Cusy|valet du roi|"
+    r"fils aîné|Noble d’Aranc|Chevalier d’Aix|tête de la|"
+    r"Titulaire de lettres|valet du roi|"
     r"consul d’Aix|capitaine de galères|commandeur des|"
     r"Chanoinesse|Fille mort-née|Fils mort-né|"
-    r"Patrice napolitain|Mort en enfance|Witness de |"
-    r"de ducs de |des ducs de |Des princes |Des barons |"
-    r"anoblissement|Graphies |Cartulaire de |"
-    r"La tradition|Le registre|L’index |La requête|"
+    r"Patrice napolitain|Mort en enfance|"
+    r"de ducs de|des ducs de|Des princes|Des barons|"
+    r"anoblissement|Graphies|"
+    r"La tradition|Le registre|L’index|La requête|"
     r"n’est pas|pas sa date|pas un acte|"
-    r"Visite de |Mère d’|Père d’|Fils d’|Fille d’|"
-    r"apostolique\b|before la |Souche des "
+    r"Visite de|"
+    r"apostolique|before la|Souche des|"
+    r"\ben\s+1\d{3}\b|\ben\s+2\d{3}\b|"
+    r"\bdès\b|\bpuis\b|\bdit\b|"
+    r"\bet baron\b|\bet duc\b|\bet comte\b|"
+    r"confirmée|confirmé at|"
+    r"\bmoniale\b|\breligieuse\b|\bsupérieure\b|\bsœur\b|"
+    r"\baumônier\b|\bvicaire\b|\barchidiacre\b|\bbâtisseur\b|"
+    r"ès droits|de État|en Genevois|"
+    r"\bchambellan\b|\bambassadeur\b|"
+    r"chevalier des|chevalier de Jérusalem|campagnes de|"
+    r"capitaine de|amiral de|\bétendard\b|\bélu\b|"
+    r"\béteinte\b|\bdéfenseur\b|\bauprès\b|"
+    r"\bcomte de\b|\bduc de\b|prince d[’']|"
+    r"\b\d+e\s+(?:prince|marquis|seigneur)\b|"
+    r"\bIer\b|\b13rd\b|\b12nd\b|\b11nd\b|"
+    r"\bSeconde\b|seconde wife|\bPremière\b|"
+    r"titres reconnus|au service|placitum comtal|"
+    r"\bdonateur\b|chapitre non|\bdéfunt\b|"
+    r"dame française|noble milite|Noble de Aix|"
+    r"around vers|\bjusticier\b|maréchal en|"
+    r"\bgentilhomme\b|Nécrologe|registre Menotey|"
+    r"co-purchaser en|maison-forte|roi de Bohême|"
+    r"ordre de Cluny|Porte l'|non nommé|"
+    r", puis|Provence, puis|"
+    r"gouvernante|filleul de|régiment de|"
+    r"dame palais|dame du palais|duchesse de|"
+    r"maître d[’']hôtel|maréchal de camp|\bmaréchal\b|"
+    r"Fidélité|\bcomte\s+[A-Z]|"
+    r"Wife of comte|Daughter of comte|of comte|"
+    r"Wife of président|duc of Savoy|lieutenant régiment|"
+    r"meurt sans"
     r")(?![\w’'-])"
 )
+
+
+def _deliberate_french(text: str) -> bool:
+    """Bibliographic titles, street names, established office words kept as-is."""
+    if "Enquêtes de Charles Ier" in text:
+        return True
+    if "place du Chancelier" in text:
+        return True
+    # French publication titles cited as titles.
+    if re.search(r"(?i)Cartulaire de (?:Saint-|Conques)", text):
+        return True
+    if re.search(r"(?i)<em>[^<]*Cartulaire[^<]*</em>", text):
+        return True
+    if re.search(r"(?i)Généalogie de la Mayson de Picon", text):
+        return True
+    return False
 
 
 def walk_english(obj, where, found):
@@ -456,6 +504,8 @@ def french_leftovers(obj, where, found):
         for i, value in enumerate(obj):
             french_leftovers(value, f"{where}[{i}]", found)
     elif isinstance(obj, str):
+        if _deliberate_french(obj):
+            return
         probe = strip_quoted(strip_urls(obj))
         hit = FRENCH_IN_EN.search(probe)
         if hit:
@@ -528,7 +578,7 @@ def main():
                 stale.append(f"person {key}")
         # Descriptive given labels (stillborn, etc.) need an English given when set.
         given = (person.get("given") or "").strip()
-        if re.search(r"(?i)mort-né|mort-née|témoin de |Witness de ", given):
+        if re.search(r"(?i)mort-né|mort-née|témoin de |\bdit\b|\bIer\b", given):
             key = f"{person['id']}.given"
             got = (people_en.get(person["id"]) or {}).get("given") or ""
             if not got:

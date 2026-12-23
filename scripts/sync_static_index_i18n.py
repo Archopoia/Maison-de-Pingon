@@ -27,11 +27,13 @@ PEOPLE_EN = ROOT / "locales" / "en" / "people.json"
 HASHES = ROOT / "locales" / "en" / "hashes.json"
 
 
-# French date fragments that must not leak into the English meta line.
+# French date / place fragments that must not leak into the English meta line.
 _DATE_FR = (
     ("après ", "after "),
     ("avant ", "before "),
     ("vers ", "about "),
+    ("mort enfant", "died in childhood"),
+    ("mort jeune", "died young"),
     ("janvier", "January"),
     ("février", "February"),
     ("fevrier", "February"),
@@ -50,11 +52,24 @@ _DATE_FR = (
     ("1er ", "1st "),
 )
 
+_PLACE_FR = (
+    (", puis ", ", then "),
+    (" puis ", " then "),
+    (" et ", " and "),
+)
+
 
 def en_date_fragment(s: str) -> str:
     out = (s or "").strip()
     for fr, en in _DATE_FR:
         out = re.sub(re.escape(fr), en, out, flags=re.IGNORECASE)
+    return out
+
+
+def en_place_fragment(s: str) -> str:
+    out = (s or "").strip()
+    for fr, en in _PLACE_FR:
+        out = out.replace(fr, en)
     return out
 
 
@@ -73,18 +88,29 @@ def dates(person: dict, *, english: bool = False) -> str:
     return ""
 
 
-def en_display_name(person: dict) -> str:
-    """Translate descriptive labels (stillborn, etc.); keep real forenames."""
-    given = (person.get("given") or "").strip()
+def en_display_name(person: dict, people_en: dict | None = None) -> str:
+    """Translate descriptive labels; prefer people.json given when present."""
+    pid = person.get("id") or ""
+    pe = (people_en or {}).get(pid) or {}
+    if pe.get("given"):
+        given_en = pe["given"].strip()
+    else:
+        given_en = (person.get("given") or "").strip()
+        given_en = re.sub(r"(?i)^fille mort-née\b", "Stillborn daughter", given_en)
+        given_en = re.sub(r"(?i)^fils mort-né\b", "Stillborn son", given_en)
+        given_en = re.sub(r"(?i)^enfant mort-né\b", "Stillborn child", given_en)
+        given_en = re.sub(r"(?i)^enfant mort-née\b", "Stillborn child", given_en)
+        given_en = re.sub(r"\bIer\b", "I", given_en)
+        given_en = re.sub(r"\bdit\b", "called", given_en)
     particle = (person.get("particle") or "").strip()
-    family = (person.get("family") or "").strip()
-    given_en = given
-    given_en = re.sub(r"(?i)^fille mort-née\b", "Stillborn daughter", given_en)
-    given_en = re.sub(r"(?i)^fils mort-né\b", "Stillborn son", given_en)
-    given_en = re.sub(r"(?i)^enfant mort-né\b", "Stillborn child", given_en)
-    given_en = re.sub(r"(?i)^enfant mort-née\b", "Stillborn child", given_en)
-    fam = " ".join(p for p in (particle, family) if p)
-    return " ".join(p for p in (given_en, fam) if p) or person.get("id", "")
+    family_name = (person.get("family") or "").strip()
+    already = bool(
+        family_name and given_en.lower().endswith(family_name.lower())
+    )
+    fam = " ".join(p for p in (particle, family_name) if p)
+    if already:
+        return given_en or pid
+    return " ".join(p for p in (given_en, fam) if p) or pid
 
 
 def put(catalog: dict, hashes: dict, fr: str, en: str) -> bool:
@@ -127,11 +153,12 @@ def main() -> int:
     for person in family["people"]:
         pid = person["id"]
         pe = people_en.get(pid) or {}
-        place = (person.get("place") or "").strip()
+        place_fr = (person.get("place") or "").strip()
+        place_en = en_place_fragment(place_fr)
         occ_fr = (person.get("occupation") or "").strip()
         occ_en = (pe.get("occupation") or "").strip() or occ_fr
-        meta_fr_bits = [b for b in (dates(person), place, occ_fr) if b]
-        meta_en_bits = [b for b in (dates(person, english=True), place, occ_en) if b]
+        meta_fr_bits = [b for b in (dates(person), place_fr, occ_fr) if b]
+        meta_en_bits = [b for b in (dates(person, english=True), place_en, occ_en) if b]
         if meta_fr_bits:
             if put(html_en, hashes, " · ".join(meta_fr_bits), " · ".join(meta_en_bits)):
                 added += 1
@@ -149,7 +176,7 @@ def main() -> int:
         if fam:
             display_fr_bits.append(" ".join(fam))
         display_fr = " ".join(display_fr_bits) or pid
-        display_en = en_display_name(person)
+        display_en = en_display_name(person, people_en)
         link_fr = f'<a href="arbre.html#{pid}">{html.escape(display_fr)}</a>'
         link_en = f'<a href="arbre.html#{pid}">{html.escape(display_en)}</a>'
 
