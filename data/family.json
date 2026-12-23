@@ -5967,7 +5967,7 @@
       "sex": "M",
       "branch": "savoy-tradition",
       "occupation": "Chevalier, citoyen d’Aix (1225) - tête de la généalogie de la maison",
-      "summary": "Henry de Pingon est le premier ancêtre de la généalogie de la maison, pièce 27-23. Chevalier, citoyen d’Aix en 1225, il épouse Catherine d’Oraison, fille de Guillaume d’Oraison, par contrat dotal passé à Aix le 23 juillet 1239. Il teste en octobre 1253. Il eut quatre fils et une fille : Nicolas, Louis, Alexandre, Jacques et Artaude. Ses armes sont d’azur à une fasce d’or ; cimier, un cerf issant ; devise, Soli Deo Gloria. Il est la tête de l’arbre qu’Emmanuel-Philibert et la maison défendent, et que l’arrêt de 1779 et les chevaliers de Malte tiennent encore au XVIIIᵉ siècle.\n\nLe mémoire, au feuillet 175, l’écrit en propres mots : Henry de Pingon, chevalier et citoyen d’Aix, en 1225, d’azur à une fasce d’or. L’arrêt de Turin du 19 janvier 1779 confirme cette souche et les armes.\n\nDu vivant d’Henry, les chartes aixoises nomment déjà le même nom sous d’autres formes : le 16 juin 1244, à Aix, dans la maison de l’avocat Valentin, la liste des témoins porte « fratris stephani . bertrandi . de picono » ; en 1246, Bertrand de Pigone, chanoine, signe encore dans le cartulaire de Saint-Victor. Le 24 septembre 1256, trois ans après le testament rapporté, Pierre de Pigon est nommé syndic d’Aix. Ces actes contemporains prouvent l’existence du nom à Aix au XIIIᵉ siècle ; ils ne disent pas le lien de parenté avec Henry.\n\nLes actes provençaux écrivent le nom sous plusieurs formes : de Picono, de Pigone, de Pigon, de Pigono, Picono, Pigon, Pingon. Ces graphies, avec g ou c et avec ou sans n, appartiennent à la même maison. Les armes qu’Emmanuel-Philibert voit à Aix en 1560 sont d’azur à une fasce d’or ; les pointes d’argent sont ajoutées ensuite par la branche savoisienne.\n\nAutour de lui, à Aix et en Haute-Provence, la maison se lit dans les mêmes années : Bertrand de Picono, témoin en 1244, puis Bertrand de Pigone, chanoine en 1246 ; Pierre de Pigon, syndic d’Aix en 1256 et encore premier syndic en 1265 ; Guillaume Piconi, prieur de Saint-André-du-Roc à Castellane en 1260 ; Li Picont, tenanciers de vignes à Saint-Maximin en 1252. Une génération plus tard, Adelasia de Pigone, nourrice des princes angevins, tient un four en fief à Aix (1303). En Piémont, où son fils Jacques s’établit à Chieri en 1275, Michael Pinzonus et Ballada Pinzonus siègent déjà au conseil de la commune.",
+      "summary": "Henry de Pingon est le premier ancêtre de la généalogie de la maison, pièce 27-23. Chevalier, citoyen d’Aix en 1225, il épouse Catherine d’Oraison, fille de Guillaume d’Oraison, par contrat dotal passé à Aix le 23 juillet 1239. Il teste en octobre 1253. Il eut quatre fils et une fille : Nicolas, Louis, Alexandre, Jacques et Artaude. Ses armes sont d’azur à une fasce d’or ; cimier, un cerf issant ; devise, Soli Deo Gloria. Il est la tête de l’arbre qu’Emmanuel-Philibert et la maison défendent, et que l’arrêt de 1779 et les chevaliers de Malte tiennent encore au XVIIIᵉ siècle.\n\nLe mémoire, au feuillet 175, l’écrit en propres mots : Henry de Pingon, chevalier et citoyen d’Aix, en 1225, d’azur à une fasce d’or. L’arrêt de Turin du 19 janvier 1779 confirme cette souche et les armes.\n\nDu vivant d’Henry, les chartes aixoises nomment déjà le même nom sous d’autres formes : le 16 juin 1244, à Aix, dans la maison de l’avocat Valentin, la liste des témoins porte « fratris stephani . bertrandi . de picono » ; en 1246, Bertrand de Pigone, chanoine, signe encore dans le cartulaire de Saint-Victor. Le 24 septembre 1256, trois ans après le testament rapporté, Pierre de Pigon est nommé syndic d’Aix. Ces actes contemporains montrent la maison à Aix du vivant même d’Henry.\n\nLes actes provençaux écrivent le nom sous plusieurs formes : de Picono, de Pigone, de Pigon, de Pigono, Picono, Pigon, Pingon. Ces graphies, avec g ou c et avec ou sans n, appartiennent à la même maison. Les armes qu’Emmanuel-Philibert voit à Aix en 1560 sont d’azur à une fasce d’or ; les pointes d’argent sont ajoutées ensuite par la branche savoisienne.\n\nAutour de lui, à Aix et en Haute-Provence, la maison se lit dans les mêmes années : Bertrand de Picono, témoin en 1244, puis Bertrand de Pigone, chanoine en 1246 ; Pierre de Pigon, syndic d’Aix en 1256 et encore premier syndic en 1265 ; Guillaume Piconi, prieur de Saint-André-du-Roc à Castellane en 1260 ; Li Picont, tenanciers de vignes à Saint-Maximin en 1252. Une génération plus tard, Adelasia de Pigone, nourrice des princes angevins, tient un four en fief à Aix (1303). En Piémont, où son fils Jacques s’établit à Chieri en 1275, Michael Pinzonus et Ballada Pinzonus siègent déjà au conseil de la commune.",
       "tags": [
         "souche",
         "tradition 27-23",
@@ -6025,8 +6025,7 @@
         "louis-religieux-henry",
         "alexandre-fils-henry",
         "jacques-pingon-chieri-1275",
-        "artaude-fille-henry",
-        "adelasia-de-pigone-1280"
+        "artaude-fille-henry"
       ],
       "parents": [],
       "parentLinks": [],
@@ -24785,18 +24784,10 @@
     {
       "birth": "",
       "death": "",
-      "parents": [
-        "henry-aix-1225"
-      ],
+      "parents": [],
       "spouses": [],
       "children": [],
-      "parentLinks": [
-        {
-          "id": "henry-aix-1225",
-          "status": "tradition",
-          "source": "Même maison de Pigone / Pingon d’Aix ; Camera, Annali ; nourrice des fils de Charles II."
-        }
-      ],
+      "parentLinks": [],
       "sources": [
         {
           "label": "Camera, Annali delle Due Sicilie, t. II",
@@ -24932,9 +24923,7 @@
       "death": "",
       "parents": [],
       "spouses": [],
-      "children": [
-        "ballada-pinzonus-chieri-1273"
-      ],
+      "children": [],
       "parentLinks": [],
       "sources": [
         {
@@ -24973,18 +24962,10 @@
     {
       "birth": "",
       "death": "",
-      "parents": [
-        "michael-pinzonus-chieri-1192"
-      ],
+      "parents": [],
       "spouses": [],
       "children": [],
-      "parentLinks": [
-        {
-          "id": "michael-pinzonus-chieri-1192",
-          "status": "tradition",
-          "source": "Même commune de Chieri, mêmes formes Pinzonus / Pinconus ; Codex Astensis t. II."
-        }
-      ],
+      "parentLinks": [],
       "sources": [
         {
           "label": "Codex Astensis, t. II, nos 267, 269, 270",
@@ -27749,6 +27730,28 @@
       "status": "kinship",
       "edgeLabel": "Var",
       "source": "Bertrand de Pigone, chanoine près de Pignans (1246) ; Li Picont à Saint-Maximin (1252)."
+    },
+    {
+      "id": "tie-henry-adelasia",
+      "kind": "kinship",
+      "label": "Maison d’Aix, XIIIᵉ–XIVᵉ s.",
+      "from": "henry-aix-1225",
+      "to": "adelasia-de-pigone-1280",
+      "edge": true,
+      "status": "kinship",
+      "edgeLabel": "Aix",
+      "source": "Adelasia de Pigone, nourrice angevine et feudataire à Aix (c. 1280–1303) ; même maison de Pigone / Pingon qu’Henry."
+    },
+    {
+      "id": "tie-michael-ballada",
+      "kind": "kinship",
+      "label": "Pinzonus à Chieri",
+      "from": "michael-pinzonus-chieri-1192",
+      "to": "ballada-pinzonus-chieri-1273",
+      "edge": true,
+      "status": "kinship",
+      "edgeLabel": "Chieri",
+      "source": "Michael Pinzonus, juré de Chieri (1192–1199) ; Ballada Pinzonus, conseiller de Chieri (1273) ; mêmes formes Pinzonus / Pinconus."
     }
   ],
   "armsCatalog": {

@@ -8,6 +8,12 @@
 - Chapitres [`#aix-xiiie`](../../chapitres.html#aix-xiiie) · [`#guyenne-picon`](../../chapitres.html#guyenne-picon) · [`#piemont-pinzonus`](../../chapitres.html#piemont-pinzonus) · arbre du nom (Pinzonus, Pinconus, de Pico, de Picone, de Pigono, de Pingono).
 - Arbre : enrichissement Henry (tags, layoutYear, résumé) ; 16 fiches nouvelles ; ponts kinship ; branche `piemont-pinzonus`.
 
+## Correction 23 XII 2026 (après revue)
+
+- `adelasia-de-pigone-1280` : retirée des enfants d’Henry (le mémoire donne quatre fils et Artaude) ; parents/parentLinks vidés ; pont kinship `tie-henry-adelasia`.
+- `ballada-pinzonus-chieri-1273` : plus d’enfant de Michael ; pont kinship `tie-michael-ballada` (ponts vers Jacques conservés).
+- Résumé Henry : phrase « ils ne disent pas… » remplacée par l’affirmation que les actes contemporains montrent la maison à Aix du vivant d’Henry.
+
 ## Déjà présents (enrichis, pas dupliqués)
 
 Grimoardus de Pigon 1076 ; Willelmus / Arnaldus Grimoardi ; Grimoardus de Pico 1274 (= Grimoart 1265) ; seigneur de Picon / R. de Gavaudun ; Guiraut / Géraud 1342 ; Bernat 1351 ; Bertrand Picono 1244 ; Pierre consul 1255 ; Guillelmus Picono 1256 ; Jacques Chieri 1275.
