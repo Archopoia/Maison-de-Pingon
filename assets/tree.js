@@ -579,6 +579,65 @@ if (!hit || !hit.href) return label;
     return !!person && !isPingon(person);
   }
 
+  function armsCatalog() {
+    return (data && data.armsCatalog) || {};
+  }
+
+  function armsEntries(person) {
+    const ids = (person && person.arms) || [];
+    if (!ids.length) return [];
+    const cat = armsCatalog();
+    return ids
+      .map((id) => {
+        const row = cat[id];
+        if (!row || !row.src) return null;
+        return { id, ...row };
+      })
+      .filter(Boolean);
+  }
+
+  function armsCaption(entry) {
+    if (!entry) return "";
+    const label = inEnglish() ? entry.labelEn || entry.label || "" : entry.label || "";
+    const blazon = inEnglish() ? entry.blazonEn || entry.blazon || "" : entry.blazon || "";
+    return [label, blazon].filter(Boolean).join(" · ");
+  }
+
+  function armsCardHtml(person) {
+    const entries = armsEntries(person);
+    if (!entries.length) return "";
+    const imgs = entries
+      .slice(0, 2)
+      .map((entry) => {
+        const alt = escapeHtml(armsCaption(entry) || entry.label || tr("Armoiries"));
+        return `<img class="card-arms-img" src="${escapeHtml(entry.src)}" alt="${alt}" title="${alt}" width="18" height="20" loading="lazy" decoding="async" draggable="false" />`;
+      })
+      .join("");
+    return `<span class="card-arms" aria-hidden="true">${imgs}</span>`;
+  }
+
+  function armsDrawerHtml(person) {
+    const entries = armsEntries(person);
+    if (!entries.length) return "";
+    const figs = entries
+      .map((entry) => {
+        const label = inEnglish() ? entry.labelEn || entry.label || "" : entry.label || "";
+        const blazon = inEnglish() ? entry.blazonEn || entry.blazon || "" : entry.blazon || "";
+        const note = entry.note ? `<span class="arms-note">${escapeHtml(tr(entry.note))}</span>` : "";
+        const alt = escapeHtml(label || tr("Armoiries"));
+        return `<figure class="drawer-arms-fig">
+          <img src="${escapeHtml(entry.src)}" alt="${alt}" loading="lazy" decoding="async" />
+          <figcaption>
+            <strong>${escapeHtml(label)}</strong>
+            ${blazon ? `<span class="arms-blazon">${escapeHtml(blazon)}</span>` : ""}
+            ${note}
+          </figcaption>
+        </figure>`;
+      })
+      .join("");
+    return `<p class="section-title">${escapeHtml(tr("Armoiries"))}</p><div class="drawer-arms">${figs}</div>`;
+  }
+
   function marriagesOf(p) {
     const out = [];
     for (const union of audit().unions || []) {
@@ -1688,6 +1747,7 @@ if (!hit || !hit.href) return label;
     if (person.allieNotable) btn.classList.add("is-ally-notable");
     /* Full house line (Ligne directe / SPINE): invert fill and text. Spouses and kin stay normal. */
     if (role === "primary" && SPINE.includes(person.id)) btn.classList.add("is-spine");
+    if (((person.arms || []).length) > 1) btn.classList.add("has-dual-arms");
     btn.dataset.id = person.id;
     btn.dataset.role = role;
     btn.dataset.branch = person.branch;
@@ -1703,7 +1763,7 @@ if (!hit || !hit.href) return label;
     else if (marks.includes("arret-nomme")) bits.push(`<span class="seal" title="Nommé dans l’arrêt de 1779">1779</span>`);
     if (marks.includes("preuve")) bits.push(`<span class="seal seal-preuve" title="Preuve de noblesse">preuve</span>`);
     const seal = bits.join("");
-    btn.innerHTML = `<span class="year-flag">${seal}${escapeHtml(tr(flag))}</span><span class="name">${escapeHtml(displayName(person))}</span>`;
+    btn.innerHTML = `${armsCardHtml(person)}<span class="year-flag">${seal}${escapeHtml(tr(flag))}</span><span class="name">${escapeHtml(displayName(person))}</span>`;
     btn.addEventListener("click", (ev) => {
       ev.stopPropagation();
       selectPerson(person.id, true);
@@ -2458,6 +2518,7 @@ if (!hit || !hit.href) return label;
         ${(p.tags || []).map((tag) => `<span class="pill">${escapeHtml(readableLabel(tag))}</span>`).join("")}
         ${""}
       </div>
+      ${armsDrawerHtml(p)}
       <p class="section-title">${escapeHtml(tr("Faits datés"))}</p>
       <table class="facts"><thead><tr><th>${escapeHtml(tr("Fait"))}</th><th>${escapeHtml(tr("Date"))}</th><th>${escapeHtml(tr("Lieu"))}</th><th>${escapeHtml(tr("Source"))}</th></tr></thead><tbody>${facts}</tbody></table>
       ${conflictHtml}

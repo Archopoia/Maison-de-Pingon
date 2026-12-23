@@ -239,6 +239,9 @@
       ],
       "marks": [
         "arret"
+      ],
+      "arms": [
+        "pingon-pleines"
       ]
     },
     {
@@ -276,6 +279,9 @@
       ],
       "marks": [
         "arret"
+      ],
+      "arms": [
+        "pingon-pleines"
       ]
     },
     {
@@ -334,6 +340,9 @@
       ],
       "marks": [
         "arret"
+      ],
+      "arms": [
+        "pingon-pleines"
       ]
     },
     {
@@ -412,6 +421,9 @@
       ],
       "marks": [
         "arret"
+      ],
+      "arms": [
+        "pingon-pleines"
       ]
     },
     {
@@ -458,6 +470,9 @@
           "status": "acte",
           "source": "Répertoire des protocoles ducaux, Prot. 77 f. 405, 14 août 1433 : les fils notaires Pietro et Antonio authentifient à la place de leur père Giovannetto. Prot. 76 ff. 168–185, 1451 : paiement au frère Antonio Pingon."
         }
+      ],
+      "arms": [
+        "pingon-pleines"
       ]
     },
     {
@@ -496,7 +511,10 @@
         },
         "Visite de 1655, AD Rhône 1G51 : « Mrs de St Paul de Lyon »"
       ],
-      "parentLinks": []
+      "parentLinks": [],
+      "arms": [
+        "pingon-pleines"
+      ]
     },
     {
       "id": "humbert-poncin",
@@ -570,6 +588,9 @@
           "edgeLabel": "tradition familiale",
           "source": "Prot. 76 f. 293, 1451 : Humbert, notaire, reçoit les protocoles de son frère Antoine, défunt. Prot. 77 f. 405, 1433 : Antoine est fils du notaire Jean. La filiation Humbert–Jean se lit de ces deux notices. Elle n’est pas une phrase unique « fils de Jean »."
         }
+      ],
+      "arms": [
+        "pingon-pleines"
       ]
     },
     {
@@ -609,7 +630,10 @@
         "Mugnier, Généalogies de la famille de Montfort, 1893, extrait, Amédée de Poncin",
         "Mémoire 27-23 : pas de notaire Amédée. L’Amed du mémoire est le chevalier de Rhodes."
       ],
-      "parentLinks": []
+      "parentLinks": [],
+      "arms": [
+        "pingon-pleines"
+      ]
     },
     {
       "id": "symond-pingon-1465",
@@ -672,6 +696,9 @@
           "status": "tradition",
           "source": "Mémoire 27-23, f. 181v : Symond, fils de Christophle et de Jeanne Bolomier, mariés le 5 novembre 1406."
         }
+      ],
+      "arms": [
+        "pingon-pleines"
       ]
     },
     {
@@ -716,6 +743,10 @@
           "source": "Mémoire 27-23, f. 181v : Christophle, fils de Pierre et de Pernette d’Orlyé.",
           "edgeLabel": "mémoire familial, vers 1660"
         }
+      ],
+      "arms": [
+        "pingon-aix",
+        "oraison"
       ]
     },
     {
@@ -796,6 +827,9 @@
           "status": "tradition",
           "source": "Montpellier, BIU médecine, H 97, pièce 27-23, mémoire de la maison de Cusy envoyé à Guichenon, vers 1660"
         }
+      ],
+      "arms": [
+        "pingon-aix"
       ]
     },
     {
@@ -841,6 +875,9 @@
       ],
       "marks": [
         "arret"
+      ],
+      "arms": [
+        "pingon-pleines"
       ]
     },
     {
@@ -918,6 +955,9 @@
       "parentLinks": [],
       "marks": [
         "arret-nomme"
+      ],
+      "arms": [
+        "pingon-pleines"
       ]
     },
     {
@@ -951,7 +991,10 @@
       "sources": [
         "AD Rhône 1E2328 inventaire"
       ],
-      "parentLinks": []
+      "parentLinks": [],
+      "arms": [
+        "pingon-pleines"
+      ]
     },
     {
       "id": "francoise-leschenard",
@@ -1025,6 +1068,9 @@
           "status": "acte",
           "source": "Inventaire 1E2328 : même extrait, mère Françoise Leschenard"
         }
+      ],
+      "arms": [
+        "pingon-pleines"
       ]
     },
     {
@@ -1054,7 +1100,10 @@
       "parentLinks": [],
       "dateDisplay": "† avant 1635",
       "dateNote": "L’acte du 26 janvier 1635 le nomme feu noble Claude de Pingon d’Aranc, père de Benoît. Archives du Rhône, 1E2328, pièce 4.",
-      "layoutYear": 1605
+      "layoutYear": 1605,
+      "arms": [
+        "pingon-pleines"
+      ]
     },
     {
       "id": "benoit-aranc",
@@ -1089,7 +1138,10 @@
       ],
       "dateDisplay": "26 janvier 1635",
       "dateNote": "Vente reçue le 26 janvier 1635 à Aranc, dans sa maison, par le notaire royal Rival. Copie certifiée à Lyon le 6 octobre 1782. Archives du Rhône, 1E2328, pièce 4.",
-      "layoutYear": 1635
+      "layoutYear": 1635,
+      "arms": [
+        "pingon-pleines"
+      ]
     },
     {
       "id": "claude-francois-pingon-1655",
@@ -1121,7 +1173,10 @@
       "parentLinks": [],
       "dateDisplay": "attesté le 30 août 1655",
       "dateNote": "Visite de Camille de Neuville, Archives du Rhône, 1G51, folios 82v–84. Le registre écrit Haranc. L’index porte Harane.",
-      "layoutYear": 1655
+      "layoutYear": 1655,
+      "arms": [
+        "pingon-pleines"
+      ]
     },
     {
       "id": "hiacynthe-sallenoves",
@@ -1213,6 +1268,9 @@
           "status": "arret",
           "source": "Moréri, 1759, et les preuves de Malte 48H96/09 : même fratrie, mère Gabrielle-Madeleine d’Arestel."
         }
+      ],
+      "arms": [
+        "pingon-pleines"
       ]
     },
     {
@@ -1289,6 +1347,9 @@
       ],
       "marks": [
         "preuve"
+      ],
+      "arms": [
+        "pingon-pleines"
       ]
     },
     {
@@ -1439,6 +1500,9 @@
       ],
       "marks": [
         "arret"
+      ],
+      "arms": [
+        "pingon-pleines"
       ]
     },
     {
@@ -1492,6 +1556,9 @@
           "status": "acte",
           "source": "Baptême à Lochieu, 3 juin 1674. Les preuves de Malte, 48H96/09, nomment l’ayeule paternelle Marie de Darmassière."
         }
+      ],
+      "arms": [
+        "pingon-pleines"
       ]
     },
     {
@@ -1541,7 +1608,10 @@
           "source": "Mêmes arbres : fils d’Anne Jasseron"
         }
       ],
-      "particle": "[de]"
+      "particle": "[de]",
+      "arms": [
+        "pingon-pleines"
+      ]
     },
     {
       "id": "paul-alexis",
@@ -1579,7 +1649,10 @@
       "sources": [
         "Faure David-Nillet (convoi d’Alexis, 1764)"
       ],
-      "particle": "[de]"
+      "particle": "[de]",
+      "arms": [
+        "pingon-pleines"
+      ]
     },
     {
       "id": "joseph-mollie",
@@ -1630,7 +1703,10 @@
           "source": "Arbres Lucile et Dubreuil : mère Anne Galeroz Jasseron. Faust ne le rattache pas"
         }
       ],
-      "particle": "[de]"
+      "particle": "[de]",
+      "arms": [
+        "pingon-pleines"
+      ]
     },
     {
       "id": "claude-francois-1732",
@@ -1667,7 +1743,10 @@
           "source": "Arbre Dubreuil : fils de Thérèse Mollie"
         }
       ],
-      "particle": "[de]"
+      "particle": "[de]",
+      "arms": [
+        "pingon-pleines"
+      ]
     },
     {
       "id": "andre-1735",
@@ -1704,7 +1783,10 @@
           "source": "Arbre Dubreuil : fils de Thérèse Mollie"
         }
       ],
-      "particle": "[de]"
+      "particle": "[de]",
+      "arms": [
+        "pingon-pleines"
+      ]
     },
     {
       "id": "therese-mollie",
@@ -1788,6 +1870,9 @@
           "status": "collige",
           "source": "Arbre Dubreuil : fils de Thérèse Mollie. Le mariage de 1725 à Vieu est cité, l’acte n’a pas été revu"
         }
+      ],
+      "arms": [
+        "pingon-pleines"
       ]
     },
     {
@@ -1827,7 +1912,10 @@
           "source": "Faure David-Nillet : mère Cattin. L’acte de 1789 nomme Suzanne Geneviève Cattin comme mère d’Augustin, pas d’Antoine François"
         }
       ],
-      "particle": "[de]"
+      "particle": "[de]",
+      "arms": [
+        "pingon-pleines"
+      ]
     },
     {
       "id": "suzanne-cattin",
@@ -1920,6 +2008,9 @@
           "status": "acte",
           "source": "Même acte : « damoiselle Suzanne Geneviève Cattin »"
         }
+      ],
+      "arms": [
+        "pingon-pleines"
       ]
     },
     {
@@ -1970,6 +2061,9 @@
           "status": "collige",
           "source": "L’arbre de Faust et la requête de 1906 nomment Besson"
         }
+      ],
+      "arms": [
+        "pingon-pleines"
       ]
     },
     {
@@ -2007,6 +2101,9 @@
       ],
       "sources": [
         "Requête Belley 9 V 1906"
+      ],
+      "arms": [
+        "pingon-pleines"
       ]
     },
     {
@@ -2047,7 +2144,10 @@
         "Requête Belley 9 V 1906",
         "Noticia, fiche Pingon"
       ],
-      "particle": "[de]"
+      "particle": "[de]",
+      "arms": [
+        "pingon-pleines"
+      ]
     },
     {
       "id": "rosalie-bulliod",
@@ -2131,7 +2231,10 @@
         "Requête Belley 9 V 1906",
         "Noticia, fiche Pingon"
       ],
-      "particle": "[de]"
+      "particle": "[de]",
+      "arms": [
+        "pingon-pleines"
+      ]
     },
     {
       "id": "henriette-brunet",
@@ -2213,7 +2316,10 @@
         "Noticia, fiche Pingon",
         "Requête Belley 9 V 1906"
       ],
-      "particle": "[de]"
+      "particle": "[de]",
+      "arms": [
+        "pingon-pleines"
+      ]
     },
     {
       "id": "jean-julien",
@@ -2259,6 +2365,9 @@
           "status": "acte",
           "source": "Même requête : mère Henriette Brunet"
         }
+      ],
+      "arms": [
+        "pingon-pleines"
       ]
     },
     {
@@ -2300,7 +2409,10 @@
           "source": "Geneanet lucile1950 : Clément, fils de Jean Aimé Élysée et de Jeanne Marie Célestine Mathieu"
         }
       ],
-      "particle": "[de]"
+      "particle": "[de]",
+      "arms": [
+        "pingon-pleines"
+      ]
     },
     {
       "id": "pierre-joseph",
@@ -2431,6 +2543,9 @@
           "status": "collige",
           "source": "Geneanet lucile1950 : Pierre-Joseph, fils de Clément et de Marie Jeanne Deloble"
         }
+      ],
+      "arms": [
+        "pingon-pleines"
       ]
     },
     {
@@ -2462,6 +2577,9 @@
           "status": "tradition",
           "source": "Fiche familiale : fils de Pierre-Joseph."
         }
+      ],
+      "arms": [
+        "pingon-pleines"
       ]
     },
     {
@@ -2513,6 +2631,9 @@
           "status": "tradition",
           "source": "Fiche familiale : fils de Pierre-Joseph, janvier 1952."
         }
+      ],
+      "arms": [
+        "pingon-pleines"
       ]
     },
     {
@@ -2551,6 +2672,9 @@
           "status": "tradition",
           "source": "Fiche familiale : fille de Pierre."
         }
+      ],
+      "arms": [
+        "pingon-pleines"
       ]
     },
     {
@@ -2589,6 +2713,9 @@
           "status": "tradition",
           "source": "Fiche familiale : fille de Pierre."
         }
+      ],
+      "arms": [
+        "pingon-pleines"
       ]
     },
     {
@@ -2666,6 +2793,9 @@
           "status": "tradition",
           "source": "Fiche familiale : fils de Pierre-Joseph, né à Annecy le 7 janvier 1952."
         }
+      ],
+      "arms": [
+        "pingon-pleines"
       ]
     },
     {
@@ -2699,6 +2829,9 @@
           "status": "tradition",
           "source": "Fiche familiale : fille de Jean."
         }
+      ],
+      "arms": [
+        "pingon-pleines"
       ]
     },
     {
@@ -2732,6 +2865,9 @@
           "status": "tradition",
           "source": "Fiche familiale : fils de Jean."
         }
+      ],
+      "arms": [
+        "pingon-pleines"
       ]
     },
     {
@@ -2765,6 +2901,9 @@
           "status": "tradition",
           "source": "Fiche familiale : fils de Jean."
         }
+      ],
+      "arms": [
+        "pingon-pleines"
       ]
     },
     {
@@ -2847,6 +2986,9 @@
           "status": "tradition",
           "source": "Fiche familiale : fils de Jean, né en 1996."
         }
+      ],
+      "arms": [
+        "pingon-pleines"
       ]
     },
     {
@@ -2926,6 +3068,9 @@
           "note": "Président et directeur général ; société de remontées mécaniques.",
           "url": "https://www.pappers.fr/entreprise/transcable-sa-327120903"
         }
+      ],
+      "arms": [
+        "pingon-pleines"
       ]
     },
     {
@@ -2978,6 +3123,9 @@
           "url": "https://gw.geneanet.org/lucile1950?n=pingon&p=colette+marie",
           "kind": "geneanet"
         }
+      ],
+      "arms": [
+        "pingon-pleines"
       ]
     },
     {
@@ -3209,7 +3357,10 @@
       "family": "Pingon",
       "layoutYear": 1948,
       "dateDisplay": "vers 1950",
-      "dateNote": "Fille de Maurice. Pas de millésime propre sur Geneanet ; placée avant Pascal (1959) pour la lisibilité de l'arbre."
+      "dateNote": "Fille de Maurice. Pas de millésime propre sur Geneanet ; placée avant Pascal (1959) pour la lisibilité de l'arbre.",
+      "arms": [
+        "pingon-pleines"
+      ]
     },
     {
       "birth": "",
@@ -3449,6 +3600,9 @@
           "note": "Co-gérance ; conseil en montage et réalisation de projets immobiliers et hôteliers.",
           "url": "https://www.pappers.fr/entreprise/ppingon-conseil-488922402"
         }
+      ],
+      "arms": [
+        "pingon-pleines"
       ]
     },
     {
@@ -3515,6 +3669,9 @@
           "note": "Co-gérant avec Pascal de Pingon depuis 2021.",
           "url": "https://www.pappers.fr/entreprise/ppingon-conseil-488922402"
         }
+      ],
+      "arms": [
+        "pingon-pleines"
       ]
     },
     {
@@ -3591,6 +3748,9 @@
       ],
       "marks": [
         "arret"
+      ],
+      "arms": [
+        "pingon-pleines"
       ]
     },
     {
@@ -3728,6 +3888,9 @@
           "status": "tradition",
           "source": "Treccani DBI : Françoise de Chabeu, mère des enfants du second lit de Louis II"
         }
+      ],
+      "arms": [
+        "pingon-luyrieu"
       ]
     },
     {
@@ -3792,6 +3955,9 @@
           "status": "tradition",
           "source": "Melchionne, fille de Pierre de Luyrieu (AD Ain 25 B, 1602)"
         }
+      ],
+      "arms": [
+        "pingon-luyrieu"
       ]
     },
     {
@@ -4016,6 +4182,9 @@
         "Pingone",
         "Pingon",
         "de Pingon"
+      ],
+      "arms": [
+        "pingon-pleines"
       ]
     },
     {
@@ -4059,6 +4228,9 @@
           "status": "tradition",
           "source": "Wikipédia : Philiberte du Breul, épouse le 23 avril 1560"
         }
+      ],
+      "arms": [
+        "pingon-pleines"
       ]
     },
     {
@@ -4146,6 +4318,9 @@
           "status": "tradition",
           "source": "Treccani DBI : même fratrie, mère Françoise de Chabeu"
         }
+      ],
+      "arms": [
+        "pingon-pleines"
       ]
     },
     {
@@ -4219,6 +4394,9 @@
           "status": "tradition",
           "source": "Wikipédia : fils de Philiberte du Breul"
         }
+      ],
+      "arms": [
+        "pingon-bologna-beraud"
       ]
     },
     {
@@ -4267,6 +4445,9 @@
           "status": "tradition",
           "source": "Wikipédia : fille de Charlotte de Vautravers"
         }
+      ],
+      "arms": [
+        "pingon-pleines"
       ]
     },
     {
@@ -4314,6 +4495,9 @@
           "status": "tradition",
           "source": "Wikipédia : fils de Philiberte du Breul"
         }
+      ],
+      "arms": [
+        "pingon-pleines"
       ]
     },
     {
@@ -4374,6 +4558,9 @@
       "marks": [
         "arret-nomme",
         "preuve"
+      ],
+      "arms": [
+        "pingon-bologna-ce"
       ]
     },
     {
@@ -4421,6 +4608,9 @@
           "status": "tradition",
           "source": "Wikipédia : fille de Philiberte du Breul"
         }
+      ],
+      "arms": [
+        "pingon-pleines"
       ]
     },
     {
@@ -4468,6 +4658,9 @@
           "status": "tradition",
           "source": "Wikipédia : fille de Philiberte du Breul"
         }
+      ],
+      "arms": [
+        "pingon-pleines"
       ]
     },
     {
@@ -4513,6 +4706,9 @@
           "status": "tradition",
           "source": "Wikipédia : fille de Philiberte du Breul"
         }
+      ],
+      "arms": [
+        "pingon-pleines"
       ]
     },
     {
@@ -4670,6 +4866,9 @@
           "status": "tradition",
           "source": "Wikipédia : fils de Charlotte de Vautravers"
         }
+      ],
+      "arms": [
+        "pingon-pleines"
       ]
     },
     {
@@ -4790,6 +4989,9 @@
       ],
       "marks": [
         "arret"
+      ],
+      "arms": [
+        "pingon-pleines"
       ]
     },
     {
@@ -4839,7 +5041,10 @@
           "source": "Mêmes arbres : Anne Morrier, mère d’Étienne. Mariage de 1644 au contrat Rivat, non lu"
         }
       ],
-      "particle": "[de]"
+      "particle": "[de]",
+      "arms": [
+        "pingon-pleines"
+      ]
     },
     {
       "id": "jean-aranc-1644",
@@ -4869,7 +5074,10 @@
         "Geneanet"
       ],
       "parentLinks": [],
-      "particle": "[de]"
+      "particle": "[de]",
+      "arms": [
+        "pingon-pleines"
+      ]
     },
     {
       "id": "jean-pingon-1532",
@@ -4898,7 +5106,10 @@
       ],
       "parentLinks": [],
       "layoutYear": 1532,
-      "particle": "[de]"
+      "particle": "[de]",
+      "arms": [
+        "pingon-pleines"
+      ]
     },
     {
       "id": "jean-antoine-pingon",
@@ -4941,7 +5152,10 @@
           "source": "Arbres de Lucile et de Dubreuil : Jean, père de Jean-Antoine. Le contrat Rivat, Archives de l’Ain, 3 E 1774, est le mariage de 1644"
         }
       ],
-      "particle": "[de]"
+      "particle": "[de]",
+      "arms": [
+        "pingon-pleines"
+      ]
     },
     {
       "id": "anne-morrier",
@@ -5027,7 +5241,10 @@
           "source": "Arbre Dubreuil : fils d’Anne Morrier"
         }
       ],
-      "particle": "[de]"
+      "particle": "[de]",
+      "arms": [
+        "pingon-pleines"
+      ]
     },
     {
       "id": "joseph-1649",
@@ -5067,7 +5284,10 @@
           "source": "Arbre Dubreuil : fils d’Anne Morrier"
         }
       ],
-      "particle": "[de]"
+      "particle": "[de]",
+      "arms": [
+        "pingon-pleines"
+      ]
     },
     {
       "id": "antoine-1680",
@@ -5111,7 +5331,10 @@
           "source": "Arbre Dubreuil : frère de Claude, donc fils de Nalliod. Faure nomme le père, pas la mère"
         }
       ],
-      "particle": "[de]"
+      "particle": "[de]",
+      "arms": [
+        "pingon-pleines"
+      ]
     },
     {
       "id": "marie-savey",
@@ -5232,6 +5455,9 @@
       "marks": [
         "arret-nomme",
         "preuve"
+      ],
+      "arms": [
+        "pingon-pleines"
       ]
     },
     {
@@ -5329,7 +5555,10 @@
           "source": "Mêmes arbres : fils de Jeanne Antoinette Nalliod"
         }
       ],
-      "particle": "[de]"
+      "particle": "[de]",
+      "arms": [
+        "pingon-pleines"
+      ]
     },
     {
       "id": "anne-jasseron",
@@ -5460,7 +5689,10 @@
           "source": "Arbre Faust : fils de Louise Bied"
         }
       ],
-      "particle": "[de]"
+      "particle": "[de]",
+      "arms": [
+        "pingon-pleines"
+      ]
     },
     {
       "id": "jean-baptiste-cf",
@@ -5503,7 +5735,10 @@
           "source": "Arbre Faust : même fratrie"
         }
       ],
-      "particle": "[de]"
+      "particle": "[de]",
+      "arms": [
+        "pingon-pleines"
+      ]
     },
     {
       "id": "mamert-cf",
@@ -5543,7 +5778,10 @@
           "source": "Arbre Faust : même fratrie"
         }
       ],
-      "particle": "[de]"
+      "particle": "[de]",
+      "arms": [
+        "pingon-pleines"
+      ]
     },
     {
       "id": "marie-marguerite-cf",
@@ -5583,7 +5821,10 @@
           "source": "Arbre Faust : même fratrie"
         }
       ],
-      "particle": "[de]"
+      "particle": "[de]",
+      "arms": [
+        "pingon-pleines"
+      ]
     },
     {
       "id": "mamert-aug",
@@ -5621,7 +5862,10 @@
           "source": "Arbre Faust : fils d’Agathe"
         }
       ],
-      "particle": "[de]"
+      "particle": "[de]",
+      "arms": [
+        "pingon-pleines"
+      ]
     },
     {
       "id": "jean-claude-aug",
@@ -5659,7 +5903,10 @@
           "source": "Arbre Faust : fils d’Agathe"
         }
       ],
-      "particle": "[de]"
+      "particle": "[de]",
+      "arms": [
+        "pingon-pleines"
+      ]
     },
     {
       "id": "barbe-besson",
@@ -5774,6 +6021,9 @@
           "credit": "Armorial de France / tradition de la maison",
           "url": "https://armorialdefrance.org/famille/france/savoie/famille-de-pingon"
         }
+      ],
+      "arms": [
+        "pingon-aix"
       ]
     },
     {
@@ -5833,6 +6083,9 @@
           "credit": "Armorial (Oraison)",
           "url": "recherche.html?view=pieces#armes-oraison"
         }
+      ],
+      "arms": [
+        "oraison"
       ]
     },
     {
@@ -5891,6 +6144,9 @@
         "Pigon",
         "Pigono",
         "Picono"
+      ],
+      "arms": [
+        "pingon-aix"
       ]
     },
     {
@@ -5958,6 +6214,9 @@
         "Pigon",
         "Pingon",
         "Picono"
+      ],
+      "arms": [
+        "pingon-aix"
       ]
     },
     {
@@ -6008,6 +6267,9 @@
       ],
       "marks": [
         "arret"
+      ],
+      "arms": [
+        "pingon-aix"
       ]
     },
     {
@@ -6050,6 +6312,9 @@
       ],
       "marks": [
         "arret"
+      ],
+      "arms": [
+        "pingon-aix"
       ]
     },
     {
@@ -6093,6 +6358,9 @@
         "Pingon",
         "Pigono",
         "Pigon"
+      ],
+      "arms": [
+        "pingon-aix"
       ]
     },
     {
@@ -6148,6 +6416,9 @@
           "credit": "Arrêt de 1779",
           "url": "https://archive.org/details/VEAE082423"
         }
+      ],
+      "arms": [
+        "pingon-aix"
       ]
     },
     {
@@ -6188,6 +6459,9 @@
           "status": "tradition",
           "source": "Mémoire 27-23, ff. 176r–v, et questionnaire 27-21 : Jean, fils de Nicolas, lettres à Morges en 1295."
         }
+      ],
+      "arms": [
+        "pingon-aix"
       ]
     },
     {
@@ -6237,6 +6511,9 @@
       ],
       "marks": [
         "arret"
+      ],
+      "arms": [
+        "pingon-aix"
       ]
     },
     {
@@ -6275,7 +6552,10 @@
         }
       ],
       "dateNote": "Le mémoire le dit mort à Rhodes en 1463.",
-      "layoutYear": 1463
+      "layoutYear": 1463,
+      "arms": [
+        "pingon-aix"
+      ]
     },
     {
       "id": "nicol-malte-tradition",
@@ -6318,6 +6598,9 @@
           "status": "tradition",
           "source": "Mémoire 27-23, f. 183r : fils de Pierre et de Girarde du Boulor."
         }
+      ],
+      "arms": [
+        "pingon-aix"
       ]
     },
     {
@@ -6436,6 +6719,9 @@
           "status": "tradition",
           "source": "Preuves de Malte : Girarde du Rovenor, épouse de l’aïeul Pierre. Guichenon écrit Gérarde de Boulte. À Genève, la veuve de Pierre de Pingon est héritière de Guillaume de Boulo."
         }
+      ],
+      "arms": [
+        "pingon-pleines"
       ]
     },
     {
@@ -6577,6 +6863,9 @@
           "status": "tradition",
           "source": "Mémoire 27-23, f. 191v : Jacques-Sylvestre, fils d’Aymé et de Suzanne de Montmayeur."
         }
+      ],
+      "arms": [
+        "pingon-cusy-ecartele"
       ]
     },
     {
@@ -6672,6 +6961,9 @@
           "url": "https://lakeannecystory.com/the-story/chapter-six/",
           "kind": "article"
         }
+      ],
+      "arms": [
+        "pingon-pleines"
       ]
     },
     {
@@ -6725,6 +7017,9 @@
         "Pigono",
         "Pingon",
         "de Pigono"
+      ],
+      "arms": [
+        "pingon-aix"
       ]
     },
     {
@@ -6754,7 +7049,10 @@
       "children": [],
       "parentLinks": [],
       "layoutYear": 1500,
-      "particle": "[de]"
+      "particle": "[de]",
+      "arms": [
+        "pingon-aix"
+      ]
     },
     {
       "id": "claude-saint-romain-1778",
@@ -6784,7 +7082,10 @@
       "spouses": [],
       "children": [],
       "parentLinks": [],
-      "particle": "[de]"
+      "particle": "[de]",
+      "arms": [
+        "pingon-pleines"
+      ]
     },
     {
       "id": "charlotte-pingon-dole-1700",
@@ -6815,7 +7116,10 @@
       "spouses": [],
       "children": [],
       "parentLinks": [],
-      "particle": "[de]"
+      "particle": "[de]",
+      "arms": [
+        "pingon-pleines"
+      ]
     },
     {
       "id": "jeanne-pingon-falletans-1749",
@@ -6848,7 +7152,10 @@
       ],
       "children": [],
       "parentLinks": [],
-      "particle": "[de]"
+      "particle": "[de]",
+      "arms": [
+        "pingon-pleines"
+      ]
     },
     {
       "id": "louis-1828",
@@ -6882,7 +7189,10 @@
           "url": "https://archive.org/details/bub_gb_NDQ1AAAAQAAJ"
         }
       ],
-      "parentLinks": []
+      "parentLinks": [],
+      "arms": [
+        "pingon-pleines"
+      ]
     },
     {
       "id": "antoine-louis-pingon",
@@ -6961,6 +7271,9 @@
           "status": "tradition",
           "source": "Mémoire 27-23, f. 197v : fils de dame Melchionne de Luyrieu."
         }
+      ],
+      "arms": [
+        "pingon-pleines"
       ]
     },
     {
@@ -7062,6 +7375,9 @@
           "status": "tradition",
           "source": "Mémoire 27-23, f. 197v–198r : fils d’Isabelle d’Esprard."
         }
+      ],
+      "arms": [
+        "pingon-pleines"
       ]
     },
     {
@@ -7106,6 +7422,9 @@
           "status": "tradition",
           "source": "Mémoire 27-23, f. 197v–198r."
         }
+      ],
+      "arms": [
+        "pingon-pleines"
       ]
     },
     {
@@ -7150,6 +7469,9 @@
           "status": "tradition",
           "source": "Mémoire 27-23, f. 197v–198r."
         }
+      ],
+      "arms": [
+        "pingon-pleines"
       ]
     },
     {
@@ -7194,6 +7516,9 @@
           "status": "tradition",
           "source": "Mémoire 27-23, f. 197v–198r."
         }
+      ],
+      "arms": [
+        "pingon-pleines"
       ]
     },
     {
@@ -7238,6 +7563,9 @@
           "status": "tradition",
           "source": "Mémoire 27-23, f. 197v–198r."
         }
+      ],
+      "arms": [
+        "pingon-pleines"
       ]
     },
     {
@@ -7284,6 +7612,9 @@
           "status": "tradition",
           "source": "Mémoire 27-23, f. 197v–198r."
         }
+      ],
+      "arms": [
+        "pingon-pleines"
       ]
     },
     {
@@ -7330,6 +7661,9 @@
           "status": "tradition",
           "source": "Mémoire 27-23, f. 197v–198r."
         }
+      ],
+      "arms": [
+        "pingon-pleines"
       ]
     },
     {
@@ -7416,6 +7750,9 @@
           "status": "tradition",
           "source": "Mémoire 27-23, f. 198v."
         }
+      ],
+      "arms": [
+        "pingon-pleines"
       ]
     },
     {
@@ -7461,6 +7798,9 @@
           "status": "tradition",
           "source": "Mémoire 27-23, f. 198v."
         }
+      ],
+      "arms": [
+        "pingon-pleines"
       ]
     },
     {
@@ -7506,6 +7846,9 @@
           "status": "tradition",
           "source": "Mémoire 27-23, f. 198v."
         }
+      ],
+      "arms": [
+        "pingon-pleines"
       ]
     },
     {
@@ -7551,6 +7894,9 @@
           "status": "tradition",
           "source": "Mémoire 27-23, f. 198v."
         }
+      ],
+      "arms": [
+        "pingon-pleines"
       ]
     },
     {
@@ -7596,6 +7942,9 @@
           "status": "tradition",
           "source": "Mémoire 27-23, f. 198v."
         }
+      ],
+      "arms": [
+        "pingon-pleines"
       ]
     },
     {
@@ -7642,7 +7991,10 @@
           "source": "Mémoire 27-23, f. 198v."
         }
       ],
-      "dateNote": "Mémoire de Cusy, f. 198v : « né le 19 de mars iour de Sainct Joseph de l’an 1641 » ; la lecture de l’année est incertaine (1641 ou 1646)."
+      "dateNote": "Mémoire de Cusy, f. 198v : « né le 19 de mars iour de Sainct Joseph de l’an 1641 » ; la lecture de l’année est incertaine (1641 ou 1646).",
+      "arms": [
+        "pingon-pleines"
+      ]
     },
     {
       "given": "François-Annet",
@@ -7688,7 +8040,10 @@
       ],
       "id": "francois-annet-prangin",
       "dateDisplay": "marié le 22 octobre 1598",
-      "layoutYear": 1598
+      "layoutYear": 1598,
+      "arms": [
+        "pingon-pleines"
+      ]
     },
     {
       "given": "Jeanne-Gabrielle",
@@ -7784,7 +8139,10 @@
       ],
       "id": "jacques-louis-prangin",
       "dateDisplay": "marié le 16 février 1625",
-      "layoutYear": 1625
+      "layoutYear": 1625,
+      "arms": [
+        "pingon-pleines"
+      ]
     },
     {
       "given": "Françoise",
@@ -7880,7 +8238,10 @@
       ],
       "id": "louis-prangin-1634",
       "dateDisplay": "baptisé le 20 juin 1634",
-      "layoutYear": 1634
+      "layoutYear": 1634,
+      "arms": [
+        "pingon-pleines"
+      ]
     },
     {
       "given": "Marguerite-Marie",
@@ -8062,6 +8423,9 @@
         "Pingon",
         "Pigono",
         "Pigon"
+      ],
+      "arms": [
+        "pingon-aix"
       ]
     },
     {
@@ -8135,7 +8499,10 @@
       ],
       "id": "claude-eugene-cusy",
       "dateDisplay": "né le 22 août 1624",
-      "layoutYear": 1624
+      "layoutYear": 1624,
+      "arms": [
+        "pingon-pleines"
+      ]
     },
     {
       "given": "Anne-Josèphe",
@@ -8211,7 +8578,10 @@
       ],
       "id": "augustin-charles-dole",
       "dateDisplay": "suppliant en 1779",
-      "layoutYear": 1779
+      "layoutYear": 1779,
+      "arms": [
+        "pingon-pleines"
+      ]
     },
     {
       "given": "Françoise-Magdeleine",
@@ -8260,7 +8630,10 @@
       ],
       "id": "francoise-magdeleine-dole",
       "dateDisplay": "mariée le 10 mai 1783",
-      "layoutYear": 1783
+      "layoutYear": 1783,
+      "arms": [
+        "pingon-pleines"
+      ]
     },
     {
       "given": "Claude-François-Dorothée",
@@ -8363,7 +8736,10 @@
       ],
       "id": "anne-philippe-augustine-dole",
       "dateDisplay": "suppliante en 1779",
-      "layoutYear": 1779
+      "layoutYear": 1779,
+      "arms": [
+        "pingon-pleines"
+      ]
     },
     {
       "id": "marie-laval",
@@ -8487,6 +8863,9 @@
           "status": "tradition",
           "source": "Montpellier, BIU médecine, H 97, pièce 27-23, mémoire de la maison de Cusy envoyé à Guichenon, vers 1660"
         }
+      ],
+      "arms": [
+        "pingon-pleines"
       ]
     },
     {
@@ -8572,6 +8951,9 @@
           "status": "tradition",
           "source": "Montpellier, BIU médecine, H 97, pièce 27-23, mémoire de la maison de Cusy envoyé à Guichenon, vers 1660"
         }
+      ],
+      "arms": [
+        "pingon-pleines"
       ]
     },
     {
@@ -8633,6 +9015,9 @@
           "status": "tradition",
           "source": "Montpellier, BIU médecine, H 97, pièce 27-23, mémoire de la maison de Cusy envoyé à Guichenon, vers 1660"
         }
+      ],
+      "arms": [
+        "pingon-pleines"
       ]
     },
     {
@@ -8720,6 +9105,9 @@
           "status": "tradition",
           "source": "Montpellier, BIU médecine, H 97, pièce 27-23, mémoire de la maison de Cusy envoyé à Guichenon, vers 1660"
         }
+      ],
+      "arms": [
+        "pingon-pleines"
       ]
     },
     {
@@ -8833,6 +9221,9 @@
           "status": "tradition",
           "source": "Montpellier, BIU médecine, H 97, pièce 27-23, mémoire de la maison de Cusy envoyé à Guichenon, vers 1660"
         }
+      ],
+      "arms": [
+        "pingon-pleines"
       ]
     },
     {
@@ -8924,6 +9315,9 @@
           "status": "tradition",
           "source": "Montpellier, BIU médecine, H 97, pièce 27-23, mémoire de la maison de Cusy envoyé à Guichenon, vers 1660"
         }
+      ],
+      "arms": [
+        "pingon-pleines"
       ]
     },
     {
@@ -8984,6 +9378,9 @@
           "status": "tradition",
           "source": "Montpellier, BIU médecine, H 97, pièce 27-23, mémoire de la maison de Cusy envoyé à Guichenon, vers 1660"
         }
+      ],
+      "arms": [
+        "pingon-pleines"
       ]
     },
     {
@@ -9055,6 +9452,9 @@
           "status": "tradition",
           "source": "Montpellier, BIU médecine, H 97, pièce 27-23, mémoire de la maison de Cusy envoyé à Guichenon, vers 1660"
         }
+      ],
+      "arms": [
+        "pingon-pleines"
       ]
     },
     {
@@ -11723,6 +12123,9 @@
           "status": "collige",
           "source": "Artefeuil / Gallian — Laidette de la Tour, mère de Guillaume"
         }
+      ],
+      "arms": [
+        "oraison"
       ]
     },
     {
@@ -11998,7 +12401,10 @@
         }
       ],
       "layoutYear": 1737,
-      "dateDisplay": "mariée le 7 mai 1737"
+      "dateDisplay": "mariée le 7 mai 1737",
+      "arms": [
+        "pingon-pleines"
+      ]
     },
     {
       "id": "jacques-buynand",
@@ -12069,7 +12475,10 @@
         }
       ],
       "layoutYear": 1752,
-      "dateDisplay": "mariée le 14 février 1752"
+      "dateDisplay": "mariée le 14 février 1752",
+      "arms": [
+        "pingon-pleines"
+      ]
     },
     {
       "id": "paul-jasseron",
@@ -12145,7 +12554,10 @@
         }
       ],
       "layoutYear": 1761,
-      "dateDisplay": "mariée le 21 avril 1761"
+      "dateDisplay": "mariée le 21 avril 1761",
+      "arms": [
+        "pingon-pleines"
+      ]
     },
     {
       "id": "joseph-tucher",
@@ -12221,7 +12633,10 @@
         }
       ],
       "layoutYear": 1760,
-      "dateDisplay": "mariée le 25 juin 1760"
+      "dateDisplay": "mariée le 25 juin 1760",
+      "arms": [
+        "pingon-pleines"
+      ]
     },
     {
       "id": "jean-baptiste-ravet",
@@ -12293,7 +12708,10 @@
       "id": "jean-francois-dominique-cusy",
       "given": "Jean-François-Dominique",
       "family": "Pingon",
-      "particle": "de"
+      "particle": "de",
+      "arms": [
+        "pingon-pleines"
+      ]
     },
     {
       "birth": "",
@@ -12333,7 +12751,10 @@
       "family": "Pingon",
       "particle": "de",
       "dateDisplay": "fils de Pierre le secrétaire",
-      "layoutYear": 1460
+      "layoutYear": 1460,
+      "arms": [
+        "pingon-pleines"
+      ]
     },
     {
       "birth": "",
@@ -12374,7 +12795,10 @@
       "family": "Pingon",
       "particle": "de",
       "dateDisplay": "fils de Pierre le secrétaire",
-      "layoutYear": 1462
+      "layoutYear": 1462,
+      "arms": [
+        "pingon-pleines"
+      ]
     },
     {
       "birth": "",
@@ -12414,7 +12838,10 @@
       "family": "Pingon",
       "particle": "de",
       "dateDisplay": "prieur de Villard-Sallet",
-      "layoutYear": 1465
+      "layoutYear": 1465,
+      "arms": [
+        "pingon-pleines"
+      ]
     },
     {
       "birth": "",
@@ -12454,7 +12881,10 @@
       "family": "Pingon",
       "particle": "de",
       "dateDisplay": "fils de Pierre Ier",
-      "layoutYear": 1360
+      "layoutYear": 1360,
+      "arms": [
+        "pingon-pleines"
+      ]
     },
     {
       "birth": "",
@@ -12494,7 +12924,10 @@
       "family": "Pingon",
       "particle": "de",
       "dateDisplay": "fils de Pierre Ier ; mort jeune",
-      "layoutYear": 1362
+      "layoutYear": 1362,
+      "arms": [
+        "pingon-pleines"
+      ]
     },
     {
       "birth": "1710",
@@ -12534,7 +12967,10 @@
       "given": "Louis",
       "family": "Pingon",
       "particle": "de",
-      "layoutYear": 1710
+      "layoutYear": 1710,
+      "arms": [
+        "pingon-pleines"
+      ]
     },
     {
       "birth": "1711",
@@ -12574,7 +13010,10 @@
       "given": "Angélique",
       "family": "Pingon",
       "particle": "de",
-      "layoutYear": 1711
+      "layoutYear": 1711,
+      "arms": [
+        "pingon-pleines"
+      ]
     },
     {
       "birth": "1714",
@@ -12614,7 +13053,10 @@
       "given": "Luce",
       "family": "Pingon",
       "particle": "de",
-      "layoutYear": 1714
+      "layoutYear": 1714,
+      "arms": [
+        "pingon-pleines"
+      ]
     },
     {
       "birth": "1716",
@@ -12654,7 +13096,10 @@
       "given": "Félicité",
       "family": "Pingon",
       "particle": "de",
-      "layoutYear": 1716
+      "layoutYear": 1716,
+      "arms": [
+        "pingon-pleines"
+      ]
     },
     {
       "birth": "1719",
@@ -12694,7 +13139,10 @@
       "given": "Denis",
       "family": "Pingon",
       "particle": "de",
-      "layoutYear": 1719
+      "layoutYear": 1719,
+      "arms": [
+        "pingon-pleines"
+      ]
     },
     {
       "birth": "1721",
@@ -12734,7 +13182,10 @@
       "given": "Chrisostome",
       "family": "Pingon",
       "particle": "de",
-      "layoutYear": 1721
+      "layoutYear": 1721,
+      "arms": [
+        "pingon-pleines"
+      ]
     },
     {
       "birth": "",
@@ -12775,7 +13226,10 @@
       "family": "Pingon",
       "particle": "de",
       "dateDisplay": "enfant naturel",
-      "layoutYear": 1548
+      "layoutYear": 1548,
+      "arms": [
+        "pingon-pleines"
+      ]
     },
     {
       "birth": "",
@@ -12816,7 +13270,10 @@
       "family": "Pingon",
       "particle": "de",
       "dateDisplay": "enfant naturel",
-      "layoutYear": 1550
+      "layoutYear": 1550,
+      "arms": [
+        "pingon-pleines"
+      ]
     },
     {
       "birth": "1567-01-22",
@@ -12851,7 +13308,10 @@
       "family": "Pingon",
       "particle": "de",
       "dateDisplay": "1567",
-      "layoutYear": 1567
+      "layoutYear": 1567,
+      "arms": [
+        "pingon-pleines"
+      ]
     },
     {
       "birth": "1754-06-23",
@@ -12881,7 +13341,10 @@
       "family": "Pingon",
       "particle": "de",
       "layoutYear": 1754,
-      "dateDisplay": "née le 23 juin 1754"
+      "dateDisplay": "née le 23 juin 1754",
+      "arms": [
+        "pingon-pleines"
+      ]
     },
     {
       "birth": "",
@@ -12910,7 +13373,10 @@
       "family": "Pingon",
       "particle": "de",
       "dateDisplay": "† 1781",
-      "layoutYear": 1740
+      "layoutYear": 1740,
+      "arms": [
+        "pingon-pleines"
+      ]
     },
     {
       "birth": "",
@@ -12995,7 +13461,10 @@
       "family": "Pingon",
       "particle": "de",
       "dateDisplay": "gouverneur de Valence et Die (tradition)",
-      "layoutYear": 1340
+      "layoutYear": 1340,
+      "arms": [
+        "pingon-aix"
+      ]
     },
     {
       "birth": "",
@@ -13034,7 +13503,10 @@
       "family": "Pingon",
       "particle": "de",
       "dateDisplay": "chevalier, citoyen d’Aix (fl. 1362–1392)",
-      "layoutYear": 1362
+      "layoutYear": 1362,
+      "arms": [
+        "pingon-aix"
+      ]
     },
     {
       "birth": "",
@@ -13092,7 +13564,10 @@
       "family": "Pingon",
       "particle": "de",
       "dateDisplay": "secrétaire et archiviste de la reine Yolande (1418)",
-      "layoutYear": 1418
+      "layoutYear": 1418,
+      "arms": [
+        "pingon-aix"
+      ]
     },
     {
       "birth": "",
@@ -13129,7 +13604,10 @@
       "family": "Pingon",
       "particle": "de",
       "dateDisplay": "chevalier, docteur ès droits (1456)",
-      "layoutYear": 1456
+      "layoutYear": 1456,
+      "arms": [
+        "pingon-aix"
+      ]
     },
     {
       "birth": "",
@@ -13165,7 +13643,10 @@
       "family": "Pingon",
       "particle": "de",
       "dateDisplay": "l’aînée d’Aix",
-      "layoutYear": 1480
+      "layoutYear": 1480,
+      "arms": [
+        "pingon-aix"
+      ]
     },
     {
       "birth": "",
@@ -13219,6 +13700,9 @@
           "credit": "Hic vita mea / arrêt 1779",
           "url": "https://archive.org/details/VEAE082423"
         }
+      ],
+      "arms": [
+        "pingon-aix"
       ]
     },
     {
@@ -13268,6 +13752,9 @@
           "credit": "Arrêt de 1779",
           "url": "https://archive.org/details/VEAE082423"
         }
+      ],
+      "arms": [
+        "pingon-aix"
       ]
     },
     {
@@ -20398,6 +20885,9 @@
         "Pingon",
         "Pigono",
         "Picono"
+      ],
+      "arms": [
+        "pingon-aix"
       ]
     },
     {
@@ -20443,7 +20933,10 @@
       "id": "louis-religieux-henry",
       "given": "Louis",
       "layoutYear": 1255,
-      "dateDisplay": "religieux, après 1239"
+      "dateDisplay": "religieux, après 1239",
+      "arms": [
+        "pingon-aix"
+      ]
     },
     {
       "birth": "",
@@ -20489,7 +20982,10 @@
       "id": "alexandre-fils-henry",
       "given": "Alexandre",
       "layoutYear": 1258,
-      "dateDisplay": "XIIIe siècle"
+      "dateDisplay": "XIIIe siècle",
+      "arms": [
+        "pingon-aix"
+      ]
     },
     {
       "birth": "",
@@ -20537,7 +21033,10 @@
       "id": "jacques-pingon-chieri-1275",
       "given": "Jacques",
       "layoutYear": 1275,
-      "dateDisplay": "chevalier, Chieri, 17 avril 1275"
+      "dateDisplay": "chevalier, Chieri, 17 avril 1275",
+      "arms": [
+        "pingon-aix"
+      ]
     },
     {
       "birth": "",
@@ -20581,7 +21080,10 @@
       "id": "artaude-fille-henry",
       "given": "Artaude",
       "layoutYear": 1262,
-      "dateDisplay": "XIIIe siècle"
+      "dateDisplay": "XIIIe siècle",
+      "arms": [
+        "pingon-aix"
+      ]
     },
     {
       "birth": "",
@@ -20622,7 +21124,10 @@
       "id": "adrian-fils-alexandre",
       "given": "Adrian",
       "layoutYear": 1310,
-      "dateDisplay": "fils d’Alexandre"
+      "dateDisplay": "fils d’Alexandre",
+      "arms": [
+        "pingon-aix"
+      ]
     },
     {
       "birth": "",
@@ -20659,7 +21164,10 @@
       "id": "blaise-fils-adrian",
       "given": "Blaise",
       "layoutYear": 1325,
-      "dateDisplay": "mort jeune"
+      "dateDisplay": "mort jeune",
+      "arms": [
+        "pingon-aix"
+      ]
     },
     {
       "birth": "",
@@ -20697,7 +21205,10 @@
       "id": "ambroise-fils-jacques",
       "given": "Ambroise",
       "layoutYear": 1305,
-      "dateDisplay": "à Chieri, sans enfants"
+      "dateDisplay": "à Chieri, sans enfants",
+      "arms": [
+        "pingon-aix"
+      ]
     },
     {
       "birth": "",
@@ -20738,7 +21249,10 @@
       "id": "aymon-fils-jean-1295",
       "given": "Aymon",
       "layoutYear": 1310,
-      "dateDisplay": "coseigneur de Nyons (acte du 9 mai 1295)"
+      "dateDisplay": "coseigneur de Nyons (acte du 9 mai 1295)",
+      "arms": [
+        "pingon-aix"
+      ]
     },
     {
       "birth": "",
@@ -20777,7 +21291,10 @@
       "id": "francois-vaux-1342",
       "given": "François",
       "layoutYear": 1342,
-      "dateDisplay": "fidélité du 24 juin 1342"
+      "dateDisplay": "fidélité du 24 juin 1342",
+      "arms": [
+        "pingon-aix"
+      ]
     },
     {
       "birth": "",
@@ -20828,6 +21345,9 @@
         "Pigon",
         "Pingon",
         "Pigono"
+      ],
+      "arms": [
+        "pingon-aix"
       ]
     },
     {
@@ -20952,6 +21472,9 @@
         "Pigono",
         "Pingon",
         "Pigon"
+      ],
+      "arms": [
+        "pingon-aix"
       ]
     },
     {
@@ -21029,6 +21552,9 @@
         "Pigono",
         "Pingon",
         "de Pigono"
+      ],
+      "arms": [
+        "pingon-aix"
       ]
     },
     {
@@ -21074,6 +21600,9 @@
         "Johanni de Pigono",
         "Pigono",
         "Pingon"
+      ],
+      "arms": [
+        "pingon-aix"
       ]
     },
     {
@@ -21163,6 +21692,9 @@
         "Pigone",
         "Pigon",
         "Pingon"
+      ],
+      "arms": [
+        "pingon-aix"
       ]
     },
     {
@@ -21197,7 +21729,10 @@
         }
       ],
       "parentLinks": [],
-      "marks": []
+      "marks": [],
+      "arms": [
+        "oraison"
+      ]
     },
     {
       "id": "laidette-la-tour",
@@ -21263,7 +21798,10 @@
         }
       ],
       "parentLinks": [],
-      "marks": []
+      "marks": [],
+      "arms": [
+        "oraison"
+      ]
     },
     {
       "id": "vuillermus-pinco-1247",
@@ -21342,6 +21880,9 @@
         "de Picono",
         "Pigono",
         "Pingon"
+      ],
+      "arms": [
+        "pingon-aix"
       ]
     },
     {
@@ -21451,6 +21992,9 @@
           "credit": "Armorial de France",
           "url": "https://armorialdefrance.org/famille/france/rouergue/famille-de-grimoard"
         }
+      ],
+      "arms": [
+        "grimoard"
       ]
     },
     {
@@ -21578,6 +22122,9 @@
           "credit": "Généalogie de la Maison de Picon, ms. 1698-1700",
           "url": "recherche.html?view=pieces#picon-andrezel-ms-titre"
         }
+      ],
+      "arms": [
+        "picon-savone"
       ]
     },
     {
@@ -21654,6 +22201,9 @@
         "Picons",
         "Picon",
         "de Picons"
+      ],
+      "arms": [
+        "pingon-aix"
       ]
     },
     {
@@ -21836,6 +22386,9 @@
           "credit": "FAO Vaud",
           "url": "https://faovd.ch/alphabet-des-communes/183/Begnins/"
         }
+      ],
+      "arms": [
+        "begnins"
       ]
     },
     {
@@ -22642,6 +23195,9 @@
           "credit": "Sceau Alaman",
           "url": "recherche.html?view=pieces#sceau-alaman"
         }
+      ],
+      "arms": [
+        "alaman"
       ]
     },
     {
@@ -22881,6 +23437,9 @@
           "credit": "Généalogie de la Maison de Picon, ms. 1698-1700",
           "url": "recherche.html?view=pieces#picon-andrezel-ms-titre"
         }
+      ],
+      "arms": [
+        "picon-savone"
       ]
     },
     {
@@ -22984,6 +23543,11 @@
           "credit": "Blasonario Subalpino",
           "url": "http://www.blasonariosubalpino.it/piccofossano.jpg"
         }
+      ],
+      "arms": [
+        "picco-cuneo",
+        "picco-avigliana",
+        "picco-fossano"
       ]
     },
     {
@@ -23041,6 +23605,10 @@
           "credit": "Blasonario Subalpino",
           "url": "http://www.blasonariosubalpino.it/picconovallemosso.JPG"
         }
+      ],
+      "arms": [
+        "piccone-ivrea",
+        "piccone-vallemosso"
       ]
     },
     {
@@ -23080,6 +23648,9 @@
       "aliases": [
         "Piccon",
         "Piccono"
+      ],
+      "arms": [
+        "pico"
       ]
     },
     {
@@ -23129,6 +23700,9 @@
           "credit": "Armorial Bégon",
           "url": "recherche.html?view=pieces#armes-begon-blois"
         }
+      ],
+      "arms": [
+        "begon-blois"
       ]
     },
     {
@@ -23194,6 +23768,9 @@
         "Guillelmus Grimoardus",
         "Guillaume Grimoard",
         "Willelmi Grimoardi"
+      ],
+      "arms": [
+        "grimoard"
       ]
     },
     {
@@ -23250,6 +23827,9 @@
       "aliases": [
         "Arnaldus Grimoardus",
         "Arnaud Grimoard"
+      ],
+      "arms": [
+        "grimoard"
       ]
     },
     {
@@ -23472,6 +24052,9 @@
         "Grimoardus de Pico",
         "de Pico",
         "de Picon"
+      ],
+      "arms": [
+        "pico"
       ]
     },
     {
@@ -26276,5 +26859,155 @@
       "source": "Les actes aixois écrivent Pigono pour Jean (vers 1469) et Guillelme (1473).",
       "edgeLabel": ""
     }
-  ]
+  ],
+  "armsCatalog": {
+    "pingon-aix": {
+      "src": "pieces/aesthetics/pingon-armes-aix.svg",
+      "label": "Armes antiques (Aix)",
+      "labelEn": "Ancient arms (Aix)",
+      "blazon": "D'azur à une fasce d'or.",
+      "blazonEn": "Azure, a fess or.",
+      "note": "Écu de la chapelle d'Aix décrit par Emmanuel-Philibert en 1560, avant l'ajout des pointes d'argent."
+    },
+    "pingon-pleines": {
+      "src": "pieces/aesthetics/pingon-armes-pleines.svg",
+      "label": "Armes de Pingon",
+      "labelEn": "Arms of Pingon",
+      "blazon": "D'azur à une fasce d'or, accompagnée de deux pointes d'argent appointées vers la fasce.",
+      "blazonEn": "Azure, a fess or between two piles argent pointing toward the fess.",
+      "note": "Armes d'usage de la maison savoisienne, d'Aranc, de Dôle et de la lignée vivante."
+    },
+    "pingon-cusy": {
+      "src": "pieces/aesthetics/blasonario-pingonc.JPG",
+      "label": "Pingon, barons de Cusy",
+      "labelEn": "Pingon, barons of Cusy",
+      "blazon": "D'azur à une fasce d'or, flanquée de deux pointes d'argent (brisure de Cusy).",
+      "blazonEn": "Azure, a fess or flanked by two piles argent (Cusy brisure).",
+      "note": "Planche du Blasonario subalpino pour les barons de Cusy."
+    },
+    "pingon-cusy-ecartele": {
+      "src": "pieces/aesthetics/blasonario-pingonc1.jpg",
+      "label": "Écartelé antique et Cusy",
+      "labelEn": "Quartered antique and Cusy",
+      "blazon": "Écartelé des armes antiques de Pingon et de la brisure de Cusy.",
+      "blazonEn": "Quarterly, the ancient Pingon arms and the Cusy brisure.",
+      "note": "Planche Blasonario liée à Jacques Sylvestre, baron de Cusy (1689)."
+    },
+    "pingon-luyrieu": {
+      "src": "pieces/aesthetics/lochieu-armes-pingon-luyrieu.jpg",
+      "label": "Pingon écartelé de Luyrieu",
+      "labelEn": "Pingon quartered with Luyrieu",
+      "blazon": "Écartelé : aux 1 et 4, armes de Pingon (brisure de Cusy) ; aux 2 et 3, d'or au chevron de sable (Luyrieu).",
+      "blazonEn": "Quarterly: 1 and 4 Pingon (Cusy brisure); 2 and 3 or a chevron sable (Luyrieu).",
+      "note": "Pierre sculptée de Lochieu, 1617, alliance Louis de Pingon × Melchionne de Luyrieu."
+    },
+    "pingon-bologna-ce": {
+      "src": "pieces/aesthetics/pingon-bologna-1589.jpg",
+      "label": "Stemma de Bologne (1589)",
+      "labelEn": "Bologna stemma (1589)",
+      "blazon": "Écartelé en sautoir d'or et d'azur, à la fasce d'or, au chef des Saints Maurice et Lazare.",
+      "blazonEn": "Per saltire or and azure, a fess or, a chief of Saints Maurice and Lazarus.",
+      "note": "Écu étudiant de Charles-Emmanuel de Pingon à l'Archiginnasio de Bologne."
+    },
+    "pingon-bologna-beraud": {
+      "src": "pieces/aesthetics/archiginnasio-beraud-pingon-688.jpg",
+      "label": "Stemma de Bologne (1582)",
+      "labelEn": "Bologna stemma (1582)",
+      "blazon": "Écu peinté de Beroldus Pingon à l'Archiginnasio (Imago Universitatis n° 688).",
+      "blazonEn": "Painted shield of Beroldus Pingon at the Archiginnasio (Imago Universitatis no. 688).",
+      "note": "Rattaché à Jean-Bérold, fils d'Emmanuel-Philibert."
+    },
+    "oraison": {
+      "src": "pieces/aesthetics/oraison-armes.png",
+      "label": "Armes d'Oraison",
+      "labelEn": "Arms of Oraison",
+      "blazon": "De gueules à trois fasces ondées d'or.",
+      "blazonEn": "Gules, three bars wavy or."
+    },
+    "grimoard": {
+      "src": "pieces/aesthetics/grimoard-armes.png",
+      "label": "Armes de Grimoard",
+      "labelEn": "Arms of Grimoard",
+      "blazon": "De gueules au chef emmanché d'or.",
+      "blazonEn": "Gules, a chief indented or."
+    },
+    "begon-blois": {
+      "src": "pieces/aesthetics/begon-blois-armes.png",
+      "label": "Armes de Bégon",
+      "labelEn": "Arms of Bégon",
+      "blazon": "D'azur au chevron d'or accompagné de roses et d'un lion d'or.",
+      "blazonEn": "Azure, a chevron or accompanied by roses and a lion or."
+    },
+    "picco-cuneo": {
+      "src": "pieces/aesthetics/picco-cuneo-armes.jpg",
+      "label": "Armes Picco (Cuneo)",
+      "labelEn": "Arms of Picco (Cuneo)",
+      "blazon": "À la picca d'or en bande.",
+      "blazonEn": "A pike or bendwise."
+    },
+    "picco-avigliana": {
+      "src": "pieces/aesthetics/picco-avigliana-armes.jpg",
+      "label": "Armes Picco (Avigliana)",
+      "labelEn": "Arms of Picco (Avigliana)",
+      "blazon": "Fasces échiquetées.",
+      "blazonEn": "Checky bars."
+    },
+    "picco-fossano": {
+      "src": "pieces/aesthetics/picco-fossano-armes.jpg",
+      "label": "Armes Picco (Fossano)",
+      "labelEn": "Arms of Picco (Fossano)",
+      "blazon": "Échiqueté, au chef à l'aigle.",
+      "blazonEn": "Checky, a chief with an eagle."
+    },
+    "piccone-ivrea": {
+      "src": "pieces/aesthetics/piccone-ivrea-armes.jpg",
+      "label": "Armes Piccone (Ivrée)",
+      "labelEn": "Arms of Piccone (Ivrea)",
+      "blazon": "Au lion tenant une picca.",
+      "blazonEn": "A lion holding a pike."
+    },
+    "piccone-vallemosso": {
+      "src": "pieces/aesthetics/piccone-vallemosso-armes.jpg",
+      "label": "Armes Piccone (Vallemosso)",
+      "labelEn": "Arms of Piccone (Vallemosso)",
+      "blazon": "Interzato in fascia.",
+      "blazonEn": "Tierced per fess."
+    },
+    "pico": {
+      "src": "pieces/aesthetics/pico-armes.jpg",
+      "label": "Armes Pico",
+      "labelEn": "Arms of Pico",
+      "blazon": "Armes Pico d'après le Blasonario subalpino.",
+      "blazonEn": "Pico arms after the Blasonario subalpino."
+    },
+    "pico-mirandola": {
+      "src": "pieces/aesthetics/pico-della-mirandola-armes.jpg",
+      "label": "Pico della Mirandola",
+      "labelEn": "Pico della Mirandola",
+      "blazon": "Écartelé Pico della Mirandola.",
+      "blazonEn": "Quarterly, Pico della Mirandola."
+    },
+    "begnins": {
+      "src": "pieces/aesthetics/begnins-armes.png",
+      "label": "Armes de Begnins",
+      "labelEn": "Arms of Begnins",
+      "blazon": "Fasce d'azur, gerbe et sapins.",
+      "blazonEn": "Azure bars, a sheaf and firs."
+    },
+    "alaman": {
+      "src": "pieces/aesthetics/alaman-sceau-sicard.jpg",
+      "label": "Sceau Alaman",
+      "labelEn": "Alaman seal",
+      "blazon": "Sceau de Sicard Alaman.",
+      "blazonEn": "Seal of Sicard Alaman."
+    },
+    "picon-savone": {
+      "src": "pieces/aesthetics/picon-savone-armes.svg",
+      "label": "Armes de Picon de Savone",
+      "labelEn": "Arms of Picon of Savona",
+      "blazon": "D'azur au bras armé d'argent tenant une demi-pique d'or ferrée d'argent, au chef de gueules chargé de trois couronnes d'or.",
+      "blazonEn": "Azure, an armed arm argent holding a demi-pike or headed argent, a chief gules charged with three crowns or.",
+      "note": "Rendu d'après le blasonnement retenu pour la maison de Picon (Savone / Andrezel)."
+    }
+  }
 }

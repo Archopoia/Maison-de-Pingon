@@ -27,6 +27,8 @@ Dig 3 déc. 2026 ~13h (Europe/Paris). Catalogue narratif : [`../sources/esthetiq
 | `blasonario-pingonc1.jpg` | Planche Blasonario - écartelé antique / Cusy | [Appendices6](https://www.blasonariosubalpino.it/Appendices6.html) · [pingonc1.jpg](https://www.blasonariosubalpino.it/pingonc1.jpg) | Jacques Sylvestre 1689 |
 | `blasonario-pingonebologna.JPG` | Planche Blasonario - sautoir + chef SS. M. & L. | [Appendices6](https://www.blasonariosubalpino.it/Appendices6.html) · [pingonebologna.JPG](https://www.blasonariosubalpino.it/pingonebologna.JPG) | Charles Emmanuel 1589 |
 | `pingon-armes-pleines.png` (+ `.svg`) | Écu d’azur à fasce d’or + pointes d’argent | [Armorial de France](https://armorialdefrance.org/famille/france/savoie/famille-de-pingon) · Blasonario | Maison |
+| `pingon-armes-aix.svg` | Écu d’azur à fasce d’or seule (armes antiques d’Aix, sans pointes) | D’après Emmanuel-Philibert 1560 / Guichenon H 97 ; gabarit Commons | Souche aixoise (arbre) |
+| `picon-savone-armes.svg` | Rendu : azur, bras armé d’argent, demi-pique d’or, chef de gueules à trois couronnes d’or | Blasonnement Maison de Picon (Savone / Andrezel) · pas la page de titre ms. 1698 | Picon de Savone (arbre) |
 | `pingon-bologna-1589.jpg` | Écu peint Carolus Manuel, Bologne 1589 | [badigit 1753](http://badigit.comune.bologna.it/stemmi/dettaglio.asp?lettera=1753) | Charles-Emmanuel |
 | `pingon-luyrieu-lochieu-1617.jpg` | Scan pierre Lochieu 1617 | [Ain Bugey Histoire](https://www.ain-bugey-histoire.com/ain-01/patrimoine-ain-histoire/109-armoiries-dans-l-ain) | Louis × Melchionne |
 | `oraison-armes.png` | Gueules, trois fasces ondées d’or | Armorial Oraison | Catherine d’Oraison |
