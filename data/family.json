@@ -76,7 +76,7 @@
         "draw": "dashed"
       }
     ],
-    "peopleCount": 592
+    "peopleCount": 608
   },
   "branches": [
     {
@@ -155,7 +155,7 @@
       "id": "seigneurs-picon",
       "label": "Seigneurs de Picon et Conques",
       "color": "#5c4a6a",
-      "note": "Abbés Bego de Conques, Grimoardus de Pigon ou de Picon (1074-1087), seigneur de Picon à Eynesse (1272), et le village de Bégon à La Selve (Piconum, Pigo). Parentèle Grimoardi (Willelmus, Arnaldus), Montravel (Isarn, Boson, épouse de Grimoardus), Grimoardus de Pico 1274, Guiraut et Bernat Picon au XIVe siècle."
+      "note": "Abbés Bego de Conques, Grimoardus de Pigon ou de Picon (1074–1087 et La Réole 1087), Petrus Pinconus à Montcaret, ecclesia de Picone (1122–1146), Grimoardus père et fils (1175–1178), Grimoart / Grimoardus de Pico (1265–1274), Vivien de Picon (1272), seigneur de Picon et R. de Gavaudun, Elias de Pycon à La Réole, Guiraut / Géraud de Picon (1342–1366)."
     },
     {
       "id": "dauphine-piconis",
@@ -167,7 +167,7 @@
       "id": "aix-picono-witnesses",
       "label": "Témoins Picono, Pinco et Picons",
       "color": "#3d5a8a",
-      "note": "Bertrand de Picono ou de Pigone à Aix (1244-1246), Vuillermus de Pinco à Saint-Hugon (1247), Guillelmus Picono à Castellane (1256), Guy de Picons à Rochefort. À côté d’Henry et de Pierre de Pigon."
+      "note": "Bertrand de Picono ou de Pigone à Aix (1244–1246), Vuillermus de Pinco à Saint-Hugon (1247), Guillelmus Picono / Guillaume Piconi, prieur de Saint-André-du-Roc à Castellane (1256–1260), Li Picont de Saint-Maximin (1252), Adelasia de Pigone (c. 1280–1303). À côté d’Henry et de Pierre de Pigon."
     },
     {
       "id": "picon-savone",
@@ -186,6 +186,12 @@
       "label": "Famille Bégon (Blois · Saintonge)",
       "color": "#6a4a5a",
       "note": "Famille Bégon du comté de Blois, anoblie en 1652. Michel Bégon (1638-1710), intendant de Rochefort, porte le même surnom illustre que le prénom carolingien."
+    },
+    {
+      "id": "piemont-pinzonus",
+      "label": "Piémont · Pinzonus et Pingono",
+      "color": "#3d6a8a",
+      "note": "Johannes Piconus à Pinerolo (1183), Michael Pinzonus et Ballada Pinzonus/Pinconus à Chieri (1192–1273), Bonacursus de Pingono et Iulianus filius quondam Pingoni à Novare (1246). Même pays où Jacques, fils d’Henry, s’établit en 1275."
     }
   ],
   "people": [
@@ -5961,13 +5967,22 @@
       "sex": "M",
       "branch": "savoy-tradition",
       "occupation": "Chevalier, citoyen d’Aix (1225) - tête de la généalogie de la maison",
-      "summary": "Henry de Pingon est le premier ancêtre de la généalogie de la maison, pièce 27-23. Chevalier, citoyen d’Aix en 1225, il épouse Catherine d’Oraison, fille de Guillaume d’Oraison, par contrat dotal passé à Aix le 23 juillet 1239. Il teste en octobre 1253. Il eut quatre fils et une fille : Nicolas, Louis, Alexandre, Jacques et Artaude. Ses armes sont d’azur à une fasce d’or ; cimier, un cerf issant ; devise, Soli Deo Gloria. Il est la tête de l’arbre qu’Emmanuel-Philibert et la maison défendent, et que l’arrêt de 1779 et les chevaliers de Malte tiennent encore au XVIIIᵉ siècle.\n\nLe mémoire, au feuillet 175, l’écrit en propres mots : Henry de Pingon, chevalier et citoyen d’Aix, en 1225, d’azur à une fasce d’or. L’arrêt de Turin du 19 janvier 1779 confirme cette souche et les armes.\n\nDu vivant d’Henry, les chartes aixoises nomment déjà le même nom sous d’autres formes : le 16 juin 1244, à Aix, dans la maison de l’avocat Valentin, la liste des témoins porte « fratris stephani . bertrandi . de picono » ; en 1246, Bertrand de Pigone, chanoine, signe encore dans le cartulaire de Saint-Victor. Le 24 septembre 1256, trois ans après le testament rapporté, Pierre de Pigon est nommé syndic d’Aix. Ces actes contemporains prouvent l’existence du nom à Aix au XIIIᵉ siècle ; ils ne disent pas le lien de parenté avec Henry.\n\nLes actes provençaux écrivent le nom sous plusieurs formes : de Picono, de Pigone, de Pigon, de Pigono, Picono, Pigon, Pingon. Ces graphies, avec g ou c et avec ou sans n, appartiennent à la même maison. Les armes qu’Emmanuel-Philibert voit à Aix en 1560 sont d’azur à une fasce d’or ; les pointes d’argent sont ajoutées ensuite par la branche savoisienne.",
+      "summary": "Henry de Pingon est le premier ancêtre de la généalogie de la maison, pièce 27-23. Chevalier, citoyen d’Aix en 1225, il épouse Catherine d’Oraison, fille de Guillaume d’Oraison, par contrat dotal passé à Aix le 23 juillet 1239. Il teste en octobre 1253. Il eut quatre fils et une fille : Nicolas, Louis, Alexandre, Jacques et Artaude. Ses armes sont d’azur à une fasce d’or ; cimier, un cerf issant ; devise, Soli Deo Gloria. Il est la tête de l’arbre qu’Emmanuel-Philibert et la maison défendent, et que l’arrêt de 1779 et les chevaliers de Malte tiennent encore au XVIIIᵉ siècle.\n\nLe mémoire, au feuillet 175, l’écrit en propres mots : Henry de Pingon, chevalier et citoyen d’Aix, en 1225, d’azur à une fasce d’or. L’arrêt de Turin du 19 janvier 1779 confirme cette souche et les armes.\n\nDu vivant d’Henry, les chartes aixoises nomment déjà le même nom sous d’autres formes : le 16 juin 1244, à Aix, dans la maison de l’avocat Valentin, la liste des témoins porte « fratris stephani . bertrandi . de picono » ; en 1246, Bertrand de Pigone, chanoine, signe encore dans le cartulaire de Saint-Victor. Le 24 septembre 1256, trois ans après le testament rapporté, Pierre de Pigon est nommé syndic d’Aix. Ces actes contemporains prouvent l’existence du nom à Aix au XIIIᵉ siècle ; ils ne disent pas le lien de parenté avec Henry.\n\nLes actes provençaux écrivent le nom sous plusieurs formes : de Picono, de Pigone, de Pigon, de Pigono, Picono, Pigon, Pingon. Ces graphies, avec g ou c et avec ou sans n, appartiennent à la même maison. Les armes qu’Emmanuel-Philibert voit à Aix en 1560 sont d’azur à une fasce d’or ; les pointes d’argent sont ajoutées ensuite par la branche savoisienne.\n\nAutour de lui, à Aix et en Haute-Provence, la maison se lit dans les mêmes années : Bertrand de Picono, témoin en 1244, puis Bertrand de Pigone, chanoine en 1246 ; Pierre de Pigon, syndic d’Aix en 1256 et encore premier syndic en 1265 ; Guillaume Piconi, prieur de Saint-André-du-Roc à Castellane en 1260 ; Li Picont, tenanciers de vignes à Saint-Maximin en 1252. Une génération plus tard, Adelasia de Pigone, nourrice des princes angevins, tient un four en fief à Aix (1303). En Piémont, où son fils Jacques s’établit à Chieri en 1275, Michael Pinzonus et Ballada Pinzonus siègent déjà au conseil de la commune.",
       "tags": [
+        "souche",
         "tradition 27-23",
         "Aix",
         "1225",
+        "1239",
+        "1253",
+        "chevalier",
+        "citoyen d’Aix",
+        "Oraison",
         "Emmanuel-Philibert",
-        "Guichenon"
+        "Guichenon",
+        "arrêt 1779",
+        "Pigono",
+        "Picono"
       ],
       "sources": [
         "Guichenon H 97 pièce 27-23",
@@ -5988,6 +6003,18 @@
         {
           "label": "Inventaire AA Aix — Pierre de Pigon, syndic, 24 septembre 1256",
           "url": "https://www.citedulivre-aix.com/IMG/pdf/a.m_aix_raimbault_serie_aa_allegee.pdf"
+        },
+        {
+          "label": "Cartulaire de La Réole — AHG t. V (1863), table Picon",
+          "url": "https://books.google.com/books?id=Ai3nfaCtjTYC"
+        },
+        {
+          "label": "Camera, Annali delle Due Sicilie, t. II — Adelasia de Pigone",
+          "url": "https://archive.org/details/annalidelledues01camegoog"
+        },
+        {
+          "label": "Codex Astensis, t. II — Pinzonus à Chieri",
+          "url": "https://archive.org/details/codexastensisqui02sell"
         }
       ],
       "spouses": [
@@ -5998,7 +6025,8 @@
         "louis-religieux-henry",
         "alexandre-fils-henry",
         "jacques-pingon-chieri-1275",
-        "artaude-fille-henry"
+        "artaude-fille-henry",
+        "adelasia-de-pigone-1280"
       ],
       "parents": [],
       "parentLinks": [],
@@ -6022,6 +6050,12 @@
       ],
       "arms": [
         "pingon-aix"
+      ],
+      "dateDisplay": "chevalier et citoyen d’Aix, 1225 ; × 1239 ; testament 5 octobre 1253",
+      "layoutYear": 1225,
+      "dateNote": "Mémoire de Cusy, f. 175r : chevalier et citoyen d’Aix en 1225 ; contrat dotal du 23 juillet 1239 ; testament du 5 octobre 1253.",
+      "marks": [
+        "preuve"
       ]
     },
     {
@@ -20831,18 +20865,22 @@
       "particle": "de",
       "birth": "",
       "death": "",
-      "dateDisplay": "1255–1256 ; péager d’Aix, 21 octobre 1289",
+      "dateDisplay": "1255–1256 ; premier syndic 1265 ; péager d’Aix, 21 octobre 1289",
       "layoutYear": 1255,
       "place": "Aix-en-Provence",
       "sex": "M",
       "branch": "savoy-tradition",
-      "occupation": "Premier consul, recteur et syndic d’Aix ; péager d’Aix (1289)",
-      "summary": "Pierre de Pigon, premier consul et recteur d’Aix selon Nostredame (1614, p. 219), est chargé par la maison commune de recevoir les privilèges que Charles, comte de Provence, octroie à la ville. Le 24 septembre 1256, les prud’hommes d’Aix le nomment syndic pour traiter des franchises avec Charles d’Anjou et Béatrix : l’inventaire de la série AA (Livre de la Chaîne, fol. 31) écrit Pigon ; la forme latine attendue est Petrus de Pigono. Le 21 octobre 1289, péager d’Aix et fidèle du roi Charles II, il remet à la Chambre royale 30 livres et 12 sous de coronats. Perachino (1792) le dit « primo rettore della città di Aix » en 1255.\n\nIl n’est pas parmi les fils nommés d’Henry dans le mémoire de Cusy (Nicolas, Louis, Alexandre, Jacques, Artaude). La tradition de maison le place dans la même souche aixoise ; un acte de filiation n’a pas encore été produit. La même maison angevine le rattache à Naples, où Pietro Pignone, fils de Giacomo, tient la collecte de San Gennaro en 1299-1300.\n\nLe Livre de la Chaîne l’écrit Pierre de Pigon (24 septembre 1256). Les formes Pigon, Pigono, Picono et Pingon se lisent ensemble dans les actes d’Aix du XIIIᵉ siècle.",
+      "occupation": "Premier consul, recteur et syndic d’Aix (1256, 1265) ; péager d’Aix (1289)",
+      "summary": "Pierre de Pigon, premier consul et recteur d’Aix selon Nostredame (1614, p. 219), est chargé par la maison commune de recevoir les privilèges que Charles, comte de Provence, octroie à la ville. Le 24 septembre 1256, les prud’hommes d’Aix le nomment syndic pour traiter des franchises avec Charles d’Anjou et Béatrix : l’inventaire de la série AA (Livre de la Chaîne, fol. 31) écrit Pigon ; la forme latine attendue est Petrus de Pigono. Le 21 octobre 1289, péager d’Aix et fidèle du roi Charles II, il remet à la Chambre royale 30 livres et 12 sous de coronats. Perachino (1792) le dit « primo rettore della città di Aix » en 1255.\n\nIl n’est pas parmi les fils nommés d’Henry dans le mémoire de Cusy (Nicolas, Louis, Alexandre, Jacques, Artaude). La tradition de maison le place dans la même souche aixoise ; un acte de filiation n’a pas encore été produit. La même maison angevine le rattache à Naples, où Pietro Pignone, fils de Giacomo, tient la collecte de San Gennaro en 1299-1300.\n\nLe Livre de la Chaîne l’écrit Pierre de Pigon (24 septembre 1256). Les formes Pigon, Pigono, Picono et Pingon se lisent ensemble dans les actes d’Aix du XIIIᵉ siècle.\n\nEn 1265, Pierre de Pigone est encore premier syndic d’Aix : il accompagne la comtesse Béatrix lors de l’expédition angevine vers l’Italie. Les actes écrivent Pierre de Pigon, Petrus de Pigono, Pierre de Pigone.",
       "tags": [
         "Aix",
         "Nostredame",
         "1255",
-        "Charles Ier d'Anjou"
+        "Charles Ier d'Anjou",
+        "1256",
+        "1265",
+        "syndic",
+        "Pigono"
       ],
       "parents": [],
       "spouses": [],
@@ -20867,6 +20905,10 @@
         {
           "label": "AD13 B 1402 — Liber Catene (ARCA)",
           "url": "https://arca.irht.cnrs.fr/ark:/63955/md25k930f40b"
+        },
+        {
+          "label": "Séance publique (Académie d’Aix), t. 4 (1809) — Pierre de Pigone, premier syndic 1265",
+          "url": "https://archive.org/details/sancepublique04unkngoog"
         }
       ],
       "parentLinks": [
@@ -20882,7 +20924,10 @@
         "Pigon",
         "Pingon",
         "Pigono",
-        "Picono"
+        "Picono",
+        "Petrus de Pigono",
+        "Pierre de Pigone",
+        "de Pigono"
       ],
       "arms": [
         "pingon-aix"
@@ -20992,12 +21037,13 @@
       "sex": "M",
       "branch": "savoy-tradition",
       "occupation": "Chevalier ; habite en Piémont",
-      "summary": "Jacques de Pingon, chevalier, quatrième fils d’Henry et de Catherine d’Oraison, habite en Piémont. Il est connu par une reconnaissance de fiefs passée à Chieri (Quiers) le 17 avril 1275, titre de l’archive de Cusy. Son fils Ambroise, demeurant à Chieri, est nommé dans le testament de son père.",
+      "summary": "Jacques de Pingon, chevalier, quatrième fils d’Henry et de Catherine d’Oraison, habite en Piémont. Il est connu par une reconnaissance de fiefs passée à Chieri (Quiers) le 17 avril 1275, titre de l’archive de Cusy. Son fils Ambroise, demeurant à Chieri, est nommé dans le testament de son père.\n\nDeux ans avant sa reconnaissance de fief à Chieri (17 avril 1275), Ballada Pinzonus siège au conseil de la commune. Michael Pinzonus y figurait déjà en 1192 et 1199. À Novare, en 1246, Bonacursus de Pingono et Iulianus, fils de feu Pingonus, siègent au conseil. Le Piémont connaît ainsi le nom sous les formes Pinzonus, Pinconus et de Pingono avant et pendant l’établissement de Jacques.",
       "tags": [
         "Cusy",
         "Chieri",
         "1275",
-        "Piémont"
+        "Piémont",
+        "Pinzonus"
       ],
       "parents": [
         "henry-aix-1225",
@@ -21011,6 +21057,10 @@
         {
           "label": "Mémoire de Cusy, Montpellier BIU médecine, H 97, pièce 27-23",
           "url": "https://mirador.scdi-montpellier.fr/?idmanifest=7058&mirador=124"
+        },
+        {
+          "label": "Codex Astensis, t. II — Ballada Pinzonus, 1273",
+          "url": "https://archive.org/details/codexastensisqui02sell"
         }
       ],
       "parentLinks": [
@@ -21034,6 +21084,12 @@
       "dateDisplay": "chevalier, Chieri, 17 avril 1275",
       "arms": [
         "pingon-aix"
+      ],
+      "aliases": [
+        "Pingon",
+        "de Pingon",
+        "Quiers",
+        "Chieri"
       ]
     },
     {
@@ -21656,7 +21712,7 @@
       "sex": "M",
       "branch": "aix-picono-witnesses",
       "occupation": "Chanoine (chapitre non nommé) ; témoin à Aix en 1244",
-      "summary": "Le 16 juin 1244, à Aix, dans la maison de l’avocat Valentin, un acte du cartulaire de Saint-Victor est passé « in presencia et testimonio fratris stephani . bertrandi . de picono ». En 1246, le même cartulaire nomme Bertrandi de Pigone, chanoine, parmi les témoins d’une sentence de bornage. L’index de Guérard joint les deux graphies sous un seul Bertrand. Le chapitre n’est pas nommé.\n\nCes deux mentions sont les plus anciennes attestations contemporaines du nom à Aix relevées dans l’enquête du 22 décembre 2026. Elles tombent du vivant d’Henry. Aucun acte ne dit qu’il fût son frère, son fils ou son parent : le partage du nom et de la ville ne suffit pas à poser une filiation.\n\nLes chartes écrivent Bertrandus de Picono (16 juin 1244) et Bertrandi de Pigone (1246). Guérard réunit les deux formes. Le même radical se lit Picono, Pigone, Pigon, Pigono, Pingon, avec g ou c.",
+      "summary": "Le 16 juin 1244, à Aix, dans la maison de l’avocat Valentin, un acte du cartulaire de Saint-Victor est passé « in presencia et testimonio fratris stephani . bertrandi . de picono ». En 1246, le même cartulaire nomme Bertrandi de Pigone, chanoine, parmi les témoins d’une sentence de bornage. L’index de Guérard joint les deux graphies sous un seul Bertrand. Le chapitre n’est pas nommé.\n\nCes deux mentions sont les plus anciennes attestations contemporaines du nom à Aix relevées dans l’enquête du 22 décembre 2026. Elles tombent du vivant d’Henry. Aucun acte ne dit qu’il fût son frère, son fils ou son parent : le partage du nom et de la ville ne suffit pas à poser une filiation.\n\nLes chartes écrivent Bertrandus de Picono (16 juin 1244) et Bertrandi de Pigone (1246). Guérard réunit les deux formes. Le même radical se lit Picono, Pigone, Pigon, Pigono, Pingon, avec g ou c.\n\nL’acte de 1246 est passé près de Pignans, sur la route de Saint-Maximin, où Li Picont tiennent vignes en 1252. En janvier 1328, un Bertrandus de Pigono reçoit une canonicat à Aix : la maison d’Aix conserve le même prénom et la même charge.",
       "tags": [
         "Aix",
         "1244",
@@ -21666,7 +21722,9 @@
       ],
       "parents": [],
       "spouses": [],
-      "children": [],
+      "children": [
+        "bertrand-pigono-1328"
+      ],
       "sources": [
         {
           "label": "Cartulaire de Saint-Victor, t. II, n° 948, p. 385 (Guérard, 1857)",
@@ -21847,19 +21905,21 @@
       "particle": "",
       "birth": "",
       "death": "",
-      "dateDisplay": "témoin à Castellane, 25 mars 1256",
+      "dateDisplay": "Castellane, 25 mars 1256 ; prieur, 1260",
       "dateNote": "Cartulaire de Lérins, 2e partie, Moris 1905, n° CVII, p. 177. Index : Piconus (Guilielmus).",
       "layoutYear": 1256,
       "place": "Castellane (Haute-Provence)",
       "sex": "M",
       "branch": "aix-picono-witnesses",
-      "occupation": "Témoin (acte de Lérins)",
-      "summary": "Le 25 mars 1256, à Castellane, Guillelmus Picono assiste comme témoin à un acte du cartulaire de Lérins (deuxième partie, Moris, 1905, n° CVII, p. 177 ; Archives des Alpes-Maritimes, H 1055). Le texte n’écrit pas « de » devant le nom.\n\nIl tombe la même année que le syndic Pierre de Pigon à Aix. Aucun acte ne montre un lien avec Aix ni avec Henry.",
+      "occupation": "Témoin à Castellane (1256) ; prieur de Saint-André-du-Roc (1260)",
+      "summary": "Le 25 mars 1256, à Castellane, Guillelmus Picono assiste comme témoin à un acte du cartulaire de Lérins (Moris, 1905, n° CVII, p. 177). L’abbé Laurensi l’identifie avec Guillaume Piconi, prieur de Saint-André-du-Roc à Castellane en 1260, qui traite avec le prince Boniface de Castellane, l’évêque Raymond de Senez et la communauté pour le transfert du service paroissial à Saint-Victor. Il appartient au même cercle de Haute-Provence que l’alliance d’Oraison d’Henry, et au même temps que Pierre de Pigon, syndic d’Aix.",
       "tags": [
         "1256",
+        "1260",
         "Castellane",
+        "prieur",
         "Lérins",
-        "piste",
+        "Piconi",
         "primaire"
       ],
       "parents": [],
@@ -21869,6 +21929,10 @@
         {
           "label": "Cartulaire de Lérins, 2e partie, Moris 1905, n° CVII, p. 177",
           "url": "https://archive.org/details/cartulairedelab02natigoog"
+        },
+        {
+          "label": "Laurensi, Histoire de Castellane — Guillaume Piconi, prieur 1260",
+          "url": "http://jc.clariond.free.fr/Laurensi/laurensi.pdf"
         }
       ],
       "parentLinks": [],
@@ -21877,7 +21941,11 @@
         "Picono",
         "de Picono",
         "Pigono",
-        "Pingon"
+        "Pingon",
+        "Guillaume Piconi",
+        "Piconi",
+        "Piconus",
+        "Guilielmus Piconus"
       ],
       "arms": [
         "pingon-aix"
@@ -21930,21 +21998,23 @@
       "particle": "de",
       "birth": "",
       "death": "",
-      "dateDisplay": "témoin à Conques, 1074-1087",
-      "dateNote": "Cartulaire de Conques, n° 52 (de Pigon, 1074-1087) et n° 53 (de Picon, 1076). Lié au château de Picon à Eynesse (Gironde).",
+      "dateDisplay": "Conques 1074–1087 ; La Réole 1087",
+      "dateNote": "Conques n°s 52–53 (1074–1087 / 1076) ; Cartulaire de La Réole, nos C et CXLIX (1087) : Grimoardum de Picone, fidejussor.",
       "layoutYear": 1076,
       "place": "Conques (Rouergue) / Eynesse (Gironde)",
       "sex": "M",
       "branch": "seigneurs-picon",
       "occupation": "Témoin seigneurial (château de Picon à Eynesse)",
-      "summary": "Grimoardus signe « de Pigon » (n° 52, 1074-1087) et « de Picon » (n° 53, 1076) au cartulaire de l’abbaye de Conques, dans le même livre qui conserve les formes Bego et Begonis. L’éditeur rattache ce fief au château de Picon à Eynesse, sur la Dordogne. Attestation illustre antérieure d’un siècle et demi aux actes d’Aix, et jalon majeur de la constellation Pigon / Picon.\n\nAutour de lui se lit toute une parentèle. Willelmus et Arnaldus Grimoardi signent et donnent à Le Canet et à Bretenord ; Boson de Montravel est l’oncle maternel des deux frères, ce qui donne pour épouse à Grimoardus une fille d’Isarn de Montravel, sœur de Boson et d’Arman. Grimoardus Aimoynus, Aurigunda et Aalauda codonent Bretenord. Plus tôt, un Grimoardus périgourdin (943-964) a pour femme Aladaudis et pour fils Hebrardus ; plus tard, Grimoardus de Pico rend hommage en 1274, et Guiraut de Picon sert le roi en 1342. Les mêmes graphies de Pigon / de Picon rejoignent les de Picono, de Pigone et de Pigono d’Aix, jusqu’à Henry de Pingon.\n\nLa charte 52 de Conques écrit de Pigon, la charte 53 de Picon, la charte 84 « vinea mea de Pinconesca ». Bémont imprime « Grimoardus de Pico » (1274) et traduit « Grimoard du Pic », tandis que le Bulletin de la SHAP, t. 47 (1920), lit le même manuscrit de Wolfenbüttel « Grimoart de Picon » : un trait nasal sur le o final vaut n, et Pico se lit Picon.",
+      "summary": "Grimoardus signe « de Pigon » (n° 52, 1074-1087) et « de Picon » (n° 53, 1076) au cartulaire de l’abbaye de Conques, dans le même livre qui conserve les formes Bego et Begonis. L’éditeur rattache ce fief au château de Picon à Eynesse, sur la Dordogne. Attestation illustre antérieure d’un siècle et demi aux actes d’Aix, et jalon majeur de la constellation Pigon / Picon.\n\nAutour de lui se lit toute une parentèle. Willelmus et Arnaldus Grimoardi signent et donnent à Le Canet et à Bretenord ; Boson de Montravel est l’oncle maternel des deux frères, ce qui donne pour épouse à Grimoardus une fille d’Isarn de Montravel, sœur de Boson et d’Arman. Grimoardus Aimoynus, Aurigunda et Aalauda codonent Bretenord. Plus tôt, un Grimoardus périgourdin (943-964) a pour femme Aladaudis et pour fils Hebrardus ; plus tard, Grimoardus de Pico rend hommage en 1274, et Guiraut de Picon sert le roi en 1342. Les mêmes graphies de Pigon / de Picon rejoignent les de Picono, de Pigone et de Pigono d’Aix, jusqu’à Henry de Pingon.\n\nLa charte 52 de Conques écrit de Pigon, la charte 53 de Picon, la charte 84 « vinea mea de Pinconesca ». Bémont imprime « Grimoardus de Pico » (1274) et traduit « Grimoard du Pic », tandis que le Bulletin de la SHAP, t. 47 (1920), lit le même manuscrit de Wolfenbüttel « Grimoart de Picon » : un trait nasal sur le o final vaut n, et Pico se lit Picon.\n\nEn 1087, le cartulaire de La Réole le nomme Grimoardum de Picone parmi les garants de deux notices du prieuré. L’ecclesia de Picone est confirmée à Saint-Florent par les bulles de 1122, 1142 et 1146. Le château de Picon, à Eynesse face à Montcaret, porte son nom jusqu’au XIVᵉ siècle.",
       "tags": [
         "1076",
         "Pigon",
         "Picon",
         "Conques",
         "Eynesse",
-        "piste"
+        "piste",
+        "1087",
+        "La Réole"
       ],
       "parents": [],
       "spouses": [
@@ -21952,7 +22022,8 @@
       ],
       "children": [
         "willelmus-grimoardi-1074",
-        "arnaldus-grimoardi-1074"
+        "arnaldus-grimoardi-1074",
+        "grimoardus-de-pico-1126"
       ],
       "sources": [
         {
@@ -21970,6 +22041,18 @@
         {
           "label": "Saint-Florent (Guyenne)",
           "url": "https://guyenne.fr/ArchivesPerigord/Cartulaires/cartulaire_saint-florent.htm"
+        },
+        {
+          "label": "Cartulaire de La Réole — AHG t. V (1863)",
+          "url": "https://books.google.com/books?id=Ai3nfaCtjTYC"
+        },
+        {
+          "label": "Société archéologique de Bordeaux, t. 51 (1934), pièces justificatives",
+          "url": "https://archive.org/details/SAB-51_3-4"
+        },
+        {
+          "label": "Chartes de Saint-Florent — ecclesia de Picone",
+          "url": "http://guyenne.fr/ArchivesPerigord/Cartulaires/cartulaire_saint-florent.htm"
         }
       ],
       "parentLinks": [],
@@ -21981,7 +22064,10 @@
         "Grimoart de Picon",
         "Grimoardus de Pico",
         "Picon",
-        "Pigon"
+        "Pigon",
+        "Grimoardum de Picone",
+        "de Picone",
+        "Pinconus"
       ]
     },
     {
@@ -23949,88 +24035,115 @@
     {
       "id": "grimoardus-de-pico-1274",
       "given": "Grimoardus",
-      "family": "Pico",
+      "family": "Pico / Picon",
       "particle": "de",
       "birth": "",
       "death": "",
-      "dateDisplay": "20 mars 1274 · hommage à Édouard Ier (Bordeaux)",
-      "layoutYear": 1274,
+      "dateDisplay": "Puyguilhem, 26 mars 1265 ; hommage 20 mars 1274",
+      "layoutYear": 1265,
       "place": "Bordeaux / Puyguilhem / Clanexer",
       "sex": "M",
       "branch": "seigneurs-picon",
-      "occupation": "Seigneur ; homme lige d’Édouard Ier pour Puyguilhem et Clanexer",
-      "summary": "Le 20 mars 1274, à Bordeaux, Grimoardus de Pico (Grimoart de Picon, Grimoard du Pic) rend hommage à Édouard Ier pour des fiefs à Puyguilhem et Clanexer (Bémont, Recogniciones feodorum in Aquitania, n° 264 / Delpit n° 228). Continuité du nom Grimoardus et de Picon depuis Grimoardus de Pigon (1076). Identification possible avec le seigneur de Picon d’Eynesse, époux de R. de Gavaudun (testament du 12 août 1272) : piste colligée dans le même pays et les mêmes années.\n\nBémont imprime « Grimoardus de Pico » (1274) et traduit « Grimoard du Pic », tandis que le Bulletin de la SHAP, t. 47 (1920), lit le même manuscrit de Wolfenbüttel « Grimoart de Picon » : un trait nasal sur le o final vaut n, et Pico se lit Picon.",
+      "occupation": "Seigneur à Puyguilhem et Clanexer ; hommage lige à Édouard Ier",
+      "summary": "Le 26 mars 1265, Grimoart de Picon cède, avec Auger de Puychagut et Hélie de Saint-Michel, des droits à Puyguilhem pour la bastide de Sainte-Eulalie. Le 20 mars 1274, Grimoardus de Pico rend hommage lige à Édouard Ier pour Puyguilhem et Clanexer, et tient le mansum Gerardene en la paroisse de Monbos. Il porte le prénom rare de Grimoardus et le fief de Picon dans le même pays où Grimoardus de Pigon témoignait en 1076, et où le cartulaire de La Réole suit Grimoardus de Picon de père en fils en 1175–1178. Les tenanciers de 1274 « tenent a Grimoardo de Pico ».",
       "tags": [
         "Picon",
+        "1265",
         "1274",
+        "Puyguilhem",
         "Aquitaine",
-        "tradition"
+        "Grimoart"
       ],
-      "parents": [],
+      "parents": [
+        "grimoardus-fils-picon-1175"
+      ],
       "spouses": [],
       "children": [],
       "sources": [
         {
-          "label": "Bémont, Recogniciones feodorum (Gallica)",
-          "url": "https://gallica.bnf.fr/ark:/12148/bpt6k6215585b.texteImage"
+          "label": "SHAP t. XLVII (1920) — Bastides, Grimoart de Picon 1265",
+          "url": "http://www.guyenne.fr/ArchivesPerigord/SHAP/T47_1920/Bastides_roles_gascons.htm"
         },
         {
-          "label": "Recogniciones, Guyenne / Wolfenbüttel",
-          "url": "https://guyenne.fr/ArchivesPerigord/Wolfenbuttel/recogniciones_feodorum_bemont.htm"
+          "label": "Bémont, Recogniciones feodorum, nos 261, 264, 274",
+          "url": "https://archive.org/details/recueildactesrel34bmuoft"
         },
         {
-          "label": "Bastides et rôles gascons, SHAP",
-          "url": "https://www.guyenne.fr/ArchivesPerigord/SHAP/T47_1920/Bastides_roles_gascons.htm"
-        },
-        {
-          "label": "Seigneur de Picon, Eynesse 1272",
-          "url": "arbre.html#seigneur-picon-eynesse-1272"
+          "label": "Cartulaire de La Réole — AHG t. V, pp. 264 et 266",
+          "url": "https://books.google.com/books?id=Ai3nfaCtjTYC"
         }
       ],
-      "parentLinks": [],
+      "parentLinks": [
+        {
+          "id": "grimoardus-fils-picon-1175",
+          "status": "tradition",
+          "source": "Même prénom Grimoardus, même fief de Picon / Pico, même pays de la Dordogne (La Réole → Puyguilhem)."
+        }
+      ],
       "marks": [],
-      "dateNote": "20 III 1274 ; Bémont n° 264.",
+      "dateNote": "SHAP t. XLVII (1920) : Grimoart de Picon, cession du 26 mars 1265 ; Bémont nos 261, 264, 274 : Grimoardus de Pico, 20 mars 1274.",
       "aliases": [
         "Grimoart de Picon",
-        "Grimoard du Pic",
         "Grimoardus de Pico",
+        "Grincardus de Pico",
         "de Pico",
-        "de Picon"
+        "de Picon",
+        "Picon"
       ]
     },
     {
       "id": "guiraut-de-picon-1342",
-      "given": "Guiraut",
+      "given": "Guiraut / Géraud",
       "family": "Picon",
       "particle": "de",
       "birth": "",
-      "death": "",
-      "dateDisplay": "1er juin 1342 · valet du roi (Gascon Rolls)",
+      "death": "après 6 mars 1366",
+      "dateDisplay": "Gascon Rolls 1342 ; testament à Saint-Émilion, 6 mars 1366",
       "layoutYear": 1342,
-      "place": "diocèse de Bazas / baylie de Saint-Sauveur-de-Meilhan",
+      "place": "Bazadais / Saint-Émilion (Gironde)",
       "sex": "M",
       "branch": "seigneurs-picon",
-      "occupation": "Valet du roi ; diocèse de Bazas",
-      "summary": "Guiraut de Picon (Pycun), valet du roi, est nommé le 1er juin 1342 dans les Gascon Rolls (C61/54, entrées 225-226), pour le diocèse de Bazas et la baylie de Saint-Sauveur-de-Meilhan. Continuité du nom de Picon en Guyenne au XIVe siècle, après Grimoardus de Pigon et Grimoardus de Pico.",
+      "occupation": "Damoiseau ; valet du roi ; seigneur à Saint-Émilion",
+      "summary": "Guiraut de Picon, dit aussi Pycun, valet du roi, figure aux Gascon Rolls vers 1342 pour des rentes de 125 livres bordelaises perdues dans la guerre d’Aquitaine. Le 6 mars 1366, Géraud de Picon, damoiseau, teste à Saint-Émilion : il nomme sa mère Comtor de Paugas, sa femme Agnès de Passavent, et son neveu Pierre Élie. Il prolonge la maison de Picon des bords de la Dordogne, à vingt kilomètres du château de Picon à Eynesse.",
       "tags": [
         "Picon",
         "1342",
+        "1366",
+        "Saint-Émilion",
         "Gascon Rolls",
-        "tradition"
+        "damoiseau"
       ],
-      "parents": [],
-      "spouses": [],
+      "parents": [
+        "comtor-de-paugas"
+      ],
+      "spouses": [
+        "agnes-de-passavent"
+      ],
       "children": [],
       "sources": [
         {
-          "label": "Gascon Rolls, entity Guiraut de Picon",
+          "label": "Gascon Rolls, entity-027953 (C61/54)",
           "url": "https://www.gasconrolls.org/indexes/entity-027953.html"
+        },
+        {
+          "label": "AHG t. 30 — testament de Géraud de Picon, 6 mars 1366",
+          "url": "https://archive.org/details/archiveshistori00girogoog"
         }
       ],
-      "parentLinks": [],
+      "parentLinks": [
+        {
+          "id": "comtor-de-paugas",
+          "status": "acte",
+          "source": "Testament de Géraud de Picon, 6 mars 1366 : sa mère Comtor de Paugas."
+        }
+      ],
       "marks": [],
       "aliases": [
-        "Pycun"
+        "Guiraut de Picon",
+        "Géraud de Picon",
+        "Pycun",
+        "de Picon",
+        "Picon"
       ]
     },
     {
@@ -24284,6 +24397,706 @@
       ],
       "parentLinks": [],
       "marks": []
+    },
+    {
+      "birth": "",
+      "death": "",
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "parentLinks": [],
+      "sources": [
+        {
+          "label": "ARCA — AD49 H 3466 (rouleau de Montcaret)",
+          "url": "https://arca.irht.cnrs.fr/ark:/63955/md29b5646z4n"
+        },
+        {
+          "label": "Chartes de Saint-Florent, charte XXXII (Marchegay)",
+          "url": "http://guyenne.fr/ArchivesPerigord/Cartulaires/cartulaire_saint-florent.htm"
+        }
+      ],
+      "tags": [
+        "Pinconus",
+        "Montcaret",
+        "c. 1100",
+        "H 3466",
+        "primaire"
+      ],
+      "marks": [],
+      "aliases": [
+        "Pinconus",
+        "petro pincono",
+        "Pinconio",
+        "Pinçonio",
+        "Picon"
+      ],
+      "sex": "M",
+      "id": "petrus-pinconus-montcaret",
+      "given": "Petrus",
+      "family": "Pinconus",
+      "particle": "",
+      "dateDisplay": "Montcaret, fin XIᵉ – début XIIᵉ s.",
+      "dateNote": "AD Maine-et-Loire H 3466, charte 32 ; manuscrit : « petro pincono ».",
+      "layoutYear": 1100,
+      "place": "Montcaret / Vélines (Dordogne)",
+      "branch": "seigneurs-picon",
+      "occupation": "Témoin laïc à Saint-Pierre de Montcaret",
+      "summary": "Sur le rouleau H 3466 du prieuré de Montcaret, la charte 32 nomme Petrus Pinconus parmi les témoins laïcs d’une donation de Guillaume Geoffroi à la croix de Vélines : « laicis vero petro pincono helia pbro ». Montcaret est face au château de Picon, à Eynesse. Cette forme Pinconus, avec n, se lit déjà dans le voisinage de Grimoardus de Pigon, un siècle et demi avant les de Picono d’Aix et deux siècles avant Ballada Pinconus à Chieri."
+    },
+    {
+      "birth": "",
+      "death": "",
+      "parents": [
+        "grimoardus-de-pigon-1076"
+      ],
+      "spouses": [],
+      "children": [
+        "grimoardus-de-picon-1175"
+      ],
+      "parentLinks": [
+        {
+          "id": "grimoardus-de-pigon-1076",
+          "status": "tradition",
+          "source": "Même prénom Grimoardus et même maison de Picon à La Réole ; Cartulaire de La Réole, n° CXVIII (1126)."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Cartulaire de La Réole — AHG t. V, n° CXVIII, p. 162",
+          "url": "https://books.google.com/books?id=Ai3nfaCtjTYC"
+        }
+      ],
+      "tags": [
+        "1126",
+        "La Réole",
+        "Pico",
+        "Grimoardus"
+      ],
+      "marks": [],
+      "aliases": [
+        "Grimoardo de Pico",
+        "de Pico",
+        "de Picon",
+        "Grimoardus"
+      ],
+      "sex": "M",
+      "id": "grimoardus-de-pico-1126",
+      "given": "Grimoardus",
+      "family": "Pico",
+      "particle": "de",
+      "dateDisplay": "La Réole, 1126",
+      "dateNote": "Cartulaire de La Réole, n° CXVIII, p. 162.",
+      "layoutYear": 1126,
+      "place": "La Réole / Duras (Gironde)",
+      "branch": "seigneurs-picon",
+      "occupation": "Témoin (achat du prieuré de Saint-Airard de Duras)",
+      "summary": "En 1126, Grimoardo de Pico témoigne à l’achat du prieuré de Saint-Airard de Duras par La Réole. Il porte le même prénom et le même nom que Grimoardus de Pigon / de Picon (1074–1087) et que Grimoardus de Picon, père, en 1175–1178. La maison de Picon se suit ainsi à La Réole de 1087 à 1178."
+    },
+    {
+      "birth": "",
+      "death": "",
+      "parents": [
+        "grimoardus-de-pico-1126"
+      ],
+      "spouses": [],
+      "children": [
+        "grimoardus-fils-picon-1175"
+      ],
+      "parentLinks": [
+        {
+          "id": "grimoardus-de-pico-1126",
+          "status": "tradition",
+          "source": "Continuité du prénom Grimoardus et du nom de Picon à La Réole (1126 → 1175)."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Cartulaire de La Réole — AHG t. V, n° XCV, p. 135",
+          "url": "https://books.google.com/books?id=Ai3nfaCtjTYC"
+        }
+      ],
+      "tags": [
+        "1175",
+        "1178",
+        "La Réole",
+        "Picon",
+        "père",
+        "acte"
+      ],
+      "marks": [],
+      "aliases": [
+        "Grimoardus de Picon",
+        "de Picon",
+        "de Pico"
+      ],
+      "sex": "M",
+      "id": "grimoardus-de-picon-1175",
+      "given": "Grimoardus",
+      "family": "Picon",
+      "particle": "de",
+      "dateDisplay": "La Réole, 1175–1178",
+      "dateNote": "Cartulaire de La Réole, n° XCV, p. 135, § 83.",
+      "layoutYear": 1175,
+      "place": "La Réole (Gironde)",
+      "branch": "seigneurs-picon",
+      "occupation": "Donateur au prieuré de La Réole",
+      "summary": "Entre 1175 et 1178, Grimoardus de Picon et son fils, lui aussi nommé Grimoardus, donnent à Dieu et à saint Pierre de La Réole un homme nommé Raimundus Balb, pour l’âme d’un fils nommé Canard, fils de la fille de Canard de Lobegs. Le prénom Grimoardus passe ainsi de père en fils dans la maison de Picon. Parmi les témoins figure Guilhelmus Arnald de Lobegs, chevalier."
+    },
+    {
+      "birth": "",
+      "death": "",
+      "parents": [
+        "grimoardus-de-picon-1175"
+      ],
+      "spouses": [],
+      "children": [
+        "grimoardus-de-pico-1274"
+      ],
+      "parentLinks": [
+        {
+          "id": "grimoardus-de-picon-1175",
+          "status": "acte",
+          "source": "Cartulaire de La Réole, n° XCV : « Grimoardus de Picon, et item Grimoardus, filius ejus »."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Cartulaire de La Réole — AHG t. V, n° XCV, p. 135",
+          "url": "https://books.google.com/books?id=Ai3nfaCtjTYC"
+        }
+      ],
+      "tags": [
+        "1175",
+        "1178",
+        "La Réole",
+        "fils",
+        "acte"
+      ],
+      "marks": [],
+      "aliases": [
+        "Grimoardus",
+        "de Picon",
+        "filius ejus"
+      ],
+      "sex": "M",
+      "id": "grimoardus-fils-picon-1175",
+      "given": "Grimoardus",
+      "family": "Picon",
+      "particle": "de",
+      "dateDisplay": "fils de Grimoardus de Picon, 1175–1178",
+      "dateNote": "Cartulaire de La Réole, n° XCV : « Grimoardus de Picon, et item Grimoardus, filius ejus ».",
+      "layoutYear": 1195,
+      "place": "La Réole (Gironde)",
+      "branch": "seigneurs-picon",
+      "occupation": "Donateur avec son père",
+      "summary": "Grimoardus, fils de Grimoardus de Picon, donne avec son père un serf au prieuré de La Réole entre 1175 et 1178. L’acte écrit expressément « filius ejus » : le prénom Grimoardus se transmet de père en fils dans cette maison."
+    },
+    {
+      "birth": "",
+      "death": "",
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "parentLinks": [],
+      "sources": [
+        {
+          "label": "Trabut-Cussac / SAB — hommages d’Aquitaine, n° 511",
+          "url": "https://archive.org/details/SAB-Trabut-Cussac"
+        }
+      ],
+      "tags": [
+        "1272",
+        "Pellegrue",
+        "chevalier",
+        "Picon"
+      ],
+      "marks": [],
+      "aliases": [
+        "Vivianus de Picon",
+        "de Picon",
+        "Picon"
+      ],
+      "sex": "M",
+      "id": "vivien-de-picon-1272",
+      "given": "Vivien",
+      "family": "Picon",
+      "particle": "de",
+      "dateDisplay": "Pellegrue, 8 février 1272",
+      "dateNote": "Trabut-Cussac, n° 511.",
+      "layoutYear": 1272,
+      "place": "Pellegrue (Gironde)",
+      "branch": "seigneurs-picon",
+      "occupation": "Chevalier",
+      "summary": "Le 8 février 1272, Vivien de Picon, chevalier, donne avec Auger Cot, Arnaud et Armand de Pellegrue, frères, un tiers de la justice de Pellegrue au roi d’Angleterre. Il appartient à la même maison de Picon que Grimoart de Picon (1265) et que le seigneur de Picon, époux de R. de Gavaudun (1272)."
+    },
+    {
+      "birth": "",
+      "death": "avant c. 1289",
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "parentLinks": [],
+      "sources": [
+        {
+          "label": "Rôles gascons t. 2, n° 1367",
+          "url": "https://archive.org/details/rlesgasc02michuoft"
+        }
+      ],
+      "tags": [
+        "Pycon",
+        "La Réole",
+        "c. 1289",
+        "Picon"
+      ],
+      "marks": [],
+      "aliases": [
+        "Elias de Pycon",
+        "Élie de Picon",
+        "Elye de Pycon",
+        "de Picon",
+        "de Pico"
+      ],
+      "sex": "M",
+      "id": "elias-de-pycon-reole",
+      "given": "Elias",
+      "family": "Pycon",
+      "particle": "de",
+      "dateDisplay": "La Réole, mort avant c. 1289",
+      "dateNote": "Rôles gascons t. 2, n° 1367 : « domum que fuit Elye de Pycon ».",
+      "layoutYear": 1270,
+      "place": "La Réole (Gironde)",
+      "branch": "seigneurs-picon",
+      "occupation": "Bourgeois / propriétaire à La Réole",
+      "summary": "Les Rôles gascons mentionnent à La Réole la maison qui fut à Elias de Pycon. Mort avant environ 1289, il appartient au corridor Bazas–La Réole–Picon où Grimoardus de Pico et Géraud de Picon portent le même nom."
+    },
+    {
+      "birth": "",
+      "death": "",
+      "parents": [],
+      "spouses": [
+        "guiraut-de-picon-1342"
+      ],
+      "children": [],
+      "parentLinks": [],
+      "sources": [
+        {
+          "label": "AHG t. 30 — testament de Géraud de Picon",
+          "url": "https://archive.org/details/archiveshistori00girogoog"
+        }
+      ],
+      "tags": [
+        "1366",
+        "Passavent",
+        "Saint-Émilion"
+      ],
+      "marks": [],
+      "aliases": [
+        "Agnes Passabenta",
+        "Passavent"
+      ],
+      "sex": "F",
+      "id": "agnes-de-passavent",
+      "given": "Agnès",
+      "family": "Passavent",
+      "particle": "de",
+      "dateDisplay": "épouse de Géraud de Picon, 1366",
+      "layoutYear": 1345,
+      "place": "Saint-Émilion (Gironde)",
+      "branch": "seigneurs-picon",
+      "occupation": "Épouse de Géraud de Picon",
+      "summary": "Agnès de Passavent (Agnes Passabenta) est nommée épouse de Géraud de Picon dans son testament du 6 mars 1366 à Saint-Émilion."
+    },
+    {
+      "birth": "",
+      "death": "",
+      "parents": [],
+      "spouses": [],
+      "children": [
+        "guiraut-de-picon-1342"
+      ],
+      "parentLinks": [],
+      "sources": [
+        {
+          "label": "AHG t. 30 — testament de Géraud de Picon",
+          "url": "https://archive.org/details/archiveshistori00girogoog"
+        }
+      ],
+      "tags": [
+        "1366",
+        "Paugas",
+        "mère"
+      ],
+      "marks": [],
+      "aliases": [
+        "Comtor de Paugas",
+        "Paugas"
+      ],
+      "sex": "F",
+      "id": "comtor-de-paugas",
+      "given": "Comtor",
+      "family": "Paugas",
+      "particle": "de",
+      "dateDisplay": "mère de Géraud de Picon, nommée en 1366",
+      "layoutYear": 1320,
+      "place": "Bazadais / Saint-Émilion",
+      "branch": "seigneurs-picon",
+      "occupation": "Mère de Géraud de Picon",
+      "summary": "Comtor de Paugas est nommée mère de Géraud de Picon dans le testament du 6 mars 1366."
+    },
+    {
+      "birth": "",
+      "death": "",
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "parentLinks": [],
+      "sources": [
+        {
+          "label": "Baratier, Enquêtes de Charles Ier (1252 et 1278)",
+          "url": "https://archive.org/details/fr-mmsh-mdq-prj-mg-004"
+        }
+      ],
+      "tags": [
+        "1252",
+        "Saint-Maximin",
+        "Picont",
+        "Picon",
+        "Baratier"
+      ],
+      "marks": [],
+      "aliases": [
+        "Li Picont",
+        "Picon",
+        "Picont"
+      ],
+      "sex": "M",
+      "id": "li-picont-saint-maximin-1252",
+      "given": "Li Picont",
+      "family": "Picon",
+      "particle": "",
+      "dateDisplay": "Saint-Maximin, enquête de 1252",
+      "dateNote": "Baratier, Enquêtes de Charles Ier, Bajulia S. Maximini, §358.",
+      "layoutYear": 1252,
+      "place": "Saint-Maximin-la-Sainte-Baume (Var)",
+      "branch": "aix-picono-witnesses",
+      "occupation": "Tenanciers de vignes (garde des vignes)",
+      "summary": "L’enquête de Charles Ier d’Anjou en 1252 nomme Li Picont, ou Picon, parmi les tenanciers de vignes de la bajulia de Saint-Maximin. La forme occitane plurielle « Li Picont » désigne la famille Picon sur la route d’Aix vers Pignans, où Bertrand de Pigone est chanoine en 1246. Ils appartiennent au même horizon provençal qu’Henry, Bertrand et Pierre de Pigon."
+    },
+    {
+      "birth": "",
+      "death": "",
+      "parents": [
+        "henry-aix-1225"
+      ],
+      "spouses": [],
+      "children": [],
+      "parentLinks": [
+        {
+          "id": "henry-aix-1225",
+          "status": "tradition",
+          "source": "Même maison de Pigone / Pingon d’Aix ; Camera, Annali ; nourrice des fils de Charles II."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Camera, Annali delle Due Sicilie, t. II",
+          "url": "https://archive.org/details/annalidelledues01camegoog"
+        },
+        {
+          "label": "Toynbee, S. Louis of Toulouse (1929), p. 37",
+          "url": "https://archive.org/details/slouisoftoulouse00toyn"
+        },
+        {
+          "label": "Treccani — Raimondo Berengario d’Angiò",
+          "url": "https://www.treccani.it/enciclopedia/raimondo-berengario-d-angio_(Dizionario-Biografico)/"
+        }
+      ],
+      "tags": [
+        "Aix",
+        "c. 1280",
+        "1303",
+        "nourrice",
+        "Pigone",
+        "Anjou"
+      ],
+      "marks": [],
+      "aliases": [
+        "Adelasia de Pigone",
+        "de Pigone",
+        "Pigone",
+        "Pigono",
+        "Pingon"
+      ],
+      "sex": "F",
+      "id": "adelasia-de-pigone-1280",
+      "given": "Adelasia",
+      "family": "Pigone",
+      "particle": "de",
+      "dateDisplay": "nourrice angevine, c. 1280–1303",
+      "dateNote": "Camera, Annali delle Due Sicilie ; registres angevins an. 1303.",
+      "layoutYear": 1280,
+      "place": "Aix-en-Provence",
+      "branch": "savoy-tradition",
+      "occupation": "Nourrice des princes angevins ; feudataire d’un four à Aix",
+      "summary": "Adelasia de Pigone, de la ville d’Aix, élève Raymond-Bérenger d’Anjou et ses frères en Provence. En 1303, le roi Charles II lui concède un four en fief et, à la mort du prince, une rente annuelle de cinq livres de coronats. Elle appartient à la maison de Pigone / Pingon d’Aix, une génération après le testament d’Henry (1253) et après Pierre de Pigon, syndic."
+    },
+    {
+      "birth": "",
+      "death": "",
+      "parents": [
+        "bertrand-picono-1244"
+      ],
+      "spouses": [],
+      "children": [],
+      "parentLinks": [
+        {
+          "id": "bertrand-picono-1244",
+          "status": "tradition",
+          "source": "Même prénom Bertrand, même canonicat aixois, formes de Pigone / de Pigono."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Jean XXII, Lettres communes t. VII, n° 40122",
+          "url": "https://archive.org/details/lettrescommunes07romeuoft"
+        }
+      ],
+      "tags": [
+        "Aix",
+        "1328",
+        "chanoine",
+        "Pigono",
+        "Jean XXII"
+      ],
+      "marks": [],
+      "aliases": [
+        "Bertrandus de Pigono",
+        "de Pigono",
+        "Pigono",
+        "Pingon"
+      ],
+      "sex": "M",
+      "id": "bertrand-pigono-1328",
+      "given": "Bertrand",
+      "family": "Pigono",
+      "particle": "de",
+      "dateDisplay": "chanoine d’Aix, janvier 1328",
+      "dateNote": "Jean XXII, Lettres communes t. VII, n° 40122 (20/21 janvier 1328).",
+      "layoutYear": 1328,
+      "place": "Aix-en-Provence",
+      "branch": "savoy-tradition",
+      "occupation": "Chanoine de l’église d’Aix",
+      "summary": "En janvier 1328, Bertrandus de Pigono reçoit un canonicat à l’église d’Aix, avec expectation de prébende. Il porte le même prénom et la même charge que Bertrand de Pigone, chanoine en 1246. La maison d’Aix tient ainsi le chapitre de Saint-Sauveur de génération en génération."
+    },
+    {
+      "birth": "",
+      "death": "",
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "parentLinks": [],
+      "sources": [
+        {
+          "label": "BSSS t. III (Gabotto, 1912), doc. L, p. 223",
+          "url": "https://archive.org/details/bsss-iii"
+        }
+      ],
+      "tags": [
+        "1183",
+        "Pinerolo",
+        "Piconus",
+        "moine",
+        "Piémont"
+      ],
+      "marks": [],
+      "aliases": [
+        "Johannes Piconus",
+        "Piconus",
+        "iohannes piconus"
+      ],
+      "sex": "M",
+      "id": "johannes-piconus-pinerolo-1183",
+      "given": "Johannes",
+      "family": "Piconus",
+      "particle": "",
+      "dateDisplay": "moine à Pinerolo, 1183",
+      "dateNote": "BSSS t. III, doc. L, p. 223.",
+      "layoutYear": 1183,
+      "place": "Pinerolo (Piémont)",
+      "branch": "piemont-pinzonus",
+      "occupation": "Moine bénédictin (Santa Maria di Pinerolo)",
+      "summary": "En 1183, Johannes Piconus figure parmi les cinq moines témoins d’une donation de Guillaume Carros à l’abbaye de Pinerolo. Neuf ans avant Michael Pinzonus à Chieri, il ancre la forme Piconus en Piémont, sur la route de Turin et de Chieri, où Jacques de Pingon, fils d’Henry, s’établira en 1275."
+    },
+    {
+      "birth": "",
+      "death": "",
+      "parents": [],
+      "spouses": [],
+      "children": [
+        "ballada-pinzonus-chieri-1273"
+      ],
+      "parentLinks": [],
+      "sources": [
+        {
+          "label": "Codex Astensis, t. II, nos 263 et 279",
+          "url": "https://archive.org/details/codexastensisqui02sell"
+        }
+      ],
+      "tags": [
+        "1192",
+        "1199",
+        "Chieri",
+        "Pinzonus",
+        "Pinzanus",
+        "Piémont"
+      ],
+      "marks": [],
+      "aliases": [
+        "Michael Pinzonus",
+        "Pinzanus",
+        "Pinzonus",
+        "Pinconus"
+      ],
+      "sex": "M",
+      "id": "michael-pinzonus-chieri-1192",
+      "given": "Michael",
+      "family": "Pinzonus",
+      "particle": "",
+      "dateDisplay": "juré de Chieri, 1192 et 1199",
+      "dateNote": "Codex Astensis t. II, nos 263 (1192) et 279 (13 octobre 1199).",
+      "layoutYear": 1192,
+      "place": "Chieri (Piémont)",
+      "branch": "piemont-pinzonus",
+      "occupation": "Juré / homme de la commune de Chieri",
+      "summary": "Michael Pinzanus, puis Pinzonus, figure parmi les hommes jurés de la commune de Chieri en 1192 et le 13 octobre 1199. Chieri est la ville même où Jacques de Pingon, quatrième fils d’Henry d’Aix, s’établit en 1275. Les formes Pinzanus, Pinzonus et Pinconus se lisent pour la même maison communale."
+    },
+    {
+      "birth": "",
+      "death": "",
+      "parents": [
+        "michael-pinzonus-chieri-1192"
+      ],
+      "spouses": [],
+      "children": [],
+      "parentLinks": [
+        {
+          "id": "michael-pinzonus-chieri-1192",
+          "status": "tradition",
+          "source": "Même commune de Chieri, mêmes formes Pinzonus / Pinconus ; Codex Astensis t. II."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Codex Astensis, t. II, nos 267, 269, 270",
+          "url": "https://archive.org/details/codexastensisqui02sell"
+        }
+      ],
+      "tags": [
+        "1273",
+        "Chieri",
+        "Pinzonus",
+        "Pinconus",
+        "conseiller",
+        "Piémont"
+      ],
+      "marks": [],
+      "aliases": [
+        "Ballada Pinzonus",
+        "Ballada Pinconus",
+        "Pinzonus",
+        "Pinconus"
+      ],
+      "sex": "M",
+      "id": "ballada-pinzonus-chieri-1273",
+      "given": "Ballada",
+      "family": "Pinzonus",
+      "particle": "",
+      "dateDisplay": "conseiller de Chieri, 21 mars 1273",
+      "dateNote": "Codex Astensis t. II, nos 267, 269, 270.",
+      "layoutYear": 1273,
+      "place": "Chieri (Piémont)",
+      "branch": "piemont-pinzonus",
+      "occupation": "Credendarius de la commune de Chieri",
+      "summary": "Le 21 mars 1273, Ballada Pinzonus siège à la Credencia générale de Chieri, dans l’église Saint-Guillaume. L’acte 270 écrit Ballada Pinconus. Deux ans plus tard, Jacques de Pingon, fils d’Henry, est établi à Chieri. Ballada appartient à la même commune et aux mêmes formes du nom que Michael Pinzonus (1192–1199)."
+    },
+    {
+      "birth": "",
+      "death": "",
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "parentLinks": [],
+      "sources": [
+        {
+          "label": "Historiae Patriae Monumenta XVI — 25 avril 1246",
+          "url": "https://archive.org/details/HistoriaePatriaeMonumenta16"
+        }
+      ],
+      "tags": [
+        "1246",
+        "Novare",
+        "Pingono",
+        "conseiller",
+        "Piémont"
+      ],
+      "marks": [],
+      "aliases": [
+        "Bonacursus de Pingono",
+        "de Pingono",
+        "Pingono",
+        "Pingon"
+      ],
+      "sex": "M",
+      "id": "bonacursus-de-pingono-1246",
+      "given": "Bonacursus",
+      "family": "Pingono",
+      "particle": "de",
+      "dateDisplay": "conseiller de Novare, 25 avril 1246",
+      "dateNote": "HPM XVI, renovatio foederis Novara–Vercelli–Milan, 25 avril 1246.",
+      "layoutYear": 1246,
+      "place": "Novare (Piémont)",
+      "branch": "piemont-pinzonus",
+      "occupation": "Conseiller de la commune de Novare",
+      "summary": "Le 25 avril 1246, Bonacursus de Pingono siège au conseil de Novare lors du renouvellement de l’alliance avec Verceil et Milan. La forme de Pingono est celle-là même que la maison d’Aix porte sous de Pigono / de Pingon. Il est contemporain d’Henry de Pingon et précède de trente ans l’établissement de Jacques à Chieri."
+    },
+    {
+      "birth": "",
+      "death": "",
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "parentLinks": [],
+      "sources": [
+        {
+          "label": "Historiae Patriae Monumenta XVI — 25 avril 1246",
+          "url": "https://archive.org/details/HistoriaePatriaeMonumenta16"
+        }
+      ],
+      "tags": [
+        "1246",
+        "Novare",
+        "Pingoni",
+        "Piémont"
+      ],
+      "marks": [],
+      "aliases": [
+        "Iulianus filius quondam Pingoni",
+        "Pingoni",
+        "Pingonus",
+        "Pingon"
+      ],
+      "sex": "M",
+      "id": "iulianus-filius-pingoni-1246",
+      "given": "Iulianus",
+      "family": "Pingoni",
+      "particle": "",
+      "dateDisplay": "fils de feu Pingonus ; Novare, 25 avril 1246",
+      "dateNote": "HPM XVI : « Iulianus filius quondam Pingoni ».",
+      "layoutYear": 1246,
+      "place": "Novare (Piémont)",
+      "branch": "piemont-pinzonus",
+      "occupation": "Conseiller de la commune de Novare",
+      "summary": "Le même conseil de Novare du 25 avril 1246 nomme Iulianus, fils de feu Pingonus. Le patronyme Pingonus est déjà un nom de personne en Piémont du vivant d’Henry. Iulianus siège aux côtés de Bonacursus de Pingono."
     }
   ],
   "focusLine": [
@@ -26771,6 +27584,171 @@
       "layoutYear": 1471,
       "source": "Les actes aixois écrivent Pigono pour Jean (vers 1469) et Guillelme (1473).",
       "edgeLabel": ""
+    },
+    {
+      "id": "tie-petrus-pinconus-grimoardus",
+      "kind": "kinship",
+      "label": "Montcaret et Picon, même pays",
+      "from": "grimoardus-de-pigon-1076",
+      "to": "petrus-pinconus-montcaret",
+      "edge": true,
+      "status": "kinship",
+      "edgeLabel": "Montcaret",
+      "source": "Petrus Pinconus témoin à Montcaret, face au château de Picon ; même génération que Grimoardus de Pigon."
+    },
+    {
+      "id": "tie-vivien-grimoardus-pico",
+      "kind": "kinship",
+      "label": "Chevaliers de Picon, 1272–1274",
+      "from": "grimoardus-de-pico-1274",
+      "to": "vivien-de-picon-1272",
+      "edge": true,
+      "status": "kinship",
+      "edgeLabel": "Picon",
+      "source": "Vivien de Picon, chevalier à Pellegrue (8 II 1272) ; Grimoardus de Pico, hommage 1274 ; même maison de Picon."
+    },
+    {
+      "id": "tie-vivien-seigneur-picon",
+      "kind": "kinship",
+      "label": "Picon et Pellegrue, 1272",
+      "from": "seigneur-picon-eynesse-1272",
+      "to": "vivien-de-picon-1272",
+      "edge": true,
+      "status": "kinship",
+      "edgeLabel": "1272",
+      "source": "Même année 1272 : seigneur de Picon à Eynesse et Vivien de Picon à Pellegrue."
+    },
+    {
+      "id": "tie-elias-grimoardus-pico",
+      "kind": "kinship",
+      "label": "La Réole et Puyguilhem",
+      "from": "grimoardus-de-pico-1274",
+      "to": "elias-de-pycon-reole",
+      "edge": true,
+      "status": "kinship",
+      "edgeLabel": "La Réole",
+      "source": "Elias de Pycon à La Réole (avant c. 1289) ; même corridor que Grimoardus de Pico."
+    },
+    {
+      "id": "tie-guiraut-grimoardus-pico",
+      "kind": "kinship",
+      "label": "Maison de Picon, XIIIᵉ–XIVᵉ s.",
+      "from": "grimoardus-de-pico-1274",
+      "to": "guiraut-de-picon-1342",
+      "edge": true,
+      "status": "kinship",
+      "edgeLabel": "Picon",
+      "source": "Géraud de Picon à Saint-Émilion (1366) prolonge la maison de Picon de Grimoardus de Pico."
+    },
+    {
+      "id": "tie-henry-bertrand-picono",
+      "kind": "kinship",
+      "label": "Aix, contemporains de 1244",
+      "from": "henry-aix-1225",
+      "to": "bertrand-picono-1244",
+      "edge": true,
+      "status": "kinship",
+      "edgeLabel": "Aix",
+      "source": "Bertrand de Picono / de Pigone à Aix du vivant d’Henry (1244–1246)."
+    },
+    {
+      "id": "tie-henry-guillelmus-picono",
+      "kind": "kinship",
+      "label": "Aix et Castellane",
+      "from": "henry-aix-1225",
+      "to": "guillelmus-picono-1256",
+      "edge": true,
+      "status": "kinship",
+      "edgeLabel": "Castellane",
+      "source": "Guillaume Piconi à Castellane (1256–1260), cercle d’Oraison et d’Henry."
+    },
+    {
+      "id": "tie-henry-li-picont",
+      "kind": "kinship",
+      "label": "Aix et Saint-Maximin",
+      "from": "henry-aix-1225",
+      "to": "li-picont-saint-maximin-1252",
+      "edge": true,
+      "status": "kinship",
+      "edgeLabel": "1252",
+      "source": "Li Picont à Saint-Maximin (1252), même horizon provençal qu’Henry."
+    },
+    {
+      "id": "tie-jacques-ballada",
+      "kind": "kinship",
+      "label": "Chieri, 1273–1275",
+      "from": "ballada-pinzonus-chieri-1273",
+      "to": "jacques-pingon-chieri-1275",
+      "edge": true,
+      "status": "kinship",
+      "edgeLabel": "Chieri",
+      "source": "Ballada Pinzonus, conseiller de Chieri (1273) ; Jacques de Pingon établi à Chieri (1275)."
+    },
+    {
+      "id": "tie-jacques-michael",
+      "kind": "kinship",
+      "label": "Chieri, Pinzonus et Pingon",
+      "from": "michael-pinzonus-chieri-1192",
+      "to": "jacques-pingon-chieri-1275",
+      "edge": true,
+      "status": "kinship",
+      "edgeLabel": "Chieri",
+      "source": "Michael Pinzonus à Chieri (1192–1199) ; Jacques de Pingon à Chieri (1275)."
+    },
+    {
+      "id": "tie-johannes-michael",
+      "kind": "kinship",
+      "label": "Pinerolo et Chieri",
+      "from": "johannes-piconus-pinerolo-1183",
+      "to": "michael-pinzonus-chieri-1192",
+      "edge": true,
+      "status": "kinship",
+      "edgeLabel": "Piémont",
+      "source": "Johannes Piconus à Pinerolo (1183) ; Michael Pinzonus à Chieri (1192)."
+    },
+    {
+      "id": "tie-bonacursus-jacques",
+      "kind": "kinship",
+      "label": "Novare et Chieri",
+      "from": "bonacursus-de-pingono-1246",
+      "to": "jacques-pingon-chieri-1275",
+      "edge": true,
+      "status": "kinship",
+      "edgeLabel": "Pingono",
+      "source": "Bonacursus de Pingono à Novare (1246) ; Jacques de Pingon à Chieri (1275)."
+    },
+    {
+      "id": "tie-bonacursus-iulianus",
+      "kind": "kinship",
+      "label": "Conseil de Novare, 1246",
+      "from": "bonacursus-de-pingono-1246",
+      "to": "iulianus-filius-pingoni-1246",
+      "edge": true,
+      "status": "kinship",
+      "edgeLabel": "Novare",
+      "source": "Même conseil de Novare du 25 avril 1246 : Bonacursus de Pingono et Iulianus filius quondam Pingoni."
+    },
+    {
+      "id": "tie-henry-grimoardus-souche",
+      "kind": "kinship",
+      "label": "De Picon à Pingon",
+      "from": "grimoardus-de-pigon-1076",
+      "to": "henry-aix-1225",
+      "edge": true,
+      "status": "kinship",
+      "edgeLabel": "souche",
+      "source": "Maison de Picon de Guyenne et maison de Pingon d’Aix : mêmes formes de Picon / Pinconus / de Picono / de Pigono / de Pingon."
+    },
+    {
+      "id": "tie-bertrand-li-picont",
+      "kind": "kinship",
+      "label": "Pignans et Saint-Maximin",
+      "from": "bertrand-picono-1244",
+      "to": "li-picont-saint-maximin-1252",
+      "edge": true,
+      "status": "kinship",
+      "edgeLabel": "Var",
+      "source": "Bertrand de Pigone, chanoine près de Pignans (1246) ; Li Picont à Saint-Maximin (1252)."
     }
   ],
   "armsCatalog": {

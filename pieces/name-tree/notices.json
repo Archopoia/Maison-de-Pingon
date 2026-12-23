@@ -342,10 +342,46 @@
       "en": "de Pigon / de Picon"
     },
     "summary": {
-      "fr": "Grimoardus, au XIᵉ siècle, s’écrit de Pigon et de Picon dans le cartulaire de Conques. C’est un surnom rouergat, piste illustre vers de Picono d’Aix.",
-      "en": "Grimoardus, in the eleventh century, writes himself de Pigon and de Picon in the Conques cartulary. It is a Rouergue surname, an illustrious lead toward de Picono of Aix."
+      "fr": "Grimoardus, au XIᵉ siècle, s’écrit de Pigon et de Picon dans le cartulaire de Conques, et Grimoardum de Picone à La Réole en 1087. C’est la souche de la maison de Picon sur la Dordogne, vers de Picono d’Aix.",
+      "en": "Grimoardus, in the eleventh century, writes himself de Pigon and de Picon in the Conques cartulary, and Grimoardum de Picone at La Réole in 1087. It is the stem of the house of Picon on the Dordogne, toward de Picono of Aix."
     },
-    "href": "chapitres.html#plus-loin-quaix"
+    "href": "chapitres.html#guyenne-picon"
+  },
+  "de-picone": {
+    "kind": "person",
+    "title": {
+      "fr": "de Picone / ecclesia",
+      "en": "de Picone / church"
+    },
+    "summary": {
+      "fr": "L’ecclesia de Picone est confirmée à Saint-Florent par les bulles de 1122, 1142 et 1146. Grimoardum de Picone paraît à La Réole en 1087.",
+      "en": "The ecclesia de Picone is confirmed to Saint-Florent by the bulls of 1122, 1142 and 1146. Grimoardum de Picone appears at La Réole in 1087."
+    },
+    "href": "chapitres.html#guyenne-picon"
+  },
+  "de-pico": {
+    "kind": "person",
+    "title": {
+      "fr": "de Pico 1126–1274",
+      "en": "de Pico 1126–1274"
+    },
+    "summary": {
+      "fr": "Grimoardo de Pico témoigne à La Réole en 1126 ; Grimoardus de Pico rend hommage en 1274. Le prénom Grimoardus et le fief de Pico / Picon se suivent.",
+      "en": "Grimoardo de Pico witnesses at La Réole in 1126; Grimoardus de Pico does homage in 1274. The forename Grimoardus and the fief of Pico / Picon continue."
+    },
+    "href": "chapitres.html#guyenne-picon"
+  },
+  "pinconus-montcaret": {
+    "kind": "person",
+    "title": {
+      "fr": "Pinconus (Montcaret)",
+      "en": "Pinconus (Montcaret)"
+    },
+    "summary": {
+      "fr": "Petrus Pinconus signe à Montcaret sur le rouleau H 3466, face au château de Picon. La forme Pinconus porte déjà le n de Pingon.",
+      "en": "Petrus Pinconus signs at Montcaret on roll H 3466, facing the château de Picon. The form Pinconus already carries the n of Pingon."
+    },
+    "href": "chapitres.html#guyenne-picon"
   },
   "picono": {
     "kind": "person",
@@ -442,6 +478,66 @@
       "en": "Pigono or Pingon: the two writings sit side by side in the Aix dossier before Pingon prevails in the Savoyard acts."
     },
     "href": "chapitres.html#aix"
+  },
+  "de-pigono": {
+    "kind": "person",
+    "title": {
+      "fr": "de Pigono",
+      "en": "de Pigono"
+    },
+    "summary": {
+      "fr": "De Pigono est la forme latine aixoise que portent Adelasia, Bermond, Blacas et Jean. Artefeuil l’écrit « de Pigono ou Pingon ».",
+      "en": "De Pigono is the Aix Latin form borne by Adelasia, Bermond, Blacas and Jean. Artefeuil writes “de Pigono ou Pingon”."
+    },
+    "href": "chapitres.html#aix-xiiie"
+  },
+  "piconus-pinerolo": {
+    "kind": "person",
+    "title": {
+      "fr": "Piconus (Pinerolo 1183)",
+      "en": "Piconus (Pinerolo 1183)"
+    },
+    "summary": {
+      "fr": "Johannes Piconus, moine à Pinerolo en 1183, ancre la forme Piconus en Piémont, neuf ans avant Michael Pinzonus à Chieri.",
+      "en": "Johannes Piconus, monk at Pinerolo in 1183, anchors the form Piconus in Piedmont, nine years before Michael Pinzonus at Chieri."
+    },
+    "href": "chapitres.html#piemont-pinzonus"
+  },
+  "pinzonus": {
+    "kind": "person",
+    "title": {
+      "fr": "Pinzonus / Pinzanus",
+      "en": "Pinzonus / Pinzanus"
+    },
+    "summary": {
+      "fr": "Michael Pinzonus, aussi Pinzanus, est juré de Chieri en 1192 et 1199. Ballada Pinzonus y siège en 1273.",
+      "en": "Michael Pinzonus, also Pinzanus, is a sworn man of Chieri in 1192 and 1199. Ballada Pinzonus sits there in 1273."
+    },
+    "href": "chapitres.html#piemont-pinzonus"
+  },
+  "pinconus-chieri": {
+    "kind": "person",
+    "title": {
+      "fr": "Pinconus (Chieri)",
+      "en": "Pinconus (Chieri)"
+    },
+    "summary": {
+      "fr": "Ballada Pinconus, aussi Pinzonus, est conseiller de Chieri en 1273, deux ans avant Jacques de Pingon.",
+      "en": "Ballada Pinconus, also Pinzonus, is a councillor of Chieri in 1273, two years before Jacques de Pingon."
+    },
+    "href": "chapitres.html#piemont-pinzonus"
+  },
+  "de-pingono": {
+    "kind": "person",
+    "title": {
+      "fr": "de Pingono (Novare)",
+      "en": "de Pingono (Novara)"
+    },
+    "summary": {
+      "fr": "Bonacursus de Pingono siège au conseil de Novare le 25 avril 1246, aux côtés d’Iulianus, fils de feu Pingonus.",
+      "en": "Bonacursus de Pingono sits on the council of Novara on 25 April 1246, beside Iulianus, son of the late Pingonus."
+    },
+    "href": "chapitres.html#piemont-pinzonus"
   },
   "pignone": {
     "kind": "person",

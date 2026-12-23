@@ -127,6 +127,7 @@
         "aix-picono-witnesses",
         "picon-savone",
         "picco-houses",
+        "piemont-pinzonus",
       ],
     },
     { id: "aix", label: "Aix", branches: ["savoy-tradition"] },

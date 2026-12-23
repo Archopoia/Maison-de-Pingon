@@ -745,5 +745,59 @@
   "kind": "person",
   "group": "picons",
   "note": "Guy de Picons"
+ },
+ {
+  "form": "Pinzonus / Pinzanus",
+  "date": "1192–1273",
+  "place": "Chieri",
+  "source": "Codex Astensis t. II",
+  "kind": "person",
+  "group": "family",
+  "note": "Michael; Ballada"
+ },
+ {
+  "form": "Pinconus (Montcaret / Chieri)",
+  "date": "c. 1100; 1273",
+  "place": "Montcaret; Chieri",
+  "source": "H 3466; Codex Astensis",
+  "kind": "person",
+  "group": "family",
+  "note": "petro pincono; Ballada pinconus"
+ },
+ {
+  "form": "Piconus",
+  "date": "1183; 1256",
+  "place": "Pinerolo; Castellane",
+  "source": "BSSS III; Lérins II",
+  "kind": "person",
+  "group": "family",
+  "note": "Johannes; Guillelmus"
+ },
+ {
+  "form": "de Pico / de Picone",
+  "date": "1087–1274",
+  "place": "La Réole / Eynesse / Puyguilhem",
+  "source": "AHG t. V; Saint-Florent; Bémont",
+  "kind": "person",
+  "group": "family",
+  "note": ""
+ },
+ {
+  "form": "de Pingono",
+  "date": "1246",
+  "place": "Novare",
+  "source": "HPM XVI",
+  "kind": "person",
+  "group": "family",
+  "note": "Bonacursus"
+ },
+ {
+  "form": "de Pigono / de Pigone",
+  "date": "1244–1303",
+  "place": "Aix",
+  "source": "Saint-Victor; Camera; Jean XXII",
+  "kind": "person",
+  "group": "family",
+  "note": "Bertrand; Adelasia; Bertrand 1328"
  }
 ]
