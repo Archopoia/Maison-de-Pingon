@@ -745,8 +745,7 @@
         }
       ],
       "arms": [
-        "pingon-aix",
-        "oraison"
+        "pingon-pleines"
       ]
     },
     {
@@ -4184,7 +4183,7 @@
         "de Pingon"
       ],
       "arms": [
-        "pingon-pleines"
+        "pingon-cusy"
       ]
     },
     {
@@ -4868,7 +4867,7 @@
         }
       ],
       "arms": [
-        "pingon-pleines"
+        "pingon-cusy"
       ]
     },
     {
@@ -8501,7 +8500,7 @@
       "dateDisplay": "né le 22 août 1624",
       "layoutYear": 1624,
       "arms": [
-        "pingon-pleines"
+        "pingon-cusy"
       ]
     },
     {
@@ -12710,7 +12709,7 @@
       "family": "Pingon",
       "particle": "de",
       "arms": [
-        "pingon-pleines"
+        "pingon-cusy"
       ]
     },
     {
@@ -23648,9 +23647,6 @@
       "aliases": [
         "Piccon",
         "Piccono"
-      ],
-      "arms": [
-        "pico"
       ]
     },
     {
@@ -24054,7 +24050,7 @@
         "de Picon"
       ],
       "arms": [
-        "pico"
+        "grimoard"
       ]
     },
     {
@@ -26913,7 +26909,7 @@
       "src": "pieces/aesthetics/archiginnasio-beraud-pingon-688.jpg",
       "label": "Stemma de Bologne (1582)",
       "labelEn": "Bologna stemma (1582)",
-      "blazon": "Écu peinté de Beroldus Pingon à l'Archiginnasio (Imago Universitatis n° 688).",
+      "blazon": "Écu peint de Beroldus Pingon à l'Archiginnasio (Imago Universitatis n° 688).",
       "blazonEn": "Painted shield of Beroldus Pingon at the Archiginnasio (Imago Universitatis no. 688).",
       "note": "Rattaché à Jean-Bérold, fils d'Emmanuel-Philibert."
     },

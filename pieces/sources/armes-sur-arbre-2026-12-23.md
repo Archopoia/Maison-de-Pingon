@@ -8,12 +8,13 @@ Demande du propriétaire : montrer les écus existants sur les cartes de `arbre.
 |----|---------|--------|
 | `pingon-aix` | `pieces/aesthetics/pingon-armes-aix.svg` | Souche aixoise / graphies Pigon·Pigono·Picono (sans pointes d’argent) |
 | `pingon-pleines` | `pingon-armes-pleines.svg` | Savoie, Cusy/Prangin courants, Aranc, Dôle, collatéraux Pingon, lignée vivante (jusqu’à `hugues`) |
+| `pingon-cusy` | `blasonario-pingonc.JPG` | Barons de Cusy (EP, Aymé, Claude-Eugène, Jean-François-Dominique) |
 | `pingon-cusy-ecartele` | `blasonario-pingonc1.jpg` | Jacques Sylvestre |
 | `pingon-luyrieu` | `lochieu-armes-pingon-luyrieu.jpg` | Louis de Prangin × Melchionne de Luyrieu |
 | `pingon-bologna-ce` | `pingon-bologna-1589.jpg` | Charles-Emmanuel |
 | `pingon-bologna-beraud` | `archiginnasio-beraud-pingon-688.jpg` | Jean-Bérold (`berard`) |
 | `oraison` | `oraison-armes.png` | Maison d’Oraison |
-| `grimoard` | `grimoard-armes.png` | Grimoard / Conques |
+| `grimoard` | `grimoard-armes.png` | Grimoard / Conques ; aussi `grimoardus-de-pico-1274` (Grimoart de Picon, Agenais) |
 | `begon-blois` | `begon-blois-armes.png` | Michel Bégon |
 | `picco-*` / `piccone-*` / `pico` | planches Blasonario | Maisons Picco / Piccone / Pico |
 | `begnins` | `begnins-armes.png` | Nobles de Begnins |
