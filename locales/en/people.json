@@ -549,7 +549,7 @@
     },
     "binningi-begnins": {
       "label": "Binningi and nobles of Begnins",
-      "note": "The Binningi of Begnins, family of Bino and of Bingo in Burgundian Sapaudia, and the nobles of Begnins, vassals of the Prangins from 1145. Same geographic basin as the Pingon de Prangin titles; the onomastic link toward Pingon remains a hypothesis of Hugues de Pingon, not an established filiation."
+      "note": "The Binningi of Begnins, family of Bino and of Bingo in Burgundian Sapaudia, and the nobles of Begnins, vassals of the Prangins from 1145. Same geographic basin as the Pingon de Prangin titles; the onomastic link toward Pingon remains a possible hypothesis, not an established filiation."
     },
     "begon-paris": {
       "label": "Counts and the Bégon root (Carolingian)",
@@ -1263,19 +1263,19 @@
   },
   "bino-burgonde": {
     "occupation": "Burgundian eponym of the Binningi",
-    "summary": "Bino is the man whose family peopled Begnins. Henry Suter and Théophile Perrenot read in the place-name an earlier *Binningos, “chez les Binningi”, the gens of Bino. The short name Bingo or Bingon carries the same stem. Perrenot links Bino to the Burgundian root bên / bīn, a warrior’s byname. Hugues de Pingon proposed to see there a possible lead toward Pingon, in the Prangins basin; no source establishes that link, and the more probable path remains Bego / Bigo / Bigon."
+    "summary": "Bino is the man whose family peopled Begnins. Henry Suter and Théophile Perrenot read in the place-name an earlier *Binningos, “chez les Binningi”, the gens of Bino. The short name Bingo or Bingon carries the same stem. Perrenot links Bino to the Burgundian root bên / bīn, a warrior’s byname. A possible hypothesis is to see there a possible lead toward Pingon, in the Prangins basin; no source establishes that link, and the more probable path remains Bego / Bigo / Bigon."
   },
   "bingo-burgonde": {
     "occupation": "Short form of the Bino stem",
-    "summary": "Bingo, or Bingon, is the short name of Bino’s stem. It is not another village: it is the reading of the same Burgundian branch that the charters write Bingins in 1145, Binnins in 1204 and Bignins in 1226. The shift from B to P is read in the same country, as with Bodo and Poto at Bottens. That a Bingo could have become Pingo, then Pingon, remains a hypothesis of Hugues de Pingon; no source establishes it, and Bego / Bigo / Bigon offers the more probable reading."
+    "summary": "Bingo, or Bingon, is the short name of Bino’s stem. It is not another village: it is the reading of the same Burgundian branch that the charters write Bingins in 1145, Binnins in 1204 and Bignins in 1226. The shift from B to P is read in the same country, as with Bodo and Poto at Bottens. That a Bingo could have become Pingo, then Pingon, remains a possible hypothesis; no source establishes it, and Bego / Bigo / Bigon offers the more probable reading."
   },
   "binningi-gens": {
     "occupation": "Gens / domain family (*Binningos)",
-    "summary": "The Binningi are the family of Bino, restored by Perrenot and Suter as *Binningos, “chez les Binningi”. One may say tribe or gens in the old sense: a family that peopled an estate. Hugues de Pingon proposed to read, from *Binningos toward *Pinningo then Pingon, an onomastic lead in the Prangin basin; no source establishes that link. The more probable path toward Pingon remains Bego / Bigo / Bigon."
+    "summary": "The Binningi are the family of Bino, restored by Perrenot and Suter as *Binningos, “chez les Binningi”. One may say tribe or gens in the old sense: a family that peopled an estate. A possible hypothesis is to read, from *Binningos toward *Pinningo then Pingon, an onomastic lead in the Prangin basin; no source establishes that link. The more probable path toward Pingon remains Bego / Bigo / Bigon."
   },
   "nobles-begnins-1145": {
     "occupation": "Nobles of Begnins, vassals of Prangins",
-    "summary": "The nobles of Begnins appear from 1145. Germain Hausmann, in the Dictionnaire historique de la Suisse, calls them vassals of the lords of Prangins. The village keeps its castles. This is the same geographic basin as the Pingon de Prangin titles; the onomastic connection remains a hypothesis of Hugues de Pingon, not an established filiation. The communal arms of Begnins are argent a fess azure charged with a garb or, accompanied in chief by three firs eradicated vert and in base by three vine shoots. The azure fess and the gold garb speak with the Pingon gold fess and the variant “de gueules à trois gerbes d’or” noted in the Armorial de France."
+    "summary": "The nobles of Begnins appear from 1145. Germain Hausmann, in the Dictionnaire historique de la Suisse, calls them vassals of the lords of Prangins. The village keeps its castles. This is the same geographic basin as the Pingon de Prangin titles; the onomastic connection remains a possible hypothesis, not an established filiation. The communal arms of Begnins are argent a fess azure charged with a garb or, accompanied in chief by three firs eradicated vert and in base by three vine shoots. The azure fess and the gold garb speak with the Pingon gold fess and the variant “de gueules à trois gerbes d’or” noted in the Armorial de France."
   },
   "becco-clermont-vie": {
     "occupation": "Count of Clermont",
@@ -2797,19 +2797,19 @@
     },
     "pont-bino-bingo": {
       "label": "Bino and Bingo, same Burgundian root",
-      "source": "Suter and Perrenot: Bingo is the short name of Bino’s root. Hugues de Pingon’s hypothesis; the most probable path is Bego/Bigo."
+      "source": "Suter and Perrenot: Bingo is the short name of Bino’s root. A possible hypothesis; the most probable path is Bego/Bigo."
     },
     "pont-bino-binningi": {
       "label": "The Binningi, kin of Bino",
-      "source": "Suter / Perrenot: *Binningos, “among the Binningi”, Bino’s family. Hugues de Pingon’s hypothesis; the most probable path is Bego/Bigo."
+      "source": "Suter / Perrenot: *Binningos, “among the Binningi”, Bino’s family. A possible hypothesis; the most probable path is Bego/Bigo."
     },
     "pont-binningi-nobles": {
       "label": "Nobles of Begnins from 1145",
-      "source": "DHS Hausmann: nobles of Begnins, vassals of the Prangins from 1145. Any link toward Pingon is Hugues de Pingon’s hypothesis; the most probable path is Bego/Bigo."
+      "source": "DHS Hausmann: nobles of Begnins, vassals of the Prangins from 1145. Any link toward Pingon is A possible hypothesis; the most probable path is Bego/Bigo."
     },
     "pont-begnins-prangin-henry": {
       "label": "Begnins, Prangin and the Aix stem",
-      "source": "Same Prangins basin as the Pingon titles; onomastic hypothesis of Hugues de Pingon toward the Aix stem, not established by a source. The most probable path is Bego/Bigo."
+      "source": "Same Prangins basin as the Pingon titles; possible onomastic hypothesis toward the Aix stem, not established by a source. The most probable path is Bego/Bigo."
     },
     "pont-becco-bicgo": {
       "label": "From Count Becco to Bicgo",
