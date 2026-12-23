@@ -52,7 +52,10 @@ _DATE_FR = (
     ("novembre", "November"),
     ("décembre", "December"),
     ("decembre", "December"),
+    ("1er prairial", "1 Prairial"),
     ("1er ", "1st "),
+    ("an III", "Year III"),
+    ("prairial", "Prairial"),
 )
 
 _PLACE_FR = (
@@ -80,6 +83,7 @@ _PLACE_FR = (
     ("Savone", "Savona"),
     ("Novare", "Novara"),
     ("Francie", "Francia"),
+    ("Malte", "Malta"),
     ("Savoie", "Savoy"),
 )
 
