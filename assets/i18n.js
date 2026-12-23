@@ -135,7 +135,7 @@
       }
       document
         .querySelectorAll(
-          'meta[name="description"], meta[property="og:description"], meta[property="og:title"], meta[name="twitter:title"], meta[name="twitter:description"]'
+          'meta[name="description"], meta[property="og:description"], meta[property="og:title"], meta[property="og:image:alt"], meta[name="twitter:title"], meta[name="twitter:description"], meta[name="twitter:image:alt"]'
         )
         .forEach((meta) => {
           const content = meta.getAttribute("content");

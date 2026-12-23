@@ -30,6 +30,7 @@ HASHES = ROOT / "locales" / "en" / "hashes.json"
 # French date / place fragments that must not leak into the English meta line.
 _DATE_FR = (
     ("après ", "after "),
+    ("avant le ", "before "),
     ("avant ", "before "),
     ("vers ", "about "),
     ("v. ", "c. "),
@@ -62,6 +63,7 @@ _PLACE_FR = (
     ("diocèse d'", "diocese of "),
     ("diocèse de ", "diocese of "),
     ("diocèse ", "diocese "),
+    ("horizon de ", "around "),
     ("Piémont", "Piedmont"),
     ("Pays de Vaud", "Vaud region"),
     ("Francie mérovingienne", "Merovingian Francia"),
@@ -75,6 +77,9 @@ _PLACE_FR = (
     ("Rhénanie", "Rhineland"),
     ("Septimanie", "Septimania"),
     ("Genève", "Geneva"),
+    ("Savone", "Savona"),
+    ("Novare", "Novara"),
+    ("Francie", "Francia"),
     ("Savoie", "Savoy"),
 )
 

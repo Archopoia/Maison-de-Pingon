@@ -62,6 +62,7 @@
     let out = String(s)
       .replace(/\baprès\b/gi, "after")
       .replace(/\bapres\b/gi, "after")
+      .replace(/\bavant le\b/gi, "before")
       .replace(/\bavant\b/gi, "before")
       .replace(/\bvers\b/gi, "about")
       .replace(/\bv\.\s*/gi, "about ")
@@ -69,6 +70,7 @@
       .replace(/\bteste\b/gi, "will")
       .replace(/\bmort enfant\b/gi, "died in childhood")
       .replace(/\bannées\b/gi, "");
+    out = out.replace(/\bbefore le\b/gi, "before");
     const monthPairs = [
       ["janvier", "January"],
       ["février", "February"],
@@ -185,29 +187,73 @@
       "tradition 27-23": "Généalogie de la maison",
       "arrêt 1779": "Arrêt de 1779",
     };
-    if (exact[text]) return exact[text];
+    const exactEn = {
+      "Arrêt 1779 OCR / preuve Malte 1560": "Ruling of 1779 and Malta proof, 1560",
+      "à sourcer": "Source still to be found",
+      dubreuil: "The tree of Dubreuil",
+      lucile1950: "The tree of Lucile",
+      faust3: "The tree of Faust",
+      Man8rove: "An online tree",
+      Geneanet: "An online tree",
+      "BMS AD Ain FRAD001_EC LOT2520": "Parish register of Aranc, 1787–1789, Archives de l’Ain",
+      "tradition 27-23": "Genealogy of the house",
+      "arrêt 1779": "Ruling of 1779",
+    };
+    if (Object.prototype.hasOwnProperty.call(exact, text)) {
+      text = inEnglish() ? exactEn[text] || exact[text] : exact[text];
+      return window.PingonI18n ? PingonI18n.tr(text) : text;
+    }
     text = text
-      .replace(/Geneanet lucile1950/gi, "L’arbre de Lucile, sur Geneanet")
-      .replace(/Geneanet dubreuil/gi, "L’arbre de Dubreuil, sur Geneanet")
-      .replace(/Geneanet faust3/gi, "L’arbre de Faust, sur Geneanet")
-      .replace(/Geneanet db8912/gi, "une fiche d’arbre en ligne")
-      .replace(/La chaîne Geneanet remonte/g, "Les arbres en ligne remontent")
-      .replace(/\b(?:La |la )?fiche db8912\b/g, "une fiche de cet arbre")
-      .replace(/db8912, cité/g, "une fiche d’arbre en ligne, citée")
-      .replace(/\bdb8912\b/g, "une fiche d’arbre en ligne");
+      .replace(
+        /Geneanet lucile1950/gi,
+        inEnglish() ? "The tree of Lucile, on Geneanet" : "L’arbre de Lucile, sur Geneanet"
+      )
+      .replace(
+        /Geneanet dubreuil/gi,
+        inEnglish() ? "The tree of Dubreuil, on Geneanet" : "L’arbre de Dubreuil, sur Geneanet"
+      )
+      .replace(
+        /Geneanet faust3/gi,
+        inEnglish() ? "The tree of Faust, on Geneanet" : "L’arbre de Faust, sur Geneanet"
+      )
+      .replace(/Geneanet db8912/gi, inEnglish() ? "an online tree record" : "une fiche d’arbre en ligne")
+      .replace(
+        /La chaîne Geneanet remonte/g,
+        inEnglish() ? "The online trees go back" : "Les arbres en ligne remontent"
+      )
+      .replace(/\b(?:La |la )?fiche db8912\b/g, inEnglish() ? "a record from that tree" : "une fiche de cet arbre")
+      .replace(/db8912, cité/g, inEnglish() ? "an online tree record, cited" : "une fiche d’arbre en ligne, citée")
+      .replace(/\bdb8912\b/g, inEnglish() ? "an online tree record" : "une fiche d’arbre en ligne");
     text = text
-      .replace(/\bLucile1950\b/gi, "l’arbre de Lucile")
-      .replace(/\bFaust3\b/gi, "l’arbre de Faust")
-      .replace(/(?<!de )\bDubreuil\b/g, "l’arbre de Dubreuil")
-      .replace(/(?<!de )\bdubreuil\b/g, "l’arbre de Dubreuil")
-      .replace(/l’arbre de Man8rove/g, "un arbre en ligne")
-      .replace(/(?<!de )\bMan8rove\b/g, "un arbre en ligne");
-    text = text.replace(/chez l’arbre de Lucile et l’arbre de Dubreuil/g, "dans l’arbre de Lucile et dans celui de Dubreuil");
+      .replace(/\bLucile1950\b/gi, inEnglish() ? "the tree of Lucile" : "l’arbre de Lucile")
+      .replace(/\bFaust3\b/gi, inEnglish() ? "the tree of Faust" : "l’arbre de Faust");
+    if (!inEnglish()) {
+      text = text
+        .replace(/(?<!de )\bDubreuil\b/g, "l’arbre de Dubreuil")
+        .replace(/(?<!de )\bdubreuil\b/g, "l’arbre de Dubreuil")
+        .replace(/l’arbre de Man8rove/g, "un arbre en ligne")
+        .replace(/(?<!de )\bMan8rove\b/g, "un arbre en ligne");
+    } else {
+      text = text
+        .replace(/(?<!of )(?<!de )\bDubreuil\b/g, "the tree of Dubreuil")
+        .replace(/(?<!of )(?<!de )\bdubreuil\b/g, "the tree of Dubreuil")
+        .replace(/l’arbre de Man8rove/g, "an online tree")
+        .replace(/(?<!de )\bMan8rove\b/g, "an online tree")
+        .replace(/\bthe tree of the tree of\b/g, "the tree of")
+        .replace(/\bThe tree of the tree of\b/g, "The tree of");
+    }
+    text = text.replace(
+      /chez l’arbre de Lucile et l’arbre de Dubreuil/g,
+      inEnglish()
+        ? "in the tree of Lucile and in that of Dubreuil"
+        : "dans l’arbre de Lucile et dans celui de Dubreuil"
+    );
     text = text.replace(/\bLOT(\d+)(?:\s+vue\s+(\d+))?/g, (_, num, vue) => {
-      const base = LOTS[num] || "un registre des Archives de l’Ain";
-      return vue ? `${base}, vue ${vue}` : base;
+      const base = LOTS[num] || (inEnglish() ? "a register of the Archives de l’Ain" : "un registre des Archives de l’Ain");
+      if (!vue) return base;
+      return inEnglish() ? `${base}, view ${vue}` : `${base}, vue ${vue}`;
     });
-    text = text.replace(/(?<!sur )Geneanet\b/g, "un arbre en ligne");
+    text = text.replace(/(?<!sur )(?<!on )Geneanet\b/g, inEnglish() ? "an online tree" : "un arbre en ligne");
     text = text.replace(/Pour la collation des registres/g, "Pour lire les registres");
     text = text.replace(/lien exact avec Hyacinthe \/ Marie-Hyacinthe non colligé/g, "le lien exact avec Hyacinthe ou Marie-Hyacinthe n’est pas encore établi par un acte");
     text = text.replace(/acte collationné/g, "acte relu");
@@ -225,9 +271,17 @@
     text = text.replace(/Il faut le démêler d’Augustin, le cultivateur, mort en 1844/g, "On le distingue d’Augustin, le cultivateur, mort en 1844");
     text = text.replace(/Il faut croiser les registres et les notaires d’Aranc au XVIIe siècle, pour une fusion éventuelle/g, "Les registres et les notaires d’Aranc au XVIIe siècle peuvent encore le rapprocher de la ligne, ou le laisser à part");
     text = text.replace(/un arbre en ligne et l’arbre de Dubreuil/g, "un arbre en ligne et celui de Dubreuil");
-    text = text.replace(/°\s*(\d{1,2} \S+ \d{4})/g, "né le $1");
-    text = text.replace(/°\s*((?:1\d{3}|20\d{2}))/g, "né en $1");
-    text = text.replace(/†\s*(\d{4})/g, "mort en $1");
+    if (inEnglish()) {
+      text = text.replace(/°\s*(\d{1,2} \S+ \d{4})/g, "born $1");
+      text = text.replace(/\((\d{4})\s+([A-Za-zÀ-ÿ'’.\- ]+)\)/g, "(born $1, $2)");
+      text = text.replace(/°\s*((?:1\d{3}|20\d{2}))\s+([A-Za-zÀ-ÿ'’.\-]+)/g, "born $1, $2");
+      text = text.replace(/°\s*((?:1\d{3}|20\d{2}))/g, "born $1");
+      text = text.replace(/†\s*(\d{4})/g, "died $1");
+    } else {
+      text = text.replace(/°\s*(\d{1,2} \S+ \d{4})/g, "né le $1");
+      text = text.replace(/°\s*((?:1\d{3}|20\d{2}))/g, "né en $1");
+      text = text.replace(/†\s*(\d{4})/g, "mort en $1");
+    }
     text = text.replace(/family\.json,?\s*champ birth/gi, "la fiche, à la date de naissance");
     text = text.replace(/champ birth vide/gi, "la date de naissance n’est pas remplie");
     text = text.replace(/champ birth/gi, "la date de naissance");
@@ -288,6 +342,8 @@
         .replace(/\bun arbre en ligne\b/g, "an online tree")
         .replace(/\bL’arbre de /g, "The tree of ")
         .replace(/\bl’arbre de /g, "the tree of ")
+        .replace(/, sur Geneanet\b/g, ", on Geneanet")
+        .replace(/\bsur Geneanet\b/g, "on Geneanet")
         .replace(/\bRequête Belley\b/g, "Belley petition")
         .replace(/\bRequête de Belley\b/g, "Belley petition")
         .replace(/\bNoticia, fiche Pingon\b/g, "Noticia, Pingon entry")
@@ -297,6 +353,11 @@
         .replace(/\bArrêt de Turin\b/g, "Ruling of Turin")
         .replace(/\bArrêt de 1779\b/g, "Ruling of 1779")
         .replace(/\bArrêt 1779\b/g, "Ruling of 1779")
+        .replace(/\bl’arrêt de Turin\b/g, "the ruling of Turin")
+        .replace(/\bl’arrêt de 1779\b/g, "the ruling of 1779")
+        .replace(/\bl’arrêt of\b/g, "the ruling of")
+        .replace(/\barrêt of\b/g, "ruling of")
+        .replace(/\barrêt de\b/g, "ruling of")
         .replace(/\bMonographie maison\b/g, "House monograph")
         .replace(/\bCadette de Dôle\b/g, "Cadet line of Dôle")
         .replace(/\bcadette de Dôle\b/g, "cadet line of Dôle")
@@ -308,7 +369,24 @@
         .replace(/\bBarreau de Paris\b/g, "Paris Bar")
         .replace(/\bextrait de l’inventaire\b/g, "inventory extract")
         .replace(/\bfamille Bégon\b/g, "Bégon family")
+        .replace(/\bFamille de Malyvert\b/g, "Malyvert family")
         .replace(/\bconvoi d’Alexis\b/g, "Alexis’s funeral procession")
+        .replace(/\bné en (\d{4})\b/gi, "born $1")
+        .replace(/\bcarte parchemin\b/g, "parchment chart")
+        .replace(/\bentry vue (\d+)\b/g, "entry, view $1")
+        .replace(/\bvue (\d+) sur\b/g, "view $1 of")
+        .replace(/\btestament d’/g, "will of ")
+        .replace(/\btestament de\b/g, "will of")
+        .replace(/\ble registre paroissial d’/g, "the parish register of ")
+        .replace(/\bRegistre paroissial d’/g, "Parish register of ")
+        .replace(/\bregistre paroissial d’/g, "parish register of ")
+        .replace(/\baux Archives de l’Ain\b/g, "Archives de l’Ain")
+        .replace(/\ble registre paroissial\b/g, "the parish register")
+        .replace(/\ble parish register\b/g, "the parish register")
+        .replace(/\b(\d+) enfants\b/g, "$1 children")
+        .replace(/\bJacquet inventaire Aranc\b/g, "Jacquet Aranc inventory")
+        .replace(/\binventaire Aranc\b/g, "Aranc inventory")
+        .replace(/\bJacquet inventaire\b/g, "Jacquet inventory")
         .replace(/\bSource :/g, "Source:");
     }
     return window.PingonI18n ? PingonI18n.tr(text) : text;
