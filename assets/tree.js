@@ -104,25 +104,36 @@
     "pierre-1992",
   ];
 
-  const BRANCH_ORDER = [
-    "binningi-begnins",
-    "begon-paris",
-    "forstemann-attestations",
-    "begon-asti",
-    "begon-cluny-savigny",
-    "seigneurs-picon",
-    "dauphine-piconis",
-    "savoy-tradition",
-    "aix-picono-witnesses",
-    "picon-savone",
-    "picco-houses",
-    "aranc-medieval",
-    "savoy",
-    "aranc",
-    "dole",
-    "collateral",
-    "pignone-del-carretto",
-    "begon-blois",
+  /** Filter chips: one short label per group of branch ids (person pills keep full branch labels). */
+  const FILTER_GROUPS = [
+    { id: "begnins", label: "Begnins", branches: ["binningi-begnins"] },
+    {
+      id: "begon",
+      label: "Bégon",
+      branches: [
+        "begon-paris",
+        "forstemann-attestations",
+        "begon-asti",
+        "begon-cluny-savigny",
+        "begon-blois",
+      ],
+    },
+    {
+      id: "picon",
+      label: "Picon",
+      branches: [
+        "seigneurs-picon",
+        "dauphine-piconis",
+        "aix-picono-witnesses",
+        "picon-savone",
+        "picco-houses",
+      ],
+    },
+    { id: "aix", label: "Aix", branches: ["savoy-tradition"] },
+    { id: "savoie", label: "Savoie", branches: ["savoy"] },
+    { id: "aranc", label: "Aranc", branches: ["aranc-medieval", "aranc", "collateral"] },
+    { id: "dole", label: "Dôle", branches: ["dole"] },
+    { id: "pignone", label: "Pignone", branches: ["pignone-del-carretto"] },
   ];
 
   const MERGED = {
@@ -809,26 +820,65 @@ if (!hit || !hit.href) return label;
     return male || ids[0];
   }
 
+  function knownBranchIds(ids) {
+    const have = new Set((data.branches || []).map((b) => b.id));
+    return ids.filter((id) => have.has(id));
+  }
+
+  function groupIsOn(group) {
+    const ids = knownBranchIds(group.branches);
+    return ids.length > 0 && ids.every((id) => activeBranches.has(id));
+  }
+
+  function otherGroupOn(exceptId) {
+    return FILTER_GROUPS.some((g) => g.id !== exceptId && groupIsOn(g));
+  }
+
+  /** Re-enable every branch in the filter group that owns this branch id. */
+  function enableBranchGroup(branchId) {
+    if (!branchId || !data) return;
+    const group = FILTER_GROUPS.find((g) => g.branches.includes(branchId));
+    if (group) knownBranchIds(group.branches).forEach((id) => activeBranches.add(id));
+    else activeBranches.add(branchId);
+  }
+
+  function syncActionChips() {
+    const allBtn = document.getElementById("btn-all");
+    const lineBtn = document.getElementById("btn-line");
+    if (allBtn) allBtn.setAttribute("aria-pressed", String(allBranchesActive() && !lineMode));
+    if (lineBtn) lineBtn.setAttribute("aria-pressed", String(!!lineMode));
+  }
+
   function renderChips() {
     if (!branchChips || !data) return;
-    branchChips.innerHTML = "";
-    const ordered = BRANCH_ORDER.map((id) => data.branches.find((b) => b.id === id)).filter(Boolean);
-    ordered.forEach((b) => {
+    branchChips.querySelectorAll("[data-filter-group]").forEach((el) => el.remove());
+    const frag = document.createDocumentFragment();
+    FILTER_GROUPS.forEach((group) => {
+      const ids = knownBranchIds(group.branches);
+      if (!ids.length) return;
+      const on = groupIsOn(group);
       const btn = document.createElement("button");
       btn.type = "button";
       btn.className = "chip";
-      btn.textContent = branchOf(b.id);
-      btn.setAttribute("aria-pressed", String(activeBranches.has(b.id)));
+      btn.dataset.filterGroup = group.id;
+      btn.textContent = tr(group.label);
+      btn.setAttribute("aria-pressed", String(on));
       btn.addEventListener("click", () => {
-        if (activeBranches.has(b.id)) {
-          if (activeBranches.size === 1) return;
-          activeBranches.delete(b.id);
-        } else activeBranches.add(b.id);
+        if (on) {
+          if (!otherGroupOn(group.id)) return;
+          ids.forEach((id) => activeBranches.delete(id));
+        } else {
+          ids.forEach((id) => activeBranches.add(id));
+        }
         renderChips();
         renderTree();
       });
-      branchChips.appendChild(btn);
+      frag.appendChild(btn);
     });
+    const before = document.getElementById("btn-all");
+    if (before) branchChips.insertBefore(frag, before);
+    else branchChips.appendChild(frag);
+    syncActionChips();
   }
 
   function bridgeVisible(bridge) {
@@ -2554,7 +2604,7 @@ if (!hit || !hit.href) return label;
         const gid = btn.getAttribute("data-goto");
         const target = byId[gid];
         if (target && !activeBranches.has(target.branch)) {
-          activeBranches.add(target.branch);
+          enableBranchGroup(target.branch);
           renderChips();
           renderTree();
         }
@@ -2563,17 +2613,6 @@ if (!hit || !hit.href) return label;
       });
     });
     if (scrollDrawer) drawer.focus?.();
-  }
-
-  function setBranches(ids, select, scale) {
-    lineMode = false;
-    activeBranches = new Set(ids);
-    renderChips();
-    renderTree();
-    if (select) {
-      selectPerson(select, false);
-      panTo(select, scale || 0.9);
-    }
   }
 
   async function init() {
@@ -2653,7 +2692,7 @@ if (!hit || !hit.href) return label;
           const next = id && byId[id] ? id : null;
           if (!next) return;
           if (!activeBranches.has(byId[next].branch)) {
-            activeBranches.add(byId[next].branch);
+            enableBranchGroup(byId[next].branch);
             renderChips();
             renderTree();
           }
@@ -2678,18 +2717,6 @@ if (!hit || !hit.href) return label;
     if (hit) panTo(hit.id, Math.max(view.scale, 0.9));
   });
 
-  document.getElementById("btn-focus-aix")?.addEventListener("click", () => {
-    setBranches(["savoy-tradition", "aranc-medieval", "savoy", "dole"], "henry-aix-1225", 0.8);
-  });
-  document.getElementById("btn-focus-aranc")?.addEventListener("click", () => {
-    setBranches(["aranc", "collateral", "aranc-medieval", "dole"], "augustin-1761", 0.9);
-  });
-  document.getElementById("btn-focus-savoy")?.addEventListener("click", () => {
-    setBranches(["savoy-tradition", "savoy", "aranc-medieval"], "emmanuel-philibert", 0.9);
-  });
-  document.getElementById("btn-focus-pignone")?.addEventListener("click", () => {
-    setBranches(["pignone-del-carretto", "savoy-tradition"], "pignone-giacomo-campagnola", 0.75);
-  });
   document.getElementById("btn-all")?.addEventListener("click", () => {
     lineMode = false;
     activeBranches = new Set(data.branches.map((b) => b.id));
@@ -2755,7 +2782,7 @@ if (!hit || !hit.href) return label;
     if (!id || (!byId[id] && !(data.bridges || []).some((bridge) => bridge.id === id))) return;
     if (MERGED[raw]) history.replaceState(null, "", `#${id}`);
     if (byId[id] && !activeBranches.has(byId[id].branch)) {
-      activeBranches.add(byId[id].branch);
+      enableBranchGroup(byId[id].branch);
       renderChips();
     }
     renderTree();

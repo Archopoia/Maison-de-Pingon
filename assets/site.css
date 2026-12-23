@@ -392,7 +392,7 @@ p.src::before {
   background: #fff;
   min-width: 10rem;
 }
-.chip-group { display: flex; flex-wrap: wrap; gap: .35rem; }
+.chip-group { display: flex; flex-wrap: wrap; gap: .35rem; align-items: center; }
 .chip {
   border: 1px solid var(--rule);
   background: #fff;
@@ -408,6 +408,10 @@ p.src::before {
   background: var(--azure);
   border-color: var(--azure);
   color: #fff;
+}
+/* Soft break between branch groups and Tout / Ligne / Parcourir */
+#branch-chips > #btn-all {
+  margin-left: .2rem;
 }
 .histoire-jump {
   position: static;

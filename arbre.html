@@ -106,14 +106,11 @@ window.PingonLang = (function () {
  <div class="tree-toolbar" role="toolbar" aria-label="Contrôles de l’arbre">
  <label for="tree-search">Rechercher</label>
  <input id="tree-search" type="search" placeholder="Emmanuel-Philibert, Henry, Bermond, Augustin…" autocomplete="off" />
- <div id="branch-chips" class="chip-group" aria-label="Branches"></div>
- <button type="button" class="btn btn-ghost" id="btn-focus-aix">Voir Aix</button>
- <button type="button" class="btn btn-ghost" id="btn-focus-aranc">Voir Aranc</button>
- <button type="button" class="btn btn-ghost" id="btn-focus-savoy">Voir la Savoie</button>
- <button type="button" class="btn btn-ghost" id="btn-focus-pignone">Voir Pignone</button>
- <button type="button" class="btn btn-ghost" id="btn-all">Tout</button>
- <button type="button" class="btn btn-ghost" id="btn-line">Ligne directe</button>
- <button type="button" class="btn btn-tour" id="btn-lineage-tour" aria-pressed="false">Parcourir la lignée</button>
+ <div id="branch-chips" class="chip-group" aria-label="Filtres">
+ <button type="button" class="chip" id="btn-all" aria-pressed="true">Tout</button>
+ <button type="button" class="chip" id="btn-line" aria-pressed="false">Ligne directe</button>
+ <button type="button" class="chip" id="btn-lineage-tour" aria-pressed="false">Parcourir la lignée</button>
+ </div>
  <button type="button" class="btn btn-ghost" id="btn-expand">Vue d’ensemble</button>
  <span class="timeline-scale" aria-label="Largeur de la frise">
  <label for="timeline-scale">Frise</label>
