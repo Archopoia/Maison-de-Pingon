@@ -1,5 +1,5 @@
 {
-  "generated": "2026-12-23T01:49:32Z",
+  "generated": "2026-12-23T01:54:55Z",
   "captures": [
     {
       "slug": "suter-begnins-binningos",
@@ -27,7 +27,7 @@
       ],
       "transcribed_name_form": "",
       "success": false,
-      "fail_reason": "OCR: Command '['tesseract', '/tmp/ocr-t.png', 'stdout', '-l', 'fra+eng']' timed out after 20 seconds"
+      "fail_reason": "OCR error: Command '['tesseract', '/tmp/ocr-t.png', 'stdout', '-l', 'fra+eng', '--psm', '6']' timed out after 45 seconds"
     },
     {
       "slug": "guyenne-saint-florent",
@@ -41,7 +41,7 @@
       ],
       "transcribed_name_form": "",
       "success": false,
-      "fail_reason": "OCR: Command '['tesseract', '/tmp/ocr-t.png', 'stdout', '-l', 'fra+eng']' timed out after 20 seconds"
+      "fail_reason": "OCR error: Command '['tesseract', '/tmp/ocr-t.png', 'stdout', '-l', 'fra+eng', '--psm', '6']' timed out after 45 seconds"
     },
     {
       "slug": "guyenne-bnf-perigord-77",
@@ -54,7 +54,7 @@
       ],
       "transcribed_name_form": "",
       "success": false,
-      "fail_reason": "OCR: Command '['tesseract', '/tmp/ocr-t.png', 'stdout', '-l', 'fra+eng']' timed out after 20 seconds"
+      "fail_reason": "OCR error: Command '['tesseract', '/tmp/ocr-t.png', 'stdout', '-l', 'fra+eng', '--psm', '6']' timed out after 45 seconds"
     },
     {
       "slug": "guyenne-depoin-palatines",
@@ -80,7 +80,7 @@
       ],
       "transcribed_name_form": "",
       "success": false,
-      "fail_reason": "OCR: Command '['tesseract', '/tmp/ocr-t.png', 'stdout', '-l', 'fra+eng']' timed out after 20 seconds"
+      "fail_reason": "OCR error: Command '['tesseract', '/tmp/ocr-t.png', 'stdout', '-l', 'fra+eng', '--psm', '6']' timed out after 45 seconds"
     },
     {
       "slug": "guyenne-recognitiones",
@@ -93,7 +93,7 @@
       ],
       "transcribed_name_form": "",
       "success": false,
-      "fail_reason": "OCR: Command '['tesseract', '/tmp/ocr-t.png', 'stdout', '-l', 'fra+eng']' timed out after 20 seconds"
+      "fail_reason": "OCR error: Command '['tesseract', '/tmp/ocr-t.png', 'stdout', '-l', 'fra+eng', '--psm', '6']' timed out after 45 seconds"
     },
     {
       "slug": "gasconrolls-guiraut",
@@ -103,9 +103,9 @@
       "related_card_ids": [
         "guiraut-de-picon-1342"
       ],
-      "transcribed_name_form": "",
-      "success": false,
-      "fail_reason": "OCR: Command '['tesseract', '/tmp/ocr-t.png', 'stdout', '-l', 'fra+eng']' timed out after 20 seconds"
+      "transcribed_name_form": "con, Guiraut de (person)",
+      "success": true,
+      "fail_reason": ""
     },
     {
       "slug": "gasconrolls-bernat",
@@ -128,9 +128,9 @@
         "nicolas-piconis-savone-1259",
         "jean-baptiste-louis-picon-1727"
       ],
-      "transcribed_name_form": "",
-      "success": false,
-      "fail_reason": "OCR: Command '['tesseract', '/tmp/ocr-t.png', 'stdout', '-l', 'fra+eng']' timed out after 20 seconds"
+      "transcribed_name_form": "Soe ¥ [GENEALOGIE]. [PICON]",
+      "success": true,
+      "fail_reason": ""
     },
     {
       "slug": "genmarenostrum-pignone",
@@ -142,9 +142,9 @@
         "pignone-giacomo-campagnola",
         "pignone-rostaino"
       ],
-      "transcribed_name_form": "",
-      "success": false,
-      "fail_reason": "OCR: Command '['tesseract', '/tmp/ocr-t.png', 'stdout', '-l', 'fra+eng']' timed out after 20 seconds"
+      "transcribed_name_form": "PIGNONE",
+      "success": true,
+      "fail_reason": ""
     },
     {
       "slug": "nobili-napoletani-pignone",
@@ -156,9 +156,9 @@
         "pignone-giacomo-campagnola",
         "pignone-rostaino"
       ],
-      "transcribed_name_form": "",
-      "success": false,
-      "fail_reason": "OCR: Command '['tesseract', '/tmp/ocr-t.png', 'stdout', '-l', 'fra+eng']' timed out after 20 seconds"
+      "transcribed_name_form": "Famiglia Pignone",
+      "success": true,
+      "fail_reason": ""
     },
     {
       "slug": "cozee-laselve-labit",

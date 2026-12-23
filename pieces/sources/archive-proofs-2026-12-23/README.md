@@ -16,6 +16,7 @@ See `ia-capture-report.json` and `web-capture-report.json`. Main groups:
 - Conques n° 20, 84, 212, 341
 - HPM II Guilielmus Beggo
 - Suter, DHS Begnins, Guyenne (Saint-Florent, BnF 77, Depoin, Recogniciones), Gascon Rolls, Adeline, Nobili / Genmarenostrum / Cancelleria, La Selve (Cozee, Généalogie Aveyron), Gallica Bémont
+- Regeste dauphinois t. V n° 25530 (Jean Piconis) ; t. IV n° 24661 (Luppon Pichonis), Embrun Jean Bégon, n° 21720 (Raimond Begonis), n° 19436 (Bégon de Châteauneuf / Aspres)
 
 ## Not captured (reason)
 
@@ -27,7 +28,6 @@ See `ia-capture-report.json` and `web-capture-report.json`. Main groups:
 | Grégoire de Tours, *Liber de passione et virtutibus S. Juliani*, c. 16 (Becco) | becco-clermont-vie | Specific treatise scan not isolated; Depoin page screenshot covers the secondary citation |
 | Annales de Lorsch 816 (Picco / Elpheid) as a standalone leaf | begon-paris-816, elpheid-alpaide | Förstemann col. 257 already shows Picco from the Lorsch Annals; a separate MGH leaf was not finished in this pass |
 | Ferdinand Lot, *Romania* 1897 (Bègues) | begon-paris-816 | No clean IA hit used |
-| Regeste dauphinois t. V n° 25530 (Jean Piconis) and t. IV (Luppon, Jean Bégon, Raimond Begonis, Aspres) | jean-piconis-valence-1332, luppon-pichonis-1329, jean-begon-embrun-1323, raimond-begonis-1323, begon-chateauneuf-aspres | IA downloads of large leaves timed out / leaf mapping unfinished; charter text is in the djvu.txt; **screenshots still to add** |
 | Local pages for seigneur-picon-eynesse-1272 / r-de-gavaudun-1272 beyond name-links findings | those cards | Primary URL on cards points to agent findings; Conques index Eynesse already public |
 | Michel Bégon 1710 biographical page | michel-begon-1710 | Card cites name-links findings only; no distinct online scan captured |
 
