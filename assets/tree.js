@@ -18,7 +18,9 @@
   // Timeline layout: wider centuries so nearby years sit side by side.
   // PX is live — the timeline slider changes it and reflows without leaving dates.
   // Shared timeline ribbon for all components (no per-family / house lanes).
-  // Stack gap is only a little looser than the pre-crush packing — crossings OK.
+  // Mid spacing: clearly looser than the pre-#71 crush (STACK_GAP 22), without the
+  // #71 track/house bands that pulled related cards into distant clusters.
+  // Crossings stay acceptable — only local stack air increases.
   const ROW = 74;
   const PX_MIN = 6;
   const PX_MAX = 28;
@@ -32,9 +34,9 @@
   // Soft gaps for edge routing only. Vertical packing uses hard box tests so nearby
   // years can share a row instead of cascading into deep columns.
   const CARD_GAP_X = 8;
-  const CARD_GAP_Y = 28;
-  const PACK_STEP = 74;
-  const STACK_GAP = 28;
+  const CARD_GAP_Y = 42;
+  const PACK_STEP = 92;
+  const STACK_GAP = 42;
   const PACK_GAP_X = 2;
 
   const STATUS_DRAW = {
