@@ -83,7 +83,7 @@ NODES: dict[str, tuple[float, float, str, str, bool]] = {
     "piconus": (1180, 760, "Picono / Piconus", "person", False),
     "pierre-pigon": (1360, 760, "de Pigon / Pigono", "person", False),
     "pingon-aix": (1540, 710, "de Pingon", "person", False),
-    "pigono-ou": (1540, 760, "Pigono ou Pingon", "person", False),
+    "pigono-ou": (1540, 760, "Pigono or Pingon", "person", False),
     "de-pigono": (1700, 760, "de Pigono", "person", False),
     "pignone": (1720, 710, "Pignone (Naples)", "person", False),
     "pignonus": (1720, 665, "Petrus Pignonus 1299", "person", False),
@@ -152,7 +152,7 @@ NODES: dict[str, tuple[float, float, str, str, bool]] = {
 }
 
 LABELS_EN: dict[str, str] = {
-    "pigono-ou": "Pigono ou Pingon",
+    "pigono-ou": "Pigono or Pingon",
     "becco": "Becco / Becgo (6th c.)",
     "bigo": "Bigo / Bigonem / Bigon",
     "bigon-fr": "Bigon (Ermold, tr.)",
@@ -859,17 +859,17 @@ def _build_notices() -> None:
             "monographie.html#antiquite",
         ),
         "pigono-ou": (
-            "Pigono ou Pingon",
-            "Pigono ou Pingon",
-            "Pigono ou Pingon : les deux écritures se côtoient dans le dossier aixois avant que Pingon ne l’emporte dans les actes savoyards.",
-            "Pigono ou Pingon: the two writings sit side by side in the Aix dossier before Pingon prevails in the Savoyard acts.",
+            "Pigono or Pingon",
+            "Pigono or Pingon",
+            "Pigono or Pingon : les deux écritures se côtoient dans le dossier aixois avant que Pingon ne l’emporte dans les actes savoyards.",
+            "Pigono or Pingon: the two writings sit side by side in the Aix dossier before Pingon prevails in the Savoyard acts.",
             "chapitres.html#aix",
         ),
         "de-pigono": (
             "de Pigono",
             "de Pigono",
-            "De Pigono est la forme latine aixoise que portent Adelasia, Bermond, Blacas et Jean. Artefeuil l’écrit « de Pigono ou Pingon ».",
-            "De Pigono is the Aix Latin form borne by Adelasia, Bermond, Blacas and Jean. Artefeuil writes “de Pigono ou Pingon”.",
+            "De Pigono est la forme latine aixoise que portent Adelasia, Bermond, Blacas et Jean. Artefeuil l’écrit « de Pigono or Pingon ».",
+            "De Pigono is the Aix Latin form borne by Adelasia, Bermond, Blacas and Jean. Artefeuil writes “de Pigono or Pingon”.",
             "chapitres.html#aix-xiiie",
         ),
         "piconus-pinerolo": (

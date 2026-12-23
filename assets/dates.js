@@ -203,11 +203,20 @@
       text = inEnglish() ? exactEn[text] || exact[text] : exact[text];
       return window.PingonI18n ? PingonI18n.tr(text) : text;
     }
-    /* Geneanet citations keep the tree username. In English, « arbre » becomes « tree ». */
+    /* Parenthetical Geneanet citations keep the tree username
+       (Geneanet lucile1950 - Name) / (Geneanet, tree tenamor - …).
+       Bare source labels become readable: L’arbre de Lucile, sur Geneanet. */
     text = text.replace(/Geneanet,\s*arbre\s+/gi, inEnglish() ? "Geneanet, tree " : "Geneanet, arbre ");
     const geneanetHold = [];
     text = text.replace(
-      /Geneanet(?:,\s*tree|\s+)[A-Za-z0-9_+]+(?:\s*[-–—]\s*[^).,;]*)?/gi,
+      /Geneanet,\s*tree\s+[A-Za-z0-9_+]+(?:\s*[-–—]\s*[^).,;]*)?/gi,
+      (m) => {
+        geneanetHold.push(m);
+        return `\0GN${geneanetHold.length - 1}\0`;
+      }
+    );
+    text = text.replace(
+      /Geneanet\s+[A-Za-z0-9_+]+\s*[-–—]\s*[^).,;]*/gi,
       (m) => {
         geneanetHold.push(m);
         return `\0GN${geneanetHold.length - 1}\0`;
@@ -215,11 +224,28 @@
     );
     text = text
       .replace(
+        /Geneanet lucile1950/gi,
+        inEnglish() ? "The tree of Lucile, on Geneanet" : "L’arbre de Lucile, sur Geneanet"
+      )
+      .replace(
+        /Geneanet dubreuil/gi,
+        inEnglish() ? "The tree of Dubreuil, on Geneanet" : "L’arbre de Dubreuil, sur Geneanet"
+      )
+      .replace(
+        /Geneanet faust3/gi,
+        inEnglish() ? "The tree of Faust, on Geneanet" : "L’arbre de Faust, sur Geneanet"
+      )
+      .replace(/Geneanet db8912/gi, inEnglish() ? "an online tree record" : "une fiche d’arbre en ligne")
+      .replace(
         /La chaîne Geneanet remonte/g,
         inEnglish() ? "The online trees go back" : "Les arbres en ligne remontent"
       )
       .replace(/\b(?:La |la )?fiche db8912\b/g, inEnglish() ? "a record from that tree" : "une fiche de cet arbre")
-      .replace(/db8912, cité/g, inEnglish() ? "an online tree record, cited" : "une fiche d’arbre en ligne, citée");
+      .replace(/db8912, cité/g, inEnglish() ? "an online tree record, cited" : "une fiche d’arbre en ligne, citée")
+      .replace(/\bdb8912\b/g, inEnglish() ? "an online tree record" : "une fiche d’arbre en ligne");
+    text = text
+      .replace(/\bLucile1950\b/gi, inEnglish() ? "the tree of Lucile" : "l’arbre de Lucile")
+      .replace(/\bFaust3\b/gi, inEnglish() ? "the tree of Faust" : "l’arbre de Faust");
     if (!inEnglish()) {
       text = text
         .replace(/(?<!de )\bDubreuil\b/g, "l’arbre de Dubreuil")
@@ -251,8 +277,6 @@
       text = text.replace(`\0GN${i}\0`, m);
     });
     text = text
-      .replace(/(?<![Tt]ree )(?<!Geneanet )\bLucile1950\b/gi, inEnglish() ? "the tree of Lucile" : "l’arbre de Lucile")
-      .replace(/(?<![Tt]ree )(?<!Geneanet )\bFaust3\b/gi, inEnglish() ? "the tree of Faust" : "l’arbre de Faust")
       .replace(/\bthe tree of the tree of\b/g, "the tree of")
       .replace(/\bThe tree of the tree of\b/g, "The tree of");
     text = text.replace(/Pour la collation des registres/g, "Pour lire les registres");

@@ -501,9 +501,6 @@ def _deliberate_french(text: str) -> bool:
         return True
     if re.search(r"(?i)Savoie française, histoire", text):
         return True
-    # Source phrase kept with French office title, as on the deed.
-    if "abbé de Pingon, comte de Lyon" in text:
-        return True
     return False
 
 
