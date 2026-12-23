@@ -145,8 +145,8 @@
     "dateNote": "Mother of Jean-Louis, born on 25 January 1825. No year of her own."
   },
   "jean-louis": {
-    "occupation": "Father of Jean Aimé Élysée and abbé Jean Julien",
-    "summary": "He is married to Claudine Henriette Brunet. He is the father of Jean Aimé Élysée and of the abbé Jean Julien. Noticia places him for 1825–1905 in the line of Aranc. Jean-Louis [de] Pingon, at Aranc. He is the son of Jean Marie [de] Pingon and Rosalie Bulliod. Belley petition 9 V 1906 preserves his memory."
+    "occupation": "Father of Jean Aimé Élysée and of the priest Jean Julien",
+    "summary": "He is married to Claudine Henriette Brunet. He is the father of Jean Aimé Élysée and of the priest Jean Julien. Noticia places him for 1825–1905 in the line of Aranc. Jean-Louis [de] Pingon, at Aranc. He is the son of Jean Marie [de] Pingon and Rosalie Bulliod. Belley petition 9 V 1906 preserves his memory."
   },
   "henriette-brunet": {
     "occupation": "",
@@ -155,7 +155,7 @@
   },
   "jean-aime": {
     "occupation": "Father of Clément; grandfather of Pierre-Joseph",
-    "summary": "He is the brother of the abbé Jean Julien. He is the father of Clément, and the grandfather of Pierre-Joseph. Jean Aimé Élysée [de] Pingon. He is the son of Jean-Louis [de] Pingon and Claudine Henriette Brunet. He marries Jeanne Marie Célestine Mathieu. He has siblings including Jean Julien de Pingon. Noticia, Pingon entry preserves his memory."
+    "summary": "He is the brother of the priest Jean Julien. He is the father of Clément, and the grandfather of Pierre-Joseph. Jean Aimé Élysée [de] Pingon. He is the son of Jean-Louis [de] Pingon and Claudine Henriette Brunet. He marries Jeanne Marie Célestine Mathieu. He has siblings including Jean Julien de Pingon. Noticia, Pingon entry preserves his memory."
   },
   "jean-julien": {
     "occupation": "Priest - Divonne (1887), Manziat / Asnières (1891), priest in charge of Vescours (1894), then parish priest of Bény (1916–1945)",
@@ -190,7 +190,7 @@
     "dateNote": "Daughter of Pierre, born in January 1952. No year of her own."
   },
   "jean-1952": {
-    "occupation": "Écrivain / historien; fondateur Ligue savoisienne (1995; réactivation 2025)",
+    "occupation": "Writer / historian; founder of the Ligue savoisienne (1995; revived 2025)",
     "summary": "Son of Pierre-Joseph and brother of Pierre, Jean de Pingon is born at Annecy on 7 January 1952. In 1994-1995, he founds the Ligue savoisienne, a Savoyard independence movement. He withdraws from it in 2005, after ten years, and announces its reactivation in July and August 2025. He is the author of Savoy française, histoire d’un pays annexé, and the INA films him on 29 March 1996. He bears the name « de Pingon », and he is distinguished from his brother Pierre, a lawyer at the Paris Bar."
   },
   "laureline": {
@@ -209,7 +209,7 @@
     "dateNote": "Son of Jean, born on 7 January 1952. No year of his own."
   },
   "hugues": {
-    "occupation": "Lead game designer; directeur créatif (The Discording Tales)",
+    "occupation": "Lead game designer; creative director (The Discording Tales)",
     "summary": "Hugues de Pingon bears the name « de Pingon ». Lead game designer at OnceLost Games for The Wayward Realms, he is also the creator and creative director of The Discording Tales, an ethno-science-fantasy universe that partakes at once of tabletop role-playing and of the action game. In 2025, he defends at Linköping a master’s thesis entitled BIOCRACY, A Nietzschean Alignment. He founded WorkHub, a recruitment conceived as a game."
   },
   "louis-ii": {
@@ -1228,7 +1228,7 @@
     "dateNote": "Husband of Ellirada."
   },
   "grimoardus-de-pigon-1076": {
-    "occupation": "Lordly witness (château de Picon at Eynesse)",
+    "occupation": "Lordly witness (castle of Picon at Eynesse)",
     "summary": "Grimoardus signs “de Pigon” (no. 52, 1074-1087) and “de Picon” (no. 53, 1076) in the cartulary of the abbey of Conques, in the same book that preserves the forms Bego and Begonis. The editor attaches this fief to the castle of Picon at Eynesse, on the Dordogne. An illustrious attestation a century and a half earlier than the acts of Aix, and a major landmark of the Pigon / Picon constellation. Around him a whole kindred is read. Willelmus and Arnaldus Grimoardi sign and give at Le Canet and at Bretenord; Boson de Montravel is the maternal uncle of the two brothers, which gives Grimoardus as wife a daughter of Isarn de Montravel, sister of Boson and of Arman. Grimoardus Aimoynus, Aurigunda and Aalauda co-give Bretenord. Earlier, a Périgord Grimoardus (943-964) has Aladaudis as wife and Hebrardus as son; later, Grimoardus de Pico does homage in 1274, and Guiraut de Picon serves the king in 1342. The same spellings de Pigon / de Picon join the de Picono, de Pigone and de Pigono of Aix, down to Henry de Pingon. Charter 52 of Conques writes de Pigon, charter 53 de Picon, charter 84 “vinea mea de Pinconesca”. Bémont prints “Grimoardus de Pico” (1274) and translates “Grimoard du Pic”, while the Bulletin de la SHAP, vol. 47 (1920), reads the same Wolfenbüttel manuscript “Grimoart de Picon”: a nasal stroke on the final o stands for n, and Pico is read Picon. In 1087, the cartulary of La Réole names him Grimoardum de Picone among the sureties of two notices of the priory. The ecclesia de Picone is confirmed to Saint-Florent by the bulls of 1122, 1142 and 1146. The castle of Picon, at Eynesse facing Montcaret, bears his name until the 14th century.",
     "dateNote": "Conques nos. 52–53 (1074–1087 / 1076); Cartulary of La Réole, nos. C and CXLIX (1087): Grimoardum de Picone, fidejussor."
   },
@@ -1262,11 +1262,11 @@
     "summary": "Rostaino Pignone receives in 1290, from King Charles II of Anjou, the baillie of the land of Castellane in Provence, the very town where Guillelmus Picono appears as witness in 1256. Candida Gonzaga places him in the house of Giacomo di Campagnola, called Pignone, a Provençal stem that passed to Naples with Charles I. He has siblings including Roberto Pignone, Pietro Pignone, Bernardo Pignone, Federico Pignone. He is tied to Castellane (Haute-Provence). nobili-napoletani.it, Famiglia Pignone preserves his memory."
   },
   "bino-burgonde": {
-    "occupation": "Éponyme burgonde Binningi",
+    "occupation": "Burgundian eponym of the Binningi",
     "summary": "Bino is the man whose family peopled Begnins. Henry Suter and Théophile Perrenot read in the place-name an earlier *Binningos, “among the Binningi,” the gens of Bino. The short name Bingo or Bingon carries the same stem. Perrenot links Bino to the Burgundian root bên / bīn, a warrior’s byname. Hugues de Pingon proposed to see there a possible lead toward Pingon, in the Prangins basin; no source establishes that link, and the more probable path remains Bego / Bigo / Bigon."
   },
   "bingo-burgonde": {
-    "occupation": "Forme courte radical Bino",
+    "occupation": "Short form of the Bino stem",
     "summary": "Bingo, or Bingon, is the short name of Bino’s stem. It is not another village: it is the reading of the same Burgundian branch that the charters write Bingins in 1145, Binnins in 1204 and Bignins in 1226. The shift from B to P is read in the same country, as with Bodo and Poto at Bottens. That a Bingo could have become Pingo, then Pingon, remains a hypothesis of Hugues de Pingon; no source establishes it, and Bego / Bigo / Bigon offers the more probable reading."
   },
   "binningi-gens": {
@@ -1274,8 +1274,8 @@
     "summary": "The Binningi are the family of Bino, restored by Perrenot and Suter as *Binningos, “among the Binningi.” One may say tribe or gens in the old sense: a family that peopled an estate. Hugues de Pingon proposed to read, from *Binningos toward *Pinningo then Pingon, an onomastic lead in the Prangin basin; no source establishes that link. The more probable path toward Pingon remains Bego / Bigo / Bigon."
   },
   "nobles-begnins-1145": {
-    "occupation": "Nobles de Begnins, vassaux de Prangins",
-    "summary": "The nobles of Begnins appear from 1145. Germain Hausmann, in the Historical Dictionary of Switzerland, calls them vassals of the lords of Prangins. The village keeps its castles. This is the same geographic basin as the Pingon de Prangin titles; the onomastic connection remains a hypothesis of Hugues de Pingon, not an established filiation. The communal arms of Begnins are argent a fess azure charged with a garb or, accompanied in chief by three firs eradicated vert and in base by three vine shoots. The azure fess and the gold garb speak with the Pingon gold fess and the variant “gules with three garbs or” noted in the Armorial de France."
+    "occupation": "Nobles of Begnins, vassals of Prangins",
+    "summary": "The nobles of Begnins appear from 1145. Germain Hausmann, in the Dictionnaire historique de la Suisse, calls them vassals of the lords of Prangins. The village keeps its castles. This is the same geographic basin as the Pingon de Prangin titles; the onomastic connection remains a hypothesis of Hugues de Pingon, not an established filiation. The communal arms of Begnins are argent a fess azure charged with a garb or, accompanied in chief by three firs eradicated vert and in base by three vine shoots. The azure fess and the gold garb speak with the Pingon gold fess and the variant “gules with three garbs or” noted in the Armorial de France."
   },
   "becco-clermont-vie": {
     "occupation": "Count of Clermont",
@@ -1331,7 +1331,7 @@
     "summary": "Arlebaldus appears with his brother Begonis in the Cluny charter for Vetus Curte. Chartes de Cluny, t. I, n° 300, p. 301 preserves his memory. He is tied to Vetus Curte (Mâconnais). Chartes de Cluny, t. I, n° 300, p. 301 preserves his memory."
   },
   "begonis-savigny-1000": {
-    "occupation": "Witness (abbaye de Savigny)",
+    "occupation": "Witness (abbey of Savigny)",
     "summary": "Around the year 1000, under Abbot Hugo, Begonis signs in the cartulary of Savigny, in the same book that keeps Adpigo or ad Pigo in 832 at Theizé. He is tied to Lyonnais (pago Lugdunensi)."
   },
   "bego-jordani-vergna": {
@@ -1462,7 +1462,7 @@
     "dateNote": "Father inferred from the patronymic Piconis."
   },
   "jean-piconis-valence-1332": {
-    "occupation": "Jurisconsult; arbitre (Léoncel / Saint-Félix)",
+    "occupation": "Jurisconsult; arbitrator (Léoncel / Saint-Félix)",
     "summary": "Master Jean Piconis, jurisconsult, is on 26 April 1332 the third arbitrator between the abbot of Léoncel and the prior of Saint-Félix de Valence (Ulysse Chevalier, Regeste dauphinois vol. V, no. 25530). Continuity of the form Piconis from Johannes of Saint-Martin-le-Vinoux (c. 1095) to Flurimondo Piconis of Grenoble (1390), on the Dauphiné corridor that also leads toward Aix."
   },
   "luppon-pichonis-1329": {
@@ -2066,7 +2066,7 @@
     "occupation": "Daughter of Giovanni Battista Muscettola, 7th prince of Leporano; Wife of Giuseppe (1839)"
   },
   "pignone-nicola-g9": {
-    "summary": "Nicola Pignone del Carretto, Neapolitan patrician, at Oriolo, Caserte. He is the son of Carlo Pignone del Carretto and Isabella Pignatelli. He marries Adele de Buman. He is the father of Isabella Pignone del Carretto, Carlo Pignone del Carretto, Nicola Pignone del Carretto, Francesco Pignone del Carretto, Maria Pignone del Carretto, Teresa Pignone del Carretto. He has siblings including Maria Anna Pignone del Carretto, Maria Raffaella Pignone del Carretto, Maria Teresa Pignone del Carretto, Carmela Pignone del Carretto, Maria Camilla Pignone del Carretto, Giovanna Pignone del Carretto.",
+    "summary": "Nicola Pignone del Carretto, Neapolitan patrician, at Oriolo, Caserta. He is the son of Carlo Pignone del Carretto and Isabella Pignatelli. He marries Adele de Buman. He is the father of Isabella Pignone del Carretto, Carlo Pignone del Carretto, Nicola Pignone del Carretto, Francesco Pignone del Carretto, Maria Pignone del Carretto, Teresa Pignone del Carretto. He has siblings including Maria Anna Pignone del Carretto, Maria Raffaella Pignone del Carretto, Maria Teresa Pignone del Carretto, Carmela Pignone del Carretto, Maria Camilla Pignone del Carretto, Giovanna Pignone del Carretto.",
     "occupation": "Neapolitan patrician"
   },
   "pignone-adele-buman": {
@@ -2098,8 +2098,8 @@
     "occupation": "Neapolitan patrician; Husband of Bianca Bellisi Serra (1889)"
   },
   "pignone-maria-caterina-h8": {
-    "summary": "Maria Caterina Pignone del Carretto, wife of Alfonso Cattaneo della Volta, de princes de San Nicandro (1873), at Naples. She is the daughter of Giuseppe Pignone del Carretto and Margherita Muscettola. She has siblings including Isabella Pignone del Carretto, Achille Pignone del Carretto, Camillo Pignone del Carretto, Giacomo Pignone del Carretto, Maria Anna Pignone del Carretto, Luigi Pignone del Carretto.",
-    "occupation": "Wife of Alfonso Cattaneo della Volta, de princes de San Nicandro (1873)"
+    "summary": "Maria Caterina Pignone del Carretto, wife of Alfonso Cattaneo della Volta, of the princes of San Nicandro (1873), at Naples. She is the daughter of Giuseppe Pignone del Carretto and Margherita Muscettola. She has siblings including Isabella Pignone del Carretto, Achille Pignone del Carretto, Camillo Pignone del Carretto, Giacomo Pignone del Carretto, Maria Anna Pignone del Carretto, Luigi Pignone del Carretto.",
+    "occupation": "Wife of Alfonso Cattaneo della Volta, of the princes of San Nicandro (1873)"
   },
   "pignone-maria-anna-h9": {
     "summary": "Maria Anna Pignone del Carretto, wife of Giuseppe de Muro (1881), at Naples. She is the daughter of Giuseppe Pignone del Carretto and Margherita Muscettola. She has siblings including Isabella Pignone del Carretto, Achille Pignone del Carretto, Camillo Pignone del Carretto, Giacomo Pignone del Carretto, Maria Caterina Pignone del Carretto, Luigi Pignone del Carretto.",
@@ -2191,7 +2191,7 @@
   },
   "pignone-ettore-gennaro": {
     "summary": "Ettore Pignone del Carretto, at Naples, Portici. He is the son of Gennaro Pignone del Carretto and Rosalia Lucchesi Palli. He has siblings including Carlo Pignone del Carretto, Antonio Pignone del Carretto, Luigi Pignone del Carretto, Isabella Pignone del Carretto, Francesca Pignone del Carretto.",
-    "occupation": "Neapolitan patrician; Husband of Maria Caravita, de princes de Sirignano (1892)"
+    "occupation": "Neapolitan patrician; Husband of Maria Caravita, of the princes of Sirignano (1892)"
   },
   "pignone-isabella-gennaro": {
     "summary": "Isabella Pignone del Carretto, daughter of Gennaro, at Naples. She is the daughter of Gennaro Pignone del Carretto and Rosalia Lucchesi Palli. She has siblings including Carlo Pignone del Carretto, Antonio Pignone del Carretto, Luigi Pignone del Carretto, Ettore Pignone del Carretto, Francesca Pignone del Carretto.",
@@ -2215,7 +2215,7 @@
   },
   "pignone-margherita-lupara": {
     "summary": "Margherita Pignone del Carretto, at Oriolo, Naples. She is the daughter of Giovanni Pignone del Carretto and Carolina Melendez Pico. She has siblings including Margherita Pignone del Carretto, Giuseppe Pignone del Carretto, Filomena Pignone del Carretto.",
-    "occupation": "Marquise de Lupara (assentiment royal de 1935); Wife of Vincenzo Pietro Musso (1908)"
+    "occupation": "Marquise of Lupara (royal assent of 1935); Wife of Vincenzo Pietro Musso (1908)"
   },
   "pignone-maria-luigi": {
     "summary": "Maria Pignone del Carretto, daughter of Luigi, at Naples. She is the daughter of Luigi Pignone del Carretto and Ida Mattei. She has siblings including Rosalia Pignone del Carretto, Gaetana Pignone del Carretto, Gennaro Pignone del Carretto, Saverio Pignone del Carretto, Ettore Pignone del Carretto.",
@@ -2303,11 +2303,11 @@
   },
   "pascal": {
     "summary": "Pascal de Pingon, at Paris / Lyon. He is the son of Maurice de Pingon and Danièle Bonnemaison. He is the father of Pierre de Pingon. He has siblings including Yannick Micheline de Pingon.",
-    "occupation": "Architecte; développement hôtelier; co-gérant de PPINGON CONSEIL"
+    "occupation": "Architect; hotel development; co-manager of PPINGON CONSEIL"
   },
   "pierre-1992": {
-    "summary": "Pierre de Pingon, at Annecy → Londres. He is the son of Pascal de Pingon. LinkedIn - Pierre de Pingon preserves his memory.",
-    "occupation": "Architecte; co-fondateur de Blast Studio; co-gérant de PPINGON CONSEIL"
+    "summary": "Pierre de Pingon, at Annecy → London. He is the son of Pascal de Pingon. LinkedIn - Pierre de Pingon preserves his memory.",
+    "occupation": "Architect; co-founder of Blast Studio; co-manager of PPINGON CONSEIL"
   },
   "jeanne-gabrielle-salins": {
     "summary": "Jeanne-Gabrielle de Salins, wife of François-Annet, lord of Prangin, at Marthod / Prangin. She is the daughter of Jean-François de Salins and Louise de Rivoire. She is the mother of Jacques-Louis de Pingon. She has siblings including Pétronille de Salins.",
@@ -2470,8 +2470,8 @@
     "occupation": "Daughter of Giovanni Francesco I di Sangro, prince of Sansevero, and of Ippolita del Carretto of the marquises of Finale; wife of Lelio Pignone"
   },
   "pignone-alessandro-i": {
-    "summary": "Alessandro I Pignone del Carretto, 3rd marquis of Oriolo; fondateur d'Alessandria (1632); 1st prince of Alessandria (1653), at Naples, Oriolo, Alessandria (Calabre), Caserte. He is the son of Lelio Pignone and Costanza di Sangro del Carretto. He marries Lucrezia Capecelatro, Ippolita Ramirez de Montalvo. He is the father of Lelio Pignone del Carretto, Giuseppe Pignone del Carretto, Costanza Pignone del Carretto, Lelio called Lelio Leone Pignone del Carretto, Bernardino Pignone del Carretto, Arimanno Pignone del Carretto, Fulvia Pignone del Carretto, Orsola Pignone del Carretto, and 6 others. He has siblings including Maria Pignone del Carretto, Ippolita Pignone del Carretto.",
-    "occupation": "3rd marquis of Oriolo; fondateur d'Alessandria (1632); 1st prince of Alessandria (1653)",
+    "summary": "Alessandro I Pignone del Carretto, 3rd marquis of Oriolo; founder of Alessandria (1632); 1st prince of Alessandria (1653), at Naples, Oriolo, Alessandria (Calabria), Caserta. He is the son of Lelio Pignone and Costanza di Sangro del Carretto. He marries Lucrezia Capecelatro, Ippolita Ramirez de Montalvo. He is the father of Lelio Pignone del Carretto, Giuseppe Pignone del Carretto, Costanza Pignone del Carretto, Lelio called Lelio Leone Pignone del Carretto, Bernardino Pignone del Carretto, Arimanno Pignone del Carretto, Fulvia Pignone del Carretto, Orsola Pignone del Carretto, and 6 others. He has siblings including Maria Pignone del Carretto, Ippolita Pignone del Carretto.",
+    "occupation": "3rd marquis of Oriolo; founder of Alessandria (1632); 1st prince of Alessandria (1653)",
     "given": "Alessandro I"
   },
   "pignone-lelio-leone-1664": {

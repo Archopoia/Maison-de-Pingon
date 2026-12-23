@@ -85,6 +85,10 @@ _PLACE_FR = (
     ("Francie", "Francia"),
     ("Malte", "Malta"),
     ("Savoie", "Savoy"),
+    ("Suisse", "Switzerland"),
+    ("Londres", "London"),
+    ("Calabre", "Calabria"),
+    ("Caserte", "Caserta"),
 )
 
 
