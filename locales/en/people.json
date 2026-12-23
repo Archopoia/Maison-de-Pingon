@@ -544,6 +544,10 @@
     "dauphine-piconis": {
       "label": "Piconis of the Dauphiné",
       "note": "Johannes Piconis around 1095 at Saint-Martin-le-Vinoux; Flurimondo Piconis, sacristan at Grenoble in 1390. Continuity of the form Piconis around Grenoble. Onomastic father Pico; Master Jean Piconis at Valence (1332); Luppon Pichonis; Bégon / Begonis forms at Embrun, Saint-Amans and Aspres."
+    },
+    "binningi-begnins": {
+      "label": "Binningi and nobles of Begnins",
+      "note": "The Binningi of Begnins, family of Bino and of Bingo in Burgundian Sapaudia, and the nobles of Begnins, vassals of the Prangins from 1145. Same geographic basin as the Pingon de Prangin titles; the onomastic link toward Pingon remains a hypothesis of Hugues de Pingon, not an established filiation."
     }
   },
   "_groups": {
@@ -1220,19 +1224,19 @@
   },
   "bino-burgonde": {
     "occupation": "Éponyme burgonde Binningi",
-    "summary": "Bino is the man whose family peopled Begnins. Henry Suter and Théophile Perrenot read in the place-name an earlier *Binningos, “among the Binningi,” the gens of Bino. The short name Bingo or Bingon carries the same stem. Perrenot links Bino to the Burgundian root bên / bīn, a warrior’s byname. This is the Burgundian branch of the Prangins basin, where the house of Pingon later held its titles. He is tied to Sapaudia / pays de Begnins (Vaud)."
+    "summary": "Bino is the man whose family peopled Begnins. Henry Suter and Théophile Perrenot read in the place-name an earlier *Binningos, “among the Binningi,” the gens of Bino. The short name Bingo or Bingon carries the same stem. Perrenot links Bino to the Burgundian root bên / bīn, a warrior’s byname. Hugues de Pingon proposed to see there a possible lead toward Pingon, in the Prangins basin; no source establishes that link, and the more probable path remains Bego / Bigo / Bigon."
   },
   "bingo-burgonde": {
     "occupation": "Forme courte radical Bino",
-    "summary": "Bingo, or Bingon, is the short name of Bino’s stem. It is not another village: it is the same Burgundian branch that the charters write Bingins in 1145, Binnins in 1204 and Bignins in 1226. The shift from Bingo to Pingo is read in the same country. From Bingo to Pingon, the stem enters Romance with the same lustre. He is tied to Sapaudia / Begnins. Henry Suter, Begnins preserves his memory."
+    "summary": "Bingo, or Bingon, is the short name of Bino’s stem. It is not another village: it is the reading of the same Burgundian branch that the charters write Bingins in 1145, Binnins in 1204 and Bignins in 1226. The shift from B to P is read in the same country, as with Bodo and Poto at Bottens. That a Bingo could have become Pingo, then Pingon, remains a hypothesis of Hugues de Pingon; no source establishes it, and Bego / Bigo / Bigon offers the more probable reading."
   },
   "binningi-gens": {
     "occupation": "Gens / famille de domaine (*Binningos)",
-    "summary": "The Binningi are the family of Bino, restored by Perrenot and Suter as *Binningos, “among the Binningi.” From *Binningos one reads the path toward *Pinningo and then Pingon, in the Prangin basin. The lead is onomastic and geographic; it honours the antiquity of the name around the house’s titles. He is tied to Begnins (Vaud)."
+    "summary": "The Binningi are the family of Bino, restored by Perrenot and Suter as *Binningos, “among the Binningi.” One may say tribe or gens in the old sense: a family that peopled an estate. Hugues de Pingon proposed to read, from *Binningos toward *Pinningo then Pingon, an onomastic lead in the Prangin basin; no source establishes that link. The more probable path toward Pingon remains Bego / Bigo / Bigon."
   },
   "nobles-begnins-1145": {
     "occupation": "Nobles de Begnins, vassaux de Prangins",
-    "summary": "The nobles of Begnins appear from 1145. Germain Hausmann, in the Historical Dictionary of Switzerland, calls them vassals of the lords of Prangins. The village keeps its castles. This is the same basin as the Pingon de Prangin titles. He is tied to Begnins (Vaud). The communal arms of Begnins are argent a fess azure charged with a garb or, accompanied in chief by three firs eradicated vert and in base by three vine shoots. The azure fess and the gold garb speak with the Pingon gold fess and the variant “gules with three garbs or” noted in the Armorial de France."
+    "summary": "The nobles of Begnins appear from 1145. Germain Hausmann, in the Historical Dictionary of Switzerland, calls them vassals of the lords of Prangins. The village keeps its castles. This is the same geographic basin as the Pingon de Prangin titles; the onomastic connection remains a hypothesis of Hugues de Pingon, not an established filiation.\n\nThe communal arms of Begnins are argent a fess azure charged with a garb or, accompanied in chief by three firs eradicated vert and in base by three vine shoots. The azure fess and the gold garb speak with the Pingon gold fess and the variant “gules with three garbs or” noted in the Armorial de France."
   },
   "becco-clermont-vie": {
     "occupation": "Comte de Clermont",
