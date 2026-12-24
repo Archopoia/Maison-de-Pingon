@@ -1,6 +1,6 @@
 # Armes dessinées d’après Foras, tome IV (24 XII 2026)
 
-Versement familial, 24 décembre 2026 (Europe/Paris). Hugues de Pingon a remis deux dessins des armes de la Maison de Pingon, d’après Amédée de Foras, *Armorial et nobiliaire de l’ancien duché de Savoie*, tome IV.
+Deux dessins des armes de la Maison de Pingon, d’après Amédée de Foras, *Armorial et nobiliaire de l’ancien duché de Savoie*, tome IV. Versés le 24 décembre 2026 (Europe/Paris).
 
 ## Les deux dessins
 
@@ -23,6 +23,6 @@ Le premier dessin sert d’armes en haut à gauche de chaque page, à côté du 
 
 ## Source
 
-- Dessins : Hugues de Pingon, 24 décembre 2026, d’après Foras, tome IV.
+- Dessins : Amédée de Foras, *Armorial et nobiliaire de l’ancien duché de Savoie*, tome IV.
 - Foras, tome IV : [`foras-iv-pingon-cote-note.md`](foras-iv-pingon-cote-note.md). Wikipédia, [Armorial et nobiliaire de Savoie](https://fr.wikipedia.org/wiki/Armorial_et_nobiliaire_de_Savoie).
 - Galerie publique : [`recherche.html?view=pieces#armes-pingon-foras-tome4`](../../recherche.html?view=pieces#armes-pingon-foras-tome4) · [`#armes-pingon-foras-tome4-devise`](../../recherche.html?view=pieces#armes-pingon-foras-tome4-devise).

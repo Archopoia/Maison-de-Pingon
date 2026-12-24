@@ -1,6 +1,6 @@
 # Variantes du nom — relevé d’enquête Henry (22 déc. 2026)
 
-**Agent-only.** Pour les pages publiques : AGENTS.md règle 9 — pas de section dédiée ; une variante n’apparaît que dans une citation ou dans le titre d’un document. Ce fichier tient le catalogue complet pour ne pas avoir à re-chercher.
+Pour les pages publiques, une variante n’apparaît que dans une citation ou dans le titre d’un document. Ce fichier tient le catalogue complet.
 
 | Groupe | Langue / époque | Notes d’enquête |
 |--------|-----------------|-----------------|

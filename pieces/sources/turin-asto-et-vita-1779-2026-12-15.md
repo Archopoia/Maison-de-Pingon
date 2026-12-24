@@ -28,7 +28,7 @@ L’inventaire en ligne ne donne pas les numéros de mazzo dans la version texte
 9. Recueil d’inscriptions trouvées dans les ruines d’Arles, compilé par Filiberto Pingone.
 10. *Antiquitatum Romanarum aliarumque congeries* : inscriptions romaines copiées par Filiberto Pingon.
 
-Le site « Sala di studio virtuale » (<https://archiviodistatotorino.cultura.gov.it/sala-di-studio-virtuale/>) et le catalogue de la Bibliothèque ancienne n’ont pas répondu à une recherche par mot-clé depuis l’agent (pages dynamiques). À rouvrir dans un navigateur : « Pingon », « Pingone », « Pingonio ».
+Le site « Sala di studio virtuale » (<https://archiviodistatotorino.cultura.gov.it/sala-di-studio-virtuale/>) et le catalogue de la Bibliothèque ancienne n’ont pas répondu à une recherche par mot-clé (pages dynamiques). À rouvrir dans un navigateur : « Pingon », « Pingone », « Pingonio ».
 
 ## L’imprimé de 1779 : d’où vient la *Vie*
 

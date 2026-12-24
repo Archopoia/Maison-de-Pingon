@@ -4,7 +4,7 @@ Mise à jour : 2 déc. 2026 ~05h (Europe/Zurich). Notice Calames relue le 14 dé
 
  Les feuillets sont lus (transcription du 14 décembre 2026, [`guichenon-h97-transcription-2026-12-14.md`](guichenon-h97-transcription-2026-12-14.md)). La notice Calames dit « généalogie » pour [27-23](https://calames.abes.fr/pub/ms/Calames-20192121722531924), ff. 174–204. Le texte est un mémoire de la maison de Cusy, vers 1660, envoyé à Guichenon : l’auteur le cite à la troisième personne. 27-22, ff. 170–173, manifeste 7063, est bien des épitaphes et des odes, pas une généalogie. 27-21, manifeste 7062, est le questionnaire signé à Bourg le 10 juillet 1663 et la réponse. 16-428, manifeste 6206, est l’arbre d’une page du référendaire. Ces cahiers sont dans les papiers de Guichenon, mort en 1664. Ils ne sont pas la liasse Coste 1178. La souche de l'histoire reste Aix. Les pages web sont dans `pieces/guichenon/folios/`.
 
-L’extraction de l’agent est déjà dans le store `/cursor/stores/self/guichenon-h97/` (PDF et transcriptions, 1er décembre 2026). Volume Gallica : [bpt6k1557055w](https://gallica.bnf.fr/ark:/12148/bpt6k1557055w). Corpus Folia : [corpus_guichenon](https://folia.scdi-montpellier.fr/corpus/corpus_guichenon?corpus=guichenon).
+Les feuillets extraits, avec les PDF et les transcriptions, sont conservés depuis le 1er décembre 2026. Volume Gallica : [bpt6k1557055w](https://gallica.bnf.fr/ark:/12148/bpt6k1557055w). Corpus Folia : [corpus_guichenon](https://folia.scdi-montpellier.fr/corpus/corpus_guichenon?corpus=guichenon).
 
 ## Pièces Pingon
 

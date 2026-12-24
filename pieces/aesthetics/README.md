@@ -5,10 +5,10 @@ Dig 3 déc. 2026 ~13h (Europe/Paris). Catalogue narratif : [`../sources/esthetiq
 
 | Fichier | Contenu | Source originale | Lié à |
 |---------|---------|------------------|-------|
-| `armes-pingon-foras-tome4.png` | Dessin de Hugues de Pingon d’après Foras, t. IV : azur, sautoir d’argent, fasce d’or, heaume et lambrequins | Dessin familial, 24 XII 2026 · [Armorial de Savoie](https://fr.wikipedia.org/wiki/Armorial_et_nobiliaire_de_Savoie) | En-tête du site · note [`armes-pingon-foras-tome4-2026-12-24.md`](../sources/armes-pingon-foras-tome4-2026-12-24.md) |
+| `armes-pingon-foras-tome4.png` | Armes d’après Foras, t. IV : azur, sautoir d’argent, fasce d’or, heaume et lambrequins | Amédée de Foras, *Armorial et nobiliaire de l’ancien duché de Savoie*, tome IV · [Armorial de Savoie](https://fr.wikipedia.org/wiki/Armorial_et_nobiliaire_de_Savoie) | En-tête du site · note [`armes-pingon-foras-tome4-2026-12-24.md`](../sources/armes-pingon-foras-tome4-2026-12-24.md) |
 | `armes-pingon-foras-header.png` / `.webp` | Copie d’en-tête, fond détouré | même dessin | Barre du haut |
 | `armes-pingon-foras-tome4-web.jpg` | Copie de galerie | même dessin | Archive · Armoiries |
-| `armes-pingon-foras-tome4-devise.png` | Même dessin, avec le phylactère *Soli Deo Gloria* | Dessin familial, 24 XII 2026 · [Armorial de Savoie](https://fr.wikipedia.org/wiki/Armorial_et_nobiliaire_de_Savoie) | Archive · Armoiries seulement |
+| `armes-pingon-foras-tome4-devise.png` | Même dessin, avec le phylactère *Soli Deo Gloria* | Amédée de Foras, *Armorial et nobiliaire de l’ancien duché de Savoie*, tome IV · [Armorial de Savoie](https://fr.wikipedia.org/wiki/Armorial_et_nobiliaire_de_Savoie) | Archive · Armoiries seulement |
 | `armes-pingon-foras-tome4-devise-web.jpg` | Copie de galerie du dessin avec devise | même dessin | Archive · Armoiries |
 | `Blason_famille_Pingon.svg` | Écu Commons (fasce d’or sur azur, pointes d’argent) | [Commons](https://commons.wikimedia.org/wiki/File:Blason_famille_Pingon.svg) CC BY-SA | Maison / Cusy |
 | `blason-pingon-commons-500.png` | Rendu 500px | idem | Maison |

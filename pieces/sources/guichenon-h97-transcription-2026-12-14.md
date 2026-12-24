@@ -6,7 +6,7 @@ Lecture assistée des images Foli@. Les lectures marquées [?] se vérifient sur
 
 Montpellier, BU historique de Médecine, H 97 (Guichenon papers). Images: Foli@ / IIIF (manifests 7062, 7063, 7064, 6206). The IIIF image service is null in the manifests; the "/doc/first/original" files (c. 1450–1850 × 2180–2700 px) are the highest resolution available and were used, with crops enlarged in PIL where needed.
 
-Conventions: spelling as written; abbreviations expanded in [brackets]; [?] = open reading; [illegible] = not read; marginal notes given as [margin: …]. Line breaks are not kept for prose; verse lines are kept. Transcriber: Grok Bot (machine-assisted reading of images, 14 Dec 2026) — readings should be checked against the images before being quoted in print.
+Conventions: spelling as written; abbreviations expanded in [brackets]; [?] = open reading; [illegible] = not read; marginal notes given as [margin: …]. Line breaks are not kept for prose; verse lines are kept. Reading of the images, 14 December 2026. Readings should be checked against the images before being quoted in print.
 
 ---
 

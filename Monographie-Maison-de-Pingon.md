@@ -140,6 +140,6 @@ Les **de Pingon** sont une **maison noble**, cadette d’Aix, au service des duc
 
 ---
 
-*Sources principales de cette synthèse. Folia, SCDI Montpellier, Guichenon H 97 (pièces 27-18bis, 27-21, 27-22, 27-23). Arrêt Turin 19 I 1779. Treccani et Merlotti. Nobiliaires Pignone. Dossier d’enquête Pingon–Pignone (store agent).*
+*Sources principales de cette synthèse. Folia, SCDI Montpellier, Guichenon H 97 (pièces 27-18bis, 27-21, 27-22, 27-23). Arrêt Turin 19 I 1779. Treccani et Merlotti. Nobiliaires Pignone. Dossier d’enquête Pingon–Pignone.*
 
 ---
