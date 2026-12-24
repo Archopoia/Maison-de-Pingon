@@ -3,7 +3,7 @@
     "title": "Lieux de la carte",
     "updated": "2026-12-24",
     "people": 609,
-    "nameTree": 126,
+    "nameTree": 129,
     "unsupportedPeople": [],
     "unsupportedNameTree": [],
     "note": "Un lieu par fiche. La carte lit data/family.json et pieces/name-tree/notices.json ; une fiche nouvelle dont le lieu figure au gazetteer est placée même sans entrée dédiée."
@@ -610,6 +610,20 @@
       "precision": "commune",
       "label": "Grenoble",
       "labelEn": "Grenoble"
+    },
+    "vaunaveys": {
+      "lat": 44.7681,
+      "lon": 5.0324,
+      "precision": "commune",
+      "label": "Vaunaveys-la-Rochette",
+      "labelEn": "Vaunaveys-la-Rochette"
+    },
+    "marges": {
+      "lat": 45.1478,
+      "lon": 5.0364,
+      "precision": "commune",
+      "label": "Margès",
+      "labelEn": "Margès"
     },
     "saint-martin-vinoux": {
       "lat": 45.203,
@@ -1636,6 +1650,17 @@
     "Sigoyer": "sigoyer",
     "Embrun": "embrun",
     "Grenoble": "grenoble",
+    "Estra Pangueti (v. 1140)": "grenoble",
+    "Vaunaveys-la-Rochette": "vaunaveys",
+    "Vaunaveys": "vaunaveys",
+    "Les Picons": "vaunaveys",
+    "Les Picons (Vaunaveys)": "vaunaveys",
+    "Montgros": "vaunaveys",
+    "Margès": "marges",
+    "Marges": "marges",
+    "Les Pangons": "marges",
+    "Les Pangons (Margès)": "marges",
+    "Pangot": "marges",
     "Saint-Martin-le-Vinoux": "saint-martin-vinoux",
     "Saint-Marcellin": "saint-marcellin",
     "Valence": "valence",
@@ -8333,17 +8358,6 @@
       "reason": "Ovorio, sans identification avec une commune",
       "kind": "person"
     },
-    "picino-1040": {
-      "placeKey": "piemont",
-      "label": "Piémont",
-      "labelEn": "Piedmont",
-      "lat": 45.07,
-      "lon": 7.687,
-      "precision": "region",
-      "from": "summary",
-      "reason": "toponyme piémontais, commune non nommée",
-      "kind": "person"
-    },
     "piconus-pinerolo": {
       "placeKey": "pinerolo",
       "label": "Pinerolo",
@@ -8694,6 +8708,50 @@
       "precision": "commune",
       "from": "summary",
       "reason": "Theizé",
+      "kind": "place"
+    },
+    "picino-1040": {
+      "placeKey": "piemont",
+      "label": "Piémont",
+      "labelEn": "Piedmont",
+      "lat": 45.07,
+      "lon": 7.687,
+      "precision": "region",
+      "from": "summary",
+      "reason": "toponyme piémontais, commune non nommée",
+      "kind": "place"
+    },
+    "estra-pangueti": {
+      "placeKey": "grenoble",
+      "label": "Grenoble",
+      "labelEn": "Grenoble",
+      "lat": 45.1885,
+      "lon": 5.7245,
+      "precision": "commune",
+      "from": "summary",
+      "reason": "Grenoble, bâtiment nommé vers 1140",
+      "kind": "place"
+    },
+    "les-picons": {
+      "placeKey": "vaunaveys",
+      "label": "Vaunaveys-la-Rochette",
+      "labelEn": "Vaunaveys-la-Rochette",
+      "lat": 44.7681,
+      "lon": 5.0324,
+      "precision": "commune",
+      "from": "title",
+      "reason": "Vaunaveys",
+      "kind": "place"
+    },
+    "les-pangons": {
+      "placeKey": "marges",
+      "label": "Margès",
+      "labelEn": "Margès",
+      "lat": 45.1478,
+      "lon": 5.0364,
+      "precision": "commune",
+      "from": "title",
+      "reason": "Margès",
       "kind": "place"
     },
     "ad-pigo": {

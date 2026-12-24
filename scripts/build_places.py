@@ -118,7 +118,9 @@ add("oraison", 43.9170, 5.9180, "commune", "Oraison", aliases=["Oraison (Auraiso
 add("clumanc", 44.0420, 6.3850, "commune", "Clumanc", aliases=["Clumanc"])
 add("sigoyer", 44.3270, 6.0670, "commune", "Sigoyer", aliases=["Sigoyer"])
 add("embrun", 44.5639, 6.4953, "commune", "Embrun", aliases=["Embrun (Dauphiné)", "Embrun"])
-add("grenoble", 45.1885, 5.7245, "commune", "Grenoble", aliases=["Grenoble (Dauphiné)", "Grenoble", "Saint-Martin-le-Vinoux (Grenoble, Dauphiné)", "Dauphiné (horizon de Saint-Martin-le-Vinoux)"])
+add("grenoble", 45.1885, 5.7245, "commune", "Grenoble", aliases=["Grenoble (Dauphiné)", "Grenoble", "Saint-Martin-le-Vinoux (Grenoble, Dauphiné)", "Dauphiné (horizon de Saint-Martin-le-Vinoux)", "Estra Pangueti (v. 1140)"])
+add("vaunaveys", 44.7681, 5.0324, "commune", "Vaunaveys-la-Rochette", aliases=["Vaunaveys", "Vaunaveys-la-Rochette", "Les Picons", "Les Picons (Vaunaveys)", "Montgros"])
+add("marges", 45.1478, 5.0364, "commune", "Margès", aliases=["Margès", "Marges", "Les Pangons", "Les Pangons (Margès)", "Pangot"])
 add("saint-martin-vinoux", 45.2030, 5.7160, "commune", "Saint-Martin-le-Vinoux", aliases=["Saint-Martin-le-Vinoux"])
 add("saint-marcellin", 45.1530, 5.3210, "commune", "Saint-Marcellin", aliases=["Saint-Marcellin (Dauphiné)"])
 add("valence", 44.9334, 4.8924, "commune", "Valence", aliases=["Valence / Die", "Saint-Félix de Valence (Dauphiné)"])
@@ -562,6 +564,9 @@ NAME_TREE_PLACE = {
     "piconis-grenoble": ("dauphine", "summary", "fief de Jarento de Balma ; la paroisse n’est pas nommée"),
     "pango-ovorio": ("piemont", "summary", "Ovorio, sans identification avec une commune"),
     "picino-1040": ("piemont", "summary", "toponyme piémontais, commune non nommée"),
+    "estra-pangueti": ("grenoble", "summary", "Grenoble, bâtiment nommé vers 1140"),
+    "les-picons": ("vaunaveys", "title", "Vaunaveys"),
+    "les-pangons": ("marges", "title", "Margès"),
 }
 
 BRANCH_SEAT = {

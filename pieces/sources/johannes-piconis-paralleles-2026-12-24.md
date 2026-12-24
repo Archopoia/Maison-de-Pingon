@@ -20,7 +20,45 @@ Index des noms, p. 467 : « Pics (Johannes), XXXV B. » L’index n’imprime pa
 
 Images : `johannes-piconis-2026-12-24/` (p. 110, p. 111, index p. 467, table géographique p. 531). Crops publics : `pieces/name-links/saint-hugues-grenoble-1869-p111-johannis-piconis-crop.jpg`, `pieces/name-links/saint-hugues-grenoble-1869-index-pics-johannes-crop.jpg`.
 
-Source : <https://archive.org/details/cartulairedel00grenuoft>
+Source : <https://archive.org/details/cartulairesdel00grenuoft>
+
+## Saint-Hugues, cartulaire C, n° CXXII, vers 1140
+
+Même édition, p. 243-244. Marge : « S. D. Circa 1140. » Titre de l’acte : différend de « Hugo II, Gratianopolitanus episcopus » et de « Guigo, comes, qui vocatur Delfinus ».
+
+Citation, p. 243 :
+
+> et de estra Aimonis que erat infra cimiterium, et de feudo Malleni et Jarentonis de Balma, et estra Pangueti, et de vico que est extra murum civitatis
+
+Citation, p. 244 :
+
+> Estra Pangueti episcopo in pace remansit.
+
+Index des noms, p. 466 : « Panguetus, cxxii C. »
+
+La page nomme un bâtiment. Le même acte nomme aussi l’« estra Aimonis », et le règlement dit de celle-ci « statutum est ut destrueretur ». Aucune personne n’agit sous le nom Panguetus dans les lignes lues. Pas de carte de personne. Parallèle non prouvé avec Piconis.
+
+Images : `johannes-piconis-2026-12-24/saint-hugues-1869-p243.jpg`, `saint-hugues-1869-p244.jpg`, `saint-hugues-1869-index-p466.jpg`. Crops : `pieces/name-links/saint-hugues-grenoble-1869-p243-estra-pangueti-crop.jpg`, `saint-hugues-grenoble-1869-p244-estra-pangueti-crop.jpg`, `saint-hugues-grenoble-1869-index-panguetus-crop.jpg`.
+
+## Dictionnaire topographique de la Drôme, 1891
+
+J. Brun-Durand, Dictionnaire topographique du département de la Drôme. Source : <https://archive.org/details/dictionnairetopo00brun>
+
+P. 230, « MONTGROS, quart. cne de Vaunaveys » :
+
+> Ancien fief de la terre de Vaunaveys, appartenant en 1328 aux D’Eurre et dès 1540 aux Picon, dont le nom est resté au hameau des Picons, qui faisait partie de ce fief
+
+Table des formes anciennes, p. 463 : « Montgros. Les Picons. »
+
+P. 254 :
+
+> PANGONS (LES), f. et quart. cne de Margès. — Pangot, 1780 (arch. de la Drôme, E 1998).
+
+Table des formes anciennes, p. 467 : « Pangot. Les Pangons. »
+
+Ce sont des noms de lieux. Aucun acte lu ne les rattache à la maison de Pingon. Parallèles non prouvés, versés à côté d’Adpigo.
+
+Images : `johannes-piconis-2026-12-24/drome-1891-p230.jpg`, `drome-1891-p254.jpg`, `drome-1891-index-p463.jpg`, `drome-1891-index-p467.jpg`. Crops : `pieces/name-links/drome-1891-p230-les-picons-crop.jpg`, `drome-1891-p254-les-pangons-crop.jpg`, `drome-1891-index-les-picons-crop.jpg`, `drome-1891-index-pangot-crop.jpg`.
 
 ## BSSS, tome III
 
@@ -64,12 +102,12 @@ Les ponts existants sont conservés. Leur libellé dit maintenant un parallèle,
 
 ## Lectures non reprises sur les pages publiques
 
-- Cartulaire C, n° CXXII, vers 1140 : l’OCR du volume donne « estra Pangueti » et « Estia Pangueti » ; l’index OCR donne « Panguetus, cxxii C. » La page n’a pas été relue sur l’image. Forme distincte, non versée dans l’Histoire.
-- Dictionnaire topographique de la Drôme : « Les Picons » (Vaunaveys, dès 1540) et « Les Pangons » (Margès, Pangot 1780). Pistes du rapport de recherche, non rouvertes sur l’imprimé.
 - Balayages négatifs du même rapport (Domène, Saint-Robert, Regeste dauphinois avant 1329, Maurienne, Lausanne, Romainmôtier, Valais, Vienne, Durbon, Regesta Sabaudiae) : non refaits ici. Ils restent des contrôles à reprendre, non des absences affirmées sur le site.
 
 ## Ce qui a été versé
 
 Carte corrigée `johannes-piconis-grenoble-1095`. Carte nouvelle `johannes-pango-ovorio-1133`. Pico reste une lecture possible du génitif, sans acte qui nomme le père. Histoire, chapitres, Archive, arbre du nom. `peopleCount` : 609.
+
+Suite du même jour : l’estra Pangueti, vers 1140, et les lieux Les Picons et Les Pangons, lus sur l’imprimé, versés comme parallèles de nom, sans carte de personne.
 
 Sur la carte des lieux, la fiche de Johannes Piconis et celle de Pico sont posées en Dauphiné, précision de région : l’acte ne nomme pas la paroisse, et Le Genevrey n’est que la lecture de Genevrea, dont les tenanciers précèdent la mention. Johannes Pango et le toponyme Picino sont posés en Piémont, précision de région : les pages lues ne donnent pas de commune, et Ovorio n’est pas identifié à Cavour.

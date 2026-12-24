@@ -108,40 +108,43 @@
 <path class="nt-edge nt-edge-para" data-edge="71" data-from="piconis-grenoble" data-to="piconus-pinerolo" d="M 476.4 850.0 L 909.2 850.0" fill="none" stroke="#5c6370" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="3 3" />
 <path class="nt-edge nt-edge-para" data-edge="72" data-from="pango-ovorio" data-to="piconus-pinerolo" d="M 756.4 850.0 L 909.2 850.0" fill="none" stroke="#5c6370" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="3 3" />
 <path class="nt-edge nt-edge-para" data-edge="73" data-from="picino-1040" data-to="piconis-grenoble" d="M 400.0 896.0 L 400.0 864.0" fill="none" stroke="#5c6370" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="3 3" />
-<path class="nt-edge nt-edge-para" data-edge="74" data-from="piconus" data-to="piconus-pinerolo" d="M 1126.0 724.0 L 1100.0 724.0 L 1100.0 836.0 L 1014.0 836.0" fill="none" stroke="#5c6370" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="3 3" />
-<path class="nt-edge nt-edge-para" data-edge="75" data-from="pinconus-montcaret" data-to="pinconus-chieri" d="M 1562.8 569.0 L 1600.0 569.0 L 1600.0 836.0 L 1617.2 836.0" fill="none" stroke="#5c6370" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="3 3" />
-<path class="nt-edge nt-edge-var" data-edge="76" data-from="pinzonus" data-to="pinconus-chieri" d="M 1256.4 850.0 C 1403.6 850.0, 1403.6 850.0, 1550.8 850.0" fill="none" stroke="#8f7328" stroke-width="2.8" stroke-linecap="round" />
-<path class="nt-edge nt-edge-para" data-edge="77" data-from="pingon-aix" data-to="de-pingono" d="M 1534.1 724.0 L 1500.0 724.0 L 1500.0 886.0 L 1465.9 886.0" fill="none" stroke="#5c6370" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="3 3" />
-<path class="nt-edge nt-edge-para" data-edge="78" data-from="pinco" data-to="pinzonus" d="M 1315.1 774.0 L 1300.0 774.0 L 1300.0 836.0 L 1204.9 836.0" fill="none" stroke="#5c6370" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="3 3" />
-<path class="nt-edge nt-edge-var" data-edge="79" data-from="pignonus" data-to="pignone" d="M 1800.0 900.0 C 1807.2 900.0, 1807.2 900.0, 1814.4 900.0" fill="none" stroke="#8f7328" stroke-width="2.8" stroke-linecap="round" />
-<path class="nt-edge nt-edge-para" data-edge="80" data-from="pingone" data-to="pignone" d="M 1917.7 669.0 L 1880.0 669.0 L 1880.0 886.0 L 1882.3 886.0" fill="none" stroke="#5c6370" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="3 3" />
-<path class="nt-edge nt-edge-para" data-edge="81" data-from="pingonis" data-to="pignonus" d="M 1738.5 724.0 L 1721.5 886.0" fill="none" stroke="#5c6370" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="3 3" />
-<path class="nt-edge nt-edge-para" data-edge="82" data-from="pinconius" data-to="pincon-forms" d="M 1920.0 724.0 L 1920.0 836.0" fill="none" stroke="#5c6370" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="3 3" />
-<path class="nt-edge nt-edge-para" data-edge="83" data-from="pingon-aranc" data-to="pingon-rasht" d="M 1744.7 774.0 L 1780.0 774.0 L 1780.0 926.0 L 1795.3 926.0" fill="none" stroke="#5c6370" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="3 3" />
-<path class="nt-edge nt-edge-para" data-edge="84" data-from="piconus-pinerolo" data-to="pinzonus" d="M 1090.8 850.0 L 1103.6 850.0" fill="none" stroke="#5c6370" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="3 3" />
-<path class="nt-edge nt-edge-para" data-edge="85" data-from="pinconus-chieri" data-to="de-pingono" d="M 1575.2 864.0 L 1575.2 886.0 L 1504.8 886.0" fill="none" stroke="#5c6370" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="3 3" />
-<path class="nt-edge nt-edge-lieu" data-edge="86" data-from="la-motte" data-to="chateau-pingon" d="M 1433.0 1019.0 L 1433.0 1041.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round" />
-<path class="nt-edge nt-edge-lieu" data-edge="87" data-from="poncin" data-to="lochieu" d="M 1585.0 1019.0 L 1585.0 1041.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round" />
-<path class="nt-edge nt-edge-lieu" data-edge="88" data-from="chateau-pingon" data-to="ferme-pingon" d="M 1433.0 1069.0 L 1433.0 1091.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round" />
-<path class="nt-edge nt-edge-lieu" data-edge="89" data-from="lochieu" data-to="la-paliere" d="M 1585.0 1069.0 L 1585.0 1091.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round" />
-<path class="nt-edge nt-edge-lieu" data-edge="90" data-from="cusy" data-to="prangin" d="M 1063.9 1019.0 L 953.1 1019.0 L 953.1 1096.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round" />
-<path class="nt-edge nt-edge-lieu" data-edge="91" data-from="cusy" data-to="marlioz" d="M 1080.5 1019.0 L 1061.5 1096.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round" />
-<path class="nt-edge nt-edge-lieu" data-edge="92" data-from="cusy" data-to="sallenoves" d="M 1093.3 1019.0 L 1144.7 1019.0 L 1144.7 1096.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round" />
-<path class="nt-edge nt-edge-lieu" data-edge="93" data-from="cusy" data-to="montfort" d="M 1106.1 1019.0 L 1227.9 1019.0 L 1227.9 1096.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round" />
-<path class="nt-edge nt-edge-lieu" data-edge="94" data-from="cusy" data-to="bonvillaret" d="M 1102.8 1019.0 L 1273.2 1019.0 L 1273.2 1146.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round" />
-<path class="nt-edge nt-edge-lieu" data-edge="95" data-from="prangin" data-to="crest" d="M 924.9 1124.0 L 912.1 1146.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round" />
-<path class="nt-edge nt-edge-lieu" data-edge="96" data-from="marlioz" data-to="la-cueille" d="M 1041.8 1124.0 L 1016.2 1124.0 L 1016.2 1146.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round" />
-<path class="nt-edge nt-edge-lieu" data-edge="97" data-from="sallenoves" data-to="feuillan" d="M 1137.8 1124.0 L 1112.2 1124.0 L 1112.2 1146.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round" />
-<path class="nt-edge nt-edge-lieu" data-edge="98" data-from="montfort" data-to="saint-ours" d="M 1233.8 1124.0 L 1208.2 1124.0 L 1208.2 1146.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round" />
-<path class="nt-edge nt-edge-lieu" data-edge="99" data-from="givors" data-to="blaye" d="M 1830.0 1254.0 L 1830.0 1276.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round" />
-<path class="nt-edge nt-edge-lieu" data-edge="100" data-from="givors" data-to="lyon-canonica" d="M 1830.0 1254.0 L 1830.0 1326.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round" />
-<path class="nt-edge nt-edge-lieu" data-edge="101" data-from="dole" data-to="etrepigney" d="M 1980.0 1254.0 L 1980.0 1276.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round" />
-<path class="nt-edge nt-edge-lieu" data-edge="102" data-from="feuillasse" data-to="moutiers" d="M 1568.0 1254.0 L 1568.0 1276.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round" />
-<path class="nt-edge nt-edge-lieu" data-edge="103" data-from="nantua" data-to="annecy" d="M 1668.0 1254.0 L 1668.0 1276.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round" />
-<path class="nt-edge nt-edge-lieu" data-edge="104" data-from="aranc-place" data-to="salagnat" d="M 1296.0 1254.0 L 1296.0 1276.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round" />
-<path class="nt-edge nt-edge-lieu" data-edge="105" data-from="aranc-place" data-to="rougemont" d="M 1325.1 1254.0 L 1370.9 1254.0 L 1370.9 1276.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round" />
-<path class="nt-edge nt-edge-lieu" data-edge="106" data-from="mollard" data-to="villarembert" d="M 2100.0 1254.0 L 2100.0 1276.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round" />
-<path class="nt-edge nt-edge-lieu" data-edge="107" data-from="repingons" data-to="repingonnes" d="M 1196.0 1254.0 L 1196.0 1276.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round" />
+<path class="nt-edge nt-edge-para" data-edge="74" data-from="estra-pangueti" data-to="piconis-grenoble" d="M 630.0 896.0 L 630.0 864.0 L 470.0 864.0" fill="none" stroke="#5c6370" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="3 3" />
+<path class="nt-edge nt-edge-para" data-edge="75" data-from="les-picons" data-to="piconis-grenoble" d="M 892.8 901.0 L 892.8 857.9 L 476.4 857.9" fill="none" stroke="#5c6370" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="3 3" />
+<path class="nt-edge nt-edge-para" data-edge="76" data-from="les-pangons" data-to="pango-ovorio" d="M 940.0 941.0 L 940.0 864.0 L 720.0 864.0" fill="none" stroke="#5c6370" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="3 3" />
+<path class="nt-edge nt-edge-para" data-edge="77" data-from="piconus" data-to="piconus-pinerolo" d="M 1126.0 724.0 L 1100.0 724.0 L 1100.0 836.0 L 1014.0 836.0" fill="none" stroke="#5c6370" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="3 3" />
+<path class="nt-edge nt-edge-para" data-edge="78" data-from="pinconus-montcaret" data-to="pinconus-chieri" d="M 1562.8 569.0 L 1600.0 569.0 L 1600.0 836.0 L 1617.2 836.0" fill="none" stroke="#5c6370" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="3 3" />
+<path class="nt-edge nt-edge-var" data-edge="79" data-from="pinzonus" data-to="pinconus-chieri" d="M 1256.4 850.0 C 1403.6 850.0, 1403.6 850.0, 1550.8 850.0" fill="none" stroke="#8f7328" stroke-width="2.8" stroke-linecap="round" />
+<path class="nt-edge nt-edge-para" data-edge="80" data-from="pingon-aix" data-to="de-pingono" d="M 1534.1 724.0 L 1500.0 724.0 L 1500.0 886.0 L 1465.9 886.0" fill="none" stroke="#5c6370" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="3 3" />
+<path class="nt-edge nt-edge-para" data-edge="81" data-from="pinco" data-to="pinzonus" d="M 1315.1 774.0 L 1300.0 774.0 L 1300.0 836.0 L 1204.9 836.0" fill="none" stroke="#5c6370" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="3 3" />
+<path class="nt-edge nt-edge-var" data-edge="82" data-from="pignonus" data-to="pignone" d="M 1800.0 900.0 C 1807.2 900.0, 1807.2 900.0, 1814.4 900.0" fill="none" stroke="#8f7328" stroke-width="2.8" stroke-linecap="round" />
+<path class="nt-edge nt-edge-para" data-edge="83" data-from="pingone" data-to="pignone" d="M 1917.7 669.0 L 1880.0 669.0 L 1880.0 886.0 L 1882.3 886.0" fill="none" stroke="#5c6370" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="3 3" />
+<path class="nt-edge nt-edge-para" data-edge="84" data-from="pingonis" data-to="pignonus" d="M 1738.5 724.0 L 1721.5 886.0" fill="none" stroke="#5c6370" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="3 3" />
+<path class="nt-edge nt-edge-para" data-edge="85" data-from="pinconius" data-to="pincon-forms" d="M 1920.0 724.0 L 1920.0 836.0" fill="none" stroke="#5c6370" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="3 3" />
+<path class="nt-edge nt-edge-para" data-edge="86" data-from="pingon-aranc" data-to="pingon-rasht" d="M 1744.7 774.0 L 1780.0 774.0 L 1780.0 926.0 L 1795.3 926.0" fill="none" stroke="#5c6370" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="3 3" />
+<path class="nt-edge nt-edge-para" data-edge="87" data-from="piconus-pinerolo" data-to="pinzonus" d="M 1090.8 850.0 L 1103.6 850.0" fill="none" stroke="#5c6370" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="3 3" />
+<path class="nt-edge nt-edge-para" data-edge="88" data-from="pinconus-chieri" data-to="de-pingono" d="M 1575.2 864.0 L 1575.2 886.0 L 1504.8 886.0" fill="none" stroke="#5c6370" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="3 3" />
+<path class="nt-edge nt-edge-lieu" data-edge="89" data-from="la-motte" data-to="chateau-pingon" d="M 1433.0 1019.0 L 1433.0 1041.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round" />
+<path class="nt-edge nt-edge-lieu" data-edge="90" data-from="poncin" data-to="lochieu" d="M 1585.0 1019.0 L 1585.0 1041.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round" />
+<path class="nt-edge nt-edge-lieu" data-edge="91" data-from="chateau-pingon" data-to="ferme-pingon" d="M 1433.0 1069.0 L 1433.0 1091.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round" />
+<path class="nt-edge nt-edge-lieu" data-edge="92" data-from="lochieu" data-to="la-paliere" d="M 1585.0 1069.0 L 1585.0 1091.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round" />
+<path class="nt-edge nt-edge-lieu" data-edge="93" data-from="cusy" data-to="prangin" d="M 1063.9 1019.0 L 953.1 1019.0 L 953.1 1096.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round" />
+<path class="nt-edge nt-edge-lieu" data-edge="94" data-from="cusy" data-to="marlioz" d="M 1080.5 1019.0 L 1061.5 1096.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round" />
+<path class="nt-edge nt-edge-lieu" data-edge="95" data-from="cusy" data-to="sallenoves" d="M 1093.3 1019.0 L 1144.7 1019.0 L 1144.7 1096.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round" />
+<path class="nt-edge nt-edge-lieu" data-edge="96" data-from="cusy" data-to="montfort" d="M 1106.1 1019.0 L 1227.9 1019.0 L 1227.9 1096.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round" />
+<path class="nt-edge nt-edge-lieu" data-edge="97" data-from="cusy" data-to="bonvillaret" d="M 1102.8 1019.0 L 1273.2 1019.0 L 1273.2 1146.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round" />
+<path class="nt-edge nt-edge-lieu" data-edge="98" data-from="prangin" data-to="crest" d="M 924.9 1124.0 L 912.1 1146.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round" />
+<path class="nt-edge nt-edge-lieu" data-edge="99" data-from="marlioz" data-to="la-cueille" d="M 1041.8 1124.0 L 1016.2 1124.0 L 1016.2 1146.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round" />
+<path class="nt-edge nt-edge-lieu" data-edge="100" data-from="sallenoves" data-to="feuillan" d="M 1137.8 1124.0 L 1112.2 1124.0 L 1112.2 1146.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round" />
+<path class="nt-edge nt-edge-lieu" data-edge="101" data-from="montfort" data-to="saint-ours" d="M 1233.8 1124.0 L 1208.2 1124.0 L 1208.2 1146.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round" />
+<path class="nt-edge nt-edge-lieu" data-edge="102" data-from="givors" data-to="blaye" d="M 1830.0 1254.0 L 1830.0 1276.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round" />
+<path class="nt-edge nt-edge-lieu" data-edge="103" data-from="givors" data-to="lyon-canonica" d="M 1830.0 1254.0 L 1830.0 1326.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round" />
+<path class="nt-edge nt-edge-lieu" data-edge="104" data-from="dole" data-to="etrepigney" d="M 1980.0 1254.0 L 1980.0 1276.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round" />
+<path class="nt-edge nt-edge-lieu" data-edge="105" data-from="feuillasse" data-to="moutiers" d="M 1568.0 1254.0 L 1568.0 1276.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round" />
+<path class="nt-edge nt-edge-lieu" data-edge="106" data-from="nantua" data-to="annecy" d="M 1668.0 1254.0 L 1668.0 1276.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round" />
+<path class="nt-edge nt-edge-lieu" data-edge="107" data-from="aranc-place" data-to="salagnat" d="M 1296.0 1254.0 L 1296.0 1276.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round" />
+<path class="nt-edge nt-edge-lieu" data-edge="108" data-from="aranc-place" data-to="rougemont" d="M 1325.1 1254.0 L 1370.9 1254.0 L 1370.9 1276.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round" />
+<path class="nt-edge nt-edge-lieu" data-edge="109" data-from="mollard" data-to="villarembert" d="M 2100.0 1254.0 L 2100.0 1276.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round" />
+<path class="nt-edge nt-edge-lieu" data-edge="110" data-from="repingons" data-to="repingonnes" d="M 1196.0 1254.0 L 1196.0 1276.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round" />
 <path class="nt-edge nt-edge-lieu nt-seat-feeder" data-edge="seat-feeder-0" data-from="equessery" data-to="seat-rail" d="M 1340.0 814.0 L 1340.0 968.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round"/>
 <path class="nt-edge nt-edge-lieu nt-seat-feeder" data-edge="seat-feeder-1" data-from="pigonnet" data-to="seat-rail" d="M 1743.3 814.0 L 1743.3 828.0 L 1780.0 828.0 L 1780.0 968.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round"/>
 <path class="nt-edge nt-edge-lieu nt-seat-rail" data-edge="seat-rail" d="M 948.0 968.0 L 2222.0 968.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round"/>
@@ -511,6 +514,21 @@
   
   <rect x="345.2" y="896.0" width="109.6" height="28.0" rx="4" fill="#ffffff" stroke="#1e3d6e" stroke-width="1.4"/>
   <text x="400.0" y="914.0" text-anchor="middle" font-size="11" font-family="Source Serif 4, Georgia, serif" fill="#1a1f2a">Picino (1040)</text>
+</g>
+<g class="nt-node nt-place" data-id="estra-pangueti" tabindex="0" role="button">
+  
+  <rect x="605.6" y="896.0" width="188.8" height="28.0" rx="4" fill="#ffffff" stroke="#1e3d6e" stroke-width="1.4"/>
+  <text x="700.0" y="914.0" text-anchor="middle" font-size="11" font-family="Source Serif 4, Georgia, serif" fill="#1a1f2a">Estra Pangueti (v. 1140)</text>
+</g>
+<g class="nt-node nt-place" data-id="les-picons" tabindex="0" role="button">
+  
+  <rect x="892.8" y="896.0" width="174.4" height="28.0" rx="4" fill="#ffffff" stroke="#1e3d6e" stroke-width="1.4"/>
+  <text x="980.0" y="914.0" text-anchor="middle" font-size="11" font-family="Source Serif 4, Georgia, serif" fill="#1a1f2a">Les Picons (Vaunaveys)</text>
+</g>
+<g class="nt-node nt-place" data-id="les-pangons" tabindex="0" role="button">
+  
+  <rect x="900.0" y="941.0" width="160.0" height="28.0" rx="4" fill="#ffffff" stroke="#1e3d6e" stroke-width="1.4"/>
+  <text x="980.0" y="959.0" text-anchor="middle" font-size="11" font-family="Source Serif 4, Georgia, serif" fill="#1a1f2a">Les Pangons (Margès)</text>
 </g>
 <g class="nt-node nt-person" data-id="piconus-pinerolo" tabindex="0" role="button">
   
