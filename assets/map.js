@@ -360,19 +360,6 @@
     });
   }
 
-  function treeStageVisible() {
-    const stage = document.getElementById("tree-viewport");
-    if (!stage) return true;
-    const rect = stage.getBoundingClientRect();
-    return rect.bottom > 96 && rect.top < window.innerHeight - 96;
-  }
-
-  function ensureTreeVisible() {
-    const stage = document.getElementById("tree-viewport");
-    if (!stage || treeStageVisible()) return;
-    stage.scrollIntoView({ block: "center", behavior: "smooth" });
-  }
-
   function pinOffScreen(marker) {
     if (!marker || !state.map) return true;
     const bounds = state.map.getBounds();
@@ -396,7 +383,6 @@
     state.selectedId = id;
     if (!(opts && opts.fromTree) && window.PingonTree && typeof PingonTree.select === "function") {
       PingonTree.select(id, { fromMap: true, highlight: true });
-      if (!(opts && opts.skipTreeScroll)) ensureTreeVisible();
     } else if (location.hash.replace(/^#/, "") !== id) {
       history.replaceState(null, "", `${location.pathname}${location.search}#${id}`);
     }
@@ -415,6 +401,8 @@
           PingonTree.panTo(id, 0.9);
         }
         history.replaceState(null, "", `arbre.html#${id}`);
+        const tree = document.getElementById("tree-app") || document.getElementById("tree-viewport");
+        if (tree) tree.scrollIntoView({ block: "start" });
       });
       row.appendChild(btn);
     }
@@ -697,7 +685,6 @@
     if (marker && marker._pingon) {
       selectPin(marker._pingon, {
         fromTree: false,
-        skipTreeScroll: wantsMapLanding(),
         onlyIfOffscreen: false,
       });
     }
@@ -848,6 +835,9 @@
       const marker = state.markers.get(already);
       if (marker && marker._pingon) selectPin(marker._pingon, { fromTree: true, onlyIfOffscreen: true });
     }
+    window.addEventListener("resize", () => {
+      if (state.map) state.map.invalidateSize();
+    });
     setTimeout(() => {
       if (!state.map) return;
       state.map.invalidateSize();

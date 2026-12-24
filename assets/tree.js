@@ -2438,7 +2438,7 @@ if (!hit || !hit.href) return label;
         panTo(gid, Math.max(view.scale, 0.9));
       });
     });
-    if (scrollDrawer) drawer.focus?.();
+    if (scrollDrawer) drawer.focus?.({ preventScroll: true });
     if (!syncingFromMap) {
       window.dispatchEvent(new CustomEvent("pingon-person-select", { detail: { id: bridge.id, source: "tree" } }));
     }
@@ -2646,11 +2646,22 @@ if (!hit || !hit.href) return label;
         panTo(gid, Math.max(view.scale, 0.9));
       });
     });
-    if (scrollDrawer) drawer.focus?.();
+    if (scrollDrawer) drawer.focus?.({ preventScroll: true });
     if (!syncingFromMap) {
       window.dispatchEvent(new CustomEvent("pingon-person-select", { detail: { id, source: "tree" } }));
     }
   }
+
+  function syncHeaderOffset() {
+    const header = document.querySelector(".site-header");
+    if (!header) return;
+    document.documentElement.style.setProperty(
+      "--arbre-header-h",
+      `${Math.ceil(header.getBoundingClientRect().height)}px`
+    );
+  }
+  syncHeaderOffset();
+  window.addEventListener("resize", syncHeaderOffset);
 
   async function init() {
     if (window.PingonI18n) await PingonI18n.ready;
