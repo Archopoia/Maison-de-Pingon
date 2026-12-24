@@ -48,7 +48,7 @@
   let svgRoot = null;
   let activeId = null;
   let contentW = 2040;
-  let contentH = 1280;
+  let contentH = 1300;
 
   function applyView() {
     stage.style.transform = `translate(${view.x}px, ${view.y}px) scale(${view.scale})`;
@@ -262,7 +262,7 @@
       contentH = vb.height;
     } else {
       contentW = Number(svg.getAttribute("width")) || 2040;
-      contentH = Number(svg.getAttribute("height")) || 1280;
+      contentH = Number(svg.getAttribute("height")) || 1300;
     }
     svg.style.width = `${contentW}px`;
     svg.style.height = `${contentH}px`;
@@ -383,10 +383,10 @@
         "Taxonomic tree of the spellings of the name Pingon through the centuries"
       );
       img.width = 2040;
-      img.height = 1280;
+      img.height = 1300;
       host.appendChild(img);
       contentW = 2040;
-      contentH = 1280;
+      contentH = 1300;
       fitView();
       drawer.innerHTML = `<p class="empty">${escapeHtml(
         tr(

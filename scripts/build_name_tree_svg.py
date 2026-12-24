@@ -9,12 +9,14 @@ ROOT = Path(__file__).resolve().parents[1]
 OUT = ROOT / "pieces" / "name-tree" / "arbre-du-nom.svg"
 NOTICES_OUT = ROOT / "pieces" / "name-tree" / "notices.json"
 
-# Link styles (Hugues / tree.md)
+# Link styles: id/var = same dossier; piste = hypothesis; para = homonym;
+# lieu = seat/toponym of the house (not a name variant).
 STYLE = {
     "id": {"stroke": "#1e3d6e", "width": 3.2, "dash": None},
     "var": {"stroke": "#8f7328", "width": 2.8, "dash": None},
     "piste": {"stroke": "#a67c2a", "width": 2.2, "dash": "6 4"},
     "para": {"stroke": "#5c6370", "width": 2.2, "dash": "3 3"},
+    "lieu": {"stroke": "#9aa3b0", "width": 1.4, "dash": None},
 }
 
 # Left strip reserved for branch labels; node boxes must stay clear of it.
@@ -100,57 +102,57 @@ NODES: dict[str, tuple[float, float, str, str, bool]] = {
     "equessery": (1340, 800, "Equessery", "place", False),
     "germi": (1540, 800, "Germi", "place", False),
     "pigonnet": (1740, 800, "Pigonnet", "place", False),
-    # --- Homonymes et parallèles (y 845–920) ---
-    "piconus-pinerolo": (1140, 870, "Piconus (Pinerolo 1183)", "person", False),
-    "pinzonus": (1340, 870, "Pinzonus / Pinzanus", "person", False),
-    "pinconus-chieri": (1540, 870, "Pinconus (Chieri)", "person", False),
-    "de-pingono": (1740, 870, "de Pingono (Novare)", "person", False),
-    "pincon-forms": (1920, 920, "Pincon / Pinconus / Pinconio", "person", False),
-    "pignonus": (1540, 920, "Petrus Pignonus 1299", "person", False),
-    "pignone": (1740, 920, "Pignone (Naples)", "person", False),
-    "pingon-rasht": (1920, 870, "Pingon (Rasht)", "place", False),
-    # --- Lieux de la maison (y 970–1240), hub-and-spoke ---
-    "poncin": (960, 990, "Poncin", "place", False),
-    "aranc-place": (1140, 990, "Aranc", "place", False),
-    "salagnat": (1140, 1040, "Salagnat", "place", False),
-    "chambery": (780, 990, "Chambéry", "place", False),
-    "turin": (780, 1040, "Turin / Casa del Pingone", "place", False),
-    "annecy": (780, 1090, "Annecy", "place", False),
-    "moutiers": (600, 1040, "Moûtiers", "place", False),
-    "la-motte": (1340, 990, "La Motte-Servolex", "place", False),
-    "chateau-pingon": (1340, 1040, "Château de Pingon", "place", False),
-    "ferme-pingon": (1340, 1090, "Ferme de Pingon", "place", False),
-    "cusy": (960, 1140, "Cusy (baronnie)", "place", False),
-    "prangin": (1140, 1140, "Prangin / Prangins", "place", False),
-    "marlioz": (1340, 1140, "Marlioz", "place", False),
-    "sallenoves": (1540, 1140, "Sallenôves", "place", False),
-    "culoz": (960, 1190, "Culoz", "place", False),
-    "premeyzel": (1140, 1190, "Premeyzel", "place", False),
-    "montfort": (1340, 1190, "Montfort", "place", False),
-    "bonvillaret": (1540, 1190, "Bonvillaret", "place", False),
-    "crest": (1720, 1140, "Crest", "place", False),
-    "lochieu": (1720, 1190, "Lochieu (Colombier)", "place", False),
-    "feuillasse": (1900, 1140, "Feuillasse", "place", False),
-    "dole": (1900, 1190, "Dôle", "place", False),
-    "feuillets": (960, 1240, "Feuillets / Échelles", "place", False),
-    "givors": (1140, 1240, "Givors / Saint-Cyr", "place", False),
-    "feuillan": (1340, 1240, "Feuillan", "place", False),
-    "saint-ours": (1540, 1240, "Saint-Ours", "place", False),
-    "saint-ange": (1720, 1240, "Saint-Ange", "place", False),
-    "la-cueille": (1900, 1240, "La Cueille", "place", False),
-    "etrepigney": (600, 1140, "Étrepigney", "place", False),
-    "rougemont": (600, 1190, "Rougemont", "place", False),
-    "nantua": (600, 1240, "Nantua", "place", False),
-    "la-paliere": (780, 1190, "La Palière", "place", False),
-    "blaye": (780, 1240, "Saint-Sauveur-de-Blaye", "place", False),
-    "lyon-canonica": (420, 1190, "Lyon (canonicat)", "place", False),
-    "mollard": (1720, 990, "Mollard Pingon", "place", False),
-    "villarembert": (1720, 1040, "Villarembert", "place", False),
-    "arpingon": (1900, 990, "Arpingon", "place", False),
-    "pinget": (1900, 1040, "Pinget", "place", False),
-    "repingons": (1900, 1090, "Repingons", "place", False),
-    "repingonnes": (1540, 1090, "Repingonnes", "place", False),
-    "montluel-pingon": (1540, 1040, "Le Pingon (Montluel)", "place", False),
+    # --- Lieux de la maison: columns directly under the chain (short lieu strokes) ---
+    "poncin": (1740, 860, "Poncin", "place", False),
+    "aranc-place": (1740, 910, "Aranc", "place", False),
+    "salagnat": (1740, 960, "Salagnat", "place", False),
+    "rougemont": (1740, 1010, "Rougemont", "place", False),
+    "lochieu": (1740, 1060, "Lochieu (Colombier)", "place", False),
+    "la-paliere": (1740, 1110, "La Palière", "place", False),
+    "chambery": (1920, 820, "Chambéry", "place", False),
+    "turin": (1920, 870, "Turin / Casa del Pingone", "place", False),
+    "annecy": (1920, 920, "Annecy", "place", False),
+    "moutiers": (1920, 970, "Moûtiers", "place", False),
+    "dole": (1920, 1020, "Dôle", "place", False),
+    "etrepigney": (1920, 1070, "Étrepigney", "place", False),
+    "la-motte": (1540, 860, "La Motte-Servolex", "place", False),
+    "chateau-pingon": (1540, 910, "Château de Pingon", "place", False),
+    "ferme-pingon": (1540, 960, "Ferme de Pingon", "place", False),
+    "mollard": (1540, 1010, "Mollard Pingon", "place", False),
+    "villarembert": (1540, 1060, "Villarembert", "place", False),
+    "arpingon": (1540, 1110, "Arpingon", "place", False),
+    "cusy": (1340, 860, "Cusy (baronnie)", "place", False),
+    "prangin": (1340, 910, "Prangin / Prangins", "place", False),
+    "marlioz": (1340, 960, "Marlioz", "place", False),
+    "sallenoves": (1340, 1010, "Sallenôves", "place", False),
+    "pinget": (1340, 1060, "Pinget", "place", False),
+    "repingons": (1340, 1110, "Repingons", "place", False),
+    "repingonnes": (1340, 1160, "Repingonnes", "place", False),
+    "culoz": (1140, 860, "Culoz", "place", False),
+    "premeyzel": (1140, 910, "Premeyzel", "place", False),
+    "saint-ange": (1140, 960, "Saint-Ange", "place", False),
+    "montfort": (1140, 1010, "Montfort", "place", False),
+    "montluel-pingon": (1140, 1060, "Le Pingon (Montluel)", "place", False),
+    "bonvillaret": (960, 860, "Bonvillaret", "place", False),
+    "crest": (960, 910, "Crest", "place", False),
+    "la-cueille": (960, 960, "La Cueille", "place", False),
+    "feuillan": (960, 1010, "Feuillan", "place", False),
+    "saint-ours": (960, 1060, "Saint-Ours", "place", False),
+    "feuillasse": (780, 860, "Feuillasse", "place", False),
+    "feuillets": (780, 910, "Feuillets / Échelles", "place", False),
+    "nantua": (780, 960, "Nantua", "place", False),
+    "givors": (780, 1010, "Givors / Saint-Cyr", "place", False),
+    "blaye": (780, 1060, "Saint-Sauveur-de-Blaye", "place", False),
+    "lyon-canonica": (780, 1110, "Lyon (canonicat)", "place", False),
+    # --- Homonymes set aside at left (own cluster, short links only) ---
+    "piconus-pinerolo": (340, 860, "Piconus (Pinerolo 1183)", "person", False),
+    "pinzonus": (340, 910, "Pinzonus / Pinzanus", "person", False),
+    "pinconus-chieri": (340, 960, "Pinconus (Chieri)", "person", False),
+    "de-pingono": (340, 1010, "de Pingono (Novare)", "person", False),
+    "pincon-forms": (340, 1060, "Pincon / Pinconus / Pinconio", "person", False),
+    "pignonus": (540, 960, "Petrus Pignonus 1299", "person", False),
+    "pignone": (540, 1010, "Pignone (Naples)", "person", False),
+    "pingon-rasht": (540, 1060, "Pingon (Rasht)", "place", False),
 }
 
 LABELS_EN: dict[str, str] = {
@@ -289,49 +291,56 @@ EDGES: list[tuple[str, str, str]] = [
     ("pingon-aranc", "pingone", "var"),
     ("pingone", "pinconius", "var"),
     ("pingon-aranc", "pigoz", "var"),
-    # --- Parallel dossiers: same spellings, other people / places ---
-    ("piconus", "piconus-pinerolo", "para"),
+    # --- Homonyms cluster (set aside): short links inside the cluster only ---
     ("piconus-pinerolo", "pinzonus", "var"),
     ("pinzonus", "pinconus-chieri", "var"),
     ("pinconus-chieri", "de-pingono", "var"),
-    ("de-pingono", "pingon-aix", "piste"),
-    ("pinconus-montcaret", "pinconus-chieri", "para"),
-    ("pinconius", "pincon-forms", "var"),
-    ("pinconus-chieri", "pincon-forms", "para"),
-    ("pingon-aix", "pignone", "para"),
-    ("pignone", "pignonus", "var"),
-    ("pingon-aix", "pingon-rasht", "para"),
-    # --- House places: few hubs only (not a name-variant chain, no spiderweb) ---
-    ("humbert", "poncin", "var"),
-    ("pingon-aranc", "aranc-place", "var"),
-    ("aranc-place", "salagnat", "var"),
-    ("aranc-place", "rougemont", "para"),
-    ("pingone", "turin", "var"),
-    ("pingone", "chambery", "var"),
-    ("pingone", "la-motte", "var"),
-    ("la-motte", "chateau-pingon", "var"),
-    ("chateau-pingon", "ferme-pingon", "var"),
-    ("turin", "annecy", "para"),
-    ("chambery", "moutiers", "para"),
-    ("pingon-aix", "cusy", "para"),
-    ("cusy", "prangin", "para"),
-    ("prangin", "marlioz", "para"),
-    ("prangin", "sallenoves", "para"),
-    ("cusy", "montfort", "para"),
-    ("montfort", "bonvillaret", "para"),
-    ("pingon-aranc", "lochieu", "para"),
-    ("lochieu", "la-paliere", "para"),
-    ("pingone", "feuillasse", "para"),
-    ("pingone", "feuillets", "para"),
-    ("feuillets", "givors", "para"),
-    ("pingone", "dole", "para"),
-    ("dole", "etrepigney", "para"),
-    ("ferme-pingon", "mollard", "para"),
-    ("mollard", "villarembert", "var"),
-    ("ferme-pingon", "pinget", "para"),
-    ("pinget", "repingons", "para"),
-    ("repingons", "repingonnes", "var"),
-    ("dole", "montluel-pingon", "para"),
+    ("de-pingono", "pincon-forms", "var"),
+    ("pinconus-chieri", "pignonus", "para"),
+    ("pignonus", "pignone", "var"),
+    ("pignone", "pingon-rasht", "para"),
+    # --- House seats: attach from the lowest chain node of each column, then stack ---
+    ("pingon-aranc", "poncin", "lieu"),
+    ("poncin", "aranc-place", "lieu"),
+    ("aranc-place", "salagnat", "lieu"),
+    ("salagnat", "rougemont", "lieu"),
+    ("rougemont", "lochieu", "lieu"),
+    ("lochieu", "la-paliere", "lieu"),
+    ("pigoz", "chambery", "lieu"),
+    ("chambery", "turin", "lieu"),
+    ("turin", "annecy", "lieu"),
+    ("annecy", "moutiers", "lieu"),
+    ("moutiers", "dole", "lieu"),
+    ("dole", "etrepigney", "lieu"),
+    ("germi", "la-motte", "lieu"),
+    ("la-motte", "chateau-pingon", "lieu"),
+    ("chateau-pingon", "ferme-pingon", "lieu"),
+    ("ferme-pingon", "mollard", "lieu"),
+    ("mollard", "villarembert", "lieu"),
+    ("villarembert", "arpingon", "lieu"),
+    ("equessery", "cusy", "lieu"),
+    ("cusy", "prangin", "lieu"),
+    ("prangin", "marlioz", "lieu"),
+    ("marlioz", "sallenoves", "lieu"),
+    ("sallenoves", "pinget", "lieu"),
+    ("pinget", "repingons", "lieu"),
+    ("repingons", "repingonnes", "lieu"),
+    ("aix-place", "culoz", "lieu"),
+    ("culoz", "premeyzel", "lieu"),
+    ("premeyzel", "saint-ange", "lieu"),
+    ("saint-ange", "montfort", "lieu"),
+    ("montfort", "montluel-pingon", "lieu"),
+    ("picont", "bonvillaret", "lieu"),
+    ("bonvillaret", "crest", "lieu"),
+    ("crest", "la-cueille", "lieu"),
+    ("la-cueille", "feuillan", "lieu"),
+    ("feuillan", "saint-ours", "lieu"),
+    ("picont", "feuillasse", "lieu"),
+    ("feuillasse", "feuillets", "lieu"),
+    ("feuillets", "nantua", "lieu"),
+    ("nantua", "givors", "lieu"),
+    ("givors", "blaye", "lieu"),
+    ("blaye", "lyon-canonica", "lieu"),
 ]
 
 ERAS = [
@@ -353,8 +362,8 @@ BRANCHES_FR = [
     (445, "Branche rouergate", "branch-rouergate"),
     (555, "Branche de Conques", "branch-conques"),
     (700, "Chaîne d’Aix à la Savoie", "branch-provence"),
-    (870, "Homonymes et parallèles", "branch-savoie"),
-    (1140, "Lieux de la maison", "branch-seigneuries"),
+    (900, "Lieux de la maison", "branch-seigneuries"),
+    (1040, "Homonymes et parallèles", "branch-savoie"),
 ]
 BRANCHES_EN = [
     (70, "Probable path: Bego / Bigon", "branch-germanique"),
@@ -363,8 +372,8 @@ BRANCHES_EN = [
     (445, "Rouergue branch", "branch-rouergate"),
     (555, "Conques branch", "branch-conques"),
     (700, "Aix-to-Savoy chain", "branch-provence"),
-    (870, "Homonyms and parallels", "branch-savoie"),
-    (1140, "Seats of the house", "branch-seigneuries"),
+    (900, "Seats of the house", "branch-seigneuries"),
+    (1040, "Homonyms and parallels", "branch-savoie"),
 ]
 ERAS_EN = [
     (210, 380, "6th–8th c."),
@@ -378,7 +387,7 @@ ERAS_EN = [
     (1780, 2040, "modern"),
 ]
 
-W, H = 2040, 1280
+W, H = 2040, 1300
 
 
 def esc(s: str) -> str:
@@ -448,7 +457,16 @@ def edge_path(a: str, b: str, kind: str, lang: str, eid: int) -> str:
     x2, y2 = attach_point(b, ax, ay, lang)
     st = STYLE[kind]
     dash = f' stroke-dasharray="{st["dash"]}"' if st["dash"] else ""
-    if abs(ay - by) < 20:
+    # Lieu attachments stay short and local: prefer orthogonal stubs, no long sweeps.
+    if kind == "lieu":
+        if abs(ax - bx) < 28:
+            d = f"M {x1:.1f} {y1:.1f} L {x2:.1f} {y2:.1f}"
+        elif abs(ay - by) < 28:
+            d = f"M {x1:.1f} {y1:.1f} L {x2:.1f} {y2:.1f}"
+        else:
+            # One elbow only, hugging the nearer column.
+            d = f"M {x1:.1f} {y1:.1f} L {x1:.1f} {y2:.1f} L {x2:.1f} {y2:.1f}"
+    elif abs(ay - by) < 20:
         mx = (x1 + x2) / 2
         d = f"M {x1:.1f} {y1:.1f} C {mx:.1f} {y1:.1f}, {mx:.1f} {y2:.1f}, {x2:.1f} {y2:.1f}"
     elif abs(ax - bx) < 20:
@@ -499,7 +517,8 @@ def build(*, lang: str = "fr") -> str:
             "Trait plein bleu : identification de source. "
             "Trait plein or : variantes d’un même dossier. "
             "Trait tireté ocre : piste ou hypothèse. "
-            "Trait pointillé gris : même graphie ou forme voisine dans un autre dossier."
+            "Trait pointillé gris : même graphie ou forme voisine dans un autre dossier. "
+            "Trait fin gris clair : siège ou toponyme de la maison."
         )
     else:
         title = "Taxonomic tree of the name Pingon"
@@ -508,7 +527,8 @@ def build(*, lang: str = "fr") -> str:
             "Solid blue stroke: source identification. "
             "Solid gold: variants in the same dossier. "
             "Dashed ochre: lead or hypothesis. "
-            "Dotted gray: the same spelling or a neighbouring form in another dossier."
+            "Dotted gray: the same spelling or a neighbouring form in another dossier. "
+            "Thin light-gray stroke: seat or toponym of the house."
         )
     parts = [
         f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {W} {H}" '
@@ -534,9 +554,11 @@ def build(*, lang: str = "fr") -> str:
             f'font-size="12" font-family="IBM Plex Sans, sans-serif" '
             f'fill="#1c3568" font-weight="600">{esc(label)}</text>'
         )
-    for y, _label, _bid in branches:
+    for y, _label, bid in branches:
+        # Homonyms sit only in the left cluster: do not draw their guide across the seats.
+        x2 = 620 if bid == "branch-savoie" else (W - 10)
         parts.append(
-            f'<line x1="{LABEL_GUTTER}" y1="{y}" x2="{W - 10}" y2="{y}" '
+            f'<line x1="{LABEL_GUTTER}" y1="{y}" x2="{x2}" y2="{y}" '
             f'stroke="#c9c3b4" stroke-width="1" stroke-dasharray="3 5" opacity=".7"/>'
         )
     for i, (a, b, k) in enumerate(EDGES):
@@ -624,26 +646,26 @@ def _build_notices() -> None:
         "branch",
         "Chaîne d’Aix à la Savoie",
         "Aix-to-Savoy chain",
-        "Ici commence la continuité documentée de la maison. À Aix : de Picono en 1244, de Pigone en 1246, de Pigon et de Pigono en 1256, puis de Pingon, avec Equessery et Germi. En Bugey et en Savoie : de Pingone, Pingonis, Pingon à Aranc, Pingone et Pingonius à Turin. Guichenon, Emmanuel-Philibert et l’arrêt de 1779 retiennent cette souche.",
-        "Here begins the documented continuity of the house. At Aix: de Picono in 1244, de Pigone in 1246, de Pigon and de Pigono in 1256, then de Pingon, with Equessery and Germi. In Bugey and Savoy: de Pingone, Pingonis, Pingon at Aranc, Pingone and Pingonius at Turin. Guichenon, Emmanuel-Philibert and the judgment of 1779 retain this stem.",
-        "chapitres.html#aix",
+        "Ici commence la continuité documentée de la maison, et sa suite savoisienne. À Aix : de Picono en 1244, de Pigone en 1246, de Pigon et de Pigono en 1256, puis de Pingon, avec Equessery et Germi. En Bugey et en Savoie : de Pingone, Pingonis, Pingon à Aranc, Pingone et Pingonius à Turin, la maison-forte de La Motte, Cusy, Prangin et les offices de Chambéry. Guichenon, Emmanuel-Philibert et l’arrêt de 1779 retiennent cette souche.",
+        "Here begins the documented continuity of the house, and its Savoyard continuation. At Aix: de Picono in 1244, de Pigone in 1246, de Pigon and de Pigono in 1256, then de Pingon, with Equessery and Germi. In Bugey and Savoy: de Pingone, Pingonis, Pingon at Aranc, Pingone and Pingonius at Turin, the manor of La Motte, Cusy, Prangin and the offices of Chambéry. Guichenon, Emmanuel-Philibert and the judgment of 1779 retain this stem.",
+        "monographie.html#savoy",
     )
     _n(
         "branch-savoie",
         "branch",
         "Homonymes et parallèles",
         "Homonyms and parallels",
-        "Même graphie ne veut pas dire même famille. Piconus à Pinerolo, Pinzonus et Pinconus à Chieri, de Pingono à Novare, Pignone à Naples, Pinconius latinisé en 1643, et le village Pingon du Rasht portent des écritures voisines ou identiques, dans d’autres dossiers. L’arbre les tient en pointillé : parallèles à comparer, non à fusionner.",
-        "The same spelling does not mean the same family. Piconus at Pinerolo, Pinzonus and Pinconus at Chieri, de Pingono at Novara, Pignone at Naples, Pinconius latinized in 1643, and the Pingon village of Rasht bear neighbouring or identical writings, in other dossiers. The tree keeps them dotted: parallels to compare, not to merge.",
-        "chapitres.html#arbre-du-nom",
+        "Même graphie ne veut pas dire même famille. Piconus à Pinerolo, Pinzonus et Pinconus à Chieri, de Pingono à Novare, Petrus Pignonus et Pignone à Naples, les formes Pincon / Pinconus / Pinconio hors de la maison, et le village Pingon du Rasht portent des écritures voisines ou identiques, dans d’autres dossiers. L’arbre les tient à part, en pointillé : parallèles à comparer, non à fusionner. La suite savoisienne de la maison est sur la bande « Chaîne d’Aix à la Savoie ».",
+        "The same spelling does not mean the same family. Piconus at Pinerolo, Pinzonus and Pinconus at Chieri, de Pingono at Novara, Petrus Pignonus and Pignone at Naples, the forms Pincon / Pinconus / Pinconio outside the house, and the Pingon village of Rasht bear neighbouring or identical writings, in other dossiers. The tree keeps them aside, dotted: parallels to compare, not to merge. The Savoyard continuation of the house is on the “Aix-to-Savoy chain” band.",
+        "chapitres.html#pignone-provence-naples",
     )
     _n(
         "branch-seigneuries",
         "branch",
         "Lieux de la maison",
         "Seats of the house",
-        "Les lieux où la maison fixe le nom : Poncin, Aranc, La Motte et son château, Turin, Cusy, Prangin, Marlioz, Sallenôves, Lochieu, la Feuillasse, les Feuillets, Givors, Dôle, et les toponymes Mollard Pingon, Arpingon, Pinget, Repingons. Ils s’accrochent à la chaîne savoisienne en rayons, sans feindre une évolution du radical.",
-        "The places where the house fixes the name: Poncin, Aranc, La Motte and its château, Turin, Cusy, Prangin, Marlioz, Sallenôves, Lochieu, Feuillasse, the Feuillets, Givors, Dôle, and the toponyms Mollard Pingon, Arpingon, Pinget, Repingons. They attach to the Savoyard chain as spokes, without pretending an evolution of the stem.",
+        "Les sièges et toponymes où la maison fixe le nom : Chambéry, Annecy, Moûtiers, Turin, Poncin, Aranc, Salagnat, Rougemont, La Motte et son château, Cusy, Prangin, Marlioz, Sallenôves, Culoz, Premeyzel, Saint-Ange, Montfort, Bonvillaret, Crest, La Cueille, Feuillan, Saint-Ours, Lochieu, La Palière, la Feuillasse, les Feuillets et les Échelles, Nantua, le canonicat de Lyon, Saint-Sauveur-de-Blaye, Givors, Dôle, Étrepigney, le Pigonnet, Mollard Pingon, Arpingon, Pinget, Repingons, Repingonnes et Le Pingon de Montluel. Un trait fin gris clair les accroche à la chaîne, sans les confondre avec les homonymes.",
+        "The seats and toponyms where the house fixes the name: Chambéry, Annecy, Moûtiers, Turin, Poncin, Aranc, Salagnat, Rougemont, La Motte and its château, Cusy, Prangin, Marlioz, Sallenôves, Culoz, Premeyzel, Saint-Ange, Montfort, Bonvillaret, Crest, La Cueille, Feuillan, Saint-Ours, Lochieu, La Palière, Feuillasse, the Feuillets and Échelles, Nantua, the Lyon canonry, Saint-Sauveur-de-Blaye, Givors, Dôle, Étrepigney, Pigonnet, Mollard Pingon, Arpingon, Pinget, Repingons, Repingonnes and Le Pingon of Montluel. A thin light-gray stroke attaches them to the chain, without confusing them with the homonyms.",
         "chapitres.html#titres",
     )
 
