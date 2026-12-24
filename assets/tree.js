@@ -477,6 +477,7 @@
     activeBranches = new Set(data.branches.map((b) => b.id));
     renderChips();
     renderTree();
+    window.dispatchEvent(new CustomEvent("pingon-tree-filter"));
   }
 
   function audit() {
@@ -887,6 +888,7 @@ if (!hit || !hit.href) return label;
     if (before) branchChips.insertBefore(frag, before);
     else branchChips.appendChild(frag);
     syncActionChips();
+    window.dispatchEvent(new CustomEvent("pingon-tree-filter"));
   }
 
   function bridgeVisible(bridge) {
@@ -2372,7 +2374,7 @@ if (!hit || !hit.href) return label;
 
   function selectBridge(bridge, scrollDrawer) {
     selectedId = bridge.id;
-    if (location.hash.replace(/^#/, "") !== bridge.id) history.replaceState(null, "", `#${bridge.id}`);
+    if (location.hash.replace(/^#/, "") !== bridge.id) history.replaceState(null, "", `${location.pathname}${location.search}#${bridge.id}`);
     if (scrollDrawer) neighbourFocusActive = true;
     stage.querySelectorAll(".person-card, .bridge-card").forEach((card) => {
       card.setAttribute("aria-selected", String(card.dataset.id === bridge.id));
@@ -2451,7 +2453,7 @@ if (!hit || !hit.href) return label;
     const p = byId[id];
     if (!p) return;
     selectedId = id;
-    if (location.hash.replace(/^#/, "") !== id) history.replaceState(null, "", `#${id}`);
+    if (location.hash.replace(/^#/, "") !== id) history.replaceState(null, "", `${location.pathname}${location.search}#${id}`);
     if (scrollDrawer) neighbourFocusActive = true;
     stage.querySelectorAll(".person-card, .bridge-card").forEach((card) => {
       card.setAttribute("aria-selected", String(card.dataset.id === id));
@@ -2607,6 +2609,7 @@ if (!hit || !hit.href) return label;
         <a class="btn" href="monographie.html">${escapeHtml(tr("Histoire"))}</a>
         <a class="btn btn-ghost" href="recherche.html?view=pieces">${escapeHtml(tr("Voir les pièces"))}</a>
         <a class="btn btn-ghost" href="monographie.html#ponts-aranc">${escapeHtml(tr("La lignée d’Aranc"))}</a>
+        <a class="btn btn-ghost" href="arbre.html?view=map#${escapeHtml(p.id)}">${escapeHtml(tr("Voir sur la carte"))}</a>
       </div>
     `;
     drawer.querySelectorAll("[data-goto]").forEach((btn) => {
@@ -2646,9 +2649,20 @@ if (!hit || !hit.href) return label;
       const hash = MERGED[asked] || asked;
       const hashed = hash && (byId[hash] || (data.bridges || []).some((bridge) => bridge.id === hash));
       selectedId = hashed ? hash : "henry-aix-1225";
-      if (hashed && (MERGED[asked] || location.search.includes("person="))) history.replaceState(null, "", `#${hash}`);
-      renderTree();
-      requestAnimationFrame(() => panTo(selectedId, 0.55));
+      if (hashed && (MERGED[asked] || location.search.includes("person="))) history.replaceState(null, "", `${location.pathname}${location.search}#${hash}`);
+      const mapView = new URLSearchParams(location.search).get("view") === "map";
+      if (mapView) {
+        if (byId[selectedId] || (data.bridges || []).some((bridge) => bridge.id === selectedId)) {
+          selectPerson(selectedId, false);
+        }
+      } else {
+        renderTree();
+        requestAnimationFrame(() => panTo(selectedId, 0.55));
+      }
+      window.addEventListener("pingon-show-tree", () => {
+        renderTree();
+        requestAnimationFrame(() => panTo(selectedId || "henry-aix-1225", 0.55));
+      });
       window.PingonTree = {
         panTo,
         animatePanTo,
@@ -2709,6 +2723,7 @@ if (!hit || !hit.href) return label;
           selectPerson(next, false);
         },
         cards: () => [...stage.querySelectorAll(".person-card")].map((card) => card.dataset.id),
+        activeBranches: () => [...activeBranches],
       };
       window.dispatchEvent(new CustomEvent("pingon-tree-ready"));
     } catch (err) {
@@ -2790,14 +2805,15 @@ if (!hit || !hit.href) return label;
     const raw = location.hash.replace(/^#/, "");
     const id = MERGED[raw] || raw;
     if (!id || (!byId[id] && !(data.bridges || []).some((bridge) => bridge.id === id))) return;
-    if (MERGED[raw]) history.replaceState(null, "", `#${id}`);
+    if (MERGED[raw]) history.replaceState(null, "", `${location.pathname}${location.search}#${id}`);
     if (byId[id] && !activeBranches.has(byId[id].branch)) {
       enableBranchGroup(byId[id].branch);
       renderChips();
     }
-    renderTree();
+    const mapView = new URLSearchParams(location.search).get("view") === "map";
+    if (!mapView) renderTree();
     selectPerson(id, true);
-    panTo(id, Math.max(view.scale, 0.9));
+    if (!mapView) panTo(id, Math.max(view.scale, 0.9));
   });
 
   if (viewport) {
