@@ -78,8 +78,8 @@
       "en": "Homonyms and parallels"
     },
     "summary": {
-      "fr": "Même graphie ne veut pas dire même famille. Chaque homonyme est placé sous la forme à laquelle il fait écho, et relié en pointillé : Piconus de Pinerolo à Piconus d’Aix, Pinconus de Chieri à Pinconus de Montcaret, de Pingono de Novare à de Pingon d’Aix, Pignone et Petrus Pignonus à Pingone / Pingonis, Pinconius aux formes Pincon, le Pingon du Rasht à Pingon d’Aranc. Parallèles à comparer, non à fusionner. La suite savoisienne est sur la bande « Chaîne d’Aix à la Savoie ».",
-      "en": "The same spelling does not mean the same family. Each homonym sits under the form it echoes, linked with a dotted stroke: Piconus of Pinerolo to Piconus of Aix, Pinconus of Chieri to Pinconus of Montcaret, de Pingono of Novara to de Pingon of Aix, Pignone and Petrus Pignonus to Pingone / Pingonis, Pinconius to the Pincon forms, the Pingon of Rasht to Pingon of Aranc. Parallels to compare, not to merge. The Savoyard continuation is on the “Aix-to-Savoy chain” band."
+      "fr": "Même graphie ne veut pas dire même famille. Chaque homonyme est placé sous la forme à laquelle il fait écho, et relié en pointillé : Piconis vers 1100 près de Grenoble, l’estra Pangueti de 1140, Les Picons de Vaunaveys, Les Pangons de Margès, Pango à Ovorio en 1133, Piconus de Pinerolo à Piconus d’Aix, le lieu Picino de 1040, Pinconus de Chieri à Pinconus de Montcaret, de Pingono de Novare à de Pingon d’Aix, Pignone et Petrus Pignonus à Pingone / Pingonis, Pinconius aux formes Pincon, le Pingon du Rasht à Pingon d’Aranc. Parallèles à comparer, non à fusionner. La suite savoisienne est sur la bande « Chaîne d’Aix à la Savoie ».",
+      "en": "The same spelling does not mean the same family. Each homonym sits under the form it echoes, linked with a dotted stroke: Piconis about 1100 near Grenoble, the estra Pangueti of 1140, Les Picons of Vaunaveys, Les Pangons of Margès, Pango at Ovorio in 1133, Piconus of Pinerolo to Piconus of Aix, the place Picino of 1040, Pinconus of Chieri to Pinconus of Montcaret, de Pingono of Novara to de Pingon of Aix, Pignone and Petrus Pignonus to Pingone / Pingonis, Pinconius to the Pincon forms, the Pingon of Rasht to Pingon of Aranc. Parallels to compare, not to merge. The Savoyard continuation is on the “Aix-to-Savoy chain” band."
     },
     "href": "chapitres.html#pignone-provence-naples"
   },
@@ -491,6 +491,30 @@
     },
     "href": "chapitres.html#aix-xiiie"
   },
+  "piconis-grenoble": {
+    "kind": "person",
+    "title": {
+      "fr": "Piconis (vers 1100)",
+      "en": "Piconis (c. 1100)"
+    },
+    "summary": {
+      "fr": "Johannes Piconis tient une chabanaria dans le fief de Jarento de Balma, vers 1100. La mention suit les hommes de Genevrea, que l’index lit comme Le Genevrey, commune de Vif. L’acte ne nomme pas sa paroisse. Parallèle de graphie, sans filiation établie.",
+      "en": "Johannes Piconis holds a chabanaria in the fief of Jarento de Balma, about 1100. The mention follows the men of Genevrea, which the index reads as Le Genevrey, commune of Vif. The act does not name his parish. A spelling parallel, with no established filiation."
+    },
+    "href": "arbre.html#johannes-piconis-grenoble-1095"
+  },
+  "pango-ovorio": {
+    "kind": "person",
+    "title": {
+      "fr": "Pango (Ovorio 1133)",
+      "en": "Pango (Ovorio 1133)"
+    },
+    "summary": {
+      "fr": "Le 2 janvier 1133, à Ovorio, l’édition imprime le témoin « iohannis pango ». L’index écrit aussi Pangus, et date le lieu de 1153. Le manuscrit n’a pas été vu. Parallèle onomastique, sans acte de parenté.",
+      "en": "On 2 January 1133, at Ovorio, the edition prints the witness “iohannis pango”. The index also writes Pangus, and dates the place to 1153. The manuscript has not been seen. An onomastic parallel, with no act of kinship."
+    },
+    "href": "arbre.html#johannes-pango-ovorio-1133"
+  },
   "piconus-pinerolo": {
     "kind": "person",
     "title": {
@@ -498,8 +522,8 @@
       "en": "Piconus (Pinerolo 1183)"
     },
     "summary": {
-      "fr": "Johannes Piconus, moine à Pinerolo en 1183, porte la même forme Piconus que les actes d’Aix, dans un autre dossier. Neuf ans plus tard, Michael Pinzonus paraît à Chieri.",
-      "en": "Johannes Piconus, monk at Pinerolo in 1183, bears the same form Piconus as the acts of Aix, in another dossier. Nine years later, Michael Pinzonus appears at Chieri."
+      "fr": "Johannes Piconus, moine à Pinerolo en 1183, porte la même forme Piconus que les actes d’Aix, dans un autre dossier. Le même prénom et une forme voisine paraissent vers 1100 chez Johannes Piconis, près de Grenoble. Neuf ans plus tard, Michael Pinzonus paraît à Chieri.",
+      "en": "Johannes Piconus, monk at Pinerolo in 1183, bears the same form Piconus as the acts of Aix, in another dossier. The same forename and a neighbouring form appear about 1100 in Johannes Piconis, near Grenoble. Nine years later, Michael Pinzonus appears at Chieri."
     },
     "href": "chapitres.html#piemont-pinzonus"
   },
@@ -872,6 +896,54 @@
     "summary": {
       "fr": "Adpigo, en 832, est un lieu de Theizé que les éditeurs lisent aussi ad Pigo. Seize ans après Picco, vingt ans avant l’abbé Bego de Conques, le IXᵉ siècle fixe déjà Pigo sur la carte.",
       "en": "Adpigo, in 832, is a place at Theizé that the editors also read as ad Pigo. Sixteen years after Picco, twenty years before Abbot Bego of Conques, the ninth century already fixes Pigo on the map."
+    },
+    "href": "chapitres.html#adpigo"
+  },
+  "picino-1040": {
+    "kind": "place",
+    "title": {
+      "fr": "Picino (1040)",
+      "en": "Picino (1040)"
+    },
+    "summary": {
+      "fr": "Le 20 octobre 1040, une donation piémontaise nomme, parmi les lieux, « in picino ». L’index imprime Picinus. C’est un toponyme, non une personne.",
+      "en": "On 20 October 1040, a Piedmontese gift names, among the places, “in picino”. The index prints Picinus. It is a place name, not a person."
+    },
+    "href": "chapitres.html#piemont-pinzonus"
+  },
+  "estra-pangueti": {
+    "kind": "place",
+    "title": {
+      "fr": "Estra Pangueti (v. 1140)",
+      "en": "Estra Pangueti (c. 1140)"
+    },
+    "summary": {
+      "fr": "Vers 1140, le cartulaire de Saint-Hugues nomme l’estra Pangueti dans le différend de l’évêque de Grenoble et du comte Guigues. Le règlement écrit : « Estra Pangueti episcopo in pace remansit. » L’index imprime Panguetus. La page nomme un bâtiment. Parallèle non prouvé.",
+      "en": "About 1140, the cartulary of Saint-Hugues names the estra Pangueti in the dispute between the bishop of Grenoble and Count Guigues. The settlement writes: “Estra Pangueti episcopo in pace remansit.” The index prints Panguetus. The page names a building. An unproven parallel."
+    },
+    "href": "chapitres.html#picon-savone-dauphine-bourgogne"
+  },
+  "les-picons": {
+    "kind": "place",
+    "title": {
+      "fr": "Les Picons (Vaunaveys)",
+      "en": "Les Picons (Vaunaveys)"
+    },
+    "summary": {
+      "fr": "À Vaunaveys, le dictionnaire de la Drôme dit que Montgros appartient dès 1540 aux Picon, « dont le nom est resté au hameau des Picons ». Nom de lieu. Parallèle non prouvé, à lire à côté d’Adpigo.",
+      "en": "At Vaunaveys, the Drôme dictionary says that Montgros belongs from 1540 to the Picon family, “whose name has remained on the hamlet of Les Picons”. A place name. An unproven parallel, to be read beside Adpigo."
+    },
+    "href": "chapitres.html#adpigo"
+  },
+  "les-pangons": {
+    "kind": "place",
+    "title": {
+      "fr": "Les Pangons (Margès)",
+      "en": "Les Pangons (Margès)"
+    },
+    "summary": {
+      "fr": "À Margès, le dictionnaire de la Drôme nomme « Pangons (Les), f. et quart. », et la forme ancienne Pangot en 1780. Nom de lieu. Parallèle non prouvé, à lire à côté d’Adpigo.",
+      "en": "At Margès, the Drôme dictionary names “Pangons (Les), farm and district”, and the older form Pangot in 1780. A place name. An unproven parallel, to be read beside Adpigo."
     },
     "href": "chapitres.html#adpigo"
   },

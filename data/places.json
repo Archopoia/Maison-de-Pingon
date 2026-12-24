@@ -2,8 +2,8 @@
   "meta": {
     "title": "Lieux de la carte",
     "updated": "2026-12-24",
-    "people": 608,
-    "nameTree": 123,
+    "people": 609,
+    "nameTree": 129,
     "unsupportedPeople": [],
     "unsupportedNameTree": [],
     "note": "Un lieu par fiche. La carte lit data/family.json et pieces/name-tree/notices.json ; une fiche nouvelle dont le lieu figure au gazetteer est placée même sans entrée dédiée."
@@ -610,6 +610,20 @@
       "precision": "commune",
       "label": "Grenoble",
       "labelEn": "Grenoble"
+    },
+    "vaunaveys": {
+      "lat": 44.7681,
+      "lon": 5.0324,
+      "precision": "commune",
+      "label": "Vaunaveys-la-Rochette",
+      "labelEn": "Vaunaveys-la-Rochette"
+    },
+    "marges": {
+      "lat": 45.1478,
+      "lon": 5.0364,
+      "precision": "commune",
+      "label": "Margès",
+      "labelEn": "Margès"
     },
     "saint-martin-vinoux": {
       "lat": 45.203,
@@ -1414,6 +1428,9 @@
     "Curtilles": "curtille",
     "Cusy": "cusy",
     "Dauphiné (horizon de Saint-Martin-le-Vinoux)": "saint-martin-vinoux",
+    "Dauphiné (horizon de Grenoble et de Vif)": "dauphine",
+    "Fief de Jarento de Balma, après Genevrea (Le Genevrey, Vif)": "dauphine",
+    "Ovorio (Piémont)": "piemont",
     "Dole / Menotey": "dole",
     "Dôle": "dole",
     "Dôle / Écully": "ecully",
@@ -1633,6 +1650,17 @@
     "Sigoyer": "sigoyer",
     "Embrun": "embrun",
     "Grenoble": "grenoble",
+    "Estra Pangueti (v. 1140)": "grenoble",
+    "Vaunaveys-la-Rochette": "vaunaveys",
+    "Vaunaveys": "vaunaveys",
+    "Les Picons": "vaunaveys",
+    "Les Picons (Vaunaveys)": "vaunaveys",
+    "Montgros": "vaunaveys",
+    "Margès": "marges",
+    "Marges": "marges",
+    "Les Pangons": "marges",
+    "Les Pangons (Margès)": "marges",
+    "Pangot": "marges",
     "Saint-Martin-le-Vinoux": "saint-martin-vinoux",
     "Saint-Marcellin": "saint-marcellin",
     "Valence": "valence",
@@ -7146,14 +7174,14 @@
       "reason": "place : Conques (Rouergue) / Eynesse (Gironde)"
     },
     "johannes-piconis-grenoble-1095": {
-      "placeKey": "saint-martin-vinoux",
-      "label": "Saint-Martin-le-Vinoux",
-      "labelEn": "Saint-Martin-le-Vinoux",
-      "lat": 45.203,
-      "lon": 5.716,
-      "precision": "commune",
+      "placeKey": "dauphine",
+      "label": "Dauphiné",
+      "labelEn": "Dauphiné",
+      "lat": 45.188,
+      "lon": 5.724,
+      "precision": "region",
       "from": "place",
-      "reason": "place : Saint-Martin-le-Vinoux (Grenoble, Dauphiné)"
+      "reason": "place : Fief de Jarento de Balma, après Genevrea (Le Genevrey, Vif)"
     },
     "guilielmus-beggo-biella-1230": {
       "placeKey": "biella",
@@ -7626,14 +7654,14 @@
       "reason": "place : baylie de Monpazier"
     },
     "pico-picon-1055": {
-      "placeKey": "saint-martin-vinoux",
-      "label": "Saint-Martin-le-Vinoux",
-      "labelEn": "Saint-Martin-le-Vinoux",
-      "lat": 45.203,
-      "lon": 5.716,
-      "precision": "commune",
+      "placeKey": "dauphine",
+      "label": "Dauphiné",
+      "labelEn": "Dauphiné",
+      "lat": 45.188,
+      "lon": 5.724,
+      "precision": "region",
       "from": "place",
-      "reason": "place : Dauphiné (horizon de Saint-Martin-le-Vinoux)"
+      "reason": "place : Dauphiné (horizon de Grenoble et de Vif)"
     },
     "jean-piconis-valence-1332": {
       "placeKey": "valence",
@@ -7804,6 +7832,16 @@
       "precision": "commune",
       "from": "place",
       "reason": "place : Pinerolo (Piémont)"
+    },
+    "johannes-pango-ovorio-1133": {
+      "placeKey": "piemont",
+      "label": "Piémont",
+      "labelEn": "Piedmont",
+      "lat": 45.07,
+      "lon": 7.687,
+      "precision": "region",
+      "from": "place",
+      "reason": "place : Ovorio (Piémont)"
     },
     "michael-pinzonus-chieri-1192": {
       "placeKey": "chieri",
@@ -8298,6 +8336,28 @@
       "reason": "forme latine aixoise",
       "kind": "person"
     },
+    "piconis-grenoble": {
+      "placeKey": "dauphine",
+      "label": "Dauphiné",
+      "labelEn": "Dauphiné",
+      "lat": 45.188,
+      "lon": 5.724,
+      "precision": "region",
+      "from": "summary",
+      "reason": "fief de Jarento de Balma ; la paroisse n’est pas nommée",
+      "kind": "person"
+    },
+    "pango-ovorio": {
+      "placeKey": "piemont",
+      "label": "Piémont",
+      "labelEn": "Piedmont",
+      "lat": 45.07,
+      "lon": 7.687,
+      "precision": "region",
+      "from": "summary",
+      "reason": "Ovorio, sans identification avec une commune",
+      "kind": "person"
+    },
     "piconus-pinerolo": {
       "placeKey": "pinerolo",
       "label": "Pinerolo",
@@ -8648,6 +8708,50 @@
       "precision": "commune",
       "from": "summary",
       "reason": "Theizé",
+      "kind": "place"
+    },
+    "picino-1040": {
+      "placeKey": "piemont",
+      "label": "Piémont",
+      "labelEn": "Piedmont",
+      "lat": 45.07,
+      "lon": 7.687,
+      "precision": "region",
+      "from": "summary",
+      "reason": "toponyme piémontais, commune non nommée",
+      "kind": "place"
+    },
+    "estra-pangueti": {
+      "placeKey": "grenoble",
+      "label": "Grenoble",
+      "labelEn": "Grenoble",
+      "lat": 45.1885,
+      "lon": 5.7245,
+      "precision": "commune",
+      "from": "summary",
+      "reason": "Grenoble, bâtiment nommé vers 1140",
+      "kind": "place"
+    },
+    "les-picons": {
+      "placeKey": "vaunaveys",
+      "label": "Vaunaveys-la-Rochette",
+      "labelEn": "Vaunaveys-la-Rochette",
+      "lat": 44.7681,
+      "lon": 5.0324,
+      "precision": "commune",
+      "from": "title",
+      "reason": "Vaunaveys",
+      "kind": "place"
+    },
+    "les-pangons": {
+      "placeKey": "marges",
+      "label": "Margès",
+      "labelEn": "Margès",
+      "lat": 45.1478,
+      "lon": 5.0364,
+      "precision": "commune",
+      "from": "title",
+      "reason": "Margès",
       "kind": "place"
     },
     "ad-pigo": {

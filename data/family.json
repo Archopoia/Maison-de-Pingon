@@ -2,7 +2,7 @@
   "meta": {
     "title": "Maison de Pingon",
     "subtitle": "De la souche aixoise (1225) à la lignée vivante — Bugey et Savoie",
-    "updated": "2026-12-23",
+    "updated": "2026-12-24",
     "bridgeStatus": "aix_stem_chronological_spine",
     "sources": [
       "AD Ain FRAD001_EC LOT2520 (Aranc 1787–1789)",
@@ -76,7 +76,7 @@
         "draw": "dashed"
       }
     ],
-    "peopleCount": 608
+    "peopleCount": 609
   },
   "branches": [
     {
@@ -161,7 +161,7 @@
       "id": "dauphine-piconis",
       "label": "Piconis du Dauphiné",
       "color": "#3a5a6a",
-      "note": "Johannes Piconis vers 1095 à Saint-Martin-le-Vinoux ; Flurimondo Piconis, sacristain à Grenoble en 1390. Continuité de la forme Piconis autour de Grenoble. Pico père onomastique ; maître Jean Piconis à Valence (1332) ; Luppon Pichonis ; formes Bégon / Begonis à Embrun, Saint-Amans et Aspres."
+      "note": "Johannes Piconis vers 1100, chabanaria dans le fief de Jarento de Balma, après les tenanciers de Genevrea (Le Genevrey, Vif) ; Flurimondo Piconis, sacristain à Grenoble en 1390. Parallèles de la forme Piconis autour de Grenoble, sans filiation établie. Pico, père possible lu dans le génitif ; maître Jean Piconis à Valence (1332) ; Luppon Pichonis ; formes Bégon / Begonis à Embrun, Saint-Amans et Aspres."
     },
     {
       "id": "aix-picono-witnesses",
@@ -191,7 +191,7 @@
       "id": "piemont-pinzonus",
       "label": "Piémont · Pinzonus et Pingono",
       "color": "#3d6a8a",
-      "note": "Johannes Piconus à Pinerolo (1183), Michael Pinzonus et Ballada Pinzonus/Pinconus à Chieri (1192–1273), Bonacursus de Pingono et Iulianus filius quondam Pingoni à Novare (1246). Même pays où Jacques, fils d’Henry, s’établit en 1275."
+      "note": "Johannes Pango, ou Pangus à l’index, témoin à Ovorio (1133) ; Johannes Piconus à Pinerolo (1183) ; Michael Pinzonus et Ballada Pinzonus/Pinconus à Chieri (1192–1273) ; Bonacursus de Pingono et Iulianus filius quondam Pingoni à Novare (1246). Même pays où Jacques, fils d’Henry, s’établit en 1275. Parallèles de graphie, sans filiation établie."
     }
   ],
   "people": [
@@ -21872,7 +21872,7 @@
       "sex": "M",
       "branch": "aix-picono-witnesses",
       "occupation": "Témoin parmi le conventus de Saint-Hugon",
-      "summary": "En mai 1247, Vuillermus de Pinco figure parmi les témoins du conventus de la chartreuse de Saint-Hugon, lorsque Jean d’Arvillars confirme et augmente les donations de ses aïeux aux Chartreux (Mémoires de l’Académie de Savoie, 2e série, t. XI, 1869, n° 42, p. 421). La liste mêle religieux et laïcs ; son statut n’est pas dit.\n\nC’est une graphie avec c, en Savoie, du vivant d’Henry d’Aix. Aucun acte ne le rattache à la maison de Pingon.",
+      "summary": "En mai 1247, Vuillermus de Pinco figure parmi les témoins du conventus de la chartreuse de Saint-Hugon, lorsque Jean d’Arvillars confirme et augmente les donations de ses aïeux aux Chartreux (Mémoires de l’Académie de Savoie, 2e série, t. XI, 1869, n° 42, p. 421). La liste mêle religieux et laïcs ; son statut n’est pas dit.\n\nC’est une graphie avec c, en Savoie, du vivant d’Henry d’Aix. Aucun acte ne le rattache à la maison de Pingon, ni à Johannes Piconis, dont la chabanaria est nommée vers 1100 dans le fief de Jarento de Balma.",
       "tags": [
         "1247",
         "Saint-Hugon",
@@ -22076,18 +22076,18 @@
       "particle": "",
       "birth": "",
       "death": "",
-      "dateDisplay": "Saint-Martin-le-Vinoux (Grenoble), v. 1090-1095",
-      "dateNote": "Cartulaires de Saint-Hugues de Grenoble, Cartularium B, n° XXXV, p. 111.",
-      "layoutYear": 1095,
-      "place": "Saint-Martin-le-Vinoux (Grenoble, Dauphiné)",
+      "dateDisplay": "fief de Jarento de Balma, vers 1100",
+      "dateNote": "Cartulaires de Saint-Hugues de Grenoble, cartulaire B, n° XXXV, p. 110-111. L’édition date l’acte « Circa 1100 » et signale un double au cartulaire C, n° LV.",
+      "layoutYear": 1100,
+      "place": "Fief de Jarento de Balma, après Genevrea (Le Genevrey, Vif)",
       "sex": "M",
       "branch": "dauphine-piconis",
       "occupation": "Tenancier (chabanaria, cartulaire de Saint-Hugues)",
-      "summary": "Dans le cartulaire B de Saint-Hugues de Grenoble (n° XXXV, p. 111, immédiatement avant un acte de 1094-1095), la « Chabanaria Johannis Piconis » figure dans la paroisse de Saint-Martin-le-Vinoux. Cette attestation ouvre la présence dauphinoise de la forme Piconis près de trois siècles avant Flurimondo Piconis (1390).\n\nLe génitif Piconis fait lire derrière lui un père Pico ou Picon, que l’index de Marion enregistre. La forme traverse ensuite le Dauphiné : Luppon Pichonis, sergent à Saint-Marcellin (1329), maître Jean Piconis, arbitre à Saint-Félix de Valence (1332), puis Flurimondo Piconis, sacristain à Grenoble (1390). Le corridor Saint-Martin-le-Vinoux, Saint-Marcellin, Valence, Saint-Paul-Trois-Châteaux oriente vers Aix, où les actes écrivent de Picono, de Pigone et de Pigono, et vers Henry de Pingon.",
+      "summary": "Vers 1100, le cartulaire B de Saint-Hugues de Grenoble (n° XXXV, p. 110-111) enregistre, dans le fief de Jarento de Balma, la redevance d’une chabanaria : « Chabanaria Johannis Piconis dat IIIIor sextarios avene, et IIas fogacias, et III capones, et caponem ad XLmam, et boxiam, et propter alios census XX et III denarios. » La mention vient à la fin de l’acte, après les hommes qui demeurent à Genevrea. L’index géographique de Marion lit Genevrea comme Le Genevrey, commune de Vif. La paroisse de Saint-Martin-le-Vinoux n’est nommée, dans cet acte, que pour une vigne qui fut d’Esmidone Bello. L’acte ne nomme pas la paroisse de Johannes. L’acte suivant, n° XXXVI, est daté de 1094 ou 1095.\n\nL’index des noms imprime « Pics (Johannes), XXXV B. » Le génitif Piconis peut se lire comme un patronyme, ou comme un surnom déjà fixé ; aucun acte ne nomme le père. La même forme Piconis reparaît plus tard en Dauphiné, chez Luppon Pichonis (1329), maître Jean Piconis (1332) et Flurimondo Piconis (1390) : parallèles de graphie, sans acte qui les rattache à Johannes. De l’autre côté des Alpes, le témoin de 1133 est imprimé « iohannis pango » à Ovorio, et Johannes Piconus est moine à Pinerolo en 1183. En 1247, Vuillermus de Pinco témoigne à Saint-Hugon. Aucun de ces actes ne dit une parenté.",
       "tags": [
-        "1095",
+        "1100",
         "Piconis",
-        "Grenoble",
+        "Genevrea",
         "Dauphiné",
         "piste"
       ],
@@ -22098,7 +22098,15 @@
       "children": [],
       "sources": [
         {
-          "label": "Cartulaires de Saint-Hugues de Grenoble (Marion, 1869), p. 111",
+          "label": "Cartulaires de Saint-Hugues de Grenoble (Marion, 1869), B, n° XXXV, p. 110-111",
+          "url": "https://archive.org/details/cartulairedel00grenuoft"
+        },
+        {
+          "label": "Même volume, index des noms, p. 467 : « Pics (Johannes), XXXV B. »",
+          "url": "https://archive.org/details/cartulairedel00grenuoft"
+        },
+        {
+          "label": "Même volume, index géographique, p. 531 : Genevrea, Le Genevrey, Vif",
           "url": "https://archive.org/details/cartulairedel00grenuoft"
         }
       ],
@@ -22106,14 +22114,14 @@
         {
           "id": "pico-picon-1055",
           "status": "tradition",
-          "source": "Patronyme Piconis"
+          "source": "Lecture possible du génitif Piconis ; aucun acte ne nomme le père."
         }
       ],
       "marks": [],
       "aliases": [
         "Piconis",
-        "Picon",
-        "Pico"
+        "Johannis Piconis",
+        "Pics (Johannes)"
       ]
     },
     {
@@ -22213,7 +22221,7 @@
       "sex": "M",
       "branch": "dauphine-piconis",
       "occupation": "Sacristain (Dominicains de Grenoble)",
-      "summary": "Le 16 juin 1390, « dom. Flurimondo Piconis, sacrista » (indexé Flurimundus Piconis) paraît comme témoin au chapitre du couvent des Dominicains de Grenoble. Continuité dauphinoise de la forme Piconis, trois siècles après Johannes Piconis près de Saint-Martin-le-Vinoux.\n\nIl prolonge maître Jean Piconis de Valence (1332) et Johannes Piconis de Saint-Martin-le-Vinoux (v. 1095). La forme Piconis tient ainsi trois siècles en Dauphiné, sur le chemin qui mène vers Aix.",
+      "summary": "Le 16 juin 1390, « dom. Flurimondo Piconis, sacrista » (indexé Flurimundus Piconis) paraît comme témoin au chapitre du couvent des Dominicains de Grenoble. Il porte la même forme Piconis que Johannes, nommé vers 1100 dans le fief de Jarento de Balma, et que maître Jean Piconis de Valence (1332). Aucun acte ne relie ces trois hommes.",
       "tags": [
         "1390",
         "Piconis",
@@ -24187,13 +24195,13 @@
       "particle": "",
       "birth": "",
       "death": "",
-      "dateDisplay": "v. 1055-1085 · père inféré de Johannes Piconis",
+      "dateDisplay": "v. 1055-1085 · père possible de Johannes Piconis",
       "layoutYear": 1065,
-      "place": "Dauphiné (horizon de Saint-Martin-le-Vinoux)",
+      "place": "Dauphiné (horizon de Grenoble et de Vif)",
       "sex": "M",
       "branch": "dauphine-piconis",
-      "occupation": "Père onomastique de Johannes Piconis",
-      "summary": "Pico, ou Picon, est le père que le génitif patronymique Piconis fait lire derrière Johannes Piconis. Il ouvre la branche dauphinoise du nom, une génération avant la chabanaria de Saint-Martin-le-Vinoux, et oriente vers les formes de Picono / de Pigone d’Aix et vers Henry de Pingon.",
+      "occupation": "Père possible, lu dans le génitif Piconis",
+      "summary": "Pico, ou Picon, est le nom que le génitif Piconis peut faire lire derrière Johannes Piconis. Cette lecture reste une hypothèse : le génitif peut aussi être un surnom déjà fixé, et aucun acte ne nomme le père. La fiche reste sur l’arbre comme parallèle onomastique, une génération avant la chabanaria du fief de Jarento de Balma, vers 1100.",
       "tags": [
         "Pico",
         "Piconis",
@@ -24207,17 +24215,17 @@
       ],
       "sources": [
         {
-          "label": "Cartulaires de Saint-Hugues, Marion 1869 (index)",
-          "url": "https://archive.org/details/cartulairesdeleg00gren"
+          "label": "Cartulaires de Saint-Hugues, Marion 1869, index : « Pics (Johannes) »",
+          "url": "https://archive.org/details/cartulairedel00grenuoft"
         },
         {
-          "label": "Cartulaire B n° XXXV",
+          "label": "Cartulaire B, n° XXXV, p. 111",
           "url": "https://archive.org/details/cartulairedel00grenuoft"
         }
       ],
       "parentLinks": [],
       "marks": [],
-      "dateNote": "Père inféré du patronyme Piconis.",
+      "dateNote": "Père possible, lu dans le génitif Piconis. Aucun acte ne le nomme.",
       "aliases": [
         "Picon"
       ]
@@ -24235,7 +24243,7 @@
       "sex": "M",
       "branch": "dauphine-piconis",
       "occupation": "Jurisconsulte ; arbitre (Léoncel / Saint-Félix)",
-      "summary": "Maître Jean Piconis, jurisconsulte, est le 26 avril 1332 le troisième arbitre entre l’abbé de Léoncel et le prieur de Saint-Félix de Valence (Ulysse Chevalier, Regeste dauphinois t. V, n° 25530). Continuité de la forme Piconis depuis Johannes de Saint-Martin-le-Vinoux (v. 1095) jusqu’à Flurimondo Piconis de Grenoble (1390), sur le corridor dauphinois qui mène aussi vers Aix.",
+      "summary": "Maître Jean Piconis, jurisconsulte, est le 26 avril 1332 le troisième arbitre entre l’abbé de Léoncel et le prieur de Saint-Félix de Valence (Ulysse Chevalier, Regeste dauphinois t. V, n° 25530). Il porte la même forme Piconis que Johannes, nommé vers 1100 dans le fief de Jarento de Balma, et que Flurimondo, sacristain à Grenoble en 1390. Ces actes ne disent pas une filiation.",
       "tags": [
         "Piconis",
         "1332",
@@ -24251,7 +24259,7 @@
           "url": "https://archive.org/details/bub_man_052f628c83d4748ce71ea0869dd97e8d"
         },
         {
-          "label": "Johannes Piconis, v. 1095",
+          "label": "Johannes Piconis, vers 1100",
           "url": "arbre.html#johannes-piconis-grenoble-1095"
         },
         {
@@ -24888,8 +24896,16 @@
       "parentLinks": [],
       "sources": [
         {
-          "label": "BSSS t. III (Gabotto, 1912), doc. L, p. 223",
+          "label": "BSSS t. III (Gabotto, 1912), doc. L, p. 238",
           "url": "https://archive.org/details/bsss-iii"
+        },
+        {
+          "label": "Même volume, index, p. 34 : « Piconus Johannes, 1183. 223. »",
+          "url": "https://archive.org/details/bsss-iii"
+        },
+        {
+          "label": "Johannes Piconis, vers 1100",
+          "url": "arbre.html#johannes-piconis-grenoble-1095"
         }
       ],
       "tags": [
@@ -24911,12 +24927,69 @@
       "family": "Piconus",
       "particle": "",
       "dateDisplay": "moine à Pinerolo, 1183",
-      "dateNote": "BSSS t. III, doc. L, p. 223.",
+      "dateNote": "BSSS t. III, doc. L, p. 238. L’index du même volume imprime « Piconus Johannes, 1183. 223. »",
       "layoutYear": 1183,
       "place": "Pinerolo (Piémont)",
       "branch": "piemont-pinzonus",
       "occupation": "Moine bénédictin (Santa Maria di Pinerolo)",
-      "summary": "En 1183, Johannes Piconus figure parmi les cinq moines témoins d’une donation de Guillaume Carros à l’abbaye de Pinerolo. Neuf ans avant Michael Pinzonus à Chieri, il ancre la forme Piconus en Piémont, sur la route de Turin et de Chieri, où Jacques de Pingon, fils d’Henry, s’établira en 1275."
+      "summary": "En 1183, Johannes Piconus figure parmi les cinq moines témoins d’une donation de Vilielmus Carros à l’abbaye de Santa Maria di Pinerolo (BSSS t. III, doc. L, p. 238). L’index du volume renvoie à la page 223 ; la charte se lit à la page 238. Neuf ans avant Michael Pinzonus à Chieri, il porte la forme Piconus en Piémont. Le même prénom et une forme voisine paraissent vers 1100 chez Johannes Piconis, dans le fief de Jarento de Balma : parallèle onomastique, sans acte de parenté."
+    },
+    {
+      "id": "johannes-pango-ovorio-1133",
+      "given": "Johannes",
+      "family": "Pango",
+      "particle": "",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "témoin à Ovorio, 2 janvier 1133",
+      "dateNote": "BSSS t. III, doc. XXII, p. 198-199. L’acte est daté du 2 janvier 1133. L’index du même volume imprime « Pangus Johannes, 1153. 199. » et date Ouorium de 1153.",
+      "layoutYear": 1133,
+      "place": "Ovorio (Piémont)",
+      "sex": "M",
+      "branch": "piemont-pinzonus",
+      "occupation": "Témoin d’une vente à la canonica de Rivalta",
+      "summary": "Le 2 janvier 1133, à Ovorio, Uberto et Mabilia vendent un bien à la canonica de Saint-Pierre de Rivalta. Parmi les témoins, l’édition imprime « iohannis pango ». L’index du même volume range ce témoin sous Johannes, avec la forme « Pango », et l’imprime aussi « Pangus Johannes, 1153. 199. » Le lieu y est « Ouorium », daté de 1153. La page de l’acte et l’index ne donnent donc pas la même forme, ni la même année. Le manuscrit n’a pas été vu : on ne peut pas dire si l’une des deux lectures s’écarte de l’original.\n\nAucun acte ne relie ce témoin à Johannes Piconis, nommé vers 1100 dans le fief de Jarento de Balma, ni à Johannes Piconus, moine à Pinerolo en 1183, ni à la maison de Pingon. La forme reste un parallèle onomastique, dans une région voisine du Dauphiné.",
+      "tags": [
+        "1133",
+        "Pango",
+        "Pangus",
+        "Ovorio",
+        "Piémont",
+        "piste"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "BSSS t. III, doc. XXII, p. 198-199 : « iohannis pango »",
+          "url": "https://archive.org/details/bsss-iii"
+        },
+        {
+          "label": "Même volume, index, p. 24 : Johannes, « Pango »",
+          "url": "https://archive.org/details/bsss-iii"
+        },
+        {
+          "label": "Même volume, index, p. 32 : « Pangus Johannes, 1153. 199. »",
+          "url": "https://archive.org/details/bsss-iii"
+        },
+        {
+          "label": "Johannes Piconis, vers 1100",
+          "url": "arbre.html#johannes-piconis-grenoble-1095"
+        },
+        {
+          "label": "Johannes Piconus, Pinerolo, 1183",
+          "url": "arbre.html#johannes-piconus-pinerolo-1183"
+        }
+      ],
+      "parentLinks": [],
+      "marks": [],
+      "aliases": [
+        "iohannis pango",
+        "Pangus Johannes",
+        "Johannes Pangus",
+        "Pango"
+      ]
     },
     {
       "birth": "",
@@ -27061,7 +27134,7 @@
       "to": "flurimondo-piconis-grenoble-1390",
       "status": "tradition",
       "layoutYear": 1390,
-      "source": "Même forme Piconis à Grenoble : Johannes vers 1095, Flurimondo sacristain en 1390.",
+      "source": "Même forme Piconis : Johannes vers 1100, Flurimondo sacristain à Grenoble en 1390. Parallèle, non filiation.",
       "insert": false,
       "edge": true,
       "edgeLabel": "Piconis"
@@ -27073,8 +27146,8 @@
       "from": "begonis-savigny-1000",
       "to": "johannes-piconis-grenoble-1095",
       "status": "tradition",
-      "layoutYear": 1095,
-      "source": "Du Lyonnais (Savigny, Adpigo) au Dauphiné (Piconis), même horizon rhodanien.",
+      "layoutYear": 1100,
+      "source": "Du Lyonnais (Savigny, Adpigo, 832) au Dauphiné (Piconis, vers 1100) : parallèle onomastique, non filiation.",
       "insert": false,
       "edge": true,
       "edgeLabel": "Dauphiné"
@@ -27087,7 +27160,7 @@
       "to": "henry-aix-1225",
       "status": "tradition",
       "layoutYear": 1225,
-      "source": "Forme Piconis au Dauphiné avant la souche d’Aix ; piste onomastique.",
+      "source": "Forme Piconis au Dauphiné avant la souche d’Aix ; parallèle onomastique, filiation non établie.",
       "insert": false,
       "edge": true,
       "edgeLabel": "Piconis",
@@ -27391,8 +27464,8 @@
       "from": "pico-picon-1055",
       "to": "johannes-piconis-grenoble-1095",
       "status": "tradition",
-      "layoutYear": 1095,
-      "source": "Génitif patronymique Piconis ; index Marion : Pico (Johannes).",
+      "layoutYear": 1100,
+      "source": "Lecture possible du génitif Piconis ; aucun acte ne nomme le père. Parallèle, non filiation.",
       "insert": false,
       "edge": true,
       "edgeLabel": "Piconis"
@@ -27405,7 +27478,7 @@
       "to": "jean-piconis-valence-1332",
       "status": "tradition",
       "layoutYear": 1332,
-      "source": "Même forme Piconis en Dauphiné : Grenoble v. 1095, Valence 1332.",
+      "source": "Même forme Piconis en Dauphiné : fief de Jarento de Balma vers 1100, Valence 1332. Parallèle, non filiation.",
       "insert": false,
       "edge": true,
       "edgeLabel": "Piconis"
@@ -27418,7 +27491,7 @@
       "to": "flurimondo-piconis-grenoble-1390",
       "status": "tradition",
       "layoutYear": 1390,
-      "source": "Piconis de Valence (1332) à Grenoble (1390).",
+      "source": "Piconis de Valence (1332) à Grenoble (1390). Parallèle, non filiation.",
       "insert": false,
       "edge": true,
       "edgeLabel": "Piconis"
@@ -27431,7 +27504,7 @@
       "to": "luppon-pichonis-1329",
       "status": "collige",
       "layoutYear": 1329,
-      "source": "Variante Pichonis à Saint-Marcellin, même horizon dauphinois.",
+      "source": "Variante Pichonis à Saint-Marcellin, même horizon dauphinois. Parallèle, non filiation.",
       "insert": false,
       "edge": true,
       "edgeLabel": "Pichonis"
@@ -27444,7 +27517,7 @@
       "to": "jean-begon-embrun-1323",
       "status": "collige",
       "layoutYear": 1323,
-      "source": "Forme Bégon en Dauphiné auprès de la constellation Piconis.",
+      "source": "Forme Bégon en Dauphiné auprès de la constellation Piconis. Parallèle, non filiation.",
       "insert": false,
       "edge": true,
       "edgeLabel": "Bégon"
@@ -27498,7 +27571,7 @@
       "to": "henry-aix-1225",
       "status": "tradition",
       "layoutYear": 1225,
-      "source": "Corridor dauphinois Piconis vers la souche d’Aix ; même radical que de Picono.",
+      "source": "Corridor dauphinois Piconis vers la souche d’Aix ; parallèle onomastique, filiation non établie.",
       "insert": false,
       "edge": true,
       "edgeLabel": "Piconis",
@@ -27752,6 +27825,58 @@
       "status": "kinship",
       "edgeLabel": "Chieri",
       "source": "Michael Pinzonus, juré de Chieri (1192–1199) ; Ballada Pinzonus, conseiller de Chieri (1273) ; mêmes formes Pinzonus / Pinconus."
+    },
+    {
+      "id": "pont-johannes-pango",
+      "kind": "continuite",
+      "label": "Johannes Piconis et Johannes Pango",
+      "from": "johannes-piconis-grenoble-1095",
+      "to": "johannes-pango-ovorio-1133",
+      "status": "collige",
+      "layoutYear": 1133,
+      "source": "Piconis vers 1100 près de Grenoble ; pango, ou Pangus à l’index, à Ovorio en 1133. Parallèle onomastique, filiation non établie.",
+      "insert": false,
+      "edge": true,
+      "edgeLabel": "parallèle"
+    },
+    {
+      "id": "pont-johannes-piconus",
+      "kind": "continuite",
+      "label": "Johannes Piconis et Johannes Piconus",
+      "from": "johannes-piconis-grenoble-1095",
+      "to": "johannes-piconus-pinerolo-1183",
+      "status": "collige",
+      "layoutYear": 1183,
+      "source": "Même prénom, formes Piconis et Piconus, Dauphiné vers 1100 et Pinerolo en 1183. Parallèle onomastique, filiation non établie.",
+      "insert": false,
+      "edge": true,
+      "edgeLabel": "parallèle"
+    },
+    {
+      "id": "pont-pango-piconus",
+      "kind": "continuite",
+      "label": "Johannes Pango et Johannes Piconus",
+      "from": "johannes-pango-ovorio-1133",
+      "to": "johannes-piconus-pinerolo-1183",
+      "status": "collige",
+      "layoutYear": 1183,
+      "source": "Deux Johannes en Piémont, 1133 et 1183. Parallèle onomastique, filiation non établie.",
+      "insert": false,
+      "edge": true,
+      "edgeLabel": "Piémont"
+    },
+    {
+      "id": "pont-johannes-pinco",
+      "kind": "continuite",
+      "label": "Johannes Piconis et Vuillermus de Pinco",
+      "from": "johannes-piconis-grenoble-1095",
+      "to": "vuillermus-pinco-1247",
+      "status": "collige",
+      "layoutYear": 1247,
+      "source": "Piconis vers 1100 près de Grenoble ; de Pinco à Saint-Hugon en 1247. Parallèle onomastique, filiation non établie.",
+      "insert": false,
+      "edge": true,
+      "edgeLabel": "parallèle"
     }
   ],
   "armsCatalog": {
