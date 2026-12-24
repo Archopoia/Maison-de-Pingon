@@ -53,6 +53,7 @@ Disallow: /pieces/sources/dig-grimoardus-henry-nuit-2026-12-23.md
 Disallow: /pieces/sources/grimoardus-side-cards-2026-12-23.md
 Disallow: /pieces/sources/andrea-pinto-retire-2026-12-23.md
 Disallow: /pieces/sources/pinto-verification-2026-12-23/
+Disallow: /pieces/sources/armes-gerbes-pignans-2026-12-24/
 Disallow: /pieces/sources/grimoardus-piconis-2026-12-22/
 Disallow: /pieces/sources/archive-proofs-2026-12-23/
 Disallow: /pieces/sources/dig-1566-nostredame-2026-12-03.md
