@@ -180,6 +180,11 @@
     }
     markSwitch();
     document.documentElement.removeAttribute("data-lang-loading");
+    if (location.hash) {
+      const id = decodeURIComponent(location.hash.slice(1));
+      const el = id && document.getElementById(id);
+      if (el) el.scrollIntoView();
+    }
   }
 
   function apply(root) {
@@ -206,4 +211,10 @@
   }
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", start);
   else start();
+  window.addEventListener("load", () => {
+    if (!location.hash) return;
+    const id = decodeURIComponent(location.hash.slice(1));
+    const el = id && document.getElementById(id);
+    if (el) el.scrollIntoView();
+  });
 })();

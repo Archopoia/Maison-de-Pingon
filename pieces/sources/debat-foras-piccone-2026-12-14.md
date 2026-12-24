@@ -4,7 +4,7 @@ Cette note n’est pas l'histoire. La voix du site reste celle de l’arrêt de 
 
 ## Foras, tome IV
 
-Les pages n’ont pas été lues. Gallica donne les tomes 1, 2, 3 et 6. Le tome 4 (livraisons 26–27, Pingon à partir de la page 393) n’a pas été obtenu. Wikipédia, article Emmanuel-Philibert de Pingon, cite Foras t. IV p. 403–404 pour un Pierre, arrière-grand-père, « ancien notaire de Poncin », appelé à Chambéry en 1448, et Louis Ier comme grand-père. Une note du même article dit que Foras voyait la famille descendre d’un notaire du XVe siècle, et que Philibert la rattachait à une famille Pigon d’Aix « sans rapport apparent ».
+Les pages n’avaient pas été lues au 14 décembre 2026. Gallica donne les tomes 1, 2, 3 et 6. Le tome 4 (livraisons 26–27, Pingon à partir de la page 393) n’avait pas été obtenu. Le 24 décembre 2026, la page 398 a été lue sur photographie : Foras y nomme une « origine albanaise » et renvoie son jugement à plus loin dans l’article. Les pages suivantes manquent. Note : [`foras-iv-pingon-p398-origine-albanaise-2026-12-24.md`](foras-iv-pingon-p398-origine-albanaise-2026-12-24.md). Wikipédia, article Emmanuel-Philibert de Pingon, cite Foras t. IV p. 403–404 pour un Pierre, arrière-grand-père, « ancien notaire de Poncin », appelé à Chambéry en 1448, et Louis Ier comme grand-père. Une note du même article dit que Foras voyait la famille descendre d’un notaire du XVe siècle, et que Philibert la rattachait à une famille Pigon d’Aix « sans rapport apparent ».
 
 La file Pierre → Louis Ier → Louis II → Emmanuel-Philibert s’accorde avec Guichenon. Elle suit Guichenon. La phrase de Foras sur une origine de notaire reste son avis. Elle ne passe pas dans l'histoire.
 
