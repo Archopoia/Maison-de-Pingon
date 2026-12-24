@@ -372,8 +372,9 @@ main.wrap > h4,
 .prose > h2,
 .prose > h3,
 .prose > h4,
-.hero h1 {
-  scroll-margin-top: 5.25rem;
+.hero h1,
+.prose > p.note[id] {
+  scroll-margin-top: 5.75rem;
 }
 main.wrap > p.src,
 .prose > p.src,
@@ -404,6 +405,9 @@ p.src::before {
   .card > p,
   p.src {
     max-width: none;
+  }
+  .prose > p.note[id] {
+    scroll-margin-top: 8.75rem;
   }
 }
 
@@ -1454,6 +1458,19 @@ figure.proof.arms-pair img {
 }
 figure.proof.proof-sheet { grid-column: 1 / -1; }
 figure.proof.proof-sheet img { height: auto; object-fit: contain; background: #f7f4ee; }
+figure.proof.proof-sheet.page-photo img {
+  width: auto;
+  max-width: 100%;
+  margin: 0 auto;
+}
+#foras-iv-pingon-p398 {
+  scroll-margin-top: 12.5rem;
+}
+@media (max-width: 720px) {
+  #foras-iv-pingon-p398 {
+    scroll-margin-top: 20.5rem;
+  }
+}
 figure.proof figcaption {
   padding: .75rem .85rem .85rem;
   font-size: .84rem;
