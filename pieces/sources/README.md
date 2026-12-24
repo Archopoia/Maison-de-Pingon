@@ -1,11 +1,12 @@
 # Sources PDF / articles - catalogue
 
-Mise à jour : 23 déc. 2026 - Pièces attestations anciennes (screenshots) ; armoiries sur l’arbre ; Grimoardus / Piconis ; Name-links ; Plus loin qu’Aix ; suite Picono ; Henry d’Aix.
+Mise à jour : 24 déc. 2026 - armes dessinées d’après Foras, tome IV, en tête du site ; devise Soli Deo Gloria. 23 déc. 2026 - Pièces attestations anciennes (screenshots) ; armoiries sur l’arbre ; Grimoardus / Piconis ; Name-links ; Plus loin qu’Aix ; suite Picono ; Henry d’Aix.
 
 ## Colligés (notes dans ce dossier)
 
 | Source | Lien | Note locale |
 |--------|------|-------------|
+| Armes dessinées d’après Foras, tome IV, 24 XII 2026 | En-tête du site (dessin sans phylactère) ; Pièces `#armes-pingon-foras-tome4` et `#armes-pingon-foras-tome4-devise` | [`armes-pingon-foras-tome4-2026-12-24.md`](armes-pingon-foras-tome4-2026-12-24.md). Deux dessins de Hugues de Pingon, le second avec la devise *Soli Deo Gloria*. |
 | Pinto de Salerne et de Naples : vérification, 23 XII 2026 (agent-only) | Aucun lien avec les Pignone de Naples ni la maison de Pingon ; ne pas réintroduire Andrea Pinto | Dossier [`pinto-verification-2026-12-23/`](pinto-verification-2026-12-23/README.md) · fiche retirée [`andrea-pinto-retire-2026-12-23.md`](andrea-pinto-retire-2026-12-23.md) |
 | Pièces attestations anciennes (screenshots), 23 XII 2026 | Pièces `#picono-pistes` ; Chapitres `#de-pinco` · `#picon-savone-dauphine-bourgogne` (formes imprimées Pinto / Pics) | Dossier [`archive-proofs-2026-12-23/`](archive-proofs-2026-12-23/) · crops `pieces/name-links/`. Rien supprimé. |
 | Grimoardus de Pigon / Johannes Piconis et parentèles, 22 XII 2026 | Arbre `seigneurs-picon` · `dauphine-piconis` ; Chapitres `#pistes-onomastiques` · `#picon-savone-dauphine-bourgogne` · `#plus-loin-quaix` ; Jean d’Aix Gallia 1442 | [`dig-grimoardus-piconis-2026-12-22.md`](dig-grimoardus-piconis-2026-12-22.md) · rapport [`grimoardus-piconis-2026-12-22/patch-report.json`](grimoardus-piconis-2026-12-22/patch-report.json) · script `scripts/add_grimoardus_piconis_2026-12-22.py`. 31 cartes, 28 ponts ; audit notices minces. |

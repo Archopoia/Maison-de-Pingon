@@ -65,8 +65,11 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
   backdrop-filter: blur(10px);
 }
 .site-header .inner {
-  display: flex; align-items: center; justify-content: space-between; gap: 1rem;
-  padding: .85rem 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) auto minmax(0, 1fr);
+  align-items: center;
+  gap: .55rem 1rem;
+  padding: .55rem 0;
 }
 .brand {
   font-family: var(--font-ui);
@@ -76,7 +79,44 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
   color: var(--ink);
 }
 .brand small { display: block; font-weight: 450; color: var(--muted); font-size: .72rem; }
-.brand-lockup { display: flex; flex-direction: column; gap: .02rem; min-width: 0; }
+.brand-lockup {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  gap: .55rem;
+  min-width: 0;
+  justify-self: start;
+}
+.brand-mark {
+  display: block;
+  flex: 0 0 auto;
+  line-height: 0;
+  text-decoration: none;
+}
+.brand-mark img {
+  display: block;
+  height: 54px;
+  width: auto;
+}
+.brand-text {
+  display: flex;
+  flex-direction: column;
+  gap: .02rem;
+  min-width: 0;
+}
+.house-motto {
+  margin: 0;
+  justify-self: center;
+  font-family: var(--font-display);
+  font-weight: 500;
+  font-style: italic;
+  font-size: .95rem;
+  line-height: 1.2;
+  letter-spacing: .08em;
+  color: var(--or-deep);
+  text-align: center;
+  white-space: nowrap;
+}
 .brand-rank {
   margin: 0;
   font-family: var(--font-ui);
@@ -105,12 +145,36 @@ a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible
 .prose .house-rank p { font-size: .98rem; margin: 0 0 .65rem; }
 .hero .house-rank p.src,
 .prose .house-rank p.src { margin-bottom: 0; }
-@media (max-width: 720px) {
-  .site-header .inner { align-items: flex-start; gap: .7rem; }
-  .brand-rank { max-width: 12.5rem; }
-  .nav { justify-content: flex-end; }
+@media (max-width: 980px) {
+  .site-header .inner {
+    grid-template-columns: minmax(0, 1fr) auto;
+    grid-template-areas:
+      "brand nav"
+      "motto motto";
+    gap: .28rem .7rem;
+    padding: .5rem 0 .55rem;
+  }
+  .brand-lockup { grid-area: brand; }
+  .house-motto { grid-area: motto; white-space: normal; }
+  .nav { grid-area: nav; justify-content: flex-end; }
 }
-.nav { display: flex; flex-wrap: wrap; align-items: center; gap: .85rem; font-family: var(--font-ui); font-size: .92rem; }
+@media (max-width: 720px) {
+  .site-header .inner {
+    grid-template-columns: 1fr;
+    grid-template-areas:
+      "brand"
+      "motto"
+      "nav";
+    align-items: start;
+    gap: .35rem;
+  }
+  .brand-mark img { height: 44px; }
+  .brand { white-space: nowrap; }
+  .brand-rank { max-width: none; }
+  .house-motto { font-size: .86rem; letter-spacing: .06em; justify-self: center; }
+  .nav { justify-content: flex-start; justify-self: stretch; }
+}
+.nav { display: flex; flex-wrap: wrap; align-items: center; justify-self: end; gap: .85rem; font-family: var(--font-ui); font-size: .92rem; }
 .nav a { text-decoration: none; color: var(--muted); }
 .nav a[aria-current="page"], .nav a:hover { color: var(--azure-deep); }
 .lang-switch {
@@ -1381,6 +1445,12 @@ figure.proof {
 figure.proof img {
   width: 100%; height: 210px; object-fit: cover; object-position: center 35%;
   display: block;
+}
+figure.proof.arms-pair img {
+  height: auto;
+  max-height: 320px;
+  object-fit: contain;
+  background: #f7f4ee;
 }
 figure.proof.proof-sheet { grid-column: 1 / -1; }
 figure.proof.proof-sheet img { height: auto; object-fit: contain; background: #f7f4ee; }
