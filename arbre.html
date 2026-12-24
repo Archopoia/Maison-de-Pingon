@@ -21,9 +21,6 @@ window.PingonLang = (function () {
   }
   return { lang: lang, href: href, go: go };
 })();
-if (new URLSearchParams(location.search).get("view") === "map") {
-  document.documentElement.classList.add("is-map-view");
-}
 </script>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -118,10 +115,6 @@ if (new URLSearchParams(location.search).get("view") === "map") {
 </section>
 
 <main id="contenu" class="wrap-wide">
- <div class="view-tabs chip-group" role="tablist" aria-label="Lecture de l’arbre">
- <button type="button" class="chip" data-view-tab="tree" aria-pressed="true">Arbre</button>
- <button type="button" class="chip" data-view-tab="map" aria-pressed="false">Carte</button>
- </div>
  <div class="tree-toolbar" role="toolbar" aria-label="Contrôles de l’arbre">
  <label for="tree-search">Rechercher</label>
  <input id="tree-search" type="search" placeholder="Emmanuel-Philibert, Henry, Bermond, Augustin…" autocomplete="off" />
@@ -143,7 +136,22 @@ if (new URLSearchParams(location.search).get("view") === "map") {
  <button type="button" class="btn btn-ghost" id="btn-zoom-fit">Ajuster</button>
  <button type="button" class="btn btn-ghost" id="btn-zoom-reset">1:1</button>
  </span>
- <span class="map-controls chip-group" data-map-only hidden aria-label="Contrôles de la carte">
+ <span id="tree-status" style="margin-left:auto;font-size:.8rem;color:var(--muted)"></span>
+ </div>
+
+ <div class="tree-app" id="tree-app" aria-label="Visualisation de l’arbre">
+ <div class="tree-stage" id="tree-viewport" title="Glisser pour déplacer · pincer ou molette pour zoomer">
+ <div id="tree-canvas" class="tree-canvas"></div>
+ </div>
+ <aside id="tree-drawer" class="tree-drawer" tabindex="-1" aria-live="polite">
+ <p class="empty">Chargement de l’arbre…</p>
+ </aside>
+ </div>
+
+ <section class="map-block" id="carte" aria-labelledby="carte-titre">
+ <h2 id="carte-titre">Carte des lieux</h2>
+ <div class="tree-toolbar map-toolbar" role="toolbar" aria-label="Contrôles de la carte">
+ <span class="map-controls chip-group" aria-label="Contrôles de la carte">
  <button type="button" class="chip" id="map-pins-only" aria-pressed="true">Épingles</button>
  <button type="button" class="chip" id="map-pins-names" aria-pressed="false">Épingles et noms</button>
  <button type="button" class="chip" id="map-layer-family" aria-pressed="false">Arbre familial</button>
@@ -151,22 +159,13 @@ if (new URLSearchParams(location.search).get("view") === "map") {
  <button type="button" class="chip" id="map-layer-both" aria-pressed="true">Les deux</button>
  <button type="button" class="btn btn-ghost" id="map-fit">Ajuster la carte</button>
  </span>
- <span id="tree-status" style="margin-left:auto;font-size:.8rem;color:var(--muted)"></span>
- <span id="map-status" data-map-only hidden style="font-size:.8rem;color:var(--muted)"></span>
+ <span id="map-status" style="margin-left:auto;font-size:.8rem;color:var(--muted)"></span>
  </div>
-
- <div class="tree-app" id="tree-app" aria-label="Visualisation de l’arbre">
- <div class="tree-stage" id="tree-viewport" title="Glisser pour déplacer · pincer ou molette pour zoomer">
- <div id="tree-canvas" class="tree-canvas"></div>
- </div>
- <div class="map-stage" id="map-viewport" hidden>
+ <div class="map-stage" id="map-viewport">
  <div id="family-map" class="family-map" role="application" aria-label="Carte des lieux de la maison"></div>
- <p class="map-legend">Une épingle par fiche, au lieu le plus précis que les sources permettent. Le fond et le bord suivent la branche. Les armes paraissent dans l’épingle quand la fiche les porte. Les notices de l’arbre du nom ont un contour losangé. Au survol, le nom s’affiche et les liens directs se dessinent comme sur l’arbre.</p>
+ <p class="map-legend">Une épingle par fiche, au lieu le plus précis que les sources permettent. Le fond et le bord suivent la branche. Les armes paraissent dans l’épingle quand la fiche les porte. Les notices de l’arbre du nom ont un contour losangé. Un clic garde l’épingle, son nom et ses liens directs, dessinés comme sur l’arbre. Un clic sur le fond vide la sélection.</p>
  </div>
- <aside id="tree-drawer" class="tree-drawer" tabindex="-1" aria-live="polite">
- <p class="empty">Chargement de l’arbre…</p>
- </aside>
- </div>
+ </section>
 
  <section id="arbre-stats" class="arbre-stats" aria-live="polite">
  <h2>Charges et offices</h2>

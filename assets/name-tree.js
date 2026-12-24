@@ -254,6 +254,9 @@
       return;
     }
     openNotice(id);
+    if (location.hash.replace(/^#/, "") !== `nom-${id}`) {
+      history.replaceState(null, "", `${location.pathname}${location.search}#nom-${id}`);
+    }
   }
 
   function bindSvg(svg) {
@@ -277,6 +280,9 @@
     });
     emptyDrawer();
     fitView();
+    const raw = (location.hash || "").replace(/^#/, "");
+    const noticeId = raw.startsWith("nom-") ? raw.slice(4) : raw;
+    if (noticeId && notices[noticeId]) openNotice(noticeId);
   }
 
   function bindViewport() {
@@ -403,6 +409,14 @@
   bindViewport();
   const boot = window.PingonI18n && PingonI18n.ready ? PingonI18n.ready : Promise.resolve();
   boot.then(load);
+  window.PingonNameTree = {
+    select: (id) => {
+      if (!id || !notices[id]) return false;
+      openNotice(id);
+      return true;
+    },
+    selected: () => activeId,
+  };
   window.addEventListener("resize", () => {
     if (svgRoot) fitView();
   });
