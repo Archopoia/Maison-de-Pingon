@@ -172,6 +172,7 @@
   let syncingFromMap = false;
   /** @type {Record<string, any>} */
   let geom = {};
+  let layoutModel = null;
 
   const MIN_SCALE = 0.08;
   const MAX_SCALE = 3.2;
@@ -307,8 +308,47 @@
     applyView();
   }
 
+  function chipBoxFromModel(id) {
+    if (!layoutModel || !id) return null;
+    const hostIds = Object.keys(geom);
+    for (let i = 0; i < hostIds.length; i += 1) {
+      const hostId = hostIds[i];
+      const host = geom[hostId];
+      if (!host || bridgeById[hostId]) continue;
+      const chips = chipsFor(hostId, layoutModel);
+      let y = host.y + CARD_H;
+      for (let c = 0; c < chips.length; c += 1) {
+        const chip = chips[c];
+        if (chip.role === "spouse") y += MARRIAGE_LINK_H;
+        if (chip.id === id) return { x: host.x, y, w: CARD_W, h: SPOUSE_H, main: host.main };
+        y += SPOUSE_H;
+      }
+    }
+    return null;
+  }
+
+  function boxFromDom(id) {
+    if (!stage || !id) return null;
+    const card = stage.querySelector(`.person-card[data-id="${CSS.escape(id)}"], .bridge-card[data-id="${CSS.escape(id)}"]`);
+    if (!card) return null;
+    const stageRect = stage.getBoundingClientRect();
+    const cardRect = card.getBoundingClientRect();
+    const scale = view.scale || 1;
+    return {
+      x: (cardRect.left - stageRect.left) / scale,
+      y: (cardRect.top - stageRect.top) / scale,
+      w: cardRect.width / scale,
+      h: cardRect.height / scale,
+    };
+  }
+
+  function nodeBox(id) {
+    if (geom[id]) return geom[id];
+    return boxFromDom(id) || chipBoxFromModel(id);
+  }
+
   function panTo(id, scale) {
-    const g = geom[id];
+    const g = nodeBox(id);
     if (!g || !viewport) return;
     if (scale) view.scale = scale;
     const rect = viewport.getBoundingClientRect();
@@ -422,7 +462,7 @@
   }
 
   function animatePanTo(id, scale, durationMs, opts) {
-    const g = geom[id];
+    const g = nodeBox(id);
     if (!g || !viewport) return Promise.resolve();
     const rect = viewport.getBoundingClientRect();
     const endScale = scale != null ? clampScale(scale) : view.scale;
@@ -437,7 +477,7 @@
   }
 
   function cardScreenCenter(id) {
-    const g = geom[id];
+    const g = nodeBox(id);
     if (!g || !viewport) return null;
     const rect = viewport.getBoundingClientRect();
     return {
@@ -449,7 +489,7 @@
   }
 
   function cardScreenBox(id) {
-    const g = geom[id];
+    const g = nodeBox(id);
     if (!g || !viewport) return null;
     const rect = viewport.getBoundingClientRect();
     return {
@@ -1813,6 +1853,7 @@ if (!hit || !hit.href) return label;
     btn.dataset.id = person.id;
     btn.dataset.role = role;
     btn.dataset.branch = person.branch;
+    btn.setAttribute("aria-selected", String(selectedId === person.id));
     btn.style.borderLeftColor = isAlly(person) ? "#c3c0b8" : (branchMeta(person.branch).color || "#2f5a96");
     const marks = person.marks || [];
     const links = person.parentLinks || [];
@@ -1841,6 +1882,7 @@ if (!hit || !hit.href) return label;
     btn.dataset.id = bridge.id;
     btn.dataset.status = bridge.status;
     btn.dataset.kind = bridge.kind;
+    btn.setAttribute("aria-selected", String(selectedId === bridge.id));
     const kicker = bridge.status === "arret" || bridge.status === "acte"
       ? "Filiation"
       : "Continuité de la lignée";
@@ -2159,8 +2201,18 @@ if (!hit || !hit.href) return label;
       );
       if (selectionCleared) {
         /* Empty click keeps the tree without a selected card. */
-      } else if (selectedId) selectPerson(selectedId, false);
-      else if (byId["henry-aix-1225"]) selectPerson("henry-aix-1225", false);
+      } else if (selectedId) {
+        const mapSel = window.PingonMap && typeof PingonMap.selected === "function" ? PingonMap.selected() : null;
+        if (mapSel && String(mapSel).startsWith("nom-")) {
+          neighbourFocusActive = true;
+          stage.querySelectorAll(".person-card, .bridge-card").forEach((card) => {
+            card.setAttribute("aria-selected", String(card.dataset.id === selectedId));
+          });
+          raiseSelectedNode();
+        } else {
+          selectPerson(selectedId, false);
+        }
+      } else if (byId["henry-aix-1225"]) selectPerson("henry-aix-1225", false);
       paintNeighbourHighlight(selectedId);
     };
 
@@ -2201,6 +2253,7 @@ if (!hit || !hit.href) return label;
     const years = assignYears(model);
     const laid = layoutPositions(model, years);
     geom = laid.positions;
+    layoutModel = model;
     // Status, selection and highlight run when progressive paint finishes.
     renderCanvas(model, query);
   }
@@ -2707,6 +2760,23 @@ if (!hit || !hit.href) return label;
           selectPerson(id, fromMap || !!(opts && opts.highlight));
           syncingFromMap = false;
           if (fromMap) panTo(id, Math.max(view.scale, 0.9));
+        },
+        reveal: (id, scale) => {
+          if (!id || !byId[id]) return;
+          if (!activeBranches.has(byId[id].branch)) {
+            enableBranchGroup(byId[id].branch);
+            renderChips();
+            renderTree();
+          }
+          selectionCleared = false;
+          selectedId = id;
+          neighbourFocusActive = true;
+          stage.querySelectorAll(".person-card, .bridge-card").forEach((card) => {
+            card.setAttribute("aria-selected", String(card.dataset.id === id));
+          });
+          paintNeighbourHighlight(id);
+          raiseSelectedNode();
+          panTo(id, scale != null ? scale : Math.max(view.scale, 0.9));
         },
         selected: () => selectedId,
         clearSelection: (fromMap) => clearSelection(!!fromMap),

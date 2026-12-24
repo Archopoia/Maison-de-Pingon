@@ -408,6 +408,26 @@
     }
   }
 
+  function familyCardForNotice(noticeId, notice) {
+    const people = (state.family && state.family.people) || [];
+    const href = String((notice && notice.href) || "");
+    const hash = href.match(/arbre\.html#([^"'?\s]+)/);
+    if (hash) {
+      const linked = decodeURIComponent(hash[1]);
+      if (people.some((person) => person.id === linked)) return linked;
+    }
+    if (people.some((person) => person.id === noticeId)) return noticeId;
+    return null;
+  }
+
+  function centreTreeOnCard(id) {
+    if (!id || !window.PingonTree) return;
+    const view = typeof PingonTree.getView === "function" ? PingonTree.getView() : null;
+    const scale = Math.max((view && view.scale) || 0.9, 0.9);
+    if (typeof PingonTree.reveal === "function") PingonTree.reveal(id, scale);
+    else if (typeof PingonTree.panTo === "function") PingonTree.panTo(id, scale);
+  }
+
   function openNotice(id) {
     state.selectedId = `nom-${id}`;
     const drawer = document.getElementById("tree-drawer");
@@ -434,6 +454,7 @@
     if (window.PingonNameTree && typeof PingonNameTree.select === "function") {
       PingonNameTree.select(id);
     }
+    centreTreeOnCard(familyCardForNotice(id, notice));
   }
 
   function markerLook(item, selected) {
