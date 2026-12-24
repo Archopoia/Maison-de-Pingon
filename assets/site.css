@@ -2663,21 +2663,23 @@ main > h3,
 }
 
 /* --- Carte de la maison --- */
-.view-tabs { margin: 0 0 .55rem; }
-body.is-map-view .hero,
-html.is-map-view .hero { display: none; }
-body.is-map-view .tree-app,
-html.is-map-view .tree-app { min-height: calc(100vh - 8.5rem); }
-.tree-stage[hidden],
-.map-stage[hidden],
-[data-tree-only][hidden],
-[data-map-only][hidden] { display: none !important; }
+.map-block { margin: 1.4rem 0 0; scroll-margin-top: 8.8rem; }
+.map-block h2 {
+  font-family: var(--font-display);
+  font-size: 1.45rem;
+  margin: 0 0 .55rem;
+  color: var(--azure-deep);
+}
+.map-toolbar { border: 1px solid var(--rule); border-bottom: 0; border-radius: 14px 14px 0 0; }
 .map-stage {
   position: relative;
-  min-height: calc(100vh - 7rem);
+  min-height: 420px;
   background: #d9e2ef;
+  border: 1px solid var(--rule);
+  border-radius: 0 0 14px 14px;
+  overflow: hidden;
 }
-.family-map { width: 100%; height: calc(100vh - 11rem); min-height: 420px; }
+.family-map { width: 100%; height: min(72vh, 680px); min-height: 420px; }
 .map-legend {
   margin: 0;
   padding: .55rem .8rem .7rem;
@@ -2687,8 +2689,7 @@ html.is-map-view .tree-app { min-height: calc(100vh - 8.5rem); }
   background: var(--surface);
   border-top: 1px solid var(--rule);
 }
-.tree-app.is-map .tree-stage { display: none; }
-.map-pin-wrap { background: none; border: 0; }
+.map-pin-wrap { background: none; border: 0; overflow: visible; }
 .map-pin {
   display: flex;
   align-items: center;
@@ -2721,7 +2722,13 @@ html.is-map-view .tree-app { min-height: calc(100vh - 8.5rem); }
   border-width: 3px;
 }
 .map-pin.is-dim { opacity: .34; }
+.map-pin.is-selected .map-pin-dot {
+  border-color: var(--azure);
+  box-shadow: 0 0 0 2px rgba(44, 79, 140, .22), 0 0 0 5px rgba(184, 151, 58, .5), 0 1px 4px rgba(28, 53, 104, .28);
+}
 .map-pin-label {
+  display: none;
+  pointer-events: none;
   max-width: 9.5rem;
   padding: .08rem .32rem;
   border-radius: 6px;
@@ -2735,6 +2742,8 @@ html.is-map-view .tree-app { min-height: calc(100vh - 8.5rem); }
   overflow: hidden;
   text-overflow: ellipsis;
 }
+.map-pin.is-labelled .map-pin-label,
+.map-pin.is-selected .map-pin-label { display: inline-block; }
 .map-tip {
   font-family: var(--font-ui);
   font-size: .78rem;
@@ -2747,4 +2756,5 @@ html.is-map-view .tree-app { min-height: calc(100vh - 8.5rem); }
   .family-map { height: 62vh; min-height: 320px; }
   .map-stage { min-height: auto; }
   .map-controls { width: 100%; }
+  .map-toolbar { border-radius: 12px 12px 0 0; }
 }

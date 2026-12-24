@@ -240,19 +240,20 @@
     const arms = opts.arms
       ? `<img class="map-pin-arms" src="${escapeHtml(opts.arms)}" alt="" width="16" height="18" />`
       : "";
-    const label = state.showLabels
-      ? `<span class="map-pin-label">${escapeHtml(opts.name)}</span>`
-      : "";
+    const label = `<span class="map-pin-label">${escapeHtml(opts.name)}</span>`;
     const shape = opts.kind === "name-tree" ? " is-name-tree" : "";
     const dim = opts.dim ? " is-dim" : "";
-    return `<div class="map-pin${shape}${dim}" style="--pin-fill:${fill};--pin-border:${border}">
+    const selected = opts.selected ? " is-selected" : "";
+    const labelled = state.showLabels || opts.selected ? " is-labelled" : "";
+    return `<div class="map-pin${shape}${dim}${selected}${labelled}" style="--pin-fill:${fill};--pin-border:${border}">
       <span class="map-pin-dot">${arms}</span>${label}
     </div>`;
   }
 
   function makeIcon(opts) {
-    const w = state.showLabels ? 176 : 32;
-    const h = state.showLabels ? 38 : 32;
+    const wide = state.showLabels || opts.selected;
+    const w = wide ? 176 : 32;
+    const h = wide ? 38 : 32;
     return L.divIcon({
       className: "map-pin-wrap",
       html: pinHtml(opts),
@@ -359,15 +360,46 @@
     });
   }
 
-  function openFamily(id) {
+  function treeStageVisible() {
+    const stage = document.getElementById("tree-viewport");
+    if (!stage) return true;
+    const rect = stage.getBoundingClientRect();
+    return rect.bottom > 96 && rect.top < window.innerHeight - 96;
+  }
+
+  function ensureTreeVisible() {
+    const stage = document.getElementById("tree-viewport");
+    if (!stage || treeStageVisible()) return;
+    stage.scrollIntoView({ block: "center", behavior: "smooth" });
+  }
+
+  function pinOffScreen(marker) {
+    if (!marker || !state.map) return true;
+    const bounds = state.map.getBounds();
+    return !bounds.pad(-0.12).contains(marker.getLatLng());
+  }
+
+  function panMapToPin(id, opts) {
+    const marker = state.markers.get(id);
+    if (!marker || !state.map) return;
+    const clustered = state.cluster && typeof state.cluster.getVisibleParent === "function"
+      && state.cluster.getVisibleParent(marker) !== marker;
+    if (clustered) {
+      revealMarker(id, Math.max(state.map.getZoom(), 12));
+      return;
+    }
+    if (opts && opts.onlyIfOffscreen && !pinOffScreen(marker)) return;
+    state.map.panTo(marker.getLatLng());
+  }
+
+  function openFamily(id, opts) {
     state.selectedId = id;
-    if (window.PingonTree && typeof PingonTree.select === "function") {
-      PingonTree.select(id);
+    if (!(opts && opts.fromTree) && window.PingonTree && typeof PingonTree.select === "function") {
+      PingonTree.select(id, { fromMap: true, highlight: true });
+      if (!(opts && opts.skipTreeScroll)) ensureTreeVisible();
     } else if (location.hash.replace(/^#/, "") !== id) {
       history.replaceState(null, "", `${location.pathname}${location.search}#${id}`);
     }
-    const marker = state.markers.get(id);
-    if (marker && state.map) state.map.panTo(marker.getLatLng());
     const drawer = document.getElementById("tree-drawer");
     const row = drawer && drawer.querySelector(".btn-row");
     if (row && !row.querySelector("[data-open-tree]")) {
@@ -378,7 +410,6 @@
       btn.textContent = tr("Voir la fiche sur l’arbre", "See the card on the tree");
       btn.addEventListener("click", (ev) => {
         ev.preventDefault();
-        setViewMode("tree");
         if (window.PingonTree && typeof PingonTree.open === "function") PingonTree.open(id);
         if (window.PingonTree && typeof PingonTree.panTo === "function") {
           PingonTree.panTo(id, 0.9);
@@ -390,7 +421,7 @@
   }
 
   function openNotice(id) {
-    state.selectedId = id;
+    state.selectedId = `nom-${id}`;
     const drawer = document.getElementById("tree-drawer");
     const notice = state.notices[id];
     if (!drawer || !notice) return;
@@ -412,6 +443,103 @@
     if (location.hash.replace(/^#/, "") !== `nom-${id}`) {
       history.replaceState(null, "", `${location.pathname}${location.search}#nom-${id}`);
     }
+    if (window.PingonNameTree && typeof PingonNameTree.select === "function") {
+      PingonNameTree.select(id);
+    }
+  }
+
+  function markerLook(item, selected) {
+    let fill = NAME_TREE_COLOR;
+    let border = darken(NAME_TREE_COLOR, 40);
+    let arms = "";
+    let dim = false;
+    if (item.kind === "family") {
+      const meta = branchMeta(item.person.branch);
+      fill = meta.color || "#5a675f";
+      border = item.person.arms && item.person.arms.length ? "#c9a227" : darken(fill, 46);
+      arms = armsSrc(item.person);
+      dim = personDimmed(item.person);
+    }
+    return {
+      fill,
+      border,
+      arms,
+      name: item.name,
+      kind: item.kind,
+      dim,
+      selected: !!selected,
+    };
+  }
+
+  function refreshMarkerIcon(marker) {
+    if (!marker || !marker._pingon) return;
+    const selected = state.selectedId === marker._pingon.id;
+    marker.setIcon(makeIcon(markerLook(marker._pingon, selected)));
+    marker.setZIndexOffset(selected ? 1200 : 0);
+  }
+
+  function paintSelection() {
+    state.markers.forEach((marker) => {
+      const item = marker._pingon;
+      if (!item) return;
+      const selected = state.selectedId === item.id;
+      const needsWide = state.showLabels || selected;
+      const icon = marker.options.icon;
+      const size = icon && icon.options && icon.options.iconSize;
+      const isWide = !!(size && size[0] > 40);
+      const el = marker.getElement();
+      const pin = el && el.querySelector(".map-pin");
+      if (isWide !== needsWide || !pin) {
+        marker.setIcon(makeIcon(markerLook(item, selected)));
+      } else {
+        pin.classList.toggle("is-selected", selected);
+        pin.classList.toggle("is-labelled", needsWide);
+      }
+      marker.setZIndexOffset(selected ? 1200 : 0);
+    });
+  }
+
+  function restoreFocus() {
+    paintSelection();
+    if (state.hoverId && state.markers.has(state.hoverId)) {
+      const hovered = state.markers.get(state.hoverId);
+      drawLines(state.hoverId);
+      if (hovered) hovered.openTooltip();
+      return;
+    }
+    if (state.selectedId && state.markers.has(state.selectedId)) {
+      const marker = state.markers.get(state.selectedId);
+      drawLines(state.selectedId);
+      if (marker) marker.openTooltip();
+      return;
+    }
+    clearLines();
+  }
+
+  function selectPin(item, opts) {
+    const previous = state.selectedId;
+    if (item.kind === "family") openFamily(item.id, opts);
+    else openNotice(item.noticeId);
+    state.selectedId = item.id;
+    if (previous && previous !== item.id) {
+      const old = state.markers.get(previous);
+      if (old) old.closeTooltip();
+    }
+    restoreFocus();
+    panMapToPin(item.id, opts);
+  }
+
+  function clearSelection(fromTree) {
+    const previous = state.selectedId;
+    state.selectedId = null;
+    if (previous) {
+      const marker = state.markers.get(previous);
+      if (marker && state.hoverId !== previous) marker.closeTooltip();
+    }
+    restoreFocus();
+    if (!fromTree && window.PingonTree && typeof PingonTree.clearSelection === "function") {
+      PingonTree.clearSelection(true);
+    }
   }
 
   function bindMarker(marker, item) {
@@ -428,12 +556,11 @@
     });
     marker.on("mouseout", () => {
       if (state.hoverId === item.id) state.hoverId = null;
-      if (state.selectedId !== item.id) clearLines();
+      restoreFocus();
     });
-    marker.on("click", () => {
-      if (item.kind === "family") openFamily(item.id);
-      else openNotice(item.noticeId);
-      drawLines(item.id);
+    marker.on("click", (ev) => {
+      if (ev && ev.originalEvent) L.DomEvent.stop(ev.originalEvent);
+      selectPin(item);
     });
   }
 
@@ -490,26 +617,8 @@
           group.length,
           state.map ? state.map.getZoom() : 6
         );
-        let fill = NAME_TREE_COLOR;
-        let border = darken(NAME_TREE_COLOR, 40);
-        let arms = "";
-        let dim = false;
-        if (item.kind === "family") {
-          const meta = branchMeta(item.person.branch);
-          fill = meta.color || "#5a675f";
-          border = item.person.arms && item.person.arms.length ? "#c9a227" : darken(fill, 46);
-          arms = armsSrc(item.person);
-          dim = personDimmed(item.person);
-        }
         const marker = L.marker([lat, lon], {
-          icon: makeIcon({
-            fill,
-            border,
-            arms,
-            name: item.name,
-            kind: item.kind,
-            dim,
-          }),
+          icon: makeIcon(markerLook(item, state.selectedId === item.id)),
           title: item.name,
           keyboard: true,
           riseOnHover: true,
@@ -536,6 +645,7 @@
         `${familyCount} cards · ${nameCount} name-tree notices`
       );
     }
+    restoreFocus();
   }
 
   function inHouseView(latlng) {
@@ -571,55 +681,30 @@
     return true;
   }
 
+  function wantsMapLanding() {
+    return new URLSearchParams(location.search).get("view") === "map" || location.hash === "#carte";
+  }
+
+  function landOnMap() {
+    const target = document.getElementById("carte") || document.getElementById("map-viewport");
+    if (target) target.scrollIntoView({ block: "start" });
+  }
+
   function focusHash() {
     const hash = location.hash.replace(/^#/, "");
-    if (!hash || !state.map || !state.markers.has(hash)) return false;
+    if (!hash || hash === "carte" || !state.map || !state.markers.has(hash)) return false;
+    const marker = state.markers.get(hash);
+    if (marker && marker._pingon) {
+      selectPin(marker._pingon, {
+        fromTree: false,
+        skipTreeScroll: wantsMapLanding(),
+        onlyIfOffscreen: false,
+      });
+    }
     return revealMarker(hash, 12);
   }
 
-  function setViewMode(mode) {
-    const app = document.getElementById("tree-app");
-    const treeStage = document.getElementById("tree-viewport");
-    const mapStage = document.getElementById("map-viewport");
-    const treeOnly = document.querySelectorAll("[data-tree-only]");
-    const mapOnly = document.querySelectorAll("[data-map-only]");
-    const onMap = mode === "map";
-    if (!onMap) window.dispatchEvent(new CustomEvent("pingon-show-tree"));
-    if (app) app.classList.toggle("is-map", onMap);
-    document.body.classList.toggle("is-map-view", onMap);
-    if (treeStage) treeStage.hidden = onMap;
-    if (mapStage) mapStage.hidden = !onMap;
-    if (treeStage) treeStage.hidden = onMap;
-    treeOnly.forEach((el) => {
-      el.hidden = onMap;
-    });
-    mapOnly.forEach((el) => {
-      el.hidden = !onMap;
-    });
-    document.querySelectorAll("[data-view-tab]").forEach((btn) => {
-      btn.setAttribute("aria-pressed", String(btn.getAttribute("data-view-tab") === mode));
-    });
-    const url = new URL(location.href);
-    if (onMap) url.searchParams.set("view", "map");
-    else url.searchParams.delete("view");
-    history.replaceState(null, "", url.pathname + url.search + url.hash);
-    if (onMap && state.map) {
-      setTimeout(() => {
-        state.map.invalidateSize();
-        const hash = location.hash.replace(/^#/, "");
-        focusHash();
-      }, 180);
-    }
-  }
-
-  function currentView() {
-    return new URLSearchParams(location.search).get("view") === "map" ? "map" : "tree";
-  }
-
   function bindUi() {
-    document.querySelectorAll("[data-view-tab]").forEach((btn) => {
-      btn.addEventListener("click", () => setViewMode(btn.getAttribute("data-view-tab")));
-    });
     document.getElementById("map-pins-only")?.addEventListener("click", () => {
       state.showLabels = false;
       syncOptionChips();
@@ -650,7 +735,7 @@
     });
     document.getElementById("map-fit")?.addEventListener("click", () => fitVisible(true));
     document.getElementById("tree-search")?.addEventListener("input", () => {
-      if (currentView() !== "map" || !state.family) return;
+      if (!state.family) return;
       const query = (document.getElementById("tree-search").value || "").trim().toLowerCase();
       if (!query) return;
       const hit = (state.family.people || []).find((person) =>
@@ -664,13 +749,30 @@
     });
     window.addEventListener("pingon-tree-ready", () => {
       rebuildMarkers();
-      if (currentView() === "map") focusHash();
+      const selected = window.PingonTree && typeof PingonTree.selected === "function" ? PingonTree.selected() : null;
+      if (selected && state.markers.has(selected) && !state.selectedId) {
+        const marker = state.markers.get(selected);
+        if (marker && marker._pingon) selectPin(marker._pingon, { fromTree: true, onlyIfOffscreen: true });
+      }
+      if (wantsMapLanding()) {
+        landOnMap();
+        focusHash();
+      }
     });
     window.addEventListener("pingon-tree-filter", () => rebuildMarkers());
+    window.addEventListener("pingon-person-select", (ev) => {
+      const id = ev.detail && ev.detail.id;
+      if (!id || !state.markers.has(id)) return;
+      const marker = state.markers.get(id);
+      if (marker && marker._pingon) selectPin(marker._pingon, { fromTree: true, onlyIfOffscreen: true });
+    });
+    window.addEventListener("pingon-selection-clear", (ev) => {
+      if (ev.detail && ev.detail.source === "tree") clearSelection(true);
+    });
     window.addEventListener("hashchange", () => {
       const hash = location.hash.replace(/^#/, "");
-      if (currentView() !== "map" || !hash) return;
-      if (state.markers.has(hash)) revealMarker(hash, 12);
+      if (hash === "carte" || wantsMapLanding()) landOnMap();
+      if (hash && state.markers.has(hash)) focusHash();
     });
   }
 
@@ -709,13 +811,6 @@
         dash: edge.getAttribute("stroke-dasharray") || "",
       });
     });
-    if (currentView() === "map") {
-      const treeStage = document.getElementById("tree-viewport");
-      const mapStage = document.getElementById("map-viewport");
-      if (treeStage) treeStage.hidden = true;
-      if (mapStage) mapStage.hidden = false;
-      document.getElementById("tree-app")?.classList.add("is-map");
-    }
     state.map = L.map(mapHost, { scrollWheelZoom: true, tap: true }).setView([45.6, 6.0], 6);
     L.tileLayer("https://{s}.tile.openstreetmap.org/{z}/{x}/{y}.png", {
       maxZoom: 18,
@@ -736,25 +831,43 @@
         : L.layerGroup();
     state.map.addLayer(state.cluster);
     state.map.on("zoomend", applyMarkerOffsets);
+    state.map.on("click", (ev) => {
+      const target = ev.originalEvent && ev.originalEvent.target;
+      if (target && typeof target.closest === "function") {
+        if (target.closest(".leaflet-marker-icon, .leaflet-marker-shadow, .marker-cluster, .map-pin, .leaflet-tooltip, .leaflet-popup")) {
+          return;
+        }
+      }
+      clearSelection(false);
+    });
     bindUi();
     syncOptionChips();
     rebuildMarkers();
-    setViewMode(currentView());
+    const already = window.PingonTree && typeof PingonTree.selected === "function" ? PingonTree.selected() : null;
+    if (already && state.markers.has(already)) {
+      const marker = state.markers.get(already);
+      if (marker && marker._pingon) selectPin(marker._pingon, { fromTree: true, onlyIfOffscreen: true });
+    }
     setTimeout(() => {
       if (!state.map) return;
       state.map.invalidateSize();
+      if (wantsMapLanding()) landOnMap();
       if (!focusHash()) fitVisible(false);
     }, 220);
     window.PingonMap = {
       rebuild: rebuildMarkers,
       focus: (id) => {
-        setViewMode("map");
+        landOnMap();
+        const marker = state.markers.get(id);
+        if (marker && marker._pingon) selectPin(marker._pingon, { onlyIfOffscreen: false });
         revealMarker(id, 14);
       },
       counts: () => ({
         family: [...state.markers.values()].filter((m) => m._pingon.kind === "family").length,
         nameTree: [...state.markers.values()].filter((m) => m._pingon.kind === "name-tree").length,
       }),
+      selected: () => state.selectedId,
+      lineCount: () => (state.lineLayer ? state.lineLayer.getLayers().length : 0),
     };
   }
 

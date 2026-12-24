@@ -168,6 +168,8 @@
   let treePaintRaf = null;
   /** After the first card click, quiet non-neighbours on selection. */
   let neighbourFocusActive = false;
+  let selectionCleared = false;
+  let syncingFromMap = false;
   /** @type {Record<string, any>} */
   let geom = {};
 
@@ -2155,7 +2157,9 @@ if (!hit || !hit.href) return label;
           ? `${peopleCount} people · ${jalons} gaps`
           : `${peopleCount} personnes · ${jalons} jalons`
       );
-      if (selectedId) selectPerson(selectedId, false);
+      if (selectionCleared) {
+        /* Empty click keeps the tree without a selected card. */
+      } else if (selectedId) selectPerson(selectedId, false);
       else if (byId["henry-aix-1225"]) selectPerson("henry-aix-1225", false);
       paintNeighbourHighlight(selectedId);
     };
@@ -2214,6 +2218,18 @@ if (!hit || !hit.href) return label;
     });
     /* Card being read stays above crossing lines. */
     raiseSelectedNode();
+  }
+
+  function clearSelection(fromMap) {
+    selectionCleared = true;
+    selectedId = null;
+    clearTreeFocus();
+    if (drawer) {
+      drawer.innerHTML = `<p class="empty">${escapeHtml(tr("Cliquez une fiche pour en lire la notice."))}</p>`;
+    }
+    if (!fromMap) {
+      window.dispatchEvent(new CustomEvent("pingon-selection-clear", { detail: { source: "tree" } }));
+    }
   }
 
   function eventLine(mark, value, extra) {
@@ -2373,6 +2389,7 @@ if (!hit || !hit.href) return label;
   }
 
   function selectBridge(bridge, scrollDrawer) {
+    selectionCleared = false;
     selectedId = bridge.id;
     if (location.hash.replace(/^#/, "") !== bridge.id) history.replaceState(null, "", `${location.pathname}${location.search}#${bridge.id}`);
     if (scrollDrawer) neighbourFocusActive = true;
@@ -2422,6 +2439,9 @@ if (!hit || !hit.href) return label;
       });
     });
     if (scrollDrawer) drawer.focus?.();
+    if (!syncingFromMap) {
+      window.dispatchEvent(new CustomEvent("pingon-person-select", { detail: { id: bridge.id, source: "tree" } }));
+    }
   }
 
   function markLine(person) {
@@ -2452,6 +2472,7 @@ if (!hit || !hit.href) return label;
     }
     const p = byId[id];
     if (!p) return;
+    selectionCleared = false;
     selectedId = id;
     if (location.hash.replace(/^#/, "") !== id) history.replaceState(null, "", `${location.pathname}${location.search}#${id}`);
     if (scrollDrawer) neighbourFocusActive = true;
@@ -2626,6 +2647,9 @@ if (!hit || !hit.href) return label;
       });
     });
     if (scrollDrawer) drawer.focus?.();
+    if (!syncingFromMap) {
+      window.dispatchEvent(new CustomEvent("pingon-person-select", { detail: { id, source: "tree" } }));
+    }
   }
 
   async function init() {
@@ -2650,19 +2674,8 @@ if (!hit || !hit.href) return label;
       const hashed = hash && (byId[hash] || (data.bridges || []).some((bridge) => bridge.id === hash));
       selectedId = hashed ? hash : "henry-aix-1225";
       if (hashed && (MERGED[asked] || location.search.includes("person="))) history.replaceState(null, "", `${location.pathname}${location.search}#${hash}`);
-      const mapView = new URLSearchParams(location.search).get("view") === "map";
-      if (mapView) {
-        if (byId[selectedId] || (data.bridges || []).some((bridge) => bridge.id === selectedId)) {
-          selectPerson(selectedId, false);
-        }
-      } else {
-        renderTree();
-        requestAnimationFrame(() => panTo(selectedId, 0.55));
-      }
-      window.addEventListener("pingon-show-tree", () => {
-        renderTree();
-        requestAnimationFrame(() => panTo(selectedId || "henry-aix-1225", 0.55));
-      });
+      renderTree();
+      requestAnimationFrame(() => panTo(selectedId, 0.55));
       window.PingonTree = {
         panTo,
         animatePanTo,
@@ -2677,7 +2690,15 @@ if (!hit || !hit.href) return label;
         findSpineEdge,
         setSpineLineMode,
         spine: () => SPINE.slice(),
-        select: (id) => selectPerson(id, false),
+        select: (id, opts) => {
+          const fromMap = !!(opts && opts.fromMap);
+          syncingFromMap = fromMap;
+          selectPerson(id, fromMap || !!(opts && opts.highlight));
+          syncingFromMap = false;
+          if (fromMap) panTo(id, Math.max(view.scale, 0.9));
+        },
+        selected: () => selectedId,
+        clearSelection: (fromMap) => clearSelection(!!fromMap),
         clearTreeFocus,
         fit: () => fitIds(null, 0.95),
         fitIds: (ids, maxScale) => fitIds(ids, maxScale),
@@ -2810,10 +2831,9 @@ if (!hit || !hit.href) return label;
       enableBranchGroup(byId[id].branch);
       renderChips();
     }
-    const mapView = new URLSearchParams(location.search).get("view") === "map";
-    if (!mapView) renderTree();
+    renderTree();
     selectPerson(id, true);
-    if (!mapView) panTo(id, Math.max(view.scale, 0.9));
+    panTo(id, Math.max(view.scale, 0.9));
   });
 
   if (viewport) {
@@ -2894,7 +2914,7 @@ if (!hit || !hit.href) return label;
         panStart = null;
         viewport.classList.remove("is-panning");
         viewport.classList.remove("is-pinching");
-        if (clearFocus) clearTreeFocus();
+        if (clearFocus) clearSelection(false);
       }
     };
     // Window-level so a tap that starts on a card still clears the pointer map.
