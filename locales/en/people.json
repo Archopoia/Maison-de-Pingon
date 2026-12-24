@@ -545,7 +545,7 @@
     },
     "dauphine-piconis": {
       "label": "Piconis of the Dauphiné",
-      "note": "Johannes Piconis around 1095 at Saint-Martin-le-Vinoux; Flurimondo Piconis, sacristan at Grenoble in 1390. Continuity of the form Piconis around Grenoble. Onomastic father Pico; Master Jean Piconis at Valence (1332); Luppon Pichonis; Bégon / Begonis forms at Embrun, Saint-Amans and Aspres."
+      "note": "Johannes Piconis about 1100, chabanaria in the fief of Jarento de Balma, after the tenants of Genevrea (Le Genevrey, Vif); Flurimondo Piconis, sacristan at Grenoble in 1390. Parallels of the form Piconis around Grenoble, with no established filiation. Pico, a possible father read in the genitive; Master Jean Piconis at Valence (1332); Luppon Pichonis; Bégon / Begonis forms at Embrun, Saint-Amans and Aspres."
     },
     "binningi-begnins": {
       "label": "Binningi and nobles of Begnins",
@@ -585,7 +585,7 @@
     },
     "piemont-pinzonus": {
       "label": "Piedmont · Pinzonus and Pingono",
-      "note": "Johannes Piconus at Pinerolo (1183), Michael Pinzonus and Ballada Pinzonus/Pinconus at Chieri (1192–1273), Bonacursus de Pingono and Iulianus filius quondam Pingoni at Novara (1246). The same country where Jacques, son of Henry, settled in 1275."
+      "note": "Johannes Pango, or Pangus in the index, witness at Ovorio (1133); Johannes Piconus at Pinerolo (1183); Michael Pinzonus and Ballada Pinzonus/Pinconus at Chieri (1192–1273); Bonacursus de Pingono and Iulianus filius quondam Pingoni at Novara (1246). The same country where Jacques, son of Henry, settled in 1275. Spelling parallels, with no established filiation."
     }
   },
   "_groups": {
@@ -1234,8 +1234,8 @@
   },
   "johannes-piconis-grenoble-1095": {
     "occupation": "Tenant (chabanaria, cartulary of Saint-Hugues)",
-    "summary": "In cartulary B of Saint-Hugues of Grenoble (no. XXXV, p. 111, immediately before an act of 1094-1095), the “Chabanaria Johannis Piconis” stands in the parish of Saint-Martin-le-Vinoux. This attestation opens the Dauphiné presence of the form Piconis nearly three centuries before Flurimondo Piconis (1390). The genitive Piconis lets one read behind him a father Pico or Picon, whom Marion’s index records. The form then crosses the Dauphiné: Luppon Pichonis, sergeant at Saint-Marcellin (1329), Master Jean Piconis, arbitrator at Saint-Félix de Valence (1332), then Flurimondo Piconis, sacristan at Grenoble (1390). The corridor Saint-Martin-le-Vinoux, Saint-Marcellin, Valence, Saint-Paul-Trois-Châteaux points toward Aix, where the acts write de Picono, de Pigone and de Pigono, and toward Henry de Pingon.",
-    "dateNote": "Cartularies of Saint-Hugues of Grenoble, Cartularium B, no. XXXV, p. 111."
+    "summary": "About 1100, cartulary B of Saint-Hugues of Grenoble (no. XXXV, pp. 110-111) records, in the fief of Jarento de Balma, the dues of a chabanaria: “Chabanaria Johannis Piconis dat IIIIor sextarios avene, et IIas fogacias, et III capones, et caponem ad XLmam, et boxiam, et propter alios census XX et III denarios.” The mention comes at the end of the act, after the men who dwell at Genevrea. Marion’s geographical index reads Genevrea as Le Genevrey, commune of Vif. The parish of Saint-Martin-le-Vinoux is named, in this act, only for a vineyard that belonged to Esmidone Bello. The act does not name the parish of Johannes. The next act, no. XXXVI, is dated 1094 or 1095.\n\nThe name index prints “Pics (Johannes), XXXV B.” The genitive Piconis can be read as a patronymic, or as a byname already fixed; no act names the father. The same form Piconis appears later in the Dauphiné, with Luppon Pichonis (1329), Master Jean Piconis (1332) and Flurimondo Piconis (1390): spelling parallels, with no act that ties them to Johannes. Across the Alps, the witness of 1133 is printed “iohannis pango” at Ovorio, and Johannes Piconus is a monk at Pinerolo in 1183. In 1247, Vuillermus de Pinco witnesses at Saint-Hugon. None of these acts states a kinship.",
+    "dateNote": "Cartularies of Saint-Hugues of Grenoble, cartulary B, no. XXXV, pp. 110-111. The edition dates the act “Circa 1100” and notes a duplicate in cartulary C, no. LV."
   },
   "guilielmus-beggo-biella-1230": {
     "occupation": "Episcopal witness",
@@ -1249,7 +1249,7 @@
   },
   "flurimondo-piconis-grenoble-1390": {
     "occupation": "Sacristan (Dominicans of Grenoble)",
-    "summary": "On 16 June 1390, “dom. Flurimondo Piconis, sacrista” (indexed Flurimundus Piconis) appears as witness at the chapter of the Dominican convent of Grenoble. Dauphiné continuity of the form Piconis, three centuries after Johannes Piconis near Saint-Martin-le-Vinoux. He continues Master Jean Piconis of Valence (1332) and Johannes Piconis of Saint-Martin-le-Vinoux (c. 1095). The form Piconis thus holds three centuries in the Dauphiné, on the road that leads toward Aix.",
+    "summary": "On 16 June 1390, “dom. Flurimondo Piconis, sacrista” (indexed Flurimundus Piconis) appears as a witness at the chapter of the Dominican convent of Grenoble. He bears the same form Piconis as Johannes, named about 1100 in the fief of Jarento de Balma, and as Master Jean Piconis of Valence (1332). No act links these three men.",
     "dateNote": "Necrology and cartulary of the Dominicans of Grenoble (Chevalier, 1870), p. 70: « dom. Flurimondo Piconis, sacrista »."
   },
   "guy-de-picons-rochefort": {
@@ -1407,7 +1407,7 @@
   },
   "vuillermus-pinco-1247": {
     "occupation": "Witness among the conventus of Saint-Hugon",
-    "summary": "In May 1247, Vuillermus de Pinco appears among the witnesses of the conventus of the charterhouse of Saint-Hugon, when Jean d’Arvillars confirms and increases the gifts of his ancestors to the Carthusians (Mémoires de l’Académie de Savoie, 2nd series, vol. XI, 1869, no. 42, p. 421). The list mixes religious and laymen; his status is not stated. This is a spelling with c, in Savoy, in the lifetime of Henry of Aix. No act attaches him to the house of Pingon.",
+    "summary": "In May 1247, Vuillermus de Pinco appears among the witnesses of the conventus of the charterhouse of Saint-Hugon, when Jean d’Arvillars confirms and increases the gifts of his ancestors to the Carthusians (Mémoires de l’Académie de Savoie, 2nd series, vol. XI, 1869, no. 42, p. 421). The list mixes religious and laymen; his status is not stated.\n\nThis is a spelling with c, in Savoy, in the lifetime of Henry of Aix. No act attaches him to the house of Pingon, nor to Johannes Piconis, whose chabanaria is named about 1100 in the fief of Jarento de Balma.",
     "dateNote": "Cartulary of Saint-Hugon, no. 42; Mémoires Acad. Savoie, 2nd ser., vol. XI, 1869, p. 421."
   },
   "guillelmus-picono-1256": {
@@ -1457,13 +1457,13 @@
     "summary": "Bernat Picon (Pitone), royal notary, is confirmed in January 1351 and in June 1358 for the writing office of the baillie of Monpazier (Gascon Rolls C61/70). A regional namesake of the form Picon, collated beside the lords of Picon and Grimoardus de Pigon."
   },
   "pico-picon-1055": {
-    "occupation": "Onomastic father of Johannes Piconis",
-    "summary": "Pico, or Picon, is the father that the patronymic genitive Piconis lets one read behind Johannes Piconis. He opens the Dauphiné branch of the name, a generation before the chabanaria of Saint-Martin-le-Vinoux, and points toward the Aix forms de Picono / de Pigone and toward Henry de Pingon.",
-    "dateNote": "Father inferred from the patronymic Piconis."
+    "occupation": "Possible father, read in the genitive Piconis",
+    "summary": "Pico, or Picon, is the name that the genitive Piconis can make one read behind Johannes Piconis. This reading remains a hypothesis: the genitive may also be a byname already fixed, and no act names the father. The card stays on the tree as an onomastic parallel, one generation before the chabanaria of the fief of Jarento de Balma, about 1100.",
+    "dateNote": "Possible father, read in the genitive Piconis. No act names him."
   },
   "jean-piconis-valence-1332": {
     "occupation": "Jurisconsult; arbitrator (Léoncel / Saint-Félix)",
-    "summary": "Master Jean Piconis, jurisconsult, is on 26 April 1332 the third arbitrator between the abbot of Léoncel and the prior of Saint-Félix de Valence (Ulysse Chevalier, Regeste dauphinois vol. V, no. 25530). Continuity of the form Piconis from Johannes of Saint-Martin-le-Vinoux (c. 1095) to Flurimondo Piconis of Grenoble (1390), on the Dauphiné corridor that also leads toward Aix."
+    "summary": "Master Jean Piconis, jurisconsult, is on 26 April 1332 the third arbitrator between the abbot of Léoncel and the prior of Saint-Félix de Valence (Ulysse Chevalier, Regeste dauphinois vol. V, no. 25530). He bears the same form Piconis as Johannes, named about 1100 in the fief of Jarento de Balma, and as Flurimondo, sacristan at Grenoble in 1390. These acts do not state a filiation."
   },
   "luppon-pichonis-1329": {
     "occupation": "Sergeant royal",
@@ -2619,8 +2619,8 @@
   },
   "johannes-piconus-pinerolo-1183": {
     "occupation": "Benedictine monk (Santa Maria di Pinerolo)",
-    "summary": "In 1183 Johannes Piconus is among the five monk witnesses of Guillaume Carros’s gift to the abbey of Pinerolo. Nine years before Michael Pinzonus at Chieri, he anchors the form Piconus in Piedmont, on the road to Turin and Chieri, where Jacques de Pingon, son of Henry, will settle in 1275.",
-    "dateNote": "BSSS vol. III, doc. L, p. 223."
+    "summary": "In 1183, Johannes Piconus is among the five monk witnesses of a gift by Vilielmus Carros to the abbey of Santa Maria di Pinerolo (BSSS vol. III, doc. L, p. 238). The volume index points to page 223; the charter is read on page 238. Nine years before Michael Pinzonus at Chieri, he bears the form Piconus in Piedmont. The same forename and a neighbouring form appear about 1100 in Johannes Piconis, in the fief of Jarento de Balma: an onomastic parallel, with no act of kinship.",
+    "dateNote": "BSSS vol. III, doc. L, p. 238. The index of the same volume prints “Piconus Johannes, 1183. 223.”"
   },
   "michael-pinzonus-chieri-1192": {
     "occupation": "Sworn man of the commune of Chieri",
@@ -3135,5 +3135,10 @@
       "label": "Pinzonus at Chieri",
       "source": "Michael Pinzonus, juror of Chieri (1192–1199); Ballada Pinzonus, councillor of Chieri (1273); same forms Pinzonus / Pinconus."
     }
+  },
+  "johannes-pango-ovorio-1133": {
+    "occupation": "Witness of a sale to the canonica of Rivalta",
+    "dateNote": "BSSS vol. III, doc. XXII, pp. 198-199. The act is dated 2 January 1133. The index of the same volume prints “Pangus Johannes, 1153. 199.” and dates Ouorium to 1153.",
+    "summary": "On 2 January 1133, at Ovorio, Uberto and Mabilia sell a property to the canonica of Saint Peter of Rivalta. Among the witnesses, the edition prints “iohannis pango”. The index of the same volume places this witness under Johannes, with the form “Pango”, and also prints “Pangus Johannes, 1153. 199.” The place there is “Ouorium”, dated 1153. The page of the act and the index therefore give neither the same form nor the same year. The manuscript has not been seen: one cannot say whether either reading departs from the original.\n\nNo act links this witness to Johannes Piconis, named about 1100 in the fief of Jarento de Balma, nor to Johannes Piconus, monk at Pinerolo in 1183, nor to the house of Pingon. The form remains an onomastic parallel, in a region neighbouring the Dauphiné."
   }
 }
