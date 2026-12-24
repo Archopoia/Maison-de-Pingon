@@ -4226,5 +4226,15 @@
   "Écu « branche cadette », avec la brisure.": "Shield “branche cadette”, with the difference.",
   "Bandeau décoratif en tête de Hic vita mea.": "Decorative headpiece at the start of Hic vita mea.",
   "Lettrine Q de Hic vita mea.": "Decorated initial Q of Hic vita mea.",
-  "Fleuron à la fin de la Vie.": "Tail ornament at the end of the Life."
+  "Fleuron à la fin de la Vie.": "Tail ornament at the end of the Life.",
+  "Carte": "Map",
+  "Épingles": "Pins",
+  "Épingles et noms": "Pins and names",
+  "Arbre familial": "Family tree",
+  "Arbre du nom": "Name tree",
+  "Les deux": "Both",
+  "Ajuster la carte": "Fit the map",
+  "Une épingle par fiche, au lieu le plus précis que les sources permettent. Le fond et le bord suivent la branche. Les armes paraissent dans l’épingle quand la fiche les porte. Les notices de l’arbre du nom ont un contour losangé. Au survol, le nom s’affiche et les liens directs se dessinent comme sur l’arbre.": "One pin per card, at the most precise place the sources allow. Fill and border follow the branch. Arms appear inside the pin when the card carries them. Name-tree notices have a diamond outline. On hover, the name appears and the direct links are drawn as on the tree.",
+  "Les dates sont celles des pièces. On saisit le fond pour se déplacer ; la molette, les boutons, ou un pincement à deux doigts règlent le zoom. Chaque nom ouvre sa notice. La <a href=\"arbre.html?view=map\">carte</a> pose une épingle par fiche, au lieu retenu. La lignée d’Aranc se lit dans l’<a href=\"monographie.html#ponts-aranc\">histoire</a>. <a href=\"https://www.skills.sh/phillips-jon/note-taking-skills/family-history-notes\">Comment tenir les dates d’une famille</a>. <a href=\"https://www.skills.sh/zebbern/claude-code-guide/timeline-builder\">Comment ranger les générations</a>.": "The dates are those of the documents. Grab the background to move; the scroll wheel, the buttons, or a two-finger pinch control the zoom. Each name opens its notice. The <a href=\"arbre.html?view=map\">map</a> places one pin per card, at the chosen place. The Aranc line is read in the <a href=\"monographie.html#ponts-aranc\">history</a>. <a href=\"https://www.skills.sh/phillips-jon/note-taking-skills/family-history-notes\">How to keep a family’s dates</a>. <a href=\"https://www.skills.sh/zebbern/claude-code-guide/timeline-builder\">How to arrange the generations</a>.",
+  "Les notices de cet arbre ont aussi leur épingle sur la <a href=\"arbre.html?view=map\">carte de la maison</a>.": "The notices of this tree also have their pin on the <a href=\"arbre.html?view=map\">map of the house</a>."
 }

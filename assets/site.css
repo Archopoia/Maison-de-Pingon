@@ -2644,3 +2644,90 @@ main > h3,
   stroke-width: 4.2;
   opacity: 1;
 }
+
+/* --- Carte de la maison --- */
+.view-tabs { margin: 0 0 .55rem; }
+body.is-map-view .hero,
+html.is-map-view .hero { display: none; }
+body.is-map-view .tree-app,
+html.is-map-view .tree-app { min-height: calc(100vh - 8.5rem); }
+.tree-stage[hidden],
+.map-stage[hidden],
+[data-tree-only][hidden],
+[data-map-only][hidden] { display: none !important; }
+.map-stage {
+  position: relative;
+  min-height: calc(100vh - 7rem);
+  background: #d9e2ef;
+}
+.family-map { width: 100%; height: calc(100vh - 11rem); min-height: 420px; }
+.map-legend {
+  margin: 0;
+  padding: .55rem .8rem .7rem;
+  font-family: var(--font-ui);
+  font-size: .78rem;
+  color: var(--muted);
+  background: var(--surface);
+  border-top: 1px solid var(--rule);
+}
+.tree-app.is-map .tree-stage { display: none; }
+.map-pin-wrap { background: none; border: 0; }
+.map-pin {
+  display: flex;
+  align-items: center;
+  gap: .28rem;
+  pointer-events: auto;
+}
+.map-pin-dot {
+  width: 30px;
+  height: 30px;
+  border-radius: 50% 50% 50% 0;
+  transform: rotate(-45deg);
+  background: var(--pin-fill, #2c4f8c);
+  border: 2.5px solid var(--pin-border, #1c3568);
+  box-shadow: 0 1px 4px rgba(28, 53, 104, .28);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.map-pin-arms {
+  width: 16px;
+  height: 18px;
+  object-fit: contain;
+  transform: rotate(45deg);
+  pointer-events: none;
+}
+.map-pin.is-name-tree .map-pin-dot {
+  border-radius: 4px;
+  transform: rotate(45deg);
+  background: #f7f1e4;
+  border-width: 3px;
+}
+.map-pin.is-dim { opacity: .34; }
+.map-pin-label {
+  max-width: 9.5rem;
+  padding: .08rem .32rem;
+  border-radius: 6px;
+  background: rgba(247, 248, 252, .94);
+  border: 1px solid var(--rule);
+  color: var(--ink);
+  font-family: var(--font-ui);
+  font-size: .68rem;
+  line-height: 1.2;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.map-tip {
+  font-family: var(--font-ui);
+  font-size: .78rem;
+  line-height: 1.35;
+}
+.map-tip strong, .map-tip span { display: block; }
+.map-tip-dates { color: var(--muted); }
+.leaflet-container { font-family: var(--font-ui); }
+@media (max-width: 920px) {
+  .family-map { height: 62vh; min-height: 320px; }
+  .map-stage { min-height: auto; }
+  .map-controls { width: 100%; }
+}

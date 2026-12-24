@@ -7548,5 +7548,15 @@
   "Écu « branche cadette », avec la brisure.": "843d92eced35b1de",
   "Bandeau décoratif en tête de Hic vita mea.": "976e67185478d01b",
   "Lettrine Q de Hic vita mea.": "311c4c8d8b5a980e",
-  "Fleuron à la fin de la Vie.": "644114a323bb171e"
+  "Fleuron à la fin de la Vie.": "644114a323bb171e",
+  "Carte": "8ae5253303843daf",
+  "Épingles": "bfee133339d51073",
+  "Épingles et noms": "e25e16e0bf6f85b8",
+  "Arbre familial": "495dd6e74394db34",
+  "Arbre du nom": "82f2dfd71081bda8",
+  "Les deux": "a4f7b73e6cf7d291",
+  "Ajuster la carte": "09ba55f1ae788a1d",
+  "Une épingle par fiche, au lieu le plus précis que les sources permettent. Le fond et le bord suivent la branche. Les armes paraissent dans l’épingle quand la fiche les porte. Les notices de l’arbre du nom ont un contour losangé. Au survol, le nom s’affiche et les liens directs se dessinent comme sur l’arbre.": "9d3c8cb3cdd88942",
+  "Les dates sont celles des pièces. On saisit le fond pour se déplacer ; la molette, les boutons, ou un pincement à deux doigts règlent le zoom. Chaque nom ouvre sa notice. La <a href=\"arbre.html?view=map\">carte</a> pose une épingle par fiche, au lieu retenu. La lignée d’Aranc se lit dans l’<a href=\"monographie.html#ponts-aranc\">histoire</a>. <a href=\"https://www.skills.sh/phillips-jon/note-taking-skills/family-history-notes\">Comment tenir les dates d’une famille</a>. <a href=\"https://www.skills.sh/zebbern/claude-code-guide/timeline-builder\">Comment ranger les générations</a>.": "90aefc121e4281d1",
+  "Les notices de cet arbre ont aussi leur épingle sur la <a href=\"arbre.html?view=map\">carte de la maison</a>.": "d9a104bb9bf9271c"
 }
