@@ -2443,8 +2443,8 @@ main > h3,
 }
 .name-tree-legend i.leg-line.nt-lieu {
   border-bottom-style: solid;
-  border-bottom-color: #9aa3b0;
-  border-bottom-width: 1.5px;
+  border-bottom-color: #6b7380;
+  border-bottom-width: 2px;
 }
 .name-tree-toolbar {
   display: flex;

@@ -47,8 +47,8 @@
   let notices = {};
   let svgRoot = null;
   let activeId = null;
-  let contentW = 2040;
-  let contentH = 1300;
+  let contentW = 2100;
+  let contentH = 1440;
 
   function applyView() {
     stage.style.transform = `translate(${view.x}px, ${view.y}px) scale(${view.scale})`;
@@ -262,7 +262,7 @@
       contentH = vb.height;
     } else {
       contentW = Number(svg.getAttribute("width")) || 2040;
-      contentH = Number(svg.getAttribute("height")) || 1300;
+      contentH = Number(svg.getAttribute("height")) || 1440;
     }
     svg.style.width = `${contentW}px`;
     svg.style.height = `${contentH}px`;
@@ -382,11 +382,11 @@
         "Arbre taxonomique des graphies du nom Pingon à travers les siècles",
         "Taxonomic tree of the spellings of the name Pingon through the centuries"
       );
-      img.width = 2040;
-      img.height = 1300;
+      img.width = 2100;
+      img.height = 1440;
       host.appendChild(img);
-      contentW = 2040;
-      contentH = 1300;
+      contentW = 2100;
+      contentH = 1440;
       fitView();
       drawer.innerHTML = `<p class="empty">${escapeHtml(
         tr(
