@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2100 1440" role="img" aria-labelledby="nt-title nt-desc" class="name-tree-svg" data-lang="en">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2320 1400" role="img" aria-labelledby="nt-title nt-desc" class="name-tree-svg" data-lang="en">
 <title id="nt-title">Taxonomic tree of the name Pingon</title>
 <desc id="nt-desc">Continuity of the name’s spellings, from the earliest forms to Pingon. Solid blue stroke: source identification. Solid gold: variants in the same dossier. Dashed ochre: lead or hypothesis. Dotted gray: the same spelling or a neighbouring form in another dossier. Gray stroke: seat or toponym of the house.</desc>
 <defs>
@@ -7,33 +7,33 @@
 <stop offset="100%" stop-color="#efe4c4" stop-opacity=".25"/>
 </linearGradient>
 </defs>
-<rect width="2100" height="1440" fill="#f5f7fb"/>
-<rect x="210" y="0" width="170" height="1440" fill="#d8e2f2" opacity=".28"/>
+<rect width="2320" height="1400" fill="#f5f7fb"/>
+<rect x="210" y="0" width="170" height="1400" fill="#d8e2f2" opacity=".28"/>
 <text x="295.0" y="22" text-anchor="middle" font-size="12" font-family="IBM Plex Sans, sans-serif" fill="#1c3568" font-weight="600">6th–8th c.</text>
-<rect x="380" y="0" width="180" height="1440" fill="#efe4c4" opacity=".28"/>
+<rect x="380" y="0" width="180" height="1400" fill="#efe4c4" opacity=".28"/>
 <text x="470.0" y="22" text-anchor="middle" font-size="12" font-family="IBM Plex Sans, sans-serif" fill="#1c3568" font-weight="600">8th–9th c.</text>
-<rect x="560" y="0" width="200" height="1440" fill="#d8e2f2" opacity=".28"/>
+<rect x="560" y="0" width="200" height="1400" fill="#d8e2f2" opacity=".28"/>
 <text x="660.0" y="22" text-anchor="middle" font-size="12" font-family="IBM Plex Sans, sans-serif" fill="#1c3568" font-weight="600">9th–11th c.</text>
-<rect x="760" y="0" width="200" height="1440" fill="#efe4c4" opacity=".28"/>
+<rect x="760" y="0" width="200" height="1400" fill="#efe4c4" opacity=".28"/>
 <text x="860.0" y="22" text-anchor="middle" font-size="12" font-family="IBM Plex Sans, sans-serif" fill="#1c3568" font-weight="600">12th c.</text>
-<rect x="960" y="0" width="220" height="1440" fill="#d8e2f2" opacity=".28"/>
+<rect x="960" y="0" width="220" height="1400" fill="#d8e2f2" opacity=".28"/>
 <text x="1070.0" y="22" text-anchor="middle" font-size="12" font-family="IBM Plex Sans, sans-serif" fill="#1c3568" font-weight="600">13th c.</text>
-<rect x="1180" y="0" width="200" height="1440" fill="#efe4c4" opacity=".28"/>
+<rect x="1180" y="0" width="200" height="1400" fill="#efe4c4" opacity=".28"/>
 <text x="1280.0" y="22" text-anchor="middle" font-size="12" font-family="IBM Plex Sans, sans-serif" fill="#1c3568" font-weight="600">14th–15th c.</text>
-<rect x="1380" y="0" width="200" height="1440" fill="#d8e2f2" opacity=".28"/>
+<rect x="1380" y="0" width="200" height="1400" fill="#d8e2f2" opacity=".28"/>
 <text x="1480.0" y="22" text-anchor="middle" font-size="12" font-family="IBM Plex Sans, sans-serif" fill="#1c3568" font-weight="600">16th c.</text>
-<rect x="1580" y="0" width="200" height="1440" fill="#efe4c4" opacity=".28"/>
+<rect x="1580" y="0" width="200" height="1400" fill="#efe4c4" opacity=".28"/>
 <text x="1680.0" y="22" text-anchor="middle" font-size="12" font-family="IBM Plex Sans, sans-serif" fill="#1c3568" font-weight="600">17th–18th c.</text>
-<rect x="1780" y="0" width="260" height="1440" fill="#d8e2f2" opacity=".28"/>
-<text x="1910.0" y="22" text-anchor="middle" font-size="12" font-family="IBM Plex Sans, sans-serif" fill="#1c3568" font-weight="600">modern</text>
-<line x1="228" y1="70" x2="2090" y2="70" stroke="#c9c3b4" stroke-width="1" stroke-dasharray="3 5" opacity=".7"/>
-<line x1="228" y1="220" x2="2090" y2="220" stroke="#c9c3b4" stroke-width="1" stroke-dasharray="3 5" opacity=".7"/>
-<line x1="228" y1="355" x2="2090" y2="355" stroke="#c9c3b4" stroke-width="1" stroke-dasharray="3 5" opacity=".7"/>
-<line x1="228" y1="445" x2="2090" y2="445" stroke="#c9c3b4" stroke-width="1" stroke-dasharray="3 5" opacity=".7"/>
-<line x1="228" y1="555" x2="2090" y2="555" stroke="#c9c3b4" stroke-width="1" stroke-dasharray="3 5" opacity=".7"/>
-<line x1="228" y1="700" x2="2090" y2="700" stroke="#c9c3b4" stroke-width="1" stroke-dasharray="3 5" opacity=".7"/>
-<line x1="228" y1="860" x2="2090" y2="860" stroke="#c9c3b4" stroke-width="1" stroke-dasharray="3 5" opacity=".7"/>
-<line x1="228" y1="1100" x2="2090" y2="1100" stroke="#c9c3b4" stroke-width="1" stroke-dasharray="3 5" opacity=".7"/>
+<rect x="1780" y="0" width="540" height="1400" fill="#d8e2f2" opacity=".28"/>
+<text x="2050.0" y="22" text-anchor="middle" font-size="12" font-family="IBM Plex Sans, sans-serif" fill="#1c3568" font-weight="600">modern</text>
+<line x1="228" y1="70" x2="2310" y2="70" stroke="#c9c3b4" stroke-width="1" stroke-dasharray="3 5" opacity=".7"/>
+<line x1="228" y1="220" x2="2310" y2="220" stroke="#c9c3b4" stroke-width="1" stroke-dasharray="3 5" opacity=".7"/>
+<line x1="228" y1="355" x2="2310" y2="355" stroke="#c9c3b4" stroke-width="1" stroke-dasharray="3 5" opacity=".7"/>
+<line x1="228" y1="445" x2="2310" y2="445" stroke="#c9c3b4" stroke-width="1" stroke-dasharray="3 5" opacity=".7"/>
+<line x1="228" y1="555" x2="2310" y2="555" stroke="#c9c3b4" stroke-width="1" stroke-dasharray="3 5" opacity=".7"/>
+<line x1="228" y1="700" x2="2310" y2="700" stroke="#c9c3b4" stroke-width="1" stroke-dasharray="3 5" opacity=".7"/>
+<line x1="228" y1="860" x2="2310" y2="860" stroke="#c9c3b4" stroke-width="1" stroke-dasharray="3 5" opacity=".7"/>
+<line x1="228" y1="1180" x2="2310" y2="1180" stroke="#c9c3b4" stroke-width="1" stroke-dasharray="3 5" opacity=".7"/>
 <path class="nt-edge nt-edge-piste" data-edge="0" data-from="becco" data-to="bego" d="M 407.2 82.8 C 438.8 82.8, 438.8 82.8, 438.8 87.5" fill="none" stroke="#a67c2a" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="6 4" />
 <path class="nt-edge nt-edge-var" data-edge="1" data-from="bego" data-to="begonis" d="M 541.2 81.3 C 596.0 81.3, 596.0 81.3, 596.0 66.7" fill="none" stroke="#8f7328" stroke-width="2.8" stroke-linecap="round" />
 <path class="nt-edge nt-edge-var" data-edge="2" data-from="bego" data-to="bigo" d="M 541.2 95.0 C 547.0 95.0, 547.0 95.0, 552.8 95.0" fill="none" stroke="#8f7328" stroke-width="2.8" stroke-linecap="round" />
@@ -109,54 +109,60 @@
 <path class="nt-edge nt-edge-var" data-edge="72" data-from="pinzonus" data-to="pinconus-chieri" d="M 1256.4 850.0 C 1403.6 850.0, 1403.6 850.0, 1550.8 850.0" fill="none" stroke="#8f7328" stroke-width="2.8" stroke-linecap="round" />
 <path class="nt-edge nt-edge-para" data-edge="73" data-from="pingon-aix" data-to="de-pingono" d="M 1534.1 724.0 L 1500.0 724.0 L 1500.0 886.0 L 1465.9 886.0" fill="none" stroke="#5c6370" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="3 3" />
 <path class="nt-edge nt-edge-para" data-edge="74" data-from="pinco" data-to="pinzonus" d="M 1315.1 774.0 L 1300.0 774.0 L 1300.0 836.0 L 1204.9 836.0" fill="none" stroke="#5c6370" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="3 3" />
-<path class="nt-edge nt-edge-var" data-edge="75" data-from="pignonus" data-to="pignone" d="M 1776.0 914.0 C 1824.0 914.0, 1824.0 914.0, 1824.0 926.0" fill="none" stroke="#8f7328" stroke-width="2.8" stroke-linecap="round" />
-<path class="nt-edge nt-edge-para" data-edge="76" data-from="pingone" data-to="pignone" d="M 1918.0 669.0 L 1880.0 669.0 L 1880.0 926.0 L 1882.0 926.0" fill="none" stroke="#5c6370" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="3 3" />
+<path class="nt-edge nt-edge-var" data-edge="75" data-from="pignonus" data-to="pignone" d="M 1800.0 900.0 C 1807.2 900.0, 1807.2 900.0, 1814.4 900.0" fill="none" stroke="#8f7328" stroke-width="2.8" stroke-linecap="round" />
+<path class="nt-edge nt-edge-para" data-edge="76" data-from="pingone" data-to="pignone" d="M 1917.7 669.0 L 1880.0 669.0 L 1880.0 886.0 L 1882.3 886.0" fill="none" stroke="#5c6370" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="3 3" />
 <path class="nt-edge nt-edge-para" data-edge="77" data-from="pingonis" data-to="pignonus" d="M 1738.5 724.0 L 1721.5 886.0" fill="none" stroke="#5c6370" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="3 3" />
 <path class="nt-edge nt-edge-para" data-edge="78" data-from="pinconius" data-to="pincon-forms" d="M 1920.0 724.0 L 1920.0 836.0" fill="none" stroke="#5c6370" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="3 3" />
-<path class="nt-edge nt-edge-para" data-edge="79" data-from="pingon-aranc" data-to="pingon-rasht" d="M 1740.0 774.0 L 1740.0 926.0" fill="none" stroke="#5c6370" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="3 3" />
+<path class="nt-edge nt-edge-para" data-edge="79" data-from="pingon-aranc" data-to="pingon-rasht" d="M 1744.7 774.0 L 1780.0 774.0 L 1780.0 926.0 L 1795.3 926.0" fill="none" stroke="#5c6370" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="3 3" />
 <path class="nt-edge nt-edge-para" data-edge="80" data-from="piconus-pinerolo" data-to="pinzonus" d="M 1090.8 850.0 L 1103.6 850.0" fill="none" stroke="#5c6370" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="3 3" />
 <path class="nt-edge nt-edge-para" data-edge="81" data-from="pinconus-chieri" data-to="de-pingono" d="M 1575.2 864.0 L 1575.2 886.0 L 1504.8 886.0" fill="none" stroke="#5c6370" stroke-width="2.2" stroke-linecap="round" stroke-dasharray="3 3" />
-<path class="nt-edge nt-edge-lieu" data-edge="82" data-from="humbert" data-to="poncin" d="M 1737.6 669.0 L 1682.4 669.0 L 1682.4 986.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round" />
-<path class="nt-edge nt-edge-lieu" data-edge="83" data-from="aix-place" data-to="culoz" d="M 1134.4 814.0 L 1065.6 814.0 L 1065.6 986.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round" />
-<path class="nt-edge nt-edge-lieu" data-edge="84" data-from="equessery" data-to="cusy" d="M 1333.0 814.0 L 1247.0 814.0 L 1247.0 986.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round" />
-<path class="nt-edge nt-edge-lieu" data-edge="85" data-from="germi" data-to="la-motte" d="M 1534.4 814.0 L 1465.6 814.0 L 1465.6 986.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round" />
-<path class="nt-edge nt-edge-lieu" data-edge="86" data-from="la-motte" data-to="chateau-pingon" d="M 1460.0 1014.0 L 1460.0 1041.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round" />
-<path class="nt-edge nt-edge-lieu" data-edge="87" data-from="chateau-pingon" data-to="ferme-pingon" d="M 1460.0 1069.0 L 1460.0 1096.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round" />
-<path class="nt-edge nt-edge-lieu" data-edge="88" data-from="pingone" data-to="chambery" d="M 1915.9 669.0 L 1824.1 669.0 L 1824.1 986.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round" />
-<path class="nt-edge nt-edge-lieu" data-edge="89" data-from="pingone" data-to="turin" d="M 1921.4 669.0 L 1958.6 669.0 L 1958.6 1041.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round" />
-<path class="nt-edge nt-edge-lieu" data-edge="90" data-from="pingon-aix" data-to="premeyzel" d="M 1523.8 724.0 L 1156.2 724.0 L 1156.2 1041.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round" />
-<path class="nt-edge nt-edge-lieu" data-edge="91" data-from="pingon-aix" data-to="saint-ange" d="M 1531.1 724.0 L 1328.9 724.0 L 1328.9 1041.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round" />
-<path class="nt-edge nt-edge-lieu" data-edge="92" data-from="pingon-aranc" data-to="lochieu" d="M 1735.3 774.0 L 1644.7 774.0 L 1644.7 1041.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round" />
-<path class="nt-edge nt-edge-lieu" data-edge="93" data-from="lochieu" data-to="la-paliere" d="M 1640.0 1069.0 L 1640.0 1096.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round" />
-<path class="nt-edge nt-edge-lieu" data-edge="94" data-from="equessery" data-to="prangin" d="M 1326.2 814.0 L 993.8 814.0 L 993.8 1151.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round" />
-<path class="nt-edge nt-edge-lieu" data-edge="95" data-from="equessery" data-to="marlioz" d="M 1331.6 814.0 L 1128.4 814.0 L 1128.4 1151.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round" />
-<path class="nt-edge nt-edge-lieu" data-edge="96" data-from="equessery" data-to="sallenoves" d="M 1336.9 814.0 L 1263.1 814.0 L 1263.1 1151.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round" />
-<path class="nt-edge nt-edge-lieu" data-edge="97" data-from="equessery" data-to="montfort" d="M 1341.5 814.0 L 1378.5 814.0 L 1378.5 1151.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round" />
-<path class="nt-edge nt-edge-lieu" data-edge="98" data-from="equessery" data-to="bonvillaret" d="M 1346.1 814.0 L 1493.9 814.0 L 1493.9 1151.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round" />
-<path class="nt-edge nt-edge-lieu" data-edge="99" data-from="equessery" data-to="crest" d="M 1350.7 814.0 L 1609.3 814.0 L 1609.3 1151.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round" />
-<path class="nt-edge nt-edge-lieu" data-edge="100" data-from="equessery" data-to="la-cueille" d="M 1328.1 814.0 L 991.9 814.0 L 991.9 1211.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round" />
-<path class="nt-edge nt-edge-lieu" data-edge="101" data-from="equessery" data-to="feuillan" d="M 1332.8 814.0 L 1127.2 814.0 L 1127.2 1211.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round" />
-<path class="nt-edge nt-edge-lieu" data-edge="102" data-from="equessery" data-to="saint-ours" d="M 1337.4 814.0 L 1262.6 814.0 L 1262.6 1211.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round" />
-<path class="nt-edge nt-edge-lieu" data-edge="103" data-from="pingone" data-to="feuillets" d="M 1915.6 669.0 L 1764.4 669.0 L 1764.4 1151.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round" />
-<path class="nt-edge nt-edge-lieu" data-edge="104" data-from="pingone" data-to="feuillasse" d="M 1919.5 669.0 L 1900.5 1151.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round" />
-<path class="nt-edge nt-edge-lieu" data-edge="105" data-from="pingonis" data-to="nantua" d="M 1730.2 724.0 L 1389.8 724.0 L 1389.8 1211.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round" />
-<path class="nt-edge nt-edge-lieu" data-edge="106" data-from="pingone" data-to="givors" d="M 1910.2 669.0 L 1529.8 669.0 L 1529.8 1211.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round" />
-<path class="nt-edge nt-edge-lieu" data-edge="107" data-from="givors" data-to="blaye" d="M 1520.0 1239.0 L 1520.0 1266.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round" />
-<path class="nt-edge nt-edge-lieu" data-edge="108" data-from="givors" data-to="lyon-canonica" d="M 1520.0 1239.0 L 1520.0 1321.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round" />
-<path class="nt-edge nt-edge-lieu" data-edge="109" data-from="pingone" data-to="dole" d="M 1921.0 669.0 L 1959.0 669.0 L 1959.0 1211.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round" />
-<path class="nt-edge nt-edge-lieu" data-edge="110" data-from="dole" data-to="etrepigney" d="M 1960.0 1239.0 L 1960.0 1266.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round" />
-<path class="nt-edge nt-edge-lieu" data-edge="111" data-from="pingone" data-to="annecy" d="M 1914.1 669.0 L 1685.9 669.0 L 1685.9 1211.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round" />
-<path class="nt-edge nt-edge-lieu" data-edge="112" data-from="pingone" data-to="moutiers" d="M 1917.5 669.0 L 1822.5 669.0 L 1822.5 1211.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round" />
-<path class="nt-edge nt-edge-lieu" data-edge="113" data-from="pingon-aranc" data-to="aranc-place" d="M 1738.5 774.0 L 1681.5 774.0 L 1681.5 1321.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round" />
-<path class="nt-edge nt-edge-lieu" data-edge="114" data-from="aranc-place" data-to="salagnat" d="M 1680.0 1349.0 L 1680.0 1376.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round" />
-<path class="nt-edge nt-edge-lieu" data-edge="115" data-from="aranc-place" data-to="rougemont" d="M 1724.0 1335.0 L 1776.0 1335.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round" />
-<path class="nt-edge nt-edge-lieu" data-edge="116" data-from="pingone" data-to="mollard" d="M 1920.4 669.0 L 1939.6 1321.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round" />
-<path class="nt-edge nt-edge-lieu" data-edge="117" data-from="mollard" data-to="villarembert" d="M 1940.0 1349.0 L 1940.0 1376.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round" />
-<path class="nt-edge nt-edge-lieu" data-edge="118" data-from="pingone" data-to="arpingon" d="M 1918.1 669.0 L 1821.9 669.0 L 1821.9 1376.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round" />
-<path class="nt-edge nt-edge-lieu" data-edge="119" data-from="pingone" data-to="pinget" d="M 1904.4 669.0 L 1175.6 669.0 L 1175.6 1321.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round" />
-<path class="nt-edge nt-edge-lieu" data-edge="120" data-from="pingone" data-to="repingons" d="M 1908.1 669.0 L 1351.9 669.0 L 1351.9 1321.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round" />
-<path class="nt-edge nt-edge-lieu" data-edge="121" data-from="repingons" data-to="repingonnes" d="M 1340.0 1349.0 L 1340.0 1376.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round" />
-<path class="nt-edge nt-edge-lieu" data-edge="122" data-from="pingon-aranc" data-to="montluel-pingon" d="M 1721.5 774.0 L 998.5 774.0 L 998.5 1321.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round" />
+<path class="nt-edge nt-edge-lieu" data-edge="82" data-from="la-motte" data-to="chateau-pingon" d="M 1433.0 1019.0 L 1433.0 1041.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round" />
+<path class="nt-edge nt-edge-lieu" data-edge="83" data-from="poncin" data-to="lochieu" d="M 1585.0 1019.0 L 1585.0 1041.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round" />
+<path class="nt-edge nt-edge-lieu" data-edge="84" data-from="chateau-pingon" data-to="ferme-pingon" d="M 1433.0 1069.0 L 1433.0 1091.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round" />
+<path class="nt-edge nt-edge-lieu" data-edge="85" data-from="lochieu" data-to="la-paliere" d="M 1585.0 1069.0 L 1585.0 1091.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round" />
+<path class="nt-edge nt-edge-lieu" data-edge="86" data-from="cusy" data-to="prangin" d="M 1063.9 1019.0 L 953.1 1019.0 L 953.1 1096.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round" />
+<path class="nt-edge nt-edge-lieu" data-edge="87" data-from="cusy" data-to="marlioz" d="M 1080.5 1019.0 L 1061.5 1096.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round" />
+<path class="nt-edge nt-edge-lieu" data-edge="88" data-from="cusy" data-to="sallenoves" d="M 1093.3 1019.0 L 1144.7 1019.0 L 1144.7 1096.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round" />
+<path class="nt-edge nt-edge-lieu" data-edge="89" data-from="cusy" data-to="montfort" d="M 1106.1 1019.0 L 1227.9 1019.0 L 1227.9 1096.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round" />
+<path class="nt-edge nt-edge-lieu" data-edge="90" data-from="cusy" data-to="bonvillaret" d="M 1102.8 1019.0 L 1273.2 1019.0 L 1273.2 1146.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round" />
+<path class="nt-edge nt-edge-lieu" data-edge="91" data-from="prangin" data-to="crest" d="M 924.9 1124.0 L 912.1 1146.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round" />
+<path class="nt-edge nt-edge-lieu" data-edge="92" data-from="marlioz" data-to="la-cueille" d="M 1041.8 1124.0 L 1016.2 1124.0 L 1016.2 1146.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round" />
+<path class="nt-edge nt-edge-lieu" data-edge="93" data-from="sallenoves" data-to="feuillan" d="M 1137.8 1124.0 L 1112.2 1124.0 L 1112.2 1146.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round" />
+<path class="nt-edge nt-edge-lieu" data-edge="94" data-from="montfort" data-to="saint-ours" d="M 1233.8 1124.0 L 1208.2 1124.0 L 1208.2 1146.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round" />
+<path class="nt-edge nt-edge-lieu" data-edge="95" data-from="givors" data-to="blaye" d="M 1830.0 1254.0 L 1830.0 1276.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round" />
+<path class="nt-edge nt-edge-lieu" data-edge="96" data-from="givors" data-to="lyon-canonica" d="M 1830.0 1254.0 L 1830.0 1326.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round" />
+<path class="nt-edge nt-edge-lieu" data-edge="97" data-from="dole" data-to="etrepigney" d="M 1980.0 1254.0 L 1980.0 1276.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round" />
+<path class="nt-edge nt-edge-lieu" data-edge="98" data-from="feuillasse" data-to="moutiers" d="M 1568.0 1254.0 L 1568.0 1276.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round" />
+<path class="nt-edge nt-edge-lieu" data-edge="99" data-from="nantua" data-to="annecy" d="M 1668.0 1254.0 L 1668.0 1276.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round" />
+<path class="nt-edge nt-edge-lieu" data-edge="100" data-from="aranc-place" data-to="salagnat" d="M 1296.0 1254.0 L 1296.0 1276.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round" />
+<path class="nt-edge nt-edge-lieu" data-edge="101" data-from="aranc-place" data-to="rougemont" d="M 1325.1 1254.0 L 1370.9 1254.0 L 1370.9 1276.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round" />
+<path class="nt-edge nt-edge-lieu" data-edge="102" data-from="mollard" data-to="villarembert" d="M 2100.0 1254.0 L 2100.0 1276.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round" />
+<path class="nt-edge nt-edge-lieu" data-edge="103" data-from="repingons" data-to="repingonnes" d="M 1196.0 1254.0 L 1196.0 1276.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round" />
+<path class="nt-edge nt-edge-lieu nt-seat-feeder" data-edge="seat-feeder-0" data-from="equessery" data-to="seat-rail" d="M 1340.0 814.0 L 1340.0 968.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round"/>
+<path class="nt-edge nt-edge-lieu nt-seat-feeder" data-edge="seat-feeder-1" data-from="pigonnet" data-to="seat-rail" d="M 1743.3 814.0 L 1743.3 828.0 L 1780.0 828.0 L 1780.0 968.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round"/>
+<path class="nt-edge nt-edge-lieu nt-seat-rail" data-edge="seat-rail" d="M 948.0 968.0 L 2222.0 968.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round"/>
+<path class="nt-edge nt-edge-lieu nt-seat-rail" data-edge="seat-subrail" d="M 948.0 1205.0 L 2222.0 1205.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round"/>
+<path class="nt-edge nt-edge-lieu nt-seat-feeder" data-edge="seat-subfeeder-0" data-from="seat-rail" data-to="seat-subrail" d="M 1490.0 968.0 L 1490.0 1205.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round"/>
+<path class="nt-edge nt-edge-lieu nt-seat-feeder" data-edge="seat-subfeeder-1" data-from="seat-rail" data-to="seat-subrail" d="M 1900.0 968.0 L 1900.0 1205.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round"/>
+<path class="nt-edge nt-edge-lieu nt-seat-tick" data-edge="seat-tick-culoz" data-from="seat-rail" data-to="culoz" d="M 964.0 968.0 L 964.0 991.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round"/>
+<path class="nt-edge nt-edge-lieu nt-seat-tick" data-edge="seat-tick-cusy" data-from="seat-rail" data-to="cusy" d="M 1084.0 968.0 L 1084.0 991.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round"/>
+<path class="nt-edge nt-edge-lieu nt-seat-tick" data-edge="seat-tick-premeyzel" data-from="seat-rail" data-to="premeyzel" d="M 1204.0 968.0 L 1204.0 991.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round"/>
+<path class="nt-edge nt-edge-lieu nt-seat-tick" data-edge="seat-tick-saint-ange" data-from="seat-rail" data-to="saint-ange" d="M 1306.0 968.0 L 1306.0 991.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round"/>
+<path class="nt-edge nt-edge-lieu nt-seat-tick" data-edge="seat-tick-la-motte" data-from="seat-rail" data-to="la-motte" d="M 1433.0 968.0 L 1433.0 991.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round"/>
+<path class="nt-edge nt-edge-lieu nt-seat-tick" data-edge="seat-tick-poncin" data-from="seat-rail" data-to="poncin" d="M 1585.0 968.0 L 1585.0 991.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round"/>
+<path class="nt-edge nt-edge-lieu nt-seat-tick" data-edge="seat-tick-chambery" data-from="seat-rail" data-to="chambery" d="M 1685.0 968.0 L 1685.0 991.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round"/>
+<path class="nt-edge nt-edge-lieu nt-seat-tick" data-edge="seat-tick-turin" data-from="seat-rail" data-to="turin" d="M 1840.0 968.0 L 1840.0 991.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round"/>
+<path class="nt-edge nt-edge-lieu nt-seat-tick" data-edge="seat-tick-montluel-pingon" data-from="seat-subrail" data-to="montluel-pingon" d="M 960.0 1205.0 L 960.0 1226.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round"/>
+<path class="nt-edge nt-edge-lieu nt-seat-tick" data-edge="seat-tick-pinget" data-from="seat-subrail" data-to="pinget" d="M 1096.0 1205.0 L 1096.0 1226.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round"/>
+<path class="nt-edge nt-edge-lieu nt-seat-tick" data-edge="seat-tick-repingons" data-from="seat-subrail" data-to="repingons" d="M 1196.0 1205.0 L 1196.0 1226.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round"/>
+<path class="nt-edge nt-edge-lieu nt-seat-tick" data-edge="seat-tick-aranc-place" data-from="seat-subrail" data-to="aranc-place" d="M 1296.0 1205.0 L 1296.0 1226.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round"/>
+<path class="nt-edge nt-edge-lieu nt-seat-tick" data-edge="seat-tick-feuillets" data-from="seat-subrail" data-to="feuillets" d="M 1432.0 1205.0 L 1432.0 1226.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round"/>
+<path class="nt-edge nt-edge-lieu nt-seat-tick" data-edge="seat-tick-feuillasse" data-from="seat-subrail" data-to="feuillasse" d="M 1568.0 1205.0 L 1568.0 1226.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round"/>
+<path class="nt-edge nt-edge-lieu nt-seat-tick" data-edge="seat-tick-nantua" data-from="seat-subrail" data-to="nantua" d="M 1668.0 1205.0 L 1668.0 1226.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round"/>
+<path class="nt-edge nt-edge-lieu nt-seat-tick" data-edge="seat-tick-givors" data-from="seat-subrail" data-to="givors" d="M 1830.0 1205.0 L 1830.0 1226.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round"/>
+<path class="nt-edge nt-edge-lieu nt-seat-tick" data-edge="seat-tick-dole" data-from="seat-subrail" data-to="dole" d="M 1980.0 1205.0 L 1980.0 1226.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round"/>
+<path class="nt-edge nt-edge-lieu nt-seat-tick" data-edge="seat-tick-mollard" data-from="seat-subrail" data-to="mollard" d="M 2100.0 1205.0 L 2100.0 1226.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round"/>
+<path class="nt-edge nt-edge-lieu nt-seat-tick" data-edge="seat-tick-arpingon" data-from="seat-subrail" data-to="arpingon" d="M 2210.0 1205.0 L 2210.0 1226.0" fill="none" stroke="#6b7380" stroke-width="2.0" stroke-linecap="round"/>
 <g class="nt-node nt-person" data-id="becco" tabindex="0" role="button">
   
   <rect x="232.8" y="56.0" width="174.4" height="28.0" rx="10" fill="#ffffff" stroke="#1e3d6e" stroke-width="1.4"/>
@@ -514,8 +520,8 @@
 </g>
 <g class="nt-node nt-person" data-id="pignone" tabindex="0" role="button">
   
-  <rect x="1814.4" y="926.0" width="131.2" height="28.0" rx="10" fill="#ffffff" stroke="#1e3d6e" stroke-width="1.4"/>
-  <text x="1880.0" y="944.0" text-anchor="middle" font-size="11" font-family="Source Serif 4, Georgia, serif" fill="#1a1f2a">Pignone (Naples)</text>
+  <rect x="1814.4" y="886.0" width="131.2" height="28.0" rx="10" fill="#ffffff" stroke="#1e3d6e" stroke-width="1.4"/>
+  <text x="1880.0" y="904.0" text-anchor="middle" font-size="11" font-family="Source Serif 4, Georgia, serif" fill="#1a1f2a">Pignone (Naples)</text>
 </g>
 <g class="nt-node nt-person" data-id="pincon-forms" tabindex="0" role="button">
   
@@ -524,213 +530,213 @@
 </g>
 <g class="nt-node nt-place" data-id="pingon-rasht" tabindex="0" role="button">
   
-  <rect x="1681.6" y="926.0" width="116.8" height="28.0" rx="4" fill="#ffffff" stroke="#1e3d6e" stroke-width="1.4"/>
-  <text x="1740.0" y="944.0" text-anchor="middle" font-size="11" font-family="Source Serif 4, Georgia, serif" fill="#1a1f2a">Pingon (Rasht)</text>
+  <rect x="1741.6" y="926.0" width="116.8" height="28.0" rx="4" fill="#ffffff" stroke="#1e3d6e" stroke-width="1.4"/>
+  <text x="1800.0" y="944.0" text-anchor="middle" font-size="11" font-family="Source Serif 4, Georgia, serif" fill="#1a1f2a">Pingon (Rasht)</text>
 </g>
 <g class="nt-node nt-place" data-id="culoz" tabindex="0" role="button">
   
-  <rect x="1016.0" y="986.0" width="88.0" height="28.0" rx="4" fill="#ffffff" stroke="#1e3d6e" stroke-width="1.4"/>
-  <text x="1060.0" y="1004.0" text-anchor="middle" font-size="11" font-family="Source Serif 4, Georgia, serif" fill="#1a1f2a">Culoz</text>
+  <rect x="920.0" y="991.0" width="88.0" height="28.0" rx="4" fill="#ffffff" stroke="#1e3d6e" stroke-width="1.4"/>
+  <text x="964.0" y="1009.0" text-anchor="middle" font-size="11" font-family="Source Serif 4, Georgia, serif" fill="#1a1f2a">Culoz</text>
 </g>
 <g class="nt-node nt-place" data-id="cusy" tabindex="0" role="button">
   
-  <rect x="1185.2" y="986.0" width="109.6" height="28.0" rx="4" fill="#ffffff" stroke="#1e3d6e" stroke-width="1.4"/>
-  <text x="1240.0" y="1004.0" text-anchor="middle" font-size="11" font-family="Source Serif 4, Georgia, serif" fill="#1a1f2a">Cusy (barony)</text>
-</g>
-<g class="nt-node nt-place" data-id="la-motte" tabindex="0" role="button">
-  
-  <rect x="1390.8" y="986.0" width="138.4" height="28.0" rx="4" fill="#ffffff" stroke="#1e3d6e" stroke-width="1.4"/>
-  <text x="1460.0" y="1004.0" text-anchor="middle" font-size="11" font-family="Source Serif 4, Georgia, serif" fill="#1a1f2a">La Motte-Servolex</text>
-</g>
-<g class="nt-node nt-place" data-id="chateau-pingon" tabindex="0" role="button">
-  
-  <rect x="1390.8" y="1041.0" width="138.4" height="28.0" rx="4" fill="#ffffff" stroke="#1e3d6e" stroke-width="1.4"/>
-  <text x="1460.0" y="1059.0" text-anchor="middle" font-size="11" font-family="Source Serif 4, Georgia, serif" fill="#1a1f2a">Château de Pingon</text>
-</g>
-<g class="nt-node nt-place" data-id="ferme-pingon" tabindex="0" role="button">
-  
-  <rect x="1398.0" y="1096.0" width="124.0" height="28.0" rx="4" fill="#ffffff" stroke="#1e3d6e" stroke-width="1.4"/>
-  <text x="1460.0" y="1114.0" text-anchor="middle" font-size="11" font-family="Source Serif 4, Georgia, serif" fill="#1a1f2a">Ferme de Pingon</text>
-</g>
-<g class="nt-node nt-place" data-id="poncin" tabindex="0" role="button">
-  
-  <rect x="1636.0" y="986.0" width="88.0" height="28.0" rx="4" fill="#ffffff" stroke="#1e3d6e" stroke-width="1.4"/>
-  <text x="1680.0" y="1004.0" text-anchor="middle" font-size="11" font-family="Source Serif 4, Georgia, serif" fill="#1a1f2a">Poncin</text>
-</g>
-<g class="nt-node nt-place" data-id="chambery" tabindex="0" role="button">
-  
-  <rect x="1776.0" y="986.0" width="88.0" height="28.0" rx="4" fill="#ffffff" stroke="#1e3d6e" stroke-width="1.4"/>
-  <text x="1820.0" y="1004.0" text-anchor="middle" font-size="11" font-family="Source Serif 4, Georgia, serif" fill="#1a1f2a">Chambéry</text>
-</g>
-<g class="nt-node nt-place" data-id="turin" tabindex="0" role="button">
-  
-  <rect x="1865.6" y="1041.0" width="188.8" height="28.0" rx="4" fill="#ffffff" stroke="#1e3d6e" stroke-width="1.4"/>
-  <text x="1960.0" y="1059.0" text-anchor="middle" font-size="11" font-family="Source Serif 4, Georgia, serif" fill="#1a1f2a">Turin / Casa del Pingone</text>
+  <rect x="1029.2" y="991.0" width="109.6" height="28.0" rx="4" fill="#ffffff" stroke="#1e3d6e" stroke-width="1.4"/>
+  <text x="1084.0" y="1009.0" text-anchor="middle" font-size="11" font-family="Source Serif 4, Georgia, serif" fill="#1a1f2a">Cusy (barony)</text>
 </g>
 <g class="nt-node nt-place" data-id="premeyzel" tabindex="0" role="button">
   
-  <rect x="1096.0" y="1041.0" width="88.0" height="28.0" rx="4" fill="#ffffff" stroke="#1e3d6e" stroke-width="1.4"/>
-  <text x="1140.0" y="1059.0" text-anchor="middle" font-size="11" font-family="Source Serif 4, Georgia, serif" fill="#1a1f2a">Premeyzel</text>
+  <rect x="1160.0" y="991.0" width="88.0" height="28.0" rx="4" fill="#ffffff" stroke="#1e3d6e" stroke-width="1.4"/>
+  <text x="1204.0" y="1009.0" text-anchor="middle" font-size="11" font-family="Source Serif 4, Georgia, serif" fill="#1a1f2a">Premeyzel</text>
 </g>
 <g class="nt-node nt-place" data-id="saint-ange" tabindex="0" role="button">
   
-  <rect x="1276.0" y="1041.0" width="88.0" height="28.0" rx="4" fill="#ffffff" stroke="#1e3d6e" stroke-width="1.4"/>
-  <text x="1320.0" y="1059.0" text-anchor="middle" font-size="11" font-family="Source Serif 4, Georgia, serif" fill="#1a1f2a">Saint-Ange</text>
+  <rect x="1262.0" y="991.0" width="88.0" height="28.0" rx="4" fill="#ffffff" stroke="#1e3d6e" stroke-width="1.4"/>
+  <text x="1306.0" y="1009.0" text-anchor="middle" font-size="11" font-family="Source Serif 4, Georgia, serif" fill="#1a1f2a">Saint-Ange</text>
+</g>
+<g class="nt-node nt-place" data-id="la-motte" tabindex="0" role="button">
+  
+  <rect x="1363.8" y="991.0" width="138.4" height="28.0" rx="4" fill="#ffffff" stroke="#1e3d6e" stroke-width="1.4"/>
+  <text x="1433.0" y="1009.0" text-anchor="middle" font-size="11" font-family="Source Serif 4, Georgia, serif" fill="#1a1f2a">La Motte-Servolex</text>
+</g>
+<g class="nt-node nt-place" data-id="poncin" tabindex="0" role="button">
+  
+  <rect x="1541.0" y="991.0" width="88.0" height="28.0" rx="4" fill="#ffffff" stroke="#1e3d6e" stroke-width="1.4"/>
+  <text x="1585.0" y="1009.0" text-anchor="middle" font-size="11" font-family="Source Serif 4, Georgia, serif" fill="#1a1f2a">Poncin</text>
+</g>
+<g class="nt-node nt-place" data-id="chambery" tabindex="0" role="button">
+  
+  <rect x="1641.0" y="991.0" width="88.0" height="28.0" rx="4" fill="#ffffff" stroke="#1e3d6e" stroke-width="1.4"/>
+  <text x="1685.0" y="1009.0" text-anchor="middle" font-size="11" font-family="Source Serif 4, Georgia, serif" fill="#1a1f2a">Chambéry</text>
+</g>
+<g class="nt-node nt-place" data-id="turin" tabindex="0" role="button">
+  
+  <rect x="1745.6" y="991.0" width="188.8" height="28.0" rx="4" fill="#ffffff" stroke="#1e3d6e" stroke-width="1.4"/>
+  <text x="1840.0" y="1009.0" text-anchor="middle" font-size="11" font-family="Source Serif 4, Georgia, serif" fill="#1a1f2a">Turin / Casa del Pingone</text>
+</g>
+<g class="nt-node nt-place" data-id="chateau-pingon" tabindex="0" role="button">
+  
+  <rect x="1363.8" y="1041.0" width="138.4" height="28.0" rx="4" fill="#ffffff" stroke="#1e3d6e" stroke-width="1.4"/>
+  <text x="1433.0" y="1059.0" text-anchor="middle" font-size="11" font-family="Source Serif 4, Georgia, serif" fill="#1a1f2a">Château de Pingon</text>
 </g>
 <g class="nt-node nt-place" data-id="lochieu" tabindex="0" role="button">
   
-  <rect x="1563.6" y="1041.0" width="152.8" height="28.0" rx="4" fill="#ffffff" stroke="#1e3d6e" stroke-width="1.4"/>
-  <text x="1640.0" y="1059.0" text-anchor="middle" font-size="11" font-family="Source Serif 4, Georgia, serif" fill="#1a1f2a">Lochieu (Colombier)</text>
+  <rect x="1508.6" y="1041.0" width="152.8" height="28.0" rx="4" fill="#ffffff" stroke="#1e3d6e" stroke-width="1.4"/>
+  <text x="1585.0" y="1059.0" text-anchor="middle" font-size="11" font-family="Source Serif 4, Georgia, serif" fill="#1a1f2a">Lochieu (Colombier)</text>
+</g>
+<g class="nt-node nt-place" data-id="ferme-pingon" tabindex="0" role="button">
+  
+  <rect x="1371.0" y="1091.0" width="124.0" height="28.0" rx="4" fill="#ffffff" stroke="#1e3d6e" stroke-width="1.4"/>
+  <text x="1433.0" y="1109.0" text-anchor="middle" font-size="11" font-family="Source Serif 4, Georgia, serif" fill="#1a1f2a">Ferme de Pingon</text>
 </g>
 <g class="nt-node nt-place" data-id="la-paliere" tabindex="0" role="button">
   
-  <rect x="1596.0" y="1096.0" width="88.0" height="28.0" rx="4" fill="#ffffff" stroke="#1e3d6e" stroke-width="1.4"/>
-  <text x="1640.0" y="1114.0" text-anchor="middle" font-size="11" font-family="Source Serif 4, Georgia, serif" fill="#1a1f2a">La Palière</text>
+  <rect x="1541.0" y="1091.0" width="88.0" height="28.0" rx="4" fill="#ffffff" stroke="#1e3d6e" stroke-width="1.4"/>
+  <text x="1585.0" y="1109.0" text-anchor="middle" font-size="11" font-family="Source Serif 4, Georgia, serif" fill="#1a1f2a">La Palière</text>
 </g>
 <g class="nt-node nt-place" data-id="prangin" tabindex="0" role="button">
   
-  <rect x="907.2" y="1151.0" width="145.6" height="28.0" rx="4" fill="#ffffff" stroke="#1e3d6e" stroke-width="1.4"/>
-  <text x="980.0" y="1169.0" text-anchor="middle" font-size="11" font-family="Source Serif 4, Georgia, serif" fill="#1a1f2a">Prangin / Prangins</text>
+  <rect x="860.2" y="1096.0" width="145.6" height="28.0" rx="4" fill="#ffffff" stroke="#1e3d6e" stroke-width="1.4"/>
+  <text x="933.0" y="1114.0" text-anchor="middle" font-size="11" font-family="Source Serif 4, Georgia, serif" fill="#1a1f2a">Prangin / Prangins</text>
 </g>
 <g class="nt-node nt-place" data-id="marlioz" tabindex="0" role="button">
   
-  <rect x="1076.0" y="1151.0" width="88.0" height="28.0" rx="4" fill="#ffffff" stroke="#1e3d6e" stroke-width="1.4"/>
-  <text x="1120.0" y="1169.0" text-anchor="middle" font-size="11" font-family="Source Serif 4, Georgia, serif" fill="#1a1f2a">Marlioz</text>
+  <rect x="1014.0" y="1096.0" width="88.0" height="28.0" rx="4" fill="#ffffff" stroke="#1e3d6e" stroke-width="1.4"/>
+  <text x="1058.0" y="1114.0" text-anchor="middle" font-size="11" font-family="Source Serif 4, Georgia, serif" fill="#1a1f2a">Marlioz</text>
 </g>
 <g class="nt-node nt-place" data-id="sallenoves" tabindex="0" role="button">
   
-  <rect x="1216.0" y="1151.0" width="88.0" height="28.0" rx="4" fill="#ffffff" stroke="#1e3d6e" stroke-width="1.4"/>
-  <text x="1260.0" y="1169.0" text-anchor="middle" font-size="11" font-family="Source Serif 4, Georgia, serif" fill="#1a1f2a">Sallenôves</text>
+  <rect x="1110.0" y="1096.0" width="88.0" height="28.0" rx="4" fill="#ffffff" stroke="#1e3d6e" stroke-width="1.4"/>
+  <text x="1154.0" y="1114.0" text-anchor="middle" font-size="11" font-family="Source Serif 4, Georgia, serif" fill="#1a1f2a">Sallenôves</text>
 </g>
 <g class="nt-node nt-place" data-id="montfort" tabindex="0" role="button">
   
-  <rect x="1336.0" y="1151.0" width="88.0" height="28.0" rx="4" fill="#ffffff" stroke="#1e3d6e" stroke-width="1.4"/>
-  <text x="1380.0" y="1169.0" text-anchor="middle" font-size="11" font-family="Source Serif 4, Georgia, serif" fill="#1a1f2a">Montfort</text>
+  <rect x="1206.0" y="1096.0" width="88.0" height="28.0" rx="4" fill="#ffffff" stroke="#1e3d6e" stroke-width="1.4"/>
+  <text x="1250.0" y="1114.0" text-anchor="middle" font-size="11" font-family="Source Serif 4, Georgia, serif" fill="#1a1f2a">Montfort</text>
 </g>
 <g class="nt-node nt-place" data-id="bonvillaret" tabindex="0" role="button">
   
-  <rect x="1452.4" y="1151.0" width="95.2" height="28.0" rx="4" fill="#ffffff" stroke="#1e3d6e" stroke-width="1.4"/>
-  <text x="1500.0" y="1169.0" text-anchor="middle" font-size="11" font-family="Source Serif 4, Georgia, serif" fill="#1a1f2a">Bonvillaret</text>
+  <rect x="1244.4" y="1146.0" width="95.2" height="28.0" rx="4" fill="#ffffff" stroke="#1e3d6e" stroke-width="1.4"/>
+  <text x="1292.0" y="1164.0" text-anchor="middle" font-size="11" font-family="Source Serif 4, Georgia, serif" fill="#1a1f2a">Bonvillaret</text>
 </g>
 <g class="nt-node nt-place" data-id="crest" tabindex="0" role="button">
   
-  <rect x="1576.0" y="1151.0" width="88.0" height="28.0" rx="4" fill="#ffffff" stroke="#1e3d6e" stroke-width="1.4"/>
-  <text x="1620.0" y="1169.0" text-anchor="middle" font-size="11" font-family="Source Serif 4, Georgia, serif" fill="#1a1f2a">Crest</text>
-</g>
-<g class="nt-node nt-place" data-id="feuillets" tabindex="0" role="button">
-  
-  <rect x="1680.0" y="1151.0" width="160.0" height="28.0" rx="4" fill="#ffffff" stroke="#1e3d6e" stroke-width="1.4"/>
-  <text x="1760.0" y="1169.0" text-anchor="middle" font-size="11" font-family="Source Serif 4, Georgia, serif" fill="#1a1f2a">Feuillets / Échelles</text>
-</g>
-<g class="nt-node nt-place" data-id="feuillasse" tabindex="0" role="button">
-  
-  <rect x="1856.0" y="1151.0" width="88.0" height="28.0" rx="4" fill="#ffffff" stroke="#1e3d6e" stroke-width="1.4"/>
-  <text x="1900.0" y="1169.0" text-anchor="middle" font-size="11" font-family="Source Serif 4, Georgia, serif" fill="#1a1f2a">Feuillasse</text>
-</g>
-<g class="nt-node nt-place" data-id="dole" tabindex="0" role="button">
-  
-  <rect x="1916.0" y="1211.0" width="88.0" height="28.0" rx="4" fill="#ffffff" stroke="#1e3d6e" stroke-width="1.4"/>
-  <text x="1960.0" y="1229.0" text-anchor="middle" font-size="11" font-family="Source Serif 4, Georgia, serif" fill="#1a1f2a">Dôle</text>
+  <rect x="860.0" y="1146.0" width="88.0" height="28.0" rx="4" fill="#ffffff" stroke="#1e3d6e" stroke-width="1.4"/>
+  <text x="904.0" y="1164.0" text-anchor="middle" font-size="11" font-family="Source Serif 4, Georgia, serif" fill="#1a1f2a">Crest</text>
 </g>
 <g class="nt-node nt-place" data-id="la-cueille" tabindex="0" role="button">
   
-  <rect x="936.0" y="1211.0" width="88.0" height="28.0" rx="4" fill="#ffffff" stroke="#1e3d6e" stroke-width="1.4"/>
-  <text x="980.0" y="1229.0" text-anchor="middle" font-size="11" font-family="Source Serif 4, Georgia, serif" fill="#1a1f2a">La Cueille</text>
+  <rect x="956.0" y="1146.0" width="88.0" height="28.0" rx="4" fill="#ffffff" stroke="#1e3d6e" stroke-width="1.4"/>
+  <text x="1000.0" y="1164.0" text-anchor="middle" font-size="11" font-family="Source Serif 4, Georgia, serif" fill="#1a1f2a">La Cueille</text>
 </g>
 <g class="nt-node nt-place" data-id="feuillan" tabindex="0" role="button">
   
-  <rect x="1076.0" y="1211.0" width="88.0" height="28.0" rx="4" fill="#ffffff" stroke="#1e3d6e" stroke-width="1.4"/>
-  <text x="1120.0" y="1229.0" text-anchor="middle" font-size="11" font-family="Source Serif 4, Georgia, serif" fill="#1a1f2a">Feuillan</text>
+  <rect x="1052.0" y="1146.0" width="88.0" height="28.0" rx="4" fill="#ffffff" stroke="#1e3d6e" stroke-width="1.4"/>
+  <text x="1096.0" y="1164.0" text-anchor="middle" font-size="11" font-family="Source Serif 4, Georgia, serif" fill="#1a1f2a">Feuillan</text>
 </g>
 <g class="nt-node nt-place" data-id="saint-ours" tabindex="0" role="button">
   
-  <rect x="1216.0" y="1211.0" width="88.0" height="28.0" rx="4" fill="#ffffff" stroke="#1e3d6e" stroke-width="1.4"/>
-  <text x="1260.0" y="1229.0" text-anchor="middle" font-size="11" font-family="Source Serif 4, Georgia, serif" fill="#1a1f2a">Saint-Ours</text>
-</g>
-<g class="nt-node nt-place" data-id="nantua" tabindex="0" role="button">
-  
-  <rect x="1336.0" y="1211.0" width="88.0" height="28.0" rx="4" fill="#ffffff" stroke="#1e3d6e" stroke-width="1.4"/>
-  <text x="1380.0" y="1229.0" text-anchor="middle" font-size="11" font-family="Source Serif 4, Georgia, serif" fill="#1a1f2a">Nantua</text>
-</g>
-<g class="nt-node nt-place" data-id="givors" tabindex="0" role="button">
-  
-  <rect x="1447.2" y="1211.0" width="145.6" height="28.0" rx="4" fill="#ffffff" stroke="#1e3d6e" stroke-width="1.4"/>
-  <text x="1520.0" y="1229.0" text-anchor="middle" font-size="11" font-family="Source Serif 4, Georgia, serif" fill="#1a1f2a">Givors / Saint-Cyr</text>
-</g>
-<g class="nt-node nt-place" data-id="blaye" tabindex="0" role="button">
-  
-  <rect x="1432.8" y="1266.0" width="174.4" height="28.0" rx="4" fill="#ffffff" stroke="#1e3d6e" stroke-width="1.4"/>
-  <text x="1520.0" y="1284.0" text-anchor="middle" font-size="11" font-family="Source Serif 4, Georgia, serif" fill="#1a1f2a">Saint-Sauveur-de-Blaye</text>
-</g>
-<g class="nt-node nt-place" data-id="lyon-canonica" tabindex="0" role="button">
-  
-  <rect x="1461.6" y="1321.0" width="116.8" height="28.0" rx="4" fill="#ffffff" stroke="#1e3d6e" stroke-width="1.4"/>
-  <text x="1520.0" y="1339.0" text-anchor="middle" font-size="11" font-family="Source Serif 4, Georgia, serif" fill="#1a1f2a">Lyon (canonry)</text>
-</g>
-<g class="nt-node nt-place" data-id="annecy" tabindex="0" role="button">
-  
-  <rect x="1636.0" y="1211.0" width="88.0" height="28.0" rx="4" fill="#ffffff" stroke="#1e3d6e" stroke-width="1.4"/>
-  <text x="1680.0" y="1229.0" text-anchor="middle" font-size="11" font-family="Source Serif 4, Georgia, serif" fill="#1a1f2a">Annecy</text>
-</g>
-<g class="nt-node nt-place" data-id="moutiers" tabindex="0" role="button">
-  
-  <rect x="1776.0" y="1211.0" width="88.0" height="28.0" rx="4" fill="#ffffff" stroke="#1e3d6e" stroke-width="1.4"/>
-  <text x="1820.0" y="1229.0" text-anchor="middle" font-size="11" font-family="Source Serif 4, Georgia, serif" fill="#1a1f2a">Moûtiers</text>
-</g>
-<g class="nt-node nt-place" data-id="etrepigney" tabindex="0" role="button">
-  
-  <rect x="1916.0" y="1266.0" width="88.0" height="28.0" rx="4" fill="#ffffff" stroke="#1e3d6e" stroke-width="1.4"/>
-  <text x="1960.0" y="1284.0" text-anchor="middle" font-size="11" font-family="Source Serif 4, Georgia, serif" fill="#1a1f2a">Étrepigney</text>
+  <rect x="1148.0" y="1146.0" width="88.0" height="28.0" rx="4" fill="#ffffff" stroke="#1e3d6e" stroke-width="1.4"/>
+  <text x="1192.0" y="1164.0" text-anchor="middle" font-size="11" font-family="Source Serif 4, Georgia, serif" fill="#1a1f2a">Saint-Ours</text>
 </g>
 <g class="nt-node nt-place" data-id="montluel-pingon" tabindex="0" role="button">
   
-  <rect x="900.0" y="1321.0" width="160.0" height="28.0" rx="4" fill="#ffffff" stroke="#1e3d6e" stroke-width="1.4"/>
-  <text x="980.0" y="1339.0" text-anchor="middle" font-size="11" font-family="Source Serif 4, Georgia, serif" fill="#1a1f2a">Le Pingon (Montluel)</text>
+  <rect x="880.0" y="1226.0" width="160.0" height="28.0" rx="4" fill="#ffffff" stroke="#1e3d6e" stroke-width="1.4"/>
+  <text x="960.0" y="1244.0" text-anchor="middle" font-size="11" font-family="Source Serif 4, Georgia, serif" fill="#1a1f2a">Le Pingon (Montluel)</text>
 </g>
 <g class="nt-node nt-place" data-id="pinget" tabindex="0" role="button">
   
-  <rect x="1116.0" y="1321.0" width="88.0" height="28.0" rx="4" fill="#ffffff" stroke="#1e3d6e" stroke-width="1.4"/>
-  <text x="1160.0" y="1339.0" text-anchor="middle" font-size="11" font-family="Source Serif 4, Georgia, serif" fill="#1a1f2a">Pinget</text>
+  <rect x="1052.0" y="1226.0" width="88.0" height="28.0" rx="4" fill="#ffffff" stroke="#1e3d6e" stroke-width="1.4"/>
+  <text x="1096.0" y="1244.0" text-anchor="middle" font-size="11" font-family="Source Serif 4, Georgia, serif" fill="#1a1f2a">Pinget</text>
 </g>
 <g class="nt-node nt-place" data-id="repingons" tabindex="0" role="button">
   
-  <rect x="1296.0" y="1321.0" width="88.0" height="28.0" rx="4" fill="#ffffff" stroke="#1e3d6e" stroke-width="1.4"/>
-  <text x="1340.0" y="1339.0" text-anchor="middle" font-size="11" font-family="Source Serif 4, Georgia, serif" fill="#1a1f2a">Repingons</text>
-</g>
-<g class="nt-node nt-place" data-id="repingonnes" tabindex="0" role="button">
-  
-  <rect x="1292.4" y="1376.0" width="95.2" height="28.0" rx="4" fill="#ffffff" stroke="#1e3d6e" stroke-width="1.4"/>
-  <text x="1340.0" y="1394.0" text-anchor="middle" font-size="11" font-family="Source Serif 4, Georgia, serif" fill="#1a1f2a">Repingonnes</text>
+  <rect x="1152.0" y="1226.0" width="88.0" height="28.0" rx="4" fill="#ffffff" stroke="#1e3d6e" stroke-width="1.4"/>
+  <text x="1196.0" y="1244.0" text-anchor="middle" font-size="11" font-family="Source Serif 4, Georgia, serif" fill="#1a1f2a">Repingons</text>
 </g>
 <g class="nt-node nt-place" data-id="aranc-place" tabindex="0" role="button">
   
-  <rect x="1636.0" y="1321.0" width="88.0" height="28.0" rx="4" fill="#ffffff" stroke="#1e3d6e" stroke-width="1.4"/>
-  <text x="1680.0" y="1339.0" text-anchor="middle" font-size="11" font-family="Source Serif 4, Georgia, serif" fill="#1a1f2a">Aranc</text>
+  <rect x="1252.0" y="1226.0" width="88.0" height="28.0" rx="4" fill="#ffffff" stroke="#1e3d6e" stroke-width="1.4"/>
+  <text x="1296.0" y="1244.0" text-anchor="middle" font-size="11" font-family="Source Serif 4, Georgia, serif" fill="#1a1f2a">Aranc</text>
 </g>
-<g class="nt-node nt-place" data-id="salagnat" tabindex="0" role="button">
+<g class="nt-node nt-place" data-id="feuillets" tabindex="0" role="button">
   
-  <rect x="1636.0" y="1376.0" width="88.0" height="28.0" rx="4" fill="#ffffff" stroke="#1e3d6e" stroke-width="1.4"/>
-  <text x="1680.0" y="1394.0" text-anchor="middle" font-size="11" font-family="Source Serif 4, Georgia, serif" fill="#1a1f2a">Salagnat</text>
+  <rect x="1352.0" y="1226.0" width="160.0" height="28.0" rx="4" fill="#ffffff" stroke="#1e3d6e" stroke-width="1.4"/>
+  <text x="1432.0" y="1244.0" text-anchor="middle" font-size="11" font-family="Source Serif 4, Georgia, serif" fill="#1a1f2a">Feuillets / Échelles</text>
 </g>
-<g class="nt-node nt-place" data-id="rougemont" tabindex="0" role="button">
+<g class="nt-node nt-place" data-id="feuillasse" tabindex="0" role="button">
   
-  <rect x="1776.0" y="1321.0" width="88.0" height="28.0" rx="4" fill="#ffffff" stroke="#1e3d6e" stroke-width="1.4"/>
-  <text x="1820.0" y="1339.0" text-anchor="middle" font-size="11" font-family="Source Serif 4, Georgia, serif" fill="#1a1f2a">Rougemont</text>
+  <rect x="1524.0" y="1226.0" width="88.0" height="28.0" rx="4" fill="#ffffff" stroke="#1e3d6e" stroke-width="1.4"/>
+  <text x="1568.0" y="1244.0" text-anchor="middle" font-size="11" font-family="Source Serif 4, Georgia, serif" fill="#1a1f2a">Feuillasse</text>
+</g>
+<g class="nt-node nt-place" data-id="nantua" tabindex="0" role="button">
+  
+  <rect x="1624.0" y="1226.0" width="88.0" height="28.0" rx="4" fill="#ffffff" stroke="#1e3d6e" stroke-width="1.4"/>
+  <text x="1668.0" y="1244.0" text-anchor="middle" font-size="11" font-family="Source Serif 4, Georgia, serif" fill="#1a1f2a">Nantua</text>
+</g>
+<g class="nt-node nt-place" data-id="givors" tabindex="0" role="button">
+  
+  <rect x="1757.2" y="1226.0" width="145.6" height="28.0" rx="4" fill="#ffffff" stroke="#1e3d6e" stroke-width="1.4"/>
+  <text x="1830.0" y="1244.0" text-anchor="middle" font-size="11" font-family="Source Serif 4, Georgia, serif" fill="#1a1f2a">Givors / Saint-Cyr</text>
+</g>
+<g class="nt-node nt-place" data-id="dole" tabindex="0" role="button">
+  
+  <rect x="1936.0" y="1226.0" width="88.0" height="28.0" rx="4" fill="#ffffff" stroke="#1e3d6e" stroke-width="1.4"/>
+  <text x="1980.0" y="1244.0" text-anchor="middle" font-size="11" font-family="Source Serif 4, Georgia, serif" fill="#1a1f2a">Dôle</text>
 </g>
 <g class="nt-node nt-place" data-id="mollard" tabindex="0" role="button">
   
-  <rect x="1881.6" y="1321.0" width="116.8" height="28.0" rx="4" fill="#ffffff" stroke="#1e3d6e" stroke-width="1.4"/>
-  <text x="1940.0" y="1339.0" text-anchor="middle" font-size="11" font-family="Source Serif 4, Georgia, serif" fill="#1a1f2a">Mollard Pingon</text>
-</g>
-<g class="nt-node nt-place" data-id="villarembert" tabindex="0" role="button">
-  
-  <rect x="1888.8" y="1376.0" width="102.4" height="28.0" rx="4" fill="#ffffff" stroke="#1e3d6e" stroke-width="1.4"/>
-  <text x="1940.0" y="1394.0" text-anchor="middle" font-size="11" font-family="Source Serif 4, Georgia, serif" fill="#1a1f2a">Villarembert</text>
+  <rect x="2041.6" y="1226.0" width="116.8" height="28.0" rx="4" fill="#ffffff" stroke="#1e3d6e" stroke-width="1.4"/>
+  <text x="2100.0" y="1244.0" text-anchor="middle" font-size="11" font-family="Source Serif 4, Georgia, serif" fill="#1a1f2a">Mollard Pingon</text>
 </g>
 <g class="nt-node nt-place" data-id="arpingon" tabindex="0" role="button">
   
-  <rect x="1776.0" y="1376.0" width="88.0" height="28.0" rx="4" fill="#ffffff" stroke="#1e3d6e" stroke-width="1.4"/>
-  <text x="1820.0" y="1394.0" text-anchor="middle" font-size="11" font-family="Source Serif 4, Georgia, serif" fill="#1a1f2a">Arpingon</text>
+  <rect x="2166.0" y="1226.0" width="88.0" height="28.0" rx="4" fill="#ffffff" stroke="#1e3d6e" stroke-width="1.4"/>
+  <text x="2210.0" y="1244.0" text-anchor="middle" font-size="11" font-family="Source Serif 4, Georgia, serif" fill="#1a1f2a">Arpingon</text>
+</g>
+<g class="nt-node nt-place" data-id="repingonnes" tabindex="0" role="button">
+  
+  <rect x="1148.4" y="1276.0" width="95.2" height="28.0" rx="4" fill="#ffffff" stroke="#1e3d6e" stroke-width="1.4"/>
+  <text x="1196.0" y="1294.0" text-anchor="middle" font-size="11" font-family="Source Serif 4, Georgia, serif" fill="#1a1f2a">Repingonnes</text>
+</g>
+<g class="nt-node nt-place" data-id="salagnat" tabindex="0" role="button">
+  
+  <rect x="1252.0" y="1276.0" width="88.0" height="28.0" rx="4" fill="#ffffff" stroke="#1e3d6e" stroke-width="1.4"/>
+  <text x="1296.0" y="1294.0" text-anchor="middle" font-size="11" font-family="Source Serif 4, Georgia, serif" fill="#1a1f2a">Salagnat</text>
+</g>
+<g class="nt-node nt-place" data-id="rougemont" tabindex="0" role="button">
+  
+  <rect x="1356.0" y="1276.0" width="88.0" height="28.0" rx="4" fill="#ffffff" stroke="#1e3d6e" stroke-width="1.4"/>
+  <text x="1400.0" y="1294.0" text-anchor="middle" font-size="11" font-family="Source Serif 4, Georgia, serif" fill="#1a1f2a">Rougemont</text>
+</g>
+<g class="nt-node nt-place" data-id="moutiers" tabindex="0" role="button">
+  
+  <rect x="1524.0" y="1276.0" width="88.0" height="28.0" rx="4" fill="#ffffff" stroke="#1e3d6e" stroke-width="1.4"/>
+  <text x="1568.0" y="1294.0" text-anchor="middle" font-size="11" font-family="Source Serif 4, Georgia, serif" fill="#1a1f2a">Moûtiers</text>
+</g>
+<g class="nt-node nt-place" data-id="annecy" tabindex="0" role="button">
+  
+  <rect x="1624.0" y="1276.0" width="88.0" height="28.0" rx="4" fill="#ffffff" stroke="#1e3d6e" stroke-width="1.4"/>
+  <text x="1668.0" y="1294.0" text-anchor="middle" font-size="11" font-family="Source Serif 4, Georgia, serif" fill="#1a1f2a">Annecy</text>
+</g>
+<g class="nt-node nt-place" data-id="blaye" tabindex="0" role="button">
+  
+  <rect x="1742.8" y="1276.0" width="174.4" height="28.0" rx="4" fill="#ffffff" stroke="#1e3d6e" stroke-width="1.4"/>
+  <text x="1830.0" y="1294.0" text-anchor="middle" font-size="11" font-family="Source Serif 4, Georgia, serif" fill="#1a1f2a">Saint-Sauveur-de-Blaye</text>
+</g>
+<g class="nt-node nt-place" data-id="etrepigney" tabindex="0" role="button">
+  
+  <rect x="1936.0" y="1276.0" width="88.0" height="28.0" rx="4" fill="#ffffff" stroke="#1e3d6e" stroke-width="1.4"/>
+  <text x="1980.0" y="1294.0" text-anchor="middle" font-size="11" font-family="Source Serif 4, Georgia, serif" fill="#1a1f2a">Étrepigney</text>
+</g>
+<g class="nt-node nt-place" data-id="villarembert" tabindex="0" role="button">
+  
+  <rect x="2048.8" y="1276.0" width="102.4" height="28.0" rx="4" fill="#ffffff" stroke="#1e3d6e" stroke-width="1.4"/>
+  <text x="2100.0" y="1294.0" text-anchor="middle" font-size="11" font-family="Source Serif 4, Georgia, serif" fill="#1a1f2a">Villarembert</text>
+</g>
+<g class="nt-node nt-place" data-id="lyon-canonica" tabindex="0" role="button">
+  
+  <rect x="1771.6" y="1326.0" width="116.8" height="28.0" rx="4" fill="#ffffff" stroke="#1e3d6e" stroke-width="1.4"/>
+  <text x="1830.0" y="1344.0" text-anchor="middle" font-size="11" font-family="Source Serif 4, Georgia, serif" fill="#1a1f2a">Lyon (canonry)</text>
 </g>
 <g class="nt-node nt-branch" data-id="branch-germanique" tabindex="0" role="button"><rect x="6" y="58" width="212.4" height="22" rx="4" fill="#f5f7fb" stroke="#efe4c4" stroke-width="1"/><text x="12" y="74" font-size="12" font-family="Fraunces, Georgia, serif" fill="#6f581c" font-weight="600">Probable path: Bego / Bigon</text></g>
 <g class="nt-node nt-branch" data-id="branch-burgonde" tabindex="0" role="button"><rect x="6" y="208" width="219.6" height="22" rx="4" fill="#f5f7fb" stroke="#efe4c4" stroke-width="1"/><text x="12" y="224" font-size="12" font-family="Fraunces, Georgia, serif" fill="#6f581c" font-weight="600">Hypothesis: Bingo / Binningi</text></g>
@@ -739,5 +745,5 @@
 <g class="nt-node nt-branch" data-id="branch-conques" tabindex="0" role="button"><rect x="6" y="543" width="118.8" height="22" rx="4" fill="#f5f7fb" stroke="#efe4c4" stroke-width="1"/><text x="12" y="559" font-size="12" font-family="Fraunces, Georgia, serif" fill="#6f581c" font-weight="600">Conques branch</text></g>
 <g class="nt-node nt-branch" data-id="branch-provence" tabindex="0" role="button"><rect x="6" y="688" width="147.6" height="22" rx="4" fill="#f5f7fb" stroke="#efe4c4" stroke-width="1"/><text x="12" y="704" font-size="12" font-family="Fraunces, Georgia, serif" fill="#6f581c" font-weight="600">Aix-to-Savoy chain</text></g>
 <g class="nt-node nt-branch" data-id="branch-savoie" tabindex="0" role="button"><rect x="6" y="848" width="176.4" height="22" rx="4" fill="#f5f7fb" stroke="#efe4c4" stroke-width="1"/><text x="12" y="864" font-size="12" font-family="Fraunces, Georgia, serif" fill="#6f581c" font-weight="600">Homonyms and parallels</text></g>
-<g class="nt-node nt-branch" data-id="branch-seigneuries" tabindex="0" role="button"><rect x="6" y="1088" width="147.6" height="22" rx="4" fill="#f5f7fb" stroke="#efe4c4" stroke-width="1"/><text x="12" y="1104" font-size="12" font-family="Fraunces, Georgia, serif" fill="#6f581c" font-weight="600">Seats of the house</text></g>
+<g class="nt-node nt-branch" data-id="branch-seigneuries" tabindex="0" role="button"><rect x="6" y="1168" width="147.6" height="22" rx="4" fill="#f5f7fb" stroke="#efe4c4" stroke-width="1"/><text x="12" y="1184" font-size="12" font-family="Fraunces, Georgia, serif" fill="#6f581c" font-weight="600">Seats of the house</text></g>
 </svg>

@@ -103,60 +103,57 @@ NODES: dict[str, tuple[float, float, str, str, bool]] = {
     "equessery": (1340, 800, "Equessery", "place", False),
     "germi": (1540, 800, "Germi", "place", False),
     "pigonnet": (1740, 800, "Pigonnet", "place", False),
-    # --- Homonymes: under the forms they echo (y 840–920), short dotted links ---
+    # --- Homonymes: under the forms they echo (y 840–920); seat rail is below ---
     "piconus-pinerolo": (1000, 850, "Piconus (Pinerolo 1183)", "person", False),
     "pinzonus": (1180, 850, "Pinzonus / Pinzanus", "person", False),
     "de-pingono": (1460, 900, "de Pingono (Novare)", "person", False),
     "pinconus-chieri": (1620, 850, "Pinconus (Chieri)", "person", False),
     "pignonus": (1720, 900, "Petrus Pignonus 1299", "person", False),
-    "pignone": (1880, 940, "Pignone (Naples)", "person", False),
+    "pignone": (1880, 900, "Pignone (Naples)", "person", False),
     "pincon-forms": (1920, 850, "Pincon / Pinconus / Pinconio", "person", False),
-    "pingon-rasht": (1740, 940, "Pingon (Rasht)", "place", False),
-    # --- Lieux: by century; unique x except genuine groups (same column only then) ---
-    # XIVᵉ–XVIᵉ
-    "culoz": (1060, 1000, "Culoz", "place", False),
-    "cusy": (1240, 1000, "Cusy (baronnie)", "place", False),
-    "la-motte": (1460, 1000, "La Motte-Servolex", "place", False),
-    "chateau-pingon": (1460, 1055, "Château de Pingon", "place", False),
-    "ferme-pingon": (1460, 1110, "Ferme de Pingon", "place", False),
-    "poncin": (1680, 1000, "Poncin", "place", False),
-    "chambery": (1820, 1000, "Chambéry", "place", False),
-    "turin": (1960, 1055, "Turin / Casa del Pingone", "place", False),
-    "premeyzel": (1140, 1055, "Premeyzel", "place", False),
-    "saint-ange": (1320, 1055, "Saint-Ange", "place", False),
-    "lochieu": (1640, 1055, "Lochieu (Colombier)", "place", False),
-    "la-paliere": (1640, 1110, "La Palière", "place", False),
-    # XVIIᵉ–XVIIIᵉ — each title its own x (no false vertical place-chain)
-    "prangin": (980, 1165, "Prangin / Prangins", "place", False),
-    "marlioz": (1120, 1165, "Marlioz", "place", False),
-    "sallenoves": (1260, 1165, "Sallenôves", "place", False),
-    "montfort": (1380, 1165, "Montfort", "place", False),
-    "bonvillaret": (1500, 1165, "Bonvillaret", "place", False),
-    "crest": (1620, 1165, "Crest", "place", False),
-    "feuillets": (1760, 1165, "Feuillets / Échelles", "place", False),
-    "feuillasse": (1900, 1165, "Feuillasse", "place", False),
-    "dole": (1960, 1225, "Dôle", "place", False),
-    "la-cueille": (980, 1225, "La Cueille", "place", False),
-    "feuillan": (1120, 1225, "Feuillan", "place", False),
-    "saint-ours": (1260, 1225, "Saint-Ours", "place", False),
-    "nantua": (1380, 1225, "Nantua", "place", False),
-    "givors": (1520, 1225, "Givors / Saint-Cyr", "place", False),
-    "blaye": (1520, 1280, "Saint-Sauveur-de-Blaye", "place", False),
-    "lyon-canonica": (1520, 1335, "Lyon (canonicat)", "place", False),
-    "annecy": (1680, 1225, "Annecy", "place", False),
-    "moutiers": (1820, 1225, "Moûtiers", "place", False),
-    "etrepigney": (1960, 1280, "Étrepigney", "place", False),
-    # moderne / toponymes
-    "montluel-pingon": (980, 1335, "Le Pingon (Montluel)", "place", False),
-    "pinget": (1160, 1335, "Pinget", "place", False),
-    "repingons": (1340, 1335, "Repingons", "place", False),
-    "repingonnes": (1340, 1390, "Repingonnes", "place", False),
-    "aranc-place": (1680, 1335, "Aranc", "place", False),
-    "salagnat": (1680, 1390, "Salagnat", "place", False),
-    "rougemont": (1820, 1335, "Rougemont", "place", False),
-    "mollard": (1940, 1335, "Mollard Pingon", "place", False),
-    "villarembert": (1940, 1390, "Villarembert", "place", False),
-    "arpingon": (1820, 1390, "Arpingon", "place", False),
+    "pingon-rasht": (1800, 940, "Pingon (Rasht)", "place", False),
+    # --- Lieux: main rail + sub-rail; Cusy titles from Cusy; packed hang rows ---
+    "culoz": (964, 1005, "Culoz", "place", False),
+    "cusy": (1084, 1005, "Cusy (baronnie)", "place", False),
+    "premeyzel": (1204, 1005, "Premeyzel", "place", False),
+    "saint-ange": (1306, 1005, "Saint-Ange", "place", False),
+    "la-motte": (1433, 1005, "La Motte-Servolex", "place", False),
+    "poncin": (1585, 1005, "Poncin", "place", False),
+    "chambery": (1685, 1005, "Chambéry", "place", False),
+    "turin": (1840, 1005, "Turin / Casa del Pingone", "place", False),
+    "chateau-pingon": (1433, 1055, "Château de Pingon", "place", False),
+    "lochieu": (1585, 1055, "Lochieu (Colombier)", "place", False),
+    "ferme-pingon": (1433, 1105, "Ferme de Pingon", "place", False),
+    "la-paliere": (1585, 1105, "La Palière", "place", False),
+    "prangin": (933, 1110, "Prangin / Prangins", "place", False),
+    "marlioz": (1058, 1110, "Marlioz", "place", False),
+    "sallenoves": (1154, 1110, "Sallenôves", "place", False),
+    "montfort": (1250, 1110, "Montfort", "place", False),
+    "bonvillaret": (1292, 1160, "Bonvillaret", "place", False),
+    "crest": (904, 1160, "Crest", "place", False),
+    "la-cueille": (1000, 1160, "La Cueille", "place", False),
+    "feuillan": (1096, 1160, "Feuillan", "place", False),
+    "saint-ours": (1192, 1160, "Saint-Ours", "place", False),
+    "montluel-pingon": (960, 1240, "Le Pingon (Montluel)", "place", False),
+    "pinget": (1096, 1240, "Pinget", "place", False),
+    "repingons": (1196, 1240, "Repingons", "place", False),
+    "aranc-place": (1296, 1240, "Aranc", "place", False),
+    "feuillets": (1432, 1240, "Feuillets / Échelles", "place", False),
+    "feuillasse": (1568, 1240, "Feuillasse", "place", False),
+    "nantua": (1668, 1240, "Nantua", "place", False),
+    "givors": (1830, 1240, "Givors / Saint-Cyr", "place", False),
+    "dole": (1980, 1240, "Dôle", "place", False),
+    "mollard": (2100, 1240, "Mollard Pingon", "place", False),
+    "arpingon": (2210, 1240, "Arpingon", "place", False),
+    "repingonnes": (1196, 1290, "Repingonnes", "place", False),
+    "salagnat": (1296, 1290, "Salagnat", "place", False),
+    "rougemont": (1400, 1290, "Rougemont", "place", False),
+    "moutiers": (1568, 1290, "Moûtiers", "place", False),
+    "annecy": (1668, 1290, "Annecy", "place", False),
+    "blaye": (1830, 1290, "Saint-Sauveur-de-Blaye", "place", False),
+    "etrepigney": (1980, 1290, "Étrepigney", "place", False),
+    "villarembert": (2100, 1290, "Villarembert", "place", False),
+    "lyon-canonica": (1830, 1340, "Lyon (canonicat)", "place", False),
 }
 
 LABELS_EN: dict[str, str] = {
@@ -308,50 +305,48 @@ EDGES: list[tuple[str, str, str]] = [
     ("pingon-aranc", "pingon-rasht", "para"),
     ("piconus-pinerolo", "pinzonus", "para"),
     ("pinconus-chieri", "de-pingono", "para"),
-    # --- House seats: each (or a genuine group) attaches to the chain ---
-    ("humbert", "poncin", "lieu"),
-    ("aix-place", "culoz", "lieu"),
-    ("equessery", "cusy", "lieu"),
-    ("germi", "la-motte", "lieu"),
+    # --- House seats: groups + Cusy titles from Cusy; rail heads hang in build() ---
     ("la-motte", "chateau-pingon", "lieu"),
+    ("poncin", "lochieu", "lieu"),
     ("chateau-pingon", "ferme-pingon", "lieu"),
-    ("pingone", "chambery", "lieu"),
-    ("pingone", "turin", "lieu"),
-    ("pingon-aix", "premeyzel", "lieu"),
-    ("pingon-aix", "saint-ange", "lieu"),
-    ("pingon-aranc", "lochieu", "lieu"),
     ("lochieu", "la-paliere", "lieu"),
-    # Cusy barony titles — each to the chain at Cusy’s column, not chained to each other
-    ("equessery", "prangin", "lieu"),
-    ("equessery", "marlioz", "lieu"),
-    ("equessery", "sallenoves", "lieu"),
-    ("equessery", "montfort", "lieu"),
-    ("equessery", "bonvillaret", "lieu"),
-    ("equessery", "crest", "lieu"),
-    ("equessery", "la-cueille", "lieu"),
-    ("equessery", "feuillan", "lieu"),
-    ("equessery", "saint-ours", "lieu"),
-    ("pingone", "feuillets", "lieu"),
-    ("pingone", "feuillasse", "lieu"),
-    ("pingonis", "nantua", "lieu"),
-    # Gaspard’s offices (related group)
-    ("pingone", "givors", "lieu"),
+    ("cusy", "prangin", "lieu"),
+    ("cusy", "marlioz", "lieu"),
+    ("cusy", "sallenoves", "lieu"),
+    ("cusy", "montfort", "lieu"),
+    ("cusy", "bonvillaret", "lieu"),
+    ("prangin", "crest", "lieu"),
+    ("marlioz", "la-cueille", "lieu"),
+    ("sallenoves", "feuillan", "lieu"),
+    ("montfort", "saint-ours", "lieu"),
     ("givors", "blaye", "lieu"),
     ("givors", "lyon-canonica", "lieu"),
-    ("pingone", "dole", "lieu"),
     ("dole", "etrepigney", "lieu"),
-    ("pingone", "annecy", "lieu"),
-    ("pingone", "moutiers", "lieu"),
-    ("pingon-aranc", "aranc-place", "lieu"),
+    ("feuillasse", "moutiers", "lieu"),
+    ("nantua", "annecy", "lieu"),
     ("aranc-place", "salagnat", "lieu"),
     ("aranc-place", "rougemont", "lieu"),
-    ("pingone", "mollard", "lieu"),
     ("mollard", "villarembert", "lieu"),
-    ("pingone", "arpingon", "lieu"),
-    ("pingone", "pinget", "lieu"),
-    ("pingone", "repingons", "lieu"),
     ("repingons", "repingonnes", "lieu"),
-    ("pingon-aranc", "montluel-pingon", "lieu"),
+]
+
+# Shared seat rails below the homonym band.
+# Main rail: two feeders from the chain; short ticks to early seats.
+# Sub-rail: two drops from the main rail; short ticks to later seats.
+SEAT_RAIL_Y = 968.0
+SEAT_SUBRAIL_Y = 1205.0
+SEAT_RAIL_FEEDERS: list[tuple[str, float]] = [
+    ("equessery", 1340.0),
+    ("pigonnet", 1780.0),
+]
+SEAT_SUBRAIL_FEEDERS: list[float] = [1490.0, 1900.0]
+SEAT_RAIL_HANG: list[str] = [
+    "culoz", "cusy", "premeyzel", "saint-ange", "la-motte", "poncin",
+    "chambery", "turin",
+]
+SEAT_SUBRAIL_HANG: list[str] = [
+    "montluel-pingon", "pinget", "repingons", "aranc-place",
+    "feuillets", "feuillasse", "nantua", "givors", "dole", "mollard", "arpingon",
 ]
 
 ERAS = [
@@ -374,7 +369,7 @@ BRANCHES_FR = [
     (555, "Branche de Conques", "branch-conques"),
     (700, "Chaîne d’Aix à la Savoie", "branch-provence"),
     (860, "Homonymes et parallèles", "branch-savoie"),
-    (1100, "Lieux de la maison", "branch-seigneuries"),
+    (1180, "Lieux de la maison", "branch-seigneuries"),
 ]
 BRANCHES_EN = [
     (70, "Probable path: Bego / Bigon", "branch-germanique"),
@@ -384,7 +379,7 @@ BRANCHES_EN = [
     (555, "Conques branch", "branch-conques"),
     (700, "Aix-to-Savoy chain", "branch-provence"),
     (860, "Homonyms and parallels", "branch-savoie"),
-    (1100, "Seats of the house", "branch-seigneuries"),
+    (1180, "Seats of the house", "branch-seigneuries"),
 ]
 ERAS_EN = [
     (210, 380, "6th–8th c."),
@@ -398,7 +393,10 @@ ERAS_EN = [
     (1780, 2040, "modern"),
 ]
 
-W, H = 2100, 1440
+W, H = 2320, 1400
+# Extend the last era band to the canvas edge.
+ERAS[-1] = (1780, W, ERAS[-1][2])
+ERAS_EN[-1] = (1780, W, ERAS_EN[-1][2])
 
 
 def esc(s: str) -> str:
@@ -525,6 +523,80 @@ def check_layout(lang: str) -> list[str]:
     return issues
 
 
+def seat_rail_paths(lang: str) -> list[str]:
+    """Main rail (2 chain feeders) + sub-rail (2 drops) + short ticks; no comb through homonyms."""
+    st = STYLE["lieu"]
+    stroke = st["stroke"]
+    width = st["width"]
+    parts: list[str] = []
+
+    def ticks(rail_y: float, hang: list[str], rail_id: str) -> list[float]:
+        xs: list[float] = []
+        for nid in hang:
+            if nid not in NODES:
+                continue
+            x = NODES[nid][0]
+            xs.append(x)
+            top = attach_point(nid, x, rail_y - 40, lang)[1]
+            parts.append(
+                f'<path class="nt-edge nt-edge-lieu nt-seat-tick" data-edge="seat-tick-{esc(nid)}" '
+                f'data-from="{rail_id}" data-to="{esc(nid)}" '
+                f'd="M {x:.1f} {rail_y:.1f} L {x:.1f} {top:.1f}" fill="none" '
+                f'stroke="{stroke}" stroke-width="{width}" stroke-linecap="round"/>'
+            )
+        return xs
+
+    hang_xs = ticks(SEAT_RAIL_Y, SEAT_RAIL_HANG, "seat-rail")
+    sub_xs = ticks(SEAT_SUBRAIL_Y, SEAT_SUBRAIL_HANG, "seat-subrail")
+    all_xs = hang_xs + sub_xs
+    if not all_xs:
+        return parts
+    x0 = min(all_xs) - 12
+    x1 = max(all_xs) + 12
+    parts.insert(
+        0,
+        f'<path class="nt-edge nt-edge-lieu nt-seat-rail" data-edge="seat-rail" '
+        f'd="M {x0:.1f} {SEAT_RAIL_Y:.1f} L {x1:.1f} {SEAT_RAIL_Y:.1f}" fill="none" '
+        f'stroke="{stroke}" stroke-width="{width}" stroke-linecap="round"/>',
+    )
+    parts.insert(
+        1,
+        f'<path class="nt-edge nt-edge-lieu nt-seat-rail" data-edge="seat-subrail" '
+        f'd="M {x0:.1f} {SEAT_SUBRAIL_Y:.1f} L {x1:.1f} {SEAT_SUBRAIL_Y:.1f}" fill="none" '
+        f'stroke="{stroke}" stroke-width="{width}" stroke-linecap="round"/>',
+    )
+    for i, fx in enumerate(SEAT_SUBRAIL_FEEDERS):
+        parts.insert(
+            2 + i,
+            f'<path class="nt-edge nt-edge-lieu nt-seat-feeder" data-edge="seat-subfeeder-{i}" '
+            f'data-from="seat-rail" data-to="seat-subrail" '
+            f'd="M {fx:.1f} {SEAT_RAIL_Y:.1f} L {fx:.1f} {SEAT_SUBRAIL_Y:.1f}" fill="none" '
+            f'stroke="{stroke}" stroke-width="{width}" stroke-linecap="round"/>',
+        )
+    for i, (src, fx) in enumerate(SEAT_RAIL_FEEDERS):
+        if src not in NODES:
+            continue
+        sy = NODES[src][1]
+        y_from = attach_point(src, fx, SEAT_RAIL_Y, lang)[1]
+        sx = attach_point(src, fx, SEAT_RAIL_Y, lang)[0]
+        if abs(sx - fx) < 8:
+            d = f"M {sx:.1f} {y_from:.1f} L {fx:.1f} {SEAT_RAIL_Y:.1f}"
+        else:
+            mid_y = min(sy + 28, SEAT_RAIL_Y - 8)
+            d = (
+                f"M {sx:.1f} {y_from:.1f} L {sx:.1f} {mid_y:.1f} "
+                f"L {fx:.1f} {mid_y:.1f} L {fx:.1f} {SEAT_RAIL_Y:.1f}"
+            )
+        parts.insert(
+            i,
+            f'<path class="nt-edge nt-edge-lieu nt-seat-feeder" data-edge="seat-feeder-{i}" '
+            f'data-from="{esc(src)}" data-to="seat-rail" d="{d}" fill="none" '
+            f'stroke="{stroke}" stroke-width="{width}" stroke-linecap="round"/>',
+        )
+    return parts
+
+
+
 def build(*, lang: str = "fr") -> str:
     eras = ERAS if lang == "fr" else ERAS_EN
     branches = BRANCHES_FR if lang == "fr" else BRANCHES_EN
@@ -581,6 +653,8 @@ def build(*, lang: str = "fr") -> str:
         )
     for i, (a, b, k) in enumerate(EDGES):
         parts.append(edge_path(a, b, k, lang, i))
+    # Seat rail after name/para edges so ticks sit under the chain, above the cards.
+    parts.extend(seat_rail_paths(lang))
     for nid, (x, y, label_fr, kind, recon) in NODES.items():
         label = node_label(nid, label_fr, lang)
         parts.append(node_box(nid, x, y, label, kind, recon))
@@ -673,7 +747,7 @@ def _build_notices() -> None:
         "branch",
         "Homonymes et parallèles",
         "Homonyms and parallels",
-        "Même graphie ne veut pas dire même famille. Chaque homonyme est placé sous la forme qu’il échoit, et relié en pointillé : Piconus de Pinerolo à Piconus d’Aix, Pinconus de Chieri à Pinconus de Montcaret, de Pingono de Novare à de Pingon d’Aix, Pignone et Petrus Pignonus à Pingone / Pingonis, Pinconius aux formes Pincon, le Pingon du Rasht à Pingon d’Aranc. Parallèles à comparer, non à fusionner. La suite savoisienne est sur la bande « Chaîne d’Aix à la Savoie ».",
+        "Même graphie ne veut pas dire même famille. Chaque homonyme est placé sous la forme à laquelle il fait écho, et relié en pointillé : Piconus de Pinerolo à Piconus d’Aix, Pinconus de Chieri à Pinconus de Montcaret, de Pingono de Novare à de Pingon d’Aix, Pignone et Petrus Pignonus à Pingone / Pingonis, Pinconius aux formes Pincon, le Pingon du Rasht à Pingon d’Aranc. Parallèles à comparer, non à fusionner. La suite savoisienne est sur la bande « Chaîne d’Aix à la Savoie ».",
         "The same spelling does not mean the same family. Each homonym sits under the form it echoes, linked with a dotted stroke: Piconus of Pinerolo to Piconus of Aix, Pinconus of Chieri to Pinconus of Montcaret, de Pingono of Novara to de Pingon of Aix, Pignone and Petrus Pignonus to Pingone / Pingonis, Pinconius to the Pincon forms, the Pingon of Rasht to Pingon of Aranc. Parallels to compare, not to merge. The Savoyard continuation is on the “Aix-to-Savoy chain” band.",
         "chapitres.html#pignone-provence-naples",
     )
@@ -682,8 +756,8 @@ def _build_notices() -> None:
         "branch",
         "Lieux de la maison",
         "Seats of the house",
-        "Les sièges et toponymes où la maison fixe le nom, rangés sous la chaîne par siècles. Chaque siège (ou un petit groupe vraiment lié : La Motte et son château, Mollard Pingon et Villarembert, Repingons et Repingonnes, les offices de Gaspard) s’accroche à la chaîne par un trait gris, sans enchaîner des lieux sans rapport. Les homonymes, juste sous les graphies qu’ils échoient, restent en pointillé.",
-        "The seats and toponyms where the house fixes the name, set under the chain by centuries. Each seat (or a small genuinely related group: La Motte and its château, Mollard Pingon and Villarembert, Repingons and Repingonnes, Gaspard’s offices) attaches to the chain with a gray stroke, without chaining unrelated places. The homonyms, just under the spellings they echo, stay dotted.",
+        "Les sièges et toponymes où la maison fixe le nom, rangés sous la chaîne par siècles. Sous la bande des homonymes, une barre grise porte les sièges : deux courtes descentes depuis la chaîne alimentent la barre, une seconde barre plus bas reçoit les sièges plus tardifs, et chaque siège (ou un petit groupe vraiment lié : La Motte et son château, Mollard Pingon et Villarembert, Repingons et Repingonnes, les offices de Gaspard) pend par une courte verticale, sans traverser les homonymes ni enchaîner des lieux sans rapport. Les homonymes, juste sous les graphies auxquelles ils font écho, restent en pointillé.",
+        "The seats and toponyms where the house fixes the name, set under the chain by centuries. Below the homonym band, a gray rail carries the seats: two short drops from the chain feed the rail, a second rail lower down receives the later seats, and each seat (or a small genuinely related group: La Motte and its château, Mollard Pingon and Villarembert, Repingons and Repingonnes, Gaspard’s offices) hangs by a short vertical tick, without crossing the homonyms or chaining unrelated places. The homonyms, just under the spellings they echo, stay dotted.",
         "chapitres.html#titres",
     )
 
