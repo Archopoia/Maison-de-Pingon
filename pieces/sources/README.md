@@ -1,11 +1,12 @@
 # Sources PDF / articles - catalogue
 
-Mise à jour : 24 déc. 2026 - exemplaire de Montolieu, arrêt de 1779 (photographies, arbre dépliant, illustrations) ; armes dessinées d’après Foras, tome IV, en tête du site ; devise Soli Deo Gloria. 23 déc. 2026 - Pièces attestations anciennes (screenshots) ; armoiries sur l’arbre ; Grimoardus / Piconis ; Name-links ; Plus loin qu’Aix ; suite Picono ; Henry d’Aix.
+Mise à jour : 24 déc. 2026 - Foras, tome IV, page 398, note sur une origine albanaise ; exemplaire de Montolieu, arrêt de 1779 (photographies, arbre dépliant, illustrations) ; armes dessinées d’après Foras, tome IV, en tête du site ; devise Soli Deo Gloria. 23 déc. 2026 - Pièces attestations anciennes (screenshots) ; armoiries sur l’arbre ; Grimoardus / Piconis ; Name-links ; Plus loin qu’Aix ; suite Picono ; Henry d’Aix.
 
 ## Colligés (notes dans ce dossier)
 
 | Source | Lien | Note locale |
 |--------|------|-------------|
+| Foras, tome IV, page 398, origine albanaise, 24 XII 2026 | Chapitres `#foras-origine-albanaise` · `#armes-lieux` ; Pièces `#foras-iv-pingon-p398` | [`foras-iv-pingon-p398-origine-albanaise-2026-12-24.md`](foras-iv-pingon-p398-origine-albanaise-2026-12-24.md) · photographie [`foras-iv/foras-iv-pingon-p398.png`](foras-iv/foras-iv-pingon-p398.png). Note (2) : « On verra plus loin ce qu’il faut croire de cette origine albanaise. » Pages suivantes non lues. |
 | Exemplaire de Montolieu, arrêt de 1779, 24 XII 2026 | [Librairie Abelard, Montolieu](https://montolieu.org/fr/1779-armoiries-de-la-maison-de-pingon-aux-armes) ; Pièces `#exemplaire-montolieu` | [`exemplaire-montolieu-arret-1779-2026-12-24.md`](exemplaire-montolieu-arret-1779-2026-12-24.md). Neuf photographies, arbre dépliant absent du PDF, dédicace de 1908, illustrations du PDF. Dossier [`../arret-1779/exemplaire-montolieu/`](../arret-1779/exemplaire-montolieu/). |
 | Armes dessinées d’après Foras, tome IV, 24 XII 2026 | En-tête du site (dessin sans phylactère) ; Pièces `#armes-pingon-foras-tome4` et `#armes-pingon-foras-tome4-devise` | [`armes-pingon-foras-tome4-2026-12-24.md`](armes-pingon-foras-tome4-2026-12-24.md). Deux dessins d’après Foras, tome IV, le second avec la devise *Soli Deo Gloria*. |
 | Pinto de Salerne et de Naples : vérification, 23 XII 2026 (agent-only) | Aucun lien avec les Pignone de Naples ni la maison de Pingon ; ne pas réintroduire Andrea Pinto | Dossier [`pinto-verification-2026-12-23/`](pinto-verification-2026-12-23/README.md) · fiche retirée [`andrea-pinto-retire-2026-12-23.md`](andrea-pinto-retire-2026-12-23.md) |
@@ -60,7 +61,7 @@ Mise à jour : 24 déc. 2026 - exemplaire de Montolieu, arrêt de 1779 (photogra
 | Falletans 1749 | AD Jura `3E/383` | Jeanne épouse Lance. À colliger (voir la note Dôle) |
 | Aranc Révolution 1790–99 | Jacquet inventaire 1990 | [`aranc-revolution-jacquet-note.md`](aranc-revolution-jacquet-note.md). C.F. Depingon, écuyer. J.B., juge de paix |
 | Saint-Romain / Gaspard 1778 | saintromainengier.fr | [`saint-romain-gier-parallel-note.md`](saint-romain-gier-parallel-note.md) |
-| Foras IV *de Pingon* | livr. 26–27 p. 393–424 | [`foras-iv-pingon-cote-note.md`](foras-iv-pingon-cote-note.md). Hors ligne. 1819 vs 1823 |
+| Foras IV *de Pingon* | livr. 26–27 p. 393–424 | [`foras-iv-pingon-cote-note.md`](foras-iv-pingon-cote-note.md). Page 398 lue le 24 XII 2026. Suite de l’article hors ligne. 1819 vs 1823 |
 | Chaîne 1424–1644 | PDF fonds constitués 1E2328 + arrêt 1779 + LOT2471 | [`chaine-agnatique-etat-2026-12-02.md`](chaine-agnatique-etat-2026-12-02.md). Correction 14 déc. : Humbert de Poncin rétabli (B 8968–8970, pas B 8240). Ponts A–D : [`lignee-aranc-2026-12-14.md`](lignee-aranc-2026-12-14.md). Suite ouverte |
 | Notaires de Poncin / Turin | répertoire AST, lettre P | [`notaires-poncin-turin-2026-12-14.md`](notaires-poncin-turin-2026-12-14.md). Giovannetto, Pierre, Antoine, Humbert. Feuillets non ouverts. Successeur à Poncin : Pierre Veyssie, 1459 |
 | Ponts A–D, second passage | sommaire B tome III, MDSSHA 32, Guichenon, Baux, Jacquet 1990 | [`lignee-aranc-2026-12-14.md`](lignee-aranc-2026-12-14.md). Grades tenus. Pierre de Pongin, 1453, non versé |
