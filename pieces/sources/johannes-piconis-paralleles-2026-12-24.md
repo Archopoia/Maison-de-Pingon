@@ -71,3 +71,5 @@ Les ponts existants sont conservés. Leur libellé dit maintenant un parallèle,
 ## Ce qui a été versé
 
 Carte corrigée `johannes-piconis-grenoble-1095`. Carte nouvelle `johannes-pango-ovorio-1133`. Pico reste une lecture possible du génitif, sans acte qui nomme le père. Histoire, chapitres, Archive, arbre du nom. `peopleCount` : 609.
+
+Sur la carte des lieux, la fiche de Johannes Piconis et celle de Pico sont posées en Dauphiné, précision de région : l’acte ne nomme pas la paroisse, et Le Genevrey n’est que la lecture de Genevrea, dont les tenanciers précèdent la mention. Johannes Pango et le toponyme Picino sont posés en Piémont, précision de région : les pages lues ne donnent pas de commune, et Ovorio n’est pas identifié à Cavour.

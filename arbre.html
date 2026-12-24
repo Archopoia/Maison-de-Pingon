@@ -21,6 +21,9 @@ window.PingonLang = (function () {
   }
   return { lang: lang, href: href, go: go };
 })();
+if (new URLSearchParams(location.search).get("view") === "map") {
+  document.documentElement.classList.add("is-map-view");
+}
 </script>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
@@ -49,6 +52,9 @@ window.PingonLang = (function () {
 <link rel="preconnect" href="https://fonts.googleapis.com" />
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650&family=IBM+Plex+Sans:wght@400;500;650&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/vendor/leaflet/leaflet.css" />
+<link rel="stylesheet" href="assets/vendor/leaflet.markercluster/MarkerCluster.css" />
+<link rel="stylesheet" href="assets/vendor/leaflet.markercluster/MarkerCluster.Default.css" />
 <link rel="stylesheet" href="assets/site.css" />
 </head>
 <body>
@@ -112,6 +118,10 @@ window.PingonLang = (function () {
 </section>
 
 <main id="contenu" class="wrap-wide">
+ <div class="view-tabs chip-group" role="tablist" aria-label="Lecture de l’arbre">
+ <button type="button" class="chip" data-view-tab="tree" aria-pressed="true">Arbre</button>
+ <button type="button" class="chip" data-view-tab="map" aria-pressed="false">Carte</button>
+ </div>
  <div class="tree-toolbar" role="toolbar" aria-label="Contrôles de l’arbre">
  <label for="tree-search">Rechercher</label>
  <input id="tree-search" type="search" placeholder="Emmanuel-Philibert, Henry, Bermond, Augustin…" autocomplete="off" />
@@ -120,25 +130,38 @@ window.PingonLang = (function () {
  <button type="button" class="chip" id="btn-line" aria-pressed="false">Ligne directe</button>
  <button type="button" class="chip" id="btn-lineage-tour" aria-pressed="false">Parcourir la lignée</button>
  </div>
- <button type="button" class="btn btn-ghost" id="btn-expand">Vue d’ensemble</button>
- <span class="timeline-scale" aria-label="Largeur de la frise">
+ <button type="button" class="btn btn-ghost" id="btn-expand" data-tree-only>Vue d’ensemble</button>
+ <span class="timeline-scale" data-tree-only aria-label="Largeur de la frise">
  <label for="timeline-scale">Frise</label>
  <input id="timeline-scale" type="range" min="6" max="28" step="0.5" value="16" title="Compresser ou étendre les siècles" />
  <span id="timeline-scale-label">16 px/an</span>
  </span>
- <span class="zoom-controls" aria-label="Zoom">
+ <span class="zoom-controls" data-tree-only aria-label="Zoom">
  <button type="button" class="btn btn-ghost" id="btn-zoom-out" title="Zoom arrière">−</button>
  <span id="zoom-label">100 %</span>
  <button type="button" class="btn btn-ghost" id="btn-zoom-in" title="Zoom avant">+</button>
  <button type="button" class="btn btn-ghost" id="btn-zoom-fit">Ajuster</button>
  <button type="button" class="btn btn-ghost" id="btn-zoom-reset">1:1</button>
  </span>
+ <span class="map-controls chip-group" data-map-only hidden aria-label="Contrôles de la carte">
+ <button type="button" class="chip" id="map-pins-only" aria-pressed="true">Épingles</button>
+ <button type="button" class="chip" id="map-pins-names" aria-pressed="false">Épingles et noms</button>
+ <button type="button" class="chip" id="map-layer-family" aria-pressed="false">Arbre familial</button>
+ <button type="button" class="chip" id="map-layer-name" aria-pressed="false">Arbre du nom</button>
+ <button type="button" class="chip" id="map-layer-both" aria-pressed="true">Les deux</button>
+ <button type="button" class="btn btn-ghost" id="map-fit">Ajuster la carte</button>
+ </span>
  <span id="tree-status" style="margin-left:auto;font-size:.8rem;color:var(--muted)"></span>
+ <span id="map-status" data-map-only hidden style="font-size:.8rem;color:var(--muted)"></span>
  </div>
 
- <div class="tree-app" aria-label="Visualisation de l’arbre">
+ <div class="tree-app" id="tree-app" aria-label="Visualisation de l’arbre">
  <div class="tree-stage" id="tree-viewport" title="Glisser pour déplacer · pincer ou molette pour zoomer">
  <div id="tree-canvas" class="tree-canvas"></div>
+ </div>
+ <div class="map-stage" id="map-viewport" hidden>
+ <div id="family-map" class="family-map" role="application" aria-label="Carte des lieux de la maison"></div>
+ <p class="map-legend">Une épingle par fiche, au lieu le plus précis que les sources permettent. Le fond et le bord suivent la branche. Les armes paraissent dans l’épingle quand la fiche les porte. Les notices de l’arbre du nom ont un contour losangé. Au survol, le nom s’affiche et les liens directs se dessinent comme sur l’arbre.</p>
  </div>
  <aside id="tree-drawer" class="tree-drawer" tabindex="-1" aria-live="polite">
  <p class="empty">Chargement de l’arbre…</p>
@@ -152,7 +175,7 @@ window.PingonLang = (function () {
 
  <div id="date-conflicts" class="date-conflicts"></div>
  <p class="note" style="margin-top:1.2rem">
- Les dates sont celles des pièces. On saisit le fond pour se déplacer ; la molette, les boutons, ou un pincement à deux doigts règlent le zoom. Chaque nom ouvre sa notice. La lignée d’Aranc se lit dans l’<a href="monographie.html#ponts-aranc">histoire</a>.
+ Les dates sont celles des pièces. On saisit le fond pour se déplacer ; la molette, les boutons, ou un pincement à deux doigts règlent le zoom. Chaque nom ouvre sa notice. La <a href="arbre.html?view=map">carte</a> pose une épingle par fiche, au lieu retenu. La lignée d’Aranc se lit dans l’<a href="monographie.html#ponts-aranc">histoire</a>.
  <a href="https://www.skills.sh/phillips-jon/note-taking-skills/family-history-notes">Comment tenir les dates d’une famille</a>.
  <a href="https://www.skills.sh/zebbern/claude-code-guide/timeline-builder">Comment ranger les générations</a>.
  </p>
@@ -779,7 +802,10 @@ window.PingonLang = (function () {
 <script src="assets/i18n.js"></script>
 <script src="assets/dates.js" defer></script>
 <script src="assets/cite.js" defer></script>
+<script src="assets/vendor/leaflet/leaflet.js" defer></script>
+<script src="assets/vendor/leaflet.markercluster/leaflet.markercluster.js" defer></script>
 <script src="assets/tree.js" defer></script>
+<script src="assets/map.js" defer></script>
 <script src="assets/lineage-tour.js" defer></script>
 <script src="assets/arbre-stats.js" defer></script>
 <script src="assets/site-ux.js" defer></script>

@@ -227,6 +227,9 @@
       ${paras}
       <div class="btn-row">
         <a class="btn" href="${escapeHtml(href)}">${escapeHtml(tr("Voir le contexte", "See the context"))}</a>
+        <a class="btn btn-ghost" href="arbre.html?view=map#nom-${escapeHtml(id)}">${escapeHtml(
+          tr("Voir sur la carte", "See on the map")
+        )}</a>
         <button type="button" class="btn btn-ghost" id="name-tree-drawer-clear">${escapeHtml(
           tr("Fermer", "Close")
         )}</button>
