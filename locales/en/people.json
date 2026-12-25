@@ -33,18 +33,19 @@
     "dateNote": "Receives Pierre’s donation on 29 January 1457."
   },
   "jean-baptiste-etrepigney": {
-    "occupation": "Native of Bugey; father of Claude-Antoine",
-    "summary": "Jean-Baptiste de Pingon, husband of Françoise Leschenard, is the father of Claude-Antoine, baptized in 1698 at Étrepigney. The baptismal extract, kept at the Archives of the Rhône under cote 1E2328, is the documentary anchor of the cadet line of Franche-Comté and of Dôle recognised by the ruling of 1779. He dies at Falletans, in the Jura, on 25 January 1729, aged seventy. Ain Bugey Histoire reports that his burial act calls him a native of Bugey: the cadet line of Dôle thus passes from Bugey into Franche-Comté at the end of the seventeenth century. From him and from Françoise descend the three petitioners of 1779, Augustin-Charles, Françoise-Magdeleine and Anne-Philippe-Augustine, recognised as descendants of Antoine of Aranc, married in 1437.",
-    "dateNote": "Died at Falletans on 25 January 1729, aged 70. The act calls him a native of Bugey. Father of Claude-Antoine, baptized in 1698 at Étrepigney."
+    "occupation": "Originel of Bugey; father of Claude-Antoine and of Philippe-Eugène",
+    "summary": "Jean-Baptiste de Pingon, husband of Françoise Leschenard, is the father of Claude-Antoine, baptized in 1698 at Étrepigney, and of Philippe-Eugène, married at Metz on 12 February 1737. The baptism extract of Claude-Antoine, kept at the Archives of the Rhône under cote 1E2328, is the documentary anchor of the cadet line of Franche-Comté and of Dôle recognised by the ruling of 1779. Jean-Baptiste dies at Falletans, in the Jura, on 25 January 1729, aged about seventy. The burial act, Archives of the Jura, cote 5E598/2, view 93, calls him originel of Bugey and living at Falletans. Ain Bugey Histoire prints originaire of Bugey. The Metz marriage names the late Jean-Baptiste Pingon and Françoise Leschenard. From Jean-Baptiste and Françoise descend the three petitioners of 1779, Augustin-Charles, Françoise-Magdeleine and Anne-Philippe-Augustine.",
+    "dateNote": "Born about 1659, from the age of about seventy. Died at Falletans on 25 January 1729. The act calls him originel of Bugey. Father of Claude-Antoine, baptized in 1698 at Étrepigney, and of Philippe-Eugène, married at Metz in 1737."
   },
   "francoise-leschenard": {
     "occupation": "",
-    "summary": "Françoise Leschenard is the wife of Jean-Baptiste de Pingon and the mother of Claude-Antoine, baptized in 1698 at Étrepigney, from whom descend the petitioners of Dôle recognised in 1779. Ain Bugey Histoire says that the children born of this union form the whole of the Pingons of the Jura. Jean-Baptiste dies at Falletans on 25 January 1729.",
-    "dateNote": "Mother at the baptism of 1698. Wife of Jean-Baptiste, who died at Falletans in 1729."
+    "summary": "Françoise Leschenard is the wife of Jean-Baptiste de Pingon, the mother of Claude-Antoine, baptized in 1698 at Étrepigney, and the mother of Philippe-Eugène, married at Metz on 12 February 1737. The Metz act names her among the deceased, with Jean-Baptiste. Ain Bugey Histoire says that the children born of this union form the whole of the Pingons of the Jura. Jean-Baptiste dies at Falletans on 25 January 1729.",
+    "dateNote": "Mother at the baptism of 1698. Wife of Jean-Baptiste, who died at Falletans in 1729. The Metz marriage of 12 February 1737 already calls her deceased."
   },
   "claude-antoine-1698": {
-    "occupation": "Baptismal anchor of the Dôle cadet line (Étrepigney)",
-    "summary": "Claude-Antoine de Pingon is baptized in 1698 at Étrepigney by the parish priest. Son of Jean-Baptiste and of Françoise Leschenard, he has his baptism extract in the family titles, under cote 1E2328. His father, a native of Bugey, dies at Falletans on 25 January 1729. From the union of Claude-Antoine with Anne-Josèphe de Biétrix are born Augustin-Charles, Françoise-Magdeleine and Anne-Philippe-Augustine, the petitioners of Dôle whom the ruling of 1779 recognises."
+    "occupation": "Knight; baptismal anchor of the Dôle cadet line (Étrepigney)",
+    "summary": "Claude-Antoine de Pingon is baptized in 1698 at Étrepigney by the parish priest. Son of Jean-Baptiste and of Françoise Leschenard, he has his baptism extract in the family titles, under cote 1E2328. His father dies at Falletans on 25 January 1729. On 19 February 1754, at Dole, he marries Anne-Josèphe de Biétrix; the act, Archives of the Jura, GG 99, names him son of Jean-Baptiste and of Françoise. From this union are born Augustin-Charles, Françoise-Magdeleine and Anne-Philippe-Augustine, the petitioners of Dôle whom the ruling of 1779 recognises. On 10 May 1783, the Écully act calls Françoise-Magdeleine the daughter of the late Messire Claude-Antoine de Pingon, knight.",
+    "dateNote": "Baptized in 1698 at Étrepigney. Married at Dole on 19 February 1754 to Anne-Josèphe de Biétrix. The Écully act of 10 May 1783 already calls him deceased. No piece reread here gives the year 1776."
   },
   "claude-benoit-pere": {
     "occupation": "Noble",
@@ -526,7 +527,7 @@
     },
     "dole": {
       "label": "Cadet line of Franche-Comté (Dôle / Étrepigney)",
-      "note": "The ruling of 1779 says that the posterity of François of Aranc “still survives at Dôle”. Cote 1E2328 has the baptism of Claude-Antoine, born in 1698 at Étrepigney (Jura, arrondissement of Dole). Jean-Baptiste, his father, dies at Falletans on 25 January 1729, and the act calls him a native of Bugey. The living line of Aranc bears the same name in the village."
+      "note": "The ruling of 1779 says that the posterity of François of Aranc “still survives at Dôle”. Cote 1E2328 has the baptism of Claude-Antoine, born in 1698 at Étrepigney (Jura, arrondissement of Dole). Jean-Baptiste, his father, dies at Falletans on 25 January 1729; the act calls him originel of Bugey. Philippe-Eugène, son of Jean-Baptiste and of Françoise Leschenard, marries Barbe Bastien at Metz on 12 February 1737. The living line of Aranc bears the same name in the village."
     },
     "aranc": {
       "label": "Line of Aranc (living)",
@@ -620,8 +621,8 @@
     "summary": "The ruling of Turin of 19 January 1779, page 56, names him with his sisters Françoise-Magdeleine and Anne-Philippe-Augustine, inhabitants of Dôle, who ask that it be printed. The ruling recognizes their agnation with the lords of Prangin and with the canon of Lyon. They are the children of Claude-Antoine de Pingon and Anne-Josèphe de Biétrix. Ruling of Turin, 19 January 1779, p. 56 preserves his memory."
   },
   "francoise-magdeleine-dole": {
-    "occupation": "Wife of Jouffroy de Abbans",
-    "summary": "The 1779 ruling names her with her brother and sister at Dôle. On 10 May 1783, at Écully, she marries Claude-François-Dorothée, marquis of Jouffroy d’Abbans, the inventor of the first steamboats. She dies in 1829. Françoise-Magdeleine de Pingon, wife of Jouffroy de Abbans, at Dôle / Écully. She is the daughter of Claude-Antoine de Pingon and Anne-Josèphe de Biétrix. She is the mother of Achille-François-Éléonor de Jouffroy d’Abbans, Marie-Agalange-Ferdinand de Jouffroy d’Abbans. She has siblings including Augustin-Charles de Pingon, Anne-Philippe-Augustine de Pingon. Ruling of Turin, 19 January 1779, p. 56 preserves her memory."
+    "occupation": "Wife of Jouffroy d’Abbans; Pingon de Vallier in Lurion",
+    "summary": "Daughter of Claude-Antoine de Pingon and of Anne-Josèphe de Biétrix, Françoise-Magdeleine lives at Dôle with her brother Augustin-Charles and her sister Anne-Philippe-Augustine; the ruling of 1779, at page 56, names them together. On 10 May 1783, at Écully, she marries Claude-François-Dorothée, marquis of Jouffroy d’Abbans, who built the Pyroscaphe. The act, Archives of the Rhône, 81GG2, names her Françoise-Magdeleine de Pingon, daughter of the late Messire Claude-Antoine de Pingon, knight, and of Dame Anne-Josèphe de Biétrix. The act does not carry the epithet de Vallier. Roger de Lurion, Nobiliaire de Franche-Comté, 1890, has no Pingon article: page 627 ends with Du Pin, and page 628 opens De Plaine. Page 416, in the alliances of the Abbans branch of Jouffroy, nevertheless cites Pingon de Vallier. Jougla de Morénas also writes Pingon de Vallier; Pingon du Valier is also read. The origin of this epithet is not established by the Écully act. She dies in 1829 at Le Port-Marly."
   },
   "anne-philippe-augustine-dole": {
     "occupation": "Petitioner in the ruling of 1779",
@@ -3157,5 +3158,25 @@
     "occupation": "Noble nun at the Nazaret monastery of Aix",
     "summary": "Catherine de Pingon is a noble nun at the Nazaret monastery, in the city of Aix-en-Provence. César de Nostredame, in 1614, on page 409, under the year 1359 (MCCCLIX), names her among the nuns of that monastery, of whom he says that they all had to be gentlewomen. Perachino, in 1792, on page 6, note (1), takes up Nostredame, writes 1369 and Italianizes the name as Caterina di Pingon. No act ties her to Henry, to Bermond, or to the Savoyard genealogy.",
     "dateNote": "Nostredame, 1614, p. 409, heading MCCCLIX. Perachino, 1792, p. 6, note (1), writes 1369."
+  },
+  "philippe-eugene-metz": {
+    "occupation": "Former soldier in the Navarre regiment; burgess of Metz",
+    "summary": "Philippe-Eugène de Pingon, son of Jean-Baptiste and of Françoise Leschenard, marries Barbe Bastien on 12 February 1737 at Metz, parish of Saint-Martin. The act, Municipal Archives of Metz, GG 126, view 552, and Archives of the Moselle, 9NUM/5E322/4, page 90, calls him a former soldier in the Navarre regiment, son of the late Jean-Baptiste Pingon and Françoise Leschenard. The absolute discharge is dated 4 October 1736 and seen by M. de Rochecolombe, brigadier of the king’s armies. The certificates of 11 January are legalized by the archdeacon of Besançon on 19 January. He dies on 16 January 1773 and is buried on 17 January at Metz, parish of Saint-Victor; the act calls him a burgess of Metz, husband of Barbe Bastien. Ain Bugey Histoire counts thirteen children born at Metz between 1737 and 1756. Two of them have a card: Nicolas, born in 1744, and Christine, born in 1753. Several of these children later settle in Paris and Versailles.",
+    "dateNote": "Born about 1710. Married at Metz on 12 February 1737. Died on 16 January 1773; buried on 17 January 1773 at Metz, parish of Saint-Victor. The age written on the burial has the end of the word in the fold."
+  },
+  "barbe-bastien-metz": {
+    "occupation": "Wife of Philippe-Eugène de Pingon",
+    "summary": "Marie-Barbe Bastien, called Barbe, daughter of the late Nicolas Bastien and Catherine Dieudonné, marries Philippe-Eugène de Pingon on 12 February 1737 at Metz, parish of Saint-Martin. The act says she is of that parish. Ain Bugey Histoire counts thirteen children born of this union at Metz, from 1737 to 1756. She dies on 11 August 1793 at Versailles, 37 rue Jean-Jacques-Rousseau, at the home of her daughter Christine.",
+    "dateNote": "Born about 1711. Married at Metz on 12 February 1737. Died on 11 August 1793 at Versailles, 37 rue Jean-Jacques-Rousseau, at the home of her daughter Christine. The Versailles death act has not been reopened in this pass."
+  },
+  "nicolas-pingon-metz-1744": {
+    "occupation": "Settled in Paris",
+    "summary": "Nicolas de Pingon is born on 5 October 1744 at Metz, son of Philippe-Eugène and of Barbe Bastien. On 22 June 1774 a marriage contract is drawn at Paris with Hélène-Cécile Ravault: that is the move to Paris. He dies on 24 April 1805 at Paris, in the former 3rd arrondissement. The baptism, contract and death acts have not been reopened in this pass; the parent link is collated.",
+    "dateNote": "Born on 5 October 1744 at Metz. Marriage contract of 22 June 1774 at Paris with Hélène-Cécile Ravault. Died on 24 April 1805 at Paris, former 3rd arrondissement. These acts have not been reopened in this pass."
+  },
+  "christine-pingon-metz-1753": {
+    "occupation": "Wife of Charles-Joseph Hébert",
+    "summary": "Christine de Pingon is born on 12 March 1753 at Metz, daughter of Philippe-Eugène and of Barbe Bastien. On 3 July 1776 she marries Charles-Joseph Hébert at Versailles. Her mother, Barbe Bastien, dies at her home in Versailles, 37 rue Jean-Jacques-Rousseau, on 11 August 1793. Christine dies on 17 March 1832 at Versailles. The baptism, marriage and death acts have not been reopened in this pass; the parent link is collated.",
+    "dateNote": "Born on 12 March 1753 at Metz. Married on 3 July 1776 at Versailles to Charles-Joseph Hébert. Died on 17 March 1832 at Versailles. Her mother dies at her home on 11 August 1793. These acts have not been reopened in this pass."
   }
 }
