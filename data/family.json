@@ -58,7 +58,8 @@
       "AD Moselle 9NUM/5E327/6, sépulture de Philippe-Eugène, 17 janvier 1773",
       "AD Jura GG 99, Dole, mariage de Claude-Antoine, 19 février 1754",
       "AD Rhône 81GG2, Écully, mariage de Françoise-Magdeleine, 10 mai 1783",
-      "Lurion, Nobiliaire de Franche-Comté, 1890, p. 416, Pingon de Vallier"
+      "Lurion, Nobiliaire de Franche-Comté, 1890, p. 416, Pingon de Vallier",
+      "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, pp. 175–[248]"
     ],
     "linkStatuses": [
       {
@@ -82,7 +83,7 @@
         "draw": "dashed"
       }
     ],
-    "peopleCount": 633
+    "peopleCount": 678
   },
   "branches": [
     {
@@ -101,7 +102,7 @@
       "id": "savoy",
       "label": "Maison savoisienne",
       "color": "#8f7328",
-      "note": "La maison savoisienne tient Cusy, Sallenôves et Prangin, à Lochieu. Elle est « originaire d’Aranc » selon les Archives du Rhône. Emmanuel-Philibert, Malte, l’arrêt de 1779 et les armes pleines y tiennent. La continuité documentée va jusqu’en 1819."
+      "note": "La maison savoisienne tient Cusy, Sallenôves et Prangin, à Lochieu. Elle est « originaire d’Aranc » selon les Archives du Rhône. Emmanuel-Philibert, Malte, l’arrêt de 1779 et les armes pleines y tiennent. La continuité documentée va jusqu’en 1820."
     },
     {
       "id": "dole",
@@ -987,7 +988,7 @@
       "sex": "M",
       "branch": "dole",
       "occupation": "Originel du Bugey ; père de Claude-Antoine et de Philippe-Eugène",
-      "summary": "Jean-Baptiste de Pingon, époux de Françoise Leschenard, est le père de Claude-Antoine, baptisé en 1698 à Étrepigney, et de Philippe-Eugène, marié à Metz le 12 février 1737. L’extrait baptistaire de Claude-Antoine, conservé aux Archives du Rhône sous la cote 1E2328, est l’ancre documentaire de la cadette de Franche-Comté et de Dôle que reconnaît l’arrêt de 1779. Jean-Baptiste meurt à Falletans, dans le Jura, le 25 janvier 1729, âgé d’environ soixante-dix ans. L’acte de sépulture, Archives du Jura, cote 5E598/2, vue 93, le dit originel du Bugey et demeurant à Falletans. Ain Bugey Histoire imprime originaire du Bugey. Le mariage de Metz nomme les défunts Jean-Baptiste Pingon et Françoise Leschenard. De Jean-Baptiste et de Françoise descendent les trois suppliants de 1779, Augustin-Charles, Françoise-Magdeleine et Anne-Philippe-Augustine.",
+      "summary": "Jean-Baptiste de Pingon, époux de Françoise Leschenard, est le père de Claude-Antoine, baptisé en 1698 à Étrepigney, et de Philippe-Eugène, marié à Metz le 12 février 1737. L’extrait baptistaire de Claude-Antoine, conservé aux Archives du Rhône sous la cote 1E2328, est l’ancre documentaire de la cadette de Franche-Comté et de Dôle que reconnaît l’arrêt de 1779. Jean-Baptiste meurt à Falletans, dans le Jura, le 25 janvier 1729, âgé d’environ soixante-dix ans. L’acte de sépulture, Archives du Jura, cote 5E598/2, vue 93, le dit originel du Bugey et demeurant à Falletans. Ain Bugey Histoire imprime originaire du Bugey. Le mariage de Metz nomme les défunts Jean-Baptiste Pingon et Françoise Leschenard. De Jean-Baptiste et de Françoise descendent les trois suppliants de 1779, Augustin-Charles, Françoise-Magdeleine et Anne-Philippe-Augustine.\n\nPierre-Henri de Pingon, dans le tapuscrit inédit, chapitre III, page 242, donne Jean de Pingon et Claudine de Cœur comme fondateurs de la souche de Dole et grands-parents de Claude-Antoine. Si Jean-Baptiste est leur fils, la cadette de Franche-Comté remonte d’une génération de plus. Les actes relus jusqu’ici nomment Jean-Baptiste père de Claude-Antoine, originel du Bugey, sans nommer ses propres parents. Les deux lectures restent côte à côte.",
       "tags": [
         "1698",
         "1729",
@@ -999,7 +1000,10 @@
         "5E598/2",
         "Bugey"
       ],
-      "parents": [],
+      "parents": [
+        "jean-pingon-dole",
+        "claudine-coeur"
+      ],
       "spouses": [
         "francoise-leschenard"
       ],
@@ -1021,9 +1025,21 @@
           "label": "Archives municipales de Metz, GG 126, mariage de Philippe-Eugène, 12 février 1737",
           "url": "https://archives.metz.fr/4DCGI/WEB_RegistreVisuImgAppelExterne/84261_GG126/ILUMP999"
         },
-        "AD Moselle 9NUM/5E322/4, p. 90"
+        "AD Moselle 9NUM/5E322/4, p. 90",
+        "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 242"
       ],
-      "parentLinks": [],
+      "parentLinks": [
+        {
+          "id": "jean-pingon-dole",
+          "status": "tradition",
+          "source": "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 242 : Jean de Pingon et Claudine de Cœur, grands-parents de Claude-Antoine. Le lien vers Jean-Baptiste est celui du tapuscrit, en attendant un registre primaire."
+        },
+        {
+          "id": "claudine-coeur",
+          "status": "tradition",
+          "source": "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 242 : même lecture, mère Claudine de Cœur."
+        }
+      ],
       "arms": [
         "pingon-pleines"
       ]
@@ -1289,7 +1305,7 @@
       "sex": "M",
       "branch": "dole",
       "occupation": "Chevalier ; ancre baptismaire de la cadette de Dôle (Étrepigney)",
-      "summary": "Claude-Antoine de Pingon est baptisé en 1698 à Étrepigney par le curé du lieu. Fils de Jean-Baptiste et de Françoise Leschenard, il a son extrait de baptême dans les titres de la famille, sous la cote 1E2328. Son père meurt à Falletans le 25 janvier 1729. Le 19 février 1754, à Dole, il épouse Anne-Josèphe de Biétrix ; l’acte, Archives du Jura, GG 99, le nomme fils de Jean-Baptiste et de Françoise. De cette union naissent Augustin-Charles, Françoise-Magdeleine et Anne-Philippe-Augustine, les suppliants de Dôle que l’arrêt de 1779 reconnaît. Le 10 mai 1783, l’acte d’Écully dit Françoise-Magdeleine fille de feu messire Claude-Antoine de Pingon, chevalier.",
+      "summary": "Claude-Antoine de Pingon est baptisé en 1698 à Étrepigney par le curé du lieu. Fils de Jean-Baptiste et de Françoise Leschenard, il a son extrait de baptême dans les titres de la famille, sous la cote 1E2328. Son père meurt à Falletans le 25 janvier 1729. Le 19 février 1754, à Dole, il épouse Anne-Josèphe de Biétrix ; l’acte, Archives du Jura, GG 99, le nomme fils de Jean-Baptiste et de Françoise. De cette union naissent Augustin-Charles, Françoise-Magdeleine et Anne-Philippe-Augustine, les suppliants de Dôle que l’arrêt de 1779 reconnaît. Le 10 mai 1783, l’acte d’Écully dit Françoise-Magdeleine fille de feu messire Claude-Antoine de Pingon, chevalier.\n\nPierre-Henri de Pingon, page 242, le dit né à Étrepigney le 16 octobre 1698, juge châtelain de la prévôté d’Orchamps en 1747, procureur fiscal puis conseiller du roi de la ville et vicomté de Dole, pension viagère de 200 livres le 19 juillet 1766, mort le 1er novembre 1776. Une place de Dole a porté son nom. La fiche garde le baptême de 1698 et la mort « avant le 10 mai 1783 », tirés des actes relus. Le 16 octobre 1698 et le 1er novembre 1776 restent des pistes d’état civil de Dole.",
       "tags": [
         "1698",
         "1754",
@@ -1318,7 +1334,8 @@
         {
           "label": "Archives du Rhône, Écully, 81GG2, mariage du 10 mai 1783",
           "url": "https://archives.rhone.fr/ark:/28729/vbns98614chf/175a2ff1-a1b9-48f4-aa06-cb1b66846d3d"
-        }
+        },
+        "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 242"
       ],
       "parentLinks": [
         {
@@ -1336,7 +1353,7 @@
         "pingon-pleines"
       ],
       "dateDisplay": "marié le 19 février 1754",
-      "dateNote": "Baptisé en 1698 à Étrepigney. Marié à Dole le 19 février 1754 avec Anne-Josèphe de Biétrix. L’acte d’Écully du 10 mai 1783 le dit déjà feu. Aucune pièce relue ici ne donne l’année 1776."
+      "dateNote": "Baptisé en 1698 à Étrepigney. Marié à Dole le 19 février 1754 avec Anne-Josèphe de Biétrix. L’acte d’Écully du 10 mai 1783 le dit déjà feu. Aucune pièce relue ici ne donne l’année 1776. Le tapuscrit, page 242, donne la naissance le 16 octobre 1698 et la mort le 1er novembre 1776. La fiche conserve 1698 et « avant le 10 mai 1783 », lectures des actes relus. Piste d’état civil de Dole."
     },
     {
       "id": "claude-benoit-pere",
@@ -1492,16 +1509,16 @@
     },
     {
       "id": "hiacynthe-sallenoves",
-      "given": "Marie-François-Hyacinthe (Hiacynthe)",
+      "given": "Hyacinthe",
       "family": "Pingon",
       "particle": "de",
-      "birth": "1720",
+      "birth": "1714",
       "death": "1773",
       "place": "Annecy → Rully / Sallenôves",
       "sex": "M",
       "branch": "savoy",
       "occupation": "Chevalier, comte de Sallenôves",
-      "summary": "Hyacinthe de Pingon, né en 1720 et mort en 1773, est l’époux de Louise-Catherine de Malyvert de Conflans et le père d’Aimé-Vincent-Gaspard. En 1753, noble Hyacinthe de Pingon, comte de Prangins, adresse une requête au sujet de sa maison-forte de Pingon.\n\nLe dictionnaire de 1759 le distingue de son frère Marie-Hyacinthe, chevalier de Malte et commandeur des Feuillets, que Wikisource imprime Fluillets. La mention de Noticia « Malte 1737 » vise ce frère, et non le père d’Aimé-Vincent.\n\nLe 22 mars 1761, Voltaire lui écrit de Ferney comme à un « voisin », pour lui proposer de vendre à vie la Feuillasse, à Saconnex, à un gentilhomme. Hyacinthe répond le 28 mars ; c’est la lettre D 9704 de l’édition Besterman, et Stanford l’indexe parmi les correspondants de Voltaire.\n\nGuigue, en 1873, à la page 315, écrit qu’après le décès de François de Malyvert, écuyer, en 1754, la terre de Réous, hameau de Songieu, fut possédée, par suite d’alliances, d’une manière indivise, par les familles de Brotty d’Antioche, de Sales et de Pingon. Hyacinthe est l’époux de Louise-Catherine de Malyvert. Guigue ne nomme pas Hyacinthe dans cette phrase.",
+      "summary": "Hyacinthe de Pingon, né en 1714 selon le tapuscrit de Pierre-Henri de Pingon, et mort en 1773, est l’époux de Louise-Catherine de Malyvert de Conflans et le père d’Aimé-Vincent-Gaspard. En 1753, noble Hyacinthe de Pingon, comte de Prangins, adresse une requête au sujet de sa maison-forte de Pingon.\n\nLe dictionnaire de 1759 le distingue de son frère Marie-Hyacinthe, chevalier de Malte et commandeur des Feuillets, que Wikisource imprime Fluillets. La mention de Noticia « Malte 1737 » vise ce frère, et non le père d’Aimé-Vincent.\n\nLe 22 mars 1761, Voltaire lui écrit de Ferney comme à un « voisin », pour lui proposer de vendre à vie la Feuillasse, à Saconnex, à un gentilhomme. Hyacinthe répond le 28 mars ; c’est la lettre D 9704 de l’édition Besterman, et Stanford l’indexe parmi les correspondants de Voltaire.\n\nGuigue, en 1873, à la page 315, écrit qu’après le décès de François de Malyvert, écuyer, en 1754, la terre de Réous, hameau de Songieu, fut possédée, par suite d’alliances, d’une manière indivise, par les familles de Brotty d’Antioche, de Sales et de Pingon. Hyacinthe est l’époux de Louise-Catherine de Malyvert. Guigue ne nomme pas Hyacinthe dans cette phrase.\n\nPierre-Henri de Pingon, tapuscrit inédit, chapitre III, pages 209 et 214, dit Hyacinthe né en 1714 : il a 47 ans en avril 1761. Par son mariage avec Louise-Catherine de Malyvert, il acquiert Sallenôves, Marlioz, Feuillasse, Mattegnin et Conflans. Physiocrate, il essaie le semoir dès 1753 ; il est conseiller de la noblesse du Pays de Gex le 31 mai 1763, et membre de la Société des Bons Amis. La correspondance avec Voltaire court les 22 mars, 28 mars, 3 avril, 5 avril et 31 mai 1761, puis le 25 septembre 1765, avec un pouvoir à Voltaire signé par la comtesse de Pingon et M. de Grilli. La fiche portait jusqu’ici 1720 et le prénom Marie-François-Hyacinthe : le tapuscrit rend cette date et ce prénom au frère, le chevalier de Malte.",
       "tags": [
         "1759",
         "Ferney 1761",
@@ -1520,7 +1537,8 @@
         "louise-malyvert"
       ],
       "children": [
-        "aime-vincent"
+        "aime-vincent",
+        "jeanne-reine-pingon"
       ],
       "sources": [
         "AD Rhône 1E2328",
@@ -1551,7 +1569,8 @@
         {
           "label": "Guigue, Topographie historique de l’Ain, 1873, p. 315",
           "url": "https://hdl.handle.net/2027/uc1.c2992667"
-        }
+        },
+        "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 209–217"
       ],
       "media": [
         {
@@ -1589,20 +1608,25 @@
       ],
       "arms": [
         "pingon-pleines"
-      ]
+      ],
+      "aliases": [
+        "Marie-François-Hyacinthe (Hiacynthe)"
+      ],
+      "dateNote": "Le tapuscrit le dit né en 1714 (47 ans en avril 1761). La fiche portait 1720 et le prénom composé Marie-François-Hyacinthe : cette date et ce prénom appartiennent à son frère, le chevalier de Malte, né à Annecy le 21 juillet 1720. L’ancienne lecture reste notée ici.",
+      "dateDisplay": "né en 1714"
     },
     {
       "id": "marie-hyacinthe-malte",
       "given": "François-Marie-Hyacinthe",
       "family": "Pingon",
       "particle": "de",
-      "birth": "",
+      "birth": "1720-07-21",
       "death": "après 1786?",
       "place": "Savoie / Bresse (Feuillets)",
       "sex": "M",
       "branch": "savoy",
       "occupation": "Chevalier de Malte ; capitaine de galères ; commandeur des Feuillets (Bresse) ; aussi listé aux Échelles 1773",
-      "summary": "Frère d’Hyacinthe, l’époux de Malyvert, et de Gaspard, le chanoine-comte, il porte chez Moréri, en 1759, le nom de Marie-Hyacinthe, et dans le carton celui de François-Marie-Hyacinthe. Chevalier de Malte, c’est lui que vise la réception que Noticia note « Malte 1737 » ; ces preuves sont autres que celles d’Anthoine chez Guichenon, pièce 27-18bis, de 1548-1549.\n\nIl fait carrière sur les galères de l’ordre. Aux Archives du Rhône, sous la cote 1E2394, une correspondance le concerne comme commandeur des Feuillets, de 1754 à 1786. En 1762, les statuts des Feuillets sont déposés au nom du « commendatore de Pingon », dans le fonds 48H. Guigue le dit commandeur des Feuillets en 1767, ancien capitaine de galères, et l’inventaire Brocard le dit aussi commandeur des Échelles en 1773. Le 7 décembre 1764, Voltaire écrit à d’Argental que « M. de Pingon a accepté l’arbitrage de l’ordre de Malte » : c’est ce commandeur. Le vœu de Malte ne lui donne pas de postérité ; la ligne passe par son frère Hyacinthe et par Aimé-Vincent-Gaspard.\n\nGuigue, en 1895, analyse ses preuves au registre H 96, folio 371, et les blasons au folio 408, dans un registre qui court de 1730 à 1738 ; l’inventaire actuel cote l’arbre 48H96/09. Les seize quartiers y sont Pingon, Salins, Polloud, Rigaud, Menon, Buffevant, Alleman, Michallon, Darestel, Hôtel, Montfalcon, Puthod, Beaumont, Yvonne, Bergier et Prévieux.\n\nSur l’arbre, l’ayeul maternel est François-Philippe d’Arestel, seigneur d’Hostel et de Gruyère, qui porte d’azur au taureau d’or, à l’étoile d’or au chef senestre ; une branche au-dessus de lui, étiquetée « De Montfal », donne le quartier Montfalcon, parent de cet ayeul. L’ayeule paternelle est une damoiselle Marie de Darmassière, et Alleman est l’autre branche au-dessus d’elle. Au pied de la feuille se dresse la fasce couronnée entre deux lions ; le losange de la mère porte le taureau, et celui de l’ayeule maternelle est d’argent à fasces de gueules.",
+      "summary": "Frère d’Hyacinthe, l’époux de Malyvert, et de Gaspard, le chanoine-comte, il porte chez Moréri, en 1759, le nom de Marie-Hyacinthe, et dans le carton celui de François-Marie-Hyacinthe. Chevalier de Malte, c’est lui que vise la réception que Noticia note « Malte 1737 » ; ces preuves sont autres que celles d’Anthoine chez Guichenon, pièce 27-18bis, de 1548-1549.\n\nIl fait carrière sur les galères de l’ordre. Aux Archives du Rhône, sous la cote 1E2394, une correspondance le concerne comme commandeur des Feuillets, de 1754 à 1786. En 1762, les statuts des Feuillets sont déposés au nom du « commendatore de Pingon », dans le fonds 48H. Guigue le dit commandeur des Feuillets en 1767, ancien capitaine de galères, et l’inventaire Brocard le dit aussi commandeur des Échelles en 1773. Le 7 décembre 1764, Voltaire écrit à d’Argental que « M. de Pingon a accepté l’arbitrage de l’ordre de Malte » : c’est ce commandeur. Le vœu de Malte ne lui donne pas de postérité ; la ligne passe par son frère Hyacinthe et par Aimé-Vincent-Gaspard.\n\nGuigue, en 1895, analyse ses preuves au registre H 96, folio 371, et les blasons au folio 408, dans un registre qui court de 1730 à 1738 ; l’inventaire actuel cote l’arbre 48H96/09. Les seize quartiers y sont Pingon, Salins, Polloud, Rigaud, Menon, Buffevant, Alleman, Michallon, Darestel, Hôtel, Montfalcon, Puthod, Beaumont, Yvonne, Bergier et Prévieux.\n\nSur l’arbre, l’ayeul maternel est François-Philippe d’Arestel, seigneur d’Hostel et de Gruyère, qui porte d’azur au taureau d’or, à l’étoile d’or au chef senestre ; une branche au-dessus de lui, étiquetée « De Montfal », donne le quartier Montfalcon, parent de cet ayeul. L’ayeule paternelle est une damoiselle Marie de Darmassière, et Alleman est l’autre branche au-dessus d’elle. Au pied de la feuille se dresse la fasce couronnée entre deux lions ; le losange de la mère porte le taureau, et celui de l’ayeule maternelle est d’argent à fasces de gueules.\n\nPierre-Henri de Pingon, chapitre III, page 218, le dit né à Annecy le 21 juillet 1720. Il étudie au collège des jésuites de Valence, puis prend des leçons auprès de Jean-Jacques Rousseau à Chambéry en 1738–1739 : le livre de raison d’Antoine, au 15 mars 1739, note 50 livres payées par le marquis de Challes. Reçu chevalier de Malte, il est commandeur des Feuillets en 1767, puis des Échelles. En avril 1761, un membre de sa commanderie est à Maconnex, au Pays de Gex.",
       "tags": [
         "Malte",
         "1737?",
@@ -1635,7 +1659,9 @@
           "url": "https://fr.wikisource.org/wiki/Correspondance_de_Voltaire/1764/Lettre_5838",
           "kind": "letter"
         },
-        "pieces/sources/dig-voltaire-pingon-1761-2026-12-08.md"
+        "pieces/sources/dig-voltaire-pingon-1761-2026-12-08.md",
+        "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 214",
+        "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 218"
       ],
       "links": [
         {
@@ -1668,7 +1694,9 @@
       ],
       "arms": [
         "pingon-pleines"
-      ]
+      ],
+      "dateDisplay": "né à Annecy le 21 juillet 1720",
+      "dateNote": "Né à Annecy le 21 juillet 1720, selon le tapuscrit, page 218. La fiche n’avait pas de naissance ; la date 1720 avait été portée sur Hyacinthe, l’époux de Malyvert."
     },
     {
       "id": "louise-malyvert",
@@ -1695,7 +1723,8 @@
         "hiacynthe-sallenoves"
       ],
       "children": [
-        "aime-vincent"
+        "aime-vincent",
+        "jeanne-reine-pingon"
       ],
       "sources": [
         "Man8rove",
@@ -1730,12 +1759,12 @@
       "family": "Pingon",
       "particle": "de",
       "birth": "1718-02-06",
-      "death": "après 1790",
-      "place": "Lyon → Savoie",
+      "death": "1796-01-11",
+      "place": "Lyon → Marlioz",
       "sex": "M",
       "branch": "savoy",
       "occupation": "Chanoine-comte de Lyon ; mansionnaire de Givors ; aumônier du roi de Sardaigne ; chamarier",
-      "summary": "Gaspard de Pingon naît le 6 février 1718, d’après Olivier. Son père, Antoine de Pingon, lui constitue une pension de 300 livres de Savoie, titre clérical pour ses études de Valence, que garde l’inventaire 1E2329. Le corps de la noblesse du Bugey, assemblé à Belley, lui délivre le certificat qui lui ouvre le chapitre de Lyon, sous la cote 1E2331. Chanoine-comte de Lyon, il est chamarier en 1779, et aumônier du roi de Sardaigne depuis 1769, puis son premier aumônier. Il est aussi abbé de Saint-Sauveur-de-Blaye, et l’oncle d’Aimé-Vincent-Gaspard. Son fer de reliure, le fer n° 3 d’Olivier (série 5, planche 453), porte la croix des comtes de Lyon et se lit sur des exemplaires de l’arrêt de 1779.\n\nEn 1774, à Turin, Giuseppe Dupra fait son portrait ; le lot Sotheby’s de 2024 et Commons donnent ce portrait au chanoine plutôt qu’au neveu. Sa correspondance, sous la cote 1E2377, court de 1773 à 1790, et la baronnie de Givors occupe les cotes 1E2333 à 1E2336. En 1778, il appuie Claude de Pingon, maçon, à Saint-Romain : un patronage de la maison envers un porteur du nom. De 1766 à 1768, des lettres de « l’abbé de Pingon, comte de Lyon », vicaire général de Vienne, traitent du Nant-Bruant à La Motte.\n\nEn 1779, il conserve l’autographe sur parchemin de la Vie d’Emmanuel-Philibert, que Curlando vérifie le 12 janvier, et un exemplaire de sa médaille. En 1790, avec sept autres chanoines-comtes, il s’oppose à la législation religieuse nouvelle ; on le voit encore porter des boucles d’argent à ses chaussures, et son passeport est en règle pour la fuite.",
+      "summary": "Gaspard de Pingon naît le 6 février 1718, d’après Olivier. Son père, Antoine de Pingon, lui constitue une pension de 300 livres de Savoie, titre clérical pour ses études de Valence, que garde l’inventaire 1E2329. Le corps de la noblesse du Bugey, assemblé à Belley, lui délivre le certificat qui lui ouvre le chapitre de Lyon, sous la cote 1E2331. Chanoine-comte de Lyon, il est chamarier en 1779, et aumônier du roi de Sardaigne depuis 1769, puis son premier aumônier. Il est aussi abbé de Saint-Sauveur-de-Blaye, et l’oncle d’Aimé-Vincent-Gaspard. Son fer de reliure, le fer n° 3 d’Olivier (série 5, planche 453), porte la croix des comtes de Lyon et se lit sur des exemplaires de l’arrêt de 1779.\n\nEn 1774, à Turin, Giuseppe Dupra fait son portrait ; le lot Sotheby’s de 2024 et Commons donnent ce portrait au chanoine plutôt qu’au neveu. Sa correspondance, sous la cote 1E2377, court de 1773 à 1790, et la baronnie de Givors occupe les cotes 1E2333 à 1E2336. En 1778, il appuie Claude de Pingon, maçon, à Saint-Romain : un patronage de la maison envers un porteur du nom. De 1766 à 1768, des lettres de « l’abbé de Pingon, comte de Lyon », vicaire général de Vienne, traitent du Nant-Bruant à La Motte.\n\nEn 1779, il conserve l’autographe sur parchemin de la Vie d’Emmanuel-Philibert, que Curlando vérifie le 12 janvier, et un exemplaire de sa médaille. En 1790, avec sept autres chanoines-comtes, il s’oppose à la législation religieuse nouvelle ; on le voit encore porter des boucles d’argent à ses chaussures, et son passeport est en règle pour la fuite.\n\nPierre-Henri de Pingon, chapitre III, pages 218 à 230, suit sa carrière : lettres de naturalité (Archives du Rhône, E 2332, pièce 3), chanoine-comte de Lyon le 12 novembre 1742, grand-prêtre le 16 janvier 1776, chamarier en 1779, aumônier du roi de Sardaigne, pension sur Saint-Bénigne. En août 1786, il apaise l’émeute des deux sous à Lyon. Beyssac le cite dans une loge. Il signe la protestation du 9 novembre 1790, tient un rôle dans la conspiration royaliste de Lyon, fuit le 16 décembre 1790 avec le comte de Rully, est arrêté à Belley, et arrive à Marlioz le 25 décembre 1790. Le 20 avril 1781, devant Me Dugueyt à Lyon, il reconnaît les Pingon de Dole et d’Aranc. Il meurt au château de Marlioz le 11 janvier 1796, âgé de 78 ans. Pour la naissance, Olivier donne le 6 février 1718 ; le tapuscrit donne le 6 octobre 1718. La date d’Olivier reste celle de la fiche, et la variante est une piste de registre.",
       "tags": [
         "1718",
         "1778",
@@ -1801,7 +1830,10 @@
           "label": "Palissy IM69000626, croix pectorale des chanoines de Lyon",
           "url": "https://pop.culture.gouv.fr/notice/palissy/IM69000626",
           "kind": "archive"
-        }
+        },
+        "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 218–230",
+        "AD Rhône E 2332, pièce 3",
+        "AD Rhône E3 9460, Me Dugueyt, 20 avril 1781"
       ],
       "links": [
         {
@@ -1840,7 +1872,9 @@
       ],
       "arms": [
         "pingon-pleines"
-      ]
+      ],
+      "dateNote": "Naissance conservée : 6 février 1718, d’après Olivier. Le tapuscrit, page 218, écrit né à Annecy le 6 octobre 1718 : variante à vérifier sur le registre. Mort au château de Marlioz le 11 janvier 1796, âgé de 78 ans, selon le tapuscrit, page 230. La fiche disait « après 1790 ».",
+      "dateDisplay": "† 11 janvier 1796"
     },
     {
       "id": "antoine-pere-gaspard",
@@ -1856,7 +1890,7 @@
       "sex": "M",
       "branch": "savoy",
       "occupation": "Seigneur de Prangin ; père de Gaspard, d’Hyacinthe et de François-Marie-Hyacinthe",
-      "summary": "Antoine de Pingon est baptisé le 3 juin 1674 à Lochieu, fils de Louis, écuyer, seigneur de Prangin, et de Marguerite-Marie d’Armassières de Menon. Le 10 juin 1711, il épouse Gabrielle-Madeleine d’Arestel. Vers 1738-1740, il accorde à son fils Gaspard une pension de 300 livres de Savoie pour les études de Valence, comme le montrent les Archives du Rhône, sous la cote 1 E 2329. Moréri, en 1759, nomme ses fils Hyacinthe, Gaspard et Marie-Hyacinthe, et l’arrêt de 1779 dit Gaspard oncle d’Aimé-Vincent-Gaspard.",
+      "summary": "Antoine de Pingon est baptisé le 3 juin 1674 à Lochieu, fils de Louis, écuyer, seigneur de Prangin, et de Marguerite-Marie d’Armassières de Menon. Le 10 juin 1711, il épouse Gabrielle-Madeleine d’Arestel. Vers 1738-1740, il accorde à son fils Gaspard une pension de 300 livres de Savoie pour les études de Valence, comme le montrent les Archives du Rhône, sous la cote 1 E 2329. Moréri, en 1759, nomme ses fils Hyacinthe, Gaspard et Marie-Hyacinthe, et l’arrêt de 1779 dit Gaspard oncle d’Aimé-Vincent-Gaspard.\n\nPierre-Henri de Pingon, page 208, le dit admis chanoine de Saint-Chef à six ans, preuves du 6 juin 1680, sur résignation de Pierre de Nevrieu, puis démission. Lieutenant en 1691, capitaine en 1694 au régiment de Thoy. Donataire universel de François de Pingon en 1712, il s’installe à Annecy à la fin de 1714. Le 19 décembre 1715, il adresse une requête aux syndics de la noblesse du Bugey. Il tient la maison-forte de Metz.",
       "tags": [
         "1E2329",
         "père de Gaspard",
@@ -1880,7 +1914,8 @@
           "label": "Baux, Nobiliaire de l’Ain, 1864, p. 73",
           "url": "https://archive.org/details/bub_gb_NDQ1AAAAQAAJ"
         },
-        "Archives du Rhône, 48H96/09"
+        "Archives du Rhône, 48H96/09",
+        "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 208"
       ],
       "parentLinks": [
         {
@@ -2675,7 +2710,7 @@
       "sex": "M",
       "branch": "aranc",
       "occupation": "Prêtre - Divonne (1887), Manziat / Asnières (1891), desservant de Vescours (1894), puis curé de Bény (1916–1945)",
-      "summary": "Jean Julien naît à Aranc le 19 novembre 1860, d’après le fichier des cultes des Archives nationales. Le 9 mai 1906, il obtient à Belley que son acte de naissance soit rectifié en « Jean Julien de Pingon ».\n\nLe fichier des ecclésiastiques du diocèse de Belley suit sa carrière de prêtre : vicaire à Divonne en 1887, vicaire à Manziat puis desservant d’Asnières en 1891, desservant de Vescours en 1894. Le préfet note en 1891 qu’il est « hostile au Gouvernement de la République ». Grand-oncle de Pierre-Joseph, il meurt en 1945, curé de Bény, sous le nom DE PINGON, que portent sa tombe et Geneawiki.",
+      "summary": "Jean Julien naît à Aranc le 19 novembre 1860, d’après le fichier des cultes des Archives nationales. Le 9 mai 1906, il obtient à Belley que son acte de naissance soit rectifié en « Jean Julien de Pingon ».\n\nLe fichier des ecclésiastiques du diocèse de Belley suit sa carrière de prêtre : vicaire à Divonne en 1887, vicaire à Manziat puis desservant d’Asnières en 1891, desservant de Vescours en 1894. Le préfet note en 1891 qu’il est « hostile au Gouvernement de la République ». Grand-oncle de Pierre-Joseph, il meurt en 1945, curé de Bény, sous le nom DE PINGON, que portent sa tombe et Geneawiki.\n\nPierre-Henri de Pingon, chapitre III, page 246, note 2, le dit né à Aranc le 15 novembre 1860, ordonné prêtre en l’église de Brou à Bourg-en-Bresse le 19 juin 1887, curé de Bény, et mort le 20 septembre 1943 dans la 56e année de son sacerdoce. La fiche garde le 19 novembre 1860 du fichier Cultes et l’année 1945 de la tombe. Les dates du tapuscrit restent des pistes d’état civil.",
       "tags": [
         "1906",
         "Cultes AN",
@@ -2695,7 +2730,8 @@
           "url": "https://francearchives.gouv.fr/fr/facomponent/4287129cd1679bb7dc89de614ca00b46877fa24e",
           "kind": "archive"
         },
-        "pieces/sources/an-cultes-belley-pingon.md"
+        "pieces/sources/an-cultes-belley-pingon.md",
+        "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 246"
       ],
       "parentLinks": [
         {
@@ -2711,22 +2747,23 @@
       ],
       "arms": [
         "pingon-pleines"
-      ]
+      ],
+      "dateNote": "Naissance conservée : 19 novembre 1860, fichier Cultes des Archives nationales. Mort conservée : 1945, tombe et Geneawiki. Le tapuscrit, page 246, note 2, écrit né à Aranc le 15 novembre 1860, ordonné à Brou le 19 juin 1887, curé de Bény, mort le 20 septembre 1943 : variantes à vérifier sur l’état civil d’Aranc et de Bény."
     },
     {
       "id": "clement",
       "given": "Clément",
       "family": "Pingon",
-      "birth": "",
+      "birth": "1888-06-13",
       "death": "",
-      "dateDisplay": "après 1854, avant 1922",
-      "dateNote": "Fils de Jean-Aimé, né en 1854, mort en 1893. Père de Pierre-Joseph (1922), de Colette Marie (1923) et de Maurice. Pas de millésime propre.",
+      "dateDisplay": "né le 13 juin 1888",
+      "dateNote": "La fiche n’avait pas de millésime propre. Né le 13 juin 1888 à Aranc, selon le tapuscrit, page 247. Prénoms ajoutés à la main en marge : Clément [Jean-Marie César] de Pingon. Les jugements de rectification mènent de cet acte jusqu’à Jean-Marie, né le 1er prairial an III. Fils de Jean-Aimé, né en 1854, mort en 1893. Père de Pierre-Joseph de Pingon (1922), de Colette Marie (1923) et de Maurice.",
       "layoutYear": 1888,
-      "place": "",
+      "place": "Aranc",
       "sex": "M",
       "branch": "aranc",
       "occupation": "Père de Maurice, de Pierre-Joseph et de Colette",
-      "summary": "Clément de Pingon, fils de Jean Aimé Élysée, est le père de Maurice, de Pierre-Joseph et de Colette Marie.",
+      "summary": "Clément de Pingon, fils de Jean Aimé Élysée, est le père de Maurice, de Pierre-Joseph et de Colette Marie.\n\nPierre-Henri de Pingon, chapitre III, page 247, le dit né le 13 juin 1888 à Aranc. Une main a ajouté en marge les prénoms Jean-Marie César. Les jugements d’Annecy, Belley et Lyon rectifient les actes depuis Jean-Marie, né le 1er prairial an III.",
       "tags": [],
       "parents": [
         "jean-aime",
@@ -2755,6 +2792,9 @@
       "particle": "de",
       "arms": [
         "pingon-pleines"
+      ],
+      "sources": [
+        "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 247"
       ]
     },
     {
@@ -2927,16 +2967,16 @@
     },
     {
       "id": "pierre-1952",
-      "given": "Pierre",
+      "given": "Pierre-Henri",
       "family": "Pingon",
       "particle": "de",
-      "birth": "1952-01",
+      "birth": "1952-01-07",
       "death": "",
-      "place": "",
+      "place": "Annecy",
       "sex": "M",
       "branch": "aranc",
       "occupation": "Avocat au barreau de Paris (droit fiscal)",
-      "summary": "Fils de Pierre-Joseph, Pierre de Pingon naît en janvier 1952. Avocat au barreau de Paris, il prête serment le 16 janvier 1981 et exerce en droit fiscal et en droit douanier, dans son cabinet de la place du Chancelier Adenauer, dans le 16e arrondissement. On le distingue de son frère Jean, de la Ligue savoisienne, et de leur père Pierre-Joseph, l’ingénieur de Mécalac.",
+      "summary": "Fils de Pierre-Joseph de Pingon, Pierre-Henri de Pingon, dit Pierre, naît à Annecy le 7 janvier 1952. Avocat au barreau de Paris, il prête serment le 16 janvier 1981 et exerce en droit fiscal et en droit douanier, dans son cabinet de la place du Chancelier Adenauer, dans le 16e arrondissement. On le distingue de son frère Jean, de la Ligue savoisienne, et de leur père Pierre-Joseph, l’ingénieur de Mécalac.\n\nLa note manuscrite au bas de la dernière page du tapuscrit, page [248], le nomme Pierre-Henri de Pingon, né le 7 janvier 1952 à Annecy, jumeau de Jean, diplômé de l’Institut d’études politiques d’Aix-en-Provence, major de la promotion 1974, docteur en droit de l’Université Paris I Panthéon-Sorbonne, conseil juridique, conseil fiscal et en droit des sociétés. Il est l’auteur du tapuscrit.",
       "tags": [
         "vivante",
         "avocat"
@@ -2952,7 +2992,8 @@
       "sources": [
         "pieces/sources/dig-pierre-avocat-2026-12-03.md",
         "pieces/sources/dig-pierre-hugues-2026-12-03.md",
-        "pieces/sources/README.md"
+        "pieces/sources/README.md",
+        "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. [248]"
       ],
       "links": [
         {
@@ -2977,6 +3018,9 @@
       ],
       "arms": [
         "pingon-pleines"
+      ],
+      "aliases": [
+        "Pierre"
       ]
     },
     {
@@ -4159,7 +4203,7 @@
       "sex": "M",
       "branch": "savoy",
       "occupation": "Seigneur de Prangin et baron de Cusy, co-acheteur en 1560",
-      "summary": "Frère d’Emmanuel-Philibert, dans la fratrie de Louis II, Louis de Pingon achète Cusy avec Philibert le 10 mars 1560 et pose avec lui la plaque de la même année. Seigneur de Prangin, il s’unit à Melchionne de Luyrieu par le contrat dotal du 15 janvier 1563 : Cusy, Prangin et l’alliance Luyrieu se tiennent autour de cette date.\n\nAux Archives du Rhône, sous la cote 1J 1497, un Louis de Pingon apparaît à Lochieu et à Prangins en 1574. En 1602, dans la justice de Prangin, aux Archives de l’Ain, sous la cote 25 B, Melchionne, fille de Pierre de Luyrieu, est dite veuve de Louis.\n\nAu hangar du Colombier, à Lochieu, une pierre datée de 1617 porte l’inscription F · D · PINGON et un écu écartelé : Pingon en brisure de Cusy, et Luyrieu, au chevron de sable.",
+      "summary": "Frère d’Emmanuel-Philibert, dans la fratrie de Louis II, Louis de Pingon achète Cusy avec Philibert le 10 mars 1560 et pose avec lui la plaque de la même année. Seigneur de Prangin, il s’unit à Melchionne de Luyrieu par le contrat dotal du 15 janvier 1563 : Cusy, Prangin et l’alliance Luyrieu se tiennent autour de cette date.\n\nAux Archives du Rhône, sous la cote 1J 1497, un Louis de Pingon apparaît à Lochieu et à Prangins en 1574. En 1602, dans la justice de Prangin, aux Archives de l’Ain, sous la cote 25 B, Melchionne, fille de Pierre de Luyrieu, est dite veuve de Louis.\n\nAu hangar du Colombier, à Lochieu, une pierre datée de 1617 porte l’inscription F · D · PINGON et un écu écartelé : Pingon en brisure de Cusy, et Luyrieu, au chevron de sable.\n\nPierre-Henri de Pingon, pages 203–204, date le contrat dotal au château de Cressieu du 3 janvier 1563 avec Melchionne de Luyrieu. La fiche garde le 15 janvier 1563 d’Ain Bugey Histoire : les deux dates restent côte à côte. Le partage du 20 octobre 1566 donne Pingon à Louis. Il est gentilhomme de la duchesse de Savoie et capitaine des ordonnances d’infanterie. Saint François de Sales lui écrit le 12 février 1598, pour l’affaire de la cloche de Thonon. Outre Antoine-Louis et François-Annet, le tapuscrit lui donne Philibert-Balthazard et Balthazard-Melchior.",
       "tags": [
         "Prangin",
         "Lochieu",
@@ -4178,7 +4222,9 @@
       ],
       "children": [
         "antoine-louis-pingon",
-        "francois-annet-prangin"
+        "francois-annet-prangin",
+        "philibert-balthazard",
+        "balthazard-melchior"
       ],
       "links": [
         {
@@ -4210,7 +4256,8 @@
         {
           "label": "AD Rhône 1J 1497 - Louis à Lochieu / Prangins 1574",
           "kind": "archive"
-        }
+        },
+        "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 203–204"
       ],
       "media": [
         {
@@ -4267,7 +4314,9 @@
       ],
       "children": [
         "antoine-louis-pingon",
-        "francois-annet-prangin"
+        "francois-annet-prangin",
+        "philibert-balthazard",
+        "balthazard-melchior"
       ],
       "links": [
         {
@@ -4677,7 +4726,7 @@
       "sex": "M",
       "branch": "savoy",
       "occupation": "Baron de Cusy ; seigneur du Crest, de Montfort, de Bonvillaret et de La Cueille",
-      "summary": "Aîné d’Emmanuel-Philibert et de Philiberte du Breul, Jean-Bérold de Pingon naît à Cusy le 4 janvier 1561. Baron de Cusy, il est aussi seigneur du Crest, de Montfort, de Bonvillaret et de La Cueille. Le 30 avril 1585, il épouse Charlotte de Vautravers, fille de Philibert de Vautravers, chevalier, et de Jeanne de Seyssel-La Chambre.\n\nDe cette union naissent Aimé, en 1592, qui épouse Suzanne de Montmayeur, et Philiberte, qui épouse en 1603 Louis de Sales, seigneur de La Tuille, dans un mariage béni par saint François de Sales. Jean-Bérold meurt en 1624, et son tombeau est à la Quaille. Les alliances de la fratrie, avec les Chevron-Villette et les Verdon, et la croix des Saints-Maurice-et-Lazare de Charles-Emmanuel enracinent le lignage dans la très haute noblesse du duché.\n\nMareschal de Luciane publie en 1893 les lettres que son père lui adresse le 10 mars 1573 et le 15 février 1580, sa réponse du 16 février 1580, et la lettre d’amour qu’il écrit le 4 avril 1585 à Charlotte de Vautravers.",
+      "summary": "Aîné d’Emmanuel-Philibert et de Philiberte du Breul, Jean-Bérold de Pingon naît à Cusy le 4 janvier 1561. Baron de Cusy, il est aussi seigneur du Crest, de Montfort, de Bonvillaret et de La Cueille. Le 30 avril 1585, il épouse Charlotte de Vautravers, fille de Philibert de Vautravers, chevalier, et de Jeanne de Seyssel-La Chambre.\n\nDe cette union naissent Aimé, en 1592, qui épouse Suzanne de Montmayeur, et Philiberte, qui épouse en 1603 Louis de Sales, seigneur de La Tuille, dans un mariage béni par saint François de Sales. Jean-Bérold meurt en 1624, et son tombeau est à la Quaille. Les alliances de la fratrie, avec les Chevron-Villette et les Verdon, et la croix des Saints-Maurice-et-Lazare de Charles-Emmanuel enracinent le lignage dans la très haute noblesse du duché.\n\nMareschal de Luciane publie en 1893 les lettres que son père lui adresse le 10 mars 1573 et le 15 février 1580, sa réponse du 16 février 1580, et la lettre d’amour qu’il écrit le 4 avril 1585 à Charlotte de Vautravers.\n\nPierre-Henri de Pingon, chapitre III, pages 176 à 186, donne les commandements de son père, à Annecy puis pour ses études, Turin, 15 et 16 février 1580, et la réponse de Bérold. Le mariage du 30 avril 1585 avec Charlotte de Vautravers apporte La Cueille, Bonvillaret, Le Crest, Montfort, Verges et Domblans. Il fonde la chapelle des Capucins de Montmélian. En 1593, il reçoit à Cusy saint François de Sales et Antoine Favre. En 1610, il offre la maison « La Galerie », au faubourg de la Perrière à Annecy, pour le premier monastère de la Visitation. En juin 1616, les chapelles du Saint-Suaire et de Sainte-Catherine de Cusy sont unies.",
       "tags": [
         "Cusy",
         "1561",
@@ -4720,7 +4769,8 @@
           "label": "Archives de la Savoie, 10F 242 : procès devant le Parlement de Dijon",
           "url": "https://archives.savoie.fr/ark:/77293/17nz30rw9sgl",
           "kind": "archive"
-        }
+        },
+        "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 176–186"
       ],
       "aliases": [
         "Bérard",
@@ -4756,7 +4806,7 @@
       "sex": "F",
       "branch": "savoy",
       "occupation": "Épouse de Louis de Sales, seigneur de La Tuille (1603)",
-      "summary": "Fille de Jean-Bérold et de Charlotte de Vautravers, Philiberte de Pingon épouse en 1603 Louis de Sales, seigneur de La Tuille, et saint François de Sales bénit leur mariage. Le saint avait quitté Annecy le 9 septembre 1594 pour la forteresse d’Allinges, au début de la mission du Chablais ; aucun acte ne lie Philiberte ni la maison à cette seigneurie.",
+      "summary": "Fille de Jean-Bérold et de Charlotte de Vautravers, Philiberte de Pingon épouse en 1603 Louis de Sales, seigneur de La Tuille, et saint François de Sales bénit leur mariage. Le saint avait quitté Annecy le 9 septembre 1594 pour la forteresse d’Allinges, au début de la mission du Chablais ; aucun acte ne lie Philiberte ni la maison à cette seigneurie.\n\nLe tapuscrit, pages 184–185 et 198, écrit Claudine-Philiberte, et Claude Philiberte sur le cartouche de 1603 au château de Thorens. Le mariage du 2 avril 1603 est célébré par saint François de Sales au château du Crest. Elle est la mère de Charles-Auguste de Sales, né le 1er janvier 1606.",
       "tags": [
         "1603",
         "François de Sales",
@@ -4769,13 +4819,17 @@
       "spouses": [
         "louis-de-sales"
       ],
-      "children": [],
+      "children": [
+        "charles-auguste-de-sales"
+      ],
       "sources": [
         {
           "label": "Wikipedia FR - Emmanuel-Philibert de Pingon",
           "url": "https://fr.wikipedia.org/wiki/Emmanuel-Philibert_de_Pingon",
           "kind": "wiki"
-        }
+        },
+        "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 184–185",
+        "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 198"
       ],
       "parentLinks": [
         {
@@ -4791,6 +4845,9 @@
       ],
       "arms": [
         "pingon-pleines"
+      ],
+      "aliases": [
+        "Claudine-Philiberte"
       ]
     },
     {
@@ -4807,7 +4864,7 @@
       "sex": "M",
       "branch": "savoy",
       "occupation": "Seigneur de Premeysel et de Saint-Ange",
-      "summary": "Fils d’Emmanuel-Philibert et de Philiberte du Breul, Louis-Ange de Pingon est seigneur de Premeysel et de Saint-Ange. Il épouse Suzanne de Chavannes, fille de feu Philippe, seigneur de Reynex, et meurt en 1602 sans postérité.",
+      "summary": "Fils d’Emmanuel-Philibert et de Philiberte du Breul, Louis-Ange de Pingon est seigneur de Premeysel et de Saint-Ange. Il épouse Suzanne de Chavannes, fille de feu Philippe, seigneur de Reynex, et meurt en 1602 sans postérité.\n\nPierre-Henri de Pingon, chapitre III, page 175, le dit seigneur de Premeysel et de Saint-Ange, époux en 1593 de Suzanne de Chavanes, fille de feu noble Philippe, seigneur de Reynex, et mort sans enfants. La fiche écrivait Chavannes et 1602 : les deux graphies et la mort sans postérité restent.",
       "tags": [
         "Premeysel",
         "Saint-Ange"
@@ -4825,7 +4882,8 @@
           "label": "Wikipedia FR - Emmanuel-Philibert de Pingon",
           "url": "https://fr.wikipedia.org/wiki/Emmanuel-Philibert_de_Pingon",
           "kind": "wiki"
-        }
+        },
+        "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 175"
       ],
       "parentLinks": [
         {
@@ -4857,7 +4915,7 @@
       "sex": "M",
       "branch": "savoy",
       "occupation": "Chevalier des Saints-Maurice-et-Lazare ; étudiant à Bologne (1588–89)",
-      "summary": "Fils d’Emmanuel-Philibert et de Philiberte du Breul, Charles-Emmanuel de Pingon étudie à Bologne : à l’Archiginnasio, son écu d’étudiant, au nom de Carolus Manuel de Pingon, date de 1588-1589 et porte le numéro 937 des stemmi. Chevalier de l’ordre des Saints-Maurice-et-Lazare, il épouse le 21 mars 1594 Pétronille de Salins, fille de Jean-François de Salins, seigneur de Marthod et de Cornillon, et de Louise de Rivoire. Ils ont trois garçons et trois filles.",
+      "summary": "Fils d’Emmanuel-Philibert et de Philiberte du Breul, Charles-Emmanuel de Pingon étudie à Bologne : à l’Archiginnasio, son écu d’étudiant, au nom de Carolus Manuel de Pingon, date de 1588-1589 et porte le numéro 937 des stemmi. Chevalier de l’ordre des Saints-Maurice-et-Lazare, il épouse le 21 mars 1594 Pétronille de Salins, fille de Jean-François de Salins, seigneur de Marthod et de Cornillon, et de Louise de Rivoire. Ils ont trois garçons et trois filles.\n\nPierre-Henri de Pingon, page 199, le dit second de Dom Philippin lors du duel contre Créquy, entre Gières et Grenoble, en septembre 1598 (Guichenon, Savoie, p. 768). Il épouse en 1594 Pétronille de Salins, fille de Jean-François de Salins et de Louise de Rivoire, qui apporte Marthod et Cornillon. Outre Antoine-François, le tapuscrit lui donne Philibert, mort à Santhià, et Catherine, visitandine à Annecy.",
       "tags": [
         "SML",
         "Bologne",
@@ -4872,7 +4930,9 @@
         "petronille-salins"
       ],
       "children": [
-        "antoine-francois-annecy"
+        "antoine-francois-annecy",
+        "philibert-marthod",
+        "catherine-visitandine-annecy"
       ],
       "sources": [
         {
@@ -4884,7 +4944,8 @@
           "label": "Archiginnasio stemma 937",
           "url": "http://badigit.comune.bologna.it/stemmi/dettaglio.asp?lettera=1753",
           "kind": "archive"
-        }
+        },
+        "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 199"
       ],
       "parentLinks": [
         {
@@ -5164,12 +5225,12 @@
       "family": "Pingon",
       "particle": "de",
       "birth": "1592",
-      "death": "1649",
+      "death": "1649-05-26",
       "place": "Cusy",
       "sex": "M",
       "branch": "savoy",
       "occupation": "Baron de Cusy",
-      "summary": "Fils de Jean-Bérold et de Charlotte de Vautravers, Aymé de Pingon naît en 1592 et devient baron de Cusy. Il épouse Suzanne de Montmayeur, morte en 1626, qui lui donne Jean-François-Dominique, mort en 1641, Jacques-Sylvestre et Claude-Eugène. Il est inhumé en 1649 à Cusy, dans la chapelle Saint-Georges.",
+      "summary": "Fils de Jean-Bérold et de Charlotte de Vautravers, Aymé de Pingon naît en 1592 et devient baron de Cusy. Il épouse Suzanne de Montmayeur, morte en 1626, qui lui donne Jean-François-Dominique, mort en 1641, Jacques-Sylvestre et Claude-Eugène. Il est inhumé en 1649 à Cusy, dans la chapelle Saint-Georges.\n\nPierre-Henri de Pingon, pages 188 à 190, le dit né au château du Crest. Il eut un moment la vocation de capucin, puis devint enseigne-colonel au régiment du comte de la Valdizère. Le 28 juin 1626, il achète les fiefs rière Cusy et la maison-forte des Clets, de noble Louis de Chevrier. Il a huit enfants et tient un Livre de raison. Il meurt le 26 mai 1649.",
       "tags": [
         "Cusy"
       ],
@@ -5183,7 +5244,11 @@
       "children": [
         "jean-francois-dominique-cusy",
         "jacques-sylvestre-cusy",
-        "claude-eugene-cusy"
+        "claude-eugene-cusy",
+        "claude-marine-cusy",
+        "madeleine-ursuline-cusy",
+        "philibert-jumeau-1620",
+        "innocent-jumeau-1620"
       ],
       "possessions": [
         {
@@ -5196,7 +5261,8 @@
         {
           "label": "Inventaire Cusy / monographie familiale",
           "kind": "archive"
-        }
+        },
+        "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 188–190"
       ],
       "parentLinks": [
         {
@@ -5220,12 +5286,12 @@
       "family": "Pingon",
       "particle": "de",
       "birth": "1748",
-      "death": "1819",
+      "death": "1820-04-09",
       "place": "Feuillasse / Genève",
       "sex": "M",
       "branch": "savoy",
       "occupation": "Comte de Sallenôves ; seigneur de Pingon, Marlioz, Feuillan, Prangin (Lochieu) ; coseigneur de Culoz ; officier dragons",
-      "summary": "Fils d’Hyacinthe, comte de Sallenôves, et de Louise-Catherine de Malyvert, Aimé-Vincent-Gaspard de Pingon naît en 1748 au château de la Feuillasse, à Gex, et meurt à Genève en 1819. En 1773, l’inventaire le dit chevalier, cornette des dragons du roi de Sardaigne, chevalier des Saints-Maurice-et-Lazare, seigneur de Pingon en Savoie et de Prangin en Bugey ; il porte aussi Marlioz, Feuillan et la coseigneurie de Culoz. Le 11 mars 1773, à Rully, il épouse Marie-Catherine Bernard de Montessus ; le 30 octobre 1802, à Montpellier, Marie-Susanne-Henriette Benoist de La Prunarède. Roger Devos a retracé ses années de Révolution dans la Revue savoisienne de 1994. La tuilerie de La Palière, à Lochieu, passée de la dame de Prangin à son fils, appartient déjà à Joseph Cottin en 1818 ; Cusy, Prangin et Sallenôves restent les titres d’une même maison, que le village d’Aranc continue.",
+      "summary": "Fils d’Hyacinthe, comte de Sallenôves, et de Louise-Catherine de Malyvert, Aimé-Vincent-Gaspard de Pingon naît en 1748 au château de la Feuillasse, à Gex, et meurt à Genève le 9 avril 1820, selon le tapuscrit de Pierre-Henri de Pingon ; Mareschal et l’A.N.D.S. donnaient 1819. En 1773, l’inventaire le dit chevalier, cornette des dragons du roi de Sardaigne, chevalier des Saints-Maurice-et-Lazare, seigneur de Pingon en Savoie et de Prangin en Bugey ; il porte aussi Marlioz, Feuillan et la coseigneurie de Culoz. Le 11 mars 1773, à Rully, il épouse Marie-Catherine Bernard de Montessus ; le 30 octobre 1802, à Montpellier, Marie-Susanne-Henriette Benoist de La Prunarède. Roger Devos a retracé ses années de Révolution dans la Revue savoisienne de 1994. La tuilerie de La Palière, à Lochieu, passée de la dame de Prangin à son fils, appartient déjà à Joseph Cottin en 1818 ; Cusy, Prangin et Sallenôves restent les titres d’une même maison, que le village d’Aranc continue.\n\nPierre-Henri de Pingon, chapitre III, pages 225 à 231, le dit né au château de Feuillasse. Il vend Feuillasse et Matignin le 22 juin 1786, bâtit l’hôtel de Pingon au 14 rue Saint-Antoine à Chambéry, est arrêté le 12 septembre 1793 et libéré le 22 brumaire an III, puis détenu à La Grande Force de 1798 à mars 1800, où le docteur Guillotin l’aide (lettre du 17 août 1799). Marie-Catherine de Montessus meurt à Fribourg. Il se remarie en 1802 avec Marie-Suzanne-Henriette de Benoist de la Prunarède, rachète Notre-Dame de l’Aumône à Rumilly en 1805–1808, et meurt à Genève le 9 avril 1820, âgé de 72 ans, inhumé à Marlioz. Mareschal et l’A.N.D.S. donnaient 1819 : cette lecture antérieure reste dans la note de date.",
       "tags": [
         "1773",
         "Prangin",
@@ -5278,7 +5344,8 @@
           "label": "Archives de la Savoie, 6FS 2370 : testament clos, 1816",
           "url": "https://archives.savoie.fr/ark:/77293/q5231mgr7t6c",
           "kind": "archive"
-        }
+        },
+        "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 225–231"
       ],
       "media": [
         {
@@ -5335,7 +5402,9 @@
       ],
       "arms": [
         "pingon-pleines"
-      ]
+      ],
+      "dateNote": "Mort à Genève le 9 avril 1820, âgé de 72 ans, inhumé à Marlioz, selon le tapuscrit, pages 231 et 238. La fiche portait 1819, d’après Mareschal et l’A.N.D.S. Les deux lectures restent notées ; la date du tapuscrit est désormais celle du décès.",
+      "dateDisplay": "† 9 avril 1820"
     },
     {
       "id": "etienne-pingon",
@@ -7182,7 +7251,11 @@
       "children": [
         "jean-francois-dominique-cusy",
         "jacques-sylvestre-cusy",
-        "claude-eugene-cusy"
+        "claude-eugene-cusy",
+        "claude-marine-cusy",
+        "madeleine-ursuline-cusy",
+        "philibert-jumeau-1620",
+        "innocent-jumeau-1620"
       ],
       "parents": [
         "jean-marie-montmayeur",
@@ -7212,7 +7285,7 @@
       "sex": "M",
       "branch": "savoy",
       "occupation": "Baron de Cusy (armes 1689)",
-      "summary": "Jacques-Sylvestre de Pingon, baron de Cusy, de Montfort et de Bonvillard, naît le 31 décembre 1621 à Cusy et meurt le 22 mars 1692. Le Blasonario et l’État de Savoie attestent en 1689 son blason écartelé, Pingon ancien et Pingon de Cusy.\n\nLe 15 septembre 1689, au château de Cusy, il délivre un passeport à son « unique et cher frère », le baron de Saint-Ours, qui part rejoindre les troupes du duc. Ce frère, Claude-Eugène, né le 22 août 1624 et mort le 10 janvier 1699, est chevalier des Abeilles. Ni l’un ni l’autre ne laisse d’enfant. Georges Chapier, au chapitre du château de Cusy dans Châteaux savoyards, écrit aussi que « la famille de Pingon avait des armes “de gueule à trois gerbes d’or” ».",
+      "summary": "Jacques-Sylvestre de Pingon, baron de Cusy, de Montfort et de Bonvillard, naît le 31 décembre 1621 à Cusy et meurt le 22 mars 1692. Le Blasonario et l’État de Savoie attestent en 1689 son blason écartelé, Pingon ancien et Pingon de Cusy.\n\nLe 15 septembre 1689, au château de Cusy, il délivre un passeport à son « unique et cher frère », le baron de Saint-Ours, qui part rejoindre les troupes du duc. Ce frère, Claude-Eugène, né le 22 août 1624 et mort le 10 janvier 1699, est chevalier des Abeilles. Ni l’un ni l’autre ne laisse d’enfant. Georges Chapier, au chapitre du château de Cusy dans Châteaux savoyards, écrit aussi que « la famille de Pingon avait des armes “de gueule à trois gerbes d’or” ».\n\nAvec Claude-Eugène, il bâtit une chapelle près du Pont de Bange. Le 25 juin 1651, à la foire de Cusy, l’avocat Charvet est bâtonné ; le procès va au Sénat de Savoie. Le 15 septembre 1689, Jacques-Sylvestre délivre le sauf-conduit pour son frère, visé à Brogny et Cruseilles le 20 septembre ; le 21 septembre, le marquis de Sales ordonne de garder Cusy et le Pont de Bange. Les sépultures de la chapelle sont détruites en 1886, lors de la reconstruction de l’église de Cusy.",
       "tags": [
         "Cusy",
         "1689",
@@ -7230,7 +7303,9 @@
           "label": "Archives de la Savoie, 4B 2096 : quittances de 1684",
           "url": "https://archives.savoie.fr/ark:/77293/7h1bz9p4tjsx",
           "kind": "archive"
-        }
+        },
+        "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 190–195",
+        "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 197"
       ],
       "parents": [
         "ayme",
@@ -7259,13 +7334,13 @@
       "given": "Antoine François",
       "family": "Pingon",
       "particle": "de",
-      "birth": "",
+      "birth": "vers 1600",
       "death": "1663-09-16",
       "place": "Annecy",
       "sex": "M",
       "branch": "savoy",
       "occupation": "Capitaine et sergent-major d’Annecy ; clouterie de la Maison Pingon",
-      "summary": "Second fils de Charles-Emmanuel de Pingon et de Pétronille de Salins, Antoine-François de Pingon est, d’après le mémoire de Cusy, au feuillet 195v, capitaine d’infanterie et sergent-major de la ville d’Annecy. Vers 1637, il transforme la maison Suchet, au 21 rue Jean-Jacques Rousseau, en clouterie hydraulique sur le Thiou, et un litige d’eau l’oppose au couvent Sainte-Catherine.\n\nIl teste le 18 avril 1662. Le questionnaire du 10 juillet 1663, pièce 27-21, au feuillet 168r, le dit mort le 16 septembre 1663, à onze heures, et inhumé à Saint-Dominique d’Annecy, au tombeau de ses prédécesseurs.",
+      "summary": "Second fils de Charles-Emmanuel de Pingon et de Pétronille de Salins, Antoine-François de Pingon est, d’après le mémoire de Cusy, au feuillet 195v, capitaine d’infanterie et sergent-major de la ville d’Annecy. Vers 1637, il transforme la maison Suchet, au 21 rue Jean-Jacques Rousseau, en clouterie hydraulique sur le Thiou, et un litige d’eau l’oppose au couvent Sainte-Catherine.\n\nIl teste le 18 avril 1662. Le questionnaire du 10 juillet 1663, pièce 27-21, au feuillet 168r, le dit mort le 16 septembre 1663, à onze heures, et inhumé à Saint-Dominique d’Annecy, au tombeau de ses prédécesseurs.\n\nPierre-Henri de Pingon, pages 201–202, le dit cohéritier de Charles-Emmanuel, seigneur de Duines et de Marthod, fixé à Annecy avant 1630 (rôle du 14 juillet 1631), rue Saint-François et au domaine « aux vignes de Metz », près d’Annecy, maison à quatre tours d’angle. Il s’associe à l’exploitation des mines de l’apanage de Genevois-Nemours. Trois mariages, six filles, trois fils. Il meurt à Annecy le 16 septembre 1663, âgé de 63 ans, d’où la naissance vers 1600, et il est inhumé au tombeau des Pingon à Saint-Dominique d’Annecy.",
       "tags": [
         "Annecy",
         "1662",
@@ -7294,14 +7369,20 @@
           "kind": "portrait"
         },
         "Montpellier, BIU médecine, H 97, pièce 27-23, mémoire de la maison de Cusy envoyé à Guichenon, vers 1660.",
-        "Montpellier, BIU médecine, H 97, pièce 27-21, feuillet 168r."
+        "Montpellier, BIU médecine, H 97, pièce 27-21, feuillet 168r.",
+        "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 201–202"
       ],
       "parents": [
         "charles-emmanuel-pingon",
         "petronille-salins"
       ],
       "spouses": [],
-      "children": [],
+      "children": [
+        "charles-auguste-avocat-annecy",
+        "francois-duines",
+        "jean-francois-annecy-1663",
+        "marguerite-seyssel"
+      ],
       "parentLinks": [
         {
           "id": "charles-emmanuel-pingon",
@@ -7594,7 +7675,7 @@
       "sex": "M",
       "branch": "savoy",
       "occupation": "Seigneur de Pingon ; chevalier des Saints-Maurice-et-Lazare ; lieutenant-colonel du régiment de Savoie au service du roi d’Espagne",
-      "summary": "Fils aîné de Louis de Pingon et de Melchionne de Luyrieu, Antoine-Louis de Pingon, que le mémoire de Cusy écrit Anthoine Loüys, est seigneur de Pingon dans la paroisse de La Motte et chef de la postérité de cette seigneurie. Le mémoire le place au feuillet 197v, après les frères morts jeunes et avant François-Annet, seigneur de Prangin.\n\nChevalier des Ordres de Saint-Maurice et Lazare, gentilhomme de la chambre et écuyer des écuries de Charles-Emmanuel, duc de Savoie, il suit longtemps les guerres de France et de Flandre. Son courage lui vaut la charge de capitaine de trois cents hommes ; le marquis de la Chambre lui donne l’emploi de lieutenant-colonel dans son régiment de Savoie pour le roi d’Espagne. Il est ensuite maréchal de camp au secours du Connétable à Lons-le-Saunier, sergent-major de la milice de Savoie, colonel de cinq cents hommes sous le marquis de Lans, et capitaine au château de Chambéry.\n\nIl épouse à Turin, en 1607, Isabelle d’Esprard, dont le mémoire lui donne sept enfants. Le premier, Victor-Amédée, continue la seigneurie de Pingon.",
+      "summary": "Fils aîné de Louis de Pingon et de Melchionne de Luyrieu, Antoine-Louis de Pingon, que le mémoire de Cusy écrit Anthoine Loüys, est seigneur de Pingon dans la paroisse de La Motte et chef de la postérité de cette seigneurie. Le mémoire le place au feuillet 197v, après les frères morts jeunes et avant François-Annet, seigneur de Prangin.\n\nChevalier des Ordres de Saint-Maurice et Lazare, gentilhomme de la chambre et écuyer des écuries de Charles-Emmanuel, duc de Savoie, il suit longtemps les guerres de France et de Flandre. Son courage lui vaut la charge de capitaine de trois cents hommes ; le marquis de la Chambre lui donne l’emploi de lieutenant-colonel dans son régiment de Savoie pour le roi d’Espagne. Il est ensuite maréchal de camp au secours du Connétable à Lons-le-Saunier, sergent-major de la milice de Savoie, colonel de cinq cents hommes sous le marquis de Lans, et capitaine au château de Chambéry.\n\nIl épouse à Turin, en 1607, Isabelle d’Esprard, dont le mémoire lui donne sept enfants. Le premier, Victor-Amédée, continue la seigneurie de Pingon.\n\nLe 17 mai 1585, il fait un testament mutuel avec son frère Philibert-Balthazard. Des patentes ducales du 15 février 1596 lui donnent 1 050 ducatons. Il teste le 5 septembre 1622.",
       "tags": [
         "La Motte",
         "Pingon",
@@ -7644,7 +7725,8 @@
           "label": "Mémoire de Cusy, f. 197r–197v (Anthoine Loüys, carrière et Espagne)",
           "url": "pieces/sources/guichenon-h97-transcription-2026-12-14.md",
           "kind": "note"
-        }
+        },
+        "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 205"
       ],
       "parentLinks": [
         {
@@ -7711,16 +7793,16 @@
       "given": "Victor-Amédée",
       "family": "Pingon",
       "particle": "de",
-      "birth": "",
+      "birth": "1616-10-17",
       "death": "",
-      "dateDisplay": "marié le 6 octobre 1636",
+      "dateDisplay": "né le 17 octobre 1616",
       "dateNote": "Mémoire de Cusy, f. 198r–198v : vivant vers 1660 ; mariage le 6 octobre 1636.",
       "layoutYear": 1636,
       "place": "Pingon (La Motte)",
       "sex": "M",
       "branch": "savoy",
       "occupation": "Seigneur de Pingon ; filleul de Victor-Amédée, duc de Savoie ; lieutenant dans le régiment de don Félix de Savoie",
-      "summary": "Fils aîné d’Antoine-Louis de Pingon et d’Isabelle d’Esprard, Victor-Amédée de Pingon devient seigneur de Pingon après la mort de son père. Le mémoire de Cusy, aux feuillets 198r-198v, le dit filleul en baptême de Victor-Amédée, duc de Savoie, et encore vivant lorsque le mémoire est écrit. Don Félix de Savoie le fait lieutenant d’une compagnie dans son régiment.\n\nLe 6 octobre 1636, il épouse Barbe Salteur, dont le mémoire lui donne six enfants.",
+      "summary": "Fils aîné d’Antoine-Louis de Pingon et d’Isabelle d’Esprard, Victor-Amédée de Pingon devient seigneur de Pingon après la mort de son père. Le mémoire de Cusy, aux feuillets 198r-198v, le dit filleul en baptême de Victor-Amédée, duc de Savoie, et encore vivant lorsque le mémoire est écrit. Don Félix de Savoie le fait lieutenant d’une compagnie dans son régiment.\n\nLe 6 octobre 1636, il épouse Barbe Salteur, dont le mémoire lui donne six enfants.\n\nPierre-Henri de Pingon, page 206, le dit né au château de Chambéry le 17 octobre 1616, filleul du prince Victor-Amédée de Savoie. Le tapuscrit lui donne sept fils et quatre filles. Son testament du 27 décembre 1682 est cassé par l’acte du 19 mai 1695 au profit de Louis de Pingon de Prangin. Le mémoire de Cusy, vers 1660, ne connaissait encore que six enfants.",
       "tags": [
         "La Motte",
         "1636",
@@ -7740,7 +7822,12 @@
         "jacques-louis-pingon-1640",
         "philbert-pingon-1643",
         "anne-marie-pingon-1644",
-        "jean-francois-pingon-1646"
+        "jean-francois-pingon-1646",
+        "joseph-pingon-rome-1678",
+        "charles-tonsure-1654",
+        "jacques-rhin-1672",
+        "isabelle-pingon-1682",
+        "pauline-pingon-1682"
       ],
       "sources": [
         "Montpellier, BIU médecine, H 97, pièce 27-23, mémoire de la maison de Cusy envoyé à Guichenon, vers 1660.",
@@ -7748,7 +7835,8 @@
           "label": "Mémoire de Cusy, f. 198r–198v (Victor-Amédée et sa postérité)",
           "url": "pieces/sources/guichenon-h97-transcription-2026-12-14.md",
           "kind": "note"
-        }
+        },
+        "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 206"
       ],
       "parentLinks": [
         {
@@ -8081,7 +8169,12 @@
         "jacques-louis-pingon-1640",
         "philbert-pingon-1643",
         "anne-marie-pingon-1644",
-        "jean-francois-pingon-1646"
+        "jean-francois-pingon-1646",
+        "joseph-pingon-rome-1678",
+        "charles-tonsure-1654",
+        "jacques-rhin-1672",
+        "isabelle-pingon-1682",
+        "pauline-pingon-1682"
       ],
       "sources": [
         "Montpellier, BIU médecine, H 97, pièce 27-23, mémoire de la maison de Cusy envoyé à Guichenon, vers 1660.",
@@ -8106,7 +8199,7 @@
       "sex": "F",
       "branch": "savoy",
       "occupation": "Fille de Victor-Amédée de Pingon",
-      "summary": "Fille de Victor-Amédée de Pingon, seigneur de Pingon, et de Barbe Salteur. Le mémoire de Cusy, au feuillet 198v, la dit née le 4 septembre 1637.",
+      "summary": "Fille de Victor-Amédée de Pingon, seigneur de Pingon, et de Barbe Salteur. Le mémoire de Cusy, au feuillet 198v, la dit née le 4 septembre 1637.\n\nLe tapuscrit de Pierre-Henri de Pingon, chapitre III, page 206, la dit quatrième fille de Victor-Amédée et épouse de François de Clermont, baron de Saint-Cassin, seigneur de Rubod. Leurs enfants sont cités au testament de 1682.",
       "tags": [
         "La Motte",
         "1637"
@@ -8115,7 +8208,9 @@
         "victor-amedee-pingon",
         "barbe-salteur"
       ],
-      "spouses": [],
+      "spouses": [
+        "francois-de-clermont"
+      ],
       "children": [],
       "sources": [
         "Montpellier, BIU médecine, H 97, pièce 27-23, mémoire de la maison de Cusy envoyé à Guichenon, vers 1660.",
@@ -8123,7 +8218,8 @@
           "label": "Mémoire de Cusy, Guichenon H 97, pièce 27-23 (transcription)",
           "url": "pieces/sources/guichenon-h97-transcription-2026-12-14.md",
           "kind": "note"
-        }
+        },
+        "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 206"
       ],
       "parentLinks": [
         {
@@ -8392,7 +8488,7 @@
       "sex": "M",
       "branch": "savoy",
       "occupation": "Seigneur de Prangin",
-      "summary": "Fils de Louis de Pingon, troisième du nom, et de Melchionne de Luyrieu, François-Annet est, d’après le mémoire de Cusy, au feuillet 199r, seigneur de Prangin et capitaine de deux cents hommes. Le testament de sa mère lui laisse la seigneurie, aux armes de Luyrieu écartelées avec celles de Pingon.\n\nLe 22 octobre 1598, il épouse Jeanne-Gabrielle de Salins, fille de Jean-François de Salins, seigneur de Marthod et de Cornillon, et de Louise de Rivoire, dont il a Jacques-Louis. Il meurt à Prangin et repose dans l’église paroissiale, au tombeau qu’il y a fait élever.",
+      "summary": "Fils de Louis de Pingon, troisième du nom, et de Melchionne de Luyrieu, François-Annet est, d’après le mémoire de Cusy, au feuillet 199r, seigneur de Prangin et capitaine de deux cents hommes. Le testament de sa mère lui laisse la seigneurie, aux armes de Luyrieu écartelées avec celles de Pingon.\n\nLe 22 octobre 1598, il épouse Jeanne-Gabrielle de Salins, fille de Jean-François de Salins, seigneur de Marthod et de Cornillon, et de Louise de Rivoire, dont il a Jacques-Louis. Il meurt à Prangin et repose dans l’église paroissiale, au tombeau qu’il y a fait élever.\n\nPierre-Henri de Pingon, page 207, le dit clerc du diocèse de Grenoble en mars 1589, recteur de la chapelle Saint-François en l’église de Lochieu, héritier de Prangin. Il épouse le 22 octobre 1598 Jeanne-Gabrielle de Salins, qui apporte la seigneurie de Salins en Tarentaise et l’hôtel de Salins à Moûtiers. À l’église de Lochieu, à gauche du portail, une pierre porte un blason martelé et la devise « SOLI DEO HONOR ET GLORIA ».",
       "tags": [
         "Prangin",
         "1598",
@@ -8410,7 +8506,8 @@
       ],
       "sources": [
         "Montpellier, BIU médecine, H 97, pièce 27-23, mémoire de la maison de Cusy envoyé à Guichenon, vers 1660.",
-        "Guichenon, Histoire de Bresse, généalogie de Luyrieu, folio 149"
+        "Guichenon, Histoire de Bresse, généalogie de Luyrieu, folio 149",
+        "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 207"
       ],
       "parentLinks": [
         {
@@ -8601,7 +8698,8 @@
         "marguerite-armassieres"
       ],
       "children": [
-        "antoine-pere-gaspard"
+        "antoine-pere-gaspard",
+        "francois-eugene-saint-chef"
       ],
       "sources": [
         {
@@ -8652,7 +8750,8 @@
         "louis-prangin-1634"
       ],
       "children": [
-        "antoine-pere-gaspard"
+        "antoine-pere-gaspard",
+        "francois-eugene-saint-chef"
       ],
       "sources": [
         {
@@ -8741,7 +8840,9 @@
         "charles-emmanuel-pingon"
       ],
       "children": [
-        "antoine-francois-annecy"
+        "antoine-francois-annecy",
+        "philibert-marthod",
+        "catherine-visitandine-annecy"
       ],
       "sources": [
         "Montpellier, BIU médecine, H 97, pièce 27-23, mémoire de la maison de Cusy envoyé à Guichenon, vers 1660."
@@ -8824,7 +8925,7 @@
       "sex": "M",
       "branch": "savoy",
       "occupation": "Baron de Cusy ; chevalier des Abeilles ; campagnes de Catalogne et de Piémont",
-      "summary": "Fils d’Aymé de Pingon et de Suzanne de Montmayeur, et frère de Jacques-Sylvestre, Claude-Eugène de Pingon naît le 22 août 1624 et meurt le 10 janvier 1699. Baron de Cusy et chevalier des Abeilles, il est nommé par le mémoire de Cusy, au feuillet 191v, avec Claude-Marine.\n\nLe mémoire lui donne trois campagnes volontaires : la première en Catalogne, au siège de Lérida, sous le prince de Condé ; la deuxième en Piémont, au siège de Crémone, sous le duc de Modène ; la troisième sous le marquis du Sel. Il accompagne ensuite le président de Chamollet, plénipotentiaire de Savoie, au voyage de Saint-Jean-de-Luz pour la paix entre la France et l’Espagne, et assiste à la signature de la paix et au contrat de mariage de Louis XIV et de Marie-Thérèse. Il voyage largement en Espagne et en Italie : le mémoire dit qu’il a vu tout le royaume de Navarre, d’Aragon, tout le royaume de Valence, et une partie de celui de Castille, à la suite des cours de France et d’Espagne.\n\nLe 15 septembre 1689, à Cusy, son frère délivre au « baron de St Ours » un passeport qui le recommande comme « Académicien de l’Académie Royale ». Par testament du 31 mars 1694, il institue l’ordre de Malte héritier, à charge d’une commanderie de Saint-Joseph à Cusy. En janvier 1699, un procès-verbal ouvre son testament solennel au château de Cusy ; le 1er avril 1703, à Naples, cinq jurisconsultes donnent une consultation pour l’ordre de Malte dans cette succession, qu’un arrêt de 1702 attribue à Marie de Montmayeur.",
+      "summary": "Fils d’Aymé de Pingon et de Suzanne de Montmayeur, et frère de Jacques-Sylvestre, Claude-Eugène de Pingon naît le 22 août 1624 et meurt le 10 janvier 1699. Baron de Cusy et chevalier des Abeilles, il est nommé par le mémoire de Cusy, au feuillet 191v, avec Claude-Marine.\n\nLe mémoire lui donne trois campagnes volontaires : la première en Catalogne, au siège de Lérida, sous le prince de Condé ; la deuxième en Piémont, au siège de Crémone, sous le duc de Modène ; la troisième sous le marquis du Sel. Il accompagne ensuite le président de Chamollet, plénipotentiaire de Savoie, au voyage de Saint-Jean-de-Luz pour la paix entre la France et l’Espagne, et assiste à la signature de la paix et au contrat de mariage de Louis XIV et de Marie-Thérèse. Il voyage largement en Espagne et en Italie : le mémoire dit qu’il a vu tout le royaume de Navarre, d’Aragon, tout le royaume de Valence, et une partie de celui de Castille, à la suite des cours de France et d’Espagne.\n\nLe 15 septembre 1689, à Cusy, son frère délivre au « baron de St Ours » un passeport qui le recommande comme « Académicien de l’Académie Royale ». Par testament du 31 mars 1694, il institue l’ordre de Malte héritier, à charge d’une commanderie de Saint-Joseph à Cusy. En janvier 1699, un procès-verbal ouvre son testament solennel au château de Cusy ; le 1er avril 1703, à Naples, cinq jurisconsultes donnent une consultation pour l’ordre de Malte dans cette succession, qu’un arrêt de 1702 attribue à Marie de Montmayeur.\n\nPierre-Henri de Pingon, page 196, le dit membre de l’Académie d’Arles, chevalier des Abeilles, traducteur d’Hic Vita Mea, membre de l’Académie royale de Turin, ami de l’abbé de Saint-Réal. Testament du 31 mars 1694, codicille du 6 janvier 1699. L’arrêt de 1702 donne Cusy à Marie de Montmayeur, femme de Jacques-Denis de Vidomne de Saint-Ange.",
       "tags": [
         "Cusy",
         "1624",
@@ -8869,7 +8970,8 @@
           "label": "Mareschal de Luciane, Quelques vieux papiers des Pingon, 1893",
           "url": "https://www.academiesavoie.org/images/memoires/serie4/Memoires_Academie_de_Savoie_serie4-tome-4.pdf",
           "kind": "article"
-        }
+        },
+        "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 196"
       ],
       "parentLinks": [
         {
@@ -8900,7 +9002,7 @@
       "sex": "F",
       "branch": "dole",
       "occupation": "Épouse de Claude-Antoine de Pingon",
-      "summary": "Anne-Josèphe de Biétrix est l’épouse de Claude-Antoine de Pingon, baptisé en 1698 à Étrepigney. Leurs enfants, Augustin-Charles, Françoise-Magdeleine et Anne-Philippe-Augustine, sont les suppliants de Dôle que l’arrêt de 1779 reconnaît.",
+      "summary": "Anne-Josèphe de Biétrix est l’épouse de Claude-Antoine de Pingon, baptisé en 1698 à Étrepigney. Leurs enfants, Augustin-Charles, Françoise-Magdeleine et Anne-Philippe-Augustine, sont les suppliants de Dôle que l’arrêt de 1779 reconnaît.\n\nPierre-Henri de Pingon, page 243, la dit installée à Écully le 10 mars 1782, où elle achète pour 31 000 livres le domaine Péricaud de Gravillon.",
       "tags": [
         "Dôle",
         "Biétrix"
@@ -8917,7 +9019,8 @@
       "sources": [
         "Arrêt de Turin, 19 janvier 1779",
         "Écully, Maison des Lions",
-        "Wikipédia, Écully"
+        "Wikipédia, Écully",
+        "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 243"
       ],
       "parentLinks": [],
       "id": "anne-josephe-bietrix",
@@ -8979,7 +9082,7 @@
       "sex": "F",
       "branch": "dole",
       "occupation": "Épouse de Jouffroy d’Abbans ; Pingon de Vallier chez Lurion",
-      "summary": "Fille de Claude-Antoine de Pingon et d’Anne-Josèphe de Biétrix, Françoise-Magdeleine habite Dôle avec son frère Augustin-Charles et sa sœur Anne-Philippe-Augustine ; l’arrêt de 1779, à la page 56, les nomme ensemble. Le 10 mai 1783, à Écully, elle épouse Claude-François-Dorothée, marquis de Jouffroy d’Abbans, l’inventeur du Pyroscaphe. L’acte, Archives du Rhône, 81GG2, la nomme Françoise-Magdeleine de Pingon, fille de feu messire Claude-Antoine de Pingon, chevalier, et de dame Anne-Josèphe de Biétrix. L’acte ne porte pas l’épithète de Vallier. Roger de Lurion, Nobiliaire de Franche-Comté, 1890, n’a pas d’article Pingon : la page 627 s’achève sur Du Pin, et la page 628 ouvre De Plaine. La page 416, dans les alliances de la branche d’Abbans de Jouffroy, cite pourtant Pingon de Vallier. Jougla de Morénas écrit aussi Pingon de Vallier ; on lit encore Pingon du Valier. L’origine de cette épithète n’est pas établie par l’acte d’Écully. Elle meurt en 1829 à Le Port-Marly.",
+      "summary": "Fille de Claude-Antoine de Pingon et d’Anne-Josèphe de Biétrix, Françoise-Magdeleine habite Dôle avec son frère Augustin-Charles et sa sœur Anne-Philippe-Augustine ; l’arrêt de 1779, à la page 56, les nomme ensemble. Le 10 mai 1783, à Écully, elle épouse Claude-François-Dorothée, marquis de Jouffroy d’Abbans, l’inventeur du Pyroscaphe. L’acte, Archives du Rhône, 81GG2, la nomme Françoise-Magdeleine de Pingon, fille de feu messire Claude-Antoine de Pingon, chevalier, et de dame Anne-Josèphe de Biétrix. L’acte ne porte pas l’épithète de Vallier. Roger de Lurion, Nobiliaire de Franche-Comté, 1890, n’a pas d’article Pingon : la page 627 s’achève sur Du Pin, et la page 628 ouvre De Plaine. La page 416, dans les alliances de la branche d’Abbans de Jouffroy, cite pourtant Pingon de Vallier. Jougla de Morénas écrit aussi Pingon de Vallier ; on lit encore Pingon du Valier. L’origine de cette épithète n’est pas établie par l’acte d’Écully. Elle meurt en 1829 à Le Port-Marly.\n\nPierre-Henri de Pingon, pages 243 à 245, date le mariage du 11 mai 1783 à Écully ; l’acte relu porte le 10 mai 1783, date que la fiche conserve. Gaspard de Pingon négocie l’alliance. Le chanoine de Rully parraine leur deuxième fils le 22 juin 1786. Menacée le 26 juin 1791 à Écully, elle obtient gain de cause du Directoire du département. En 1799, la première communion secrète de Jean-Baptiste Vianney, futur curé d’Ars, a lieu dans la maison de la comtesse de Pingon. Le tapuscrit la dit morte presque subitement à Paris le 29 août 1829 ; la fiche garde 1829 et Le Port-Marly, lecture antérieure, et note Paris comme variante.",
       "tags": [
         "1779",
         "1783",
@@ -9011,7 +9114,8 @@
           "url": "https://gallica.bnf.fr/ark:/12148/bpt6k3147037/f446.image"
         },
         "Écully, Maison des Lions",
-        "Wikipédia, Écully"
+        "Wikipédia, Écully",
+        "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 243–245"
       ],
       "parentLinks": [
         {
@@ -10011,7 +10115,9 @@
       "spouses": [
         "philiberte-pingon-sales"
       ],
-      "children": [],
+      "children": [
+        "charles-auguste-de-sales"
+      ],
       "sources": [
         {
           "label": "Wikipedia FR - Emmanuel-Philibert de Pingon",
@@ -13079,14 +13185,15 @@
       "sex": "M",
       "branch": "savoy",
       "occupation": "Fils d’Aymé, baron de Cusy",
-      "summary": "Fils d’Aymé de Pingon et de Suzanne de Montmayeur, Jean-François-Dominique de Pingon naît en 1617 et meurt en 1641. Il est le frère de Jacques-Sylvestre et de Claude-Eugène.",
+      "summary": "Fils d’Aymé de Pingon et de Suzanne de Montmayeur, Jean-François-Dominique de Pingon naît en 1617 et meurt en 1641. Il est le frère de Jacques-Sylvestre et de Claude-Eugène.\n\nPierre-Henri de Pingon, chapitre III, page 189, le dit né à Cusy le 4 août 1627 et tué au siège de Turin, dans la compagnie de Mont-Saint-Jean, le 18 septembre 1641. La fiche garde 1617 pour la naissance, lecture antérieure, et note 1627 comme variante à vérifier sur le registre. En 1641, 1627 donnerait quatorze ans, 1617 en donnerait vingt-quatre.",
       "tags": [
         "Cusy",
         "1617",
         "1641"
       ],
       "sources": [
-        "Notice de maison : fils d’Aymé et de Suzanne de Montmayeur"
+        "Notice de maison : fils d’Aymé et de Suzanne de Montmayeur",
+        "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 189"
       ],
       "parents": [
         "ayme",
@@ -13112,7 +13219,8 @@
       "particle": "de",
       "arms": [
         "pingon-cusy"
-      ]
+      ],
+      "dateNote": "Naissance conservée : 1617, notice de maison. Le tapuscrit, page 189, écrit né à Cusy le 4 août 1627, tué au siège de Turin le 18 septembre 1641 : variante à vérifier. La mort en 1641 demeure."
     },
     {
       "birth": "",
@@ -26388,6 +26496,1671 @@
         "Inventaire série L de l’Ain, 1935 : Pingon, recteur de la chapelle Saint-Claude, Aranc, 1791.",
         "pieces/sources/round3-catalogues-2026-12-14.md"
       ]
+    },
+    {
+      "birth": "1606-01-01",
+      "death": "1660-02-06",
+      "parents": [
+        "louis-de-sales",
+        "philiberte-pingon-sales"
+      ],
+      "spouses": [],
+      "children": [],
+      "parentLinks": [
+        {
+          "id": "louis-de-sales",
+          "status": "tradition",
+          "source": "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 186–188 : Charles-Auguste, fils de Louis de Sales et de Claudine-Philiberte de Pingon."
+        },
+        {
+          "id": "philiberte-pingon-sales",
+          "status": "tradition",
+          "source": "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 186–188 : fils de Claudine-Philiberte de Pingon."
+        }
+      ],
+      "tags": [
+        "1606",
+        "1660",
+        "Sales",
+        "Genève"
+      ],
+      "sources": [
+        "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 186–188",
+        "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 198"
+      ],
+      "arms": [],
+      "id": "charles-auguste-de-sales",
+      "given": "Charles-Auguste",
+      "family": "de Sales",
+      "particle": "",
+      "place": "Annecy",
+      "sex": "M",
+      "branch": "savoy",
+      "occupation": "Prévôt de Genève ; prince-évêque de Genève ; biographe de saint François de Sales",
+      "summary": "Fils de Louis de Sales et de Claudine-Philiberte de Pingon, Charles-Auguste de Sales naît le 1er janvier 1606. Il étudie à Lyon, au collège de la Trinité, devient prévôt de Genève en 1630, nommé par Urbain VIII, puis prince-évêque de Genève. Il écrit la Vie de saint François de Sales en 1634 et le Pourpris historique de la Maison de Sales-Thorens en 1659. De 1640 à 1659, il correspond avec Samuel Guichenon. Il meurt le 6 février 1660 au château de Trésum, à Annecy. Au château de Sales, à Thorens, un tableau généalogique porte le losange de sa mère et une vue ancienne du château de Cusy.",
+      "layoutYear": 1606,
+      "dateDisplay": "né le 1er janvier 1606"
+    },
+    {
+      "birth": "1623-10-04",
+      "death": "",
+      "parents": [
+        "ayme",
+        "suzanne-montmayeur"
+      ],
+      "spouses": [],
+      "children": [],
+      "parentLinks": [
+        {
+          "id": "ayme",
+          "status": "tradition",
+          "source": "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 189 : Claude-Marine, fille d’Aimé et de Suzanne de Montmayeur."
+        },
+        {
+          "id": "suzanne-montmayeur",
+          "status": "tradition",
+          "source": "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 189 : fille de Suzanne de Montmayeur."
+        }
+      ],
+      "tags": [
+        "1623",
+        "Cusy",
+        "ursuline"
+      ],
+      "sources": [
+        "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 189"
+      ],
+      "arms": [
+        "pingon-cusy"
+      ],
+      "id": "claude-marine-cusy",
+      "given": "Claude-Marine",
+      "family": "Pingon",
+      "particle": "de",
+      "place": "La Cueille",
+      "sex": "F",
+      "branch": "savoy",
+      "occupation": "Religieuse ursuline à Chambéry",
+      "summary": "Fille d’Aimé de Pingon, baron de Cusy, et de Suzanne de Montmayeur, Claude-Marine naît le 4 octobre 1623 au château de La Cueille, en Bugey, et elle est baptisée le même jour dans la chapelle Saint-Antoine ; la marraine est la marquise de Meximieux. Elle entre chez les ursulines de Chambéry. Le mémoire de Cusy la nommait déjà à côté de Claude-Eugène.",
+      "layoutYear": 1623,
+      "dateDisplay": "née le 4 octobre 1623"
+    },
+    {
+      "birth": "",
+      "death": "",
+      "parents": [
+        "ayme",
+        "suzanne-montmayeur"
+      ],
+      "spouses": [],
+      "children": [],
+      "parentLinks": [
+        {
+          "id": "ayme",
+          "status": "tradition",
+          "source": "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 189 : Madeleine, fille d’Aimé et de Suzanne de Montmayeur."
+        },
+        {
+          "id": "suzanne-montmayeur",
+          "status": "tradition",
+          "source": "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 189 : fille de Suzanne de Montmayeur."
+        }
+      ],
+      "tags": [
+        "Cusy",
+        "ursuline"
+      ],
+      "sources": [
+        "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 189"
+      ],
+      "arms": [
+        "pingon-cusy"
+      ],
+      "id": "madeleine-ursuline-cusy",
+      "given": "Madeleine",
+      "family": "Pingon",
+      "particle": "de",
+      "dateDisplay": "XVIIe siècle",
+      "layoutYear": 1624,
+      "place": "Chambéry",
+      "sex": "F",
+      "branch": "savoy",
+      "occupation": "Religieuse ursuline à Chambéry",
+      "summary": "Fille d’Aimé de Pingon, baron de Cusy, et de Suzanne de Montmayeur, Madeleine de Pingon entre chez les ursulines de Chambéry, avec sa sœur Claude-Marine. Le tapuscrit la nomme parmi les huit enfants d’Aimé, sans millésime de naissance."
+    },
+    {
+      "birth": "1620-12-28",
+      "death": "1620-12",
+      "parents": [
+        "ayme",
+        "suzanne-montmayeur"
+      ],
+      "spouses": [],
+      "children": [],
+      "parentLinks": [
+        {
+          "id": "ayme",
+          "status": "tradition",
+          "source": "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 189–190 : Philibert, jumeau d’Innocent, né le 28 décembre 1620."
+        },
+        {
+          "id": "suzanne-montmayeur",
+          "status": "tradition",
+          "source": "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 189–190 : fils de Suzanne de Montmayeur."
+        }
+      ],
+      "tags": [
+        "1620",
+        "Cusy",
+        "jumeaux"
+      ],
+      "sources": [
+        "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 189–190"
+      ],
+      "arms": [
+        "pingon-cusy"
+      ],
+      "id": "philibert-jumeau-1620",
+      "given": "Philibert",
+      "family": "Pingon",
+      "particle": "de",
+      "dateDisplay": "né le 28 décembre 1620 ; mort environ quarante heures après",
+      "dateNote": "Jumeau d’Innocent. Baptisé sous la cheminée, puis voué à Notre-Dame des Hermites. Livre de raison d’Aimé de Pingon, cité par le tapuscrit.",
+      "layoutYear": 1620,
+      "place": "Cusy",
+      "sex": "M",
+      "branch": "savoy",
+      "occupation": "Mort en bas âge",
+      "summary": "Fils d’Aimé de Pingon et de Suzanne de Montmayeur, Philibert naît à Cusy le 28 décembre 1620, jumeau d’Innocent. Le Livre de raison d’Aimé dit qu’il est baptisé sous la cheminée, puis voué à Notre-Dame des Hermites dans la chapelle Saint-Joseph de Cusy. Les deux jumeaux meurent environ quarante heures après leur naissance."
+    },
+    {
+      "birth": "1620-12-28",
+      "death": "1620-12",
+      "parents": [
+        "ayme",
+        "suzanne-montmayeur"
+      ],
+      "spouses": [],
+      "children": [],
+      "parentLinks": [
+        {
+          "id": "ayme",
+          "status": "tradition",
+          "source": "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 189–190 : Innocent, jumeau de Philibert, né le 28 décembre 1620."
+        },
+        {
+          "id": "suzanne-montmayeur",
+          "status": "tradition",
+          "source": "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 189–190 : fils de Suzanne de Montmayeur."
+        }
+      ],
+      "tags": [
+        "1620",
+        "Cusy",
+        "jumeaux"
+      ],
+      "sources": [
+        "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 189–190"
+      ],
+      "arms": [
+        "pingon-cusy"
+      ],
+      "id": "innocent-jumeau-1620",
+      "given": "Innocent",
+      "family": "Pingon",
+      "particle": "de",
+      "dateDisplay": "né le 28 décembre 1620 ; mort environ quarante heures après",
+      "dateNote": "Jumeau de Philibert. Même récit du Livre de raison d’Aimé.",
+      "layoutYear": 1620,
+      "place": "Cusy",
+      "sex": "M",
+      "branch": "savoy",
+      "occupation": "Mort en bas âge",
+      "summary": "Fils d’Aimé de Pingon et de Suzanne de Montmayeur, Innocent naît à Cusy le 28 décembre 1620, jumeau de Philibert. Le Livre de raison d’Aimé joint les deux naissances au vœu à Notre-Dame des Hermites. Innocent meurt environ quarante heures après sa naissance."
+    },
+    {
+      "birth": "",
+      "death": "",
+      "parents": [],
+      "spouses": [
+        "jacques-denis-vidomne"
+      ],
+      "children": [
+        "joseph-marie-vidomne"
+      ],
+      "parentLinks": [],
+      "tags": [
+        "1702",
+        "Cusy",
+        "Montmayeur"
+      ],
+      "sources": [
+        "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 196",
+        "Archives de la Savoie, SA 24 et SA 51"
+      ],
+      "arms": [],
+      "id": "marie-montmayeur-cusy",
+      "given": "Marie",
+      "family": "Montmayeur",
+      "particle": "de",
+      "dateDisplay": "héritière de Cusy en 1702",
+      "layoutYear": 1702,
+      "place": "Cusy",
+      "sex": "F",
+      "branch": "savoy",
+      "occupation": "Cousine germaine de Claude-Eugène ; héritière de Cusy par arrêt de 1702",
+      "summary": "Marie de Montmayeur, cousine germaine de Claude-Eugène de Pingon, épouse Jacques-Denis de Vidomne de Saint-Ange. Un arrêt de 1702 lui attribue la succession de Cusy, contre l’ordre de Malte et contre le marquis de Sales. Le tapuscrit reprend cette attribution, déjà connue par les dossiers du Sénat de Savoie."
+    },
+    {
+      "birth": "",
+      "death": "",
+      "parents": [],
+      "spouses": [
+        "marie-montmayeur-cusy"
+      ],
+      "children": [
+        "joseph-marie-vidomne"
+      ],
+      "parentLinks": [],
+      "tags": [
+        "1702",
+        "Vidomne",
+        "Cusy"
+      ],
+      "sources": [
+        "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 196"
+      ],
+      "arms": [],
+      "id": "jacques-denis-vidomne",
+      "given": "Jacques-Denis",
+      "family": "Vidomne de Saint-Ange",
+      "particle": "de",
+      "dateDisplay": "époux de Marie de Montmayeur",
+      "layoutYear": 1702,
+      "place": "Cusy",
+      "sex": "M",
+      "branch": "savoy",
+      "occupation": "Époux de Marie de Montmayeur, héritière de Cusy",
+      "summary": "Jacques-Denis de Vidomne de Saint-Ange est l’époux de Marie de Montmayeur, que l’arrêt de 1702 déclare héritière de Cusy. Leur fils Joseph-Marie de Vidomne plaide encore en 1737 contre François, marquis de Sales."
+    },
+    {
+      "birth": "",
+      "death": "",
+      "parents": [
+        "jacques-denis-vidomne",
+        "marie-montmayeur-cusy"
+      ],
+      "spouses": [],
+      "children": [],
+      "parentLinks": [
+        {
+          "id": "marie-montmayeur-cusy",
+          "status": "tradition",
+          "source": "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 197 : Joseph-Marie de Vidomne, fils de Marie de Montmayeur."
+        },
+        {
+          "id": "jacques-denis-vidomne",
+          "status": "tradition",
+          "source": "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 196–197 : fils de Jacques-Denis de Vidomne de Saint-Ange."
+        }
+      ],
+      "tags": [
+        "1737",
+        "Vidomne",
+        "Cusy"
+      ],
+      "sources": [
+        "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 197"
+      ],
+      "arms": [],
+      "id": "joseph-marie-vidomne",
+      "given": "Joseph-Marie",
+      "family": "Vidomne",
+      "particle": "de",
+      "dateDisplay": "procès encore pendant en 1737",
+      "layoutYear": 1737,
+      "place": "Cusy",
+      "sex": "M",
+      "branch": "savoy",
+      "occupation": "Avocat au Sénat de Savoie ; baron de Cusy",
+      "summary": "Fils de Marie de Montmayeur et de Jacques-Denis de Vidomne de Saint-Ange, Joseph-Marie de Vidomne, avocat au Sénat de Savoie, plaide encore en 1737 contre François, marquis de Sales, pour la baronnie de Cusy. Le tapuscrit le dit encore en possession de Cusy et de Bonvillaret."
+    },
+    {
+      "birth": "",
+      "death": "",
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "parentLinks": [],
+      "tags": [
+        "Cusy",
+        "Révolution"
+      ],
+      "sources": [
+        "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 197, note 1"
+      ],
+      "arms": [],
+      "id": "joseph-marie-du-fresnay",
+      "given": "Joseph-Marie",
+      "family": "du Fresnay",
+      "particle": "",
+      "dateDisplay": "Cusy jusqu’à la vente du 3 vendémiaire an V",
+      "layoutYear": 1796,
+      "place": "Cusy",
+      "sex": "M",
+      "branch": "savoy",
+      "occupation": "Détenteur de Cusy à la Révolution",
+      "summary": "Joseph-Marie du Fresnay, époux de la fille de Joseph de Vidomne, tient Cusy à la Révolution. Le fief est vendu le 3 vendémiaire an V. Le tapuscrit place cette vente dans la suite de la succession de Claude-Eugène, sans faire de du Fresnay un Pingon."
+    },
+    {
+      "birth": "",
+      "death": "",
+      "parents": [
+        "charles-emmanuel-pingon",
+        "petronille-salins"
+      ],
+      "spouses": [],
+      "children": [
+        "antoine-bailli-tarentaise"
+      ],
+      "parentLinks": [
+        {
+          "id": "charles-emmanuel-pingon",
+          "status": "tradition",
+          "source": "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 200 : Philibert, fils de Charles-Emmanuel et de Pétronille de Salins."
+        },
+        {
+          "id": "petronille-salins",
+          "status": "tradition",
+          "source": "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 200 : fils de Pétronille de Salins."
+        }
+      ],
+      "tags": [
+        "Marthod",
+        "Santhià"
+      ],
+      "sources": [
+        "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 200"
+      ],
+      "arms": [
+        "pingon-pleines"
+      ],
+      "id": "philibert-marthod",
+      "given": "Philibert",
+      "family": "Pingon",
+      "particle": "de",
+      "dateDisplay": "mort à Santhià",
+      "layoutYear": 1620,
+      "place": "Marthod",
+      "sex": "M",
+      "branch": "savoy",
+      "occupation": "Gentilhomme archer de la garde ; lieutenant au régiment de Fleschet ; coseigneur de Marthod, Cornillon et Duines",
+      "summary": "Fils de Charles-Emmanuel de Pingon et de Pétronille de Salins, Philibert de Pingon est gentilhomme archer de la garde de Son Altesse Royale et lieutenant d’infanterie au régiment de Fleschet. Coseigneur de Marthod, Cornillon et Duines, il meurt à Santhià. Son fils Antoine devient grand bailli de l’archevêché de Tarentaise."
+    },
+    {
+      "birth": "",
+      "death": "1665-07-12",
+      "parents": [
+        "philibert-marthod"
+      ],
+      "spouses": [],
+      "children": [],
+      "parentLinks": [
+        {
+          "id": "philibert-marthod",
+          "status": "tradition",
+          "source": "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 200 : Antoine, fils de Philibert, grand bailli de Tarentaise."
+        }
+      ],
+      "tags": [
+        "1665",
+        "Moûtiers",
+        "Tarentaise"
+      ],
+      "sources": [
+        "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 200",
+        "Abbé Million, Mém. Acad. de Val d’Isère, t. I, 1867, p. 251–252"
+      ],
+      "arms": [
+        "pingon-pleines"
+      ],
+      "id": "antoine-bailli-tarentaise",
+      "given": "Antoine",
+      "family": "Pingon",
+      "particle": "de",
+      "dateDisplay": "inhumé le 12 juillet 1665",
+      "dateNote": "Mort sans postérité dans sa maison-forte de Moûtiers ; inhumé aux Cordeliers de Moûtiers le 12 juillet 1665.",
+      "layoutYear": 1665,
+      "place": "Moûtiers",
+      "sex": "M",
+      "branch": "savoy",
+      "occupation": "Aide de camp des armées de Son Altesse Royale ; grand bailli de l’archevêché de Tarentaise",
+      "summary": "Fils de Philibert de Pingon, Antoine est aide de camp des armées de Son Altesse Royale et grand bailli de l’archevêché de Tarentaise. Il meurt sans descendance dans sa maison-forte de Moûtiers et il est inhumé aux Cordeliers de Moûtiers le 12 juillet 1665. Le tapuscrit cite l’abbé Million, Mémoires de l’Académie de Val d’Isère, tome I, 1867, pages 251–252."
+    },
+    {
+      "birth": "",
+      "death": "",
+      "parents": [
+        "charles-emmanuel-pingon",
+        "petronille-salins"
+      ],
+      "spouses": [],
+      "children": [],
+      "parentLinks": [
+        {
+          "id": "charles-emmanuel-pingon",
+          "status": "tradition",
+          "source": "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 202 : Catherine, tante des filles d’Antoine-François, donc fille de Charles-Emmanuel."
+        },
+        {
+          "id": "petronille-salins",
+          "status": "tradition",
+          "source": "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 202 : même fratrie, mère Pétronille de Salins."
+        }
+      ],
+      "tags": [
+        "Annecy",
+        "Visitation"
+      ],
+      "sources": [
+        "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 202",
+        "E. Lecouturier, Françoise-Madeleine de Chaugy, Paris, 1933, p. 181, 368, 425"
+      ],
+      "arms": [
+        "pingon-pleines"
+      ],
+      "id": "catherine-visitandine-annecy",
+      "given": "Catherine",
+      "family": "Pingon",
+      "particle": "de",
+      "dateDisplay": "XVIIe siècle",
+      "layoutYear": 1630,
+      "place": "Annecy",
+      "sex": "F",
+      "branch": "savoy",
+      "occupation": "Visitandine à Annecy",
+      "summary": "Catherine de Pingon est visitandine à Annecy. Le tapuscrit la dit tante des filles d’Antoine-François : elle est donc sœur d’Antoine-François, fille de Charles-Emmanuel et de Pétronille de Salins. Deux des filles d’Antoine-François entrent à la Visitation d’Annecy avec elle. Le tapuscrit cite E. Lecouturier, 1933, pages 181, 368 et 425."
+    },
+    {
+      "birth": "",
+      "death": "avant le 16 septembre 1663",
+      "parents": [
+        "antoine-francois-annecy"
+      ],
+      "spouses": [],
+      "children": [],
+      "parentLinks": [
+        {
+          "id": "antoine-francois-annecy",
+          "status": "tradition",
+          "source": "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 202 : Charles-Auguste, fils aîné d’Antoine-François, avocat au Sénat, prédécédé."
+        }
+      ],
+      "tags": [
+        "Annecy",
+        "Sénat"
+      ],
+      "sources": [
+        "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 202"
+      ],
+      "arms": [
+        "pingon-pleines"
+      ],
+      "id": "charles-auguste-avocat-annecy",
+      "given": "Charles-Auguste",
+      "family": "Pingon",
+      "particle": "de",
+      "dateDisplay": "mort avant son père, le 16 septembre 1663",
+      "layoutYear": 1650,
+      "place": "Annecy",
+      "sex": "M",
+      "branch": "savoy",
+      "occupation": "Avocat au souverain Sénat de Savoie",
+      "summary": "Fils aîné d’Antoine-François de Pingon, Charles-Auguste est avocat au souverain Sénat de Savoie. Il meurt avant son père, décédé à Annecy le 16 septembre 1663."
+    },
+    {
+      "birth": "",
+      "death": "",
+      "parents": [
+        "antoine-francois-annecy"
+      ],
+      "spouses": [],
+      "children": [],
+      "parentLinks": [
+        {
+          "id": "antoine-francois-annecy",
+          "status": "tradition",
+          "source": "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 202–203 : François, fils d’Antoine-François, vivant en 1702 et 1712."
+        }
+      ],
+      "tags": [
+        "1702",
+        "1712",
+        "Duines",
+        "Annecy"
+      ],
+      "sources": [
+        "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 202–203",
+        "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 208",
+        "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 232"
+      ],
+      "arms": [
+        "pingon-pleines"
+      ],
+      "id": "francois-duines",
+      "given": "François",
+      "family": "Pingon",
+      "particle": "de",
+      "dateDisplay": "vivant en 1702 et 1712",
+      "dateNote": "Donation universelle de 1712 à Antoine de Pingon, seigneur de Prangin. Âgé et malade à Annecy à la fin de 1714.",
+      "layoutYear": 1712,
+      "place": "Annecy",
+      "sex": "M",
+      "branch": "savoy",
+      "occupation": "Seigneur de Duines, Cornillon et Marthod",
+      "summary": "Fils d’Antoine-François de Pingon, François est seigneur de Duines, Cornillon et Marthod. En 1702, il revendique la succession de Claude-Eugène. En 1712, il fait donation universelle de tous ses biens à son cousin au cinquième degré, noble Antoine de Pingon, seigneur de Prangin. À la fin de 1714, il est âgé et malade à Annecy. Le tapuscrit le dit dernier mâle descendant en ligne directe d’Emmanuel-Philibert après 1699, dans cette branche."
+    },
+    {
+      "birth": "",
+      "death": "",
+      "parents": [
+        "antoine-francois-annecy"
+      ],
+      "spouses": [],
+      "children": [],
+      "parentLinks": [
+        {
+          "id": "antoine-francois-annecy",
+          "status": "tradition",
+          "source": "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 202 : Jean-François, fils puîné, nommé avec François dans le testament."
+        }
+      ],
+      "tags": [
+        "1663",
+        "Annecy"
+      ],
+      "sources": [
+        "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 202"
+      ],
+      "arms": [
+        "pingon-pleines"
+      ],
+      "id": "jean-francois-annecy-1663",
+      "given": "Jean-François",
+      "family": "Pingon",
+      "particle": "de",
+      "dateDisplay": "vivant en 1663",
+      "layoutYear": 1663,
+      "place": "Annecy",
+      "sex": "M",
+      "branch": "savoy",
+      "occupation": "Fils puîné d’Antoine-François",
+      "summary": "Fils d’Antoine-François de Pingon, Jean-François est nommé avec son frère François dans le testament de leur père. Il est vivant en 1663. Le tapuscrit ne lui donne pas d’autre office."
+    },
+    {
+      "birth": "",
+      "death": "",
+      "parents": [
+        "antoine-francois-annecy"
+      ],
+      "spouses": [],
+      "children": [],
+      "parentLinks": [
+        {
+          "id": "antoine-francois-annecy",
+          "status": "tradition",
+          "source": "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 202 : Marguerite, supérieure de la Visitation de Seyssel, fille d’Antoine-François."
+        }
+      ],
+      "tags": [
+        "Seyssel",
+        "Visitation"
+      ],
+      "sources": [
+        "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 202"
+      ],
+      "arms": [
+        "pingon-pleines"
+      ],
+      "id": "marguerite-seyssel",
+      "given": "Marguerite",
+      "family": "Pingon",
+      "particle": "de",
+      "dateDisplay": "XVIIe siècle",
+      "layoutYear": 1650,
+      "place": "Seyssel",
+      "sex": "F",
+      "branch": "savoy",
+      "occupation": "Supérieure de la Visitation de Seyssel",
+      "summary": "Fille d’Antoine-François de Pingon, Marguerite est supérieure de la Visitation de Seyssel. Elle est l’une des six filles, dont cinq religieuses : deux bernardines à Annecy, deux visitandines à Annecy, et Marguerite à Seyssel."
+    },
+    {
+      "birth": "",
+      "death": "",
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "parentLinks": [],
+      "tags": [
+        "Annecy",
+        "bernardine"
+      ],
+      "sources": [
+        "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 202"
+      ],
+      "arms": [
+        "pingon-pleines"
+      ],
+      "id": "jeanne-bernardine-annecy",
+      "given": "Jeanne",
+      "family": "Pingon",
+      "particle": "de",
+      "dateDisplay": "XVIIe siècle",
+      "layoutYear": 1650,
+      "place": "Annecy",
+      "sex": "F",
+      "branch": "savoy",
+      "occupation": "Bernardine à Annecy",
+      "summary": "Jeanne de Pingon est bernardine à Annecy. Le tapuscrit la dit cousine germaine des filles d’Antoine-François, sans nommer son père. Deux des filles d’Antoine-François entrent chez les bernardines avec elle. Aucun lien de parenté n’est tiré au-delà de cette cousinage.",
+      "dateNote": "Cousine germaine des filles d’Antoine-François. Le père n’est pas nommé."
+    },
+    {
+      "birth": "",
+      "death": "après le 17 mai 1585",
+      "parents": [
+        "louis-prangin",
+        "melchionne-luyrieu"
+      ],
+      "spouses": [],
+      "children": [],
+      "parentLinks": [
+        {
+          "id": "louis-prangin",
+          "status": "tradition",
+          "source": "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 205 : Philibert-Balthazard, fils de Louis III et de Melchionne de Luyrieu."
+        },
+        {
+          "id": "melchionne-luyrieu",
+          "status": "tradition",
+          "source": "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 205 : fils de Melchionne de Luyrieu."
+        }
+      ],
+      "tags": [
+        "1585",
+        "Prangin"
+      ],
+      "sources": [
+        "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 205",
+        "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 207"
+      ],
+      "arms": [
+        "pingon-pleines"
+      ],
+      "id": "philibert-balthazard",
+      "given": "Philibert-Balthazard",
+      "family": "Pingon",
+      "particle": "de",
+      "dateDisplay": "testament mutuel du 17 mai 1585",
+      "layoutYear": 1585,
+      "place": "Prangin (Lochieu)",
+      "sex": "M",
+      "branch": "savoy",
+      "occupation": "Fils de Louis III ; mort jeune, sans postérité",
+      "summary": "Fils de Louis de Pingon, troisième du nom, et de Melchionne de Luyrieu, Philibert-Balthazard fait le 17 mai 1585 un testament mutuel avec son frère aîné Antoine-Louis. Sa mort prématurée, sans postérité, fait passer les terres au-delà du Mont du Chat et Prangin à François-Annet."
+    },
+    {
+      "birth": "",
+      "death": "1591",
+      "parents": [
+        "louis-prangin",
+        "melchionne-luyrieu"
+      ],
+      "spouses": [],
+      "children": [],
+      "parentLinks": [
+        {
+          "id": "louis-prangin",
+          "status": "tradition",
+          "source": "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 205 : Balthazard-Melchior, fils de Louis III, tué à Pontcharra."
+        },
+        {
+          "id": "melchionne-luyrieu",
+          "status": "tradition",
+          "source": "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 205 : fils de Melchionne de Luyrieu."
+        }
+      ],
+      "tags": [
+        "1591",
+        "Pontcharra",
+        "Malte"
+      ],
+      "sources": [
+        "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 205",
+        "F. Lachèvre, 1922, p. 225 (piste)"
+      ],
+      "arms": [
+        "pingon-pleines"
+      ],
+      "id": "balthazard-melchior",
+      "given": "Balthazard-Melchior",
+      "family": "Pingon",
+      "particle": "de",
+      "dateDisplay": "tué à Pontcharra en 1591",
+      "layoutYear": 1591,
+      "place": "Pingon (La Motte)",
+      "sex": "M",
+      "branch": "savoy",
+      "occupation": "Page de Dom Amédée de Savoie ; destiné à l’ordre de Malte",
+      "summary": "Fils de Louis de Pingon et de Melchionne de Luyrieu, Balthazard-Melchior est destiné à l’ordre de Malte par le testament du 17 mai 1585. Page de Dom Amédée de Savoie, il est tué à la journée de Pontcharra, en 1591. Le tapuscrit propose, sans l’établir, de le rapprocher du Balthazard de Pingon cité par F. Lachèvre, Bibliographie des recueils collectifs de poésies du XVIe siècle, 1922, page 225."
+    },
+    {
+      "birth": "vers 1660",
+      "death": "1678-05-06",
+      "parents": [
+        "victor-amedee-pingon",
+        "barbe-salteur"
+      ],
+      "spouses": [],
+      "children": [],
+      "parentLinks": [
+        {
+          "id": "victor-amedee-pingon",
+          "status": "tradition",
+          "source": "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 206 : Joseph, l’un des sept fils de Victor-Amédée, mort à Rome le 6 mai 1678."
+        },
+        {
+          "id": "barbe-salteur",
+          "status": "tradition",
+          "source": "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 206 : même fratrie, mère Barbe Salteur selon le mémoire de Cusy."
+        }
+      ],
+      "tags": [
+        "1678",
+        "Rome"
+      ],
+      "sources": [
+        "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 206"
+      ],
+      "arms": [
+        "pingon-pleines"
+      ],
+      "id": "joseph-pingon-rome-1678",
+      "given": "Joseph",
+      "family": "Pingon",
+      "particle": "de",
+      "dateDisplay": "mort à Rome le 6 mai 1678, à dix-huit ans",
+      "layoutYear": 1678,
+      "place": "Rome",
+      "sex": "M",
+      "branch": "savoy",
+      "occupation": "Mort à Rome à dix-huit ans",
+      "summary": "Le tapuscrit compte Joseph parmi les sept fils de Victor-Amédée de Pingon. Il meurt à Rome le 6 mai 1678, âgé de dix-huit ans. Le mémoire de Cusy, écrit vers 1660, ne le nomme pas parmi les six enfants alors connus : Joseph naît donc après ce mémoire, ou hors de sa liste."
+    },
+    {
+      "birth": "",
+      "death": "",
+      "parents": [
+        "victor-amedee-pingon",
+        "barbe-salteur"
+      ],
+      "spouses": [],
+      "children": [],
+      "parentLinks": [
+        {
+          "id": "victor-amedee-pingon",
+          "status": "tradition",
+          "source": "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 206 : Charles, tonsuré le 27 février 1654, fils de Victor-Amédée."
+        },
+        {
+          "id": "barbe-salteur",
+          "status": "tradition",
+          "source": "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 206 : même fratrie."
+        }
+      ],
+      "tags": [
+        "1654",
+        "Grenoble"
+      ],
+      "sources": [
+        "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 206"
+      ],
+      "arms": [
+        "pingon-pleines"
+      ],
+      "id": "charles-tonsure-1654",
+      "given": "Charles",
+      "family": "Pingon",
+      "particle": "de",
+      "dateDisplay": "tonsuré le 27 février 1654",
+      "layoutYear": 1654,
+      "place": "Grenoble",
+      "sex": "M",
+      "branch": "savoy",
+      "occupation": "Tonsuré par l’évêque de Grenoble",
+      "summary": "Le tapuscrit compte Charles parmi les fils de Victor-Amédée de Pingon. L’évêque de Grenoble le tonsure le 27 février 1654. Il n’est pas le Charles-Louis, mort enfant, que le mémoire de Cusy donne à Antoine-Louis."
+    },
+    {
+      "birth": "",
+      "death": "1672",
+      "parents": [
+        "victor-amedee-pingon",
+        "barbe-salteur"
+      ],
+      "spouses": [],
+      "children": [],
+      "parentLinks": [
+        {
+          "id": "victor-amedee-pingon",
+          "status": "tradition",
+          "source": "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 206 : Jacques, tué sur le Rhin à la Pentecôte 1672, distinct de Jacques-Louis mort en bas âge."
+        },
+        {
+          "id": "barbe-salteur",
+          "status": "tradition",
+          "source": "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 206 : même fratrie."
+        }
+      ],
+      "tags": [
+        "1672",
+        "Rhin"
+      ],
+      "sources": [
+        "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 206"
+      ],
+      "arms": [
+        "pingon-pleines"
+      ],
+      "id": "jacques-rhin-1672",
+      "given": "Jacques",
+      "family": "Pingon",
+      "particle": "de",
+      "dateDisplay": "tué sur le Rhin à la Pentecôte 1672",
+      "dateNote": "Distinct de Jacques-Louis, né le 9 septembre 1640 et mort six mois après, selon le mémoire de Cusy.",
+      "layoutYear": 1672,
+      "place": "Pingon (La Motte)",
+      "sex": "M",
+      "branch": "savoy",
+      "occupation": "Tué sur le Rhin, à la frontière de Hollande",
+      "summary": "Le tapuscrit compte Jacques parmi les fils de Victor-Amédée de Pingon : il est tué sur le Rhin, à la frontière de Hollande, le jour de la Pentecôte 1672. Il ne se confond pas avec Jacques-Louis, né le 9 septembre 1640 et mort six mois après, que le mémoire de Cusy dit déjà mort vers 1660."
+    },
+    {
+      "birth": "",
+      "death": "",
+      "parents": [
+        "victor-amedee-pingon",
+        "barbe-salteur"
+      ],
+      "spouses": [],
+      "children": [],
+      "parentLinks": [
+        {
+          "id": "victor-amedee-pingon",
+          "status": "tradition",
+          "source": "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 206 : Isabelle, l’une des trois filles héritières du testament de 1682."
+        },
+        {
+          "id": "barbe-salteur",
+          "status": "tradition",
+          "source": "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 206 : même fratrie."
+        }
+      ],
+      "tags": [
+        "1682",
+        "La Motte"
+      ],
+      "sources": [
+        "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 206"
+      ],
+      "arms": [
+        "pingon-pleines"
+      ],
+      "id": "isabelle-pingon-1682",
+      "given": "Isabelle",
+      "family": "Pingon",
+      "particle": "de",
+      "dateDisplay": "héritière au testament de 1682",
+      "layoutYear": 1682,
+      "place": "Pingon (La Motte)",
+      "sex": "F",
+      "branch": "savoy",
+      "occupation": "Fille de Victor-Amédée ; héritière au testament cassé de 1682",
+      "summary": "Isabelle de Pingon est l’une des trois filles que le testament de Victor-Amédée du 27 décembre 1682 institue héritières, avec Anne-Marie et Pauline. L’acte du 19 mai 1695 casse ce testament au profit de Louis de Pingon de Prangin."
+    },
+    {
+      "birth": "",
+      "death": "",
+      "parents": [
+        "victor-amedee-pingon",
+        "barbe-salteur"
+      ],
+      "spouses": [],
+      "children": [],
+      "parentLinks": [
+        {
+          "id": "victor-amedee-pingon",
+          "status": "tradition",
+          "source": "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 206 : Pauline, héritière au testament de 1682."
+        },
+        {
+          "id": "barbe-salteur",
+          "status": "tradition",
+          "source": "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 206 : même fratrie."
+        }
+      ],
+      "tags": [
+        "1682",
+        "La Motte"
+      ],
+      "sources": [
+        "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 206"
+      ],
+      "arms": [
+        "pingon-pleines"
+      ],
+      "id": "pauline-pingon-1682",
+      "given": "Pauline",
+      "family": "Pingon",
+      "particle": "de",
+      "dateDisplay": "héritière au testament de 1682",
+      "layoutYear": 1682,
+      "place": "Pingon (La Motte)",
+      "sex": "F",
+      "branch": "savoy",
+      "occupation": "Fille de Victor-Amédée ; héritière au testament cassé de 1682",
+      "summary": "Pauline de Pingon est l’une des trois filles instituées héritières par le testament de Victor-Amédée du 27 décembre 1682, avec Anne-Marie et Isabelle. L’acte du 19 mai 1695 casse ce testament."
+    },
+    {
+      "birth": "",
+      "death": "",
+      "parents": [],
+      "spouses": [
+        "claire-pingon-1637"
+      ],
+      "children": [],
+      "parentLinks": [],
+      "tags": [
+        "Saint-Cassin",
+        "Rubod"
+      ],
+      "sources": [
+        "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 206"
+      ],
+      "arms": [],
+      "id": "francois-de-clermont",
+      "given": "François",
+      "family": "de Clermont",
+      "particle": "",
+      "dateDisplay": "époux de Claire de Pingon",
+      "layoutYear": 1660,
+      "place": "Saint-Cassin",
+      "sex": "M",
+      "branch": "savoy",
+      "occupation": "Baron de Saint-Cassin ; seigneur de Rubod",
+      "summary": "François de Clermont, baron de Saint-Cassin et seigneur de Rubod, épouse Claire de Pingon, que le tapuscrit dit quatrième fille de Victor-Amédée. Leurs enfants sont cités au testament de 1682."
+    },
+    {
+      "birth": "",
+      "death": "",
+      "parents": [
+        "louis-prangin-1634",
+        "marguerite-armassieres"
+      ],
+      "spouses": [],
+      "children": [],
+      "parentLinks": [
+        {
+          "id": "louis-prangin-1634",
+          "status": "tradition",
+          "source": "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 208 : François-Eugène, frère d’Antoine, chanoine de Saint-Chef, preuves du 6 juin 1680."
+        },
+        {
+          "id": "marguerite-armassieres",
+          "status": "tradition",
+          "source": "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 208 : même fratrie qu’Antoine, fils de Louis et de Marguerite-Marie d’Armassières."
+        }
+      ],
+      "tags": [
+        "1680",
+        "Saint-Chef"
+      ],
+      "sources": [
+        "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 208",
+        "AD Haute-Savoie, dépôt Daudens, travaux Pollier"
+      ],
+      "arms": [
+        "pingon-pleines"
+      ],
+      "id": "francois-eugene-saint-chef",
+      "given": "François-Eugène",
+      "family": "Pingon",
+      "particle": "de",
+      "dateDisplay": "preuves le 6 juin 1680",
+      "layoutYear": 1680,
+      "place": "Saint-Chef",
+      "sex": "M",
+      "branch": "savoy",
+      "occupation": "Chanoine de Saint-Théudère, à Saint-Chef",
+      "summary": "Fils de Louis de Pingon, seigneur de Prangin, et frère d’Antoine, François-Eugène fait ses preuves de noblesse le 6 juin 1680, en même temps que son frère, pour l’église collégiale de Saint-Théudère à Saint-Chef, en Dauphiné. Il reste chanoine de Saint-Chef. Le tapuscrit renvoie au dépôt Daudens et aux travaux Pollier, aux Archives de la Haute-Savoie."
+    },
+    {
+      "birth": "",
+      "death": "",
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "parentLinks": [],
+      "tags": [
+        "1790",
+        "Marlioz",
+        "Saint-Antoine"
+      ],
+      "sources": [
+        "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 226"
+      ],
+      "arms": [
+        "pingon-pleines"
+      ],
+      "id": "louise-chanoinesse-saint-antoine",
+      "given": "Louise",
+      "family": "Pingon",
+      "particle": "de",
+      "dateDisplay": "réfugiée à Marlioz à la fin de 1790",
+      "layoutYear": 1790,
+      "place": "Marlioz",
+      "sex": "F",
+      "branch": "savoy",
+      "occupation": "Chanoinesse de Saint-Antoine",
+      "summary": "Louise de Pingon, chanoinesse de Saint-Antoine, est dite tante de Gaspard de Pingon. Elle arrive à Marlioz à la fin de 1790, avec d’autres parentes. Si elle est tante de Gaspard, elle est sœur d’Antoine, seigneur de Prangin : le tapuscrit pose ce degré, et les travaux Pollier restent à ouvrir pour le confirmer.",
+      "dateNote": "Tante de Gaspard selon le tapuscrit. Le tapuscrit ne nomme pas son père. Si elle est sœur d’Antoine, ce degré reste à confirmer dans le dépôt Daudens."
+    },
+    {
+      "birth": "",
+      "death": "",
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "parentLinks": [],
+      "tags": [
+        "1790",
+        "Marlioz"
+      ],
+      "sources": [
+        "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 226"
+      ],
+      "arms": [
+        "pingon-pleines"
+      ],
+      "id": "louise-soeur-marlioz-1790",
+      "given": "Louise",
+      "family": "Pingon",
+      "particle": "de",
+      "dateDisplay": "arrivée à Marlioz à la fin de 1790",
+      "layoutYear": 1790,
+      "place": "Marlioz",
+      "sex": "F",
+      "branch": "savoy",
+      "occupation": "Parente réfugiée à Marlioz",
+      "summary": "Le tapuscrit nomme, parmi les arrivées à Marlioz à la fin de 1790, « sa sœur Louise », après Louise de Pingon, chanoinesse de Saint-Antoine, tante de Gaspard. La phrase peut désigner la sœur de Gaspard ou la sœur de la chanoinesse. Le degré exact reste à vérifier dans les travaux Pollier et le dépôt Daudens. Aucun père n’est donc inscrit sur cette fiche.",
+      "dateNote": "Filiation ambiguë dans le tapuscrit : sœur de Gaspard, ou sœur de la chanoinesse."
+    },
+    {
+      "birth": "1744",
+      "death": "1800",
+      "parents": [
+        "hiacynthe-sallenoves",
+        "louise-malyvert"
+      ],
+      "spouses": [
+        "comte-de-menon"
+      ],
+      "children": [],
+      "parentLinks": [
+        {
+          "id": "hiacynthe-sallenoves",
+          "status": "tradition",
+          "source": "Chapitres : Jeanne-Reine, sœur d’Aimé-Vincent, 1744–1800. Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 226 : Reine-Jeanne de Pingon et le comte de Menon à Marlioz."
+        },
+        {
+          "id": "louise-malyvert",
+          "status": "tradition",
+          "source": "Même fratrie, mère Louise-Catherine de Malyvert."
+        }
+      ],
+      "tags": [
+        "1744",
+        "1800",
+        "Menon",
+        "Marlioz"
+      ],
+      "sources": [
+        "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 226",
+        "Archives de la Savoie, 6FS 162, folio 106, testament de 1837"
+      ],
+      "arms": [
+        "pingon-pleines"
+      ],
+      "id": "jeanne-reine-pingon",
+      "given": "Jeanne-Reine",
+      "family": "Pingon",
+      "particle": "de",
+      "dateDisplay": "1744–1800",
+      "dateNote": "Les chapitres la disent sœur d’Aimé-Vincent, 1744–1800. Le tapuscrit écrit Reine-Jeanne, arrivée à Marlioz à la fin de 1790 avec son mari le comte de Menon. Le testament de 1837 nomme Jeanne-Reine de Pingon, mère d’une Menon de Ville.",
+      "layoutYear": 1744,
+      "place": "Sallenôves",
+      "sex": "F",
+      "branch": "savoy",
+      "occupation": "Sœur d’Aimé-Vincent-Gaspard ; épouse du comte de Menon",
+      "summary": "Jeanne-Reine de Pingon, que le tapuscrit écrit Reine-Jeanne, est la sœur d’Aimé-Vincent-Gaspard selon les chapitres, née en 1744 et morte en 1800. À la fin de 1790, elle arrive de France à Marlioz avec son mari, le comte de Menon. En 1837, un testament de Savoie nomme Jeanne-Reine de Pingon, déjà morte, mère de Jeanne-Claudine-Madeleine-Sophie de Menon de Ville. Les deux écritures, Reine-Jeanne et Jeanne-Reine, désignent la même alliance Menon ; le registre de naissance n’a pas été rouvert dans cette passe."
+    },
+    {
+      "birth": "",
+      "death": "",
+      "parents": [],
+      "spouses": [
+        "jeanne-reine-pingon"
+      ],
+      "children": [],
+      "parentLinks": [],
+      "tags": [
+        "1790",
+        "Menon"
+      ],
+      "sources": [
+        "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 226"
+      ],
+      "arms": [],
+      "id": "comte-de-menon",
+      "given": "N.",
+      "family": "de Menon",
+      "particle": "",
+      "dateDisplay": "arrivé à Marlioz à la fin de 1790",
+      "layoutYear": 1790,
+      "place": "Marlioz",
+      "sex": "M",
+      "branch": "savoy",
+      "occupation": "Comte de Menon ; époux de Reine-Jeanne de Pingon",
+      "summary": "Le comte de Menon, dont le tapuscrit ne donne pas le prénom, arrive de France à Marlioz à la fin de 1790 avec sa femme Reine-Jeanne de Pingon. Le testament de 1837 nomme ensuite une Menon de Ville, fille de Jeanne-Reine de Pingon."
+    },
+    {
+      "birth": "",
+      "death": "",
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "parentLinks": [],
+      "tags": [
+        "1493",
+        "Aranc",
+        "Saint-Michel",
+        "colligé"
+      ],
+      "sources": [
+        "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 241"
+      ],
+      "arms": [
+        "pingon-pleines"
+      ],
+      "id": "claude-recteur-aranc-1493",
+      "given": "Claude",
+      "family": "Pingon",
+      "particle": "de",
+      "dateDisplay": "nommé ou cité en 1493",
+      "dateNote": "Liste des recteurs de Saint-Michel d’Aranc, Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 241. Colligé : aucun lien de parenté n’est tiré faute d’acte.",
+      "layoutYear": 1493,
+      "place": "Aranc",
+      "sex": "M",
+      "branch": "collateral",
+      "occupation": "Curé d’Aranc",
+      "summary": "Claude de Pingon est curé d’Aranc en 1493, premier de la liste des recteurs que le tapuscrit donne pour la chapelle Saint-Michel, fondée le 24 janvier 1457 par Michel de Pingon. Il ne se confond pas avec messire Claude, voisin vivant le 26 janvier 1635, ni avec feu noble Claude, père de Benoît. Fiche colligée : le tapuscrit donne le nom, l’année et la qualité, sans filiation."
+    },
+    {
+      "birth": "",
+      "death": "",
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "parentLinks": [],
+      "tags": [
+        "1513",
+        "Aranc",
+        "Saint-Michel",
+        "colligé"
+      ],
+      "sources": [
+        "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 241"
+      ],
+      "arms": [
+        "pingon-pleines"
+      ],
+      "id": "humbert-recteur-aranc-1513",
+      "given": "Humbert",
+      "family": "Pingon",
+      "particle": "de",
+      "dateDisplay": "nommé ou cité en 1513",
+      "dateNote": "Liste des recteurs de Saint-Michel d’Aranc, Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 241. Colligé : aucun lien de parenté n’est tiré faute d’acte.",
+      "layoutYear": 1513,
+      "place": "Aranc",
+      "sex": "M",
+      "branch": "collateral",
+      "occupation": "Recteur de Saint-Michel d’Aranc",
+      "summary": "Humbert de Pingon est recteur de Saint-Michel d’Aranc en 1513, selon la liste du tapuscrit. Aucun acte de cette passe ne le rattache à un père nommé. Fiche colligée : le tapuscrit donne le nom, l’année et la qualité, sans filiation."
+    },
+    {
+      "birth": "",
+      "death": "",
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "parentLinks": [],
+      "tags": [
+        "1521",
+        "Aranc",
+        "Saint-Michel",
+        "colligé"
+      ],
+      "sources": [
+        "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 241"
+      ],
+      "arms": [
+        "pingon-pleines"
+      ],
+      "id": "pierre-recteur-aranc-1521",
+      "given": "Pierre",
+      "family": "Pingon",
+      "particle": "de",
+      "dateDisplay": "nommé ou cité en 1521",
+      "dateNote": "Liste des recteurs de Saint-Michel d’Aranc, Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 241. Colligé : aucun lien de parenté n’est tiré faute d’acte.",
+      "layoutYear": 1521,
+      "place": "Aranc",
+      "sex": "M",
+      "branch": "collateral",
+      "occupation": "Recteur de Saint-Michel d’Aranc",
+      "summary": "Pierre de Pingon est recteur de Saint-Michel d’Aranc en 1521. La liste du tapuscrit le distingue des autres Pierre de la maison. Fiche colligée : le tapuscrit donne le nom, l’année et la qualité, sans filiation."
+    },
+    {
+      "birth": "",
+      "death": "",
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "parentLinks": [],
+      "tags": [
+        "1584",
+        "Aranc",
+        "Saint-Michel",
+        "colligé"
+      ],
+      "sources": [
+        "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 241"
+      ],
+      "arms": [
+        "pingon-pleines"
+      ],
+      "id": "benoit-recteur-aranc-1584",
+      "given": "Benoît",
+      "family": "Pingon",
+      "particle": "de",
+      "dateDisplay": "nommé ou cité en 1584",
+      "dateNote": "Liste des recteurs de Saint-Michel d’Aranc, Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 241. Colligé : aucun lien de parenté n’est tiré faute d’acte.",
+      "layoutYear": 1584,
+      "place": "Aranc",
+      "sex": "M",
+      "branch": "collateral",
+      "occupation": "Recteur de Saint-Michel d’Aranc",
+      "summary": "Benoît de Pingon est recteur de Saint-Michel d’Aranc en 1584. Il est distinct de noble Benoît, fils de feu Claude, acheteur en 1635. Fiche colligée : le tapuscrit donne le nom, l’année et la qualité, sans filiation."
+    },
+    {
+      "birth": "",
+      "death": "",
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "parentLinks": [],
+      "tags": [
+        "1623",
+        "Aranc",
+        "Saint-Michel",
+        "colligé"
+      ],
+      "sources": [
+        "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 241"
+      ],
+      "arms": [
+        "pingon-pleines"
+      ],
+      "id": "joseph-cure-lacour-1623",
+      "given": "Joseph",
+      "family": "Pingon",
+      "particle": "de",
+      "dateDisplay": "nommé ou cité en 1623",
+      "dateNote": "Liste des recteurs de Saint-Michel d’Aranc, Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 241. Colligé : aucun lien de parenté n’est tiré faute d’acte.",
+      "layoutYear": 1623,
+      "place": "Aranc",
+      "sex": "M",
+      "branch": "collateral",
+      "occupation": "Curé de Lacour",
+      "summary": "Joseph de Pingon est curé de Lacour en 1623, dans la liste des recteurs de la chapelle d’Aranc. Le lieu Lacour n’est pas autrement situé par le tapuscrit. Fiche colligée : le tapuscrit donne le nom, l’année et la qualité, sans filiation."
+    },
+    {
+      "birth": "",
+      "death": "",
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "parentLinks": [],
+      "tags": [
+        "1640",
+        "Aranc",
+        "Saint-Michel",
+        "colligé"
+      ],
+      "sources": [
+        "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 241"
+      ],
+      "arms": [
+        "pingon-pleines"
+      ],
+      "id": "charles-humbert-recteur-1640",
+      "given": "Charles-Humbert",
+      "family": "Pingon",
+      "particle": "de",
+      "dateDisplay": "nommé ou cité en 1640",
+      "dateNote": "Liste des recteurs de Saint-Michel d’Aranc, Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 241. Colligé : aucun lien de parenté n’est tiré faute d’acte.",
+      "layoutYear": 1640,
+      "place": "Aranc",
+      "sex": "M",
+      "branch": "collateral",
+      "occupation": "Recteur de Saint-Michel d’Aranc",
+      "summary": "Charles-Humbert de Pingon est recteur de Saint-Michel d’Aranc en 1640. Fiche colligée : le tapuscrit donne le nom, l’année et la qualité, sans filiation."
+    },
+    {
+      "birth": "",
+      "death": "",
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "parentLinks": [],
+      "tags": [
+        "1661",
+        "Aranc",
+        "Saint-Michel",
+        "colligé"
+      ],
+      "sources": [
+        "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 241"
+      ],
+      "arms": [
+        "pingon-pleines"
+      ],
+      "id": "benoit-cure-aranc-1661",
+      "given": "Benoît",
+      "family": "Pingon",
+      "particle": "de",
+      "dateDisplay": "nommé ou cité en 1661",
+      "dateNote": "Liste des recteurs de Saint-Michel d’Aranc, Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 241. Colligé : aucun lien de parenté n’est tiré faute d’acte.",
+      "layoutYear": 1661,
+      "place": "Aranc",
+      "sex": "M",
+      "branch": "collateral",
+      "occupation": "Curé d’Aranc",
+      "summary": "Benoît de Pingon est curé d’Aranc en 1661. La même année, Jean-Antoine de Pingon est dit recteur de la chapelle. Les deux qualités, curé et recteur, restent côte à côte : le tapuscrit ne dit pas que ce Benoît soit Jean-Antoine, ni le Benoît de 1635. Fiche colligée : le tapuscrit donne le nom, l’année et la qualité, sans filiation."
+    },
+    {
+      "birth": "",
+      "death": "",
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "parentLinks": [],
+      "tags": [
+        "1709",
+        "Aranc",
+        "Saint-Michel",
+        "colligé"
+      ],
+      "sources": [
+        "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 241"
+      ],
+      "arms": [
+        "pingon-pleines"
+      ],
+      "id": "francois-recteur-aranc-1709",
+      "given": "François",
+      "family": "Pingon",
+      "particle": "de",
+      "dateDisplay": "nommé ou cité en 1709",
+      "dateNote": "Liste des recteurs de Saint-Michel d’Aranc, Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 241. Colligé : aucun lien de parenté n’est tiré faute d’acte.",
+      "layoutYear": 1709,
+      "place": "Aranc",
+      "sex": "M",
+      "branch": "collateral",
+      "occupation": "Recteur de Saint-Michel d’Aranc",
+      "summary": "François de Pingon est recteur de Saint-Michel d’Aranc en 1709, avec son frère Antoine. Le tapuscrit dit la fraternité, sans nommer le père. Fiche colligée : le tapuscrit donne le nom, l’année et la qualité, sans filiation."
+    },
+    {
+      "birth": "",
+      "death": "",
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "parentLinks": [],
+      "tags": [
+        "1709",
+        "Aranc",
+        "Saint-Michel",
+        "colligé"
+      ],
+      "sources": [
+        "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 241"
+      ],
+      "arms": [
+        "pingon-pleines"
+      ],
+      "id": "antoine-recteur-aranc-1709",
+      "given": "Antoine",
+      "family": "Pingon",
+      "particle": "de",
+      "dateDisplay": "nommé ou cité en 1709",
+      "dateNote": "Liste des recteurs de Saint-Michel d’Aranc, Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 241. Colligé : aucun lien de parenté n’est tiré faute d’acte.",
+      "layoutYear": 1709,
+      "place": "Aranc",
+      "sex": "M",
+      "branch": "collateral",
+      "occupation": "Recteur de Saint-Michel d’Aranc",
+      "summary": "Antoine de Pingon est recteur de Saint-Michel d’Aranc en 1709, avec son frère François. Il ne se confond pas avec Antoine, vicaire de Corlier, né en 1680. Fiche colligée : le tapuscrit donne le nom, l’année et la qualité, sans filiation."
+    },
+    {
+      "birth": "",
+      "death": "",
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "parentLinks": [],
+      "tags": [
+        "1722",
+        "Aranc",
+        "Saint-Michel",
+        "colligé"
+      ],
+      "sources": [
+        "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 241"
+      ],
+      "arms": [
+        "pingon-pleines"
+      ],
+      "id": "marc-recteur-aranc-1722",
+      "given": "Marc",
+      "family": "Pingon",
+      "particle": "de",
+      "dateDisplay": "nommé ou cité en 1722",
+      "dateNote": "Liste des recteurs de Saint-Michel d’Aranc, Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 241. Colligé : aucun lien de parenté n’est tiré faute d’acte.",
+      "layoutYear": 1722,
+      "place": "Aranc",
+      "sex": "M",
+      "branch": "collateral",
+      "occupation": "Recteur de Saint-Michel d’Aranc",
+      "summary": "Marc de Pingon est recteur de Saint-Michel d’Aranc en 1722. Fiche colligée : le tapuscrit donne le nom, l’année et la qualité, sans filiation."
+    },
+    {
+      "birth": "",
+      "death": "",
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "parentLinks": [],
+      "tags": [
+        "1757",
+        "Aranc",
+        "Saint-Michel",
+        "colligé"
+      ],
+      "sources": [
+        "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 241"
+      ],
+      "arms": [
+        "pingon-pleines"
+      ],
+      "id": "melchior-recteur-aranc-1757",
+      "given": "Melchior",
+      "family": "Pingon",
+      "particle": "de",
+      "dateDisplay": "nommé ou cité en 1757",
+      "dateNote": "Liste des recteurs de Saint-Michel d’Aranc, Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 241. Colligé : aucun lien de parenté n’est tiré faute d’acte.",
+      "layoutYear": 1757,
+      "place": "Aranc",
+      "sex": "M",
+      "branch": "collateral",
+      "occupation": "Recteur de Saint-Michel d’Aranc",
+      "summary": "Melchior de Pingon est recteur de Saint-Michel d’Aranc en 1757. Fiche colligée : le tapuscrit donne le nom, l’année et la qualité, sans filiation."
+    },
+    {
+      "birth": "",
+      "death": "",
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "parentLinks": [],
+      "tags": [
+        "1782",
+        "Aranc",
+        "Saint-Michel",
+        "colligé"
+      ],
+      "sources": [
+        "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 241"
+      ],
+      "arms": [
+        "pingon-pleines"
+      ],
+      "id": "jean-baptiste-recteur-aranc-1782",
+      "given": "Jean-Baptiste",
+      "family": "Pingon",
+      "particle": "de",
+      "dateDisplay": "nommé ou cité en 1782",
+      "dateNote": "Liste des recteurs de Saint-Michel d’Aranc, Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 241. Colligé : aucun lien de parenté n’est tiré faute d’acte.",
+      "layoutYear": 1782,
+      "place": "Aranc",
+      "sex": "M",
+      "branch": "collateral",
+      "occupation": "Recteur de Saint-Michel d’Aranc",
+      "summary": "Jean-Baptiste de Pingon est recteur de Saint-Michel d’Aranc en 1782, après la mort d’Augustin, chanoine de Lagnieu, le 28 septembre 1781. Il ne se confond pas avec Jean-Baptiste, père de Claude-Antoine, mort à Falletans en 1729. Fiche colligée : le tapuscrit donne le nom, l’année et la qualité, sans filiation."
+    },
+    {
+      "birth": "",
+      "death": "",
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "parentLinks": [],
+      "tags": [
+        "1785",
+        "Aranc",
+        "Saint-Michel",
+        "colligé"
+      ],
+      "sources": [
+        "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 241"
+      ],
+      "arms": [
+        "pingon-pleines"
+      ],
+      "id": "pierre-recteur-aranc-1785",
+      "given": "Pierre",
+      "family": "Pingon",
+      "particle": "de",
+      "dateDisplay": "nommé ou cité en 1785",
+      "dateNote": "Liste des recteurs de Saint-Michel d’Aranc, Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 241. Colligé : aucun lien de parenté n’est tiré faute d’acte.",
+      "layoutYear": 1785,
+      "place": "Aranc",
+      "sex": "M",
+      "branch": "collateral",
+      "occupation": "Recteur de Saint-Michel d’Aranc",
+      "summary": "Pierre de Pingon est recteur de Saint-Michel d’Aranc en 1785, dernier de la liste que le tapuscrit mène de 1493 à 1785. Fiche colligée : le tapuscrit donne le nom, l’année et la qualité, sans filiation."
+    },
+    {
+      "birth": "",
+      "death": "",
+      "parents": [],
+      "spouses": [
+        "claudine-coeur"
+      ],
+      "children": [
+        "jean-baptiste-etrepigney"
+      ],
+      "parentLinks": [],
+      "tags": [
+        "Dôle",
+        "Cœur"
+      ],
+      "sources": [
+        "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 242"
+      ],
+      "arms": [
+        "pingon-pleines"
+      ],
+      "id": "jean-pingon-dole",
+      "given": "Jean",
+      "family": "Pingon",
+      "particle": "de",
+      "dateDisplay": "milieu du XVIIe siècle",
+      "layoutYear": 1650,
+      "place": "Dôle",
+      "sex": "M",
+      "branch": "dole",
+      "occupation": "Époux de Claudine de Cœur ; souche de Dole selon le tapuscrit",
+      "summary": "Jean de Pingon et demoiselle Claudine de Cœur sont donnés, au milieu du XVIIe siècle, comme fondateurs de la souche des Pingon de Dole en Franche-Comté, et comme grands-parents de Claude-Antoine, né en 1698. Si cette lecture tient, ils seraient les parents de Jean-Baptiste, que les actes disent père de Claude-Antoine et originel du Bugey. Ce lien reste celui du tapuscrit, en attendant les registres du Bugey et de Dole. Une passe antérieure avait écarté Jean et Claudine Decœur faute d’acte relu.",
+      "dateNote": "Filiation vers Jean-Baptiste citée par le tapuscrit, non encore confirmée par un registre primaire."
+    },
+    {
+      "birth": "",
+      "death": "",
+      "parents": [],
+      "spouses": [
+        "jean-pingon-dole"
+      ],
+      "children": [
+        "jean-baptiste-etrepigney"
+      ],
+      "parentLinks": [],
+      "tags": [
+        "Dôle",
+        "Cœur"
+      ],
+      "sources": [
+        "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 242"
+      ],
+      "arms": [],
+      "id": "claudine-coeur",
+      "given": "Claudine",
+      "family": "Cœur",
+      "particle": "de",
+      "dateDisplay": "épouse de Jean de Pingon",
+      "layoutYear": 1650,
+      "place": "Dôle",
+      "sex": "F",
+      "branch": "dole",
+      "occupation": "Épouse de Jean de Pingon",
+      "summary": "Demoiselle Claudine de Cœur épouse Jean de Pingon. Le tapuscrit les donne comme grands-parents de Claude-Antoine de Pingon, né à Étrepigney en 1698. Le lien avec Jean-Baptiste, père de Claude-Antoine dans les actes, attend encore un registre primaire."
     }
   ],
   "focusLine": [
@@ -26446,6 +28219,32 @@
       "claude-antoine-1698": {
         "death": "avant le 10 V 1783",
         "note": "AD Rhône 81GG2 : le 10 mai 1783, Françoise-Magdeleine est fille de feu Claude-Antoine. Aucune pièce relue ici ne donne 1776."
+      },
+      "hiacynthe-sallenoves": {
+        "birth": "1714",
+        "note": "Tapuscrit Pierre-Henri de Pingon, chap. III, p. 209 et 214 : né en 1714. Ancienne fiche : 1720 et Marie-François-Hyacinthe, reportés sur le frère de Malte."
+      },
+      "marie-hyacinthe-malte": {
+        "birth": "21 VII 1720",
+        "note": "Tapuscrit, p. 218 : né à Annecy le 21 juillet 1720."
+      },
+      "gaspard-chanoine-lyon": {
+        "birth": "6 II 1718 conservé (Olivier) ; variante 6 X 1718 (tapuscrit p. 218)",
+        "death": "11 I 1796 Marlioz",
+        "note": "Mort ajoutée d’après le tapuscrit, p. 230. Naissance d’Olivier conservée ; 6 octobre 1718 à vérifier."
+      },
+      "aime-vincent": {
+        "death": "9 IV 1820 Genève, inhumé Marlioz",
+        "note": "Tapuscrit, p. 231 et 238. Ancienne lecture 1819 (Mareschal / A.N.D.S.) conservée en note."
+      },
+      "jean-francois-dominique-cusy": {
+        "birth": "1617 conservé ; variante 4 VIII 1627 (tapuscrit p. 189)",
+        "note": "Mort 18 IX 1641 au siège de Turin selon le tapuscrit. Naissance 1617 conservée en attendant le registre."
+      },
+      "jean-julien": {
+        "birth": "19 XI 1860 conservé (Cultes AN) ; variante 15 XI 1860 (tapuscrit p. 246)",
+        "death": "1945 conservé ; variante 20 IX 1943 (tapuscrit)",
+        "note": "Variantes à vérifier sur l’état civil d’Aranc et de Bény."
       }
     },
     "places": {
@@ -26476,8 +28275,8 @@
       },
       "aime-vincent": {
         "birth": "château de la Feuillasse (Gex), lieu dit",
-        "death": "Genève",
-        "source": "recherche.html (lieu dit) ; notice †1819 Genève"
+        "death": "Genève, inhumé à Marlioz",
+        "source": "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 231 ; ancienne notice †1819 Genève"
       },
       "antoine-francois-1763": {
         "death": "Neyron (Rhône)",
@@ -26512,6 +28311,18 @@
       "francoise-magdeleine-dole": {
         "death": "Le Port-Marly",
         "source": "Dossier du 25 décembre 2026"
+      },
+      "gaspard-chanoine-lyon": {
+        "death": "château de Marlioz",
+        "source": "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 230"
+      },
+      "clement": {
+        "birth": "Aranc",
+        "source": "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 247"
+      },
+      "pierre-1952": {
+        "birth": "Annecy",
+        "source": "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. [248]"
       }
     },
     "unions": [

@@ -2,7 +2,7 @@
   "meta": {
     "title": "Lieux de la carte",
     "updated": "2026-12-24",
-    "people": 633,
+    "people": 678,
     "nameTree": 129,
     "unsupportedPeople": [],
     "unsupportedNameTree": [],
@@ -982,6 +982,104 @@
       "label": "Bény",
       "labelEn": "Bény"
     },
+    "montmelian": {
+      "lat": 45.502,
+      "lon": 6.054,
+      "precision": "commune",
+      "label": "Montmélian",
+      "labelEn": "Montmélian"
+    },
+    "thorens": {
+      "lat": 45.995,
+      "lon": 6.245,
+      "precision": "commune",
+      "label": "Thorens-Glières",
+      "labelEn": "Thorens-Glières"
+    },
+    "rumilly": {
+      "lat": 45.866,
+      "lon": 5.945,
+      "precision": "commune",
+      "label": "Rumilly",
+      "labelEn": "Rumilly"
+    },
+    "meyrin": {
+      "lat": 46.232,
+      "lon": 6.08,
+      "precision": "commune",
+      "label": "Meyrin",
+      "labelEn": "Meyrin"
+    },
+    "saint-chef": {
+      "lat": 45.627,
+      "lon": 5.365,
+      "precision": "commune",
+      "label": "Saint-Chef",
+      "labelEn": "Saint-Chef"
+    },
+    "seyssel": {
+      "lat": 45.958,
+      "lon": 5.833,
+      "precision": "commune",
+      "label": "Seyssel",
+      "labelEn": "Seyssel"
+    },
+    "santhia": {
+      "lat": 45.367,
+      "lon": 8.17,
+      "precision": "commune",
+      "label": "Santhià",
+      "labelEn": "Santhià"
+    },
+    "pontcharra": {
+      "lat": 45.433,
+      "lon": 6.018,
+      "precision": "commune",
+      "label": "Pontcharra",
+      "labelEn": "Pontcharra"
+    },
+    "metz-tessy": {
+      "lat": 45.933,
+      "lon": 6.11,
+      "precision": "commune",
+      "label": "Metz-Tessy",
+      "labelEn": "Metz-Tessy"
+    },
+    "saint-cassin": {
+      "lat": 45.53,
+      "lon": 5.89,
+      "precision": "commune",
+      "label": "Saint-Cassin",
+      "labelEn": "Saint-Cassin"
+    },
+    "fribourg": {
+      "lat": 46.806,
+      "lon": 7.162,
+      "precision": "commune",
+      "label": "Fribourg",
+      "labelEn": "Fribourg"
+    },
+    "maconnex": {
+      "lat": 46.333,
+      "lon": 6.083,
+      "precision": "commune",
+      "label": "Maconnex",
+      "labelEn": "Maconnex"
+    },
+    "gieres": {
+      "lat": 45.181,
+      "lon": 5.789,
+      "precision": "commune",
+      "label": "Gières",
+      "labelEn": "Gières"
+    },
+    "bourg": {
+      "lat": 46.205,
+      "lon": 5.226,
+      "precision": "commune",
+      "label": "Bourg-en-Bresse",
+      "labelEn": "Bourg-en-Bresse"
+    },
     "hostel": {
       "lat": 45.9,
       "lon": 5.62,
@@ -1766,6 +1864,23 @@
     "La Bastie-sur-Cerdon": "bastie-cerdon",
     "Saint-Agnin": "saint-agnin",
     "Bény": "beny",
+    "Montmélian": "montmelian",
+    "Thorens-Glières": "thorens",
+    "Thorens": "thorens",
+    "Rumilly": "rumilly",
+    "Meyrin": "meyrin",
+    "Saint-Chef": "saint-chef",
+    "Seyssel": "seyssel",
+    "Santhià": "santhia",
+    "Pontcharra": "pontcharra",
+    "Metz-Tessy": "metz-tessy",
+    "aux vignes de Metz": "metz-tessy",
+    "Saint-Cassin": "saint-cassin",
+    "Fribourg": "fribourg",
+    "Maconnex": "maconnex",
+    "Gières": "gieres",
+    "Bourg-en-Bresse": "bourg",
+    "Brou": "bourg",
     "Hostel": "hostel",
     "Gruyère": "gruyere",
     "La Tuille": "la-tuille",
@@ -2125,14 +2240,14 @@
       "reason": "place : Conflans / Sallenôves"
     },
     "gaspard-chanoine-lyon": {
-      "placeKey": "lyon",
-      "label": "Lyon",
-      "labelEn": "Lyon",
-      "lat": 45.764,
-      "lon": 4.8357,
+      "placeKey": "marlioz",
+      "label": "Marlioz",
+      "labelEn": "Marlioz",
+      "lat": 45.688,
+      "lon": 5.905,
       "precision": "commune",
       "from": "place",
-      "reason": "place : Lyon → Savoie"
+      "reason": "place : Lyon → Marlioz"
     },
     "antoine-pere-gaspard": {
       "placeKey": "lochieu",
@@ -2330,9 +2445,9 @@
       "labelEn": "Aranc",
       "lat": 45.9314,
       "lon": 5.5186,
-      "precision": "region",
-      "from": "branch-seat",
-      "reason": "siège de branche, lieu personnel non nommé sur la fiche (aranc)"
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Aranc"
     },
     "pierre-joseph": {
       "placeKey": "veyrier",
@@ -2355,14 +2470,14 @@
       "reason": "siège de branche, lieu personnel non nommé sur la fiche (aranc)"
     },
     "pierre-1952": {
-      "placeKey": "paris",
-      "label": "Paris",
-      "labelEn": "Paris",
-      "lat": 48.8566,
-      "lon": 2.3522,
+      "placeKey": "annecy",
+      "label": "Annecy",
+      "labelEn": "Annecy",
+      "lat": 45.8992,
+      "lon": 6.1294,
       "precision": "commune",
-      "from": "occupation",
-      "reason": "occupation : Paris"
+      "from": "place",
+      "reason": "place : Annecy"
     },
     "anne-pierre": {
       "placeKey": "paris",
@@ -8163,6 +8278,456 @@
       "precision": "commune",
       "from": "place",
       "reason": "place : Aranc"
+    },
+    "charles-auguste-de-sales": {
+      "placeKey": "annecy",
+      "label": "Annecy",
+      "labelEn": "Annecy",
+      "lat": 45.8992,
+      "lon": 6.1294,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Annecy"
+    },
+    "claude-marine-cusy": {
+      "placeKey": "la-cueille",
+      "label": "La Cueille",
+      "labelEn": "La Cueille",
+      "lat": 45.74,
+      "lon": 6.02,
+      "precision": "region",
+      "from": "place",
+      "reason": "place : La Cueille"
+    },
+    "madeleine-ursuline-cusy": {
+      "placeKey": "chambery",
+      "label": "Chambéry",
+      "labelEn": "Chambéry",
+      "lat": 45.5646,
+      "lon": 5.9178,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Chambéry"
+    },
+    "philibert-jumeau-1620": {
+      "placeKey": "cusy",
+      "label": "Cusy",
+      "labelEn": "Cusy",
+      "lat": 45.768,
+      "lon": 6.027,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Cusy"
+    },
+    "innocent-jumeau-1620": {
+      "placeKey": "cusy",
+      "label": "Cusy",
+      "labelEn": "Cusy",
+      "lat": 45.768,
+      "lon": 6.027,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Cusy"
+    },
+    "marie-montmayeur-cusy": {
+      "placeKey": "cusy",
+      "label": "Cusy",
+      "labelEn": "Cusy",
+      "lat": 45.768,
+      "lon": 6.027,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Cusy"
+    },
+    "jacques-denis-vidomne": {
+      "placeKey": "cusy",
+      "label": "Cusy",
+      "labelEn": "Cusy",
+      "lat": 45.768,
+      "lon": 6.027,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Cusy"
+    },
+    "joseph-marie-vidomne": {
+      "placeKey": "cusy",
+      "label": "Cusy",
+      "labelEn": "Cusy",
+      "lat": 45.768,
+      "lon": 6.027,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Cusy"
+    },
+    "joseph-marie-du-fresnay": {
+      "placeKey": "cusy",
+      "label": "Cusy",
+      "labelEn": "Cusy",
+      "lat": 45.768,
+      "lon": 6.027,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Cusy"
+    },
+    "philibert-marthod": {
+      "placeKey": "marthod",
+      "label": "Marthod",
+      "labelEn": "Marthod",
+      "lat": 45.726,
+      "lon": 6.405,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Marthod"
+    },
+    "antoine-bailli-tarentaise": {
+      "placeKey": "moutiers",
+      "label": "Moûtiers",
+      "labelEn": "Moûtiers",
+      "lat": 45.4856,
+      "lon": 6.5311,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Moûtiers"
+    },
+    "catherine-visitandine-annecy": {
+      "placeKey": "annecy",
+      "label": "Annecy",
+      "labelEn": "Annecy",
+      "lat": 45.8992,
+      "lon": 6.1294,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Annecy"
+    },
+    "charles-auguste-avocat-annecy": {
+      "placeKey": "annecy",
+      "label": "Annecy",
+      "labelEn": "Annecy",
+      "lat": 45.8992,
+      "lon": 6.1294,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Annecy"
+    },
+    "francois-duines": {
+      "placeKey": "annecy",
+      "label": "Annecy",
+      "labelEn": "Annecy",
+      "lat": 45.8992,
+      "lon": 6.1294,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Annecy"
+    },
+    "jean-francois-annecy-1663": {
+      "placeKey": "annecy",
+      "label": "Annecy",
+      "labelEn": "Annecy",
+      "lat": 45.8992,
+      "lon": 6.1294,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Annecy"
+    },
+    "marguerite-seyssel": {
+      "placeKey": "seyssel",
+      "label": "Seyssel",
+      "labelEn": "Seyssel",
+      "lat": 45.958,
+      "lon": 5.833,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Seyssel"
+    },
+    "jeanne-bernardine-annecy": {
+      "placeKey": "annecy",
+      "label": "Annecy",
+      "labelEn": "Annecy",
+      "lat": 45.8992,
+      "lon": 6.1294,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Annecy"
+    },
+    "philibert-balthazard": {
+      "placeKey": "lochieu",
+      "label": "Lochieu",
+      "labelEn": "Lochieu",
+      "lat": 45.933,
+      "lon": 5.718,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Prangin (Lochieu)"
+    },
+    "balthazard-melchior": {
+      "placeKey": "la-motte",
+      "label": "Pingon, La Motte-Servolex",
+      "labelEn": "Pingon, La Motte-Servolex",
+      "lat": 45.5967,
+      "lon": 5.877,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Pingon (La Motte)"
+    },
+    "joseph-pingon-rome-1678": {
+      "placeKey": "savoie",
+      "label": "Savoie",
+      "labelEn": "Savoy",
+      "lat": 45.566,
+      "lon": 6.25,
+      "precision": "region",
+      "from": "branch-seat",
+      "reason": "siège de branche, lieu personnel non nommé sur la fiche (savoy)"
+    },
+    "charles-tonsure-1654": {
+      "placeKey": "grenoble",
+      "label": "Grenoble",
+      "labelEn": "Grenoble",
+      "lat": 45.1885,
+      "lon": 5.7245,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Grenoble"
+    },
+    "jacques-rhin-1672": {
+      "placeKey": "la-motte",
+      "label": "Pingon, La Motte-Servolex",
+      "labelEn": "Pingon, La Motte-Servolex",
+      "lat": 45.5967,
+      "lon": 5.877,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Pingon (La Motte)"
+    },
+    "isabelle-pingon-1682": {
+      "placeKey": "la-motte",
+      "label": "Pingon, La Motte-Servolex",
+      "labelEn": "Pingon, La Motte-Servolex",
+      "lat": 45.5967,
+      "lon": 5.877,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Pingon (La Motte)"
+    },
+    "pauline-pingon-1682": {
+      "placeKey": "la-motte",
+      "label": "Pingon, La Motte-Servolex",
+      "labelEn": "Pingon, La Motte-Servolex",
+      "lat": 45.5967,
+      "lon": 5.877,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Pingon (La Motte)"
+    },
+    "francois-de-clermont": {
+      "placeKey": "saint-cassin",
+      "label": "Saint-Cassin",
+      "labelEn": "Saint-Cassin",
+      "lat": 45.53,
+      "lon": 5.89,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Saint-Cassin"
+    },
+    "francois-eugene-saint-chef": {
+      "placeKey": "saint-chef",
+      "label": "Saint-Chef",
+      "labelEn": "Saint-Chef",
+      "lat": 45.627,
+      "lon": 5.365,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Saint-Chef"
+    },
+    "louise-chanoinesse-saint-antoine": {
+      "placeKey": "marlioz",
+      "label": "Marlioz",
+      "labelEn": "Marlioz",
+      "lat": 45.688,
+      "lon": 5.905,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Marlioz"
+    },
+    "louise-soeur-marlioz-1790": {
+      "placeKey": "marlioz",
+      "label": "Marlioz",
+      "labelEn": "Marlioz",
+      "lat": 45.688,
+      "lon": 5.905,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Marlioz"
+    },
+    "jeanne-reine-pingon": {
+      "placeKey": "sallenoves",
+      "label": "Sallenôves",
+      "labelEn": "Sallenôves",
+      "lat": 45.996,
+      "lon": 6.023,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Sallenôves"
+    },
+    "comte-de-menon": {
+      "placeKey": "marlioz",
+      "label": "Marlioz",
+      "labelEn": "Marlioz",
+      "lat": 45.688,
+      "lon": 5.905,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Marlioz"
+    },
+    "claude-recteur-aranc-1493": {
+      "placeKey": "aranc",
+      "label": "Aranc",
+      "labelEn": "Aranc",
+      "lat": 45.9314,
+      "lon": 5.5186,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Aranc"
+    },
+    "humbert-recteur-aranc-1513": {
+      "placeKey": "aranc",
+      "label": "Aranc",
+      "labelEn": "Aranc",
+      "lat": 45.9314,
+      "lon": 5.5186,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Aranc"
+    },
+    "pierre-recteur-aranc-1521": {
+      "placeKey": "aranc",
+      "label": "Aranc",
+      "labelEn": "Aranc",
+      "lat": 45.9314,
+      "lon": 5.5186,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Aranc"
+    },
+    "benoit-recteur-aranc-1584": {
+      "placeKey": "aranc",
+      "label": "Aranc",
+      "labelEn": "Aranc",
+      "lat": 45.9314,
+      "lon": 5.5186,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Aranc"
+    },
+    "joseph-cure-lacour-1623": {
+      "placeKey": "aranc",
+      "label": "Aranc",
+      "labelEn": "Aranc",
+      "lat": 45.9314,
+      "lon": 5.5186,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Aranc"
+    },
+    "charles-humbert-recteur-1640": {
+      "placeKey": "aranc",
+      "label": "Aranc",
+      "labelEn": "Aranc",
+      "lat": 45.9314,
+      "lon": 5.5186,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Aranc"
+    },
+    "benoit-cure-aranc-1661": {
+      "placeKey": "aranc",
+      "label": "Aranc",
+      "labelEn": "Aranc",
+      "lat": 45.9314,
+      "lon": 5.5186,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Aranc"
+    },
+    "francois-recteur-aranc-1709": {
+      "placeKey": "aranc",
+      "label": "Aranc",
+      "labelEn": "Aranc",
+      "lat": 45.9314,
+      "lon": 5.5186,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Aranc"
+    },
+    "antoine-recteur-aranc-1709": {
+      "placeKey": "aranc",
+      "label": "Aranc",
+      "labelEn": "Aranc",
+      "lat": 45.9314,
+      "lon": 5.5186,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Aranc"
+    },
+    "marc-recteur-aranc-1722": {
+      "placeKey": "aranc",
+      "label": "Aranc",
+      "labelEn": "Aranc",
+      "lat": 45.9314,
+      "lon": 5.5186,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Aranc"
+    },
+    "melchior-recteur-aranc-1757": {
+      "placeKey": "aranc",
+      "label": "Aranc",
+      "labelEn": "Aranc",
+      "lat": 45.9314,
+      "lon": 5.5186,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Aranc"
+    },
+    "jean-baptiste-recteur-aranc-1782": {
+      "placeKey": "aranc",
+      "label": "Aranc",
+      "labelEn": "Aranc",
+      "lat": 45.9314,
+      "lon": 5.5186,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Aranc"
+    },
+    "pierre-recteur-aranc-1785": {
+      "placeKey": "aranc",
+      "label": "Aranc",
+      "labelEn": "Aranc",
+      "lat": 45.9314,
+      "lon": 5.5186,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Aranc"
+    },
+    "jean-pingon-dole": {
+      "placeKey": "dole",
+      "label": "Dôle",
+      "labelEn": "Dôle",
+      "lat": 47.092,
+      "lon": 5.49,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Dôle"
+    },
+    "claudine-coeur": {
+      "placeKey": "dole",
+      "label": "Dôle",
+      "labelEn": "Dôle",
+      "lat": 47.092,
+      "lon": 5.49,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Dôle"
     }
   },
   "nameTree": {
