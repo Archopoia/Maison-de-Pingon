@@ -75,6 +75,9 @@
 
   const TIE_KINDS = new Set(["donation", "legs", "kinship", "office", "chapel", "patronage", "acte", "acte-nomme"]);
 
+  /* Dark-blue line: agnatic ancestors who transmit the house to living Pingons,
+     plus those living Pingons. pont-1437-1644 stays so the dotted continuity
+     card and its edges remain on that track across the 1437–1644 gap. */
   const SPINE = [
     "henry-aix-1225",
     "nicolas-aix",
@@ -83,19 +86,11 @@
     "francois-1424",
     "antoine-fils-francois",
     "pont-1437-1644",
-    "michel-chapelain-1457",
-    "jean-pingon-1532",
-    "claude-benoit-pere",
-    "benoit-aranc",
-    "claude-messire-aranc-1635",
     "jean-aranc-1644",
-    "claude-francois-pingon-1655",
     "jean-antoine-pingon",
-    "joseph-1649",
     "etienne-pingon",
     "claude-alexis-pere",
     "joseph-mollie",
-    "augustin-lagnieu",
     "claude-francois",
     "augustin-1761",
     "jean-marie",
@@ -103,6 +98,7 @@
     "jean-aime",
     "clement",
     "pierre-joseph",
+    "claude-pj",
     "pierre-1952",
     "jean-1952",
     "anne-pierre",
@@ -112,7 +108,6 @@
     "charles-jean",
     "hugues",
     "maurice",
-    "colette-marie",
     "yannick-micheline",
     "pascal",
     "pierre-1992",
@@ -1719,15 +1714,17 @@ if (!hit || !hit.href) return label;
         busy.push({ id, row, x: xOf(id) });
         bandRowCount[band.id] = Math.max(bandRowCount[band.id] || 0, row + 1);
       };
-      const findRow = (prefer, x) => {
-        const start = Math.max(0, prefer);
+      const findRow = (prefer, x, minRow = 0) => {
+        const floor = Math.max(0, minRow);
+        const start = Math.max(floor, prefer);
         if (rowFree(start, x)) return start;
         for (let delta = 1; delta < 480; delta += 1) {
           if (rowFree(start + delta, x)) return start + delta;
-          if (start - delta >= 0 && rowFree(start - delta, x)) return start - delta;
+          if (start - delta >= floor && rowFree(start - delta, x)) return start - delta;
         }
-        return (bandRowCount[band.id] || 0) + 1;
+        return Math.max(floor, (bandRowCount[band.id] || 0) + 1);
       };
+      const maisonFloor = (id) => (band.id === "maison" && !SPINE.includes(id) ? 1 : 0);
 
       const kidsOf = (id) =>
         (model.kids[id] || []).filter(
@@ -1790,7 +1787,7 @@ if (!hit || !hit.href) return label;
           const x = xOf(id);
           if (!parentId || rowOf[parentId] == null) {
             const prefer = band.id === "maison" ? 1 : 0;
-            claim(id, findRow(prefer, x));
+            claim(id, findRow(prefer, x, maisonFloor(id)));
             return;
           }
           const parentRow = rowOf[parentId];
@@ -1798,7 +1795,7 @@ if (!hit || !hit.href) return label;
           // Keep the parent row whenever that year is free. Siblings only step
           // aside when their cards would overlap; a later year does not inherit
           // a permanent offset from an earlier brother's row.
-          claim(id, findRow(prefer, x));
+          claim(id, findRow(prefer, x, maisonFloor(id)));
         });
         return seen;
       };
@@ -1811,7 +1808,7 @@ if (!hit || !hit.href) return label;
       members.forEach((id) => {
         if (rowOf[id] != null || model.sideOf[id]) return;
         const prefer = band.id === "maison" && !SPINE.includes(id) ? 1 : 0;
-        claim(id, findRow(prefer, xOf(id)));
+        claim(id, findRow(prefer, xOf(id), maisonFloor(id)));
       });
 
       Object.entries(model.sideOf).forEach(([id, childId]) => {
@@ -1836,6 +1833,7 @@ if (!hit || !hit.href) return label;
           if (band.id === "maison" && rowOf[parentId] === 0 && !SPINE.includes(id)) return;
           const x = xOf(id);
           const target = rowOf[parentId];
+          if (band.id === "maison" && target === 0 && !SPINE.includes(id)) return;
           const taken = busy.some((slot) => slot.id !== id && slot.row === target && xOverlap(slot.x, x));
           if (taken) return;
           const slot = busy.find((item) => item.id === id);
