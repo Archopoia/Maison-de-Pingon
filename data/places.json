@@ -2,7 +2,7 @@
   "meta": {
     "title": "Lieux de la carte",
     "updated": "2026-12-24",
-    "people": 616,
+    "people": 633,
     "nameTree": 129,
     "unsupportedPeople": [],
     "unsupportedNameTree": [],
@@ -7993,6 +7993,176 @@
       "precision": "commune",
       "from": "place",
       "reason": "place : Aix-en-Provence"
+    },
+    "yolande-pingon-morte-jeune": {
+      "placeKey": "chambery",
+      "label": "Chambéry",
+      "labelEn": "Chambéry",
+      "lat": 45.5646,
+      "lon": 5.9178,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Chambéry"
+    },
+    "guillaume-pingon-sans-enfants": {
+      "placeKey": "chambery",
+      "label": "Chambéry",
+      "labelEn": "Chambéry",
+      "lat": 45.5646,
+      "lon": 5.9178,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Chambéry"
+    },
+    "pierre-chambellan-1488": {
+      "placeKey": "chambery",
+      "label": "Chambéry",
+      "labelEn": "Chambéry",
+      "lat": 45.5646,
+      "lon": 5.9178,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Chambéry"
+    },
+    "aymee-mestral": {
+      "placeKey": "chambery",
+      "label": "Chambéry",
+      "labelEn": "Chambéry",
+      "lat": 45.5646,
+      "lon": 5.9178,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Chambéry"
+    },
+    "edouard-pingon": {
+      "placeKey": "chambery",
+      "label": "Chambéry",
+      "labelEn": "Chambéry",
+      "lat": 45.5646,
+      "lon": 5.9178,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Chambéry"
+    },
+    "marie-motte-curtilles": {
+      "placeKey": "chambery",
+      "label": "Chambéry",
+      "labelEn": "Chambéry",
+      "lat": 45.5646,
+      "lon": 5.9178,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Chambéry"
+    },
+    "pierre-fils-edouard": {
+      "placeKey": "chambery",
+      "label": "Chambéry",
+      "labelEn": "Chambéry",
+      "lat": 45.5646,
+      "lon": 5.9178,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Chambéry"
+    },
+    "jeannette-pingon-chabert": {
+      "placeKey": "chambery",
+      "label": "Chambéry",
+      "labelEn": "Chambéry",
+      "lat": 45.5646,
+      "lon": 5.9178,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Chambéry"
+    },
+    "charles-chabert": {
+      "placeKey": "chambery",
+      "label": "Chambéry",
+      "labelEn": "Chambéry",
+      "lat": 45.5646,
+      "lon": 5.9178,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Chambéry"
+    },
+    "n-bonivard": {
+      "placeKey": "chambery",
+      "label": "Chambéry",
+      "labelEn": "Chambéry",
+      "lat": 45.5646,
+      "lon": 5.9178,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Chambéry"
+    },
+    "jean-fils-edouard": {
+      "placeKey": "chambery",
+      "label": "Chambéry",
+      "labelEn": "Chambéry",
+      "lat": 45.5646,
+      "lon": 5.9178,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Chambéry"
+    },
+    "antoine-pavie": {
+      "placeKey": "la-motte",
+      "label": "Pingon, La Motte-Servolex",
+      "labelEn": "Pingon, La Motte-Servolex",
+      "lat": 45.5967,
+      "lon": 5.877,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : La Motte-Servolex"
+    },
+    "augustin-mestral-1537": {
+      "placeKey": "chambery",
+      "label": "Chambéry",
+      "labelEn": "Chambéry",
+      "lat": 45.5646,
+      "lon": 5.9178,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Chambéry"
+    },
+    "perrine-galoise": {
+      "placeKey": "chambery",
+      "label": "Chambéry",
+      "labelEn": "Chambéry",
+      "lat": 45.5646,
+      "lon": 5.9178,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Chambéry"
+    },
+    "anthoine-milliaret": {
+      "placeKey": "chambery",
+      "label": "Chambéry",
+      "labelEn": "Chambéry",
+      "lat": 45.5646,
+      "lon": 5.9178,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Chambéry"
+    },
+    "janus-milliaret": {
+      "placeKey": "chambery",
+      "label": "Chambéry",
+      "labelEn": "Chambéry",
+      "lat": 45.5646,
+      "lon": 5.9178,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Chambéry"
+    },
+    "pingon-saint-claude-1791": {
+      "placeKey": "aranc",
+      "label": "Aranc",
+      "labelEn": "Aranc",
+      "lat": 45.9314,
+      "lon": 5.5186,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Aranc"
     }
   },
   "nameTree": {
