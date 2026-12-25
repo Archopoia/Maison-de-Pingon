@@ -425,6 +425,17 @@ p.src::before {
   font-size: .9rem;
   font-family: var(--font-ui);
 }
+.site-footer .footer-legal,
+.site-footer .footer-contact {
+  margin-top: .55rem;
+  font-size: .8rem;
+  line-height: 1.5;
+  color: var(--muted);
+}
+.site-footer .footer-legal a,
+.site-footer .footer-contact a {
+  color: var(--azure);
+}
 
 /* --- Tree app --- */
 .tree-app {
