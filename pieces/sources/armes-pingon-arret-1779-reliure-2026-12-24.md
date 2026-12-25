@@ -14,6 +14,8 @@ Fichiers :
 - [`pieces/arret-1779/armes-pingon-arret-1779-reliure-medaillon.jpg`](../arret-1779/armes-pingon-arret-1779-reliure-medaillon.jpg) : le médaillon du bas.
 - [`pieces/arret-1779/olivier-fer3-gaspard-pingon.png`](../arret-1779/olivier-fer3-gaspard-pingon.png) : fer n° 3, Olivier, planche 453.
 - [`pieces/arret-1779/olivier-fer3-croix-comtes-de-lyon.png`](../arret-1779/olivier-fer3-croix-comtes-de-lyon.png) : la croix du fer n° 3.
+- [`pieces/arret-1779/olivier-pl453-fer3-gaspard-pingon.png`](../arret-1779/olivier-pl453-fer3-gaspard-pingon.png) : même fer n° 3, fichier de la galerie.
+- [`pieces/arret-1779/olivier-pl453-fer3-croix-comtes-lyon.png`](../arret-1779/olivier-pl453-fer3-croix-comtes-lyon.png) : même croix, fichier de la galerie.
 
 Galerie : [Archive, `#armes-pingon-arret-1779-reliure-1`](../../recherche.html?view=pieces#armes-pingon-arret-1779-reliure-1).
 
@@ -29,7 +31,7 @@ Olivier, Hermal et Roton, *Manuel de l’amateur de reliures armoriées françai
 
 Olivier écrit que Gaspard, né le 6 février 1718, fils d’Antoine et de Gabrielle-Madeleine d’Arestel, fut reçu chanoine-comte de Lyon le 12 novembre 1742. Carte : [`arbre.html#gaspard-chanoine-lyon`](../../arbre.html#gaspard-chanoine-lyon).
 
-L’arrêt de 1779 a été obtenu pour la maison. Curlando, le 12 janvier 1779, certifie la copie de la *Vie* sur l’autographe alors chez Gaspard, comte de Lyon. Les photographies montrent le fer sur des exemplaires de l’arrêt ; elles ne nomment pas le possesseur de chaque reliure.
+L’arrêt de 1779 a été obtenu pour la maison. Curlando, le 12 janvier 1779, certifie la copie de la *Vie* sur l’autographe alors chez Gaspard, comte de Lyon. Le fer n° 3 se lit sur les exemplaires de l’arrêt.
 
 Planche : [Internet Archive, `manueldelamateur05oliv`](https://archive.org/details/manueldelamateur05oliv). Pages de la planche : [`olivier-fer3-gaspard/`](olivier-fer3-gaspard/).
 
