@@ -56,7 +56,7 @@ Mise à jour : 25 déc. 2026 - Nostredame 1359, Perachino 1792, Réous, d’Hozi
 | B.T.P. Matériels Magazine n° 38, mars–avril 1991 | [BnF ISSN 0299-1705](https://catalogue.bnf.fr/ark:/12148/cb34397738m) | [`btp-materiels-magazine-1991-note.md`](btp-materiels-magazine-1991-note.md). « Pierre de Pingon, 40 ans de création ». Pas les images ni le texte intégral. |
 | Cadette Dôle / Étrepigney 1698 | Inventaire AD Rhône 1E2328 + arrêt | [`dole-etrepigney-note.md`](dole-etrepigney-note.md) |
 | Chapelle 1687, Falletans 1729, Lagnieu 1781 | Ain Bugey Histoire, page famille Pingon | [`ain-bugey-pingon-1687-1729-1781.md`](ain-bugey-pingon-1687-1729-1781.md) |
-| Registres paroissiaux du Bugey, 1400-1600 | Catalogues AD Ain | [`registres-paroissiaux-bugey-1400-1600.md`](registres-paroissiaux-bugey-1400-1600.md). Aucun registre paroissial conservé dans cette fourchette pour les paroisses ouvertes |
+| Registres paroissiaux du Bugey, 1400-1600 | Inventaire FRAD001_EC, Archives de l’Ain | [`registres-paroissiaux-bugey-1400-1600.md`](registres-paroissiaux-bugey-1400-1600.md). Aucun registre au XVe siècle ; Aranc dès 1641 ; 32 paroisses du Bugey avant 1601 |
 | Vieu 1725 suite AD | FranceGenWeb commune | [`vieu-1725-note.md`](vieu-1725-note.md) |
 | Feuillets / Malte | AD Rhône 1E2394 + Wikisource 1759 | François-Marie-Hyacinthe, 1754–1786 |
 | La Palière / extinction | [ABIS Belley 2014](http://abisbelley.blogspot.com/2014/08/a-propos-de-la-tuilerie-de-la-paliere.html) | Titres d’Aimé-Vincent-Gaspard à Lochieu. Cottin en 1818 |

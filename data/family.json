@@ -26797,6 +26797,61 @@
       "source": "En 1661, Jean-Antoine est recteur de la chapelle Saint-Michel. La visite de 1655 dit la chapelle fondée par les aïeux de Claude François de Pingon."
     },
     {
+      "id": "tie-chapelle-joseph-1687",
+      "kind": "chapel",
+      "label": "Joseph enseveli à Saint-Michel (1687)",
+      "from": "joseph-1649",
+      "to": "claude-francois-pingon-1655",
+      "edge": true,
+      "status": "chapel",
+      "edgeLabel": "Saint-Michel 1687",
+      "source": "Le 22 juin 1687, Joseph, fils de Jean-Antoine, est le premier Pingon nommé comme enseveli dans la chapelle Saint-Michel. La visite du 30 août 1655 dit cette chapelle fondée par les aïeux de Claude François Pingon de Haranc."
+    },
+    {
+      "id": "tie-chapelle-1635",
+      "kind": "chapel",
+      "label": "Pré de Saint-Michel (1635)",
+      "from": "claude-messire-aranc-1635",
+      "to": "claude-francois-pingon-1655",
+      "edge": true,
+      "status": "chapel",
+      "edgeLabel": "Saint-Michel 1635",
+      "source": "Le 26 janvier 1635, la demi-sétive de la Barotonière, achetée par noble Benoît de Pingon, est bornée au nord par le pré de la chapelle Saint-Michel de Bize, et au midi par la terre de messire Claude de Pingon. La visite de 1655 décrit ensuite la même chapelle, fondée par les aïeux de Claude François Pingon."
+    },
+    {
+      "id": "tie-vente-benoit-chapelle",
+      "kind": "chapel",
+      "label": "Benoît et le pré de la chapelle (1635)",
+      "from": "benoit-aranc",
+      "to": "claude-francois-pingon-1655",
+      "edge": true,
+      "status": "chapel",
+      "edgeLabel": "Barotonière 1635",
+      "source": "Le 26 janvier 1635, noble homme Benoît de Pingon achète la demi-sétive de la Barotonière, bornée au nord par le pré de la chapelle Saint-Michel de Bize. Archives du Rhône, 1E2328, pièce 4."
+    },
+    {
+      "id": "tie-extrait-augustin-1e2328",
+      "kind": "acte",
+      "label": "Extrait d’Augustin dans 1E2328",
+      "from": "augustin-lagnieu",
+      "to": "gaspard-chanoine-lyon",
+      "edge": true,
+      "status": "acte",
+      "edgeLabel": "1E2328",
+      "source": "Le carton 1E2328, titres de famille de Gaspard de Pingon, conserve l’extrait mortuaire de messire Augustin de Pingon, chanoine de Lagnieu, à côté du testament de 1424, de la vente de 1635 et du baptême de 1698."
+    },
+    {
+      "id": "tie-carton-augustin-dole",
+      "kind": "acte",
+      "label": "Augustin et le baptême de 1698 dans 1E2328",
+      "from": "augustin-lagnieu",
+      "to": "jean-baptiste-etrepigney",
+      "edge": true,
+      "status": "acte",
+      "edgeLabel": "1E2328",
+      "source": "Le même carton 1E2328 conserve l’extrait mortuaire de messire Augustin de Pingon et l’extrait baptistaire de Claude-Antoine, fils de Jean-Baptiste de Pingon, en 1698. Le carton réunit les pièces ; il ne dit pas la parenté."
+    },
+    {
       "id": "tie-germi-1337",
       "kind": "acte",
       "label": "Louis et Peyret à Germi (1337)",

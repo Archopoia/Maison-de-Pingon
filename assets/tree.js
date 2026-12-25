@@ -79,6 +79,7 @@
     "bermond-aix-1332",
     "pierre-damoiseau",
     "francois-1424",
+    "antoine-fils-francois",
     "pont-1437-1644",
     "jean-aranc-1644",
     "jean-antoine-pingon",
