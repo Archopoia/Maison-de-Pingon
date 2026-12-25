@@ -17,7 +17,7 @@ Giuseppe Perachino di Cigliano, *Memorie della vita, e degli scritti di Emmanuel
 | Castello di Pingon ; Contee di **Prangin** e Marlioz ; Signorie di Motta | Titres alignés Foras / inventaire Rhône |
 | **1255 / 1295** - Pietro Pingone « rettore » d’**Aix** ; Gioanni cavaliere | Mémoire d’antiquité aixoise (cf. Guichenon 27-23 / arrêt 1779) - **conservée** |
 | Bermondo cavaliere d’Aix ; Enrico Bailivo | Même trame Henry / Bermond |
-| Artauda di Pingon, monastère Nazareth d’Aix (via Nostredame ~1369) | Relais Nostredame déjà colligé |
+| Artauda di Pingon, monastère Nazareth d’Aix (via Nostredame) | Relais Nostredame. Perachino écrit 1369 ; Nostredame, p. 409, écrit MCCCLIX. Voir [`cinq-pieces-2026-12-25.md`](cinq-pieces-2026-12-25.md). |
 | Armi : **fascia d’oro** su campo (OCR « fafeia d’ oro ») | Armes pleines d’azur à fasce d’or |
 | Parrocchia di Motta, patronato de’ Pingoni | Ancrage La Motte / Malte 1548–49 |
 

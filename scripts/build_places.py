@@ -162,6 +162,7 @@ add("villarembert", 45.2500, 6.3200, "commune", "Villarembert", aliases=["Villar
 add("mollard", 45.2400, 6.3000, "commune", "Mollard Pingon, Villarembert", "Mollard Pingon, Villarembert", ["Mollard Pingon"])
 add("pinget", 45.5800, 5.9300, "commune", "Pinget, près de Chambéry", "Pinget, near Chambéry", ["Pinget"])
 add("saint-rambert", 45.9470, 5.4360, "commune", "Saint-Rambert-en-Bugey", aliases=["Saint-Rambert-en-Bugey"])
+add("songieu", 45.9733, 5.7022, "commune", "Songieu", aliases=["Songieu", "Réous", "Réoux", "Réouz", "Réous, Songieu", "Réouz-en-Valromey"])
 add("cremieu", 45.7250, 5.2500, "commune", "Crémieu", aliases=["Crémieu"])
 add("lisle-abeau", 45.6190, 5.2250, "commune", "L’Isle-d’Abeau", aliases=["L’Isle-d’Abeau"])
 add("bastie-cerdon", 46.0670, 5.4580, "commune", "La Bastie-sur-Cerdon", aliases=["La Bastie-sur-Cerdon", "L’Isle / La Bastie-sur-Cerdon", "L’Isle / La Bastie-sur-Cerdon / Savoie"])

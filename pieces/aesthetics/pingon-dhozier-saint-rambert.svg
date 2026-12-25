@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="660" viewBox="0 0 600 660" role="img" aria-label="Chevronné de gueules et d’hermines, attribution de d’Hozier pour Saint-Rambert">
+  <title>Attribution de d’Hozier, Saint-Rambert : chevronné de gueules et d’hermines de quatre pièces</title>
+  <desc>Dessin moderne d’après le blasonnement imprimé par Révérend du Mesnil, 1872-1874, p. 518. Ce n’est pas une représentation ancienne.</desc>
+  <defs>
+    <clipPath id="ecu-clip">
+      <path d="M300,658.5 C300,658.5 598.5,546.18 598.5,260.73 C598.5,-24.72 598.5,2.18 598.5,2.18 L1.5,2.18 L1.5,260.73 C1.5,546.18 300,658.5 300,658.5 Z"/>
+    </clipPath>
+    <pattern id="hermine" width="36" height="42" patternUnits="userSpaceOnUse">
+      <rect width="36" height="42" fill="#f4f0e6"/>
+      <path d="M18,8 l-5,8 h3 l-4,10 h12 l-4,-10 h3 z" fill="#1a1a1a"/>
+    </pattern>
+  </defs>
+  <g clip-path="url(#ecu-clip)">
+    <rect x="0" y="0" width="600" height="660" fill="url(#hermine)"/>
+    <path d="M0,40 L300,210 L600,40 L600,130 L300,300 L0,130 Z" fill="#c41e3a"/>
+    <path d="M0,220 L300,390 L600,220 L600,310 L300,480 L0,310 Z" fill="#c41e3a"/>
+    <path d="M0,400 L300,570 L600,400 L600,490 L300,660 L0,490 Z" fill="#c41e3a"/>
+  </g>
+  <path d="M300,658.5 C300,658.5 1.5,546.18 1.5,260.73 C1.5,-24.72 1.5,2.18 1.5,2.18 L598.5,2.18 L598.5,260.73 C598.5,546.18 300,658.5 300,658.5 Z" fill="none" stroke="#000" stroke-width="3"/>
+</svg>
