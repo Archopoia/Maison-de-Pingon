@@ -567,8 +567,8 @@
       const sideBySide = dr.left >= vp.left + vp.width * 0.4 && dr.top < vp.bottom - 40;
       if (sideBySide && dr.width > 40) {
         freeRight = Math.min(freeRight, dr.left);
-      } else if (narrow && dr.top < freeBottom && dr.bottom > freeTop && dr.height > 40) {
-        /* Phone: drawer stacks under the stage — ignore it; the tour panel is the occluder. */
+      } else if (narrow && drawer.classList.contains("is-open") && dr.top < freeBottom && dr.bottom > freeTop && dr.height > 40) {
+        freeBottom = Math.min(freeBottom, dr.top);
       }
     }
 

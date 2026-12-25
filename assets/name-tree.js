@@ -194,6 +194,7 @@
         "Click a name, place, lordship or branch to read its notice."
       )
     )}</p>`;
+    drawer.classList.remove("is-open");
   }
 
   function openNotice(id) {
@@ -220,9 +221,6 @@
         tr("Fermer", "Close")
       )}">×</button>
       <h2>${escapeHtml(title)}</h2>
-      <div class="pill-list">
-        <span class="pill">${escapeHtml(kindLabel(n.kind))}</span>
-      </div>
       <p class="section-title">${escapeHtml(tr("Dans l’arbre du nom", "On the name tree"))}</p>
       ${paras}
       <div class="btn-row">
@@ -233,7 +231,12 @@
         <button type="button" class="btn btn-ghost" id="name-tree-drawer-clear">${escapeHtml(
           tr("Fermer", "Close")
         )}</button>
+      </div>
+      <div class="pill-list">
+        <span class="pill">${escapeHtml(kindLabel(n.kind))}</span>
       </div>`;
+    drawer.classList.add("is-open");
+    drawer.scrollTop = 0;
     const close = () => emptyDrawer();
     const btnClose = document.getElementById("name-tree-drawer-close");
     const btnClear = document.getElementById("name-tree-drawer-clear");

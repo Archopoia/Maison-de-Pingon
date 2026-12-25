@@ -2617,6 +2617,45 @@ if (!hit || !hit.href) return label;
     raiseSelectedNode();
   }
 
+  let drawerSheetOpen = false;
+
+  function stackedDrawer() {
+    return typeof matchMedia === "function" && matchMedia("(max-width: 1199px)").matches;
+  }
+
+  function drawerCloseHtml() {
+    return `<button type="button" class="tree-drawer-close" aria-label="${escapeHtml(tr("Fermer"))}">×</button>`;
+  }
+
+  function syncDrawerSheet(open) {
+    if (!drawer) return;
+    drawerSheetOpen = !!open;
+    const show = drawerSheetOpen || !stackedDrawer();
+    drawer.classList.toggle("is-open", stackedDrawer() ? drawerSheetOpen : false);
+    if (stackedDrawer()) drawer.hidden = !drawerSheetOpen;
+    else drawer.hidden = false;
+    document.body.classList.toggle("arbre-drawer-open", stackedDrawer() && drawerSheetOpen);
+    if (!show && stackedDrawer()) drawer.scrollTop = 0;
+  }
+
+  function bindDrawerChrome() {
+    if (!drawer) return;
+    const btn = drawer.querySelector(".tree-drawer-close");
+    if (btn) {
+      btn.addEventListener("click", (ev) => {
+        ev.preventDefault();
+        clearSelection(false);
+      });
+    }
+  }
+
+  function shouldOpenDrawerSheet(id, scrollDrawer, hashBeforeSelect) {
+    if (!stackedDrawer()) return true;
+    if (scrollDrawer || drawerSheetOpen) return true;
+    const hash = String(hashBeforeSelect || "").replace(/^#/, "");
+    return !!(hash && (hash === id || MERGED[hash] === id));
+  }
+
   function clearSelection(fromMap) {
     selectionCleared = true;
     selectedId = null;
@@ -2624,6 +2663,7 @@ if (!hit || !hit.href) return label;
     if (drawer) {
       drawer.innerHTML = `<p class="empty">${escapeHtml(tr("Cliquez une fiche pour en lire la notice."))}</p>`;
     }
+    syncDrawerSheet(false);
     if (!fromMap) {
       window.dispatchEvent(new CustomEvent("pingon-selection-clear", { detail: { source: "tree" } }));
     }
@@ -2786,9 +2826,12 @@ if (!hit || !hit.href) return label;
   }
 
   function selectBridge(bridge, scrollDrawer) {
+    const hashBeforeSelect = location.hash.replace(/^#/, "");
     selectionCleared = false;
     selectedId = bridge.id;
-    if (location.hash.replace(/^#/, "") !== bridge.id) history.replaceState(null, "", `${location.pathname}${location.search}#${bridge.id}`);
+    if ((scrollDrawer || hashBeforeSelect) && location.hash.replace(/^#/, "") !== bridge.id) {
+      history.replaceState(null, "", `${location.pathname}${location.search}#${bridge.id}`);
+    }
     if (scrollDrawer) neighbourFocusActive = true;
     stage.querySelectorAll(".person-card, .bridge-card").forEach((card) => {
       card.setAttribute("aria-selected", String(card.dataset.id === bridge.id));
@@ -2819,14 +2862,15 @@ if (!hit || !hit.href) return label;
         ? "L’arrêt de 1779 porte cette continuité. Ce jalon n’est pas une personne."
         : "La lignée se poursuit. Ce jalon n’est pas une personne.";
     drawer.innerHTML = `
+      ${drawerCloseHtml()}
       <h2>${escapeHtml(tr(bridge.label))}</h2>
       <p class="drawer-occupation">${escapeHtml(tr(occupation))}</p>
-      <div class="pill-list"><span class="status-pill" data-status="${escapeHtml(bridge.status)}">${escapeHtml(tr(STATUS_LABEL[bridge.status] || bridge.status))}</span></div>
       <p class="summary">${linkedText(bridge.source)}</p>
       ${bridge.from ? `<p class="section-title">${escapeHtml(tr("De"))}</p>
       <ul class="rel-list"><li><button type="button" data-goto="${escapeHtml(bridge.from)}">${escapeHtml(from ? displayName(from) : bridge.from)}</button></li></ul>` : ""}
       ${bridge.to ? `<p class="section-title">${escapeHtml(tr("Vers"))}</p>
       <ul class="rel-list"><li><button type="button" data-goto="${escapeHtml(bridge.to)}">${escapeHtml(to ? displayName(to) : bridge.to)}</button></li></ul>` : ""}
+      <div class="pill-list"><span class="status-pill" data-status="${escapeHtml(bridge.status)}">${escapeHtml(tr(STATUS_LABEL[bridge.status] || bridge.status))}</span></div>
     `;
     drawer.querySelectorAll("[data-goto]").forEach((btn) => {
       btn.addEventListener("click", () => {
@@ -2835,6 +2879,9 @@ if (!hit || !hit.href) return label;
         panTo(gid, Math.max(view.scale, 0.9));
       });
     });
+    bindDrawerChrome();
+    syncDrawerSheet(shouldOpenDrawerSheet(bridge.id, scrollDrawer, hashBeforeSelect));
+    drawer.scrollTop = 0;
     if (scrollDrawer) drawer.focus?.({ preventScroll: true });
     if (!syncingFromMap) {
       window.dispatchEvent(new CustomEvent("pingon-person-select", { detail: { id: bridge.id, source: "tree" } }));
@@ -2869,9 +2916,12 @@ if (!hit || !hit.href) return label;
     }
     const p = byId[id];
     if (!p) return;
+    const hashBeforeSelect = location.hash.replace(/^#/, "");
     selectionCleared = false;
     selectedId = id;
-    if (location.hash.replace(/^#/, "") !== id) history.replaceState(null, "", `${location.pathname}${location.search}#${id}`);
+    if ((scrollDrawer || hashBeforeSelect) && location.hash.replace(/^#/, "") !== id) {
+      history.replaceState(null, "", `${location.pathname}${location.search}#${id}`);
+    }
     if (scrollDrawer) neighbourFocusActive = true;
     stage.querySelectorAll(".person-card, .bridge-card").forEach((card) => {
       card.setAttribute("aria-selected", String(card.dataset.id === id));
@@ -2991,14 +3041,9 @@ if (!hit || !hit.href) return label;
     const summaryText = (inEnglish() && PingonI18n.person(p.id, "summary")) || readableLabel(String(p.summary || tr("Les actes sont cités plus bas.")));
 
     drawer.innerHTML = `
+      ${drawerCloseHtml()}
       <h2>${escapeHtml(displayName(p))}</h2>
       ${occupation}
-      <div class="pill-list">
-        <span class="pill">${escapeHtml(branchOf(p.branch))}</span>
-        ${(p.tags || []).map((tag) => `<span class="pill">${escapeHtml(readableLabel(tag))}</span>`).join("")}
-        ${""}
-      </div>
-      ${armsDrawerHtml(p)}
       <p class="section-title">${escapeHtml(tr("Faits datés"))}</p>
       <table class="facts"><thead><tr><th>${escapeHtml(tr("Fait"))}</th><th>${escapeHtml(tr("Date"))}</th><th>${escapeHtml(tr("Lieu"))}</th><th>${escapeHtml(tr("Source"))}</th></tr></thead><tbody>${facts}</tbody></table>
       ${conflictHtml}
@@ -3029,6 +3074,11 @@ if (!hit || !hit.href) return label;
         <a class="btn btn-ghost" href="monographie.html#ponts-aranc">${escapeHtml(tr("La lignée d’Aranc"))}</a>
         <a class="btn btn-ghost" href="arbre.html?view=map#${escapeHtml(p.id)}">${escapeHtml(tr("Voir sur la carte"))}</a>
       </div>
+      <div class="pill-list">
+        <span class="pill">${escapeHtml(branchOf(p.branch))}</span>
+        ${(p.tags || []).map((tag) => `<span class="pill">${escapeHtml(readableLabel(tag))}</span>`).join("")}
+      </div>
+      ${armsDrawerHtml(p)}
     `;
     drawer.querySelectorAll("[data-goto]").forEach((btn) => {
       btn.addEventListener("click", () => {
@@ -3043,6 +3093,9 @@ if (!hit || !hit.href) return label;
         panTo(gid, Math.max(view.scale, 0.9));
       });
     });
+    bindDrawerChrome();
+    syncDrawerSheet(shouldOpenDrawerSheet(id, scrollDrawer, hashBeforeSelect));
+    drawer.scrollTop = 0;
     if (scrollDrawer) drawer.focus?.({ preventScroll: true });
     if (!syncingFromMap) {
       window.dispatchEvent(new CustomEvent("pingon-person-select", { detail: { id, source: "tree" } }));
@@ -3125,6 +3178,7 @@ if (!hit || !hit.href) return label;
         },
         selected: () => selectedId,
         clearSelection: (fromMap) => clearSelection(!!fromMap),
+        setDrawerOpen: (open) => syncDrawerSheet(!!open),
         clearTreeFocus,
         fit: () => fitIds(null, 0.95),
         fitIds: (ids, maxScale) => fitIds(ids, maxScale),
@@ -3249,6 +3303,21 @@ if (!hit || !hit.href) return label;
     timelineScale.addEventListener("input", () => applyTimelineScale(timelineScale.value, false));
     timelineScale.addEventListener("change", () => applyTimelineScale(timelineScale.value, true));
   }
+
+  window.addEventListener("resize", () => {
+    if (!drawer) return;
+    if (!stackedDrawer()) {
+      drawer.hidden = false;
+      drawer.classList.remove("is-open");
+      document.body.classList.remove("arbre-drawer-open");
+    } else {
+      syncDrawerSheet(drawerSheetOpen && !!selectedId);
+    }
+  });
+  document.addEventListener("keydown", (ev) => {
+    if (ev.key !== "Escape") return;
+    if (stackedDrawer() && drawerSheetOpen) clearSelection(false);
+  });
 
   window.addEventListener("hashchange", () => {
     const raw = location.hash.replace(/^#/, "");

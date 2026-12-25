@@ -310,9 +310,6 @@
         }${places.birth ? ` · ${escapeHtml(inEnglish() ? "born" : "né(e)")} ${escapeHtml(tr(places.birth))}` : ""}${
           places.death ? ` · † ${escapeHtml(tr(places.death))}` : ""
         }</p>
-        <div class="pill-list">
-          ${(p.tags || []).map((tag) => `<span class="pill">${escapeHtml(readableLabel(tag))}</span>`).join("")}
-        </div>
         <p class="section-title">${escapeHtml(tr("La personne"))}</p>
         ${summaryHtml(p)}
         ${eventHtml}
@@ -324,6 +321,9 @@
           <a class="btn" href="arbre.html#${escapeHtml(p.id)}">${escapeHtml(tr("Voir dans l’arbre"))}</a>
           <a class="btn btn-ghost" href="monographie.html">${escapeHtml(tr("Histoire"))}</a>
           <a class="btn btn-ghost" href="recherche.html?view=pieces">${escapeHtml(tr("Archive · Pièces"))}</a>
+        </div>
+        <div class="pill-list">
+          ${(p.tags || []).map((tag) => `<span class="pill">${escapeHtml(readableLabel(tag))}</span>`).join("")}
         </div>
       </article>
     `;

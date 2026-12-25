@@ -387,7 +387,7 @@
     state.selectedId = id;
     if (!(opts && opts.fromTree) && window.PingonTree && typeof PingonTree.select === "function") {
       PingonTree.select(id, { fromMap: true, highlight: true });
-    } else if (location.hash.replace(/^#/, "") !== id) {
+    } else if (location.hash.replace(/^#/, "") && location.hash.replace(/^#/, "") !== id) {
       history.replaceState(null, "", `${location.pathname}${location.search}#${id}`);
     }
     const drawer = document.getElementById("tree-drawer");
@@ -444,14 +444,33 @@
     const place = placeForNotice(id, notice);
     const placeLabel = place ? (inEnglish() ? place.labelEn || place.label : place.label) : "";
     drawer.innerHTML = `
+      <button type="button" class="tree-drawer-close" aria-label="${escapeHtml(tr("Fermer", "Close"))}">×</button>
       <h2>${escapeHtml(title)}</h2>
-      <div class="pill-list"><span class="pill">${escapeHtml(tr("Arbre du nom", "Name tree"))}</span></div>
       ${placeLabel ? `<p class="summary">${escapeHtml(placeLabel)}</p>` : ""}
       <p class="summary">${escapeHtml(summary)}</p>
       <div class="btn-row">
         <a class="btn" href="${escapeHtml(href)}">${escapeHtml(tr("Voir l’arbre du nom", "See the name tree"))}</a>
         <a class="btn btn-ghost" href="chapitres.html#arbre-du-nom">${escapeHtml(tr("Chapitres", "Chapters"))}</a>
-      </div>`;
+      </div>
+      <div class="pill-list"><span class="pill">${escapeHtml(tr("Arbre du nom", "Name tree"))}</span></div>`;
+    const closeBtn = drawer.querySelector(".tree-drawer-close");
+    if (closeBtn) {
+      closeBtn.addEventListener("click", (ev) => {
+        ev.preventDefault();
+        if (window.PingonTree && typeof PingonTree.clearSelection === "function") {
+          PingonTree.clearSelection(false);
+        } else {
+          drawer.classList.remove("is-open");
+          drawer.hidden = true;
+        }
+      });
+    }
+    if (window.PingonTree && typeof PingonTree.setDrawerOpen === "function") {
+      PingonTree.setDrawerOpen(true);
+    } else {
+      drawer.classList.add("is-open");
+      drawer.hidden = false;
+    }
     if (location.hash.replace(/^#/, "") !== `nom-${id}`) {
       history.replaceState(null, "", `${location.pathname}${location.search}#nom-${id}`);
     }
