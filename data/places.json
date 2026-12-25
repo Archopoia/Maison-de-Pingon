@@ -2,7 +2,7 @@
   "meta": {
     "title": "Lieux de la carte",
     "updated": "2026-12-24",
-    "people": 612,
+    "people": 616,
     "nameTree": 129,
     "unsupportedPeople": [],
     "unsupportedNameTree": [],
@@ -225,6 +225,27 @@
       "precision": "commune",
       "label": "Falletans",
       "labelEn": "Falletans"
+    },
+    "metz": {
+      "lat": 49.1193,
+      "lon": 6.1757,
+      "precision": "commune",
+      "label": "Metz",
+      "labelEn": "Metz"
+    },
+    "versailles": {
+      "lat": 48.8049,
+      "lon": 2.1204,
+      "precision": "commune",
+      "label": "Versailles",
+      "labelEn": "Versailles"
+    },
+    "port-marly": {
+      "lat": 48.89,
+      "lon": 2.11,
+      "precision": "commune",
+      "label": "Le Port-Marly",
+      "labelEn": "Le Port-Marly"
     },
     "menotey": {
       "lat": 47.155,
@@ -1608,6 +1629,13 @@
     "Paris": "paris",
     "Étrepigney": "etrepigney",
     "Falletans": "falletans",
+    "Falletans / Étrepigney": "falletans",
+    "Metz": "metz",
+    "Metz / Versailles": "metz",
+    "Metz / Paris": "metz",
+    "Versailles": "versailles",
+    "Le Port-Marly": "port-marly",
+    "Dôle / Écully / Le Port-Marly": "port-marly",
     "Menotey": "menotey",
     "Feillens": "feillens",
     "Moûtiers": "moutiers",
@@ -1967,14 +1995,54 @@
       "reason": "place : Falletans (Jura)"
     },
     "francoise-leschenard": {
-      "placeKey": "etrepigney",
-      "label": "Étrepigney",
-      "labelEn": "Étrepigney",
-      "lat": 47.157,
-      "lon": 5.678,
+      "placeKey": "falletans",
+      "label": "Falletans",
+      "labelEn": "Falletans",
+      "lat": 47.123,
+      "lon": 5.445,
       "precision": "commune",
       "from": "place",
       "reason": "place : Falletans / Étrepigney"
+    },
+    "philippe-eugene-metz": {
+      "placeKey": "versailles",
+      "label": "Versailles",
+      "labelEn": "Versailles",
+      "lat": 48.8049,
+      "lon": 2.1204,
+      "precision": "commune",
+      "from": "summary",
+      "reason": "summary : Versailles"
+    },
+    "barbe-bastien-metz": {
+      "placeKey": "metz",
+      "label": "Metz",
+      "labelEn": "Metz",
+      "lat": 49.1193,
+      "lon": 6.1757,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Metz / Versailles"
+    },
+    "nicolas-pingon-metz-1744": {
+      "placeKey": "metz",
+      "label": "Metz",
+      "labelEn": "Metz",
+      "lat": 49.1193,
+      "lon": 6.1757,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Metz / Paris"
+    },
+    "christine-pingon-metz-1753": {
+      "placeKey": "metz",
+      "label": "Metz",
+      "labelEn": "Metz",
+      "lat": 49.1193,
+      "lon": 6.1757,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Metz / Versailles"
     },
     "claude-antoine-1698": {
       "placeKey": "etrepigney",
@@ -3427,14 +3495,14 @@
       "reason": "place : Dôle"
     },
     "francoise-magdeleine-dole": {
-      "placeKey": "ecully",
-      "label": "Écully",
-      "labelEn": "Écully",
-      "lat": 45.7746,
-      "lon": 4.7775,
+      "placeKey": "port-marly",
+      "label": "Le Port-Marly",
+      "labelEn": "Le Port-Marly",
+      "lat": 48.89,
+      "lon": 2.11,
       "precision": "commune",
       "from": "place",
-      "reason": "place : Dôle / Écully"
+      "reason": "place : Dôle / Écully / Le Port-Marly"
     },
     "jouffroy-abbans": {
       "placeKey": "paris",

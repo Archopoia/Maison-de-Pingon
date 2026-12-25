@@ -7,7 +7,11 @@ Mise à jour : 25 décembre 2026.
 | Élément | Source | Statut |
 |---------|--------|--------|
 | Claude-Antoine, né en 1698 à Étrepigney, fils de Jean-Baptiste de Pingon et de Françoise Leschenard | Inventaire des Archives du Rhône, cote **1E2328** (extrait baptistaire) | Citation d’inventaire. L’acte est à colliger aux Archives du Jura |
-| Jean-Baptiste, mort à Falletans le 25 janvier 1729, âgé de 70 ans, dit originaire du Bugey | Ain Bugey Histoire, d’après le registre de Falletans ; [Archives du Jura](https://archives39.fr/ark:/36595/dxz9p12rts76/ef812478-b632-42e5-b44c-904d697c427c) | La page est lue. L’acte lui-même n’a pas été relu dans la visionneuse |
+| Jean-Baptiste, mort à Falletans le 25 janvier 1729, âgé d’environ 70 ans, dit originel du Bugey | Scan des Archives du Jura, 5E598/2, vue 93 ; [notice](https://archives39.fr/ark:/36595/dxz9p12rts76/ef812478-b632-42e5-b44c-904d697c427c). Ain Bugey Histoire imprime originaire du Bugey | Acte relu sur le scan |
+| Philippe-Eugène, fils de Jean-Baptiste et de Françoise Leschenard, marié à Metz le 12 février 1737 | AM Metz GG 126, vue 552 ; AD Moselle 9NUM/5E322/4, p. 90 | Acte relu sur la copie départementale |
+| Claude-Antoine, marié à Dole le 19 février 1754 | AD Jura, GG 99 | Acte relu sur le scan |
+| Françoise-Magdeleine, mariée à Écully le 10 mai 1783, fille de feu Claude-Antoine | AD Rhône 81GG2 | Acte relu sur le scan. L’acte n’écrit pas de Vallier |
+| « Pingon de Vallier », alliances de Jouffroy, branche d’Abbans | Lurion, 1890, p. 416 | Page relue sur Gallica. Pas d’article Pingon dans le nobiliaire |
 | Postérité de François d’Aranc, « subsiste encore à Dôle » | Arrêt de Turin, 19 janvier 1779 | Histoire de la cadette |
 | Augustin Charles, Françoise Magdalaine, Anne Philippine Augustine, natifs de Dôle | Supplique du **10 avril 1779** (même PDF que l’arrêt) | Identités à retrouver dans l’état civil de Dole |
 | Généalogie de Dôle, « fondatrice de la chapelle d’Aranc » | Inventaire 1E2328 | Pièce physique non lue |
@@ -27,7 +31,7 @@ Aucun lien de père à fils entre les Pigoz d’Aranc et Dôle, ou François en 
 
 ## Origine bugiste, fin du XVIIe siècle
 
-Ain Bugey Histoire lit, dans l’acte de sépulture de Falletans du 25 janvier 1729, que Jean-Baptiste Pingon, âgé de 70 ans, est originaire du Bugey. La cadette de Dôle passe ainsi du Bugey en Franche-Comté à la fin du XVIIe siècle. Note : [`ain-bugey-pingon-1687-1729-1781.md`](ain-bugey-pingon-1687-1729-1781.md).
+L’acte de sépulture de Falletans du 25 janvier 1729 dit Jean-Baptiste Pingon originel du Bugey, âgé d’environ soixante-dix ans. Ain Bugey Histoire imprime originaire du Bugey. La cadette de Dôle passe ainsi du Bugey en Franche-Comté à la fin du XVIIe siècle. Notes : [`ain-bugey-pingon-1687-1729-1781.md`](ain-bugey-pingon-1687-1729-1781.md) et [`falletans-metz-lurion-2026-12-25.md`](falletans-metz-lurion-2026-12-25.md).
 
 ## Salle suivante
 

@@ -52,7 +52,13 @@
       "Cartulaire de Conques : Bego abbé 852, Grimoardus de Pigon, Begonem",
       "Généalogie de la Maison de Picon (ms. 1698-1700) : Nicolas Piconis / Andrezel",
       "DHS Begnins : nobles de Begnins, vassaux des Prangins",
-      "Name-links findings 22 XII 2026 : pieces/sources/name-links-2026-12-22/findings.md"
+      "Name-links findings 22 XII 2026 : pieces/sources/name-links-2026-12-22/findings.md",
+      "AD Jura 5E598/2, Falletans, sépulture de Jean-Baptiste, 25 janvier 1729",
+      "AM Metz GG 126 / AD Moselle 9NUM/5E322/4, mariage de Philippe-Eugène et Barbe Bastien, 12 février 1737",
+      "AD Moselle 9NUM/5E327/6, sépulture de Philippe-Eugène, 17 janvier 1773",
+      "AD Jura GG 99, Dole, mariage de Claude-Antoine, 19 février 1754",
+      "AD Rhône 81GG2, Écully, mariage de Françoise-Magdeleine, 10 mai 1783",
+      "Lurion, Nobiliaire de Franche-Comté, 1890, p. 416, Pingon de Vallier"
     ],
     "linkStatuses": [
       {
@@ -76,7 +82,7 @@
         "draw": "dashed"
       }
     ],
-    "peopleCount": 612
+    "peopleCount": 616
   },
   "branches": [
     {
@@ -101,7 +107,7 @@
       "id": "dole",
       "label": "Cadette Franche-Comté (Dôle / Étrepigney)",
       "color": "#7a4558",
-      "note": "L’arrêt de 1779 dit que la postérité de François d’Aranc « subsiste encore à Dôle ». La cote 1E2328 a le baptême de Claude-Antoine, né en 1698 à Étrepigney (Jura, arrondissement de Dole). Jean-Baptiste, son père, meurt à Falletans le 25 janvier 1729, et l’acte le dit originaire du Bugey. La ligne vivante d’Aranc porte le même nom au village."
+      "note": "L’arrêt de 1779 dit que la postérité de François d’Aranc « subsiste encore à Dôle ». La cote 1E2328 a le baptême de Claude-Antoine, né en 1698 à Étrepigney (Jura, arrondissement de Dole). Jean-Baptiste, son père, meurt à Falletans le 25 janvier 1729 ; l’acte le dit originel du Bugey. Philippe-Eugène, fils de Jean-Baptiste et de Françoise Leschenard, épouse Barbe Bastien à Metz le 12 février 1737. La ligne vivante d’Aranc porte le même nom au village."
     },
     {
       "id": "aranc",
@@ -972,20 +978,22 @@
       "birth": "vers 1659",
       "death": "1729-01-25",
       "dateDisplay": "† 25 janvier 1729",
-      "dateNote": "Mort à Falletans le 25 janvier 1729, âgé de 70 ans. L’acte le dit originaire du Bugey. Père de Claude-Antoine, baptisé en 1698 à Étrepigney.",
+      "dateNote": "Né vers 1659, d’après l’âge d’environ soixante-dix ans. Mort à Falletans le 25 janvier 1729. L’acte le dit originel du Bugey. Père de Claude-Antoine, baptisé en 1698 à Étrepigney, et de Philippe-Eugène, marié à Metz en 1737.",
       "layoutYear": 1670,
       "place": "Falletans (Jura)",
       "sex": "M",
       "branch": "dole",
-      "occupation": "Originaire du Bugey ; père de Claude-Antoine",
-      "summary": "Jean-Baptiste de Pingon, époux de Françoise Leschenard, est le père de Claude-Antoine, baptisé en 1698 à Étrepigney. L’extrait baptistaire, conservé aux Archives du Rhône sous la cote 1E2328, est l’ancre documentaire de la cadette de Franche-Comté et de Dôle que reconnaît l’arrêt de 1779. Il meurt à Falletans, dans le Jura, le 25 janvier 1729, âgé de soixante-dix ans. Ain Bugey Histoire rapporte que son acte de sépulture le dit originaire du Bugey : la cadette de Dôle passe ainsi du Bugey en Franche-Comté à la fin du XVIIe siècle. De lui et de Françoise descendent les trois suppliants de 1779, Augustin-Charles, Françoise-Magdeleine et Anne-Philippe-Augustine, reconnus descendants d’Antoine d’Aranc, marié en 1437.",
+      "occupation": "Originel du Bugey ; père de Claude-Antoine et de Philippe-Eugène",
+      "summary": "Jean-Baptiste de Pingon, époux de Françoise Leschenard, est le père de Claude-Antoine, baptisé en 1698 à Étrepigney, et de Philippe-Eugène, marié à Metz le 12 février 1737. L’extrait baptistaire de Claude-Antoine, conservé aux Archives du Rhône sous la cote 1E2328, est l’ancre documentaire de la cadette de Franche-Comté et de Dôle que reconnaît l’arrêt de 1779. Jean-Baptiste meurt à Falletans, dans le Jura, le 25 janvier 1729, âgé d’environ soixante-dix ans. L’acte de sépulture, Archives du Jura, cote 5E598/2, vue 93, le dit originel du Bugey et demeurant à Falletans. Ain Bugey Histoire imprime originaire du Bugey. Le mariage de Metz nomme les défunts Jean-Baptiste Pingon et Françoise Leschenard. De Jean-Baptiste et de Françoise descendent les trois suppliants de 1779, Augustin-Charles, Françoise-Magdeleine et Anne-Philippe-Augustine.",
       "tags": [
         "1698",
         "1729",
         "Falletans",
         "Étrepigney",
         "Dôle",
+        "Metz",
         "1E2328",
+        "5E598/2",
         "Bugey"
       ],
       "parents": [],
@@ -993,18 +1001,24 @@
         "francoise-leschenard"
       ],
       "children": [
-        "claude-antoine-1698"
+        "claude-antoine-1698",
+        "philippe-eugene-metz"
       ],
       "sources": [
         "AD Rhône 1E2328 inventaire",
+        {
+          "label": "Archives du Jura, Falletans, BMS 1706–1736, 5E598/2, vue 93",
+          "url": "https://archives39.fr/ark:/36595/dxz9p12rts76/ef812478-b632-42e5-b44c-904d697c427c"
+        },
         {
           "label": "Ain Bugey Histoire, Jean-Baptiste mort à Falletans le 25 janvier 1729",
           "url": "https://ain-bugey-histoire.com/genealogie-ain-bugey-famille/bourgeoisie-noblesse/240-la-famille-pingon"
         },
         {
-          "label": "Archives du Jura, Falletans, BMS 1706–1736, 5E598/2",
-          "url": "https://archives39.fr/ark:/36595/dxz9p12rts76/ef812478-b632-42e5-b44c-904d697c427c"
-        }
+          "label": "Archives municipales de Metz, GG 126, mariage de Philippe-Eugène, 12 février 1737",
+          "url": "https://archives.metz.fr/4DCGI/WEB_RegistreVisuImgAppelExterne/84261_GG126/ILUMP999"
+        },
+        "AD Moselle 9NUM/5E322/4, p. 90"
       ],
       "parentLinks": [],
       "arms": [
@@ -1016,27 +1030,35 @@
       "given": "Françoise",
       "family": "Leschenard",
       "birth": "",
-      "death": "",
-      "dateDisplay": "fl. 1698",
-      "dateNote": "Mère du baptême de 1698. Épouse de Jean-Baptiste, mort à Falletans en 1729.",
+      "death": "avant le 12 février 1737",
+      "dateDisplay": "† avant le 12 février 1737",
+      "dateNote": "Mère du baptême de 1698. Épouse de Jean-Baptiste, mort à Falletans en 1729. Le mariage de Metz du 12 février 1737 la dit déjà défunte.",
       "layoutYear": 1670,
       "place": "Falletans / Étrepigney",
       "sex": "F",
       "branch": "dole",
       "occupation": "",
-      "summary": "Françoise Leschenard est l’épouse de Jean-Baptiste de Pingon et la mère de Claude-Antoine, baptisé en 1698 à Étrepigney, de qui descendent les suppliants de Dôle reconnus en 1779. Ain Bugey Histoire dit que les enfants nés de cette union forment l’ensemble des Pingon du Jura. Jean-Baptiste meurt à Falletans le 25 janvier 1729.",
+      "summary": "Françoise Leschenard est l’épouse de Jean-Baptiste de Pingon, la mère de Claude-Antoine, baptisé en 1698 à Étrepigney, et la mère de Philippe-Eugène, marié à Metz le 12 février 1737. L’acte de Metz la nomme parmi les défunts, avec Jean-Baptiste. Ain Bugey Histoire dit que les enfants nés de cette union forment l’ensemble des Pingon du Jura. Jean-Baptiste meurt à Falletans le 25 janvier 1729.",
       "tags": [
-        "1698"
+        "1698",
+        "1737",
+        "Metz"
       ],
       "parents": [],
       "spouses": [
         "jean-baptiste-etrepigney"
       ],
       "children": [
-        "claude-antoine-1698"
+        "claude-antoine-1698",
+        "philippe-eugene-metz"
       ],
       "sources": [
         "AD Rhône 1E2328 inventaire",
+        {
+          "label": "Archives municipales de Metz, GG 126, mariage de Philippe-Eugène, 12 février 1737",
+          "url": "https://archives.metz.fr/4DCGI/WEB_RegistreVisuImgAppelExterne/84261_GG126/ILUMP999"
+        },
+        "AD Moselle 9NUM/5E322/4, p. 90",
         {
           "label": "Ain Bugey Histoire, la famille Pingon",
           "url": "https://ain-bugey-histoire.com/genealogie-ain-bugey-famille/bourgeoisie-noblesse/240-la-famille-pingon"
@@ -1045,20 +1067,231 @@
       "parentLinks": []
     },
     {
+      "id": "philippe-eugene-metz",
+      "given": "Philippe-Eugène",
+      "family": "Pingon",
+      "particle": "de",
+      "birth": "vers 1710",
+      "death": "1773-01-16",
+      "dateDisplay": "† 16 janvier 1773",
+      "dateNote": "Né vers 1710. Marié à Metz le 12 février 1737. Mort le 16 janvier 1773 ; enterré le 17 janvier 1773 à Metz, paroisse Saint-Victor. L’âge porté sur la sépulture a la fin du mot dans le pli.",
+      "layoutYear": 1737,
+      "place": "Metz",
+      "sex": "M",
+      "branch": "dole",
+      "occupation": "Ancien soldat au régiment de Navarre ; bourgeois de Metz",
+      "summary": "Philippe-Eugène de Pingon, fils de Jean-Baptiste et de Françoise Leschenard, épouse Barbe Bastien le 12 février 1737 à Metz, paroisse Saint-Martin. L’acte, Archives municipales de Metz, GG 126, vue 552, et Archives de la Moselle, 9NUM/5E322/4, page 90, le dit cy-devant soldat au régiment de Navarre, fils des défunts Jean-Baptiste Pingon et Françoise Leschenard. Le congé absolu est daté du 4 octobre 1736 et vu par M. de Rochecolombe, brigadier des armées du Roi. Les certificats du 11 janvier sont légalisés par l’archidiacre de Besançon le 19 janvier. Il meurt le 16 janvier 1773 et il est enterré le 17 janvier à Metz, paroisse Saint-Victor ; l’acte le dit bourgeois de Metz, époux de Barbe Bastien. Ain Bugey Histoire compte treize enfants nés à Metz entre 1737 et 1756. Deux d’entre eux ont leur fiche : Nicolas, né en 1744, et Christine, née en 1753. Plusieurs de ces enfants s’établissent ensuite à Paris et à Versailles.",
+      "tags": [
+        "1737",
+        "1773",
+        "Metz",
+        "Navarre",
+        "GG 126",
+        "Saint-Martin",
+        "Saint-Victor"
+      ],
+      "parents": [
+        "jean-baptiste-etrepigney",
+        "francoise-leschenard"
+      ],
+      "spouses": [
+        "barbe-bastien-metz"
+      ],
+      "children": [
+        "nicolas-pingon-metz-1744",
+        "christine-pingon-metz-1753"
+      ],
+      "sources": [
+        {
+          "label": "Archives municipales de Metz, Saint-Martin, GG 126, vue 552, mariage du 12 février 1737",
+          "url": "https://archives.metz.fr/4DCGI/WEB_RegistreVisuImgAppelExterne/84261_GG126/ILUMP999"
+        },
+        "AD Moselle 9NUM/5E322/4, p. 90",
+        "AM Metz, Saint-Victor, GG 200, p. 422",
+        "AD Moselle 9NUM/5E327/6, p. 383",
+        {
+          "label": "Ain Bugey Histoire, Philippe-Eugène à Metz",
+          "url": "https://ain-bugey-histoire.com/genealogie-ain-bugey-famille/bourgeoisie-noblesse/240-la-famille-pingon"
+        }
+      ],
+      "parentLinks": [
+        {
+          "id": "jean-baptiste-etrepigney",
+          "status": "acte",
+          "source": "Metz, Saint-Martin, 12 février 1737 : fils des défunts Jean-Baptiste Pingon et Françoise Leschenard"
+        },
+        {
+          "id": "francoise-leschenard",
+          "status": "acte",
+          "source": "Metz, Saint-Martin, 12 février 1737 : fils des défunts Jean-Baptiste Pingon et Françoise Leschenard"
+        }
+      ],
+      "arms": [
+        "pingon-pleines"
+      ]
+    },
+    {
+      "id": "barbe-bastien-metz",
+      "given": "Barbe",
+      "family": "Bastien",
+      "particle": "",
+      "birth": "vers 1711",
+      "death": "1793-08-11",
+      "dateDisplay": "† 11 août 1793",
+      "dateNote": "Née vers 1711. Mariée à Metz le 12 février 1737. Morte le 11 août 1793 à Versailles, 37 rue Jean-Jacques-Rousseau, chez sa fille Christine. L’acte de décès de Versailles n’a pas été rouvert dans cette passe.",
+      "layoutYear": 1737,
+      "place": "Metz / Versailles",
+      "sex": "F",
+      "branch": "dole",
+      "occupation": "Épouse de Philippe-Eugène de Pingon",
+      "summary": "Marie-Barbe Bastien, dite Barbe, fille des défunts Nicolas Bastien et Catherine Dieudonné, épouse Philippe-Eugène de Pingon le 12 février 1737 à Metz, paroisse Saint-Martin. L’acte la dit de cette paroisse. Ain Bugey Histoire compte treize enfants nés de cette union à Metz, de 1737 à 1756. Elle meurt le 11 août 1793 à Versailles, 37 rue Jean-Jacques-Rousseau, au domicile de sa fille Christine.",
+      "tags": [
+        "1737",
+        "1793",
+        "Metz",
+        "Versailles"
+      ],
+      "parents": [],
+      "spouses": [
+        "philippe-eugene-metz"
+      ],
+      "children": [
+        "nicolas-pingon-metz-1744",
+        "christine-pingon-metz-1753"
+      ],
+      "sources": [
+        {
+          "label": "Archives municipales de Metz, Saint-Martin, GG 126, vue 552, mariage du 12 février 1737",
+          "url": "https://archives.metz.fr/4DCGI/WEB_RegistreVisuImgAppelExterne/84261_GG126/ILUMP999"
+        },
+        "AD Moselle 9NUM/5E322/4, p. 90",
+        {
+          "label": "Ain Bugey Histoire, la famille Pingon",
+          "url": "https://ain-bugey-histoire.com/genealogie-ain-bugey-famille/bourgeoisie-noblesse/240-la-famille-pingon"
+        }
+      ],
+      "parentLinks": []
+    },
+    {
+      "id": "nicolas-pingon-metz-1744",
+      "given": "Nicolas",
+      "family": "Pingon",
+      "particle": "de",
+      "birth": "1744-10-05",
+      "death": "1805-04-24",
+      "dateDisplay": "1744–1805",
+      "dateNote": "Né le 5 octobre 1744 à Metz. Contrat de mariage du 22 juin 1774 à Paris avec Hélène-Cécile Ravault. Mort le 24 avril 1805 à Paris, 3e arrondissement ancien. Ces actes n’ont pas été rouverts dans cette passe.",
+      "layoutYear": 1774,
+      "place": "Metz / Paris",
+      "sex": "M",
+      "branch": "dole",
+      "occupation": "Établi à Paris",
+      "summary": "Nicolas de Pingon naît le 5 octobre 1744 à Metz, fils de Philippe-Eugène et de Barbe Bastien. Le 22 juin 1774, un contrat de mariage est passé à Paris avec Hélène-Cécile Ravault : c’est le passage à Paris. Il meurt le 24 avril 1805 à Paris, dans le 3e arrondissement ancien. Les actes de baptême, de contrat et de décès n’ont pas été rouverts dans cette passe ; le lien de parenté est colligé.",
+      "tags": [
+        "1744",
+        "1774",
+        "1805",
+        "Metz",
+        "Paris"
+      ],
+      "parents": [
+        "philippe-eugene-metz",
+        "barbe-bastien-metz"
+      ],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Ain Bugey Histoire, enfants de Metz, Paris et Versailles",
+          "url": "https://ain-bugey-histoire.com/genealogie-ain-bugey-famille/bourgeoisie-noblesse/240-la-famille-pingon"
+        },
+        "Dossier du 25 décembre 2026 : naissance 5 octobre 1744, contrat 22 juin 1774, mort 24 avril 1805"
+      ],
+      "parentLinks": [
+        {
+          "id": "philippe-eugene-metz",
+          "status": "collige",
+          "source": "Dossier Metz : Nicolas, né le 5 octobre 1744, fils de Philippe-Eugène et de Barbe Bastien. Baptême non rouvert dans cette passe."
+        },
+        {
+          "id": "barbe-bastien-metz",
+          "status": "collige",
+          "source": "Dossier Metz : Nicolas, né le 5 octobre 1744, fils de Philippe-Eugène et de Barbe Bastien. Baptême non rouvert dans cette passe."
+        }
+      ],
+      "arms": [
+        "pingon-pleines"
+      ]
+    },
+    {
+      "id": "christine-pingon-metz-1753",
+      "given": "Christine",
+      "family": "Pingon",
+      "particle": "de",
+      "birth": "1753-03-12",
+      "death": "1832-03-17",
+      "dateDisplay": "1753–1832",
+      "dateNote": "Née le 12 mars 1753 à Metz. Mariée le 3 juillet 1776 à Versailles avec Charles-Joseph Hébert. Morte le 17 mars 1832 à Versailles. Sa mère meurt chez elle le 11 août 1793. Ces actes n’ont pas été rouverts dans cette passe.",
+      "layoutYear": 1776,
+      "place": "Metz / Versailles",
+      "sex": "F",
+      "branch": "dole",
+      "occupation": "Épouse de Charles-Joseph Hébert",
+      "summary": "Christine de Pingon naît le 12 mars 1753 à Metz, fille de Philippe-Eugène et de Barbe Bastien. Le 3 juillet 1776, elle épouse à Versailles Charles-Joseph Hébert. Sa mère, Barbe Bastien, meurt chez elle à Versailles, 37 rue Jean-Jacques-Rousseau, le 11 août 1793. Christine meurt le 17 mars 1832 à Versailles. Les actes de baptême, de mariage et de décès n’ont pas été rouverts dans cette passe ; le lien de parenté est colligé.",
+      "tags": [
+        "1753",
+        "1776",
+        "1793",
+        "1832",
+        "Metz",
+        "Versailles"
+      ],
+      "parents": [
+        "philippe-eugene-metz",
+        "barbe-bastien-metz"
+      ],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Ain Bugey Histoire, enfants de Metz, Paris et Versailles",
+          "url": "https://ain-bugey-histoire.com/genealogie-ain-bugey-famille/bourgeoisie-noblesse/240-la-famille-pingon"
+        },
+        "Dossier du 25 décembre 2026 : naissance 12 mars 1753, mariage 3 juillet 1776, mort 17 mars 1832"
+      ],
+      "parentLinks": [
+        {
+          "id": "philippe-eugene-metz",
+          "status": "collige",
+          "source": "Dossier Metz : Christine, née le 12 mars 1753, fille de Philippe-Eugène et de Barbe Bastien. Baptême non rouvert dans cette passe."
+        },
+        {
+          "id": "barbe-bastien-metz",
+          "status": "collige",
+          "source": "Dossier Metz : Christine, née le 12 mars 1753, fille de Philippe-Eugène et de Barbe Bastien. Baptême non rouvert dans cette passe."
+        }
+      ],
+      "arms": [
+        "pingon-pleines"
+      ]
+    },
+    {
       "id": "claude-antoine-1698",
       "given": "Claude-Antoine",
       "family": "Pingon",
       "particle": "de",
       "birth": "1698",
-      "death": "",
+      "death": "avant le 10 mai 1783",
       "place": "Étrepigney (Jura)",
       "sex": "M",
       "branch": "dole",
-      "occupation": "Ancre baptismaire de la cadette de Dôle (Étrepigney)",
-      "summary": "Claude-Antoine de Pingon est baptisé en 1698 à Étrepigney par le curé du lieu. Fils de Jean-Baptiste et de Françoise Leschenard, il a son extrait de baptême dans les titres de la famille, sous la cote 1E2328. Son père, originaire du Bugey, meurt à Falletans le 25 janvier 1729. De l’union de Claude-Antoine avec Anne-Josèphe de Biétrix naissent Augustin-Charles, Françoise-Magdeleine et Anne-Philippe-Augustine, les suppliants de Dôle que l’arrêt de 1779 reconnaît.",
+      "occupation": "Chevalier ; ancre baptismaire de la cadette de Dôle (Étrepigney)",
+      "summary": "Claude-Antoine de Pingon est baptisé en 1698 à Étrepigney par le curé du lieu. Fils de Jean-Baptiste et de Françoise Leschenard, il a son extrait de baptême dans les titres de la famille, sous la cote 1E2328. Son père meurt à Falletans le 25 janvier 1729. Le 19 février 1754, à Dole, il épouse Anne-Josèphe de Biétrix ; l’acte, Archives du Jura, GG 99, le nomme fils de Jean-Baptiste et de Françoise. De cette union naissent Augustin-Charles, Françoise-Magdeleine et Anne-Philippe-Augustine, les suppliants de Dôle que l’arrêt de 1779 reconnaît. Le 10 mai 1783, l’acte d’Écully dit Françoise-Magdeleine fille de feu messire Claude-Antoine de Pingon, chevalier.",
       "tags": [
         "1698",
+        "1754",
         "Étrepigney",
+        "Dôle",
         "cadette Dôle"
       ],
       "parents": [
@@ -1074,7 +1307,15 @@
         "anne-philippe-augustine-dole"
       ],
       "sources": [
-        "AD Rhône 1E2328 inventaire"
+        "AD Rhône 1E2328 inventaire",
+        {
+          "label": "Archives du Jura, Dole, GG 99, mariage du 19 février 1754",
+          "url": "https://archives39.fr/ark:/36595/fnb84wht2j3v/c9478076-55a7-469f-8597-c0979ba75b32"
+        },
+        {
+          "label": "Archives du Rhône, Écully, 81GG2, mariage du 10 mai 1783",
+          "url": "https://archives.rhone.fr/ark:/28729/vbns98614chf/175a2ff1-a1b9-48f4-aa06-cb1b66846d3d"
+        }
       ],
       "parentLinks": [
         {
@@ -1090,7 +1331,9 @@
       ],
       "arms": [
         "pingon-pleines"
-      ]
+      ],
+      "dateDisplay": "marié le 19 février 1754",
+      "dateNote": "Baptisé en 1698 à Étrepigney. Marié à Dole le 19 février 1754 avec Anne-Josèphe de Biétrix. L’acte d’Écully du 10 mai 1783 le dit déjà feu. Aucune pièce relue ici ne donne l’année 1776."
     },
     {
       "id": "claude-benoit-pere",
@@ -8725,16 +8968,19 @@
       "particle": "de",
       "birth": "",
       "death": "1829",
-      "place": "Dôle / Écully",
+      "place": "Dôle / Écully / Le Port-Marly",
       "sex": "F",
       "branch": "dole",
-      "occupation": "Épouse de Jouffroy d’Abbans",
-      "summary": "Fille de Claude-Antoine de Pingon et d’Anne-Josèphe de Biétrix, Françoise-Magdeleine habite Dôle avec son frère Augustin-Charles et sa sœur Anne-Philippe-Augustine ; l’arrêt de 1779, à la page 56, les nomme ensemble. Le 10 mai 1783, à Écully, elle épouse Claude-François-Dorothée, marquis de Jouffroy d’Abbans, l’inventeur des premiers bateaux à vapeur. Elle meurt en 1829.",
+      "occupation": "Épouse de Jouffroy d’Abbans ; Pingon de Vallier chez Lurion",
+      "summary": "Fille de Claude-Antoine de Pingon et d’Anne-Josèphe de Biétrix, Françoise-Magdeleine habite Dôle avec son frère Augustin-Charles et sa sœur Anne-Philippe-Augustine ; l’arrêt de 1779, à la page 56, les nomme ensemble. Le 10 mai 1783, à Écully, elle épouse Claude-François-Dorothée, marquis de Jouffroy d’Abbans, l’inventeur du Pyroscaphe. L’acte, Archives du Rhône, 81GG2, la nomme Françoise-Magdeleine de Pingon, fille de feu messire Claude-Antoine de Pingon, chevalier, et de dame Anne-Josèphe de Biétrix. L’acte ne porte pas l’épithète de Vallier. Roger de Lurion, Nobiliaire de Franche-Comté, 1890, n’a pas d’article Pingon : la page 627 s’achève sur Du Pin, et la page 628 ouvre De Plaine. La page 416, dans les alliances de la branche d’Abbans de Jouffroy, cite pourtant Pingon de Vallier. Jougla de Morénas écrit aussi Pingon de Vallier ; on lit encore Pingon du Valier. L’origine de cette épithète n’est pas établie par l’acte d’Écully. Elle meurt en 1829 à Le Port-Marly.",
       "tags": [
         "1779",
         "1783",
         "Écully",
-        "1829"
+        "1829",
+        "Le Port-Marly",
+        "Pingon de Vallier",
+        "Lurion"
       ],
       "parents": [
         "claude-antoine-1698",
@@ -8749,19 +8995,27 @@
       ],
       "sources": [
         "Arrêt de Turin, 19 janvier 1779, p. 56",
+        {
+          "label": "Archives du Rhône, Écully, 81GG2, mariage du 10 mai 1783",
+          "url": "https://archives.rhone.fr/ark:/28729/vbns98614chf/175a2ff1-a1b9-48f4-aa06-cb1b66846d3d"
+        },
+        {
+          "label": "Lurion, Nobiliaire de Franche-Comté, 1890, p. 416, Pingon de Vallier",
+          "url": "https://gallica.bnf.fr/ark:/12148/bpt6k3147037/f446.image"
+        },
         "Écully, Maison des Lions",
         "Wikipédia, Écully"
       ],
       "parentLinks": [
         {
           "id": "claude-antoine-1698",
-          "status": "tradition",
-          "source": "Arrêt de 1779, p. 56. Mariage à Écully, Maison des Lions, le 10 mai 1783."
+          "status": "acte",
+          "source": "Écully, 10 mai 1783, AD Rhône 81GG2 : fille de feu messire Claude-Antoine de Pingon, chevalier"
         },
         {
           "id": "anne-josephe-bietrix",
-          "status": "tradition",
-          "source": "Arrêt de 1779, p. 56. Mariage à Écully, Maison des Lions, le 10 mai 1783."
+          "status": "acte",
+          "source": "Écully, 10 mai 1783, AD Rhône 81GG2 : fille de dame Anne-Josèphe de Biétrix, présente à l’acte"
         }
       ],
       "id": "francoise-magdeleine-dole",
@@ -25409,6 +25663,30 @@
       "joseph-1649": {
         "death": "22 VI 1687",
         "note": "Ain Bugey Histoire, d’après les registres de sépulture d’Aranc : Joseph, mort le 22 juin 1687, premier Pingon enseveli dans la chapelle Saint-Michel."
+      },
+      "jean-baptiste-etrepigney": {
+        "death": "25 I 1729",
+        "note": "AD Jura 5E598/2, vue 93 : mort à Falletans le 25 janvier 1729, originel du Bugey."
+      },
+      "philippe-eugene-metz": {
+        "death": "16 I 1773",
+        "note": "AD Moselle 9NUM/5E327/6, p. 383 : enterré le 17 janvier 1773, mort de la veille. AM Metz GG 200, p. 422."
+      },
+      "barbe-bastien-metz": {
+        "death": "11 VIII 1793",
+        "note": "Dossier : morte à Versailles le 11 août 1793. Acte non rouvert dans cette passe."
+      },
+      "nicolas-pingon-metz-1744": {
+        "death": "24 IV 1805",
+        "note": "Dossier : mort à Paris le 24 avril 1805. Acte non rouvert dans cette passe."
+      },
+      "christine-pingon-metz-1753": {
+        "death": "17 III 1832",
+        "note": "Dossier : morte à Versailles le 17 mars 1832. Acte non rouvert dans cette passe."
+      },
+      "claude-antoine-1698": {
+        "death": "avant le 10 V 1783",
+        "note": "AD Rhône 81GG2 : le 10 mai 1783, Françoise-Magdeleine est fille de feu Claude-Antoine. Aucune pièce relue ici ne donne 1776."
       }
     },
     "places": {
@@ -25435,7 +25713,7 @@
       },
       "claude-antoine-1698": {
         "birth": "Étrepigney (baptême)",
-        "source": "Archives du Jura, baptême d’Étrepigney"
+        "source": "AD Rhône 1E2328 ; mariage Dole GG 99, 19 février 1754"
       },
       "aime-vincent": {
         "birth": "château de la Feuillasse (Gex), lieu dit",
@@ -25449,6 +25727,32 @@
       "ayme": {
         "death": "inhumé à Cusy",
         "source": "monographie.html#savoy"
+      },
+      "jean-baptiste-etrepigney": {
+        "death": "Falletans",
+        "source": "AD Jura 5E598/2, vue 93, 25 janvier 1729"
+      },
+      "philippe-eugene-metz": {
+        "death": "Metz",
+        "source": "AD Moselle 9NUM/5E327/6, p. 383"
+      },
+      "barbe-bastien-metz": {
+        "death": "Versailles",
+        "source": "Dossier du 25 décembre 2026 ; acte de Versailles non rouvert"
+      },
+      "nicolas-pingon-metz-1744": {
+        "birth": "Metz",
+        "death": "Paris",
+        "source": "Dossier du 25 décembre 2026 ; actes non rouverts"
+      },
+      "christine-pingon-metz-1753": {
+        "birth": "Metz",
+        "death": "Versailles",
+        "source": "Dossier du 25 décembre 2026 ; actes non rouverts"
+      },
+      "francoise-magdeleine-dole": {
+        "death": "Le Port-Marly",
+        "source": "Dossier du 25 décembre 2026"
       }
     },
     "unions": [
@@ -25980,6 +26284,55 @@
           "place": "",
           "source": "Wikipédia : Aymé et Suzanne de Montmayeur",
           "note": "Date absente."
+        }
+      ],
+      "philippe-eugene-metz": [
+        {
+          "date": "12 II 1737",
+          "spouse": "Barbe Bastien",
+          "place": "Metz, Saint-Martin",
+          "source": "AM Metz GG 126, vue 552 ; AD Moselle 9NUM/5E322/4, p. 90"
+        }
+      ],
+      "barbe-bastien-metz": [
+        {
+          "date": "12 II 1737",
+          "spouse": "Philippe-Eugène de Pingon",
+          "place": "Metz, Saint-Martin",
+          "source": "AM Metz GG 126, vue 552 ; AD Moselle 9NUM/5E322/4, p. 90"
+        }
+      ],
+      "claude-antoine-1698": [
+        {
+          "date": "19 II 1754",
+          "spouse": "Anne-Josèphe de Biétrix",
+          "place": "Dole",
+          "source": "AD Jura, Dole, GG 99"
+        }
+      ],
+      "francoise-magdeleine-dole": [
+        {
+          "date": "10 V 1783",
+          "spouse": "Claude-François-Dorothée de Jouffroy d’Abbans",
+          "place": "Écully",
+          "source": "AD Rhône 81GG2"
+        }
+      ],
+      "christine-pingon-metz-1753": [
+        {
+          "date": "3 VII 1776",
+          "spouse": "Charles-Joseph Hébert",
+          "place": "Versailles",
+          "source": "Dossier du 25 décembre 2026 ; acte non rouvert"
+        }
+      ],
+      "nicolas-pingon-metz-1744": [
+        {
+          "date": "22 VI 1774",
+          "spouse": "Hélène-Cécile Ravault",
+          "place": "Paris",
+          "source": "Dossier du 25 décembre 2026 ; contrat non rouvert",
+          "note": "Contrat de mariage."
         }
       ]
     },
@@ -26524,7 +26877,7 @@
       "insert": false,
       "status": "tradition",
       "layoutYear": 1540,
-      "source": "D’Antoine, marié en 1437 à Jeanne de Lyobard, à Jean, père de Jean-Antoine, la cadette d’Aranc continue. Le 7 décembre 1307, Humbert, chanoine de Saint-Paul de Lyon, est déjà au pays de Rougemont et d’Aranc. Le mémoire de Cusy marie Pierre à Pernette d’Orlyé. Le 29 janvier 1457, Pierre donne à Michel, chapelain d’Aranc. Le 26 janvier 1635, trois Pingon tiennent le village : feu noble Claude, son fils noble Benoît, et messire Claude, voisin. Le 30 août 1655, la chapelle Saint-Michel est fondée par les aïeux de Claude François. Le 22 juin 1687, Joseph, fils de Jean-Antoine, est le premier Pingon enseveli dans cette chapelle. Le carton 1E2328 réunit le testament de 1424, la vente de 1635, le baptême de 1698, l’extrait d’Augustin en 1781, et la généalogie de Dôle, fondatrice de la chapelle. Jean-Baptiste, mort à Falletans en 1729, est dit originaire du Bugey. Le trait pointillé est celui de la continuité de la lignée. Les registres reprennent la ligne au mariage de 1644.",
+      "source": "D’Antoine, marié en 1437 à Jeanne de Lyobard, à Jean, père de Jean-Antoine, la cadette d’Aranc continue. Le 7 décembre 1307, Humbert, chanoine de Saint-Paul de Lyon, est déjà au pays de Rougemont et d’Aranc. Le mémoire de Cusy marie Pierre à Pernette d’Orlyé. Le 29 janvier 1457, Pierre donne à Michel, chapelain d’Aranc. Le 26 janvier 1635, trois Pingon tiennent le village : feu noble Claude, son fils noble Benoît, et messire Claude, voisin. Le 30 août 1655, la chapelle Saint-Michel est fondée par les aïeux de Claude François. Le 22 juin 1687, Joseph, fils de Jean-Antoine, est le premier Pingon enseveli dans cette chapelle. Le carton 1E2328 réunit le testament de 1424, la vente de 1635, le baptême de 1698, l’extrait d’Augustin en 1781, et la généalogie de Dôle, fondatrice de la chapelle. Jean-Baptiste, mort à Falletans en 1729, est dit originel du Bugey. Le trait pointillé est celui de la continuité de la lignée. Les registres reprennent la ligne au mariage de 1644.",
       "edgeLabel": ""
     },
     {
@@ -26536,7 +26889,7 @@
       "insert": false,
       "status": "arret",
       "layoutYear": 1560,
-      "source": "L’arrêt de 1779 dit que la postérité de François subsiste à Dôle. Jean-Baptiste est le père nommé au baptême de Claude-Antoine à Étrepigney en 1698. Il meurt à Falletans le 25 janvier 1729, et l’acte le dit originaire du Bugey."
+      "source": "L’arrêt de 1779 dit que la postérité de François subsiste à Dôle. Jean-Baptiste est le père nommé au baptême de Claude-Antoine à Étrepigney en 1698. Il meurt à Falletans le 25 janvier 1729, et l’acte le dit originel du Bugey."
     },
     {
       "id": "pont-a-claude",

@@ -18,9 +18,9 @@ Les registres paroissiaux d’Aranc conservés commencent en 1641-1643 : lots FR
 
 > « Une branche bugiste s'installe à Falletans commencée par Jean Baptiste PINGON. Il y décède le 25 janvier 1729 âgé de 70 ans et son acte de décès précise qu'il est originaire du Bugey. Les enfants nés de son union avec Françoise LESCHENARD forment l'ensemble des PINGON du Jura. »
 
-Lien donné par la page vers le registre : [Archives du Jura, Falletans](https://archives39.fr/ark:/36595/dxz9p12rts76/ef812478-b632-42e5-b44c-904d697c427c). La visionneuse n’a pas livré le texte de l’acte dans cette passe. La mention « originaire du Bugey » est celle qu’imprime Ain Bugey Histoire.
+Lien donné par la page vers le registre : [Archives du Jura, Falletans](https://archives39.fr/ark:/36595/dxz9p12rts76/ef812478-b632-42e5-b44c-904d697c427c). L’acte a ensuite été relu sur le scan, cote 5E598/2, vue 93 : il écrit « originel du Bugey », le 25 janvier 1729, âgé d’environ soixante-dix ans. Ain Bugey Histoire imprime « originaire du Bugey ». Note de relecture : [`falletans-metz-lurion-2026-12-25.md`](falletans-metz-lurion-2026-12-25.md).
 
-La même page nomme ensuite un fils, Philippe Eugène, établi à Metz en 1737 avec Barbe Bastien. Ces deux personnes ne sont pas ajoutées au corpus public dans cette passe.
+La même page nomme ensuite un fils, Philippe Eugène, établi à Metz en 1737 avec Barbe Bastien. Le mariage du 12 février 1737 a été relu sur la copie des Archives de la Moselle, 9NUM/5E322/4, page 90. Philippe-Eugène, Barbe Bastien, Nicolas et Christine sont dans le corpus public.
 
 ## Augustin, chanoine de Lagnieu
 
