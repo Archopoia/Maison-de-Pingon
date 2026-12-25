@@ -144,9 +144,31 @@
     },
     { id: "aix", label: "Aix", branches: ["savoy-tradition"] },
     { id: "savoie", label: "Savoie", branches: ["savoy"] },
+    { id: "cusy", label: "Cusy", branches: [], cusy: true },
     { id: "aranc", label: "Aranc", branches: ["aranc-medieval", "aranc", "collateral"] },
     { id: "dole", label: "Dôle", branches: ["dole"] },
     { id: "pignone", label: "Pignone", branches: ["pignone-del-carretto"] },
+  ];
+
+  /** Name parallels start dimmed; the house chips start lit. */
+  const DEFAULT_OFF_GROUPS = new Set(["begnins", "begon", "picon", "pignone"]);
+
+  /** Cadet branch written on the Cusy memoir, folios 183r and 183v. */
+  const CUSY_MEMOIR_IDS = [
+    "pierre-chambellan-1488",
+    "aymee-mestral",
+    "edouard-pingon",
+    "marie-motte-curtilles",
+    "pierre-fils-edouard",
+    "jeannette-pingon-chabert",
+    "charles-chabert",
+    "n-bonivard",
+    "jean-fils-edouard",
+    "antoine-pavie",
+    "augustin-mestral-1537",
+    "perrine-galoise",
+    "anthoine-milliaret",
+    "janus-milliaret",
   ];
 
   const MERGED = {
@@ -167,6 +189,9 @@
   let bridgeById = {};
   /** @type {Set<string>} */
   let activeBranches = new Set();
+  let cusyOn = true;
+  /** @type {Set<string>} */
+  let cusyMembers = new Set();
   /** @type {Set<string>} */
   let focusSet = new Set();
   let selectedId = null;
@@ -525,7 +550,7 @@
 
   function setSpineLineMode(on) {
     lineMode = !!on;
-    activeBranches = new Set(data.branches.map((b) => b.id));
+    applyAllFilters();
     renderChips();
     renderTree();
     window.dispatchEvent(new CustomEvent("pingon-tree-filter"));
@@ -601,7 +626,74 @@ if (!hit || !hit.href) return label;
   }
 
   function allBranchesActive() {
-    return !!(data && activeBranches.size >= (data.branches || []).length);
+    return !!(data && cusyOn && activeBranches.size >= (data.branches || []).length);
+  }
+
+  function personLit(person) {
+    if (!person) return false;
+    if (cusyMembers.has(person.id)) return cusyOn;
+    return activeBranches.has(person.branch);
+  }
+
+  function defaultOffBranchIds() {
+    const off = new Set();
+    FILTER_GROUPS.forEach((group) => {
+      if (!DEFAULT_OFF_GROUPS.has(group.id)) return;
+      group.branches.forEach((id) => off.add(id));
+    });
+    return off;
+  }
+
+  function applyDefaultFilters() {
+    const off = defaultOffBranchIds();
+    activeBranches = new Set((data.branches || []).map((b) => b.id).filter((id) => !off.has(id)));
+    cusyOn = true;
+  }
+
+  function applyAllFilters() {
+    activeBranches = new Set((data.branches || []).map((b) => b.id));
+    cusyOn = true;
+  }
+
+  function filtersAreDefault() {
+    if (!data || !cusyOn || lineMode) return false;
+    const off = defaultOffBranchIds();
+    const branches = data.branches || [];
+    if (activeBranches.size !== branches.length - [...off].filter((id) => branches.some((b) => b.id === id)).length) {
+      return false;
+    }
+    return branches.every((b) => (off.has(b.id) ? !activeBranches.has(b.id) : activeBranches.has(b.id)));
+  }
+
+  function cusyText(person) {
+    return `${person.place || ""} ${person.occupation || ""}`;
+  }
+
+  function buildCusyMembers() {
+    const members = new Set();
+    const add = (id) => {
+      if (id && byId[id]) members.add(id);
+    };
+    (data.people || []).forEach((person) => {
+      if (person.branch === "savoy" && /Cusy/.test(cusyText(person))) add(person.id);
+    });
+    add("emmanuel-philibert");
+    CUSY_MEMOIR_IDS.forEach(add);
+    const descend = ["emmanuel-philibert"];
+    while (descend.length) {
+      const id = descend.pop();
+      const person = byId[id];
+      if (!person) continue;
+      (person.children || []).forEach((childId) => {
+        if (members.has(childId)) return;
+        add(childId);
+        descend.push(childId);
+      });
+    }
+    [...members].forEach((id) => {
+      (byId[id].spouses || []).forEach(add);
+    });
+    cusyMembers = members;
   }
 
   function branchOfPerson(id) {
@@ -613,11 +705,11 @@ if (!hit || !hit.href) return label;
   function branchDimmed(id) {
     if (!data || allBranchesActive()) return false;
     const person = byId[id];
-    if (person) return !activeBranches.has(person.branch);
+    if (person) return !personLit(person);
     const bridge = bridgeById[id];
     if (!bridge) return false;
-    const fromOk = branchOfPerson(bridge.from) && activeBranches.has(branchOfPerson(bridge.from));
-    const toOk = branchOfPerson(bridge.to) && activeBranches.has(branchOfPerson(bridge.to));
+    const fromOk = personLit(byId[bridge.from]);
+    const toOk = personLit(byId[bridge.to]);
     return !fromOk && !toOk;
   }
 
@@ -886,6 +978,7 @@ if (!hit || !hit.href) return label;
   }
 
   function groupIsOn(group) {
+    if (group.cusy) return cusyOn;
     const ids = knownBranchIds(group.branches);
     return ids.length > 0 && ids.every((id) => activeBranches.has(id));
   }
@@ -895,17 +988,28 @@ if (!hit || !hit.href) return label;
   }
 
   /** Re-enable every branch in the filter group that owns this branch id. */
-  function enableBranchGroup(branchId) {
-    if (!branchId || !data) return;
+  function enableBranchGroup(branchId, personId) {
+    if (!data) return;
+    if (personId && cusyMembers.has(personId)) {
+      cusyOn = true;
+      return;
+    }
+    if (!branchId) return;
     const group = FILTER_GROUPS.find((g) => g.branches.includes(branchId));
     if (group) knownBranchIds(group.branches).forEach((id) => activeBranches.add(id));
     else activeBranches.add(branchId);
   }
 
+  function revealPersonFilter(person) {
+    if (!person) return;
+    if (personLit(person)) return;
+    enableBranchGroup(person.branch, person.id);
+  }
+
   function syncActionChips() {
     const allBtn = document.getElementById("btn-all");
     const lineBtn = document.getElementById("btn-line");
-    if (allBtn) allBtn.setAttribute("aria-pressed", String(allBranchesActive() && !lineMode));
+    if (allBtn) allBtn.setAttribute("aria-pressed", String(filtersAreDefault()));
     if (lineBtn) lineBtn.setAttribute("aria-pressed", String(!!lineMode));
   }
 
@@ -915,7 +1019,7 @@ if (!hit || !hit.href) return label;
     const frag = document.createDocumentFragment();
     FILTER_GROUPS.forEach((group) => {
       const ids = knownBranchIds(group.branches);
-      if (!ids.length) return;
+      if (!group.cusy && !ids.length) return;
       const on = groupIsOn(group);
       const btn = document.createElement("button");
       btn.type = "button";
@@ -926,7 +1030,10 @@ if (!hit || !hit.href) return label;
       btn.addEventListener("click", () => {
         if (on) {
           if (!otherGroupOn(group.id)) return;
-          ids.forEach((id) => activeBranches.delete(id));
+          if (group.cusy) cusyOn = false;
+          else ids.forEach((id) => activeBranches.delete(id));
+        } else if (group.cusy) {
+          cusyOn = true;
         } else {
           ids.forEach((id) => activeBranches.add(id));
         }
@@ -2704,8 +2811,8 @@ if (!hit || !hit.href) return label;
       btn.addEventListener("click", () => {
         const gid = btn.getAttribute("data-goto");
         const target = byId[gid];
-        if (target && !activeBranches.has(target.branch)) {
-          enableBranchGroup(target.branch);
+        if (target && !personLit(target)) {
+          revealPersonFilter(target);
           renderChips();
           renderTree();
         }
@@ -2744,7 +2851,8 @@ if (!hit || !hit.href) return label;
         passages = {};
       }
       focusSet = new Set(data.focusLine || []);
-      activeBranches = new Set(data.branches.map((b) => b.id));
+      buildCusyMembers();
+      applyDefaultFilters();
       renderChips();
       renderConflicts();
       const asked = new URLSearchParams(location.search).get("person") || location.hash.replace(/^#/, "");
@@ -2777,8 +2885,8 @@ if (!hit || !hit.href) return label;
         },
         reveal: (id, scale) => {
           if (!id || !byId[id]) return;
-          if (!activeBranches.has(byId[id].branch)) {
-            enableBranchGroup(byId[id].branch);
+          if (!personLit(byId[id])) {
+            revealPersonFilter(byId[id]);
             renderChips();
             renderTree();
           }
@@ -2831,8 +2939,8 @@ if (!hit || !hit.href) return label;
         open: (id) => {
           const next = id && byId[id] ? id : null;
           if (!next) return;
-          if (!activeBranches.has(byId[next].branch)) {
-            enableBranchGroup(byId[next].branch);
+          if (!personLit(byId[next])) {
+            revealPersonFilter(byId[next]);
             renderChips();
             renderTree();
           }
@@ -2840,6 +2948,8 @@ if (!hit || !hit.href) return label;
         },
         cards: () => [...stage.querySelectorAll(".person-card")].map((card) => card.dataset.id),
         activeBranches: () => [...activeBranches],
+        personLit: (id) => personLit(byId[id]),
+        cusyOn: () => cusyOn,
       };
       window.dispatchEvent(new CustomEvent("pingon-tree-ready"));
     } catch (err) {
@@ -2860,21 +2970,21 @@ if (!hit || !hit.href) return label;
 
   document.getElementById("btn-all")?.addEventListener("click", () => {
     lineMode = false;
-    activeBranches = new Set(data.branches.map((b) => b.id));
+    applyDefaultFilters();
     renderChips();
     renderTree();
     requestAnimationFrame(() => fitIds(null, 0.9));
   });
   document.getElementById("btn-expand")?.addEventListener("click", () => {
     lineMode = false;
-    activeBranches = new Set(data.branches.map((b) => b.id));
+    applyDefaultFilters();
     renderChips();
     renderTree();
     requestAnimationFrame(() => fitIds(null, 0.9));
   });
   document.getElementById("btn-line")?.addEventListener("click", () => {
     lineMode = true;
-    activeBranches = new Set(data.branches.map((b) => b.id));
+    applyAllFilters();
     renderChips();
     renderTree();
     selectPerson("pont-1437-1644", false);
@@ -2922,8 +3032,8 @@ if (!hit || !hit.href) return label;
     const id = MERGED[raw] || raw;
     if (!id || (!byId[id] && !(data.bridges || []).some((bridge) => bridge.id === id))) return;
     if (MERGED[raw]) history.replaceState(null, "", `${location.pathname}${location.search}#${id}`);
-    if (byId[id] && !activeBranches.has(byId[id].branch)) {
-      enableBranchGroup(byId[id].branch);
+    if (byId[id] && !personLit(byId[id])) {
+      revealPersonFilter(byId[id]);
       renderChips();
     }
     renderTree();

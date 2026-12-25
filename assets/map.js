@@ -196,7 +196,11 @@
   }
 
   function personDimmed(person) {
-    if (!person || allBranchesOn()) return false;
+    if (!person) return false;
+    if (window.PingonTree && typeof PingonTree.personLit === "function") {
+      return !PingonTree.personLit(person.id);
+    }
+    if (allBranchesOn()) return false;
     return !activeBranchIds().has(person.branch);
   }
 
