@@ -681,6 +681,39 @@ main.wrap > p a,
   font-family: "IBM Plex Sans", sans-serif;
   font-size: 11px;
 }
+.lane-band {
+  fill-opacity: 0.045;
+  pointer-events: none;
+}
+.lane-band-alt { fill-opacity: 0.07; }
+.lane-guide {
+  stroke: rgba(30, 61, 110, 0.12);
+  stroke-width: 1;
+  pointer-events: none;
+}
+.tree-lane-labels {
+  position: absolute;
+  left: 8px;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  pointer-events: none;
+  z-index: 4;
+  overflow: hidden;
+}
+.tree-lane-label {
+  position: absolute;
+  left: 0;
+  font-family: "IBM Plex Sans", sans-serif;
+  font-size: 11px;
+  letter-spacing: 0.02em;
+  color: #3d4d66;
+  background: rgba(247, 245, 240, 0.88);
+  border-left: 3px solid #1e3d6e;
+  padding: 1px 7px 1px 6px;
+  border-radius: 0 3px 3px 0;
+  white-space: nowrap;
+}
 .edge-label {
   fill: #7a4558;
   font-family: "IBM Plex Sans", sans-serif;
@@ -766,7 +799,7 @@ main.wrap > p a,
 .hz-tree.is-neighbour-focus .hz-node.is-neighbour .bridge-card.is-spine[aria-selected="true"] {
   box-shadow: 0 0 0 2px rgba(201, 212, 232, 0.7);
 }
-.hz-tree.is-neighbour-focus .tree-svg path:not(.axis-grid):not(.is-neighbour-edge),
+.hz-tree.is-neighbour-focus .tree-svg path:not(.axis-grid):not(.lane-guide):not(.is-neighbour-edge),
 .hz-tree.is-neighbour-focus .tree-svg text.edge-label:not(.is-neighbour-edge) {
   opacity: 0.1 !important;
   transition: opacity 0.2s ease;
