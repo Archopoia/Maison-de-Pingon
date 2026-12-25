@@ -53,7 +53,7 @@ Président du conseil de Genevois, conseiller d’État, référendaire, vice-ch
 
 Dans son voyage en Provence (Aix, Arles), il relève les traces de Pigon / Pingon d’Aix. Il transmet cette **souche** - Henry, Bermond, Guillaume - que le mémoire de Cusy écrit dans la pièce 27-23, envoyée à Guichenon, et que l’arrêt de **1779** confirme par titres datés (Equessery 1332, Germi 1337). Le site le lit comme **voix de maison et instrument de travail** : généalogie, Sindon, Augusta, Vita, arbre - pas comme une note marginale.
 
-Cadette savoisienne de Pingon d’Aix, armes d’azur à la fasce d’or, reprise des armes pleines en 1566. Nostredame (1614) place déjà la descendance « en Piedmont ». Perachino (1792) aligne Aix, Prangin, Marlioz, la Motta et la fasce d’or.
+Cadette savoisienne de Pingon d’Aix, armes d’azur à la fasce d’or, reprise des armes pleines en 1566. Nostredame (1614) place déjà la descendance « en Piedmont ». À la page 409, sous MCCCLIX, il nomme Alazie et Catherine de Pingon, religieuses du monastère de Nazaret d’Aix, sans filiation dite. Perachino (1792) aligne Aix, Prangin, Marlioz, la Motta et la fasce d’or ; sa note écrit 1369 et cite Hauteville pour Artauda.
 
 Attention. **Pigono / Pingon d’Aix n’est pas Pignone de Naples**. Ce sont deux histoires différentes. Le calembour phonétique a fait des dégâts.
 

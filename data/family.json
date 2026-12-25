@@ -76,7 +76,7 @@
         "draw": "dashed"
       }
     ],
-    "peopleCount": 610
+    "peopleCount": 612
   },
   "branches": [
     {
@@ -1255,14 +1255,16 @@
       "sex": "M",
       "branch": "savoy",
       "occupation": "Chevalier, comte de Sallenôves",
-      "summary": "Hyacinthe de Pingon, né en 1720 et mort en 1773, est l’époux de Louise-Catherine de Malyvert de Conflans et le père d’Aimé-Vincent-Gaspard. En 1753, noble Hyacinthe de Pingon, comte de Prangins, adresse une requête au sujet de sa maison-forte de Pingon.\n\nLe dictionnaire de 1759 le distingue de son frère Marie-Hyacinthe, chevalier de Malte et commandeur des Feuillets, que Wikisource imprime Fluillets. La mention de Noticia « Malte 1737 » vise ce frère, et non le père d’Aimé-Vincent.\n\nLe 22 mars 1761, Voltaire lui écrit de Ferney comme à un « voisin », pour lui proposer de vendre à vie la Feuillasse, à Saconnex, à un gentilhomme. Hyacinthe répond le 28 mars ; c’est la lettre D 9704 de l’édition Besterman, et Stanford l’indexe parmi les correspondants de Voltaire.",
+      "summary": "Hyacinthe de Pingon, né en 1720 et mort en 1773, est l’époux de Louise-Catherine de Malyvert de Conflans et le père d’Aimé-Vincent-Gaspard. En 1753, noble Hyacinthe de Pingon, comte de Prangins, adresse une requête au sujet de sa maison-forte de Pingon.\n\nLe dictionnaire de 1759 le distingue de son frère Marie-Hyacinthe, chevalier de Malte et commandeur des Feuillets, que Wikisource imprime Fluillets. La mention de Noticia « Malte 1737 » vise ce frère, et non le père d’Aimé-Vincent.\n\nLe 22 mars 1761, Voltaire lui écrit de Ferney comme à un « voisin », pour lui proposer de vendre à vie la Feuillasse, à Saconnex, à un gentilhomme. Hyacinthe répond le 28 mars ; c’est la lettre D 9704 de l’édition Besterman, et Stanford l’indexe parmi les correspondants de Voltaire.\n\nGuigue, en 1873, à la page 315, écrit qu’après le décès de François de Malyvert, écuyer, en 1754, la terre de Réous, hameau de Songieu, fut possédée, par suite d’alliances, d’une manière indivise, par les familles de Brotty d’Antioche, de Sales et de Pingon. Hyacinthe est l’époux de Louise-Catherine de Malyvert. Guigue ne nomme pas Hyacinthe dans cette phrase.",
       "tags": [
         "1759",
         "Ferney 1761",
         "Feuillasse",
         "Malyvert",
         "Sallenôves",
-        "Voltaire"
+        "Voltaire",
+        "Réous",
+        "Songieu"
       ],
       "parents": [
         "antoine-pere-gaspard",
@@ -1299,6 +1301,10 @@
           "label": "Archives de la Savoie, C 1817 : requête de 1753",
           "url": "https://archives.savoie.fr/ark:/77293/1clk6m2dnpt3",
           "kind": "archive"
+        },
+        {
+          "label": "Guigue, Topographie historique de l’Ain, 1873, p. 315",
+          "url": "https://hdl.handle.net/2027/uc1.c2992667"
         }
       ],
       "media": [
@@ -1429,7 +1435,7 @@
       "sex": "F",
       "branch": "savoy",
       "occupation": "Dame de Conflans",
-      "summary": "Louise-Catherine de Malyvert, née en 1721, épouse Hyacinthe de Pingon et devient la mère d’Aimé-Vincent-Gaspard, d’après un arbre en ligne et l’arbre de Dubreuil. Sa famille tient aussi Sallenove vers 1750, comme le rapporte Contamine-Sarzin. Stanford, dans Mapping the Republic of Letters, l’indexe sous le nom de Louise Catherine de Malivert de Conflans de Pingon, comtesse de Sallenôves, parmi les correspondants de Voltaire.",
+      "summary": "Louise-Catherine de Malyvert, née en 1721, épouse Hyacinthe de Pingon et devient la mère d’Aimé-Vincent-Gaspard, d’après un arbre en ligne et l’arbre de Dubreuil. Sa famille tient aussi Sallenove vers 1750, comme le rapporte Contamine-Sarzin. Stanford, dans Mapping the Republic of Letters, l’indexe sous le nom de Louise Catherine de Malivert de Conflans de Pingon, comtesse de Sallenôves, parmi les correspondants de Voltaire. Guigue, en 1873, à la page 315, écrit qu’après le décès de François de Malyvert, écuyer, en 1754, la terre de Réous, hameau de Songieu, fut possédée, par suite d’alliances, d’une manière indivise, par les familles de Brotty d’Antioche, de Sales et de Pingon.",
       "tags": [
         "Conflans",
         "Stanford",
@@ -1453,7 +1459,11 @@
           "url": "http://republicofletters.stanford.edu/publications/voltaire/correspondents/",
           "kind": "index"
         },
-        "pieces/sources/dig-voltaire-pingon-1761-2026-12-08.md"
+        "pieces/sources/dig-voltaire-pingon-1761-2026-12-08.md",
+        {
+          "label": "Guigue, Topographie historique de l’Ain, 1873, p. 315",
+          "url": "https://hdl.handle.net/2027/uc1.c2992667"
+        }
       ],
       "parentLinks": [
         {
@@ -11124,7 +11134,7 @@
       "sex": "M",
       "branch": "savoy",
       "occupation": "Seigneur de Réoux ; père de Louise-Catherine",
-      "summary": "Claude-François-Marie de Malyvert, seigneur de Réoux, et son épouse Jeanne-Reine de Sallenôves de Livron sont les parents de Louise-Catherine de Malyvert, épouse d’Hyacinthe de Pingon, comte de Sallenôves.",
+      "summary": "Claude-François-Marie de Malyvert, seigneur de Réoux, et son épouse Jeanne-Reine de Sallenôves de Livron sont les parents de Louise-Catherine de Malyvert, épouse d’Hyacinthe de Pingon, comte de Sallenôves. Cette qualité et l’année 1752 viennent d’un armorial en ligne. Guigue, en 1873, à la page 315, écrit Réous, hameau de Songieu, et place en 1754 le décès de François de Malyvert, écuyer ; après ce décès, la terre est tenue indivise, par alliance, par les Brotty d’Antioche, les de Sales et les de Pingon. Les deux lectures restent côte à côte.",
       "tags": [],
       "parents": [],
       "spouses": [
@@ -11138,6 +11148,10 @@
           "label": "Man8rove - Famille de Malyvert alias Malivert",
           "url": "https://man8rove.com/fr/blason/640unrb1-malyvert-alias-malivert",
           "kind": "web"
+        },
+        {
+          "label": "Guigue, Topographie historique de l’Ain, 1873, p. 315",
+          "url": "https://hdl.handle.net/2027/uc1.c2992667"
         }
       ],
       "parentLinks": []
@@ -21215,10 +21229,13 @@
       "sex": "F",
       "branch": "savoy-tradition",
       "occupation": "Fille d’Henry ; modèle de charité",
-      "summary": "Artaude de Pingon, fille d’Henry et de Catherine d’Oraison, est « ce rare exemple de la miséricorde compatissante ». Elle donnait aux pauvres ce qu’elle retirait de la table familiale. Surprise par son époux, elle vit le pain caché dans son tablier changé en œillets, en roses et en violettes. Sa vie et ses miracles étaient écrits dans un livre du château de Pingon en Savoie.",
+      "summary": "Artaude de Pingon, fille d’Henry et de Catherine d’Oraison, est « ce rare exemple de la miséricorde compatissante ». Elle donnait aux pauvres ce qu’elle retirait de la table familiale. Surprise par son époux, elle vit le pain caché dans son tablier changé en œillets, en roses et en violettes. Sa vie et ses miracles étaient écrits dans un livre du château de Pingon en Savoie.\n\nPerachino, en 1792, à la page 6, note (1), la nomme Artauda di Pingon. Il écrit que Nicolò d’Hauteville la dit « registrata nel martirologio », et il ajoute : « con qual nome egli probabilmente intese qualche catalogo di santi particolare di que’ paesi ». Puis il cite Hauteville : « l’incomparabile santa, ed il modello delle dame conjugate ». Nicolò d’Hauteville est Nicolas de Hauteville, auteur de l’Histoire de la très-ancienne et illustre maison de saint François de Sales, 1669. Le mémoire de Cusy la dit fille d’Henry ; Perachino ne donne pas cette filiation.",
       "tags": [
         "Cusy",
-        "charité"
+        "charité",
+        "Perachino",
+        "Hauteville",
+        "1792"
       ],
       "parents": [
         "henry-aix-1225",
@@ -21230,6 +21247,14 @@
         {
           "label": "Mémoire de Cusy, Montpellier BIU médecine, H 97, pièce 27-23",
           "url": "https://mirador.scdi-montpellier.fr/?idmanifest=7058&mirador=124"
+        },
+        {
+          "label": "Perachino, Memorie, 1792, p. 6, note (1)",
+          "url": "https://archive.org/details/TO0E047504"
+        },
+        {
+          "label": "Nicolas de Hauteville, Histoire de la maison de saint François de Sales, 1669",
+          "url": "https://catalogue.bnf.fr/ark:/12148/cb39341390t"
         }
       ],
       "parentLinks": [
@@ -25268,6 +25293,88 @@
       "branch": "piemont-pinzonus",
       "occupation": "Conseiller de la commune de Novare",
       "summary": "Le même conseil de Novare du 25 avril 1246 nomme Iulianus, fils de feu Pingonus. Le patronyme Pingonus est déjà un nom de personne en Piémont du vivant d’Henry. Iulianus siège aux côtés de Bonacursus de Pingono."
+    },
+    {
+      "id": "alazie-pingon-aix-1359",
+      "given": "Alazie",
+      "family": "Pingon",
+      "particle": "de",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "religieuse à Aix, 1359",
+      "dateNote": "Nostredame, 1614, p. 409, en-tête MCCCLIX. Perachino, 1792, p. 6, note (1), écrit 1369.",
+      "layoutYear": 1359,
+      "place": "Aix-en-Provence",
+      "sex": "F",
+      "branch": "savoy-tradition",
+      "occupation": "Religieuse noble au monastère de Nazaret d’Aix",
+      "summary": "Alazie de Pingon est religieuse noble au monastère de Nazaret, dans la cité d’Aix-en-Provence. César de Nostredame, en 1614, à la page 409, sous l’année 1359 (MCCCLIX), la nomme parmi les religieuses de ce monastère, dont il dit qu’elles devaient toutes être gentilsfemmes. Perachino, en 1792, à la page 6, note (1), reprend Nostredame, écrit 1369 et italianise le nom en Alasia di Pingon. Aucun acte ne la rattache à Henry, à Bermond, ni à la généalogie savoyarde.",
+      "tags": [
+        "Aix",
+        "1359",
+        "Nostredame",
+        "Nazaret"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Nostredame, Histoire et chronique de Provence, 1614, p. 409",
+          "url": "https://www.digitale-sammlungen.de/en/view/bsb10327994?page=443"
+        },
+        {
+          "label": "Perachino, Memorie, 1792, p. 6, note (1)",
+          "url": "https://archive.org/details/TO0E047504"
+        },
+        {
+          "label": "Note du 25 décembre 2026",
+          "url": "pieces/sources/cinq-pieces-2026-12-25.md"
+        }
+      ],
+      "parentLinks": [],
+      "marks": []
+    },
+    {
+      "id": "catherine-pingon-aix-1359",
+      "given": "Catherine",
+      "family": "Pingon",
+      "particle": "de",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "religieuse à Aix, 1359",
+      "dateNote": "Nostredame, 1614, p. 409, en-tête MCCCLIX. Perachino, 1792, p. 6, note (1), écrit 1369.",
+      "layoutYear": 1359,
+      "place": "Aix-en-Provence",
+      "sex": "F",
+      "branch": "savoy-tradition",
+      "occupation": "Religieuse noble au monastère de Nazaret d’Aix",
+      "summary": "Catherine de Pingon est religieuse noble au monastère de Nazaret, dans la cité d’Aix-en-Provence. César de Nostredame, en 1614, à la page 409, sous l’année 1359 (MCCCLIX), la nomme parmi les religieuses de ce monastère, dont il dit qu’elles devaient toutes être gentilsfemmes. Perachino, en 1792, à la page 6, note (1), reprend Nostredame, écrit 1369 et italianise le nom en Caterina di Pingon. Aucun acte ne la rattache à Henry, à Bermond, ni à la généalogie savoyarde.",
+      "tags": [
+        "Aix",
+        "1359",
+        "Nostredame",
+        "Nazaret"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Nostredame, Histoire et chronique de Provence, 1614, p. 409",
+          "url": "https://www.digitale-sammlungen.de/en/view/bsb10327994?page=443"
+        },
+        {
+          "label": "Perachino, Memorie, 1792, p. 6, note (1)",
+          "url": "https://archive.org/details/TO0E047504"
+        },
+        {
+          "label": "Note du 25 décembre 2026",
+          "url": "pieces/sources/cinq-pieces-2026-12-25.md"
+        }
+      ],
+      "parentLinks": [],
+      "marks": []
     }
   ],
   "focusLine": [
@@ -28136,6 +28243,14 @@
       "blazon": "D'azur au bras armé d'argent tenant une demi-pique d'or ferrée d'argent, au chef de gueules chargé de trois couronnes d'or.",
       "blazonEn": "Azure, an armed arm argent holding a demi-pike or headed argent, a chief gules charged with three crowns or.",
       "note": "Rendu d'après le blasonnement retenu pour la maison de Picon (Savone / Andrezel)."
+    },
+    "pingon-dhozier-saint-rambert": {
+      "src": "pieces/aesthetics/pingon-dhozier-saint-rambert.svg",
+      "label": "Attribution de d’Hozier, Saint-Rambert",
+      "labelEn": "D’Hozier attribution, Saint-Rambert",
+      "blazon": "Chevronné de gueules et d’hermines de quatre pièces.",
+      "blazonEn": "Chevronny of four pieces gules and ermine.",
+      "note": "Attribution de l’Armorial général (d’Hozier), Généralité de Bourgogne, Saint-Rambert, fol. 633, n° 27, rapportée par Révérend du Mesnil, 1872-1874, p. 518. Distincte de la fasce d’or. Dessin moderne du blasonnement imprimé."
     }
   }
 }

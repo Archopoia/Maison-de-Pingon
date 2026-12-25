@@ -2,7 +2,7 @@
   "meta": {
     "title": "Lieux de la carte",
     "updated": "2026-12-24",
-    "people": 610,
+    "people": 612,
     "nameTree": 129,
     "unsupportedPeople": [],
     "unsupportedNameTree": [],
@@ -912,6 +912,13 @@
       "label": "Saint-Rambert-en-Bugey",
       "labelEn": "Saint-Rambert-en-Bugey"
     },
+    "songieu": {
+      "lat": 45.9733,
+      "lon": 5.7022,
+      "precision": "commune",
+      "label": "Songieu",
+      "labelEn": "Songieu"
+    },
     "cremieu": {
       "lat": 45.725,
       "lon": 5.25,
@@ -1720,6 +1727,12 @@
     "Pinget, près de Chambéry": "pinget",
     "Pinget": "pinget",
     "Saint-Rambert-en-Bugey": "saint-rambert",
+    "Songieu": "songieu",
+    "Réous": "songieu",
+    "Réoux": "songieu",
+    "Réouz": "songieu",
+    "Réous, Songieu": "songieu",
+    "Réouz-en-Valromey": "songieu",
     "Crémieu": "cremieu",
     "L’Isle-d’Abeau": "lisle-abeau",
     "La Bastie-sur-Cerdon": "bastie-cerdon",
@@ -7892,6 +7905,26 @@
       "precision": "commune",
       "from": "place",
       "reason": "place : Novare (Piémont)"
+    },
+    "alazie-pingon-aix-1359": {
+      "placeKey": "aix",
+      "label": "Aix-en-Provence",
+      "labelEn": "Aix-en-Provence",
+      "lat": 43.5297,
+      "lon": 5.4474,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Aix-en-Provence"
+    },
+    "catherine-pingon-aix-1359": {
+      "placeKey": "aix",
+      "label": "Aix-en-Provence",
+      "labelEn": "Aix-en-Provence",
+      "lat": 43.5297,
+      "lon": 5.4474,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Aix-en-Provence"
     }
   },
   "nameTree": {
