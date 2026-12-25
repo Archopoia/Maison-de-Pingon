@@ -1,8 +1,8 @@
-# AD Rhône — vente du 26 janvier 1635 et visite de Haranc, 30 août 1655
+# AD Rhône, vente du 26 janvier 1635 et visite de Haranc, 30 août 1655
 
 Lecture des deux pièces. Histoire : [`monographie.html#acquisition-1635`](../../monographie.html#acquisition-1635) et [`monographie.html#visite-1655`](../../monographie.html#visite-1655). Archive : [`recherche.html?view=pieces#vente-1635`](../../recherche.html?view=pieces#vente-1635).
 
-## 1. Vente du 26 janvier 1635 — 1E2328, pièce 4
+## 1. Vente du 26 janvier 1635, 1E2328, pièce 4
 
 Copie certifiée à Lyon le **6 octobre 1782**, contrôlée à Lyon le **18 octobre 1782**, de l’acte reçu par le notaire royal **Rival** le **26 janvier 1635**, passé « audit Aranc, maison dudit acheteur ».
 
@@ -22,7 +22,7 @@ L’analyse de l’inventaire des fonds constitués annonçait déjà cette vent
 
 Notice du carton : [archives.rhone.fr, 1E2328](https://archives.rhone.fr/ark:/28729/s1z8qkp2nwrg). Inventaire : [PDF](https://archives.rhone.fr/media/3ec9b370-b9ff-4f06-9492-a74ccb89db1e.pdf).
 
-## 2. Visite pastorale du 30 août 1655 — 1G51, folios 82v–84
+## 2. Visite pastorale du 30 août 1655, 1G51, folios 82v-84
 
 Camille de Neuville, archevêque de Lyon. Registre des visites, images 86–87.
 
@@ -38,6 +38,8 @@ Registre : [archives.rhone.fr, 1G51](https://archives.rhone.fr/ark:/28729/j6vrc1
 
 ## Lecture
 
-Le 26 janvier 1635, noble Benoît de Pingon habite sa maison d’Aranc et acquiert un pré qui touche à la fois la terre de noble Claude de Pingon et le pré de la chapelle Saint-Michel de Bize. Le 30 août 1655, au lieu que le registre écrit Haranc et que l’index porte Harane, la chapelle Saint-Michel est fondée par les aïeux de Claude François Pingon. C’est un établissement noble de Pingon sur plusieurs générations, et le patronage de la chapellenie, à Aranc en Bugey.
+Le 26 janvier 1635, trois Pingon tiennent le village. Feu noble Claude est le père de Benoît. Noble homme Benoît habite sa maison d’Aranc et acquiert trois fonds pour 87 livres tournois. Messire Claude, nommé ensuite ledit noble Claude, est vivant : son pré borne à l’est le curtil de la Semaille, et sa terre borne au midi la demi-sétive de la Barotonière, contre le pré de la chapelle Saint-Michel de Bize. Deux copies collationnées, certifiées à Lyon le 6 octobre 1782, forment la pièce 4.
+
+Le 30 août 1655, au lieu que le registre écrit Haranc et que l’index porte Harane, la chapelle Saint-Michel est fondée par les aïeux de Claude François Pingon. Le 22 juin 1687, Joseph, fils de Jean-Antoine, est le premier Pingon nommé comme enseveli dans cette chapelle, d’après Ain Bugey Histoire et les registres de sépulture d’Aranc. C’est un établissement noble de Pingon sur plusieurs générations, et le patronage de la chapellenie, à Aranc en Bugey.
 
 Le carton 1E2328 appelle par ailleurs « la généalogie de la maison de Pingon établie à Dôle en Franche-Comté, fondatrice de la chapelle d’Aranc ».

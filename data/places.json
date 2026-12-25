@@ -2,7 +2,7 @@
   "meta": {
     "title": "Lieux de la carte",
     "updated": "2026-12-24",
-    "people": 609,
+    "people": 610,
     "nameTree": 129,
     "unsupportedPeople": [],
     "unsupportedNameTree": [],
@@ -1944,14 +1944,14 @@
       "reason": "place : Aranc"
     },
     "jean-baptiste-etrepigney": {
-      "placeKey": "etrepigney",
-      "label": "Étrepigney",
-      "labelEn": "Étrepigney",
-      "lat": 47.157,
-      "lon": 5.678,
+      "placeKey": "falletans",
+      "label": "Falletans",
+      "labelEn": "Falletans",
+      "lat": 47.123,
+      "lon": 5.445,
       "precision": "commune",
       "from": "place",
-      "reason": "place : Étrepigney (Jura, arr. Dole)"
+      "reason": "place : Falletans (Jura)"
     },
     "francoise-leschenard": {
       "placeKey": "etrepigney",
@@ -1961,7 +1961,7 @@
       "lon": 5.678,
       "precision": "commune",
       "from": "place",
-      "reason": "place : Étrepigney / Franche-Comté"
+      "reason": "place : Falletans / Étrepigney"
     },
     "claude-antoine-1698": {
       "placeKey": "etrepigney",
@@ -1984,6 +1984,16 @@
       "reason": "place : Aranc"
     },
     "benoit-aranc": {
+      "placeKey": "aranc",
+      "label": "Aranc",
+      "labelEn": "Aranc",
+      "lat": 45.9314,
+      "lon": 5.5186,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Aranc"
+    },
+    "claude-messire-aranc-1635": {
       "placeKey": "aranc",
       "label": "Aranc",
       "labelEn": "Aranc",
@@ -4834,14 +4844,14 @@
       "reason": "place : Annoire"
     },
     "augustin-lagnieu": {
-      "placeKey": "aranc",
-      "label": "Aranc",
-      "labelEn": "Aranc",
-      "lat": 45.9314,
-      "lon": 5.5186,
+      "placeKey": "lagnieu",
+      "label": "Lagnieu",
+      "labelEn": "Lagnieu",
+      "lat": 45.905,
+      "lon": 5.344,
       "precision": "commune",
       "from": "place",
-      "reason": "place : Lagnieu / Aranc"
+      "reason": "place : Lagnieu"
     },
     "alaface-veuve-bermond": {
       "placeKey": "aix",

@@ -1,12 +1,13 @@
 # Cadette Dôle / Étrepigney - note de dig
 
-Mise à jour : 2 déc. 2026 ~05h15 (Europe/Zurich).
+Mise à jour : 25 décembre 2026.
 
 ## Ancre archivistique
 
 | Élément | Source | Statut |
 |---------|--------|--------|
 | Claude-Antoine, né en 1698 à Étrepigney, fils de Jean-Baptiste de Pingon et de Françoise Leschenard | Inventaire des Archives du Rhône, cote **1E2328** (extrait baptistaire) | Citation d’inventaire. L’acte est à colliger aux Archives du Jura |
+| Jean-Baptiste, mort à Falletans le 25 janvier 1729, âgé de 70 ans, dit originaire du Bugey | Ain Bugey Histoire, d’après le registre de Falletans ; [Archives du Jura](https://archives39.fr/ark:/36595/dxz9p12rts76/ef812478-b632-42e5-b44c-904d697c427c) | La page est lue. L’acte lui-même n’a pas été relu dans la visionneuse |
 | Postérité de François d’Aranc, « subsiste encore à Dôle » | Arrêt de Turin, 19 janvier 1779 | Histoire de la cadette |
 | Augustin Charles, Françoise Magdalaine, Anne Philippine Augustine, natifs de Dôle | Supplique du **10 avril 1779** (même PDF que l’arrêt) | Identités à retrouver dans l’état civil de Dole |
 | Généalogie de Dôle, « fondatrice de la chapelle d’Aranc » | Inventaire 1E2328 | Pièce physique non lue |
@@ -23,6 +24,10 @@ Mise à jour : 2 déc. 2026 ~05h15 (Europe/Zurich).
 ## Ce que ça ne prouve pas
 
 Aucun lien de père à fils entre les Pigoz d’Aranc et Dôle, ou François en 1424. La cadette de Franche-Comté est le **rival documenté** de la ligne vivante pour l’héritage agnatique de François.
+
+## Origine bugiste, fin du XVIIe siècle
+
+Ain Bugey Histoire lit, dans l’acte de sépulture de Falletans du 25 janvier 1729, que Jean-Baptiste Pingon, âgé de 70 ans, est originaire du Bugey. La cadette de Dôle passe ainsi du Bugey en Franche-Comté à la fin du XVIIe siècle. Note : [`ain-bugey-pingon-1687-1729-1781.md`](ain-bugey-pingon-1687-1729-1781.md).
 
 ## Salle suivante
 

@@ -54,6 +54,8 @@ Mise à jour : 25 déc. 2026 - Fer doré de l’arrêt de 1779, fer n° 3 de Gas
 | Vettier-Bondot, *Le Bugey* n° 109, 2022 | [sommaire](https://www.lebugey.org/la-revue?view=article&id=131:le-bugey-109&catid=19) | [`vettier-bondot-le-bugey-109-2022-note.md`](vettier-bondot-le-bugey-109-2022-note.md). Faits sur Pierre-Joseph (grues, Belley, Mécalac). Pas le PDF. |
 | B.T.P. Matériels Magazine n° 38, mars–avril 1991 | [BnF ISSN 0299-1705](https://catalogue.bnf.fr/ark:/12148/cb34397738m) | [`btp-materiels-magazine-1991-note.md`](btp-materiels-magazine-1991-note.md). « Pierre de Pingon, 40 ans de création ». Pas les images ni le texte intégral. |
 | Cadette Dôle / Étrepigney 1698 | Inventaire AD Rhône 1E2328 + arrêt | [`dole-etrepigney-note.md`](dole-etrepigney-note.md) |
+| Chapelle 1687, Falletans 1729, Lagnieu 1781 | Ain Bugey Histoire, page famille Pingon | [`ain-bugey-pingon-1687-1729-1781.md`](ain-bugey-pingon-1687-1729-1781.md) |
+| Registres paroissiaux du Bugey, 1400-1600 | Catalogues AD Ain | [`registres-paroissiaux-bugey-1400-1600.md`](registres-paroissiaux-bugey-1400-1600.md). Aucun registre paroissial conservé dans cette fourchette pour les paroisses ouvertes |
 | Vieu 1725 suite AD | FranceGenWeb commune | [`vieu-1725-note.md`](vieu-1725-note.md) |
 | Feuillets / Malte | AD Rhône 1E2394 + Wikisource 1759 | François-Marie-Hyacinthe, 1754–1786 |
 | La Palière / extinction | [ABIS Belley 2014](http://abisbelley.blogspot.com/2014/08/a-propos-de-la-tuilerie-de-la-paliere.html) | Titres d’Aimé-Vincent-Gaspard à Lochieu. Cottin en 1818 |

@@ -116,7 +116,7 @@
     "« Anne Galeroz Jasseron » 1673–1706 sur lucile1950": { label: "L’arbre de Lucile", href: "https://gw.geneanet.org/lucile1950" },
     "fiche abrégée": { label: "Les arbres de la famille", href: "pieces/sources/geneanet-aranc-2026-12-03.md" },
     "Les arbres de la famille, année 1649": { label: "Les arbres de la famille", href: "pieces/sources/geneanet-aranc-2026-12-03.md" },
-    "db8912, cité dans la notice": { label: "L’arbre db8912", href: "pieces/sources/geneanet-aranc-2026-12-03.md" },
+    "db8912, cité dans la notice": { label: "Une fiche d’arbre en ligne", href: "pieces/sources/geneanet-aranc-2026-12-03.md" },
     "titre Devos 1994, privilégié dans la fiche - acte": { label: "Devos, Revue savoisienne, 1994", href: "pieces/sources/devos-mareschal-calames-note.md" },
     dubreuil: { label: "L’arbre de Dubreuil", href: "https://gw.geneanet.org/dubreuil" },
     "arbre patjack01, non substitué à 1748": { label: "L’arbre de patjack01", href: "https://gw.geneanet.org/patjack01?lang=fr&n=de+pingon&p=aime+vincent+gaspard" },
