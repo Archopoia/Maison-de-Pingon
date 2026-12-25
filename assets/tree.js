@@ -17,10 +17,9 @@
   const MARRIAGE_LINK_H = 14;
   // Timeline layout: wider centuries so nearby years sit side by side.
   // PX is live — the timeline slider changes it and reflows without leaving dates.
-  // Shared timeline ribbon for all components (no per-family / house lanes).
-  // Mid spacing: clearly looser than the pre-#71 crush (STACK_GAP 22), without the
-  // #71 track/house bands that pulled related cards into distant clusters.
-  // Crossings stay acceptable — only local stack air increases.
+  // Vertical order is swimlanes by kind, then reserved rows by lineage.
+  // A missing person in a year leaves that row empty; later cards do not pack upward.
+  // Related Picon / Pignone cards stay in one compact band, not distant family clusters.
   const ROW = 74;
   const PX_MIN = 6;
   const PX_MAX = 28;
@@ -38,6 +37,9 @@
   const PACK_STEP = 92;
   const STACK_GAP = 42;
   const PACK_GAP_X = 2;
+  /** Air between swimlane bands (Begnins, Bégon, Picon, maison, Pignone). */
+  const LANE_BAND_GAP = 52;
+  const LANE_LABEL_H = 18;
 
   const STATUS_DRAW = {
     acte: { dash: "", color: "#1e3d6e", width: 3.2, label: "" },
@@ -117,6 +119,41 @@
   ];
 
   /** Filter chips: one short label per group of branch ids (person pills keep full branch labels). */
+  /**
+   * Swimlane bands, left-to-right reading stays the timeline.
+   * Connected kinds sit next to each other: Picon beside Aix, Pignone beside the house.
+   * The house stays one band so the spine keeps a single row when the branch name changes.
+   */
+  const SWIM_BANDS = [
+    { id: "begnins", label: "Begnins", color: "#4a6741", branches: ["binningi-begnins"] },
+    {
+      id: "begon",
+      label: "Bégon",
+      color: "#6b4c2a",
+      branches: ["begon-paris", "forstemann-attestations", "begon-asti", "begon-cluny-savigny", "begon-blois"],
+    },
+    {
+      id: "picon",
+      label: "Picon",
+      color: "#5c4a6a",
+      branches: [
+        "seigneurs-picon",
+        "dauphine-piconis",
+        "aix-picono-witnesses",
+        "picon-savone",
+        "picco-houses",
+        "piemont-pinzonus",
+      ],
+    },
+    {
+      id: "maison",
+      label: "Maison de Pingon",
+      color: "#1e3d6e",
+      branches: ["savoy-tradition", "aranc-medieval", "savoy", "dole", "aranc", "collateral"],
+    },
+    { id: "pignone", label: "Pignone", color: "#2f6f5e", branches: ["pignone-del-carretto"] },
+  ];
+
   const FILTER_GROUPS = [
     { id: "begnins", label: "Begnins", branches: ["binningi-begnins"] },
     {
@@ -207,6 +244,8 @@
   /** @type {Record<string, any>} */
   let geom = {};
   let layoutModel = null;
+  /** @type {{ id: string, label: string, color: string, top: number, bottom: number }[]} */
+  let layoutLanes = [];
 
   const MIN_SCALE = 0.08;
   const MAX_SCALE = 3.2;
@@ -227,6 +266,7 @@
     stage.style.transform = `translate(${view.x}px, ${view.y}px) scale(${view.scale})`;
     const label = document.getElementById("zoom-label");
     if (label) label.textContent = `${Math.round(view.scale * 100)} %`;
+    paintLaneLabels();
   }
 
   function clampScale(scale) {
@@ -1596,96 +1636,269 @@ if (!hit || !hit.href) return label;
     });
   }
 
+  function branchIdOfNode(id) {
+    const person = byId[id];
+    if (person) return person.branch || null;
+    const bridge = bridgeById[id];
+    if (!bridge) return null;
+    return branchIdOfNode(bridge.from) || branchIdOfNode(bridge.to);
+  }
+
+  function swimBandOf(id) {
+    const branch = branchIdOfNode(id);
+    const band = SWIM_BANDS.find((item) => item.branches.includes(branch));
+    return band ? band.id : "maison";
+  }
+
+  function sameBandParent(id, model) {
+    const parentId = model.layoutParent[id];
+    if (!parentId || !model.placed.has(parentId)) return null;
+    if (swimBandOf(parentId) !== swimBandOf(id)) return null;
+    return parentId;
+  }
+
+  function paintLaneLabels() {
+    if (!viewport) return;
+    let overlay = document.getElementById("tree-lane-labels");
+    if (!overlay) {
+      overlay = document.createElement("div");
+      overlay.id = "tree-lane-labels";
+      overlay.className = "tree-lane-labels";
+      overlay.setAttribute("aria-hidden", "true");
+      viewport.appendChild(overlay);
+    }
+    overlay.innerHTML = "";
+    if (!layoutLanes.length) return;
+    const height = viewport.clientHeight || 0;
+    layoutLanes.forEach((lane) => {
+      const top = view.y + lane.top * view.scale;
+      const bottom = view.y + lane.bottom * view.scale;
+      if (bottom < 8 || top > height - 8) return;
+      const tag = document.createElement("span");
+      tag.className = "tree-lane-label";
+      tag.style.top = `${Math.max(6, top + 4)}px`;
+      tag.style.borderLeftColor = lane.color;
+      tag.textContent = tr(lane.label);
+      overlay.appendChild(tag);
+    });
+  }
+
   function layoutPositions(model, years) {
     const positions = {};
-    const placedRects = [];
-    // Cards stay on their timeline year: never nudge x for parent/sibling gaps.
-    // Prefer the parent's row; only step down when that year column is taken.
-    const put = (id, preferY, x, main, direction) => {
-      const h = nodeHeight(id, model.spouseOnly, model);
-      let y = Math.max(36, preferY);
-      let step = 0;
-      const hit = (yy) =>
-        placedRects.some((rect) => overlaps(rect, { x, y: yy, w: CARD_W, h }, PACK_GAP_X, STACK_GAP));
-      while (step < 320 && hit(y)) {
-        step += 1;
-        y = preferY + (direction < 0 ? -step : step) * PACK_STEP;
-        if (y < 36) y = preferY + step * PACK_STEP;
-      }
-      positions[id] = { x, y, w: CARD_W, h, main };
-      placedRects.push(positions[id]);
+    const xOf = (id) => Math.max(PAD_X, xOfYear(years[id] && years[id].year));
+    const xOverlap = (ax, bx) => Math.abs(ax - bx) < CARD_W + PACK_GAP_X;
+    const spineRank = (id) => {
+      const idx = SPINE.indexOf(id);
+      return idx >= 0 ? idx : 1000;
     };
+    const yearOf = (id) => years[id]?.soloYear ?? years[id]?.year ?? 9999;
 
-    const placeTree = (rootId, originY, main) => {
-      const order = [];
-      const seen = new Set();
-      const walk = (id) => {
-        if (!id || seen.has(id) || !model.placed.has(id) || model.sideOf[id]) return;
-        seen.add(id);
-        order.push(id);
-        const kids = (model.kids[id] || []).filter((kid) => model.placed.has(kid) && !model.sideOf[kid]);
-        // Same column after sibling averaging: stack by solo year (birth order), then id.
-        kids.sort(
-          (a, b) =>
-            (years[a].soloYear ?? years[a].year ?? 9999) - (years[b].soloYear ?? years[b].year ?? 9999) ||
-            a.localeCompare(b, "fr")
+    const bandMembers = {};
+    SWIM_BANDS.forEach((band) => {
+      bandMembers[band.id] = [];
+    });
+    [...model.placed].forEach((id) => {
+      if (model.spouseOnly.has(id)) return;
+      const hostId = model.sideOf[id];
+      const bandId = hostId ? swimBandOf(hostId) : swimBandOf(id);
+      if (!bandMembers[bandId]) bandMembers[bandId] = [];
+      bandMembers[bandId].push(id);
+    });
+
+    const rowOf = {};
+    const bandRowCount = {};
+    const mainSeen = new Set();
+
+    SWIM_BANDS.forEach((band) => {
+      const members = bandMembers[band.id] || [];
+      const memberSet = new Set(members);
+      const busy = [];
+      const rowFree = (row, x) => row >= 0 && !busy.some((slot) => slot.row === row && xOverlap(slot.x, x));
+      const claim = (id, row) => {
+        rowOf[id] = row;
+        busy.push({ id, row, x: xOf(id) });
+        bandRowCount[band.id] = Math.max(bandRowCount[band.id] || 0, row + 1);
+      };
+      const findRow = (prefer, x) => {
+        const start = Math.max(0, prefer);
+        if (rowFree(start, x)) return start;
+        for (let delta = 1; delta < 480; delta += 1) {
+          if (rowFree(start + delta, x)) return start + delta;
+          if (start - delta >= 0 && rowFree(start - delta, x)) return start - delta;
+        }
+        return (bandRowCount[band.id] || 0) + 1;
+      };
+
+      const kidsOf = (id) =>
+        (model.kids[id] || []).filter(
+          (kid) => memberSet.has(kid) && !model.sideOf[kid] && sameBandParent(kid, model) === id
         );
-        kids.forEach(walk);
+
+      const treeSize = (rootId) => {
+        const seen = new Set();
+        const walk = (id) => {
+          if (!id || seen.has(id) || !memberSet.has(id) || model.sideOf[id]) return;
+          seen.add(id);
+          kidsOf(id).forEach(walk);
+        };
+        walk(rootId);
+        return seen.size;
       };
-      walk(rootId);
-      order.forEach((id) => {
-        const parentId = model.layoutParent[id];
-        const yearX = Math.max(PAD_X, xOfYear(years[id] && years[id].year));
-        const parent = parentId && positions[parentId] && seen.has(parentId) ? positions[parentId] : null;
-        // Same horizontal band as the parent when the year column is free.
-        const prefer = parent ? parent.y : originY;
-        put(id, prefer, yearX, main, 1);
+
+      const roots = members
+        .filter((id) => !model.sideOf[id] && !sameBandParent(id, model))
+        .sort((a, b) => {
+          if (a === "henry-aix-1225") return -1;
+          if (b === "henry-aix-1225") return 1;
+          return (
+            spineRank(a) - spineRank(b) ||
+            treeSize(b) - treeSize(a) ||
+            yearOf(a) - yearOf(b) ||
+            a.localeCompare(b, "fr")
+          );
+        });
+
+      // Maison spine keeps row 0 across branch-name changes, so the living line
+      // stays one horizontal track. Place earlier years first so a later collateral
+      // cannot push the heir off that track. Cadets take the rows immediately below.
+      if (band.id === "maison") {
+        SPINE.filter((id) => memberSet.has(id) && !model.sideOf[id])
+          .slice()
+          .sort((a, b) => yearOf(a) - yearOf(b) || spineRank(a) - spineRank(b))
+          .forEach((id) => {
+            if (rowOf[id] != null) return;
+            claim(id, findRow(0, xOf(id)));
+          });
+      }
+
+      const placeTree = (rootId) => {
+        const order = [];
+        const seen = new Set();
+        const walk = (id) => {
+          if (!id || seen.has(id) || !memberSet.has(id) || model.sideOf[id]) return;
+          seen.add(id);
+          order.push(id);
+          const kids = kidsOf(id).slice().sort(
+            (a, b) => spineRank(a) - spineRank(b) || yearOf(a) - yearOf(b) || a.localeCompare(b, "fr")
+          );
+          kids.forEach(walk);
+        };
+        walk(rootId);
+        order.forEach((id) => {
+          if (rowOf[id] != null) return;
+          const parentId = sameBandParent(id, model);
+          const x = xOf(id);
+          if (!parentId || rowOf[parentId] == null) {
+            const prefer = band.id === "maison" ? 1 : 0;
+            claim(id, findRow(prefer, x));
+            return;
+          }
+          const parentRow = rowOf[parentId];
+          const prefer = band.id === "maison" && parentRow === 0 && !SPINE.includes(id) ? 1 : parentRow;
+          // Keep the parent row whenever that year is free. Siblings only step
+          // aside when their cards would overlap; a later year does not inherit
+          // a permanent offset from an earlier brother's row.
+          claim(id, findRow(prefer, x));
+        });
+        return seen;
+      };
+
+      roots.forEach((rootId) => {
+        const seen = placeTree(rootId);
+        if (band.id === "maison") seen.forEach((id) => mainSeen.add(id));
       });
-      return seen;
-    };
 
-    const roots = componentRoots(model).sort((a, b) => {
-      if (a === "henry-aix-1225") return -1;
-      if (b === "henry-aix-1225") return 1;
-      return (years[a].year ?? 9999) - (years[b].year ?? 9999);
-    });
-    const sized = roots.map((id) => {
-      const ids = new Set();
-      const walk = (cur) => {
-        if (!cur || ids.has(cur) || !model.placed.has(cur) || model.sideOf[cur]) return;
-        ids.add(cur);
-        (model.kids[cur] || []).forEach(walk);
+      members.forEach((id) => {
+        if (rowOf[id] != null || model.sideOf[id]) return;
+        const prefer = band.id === "maison" && !SPINE.includes(id) ? 1 : 0;
+        claim(id, findRow(prefer, xOf(id)));
+      });
+
+      Object.entries(model.sideOf).forEach(([id, childId]) => {
+        if (!memberSet.has(id)) return;
+        if (rowOf[id] != null) return;
+        const childRow = rowOf[childId];
+        const prefer = childRow == null ? 0 : childRow;
+        claim(id, findRow(prefer, xOf(id)));
+      });
+
+      // Straighten parent → child onto one row when that row is free at the child's year.
+      const straighten = () => {
+        const ordered = members
+          .filter((id) => rowOf[id] != null)
+          .sort((a, b) => yearOf(a) - yearOf(b) || a.localeCompare(b, "fr"));
+        let moved = false;
+        ordered.forEach((id) => {
+          const parentId = sameBandParent(id, model);
+          if (!parentId || rowOf[parentId] == null) return;
+          if (rowOf[id] === rowOf[parentId]) return;
+          if (band.id === "maison" && SPINE.includes(id)) return;
+          if (band.id === "maison" && rowOf[parentId] === 0 && !SPINE.includes(id)) return;
+          const x = xOf(id);
+          const target = rowOf[parentId];
+          const taken = busy.some((slot) => slot.id !== id && slot.row === target && xOverlap(slot.x, x));
+          if (taken) return;
+          const slot = busy.find((item) => item.id === id);
+          if (slot) slot.row = target;
+          rowOf[id] = target;
+          moved = true;
+        });
+        return moved;
       };
-      walk(id);
-      return { id, n: ids.size };
-    });
-    sized.sort((a, b) => b.n - a.n || (a.id === "henry-aix-1225" ? -1 : 1));
-    const mainRoot = sized.length ? sized[0].id : null;
-    const mainSeen = mainRoot ? placeTree(mainRoot, PAD_Y, true) : new Set();
-
-    Object.entries(model.sideOf).forEach(([id, childId]) => {
-      if (!positions[childId] || !mainSeen.has(childId)) return;
-      const child = positions[childId];
-      const x = Math.max(PAD_X, xOfYear(years[id] && years[id].year));
-      put(id, Math.max(36, child.y), x, true, -1);
+      for (let round = 0; round < 8; round += 1) {
+        if (!straighten()) break;
+      }
     });
 
-    // Other components share the same timeline ribbon as the main stem. Stacking
-    // each root in its own band below was what left long empty vertical tails.
-    const others = sized.filter((item) => item.id !== mainRoot);
-    others.forEach((item) => {
-      placeTree(item.id, PAD_Y, false);
-    });
-    Object.entries(model.sideOf).forEach(([id, childId]) => {
-      if (positions[id] || !positions[childId]) return;
-      const child = positions[childId];
-      const x = Math.max(PAD_X, xOfYear(years[id] && years[id].year));
-      put(id, Math.max(36, child.y), x, !!child.main, -1);
+    const lanes = [];
+    let cursorY = PAD_Y;
+    SWIM_BANDS.forEach((band) => {
+      const members = (bandMembers[band.id] || []).filter((id) => rowOf[id] != null);
+      if (!members.length) return;
+      const rowCount = Math.max(1, bandRowCount[band.id] || 1);
+      const rowHeights = Array.from({ length: rowCount }, () => CARD_H);
+      members.forEach((id) => {
+        const row = rowOf[id];
+        if (row == null || row < 0 || row >= rowHeights.length) return;
+        rowHeights[row] = Math.max(rowHeights[row], nodeHeight(id, model.spouseOnly, model));
+      });
+      const rowY = [];
+      let y = cursorY + LANE_LABEL_H;
+      rowHeights.forEach((h, row) => {
+        rowY[row] = y;
+        y += h + STACK_GAP;
+      });
+      const top = cursorY;
+      members.forEach((id) => {
+        const row = rowOf[id] || 0;
+        const h = nodeHeight(id, model.spouseOnly, model);
+        positions[id] = {
+          x: xOf(id),
+          y: rowY[row] != null ? rowY[row] : y,
+          w: CARD_W,
+          h,
+          main: band.id === "maison",
+          row,
+          band: band.id,
+        };
+      });
+      const bottom = Math.max(
+        y,
+        ...members.map((id) => positions[id].y + positions[id].h)
+      );
+      lanes.push({
+        id: band.id,
+        label: band.label,
+        color: band.color,
+        top,
+        bottom: bottom + 8,
+      });
+      cursorY = bottom + LANE_BAND_GAP;
     });
 
-    // Hard overlaps only: stack tightly. Never shift a card off its timeline year.
+    // Pixel safety only: never pull a card up into another lineage's empty row.
     const resolveCardGaps = () => {
-      for (let round = 0; round < 64; round += 1) {
+      for (let round = 0; round < 32; round += 1) {
         let moved = false;
         const ids = Object.keys(positions);
         for (let i = 0; i < ids.length; i += 1) {
@@ -1709,50 +1922,15 @@ if (!hit || !hit.href) return label;
     };
     resolveCardGaps();
 
-    // Pull every card as high as its year column allows — reclaim empty vertical air.
-    // Binary search must use while (lo < hi): with while (hi - lo > 1), a free slot
-    // exactly at Jean's bottom + STACK_GAP (e.g. 152 under a card ending at 144) is
-    // left in `hi` while `lo` stays blocked, so siblings like Pierre stay stranded.
-    const compactVertically = () => {
-      const ids = Object.keys(positions).sort((a, b) => positions[a].y - positions[b].y);
-      for (let round = 0; round < 32; round += 1) {
-        let moved = false;
-        ids.forEach((id) => {
-          const card = positions[id];
-          let lo = 36;
-          let hi = card.y;
-          if (hi <= lo) return;
-          const blocked = (yy) =>
-            Object.entries(positions).some(([oid, other]) => {
-              if (oid === id) return false;
-              return overlaps(other, { x: card.x, y: yy, w: card.w, h: card.h }, PACK_GAP_X, STACK_GAP);
-            });
-          while (lo < hi) {
-            const mid = Math.floor((lo + hi) / 2);
-            if (blocked(mid)) lo = mid + 1;
-            else hi = mid;
-          }
-          const next = blocked(lo) ? card.y : lo;
-          if (next < card.y) {
-            card.y = next;
-            moved = true;
-          }
-        });
-        if (!moved) break;
-      }
-    };
-    compactVertically();
-
-    // Keep timeline x pinned; hard overlaps only — no deep path-clear cascades.
     Object.keys(positions).forEach((id) => {
       const year = years[id] && years[id].year;
       if (year == null) return;
       positions[id].x = Math.max(PAD_X, xOfYear(year));
     });
     resolveCardGaps();
-    compactVertically();
 
-    return { positions, inMain: mainSeen };
+    layoutLanes = lanes;
+    return { positions, inMain: mainSeen, lanes };
   }
 
   function edgeList(model, boxes = geom) {
@@ -2090,6 +2268,24 @@ if (!hit || !hit.href) return label;
     svg.setAttribute("height", String(height));
     svg.setAttribute("aria-hidden", "true");
 
+    layoutLanes.forEach((lane, index) => {
+      const band = document.createElementNS("http://www.w3.org/2000/svg", "rect");
+      band.setAttribute("x", "0");
+      band.setAttribute("y", String(lane.top));
+      band.setAttribute("width", String(width));
+      band.setAttribute("height", String(Math.max(24, lane.bottom - lane.top)));
+      band.setAttribute("class", index % 2 ? "lane-band lane-band-alt" : "lane-band");
+      band.setAttribute("fill", lane.color);
+      svg.appendChild(band);
+      const rule = document.createElementNS("http://www.w3.org/2000/svg", "line");
+      rule.setAttribute("x1", "0");
+      rule.setAttribute("x2", String(width));
+      rule.setAttribute("y1", String(lane.top));
+      rule.setAttribute("y2", String(lane.top));
+      rule.setAttribute("class", "lane-guide");
+      svg.appendChild(rule);
+    });
+
     const axisStart = Math.ceil(YEAR0 / 50) * 50;
     for (let year = axisStart; year <= 2020; year += 50) {
       const x = xOfYear(year);
@@ -2400,8 +2596,10 @@ if (!hit || !hit.href) return label;
     const laid = layoutPositions(model, years);
     geom = laid.positions;
     layoutModel = model;
+    layoutLanes = laid.lanes || layoutLanes;
     // Status, selection and highlight run when progressive paint finishes.
     renderCanvas(model, query);
+    paintLaneLabels();
   }
 
   /** Clear tree highlight; keep the reading panel and selectedId as they are. */
