@@ -839,12 +839,42 @@ main.wrap > p a,
   color: var(--muted);
   margin-bottom: .08rem;
 }
+/* Soft branch pastels. Spine, dimmed filters, and selection stay above these. */
+.person-card[data-tint="aix"] { background: #f7f0dc; border-color: #e0d0a4; }
+.person-card[data-tint="savoie"] { background: #f3efe3; border-color: #ddd2b4; }
+.person-card[data-tint="cusy"] { background: #f6e8ee; border-color: #e0c8d2; }
+.person-card[data-tint="aranc-medieval"] { background: #e6edf6; border-color: #c5d2e4; }
+.person-card[data-tint="aranc"] { background: #eaf3fb; border-color: #c5d8ea; }
+.person-card[data-tint="collateral"] { background: #eef1f5; border-color: #d0d6e0; }
+.person-card[data-tint="dole"] { background: #f6eaee; border-color: #e2ccd4; }
+.person-card[data-tint="pignone"] { background: #e7f2ee; border-color: #c5dbd3; }
+.person-card[data-tint="begnins"] { background: #ebf2e7; border-color: #cdd9c8; }
+.person-card[data-tint="begon"] { background: #f4eee6; border-color: #ddd2c4; }
+.person-card[data-tint="picon"] { background: #efeaf4; border-color: #d5cee0; }
+.person-card[data-tint="other"] { background: #f7f8fc; border-color: #d5dbe6; }
+.person-card.is-mini[data-tint="aix"] { background: #fbf7ee; }
+.person-card.is-mini[data-tint="savoie"] { background: #faf8f2; }
+.person-card.is-mini[data-tint="cusy"] { background: #fbf4f7; }
+.person-card.is-mini[data-tint="aranc-medieval"] { background: #f4f7fb; }
+.person-card.is-mini[data-tint="aranc"] { background: #f5f9fd; }
+.person-card.is-mini[data-tint="collateral"] { background: #f7f8fa; }
+.person-card.is-mini[data-tint="dole"] { background: #fbf5f7; }
+.person-card.is-mini[data-tint="pignone"] { background: #f4faf8; }
+.person-card.is-mini[data-tint="begnins"] { background: #f6faf4; }
+.person-card.is-mini[data-tint="begon"] { background: #faf7f3; }
+.person-card.is-mini[data-tint="picon"] { background: #f8f6fb; }
+.person-card.is-mini[data-tint="other"] { background: #fafbfd; }
+.person-card[data-tint] .name { color: #1a2436; }
+.person-card.is-mini[data-tint] .name { color: #2a3344; }
+
 /* Full house line (Ligne directe): inverted fill and text */
-.person-card.is-spine {
+.person-card.is-spine,
+.person-card.is-spine[data-tint] {
   background: var(--azure-deep);
   border-color: #142848;
   color: #f5f7fb;
 }
+.person-card.is-spine[data-tint] .name { color: #f7f8fc; }
 .person-card.is-spine .name { color: #f7f8fc; }
 .person-card.is-spine .year-flag { color: #c9d4e8; }
 .person-card.is-spine:hover {

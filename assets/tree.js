@@ -1957,6 +1957,30 @@ if (!hit || !hit.href) return label;
     return false;
   }
 
+  function cardTint(person) {
+    if (!person) return "other";
+    if (cusyMembers.has(person.id)) return "cusy";
+    const branch = person.branch || "";
+    if (branch === "savoy-tradition") return "aix";
+    if (branch === "savoy") return "savoie";
+    if (branch === "aranc-medieval") return "aranc-medieval";
+    if (branch === "aranc") return "aranc";
+    if (branch === "collateral") return "collateral";
+    if (branch === "dole") return "dole";
+    if (branch === "binningi-begnins") return "begnins";
+    if (branch.indexOf("begon") === 0 || branch === "forstemann-attestations") return "begon";
+    if (branch === "pignone-del-carretto") return "pignone";
+    if (
+      branch === "seigneurs-picon" ||
+      branch === "dauphine-piconis" ||
+      branch === "aix-picono-witnesses" ||
+      branch === "picon-savone" ||
+      branch === "picco-houses" ||
+      branch === "piemont-pinzonus"
+    ) return "picon";
+    return "other";
+  }
+
   function cardButton(person, role) {
     const btn = document.createElement("button");
     btn.type = "button";
@@ -1969,6 +1993,7 @@ if (!hit || !hit.href) return label;
     btn.dataset.id = person.id;
     btn.dataset.role = role;
     btn.dataset.branch = person.branch;
+    btn.dataset.tint = cardTint(person);
     btn.setAttribute("aria-selected", String(selectedId === person.id));
     btn.style.borderLeftColor = isAlly(person) ? "#c3c0b8" : (branchMeta(person.branch).color || "#2f5a96");
     const marks = person.marks || [];
