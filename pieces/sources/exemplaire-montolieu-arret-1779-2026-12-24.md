@@ -10,7 +10,7 @@ Les neuf photographies de l’annonce, les détails tirés de ces photographies,
 
 ## Ce que les photographies montrent
 
-- Reliure, dos et premier plat aux armes dorées ; gardes marbrées.
+- Reliure, dos et premier plat aux armes dorées ; gardes marbrées. Le fer est le fer n° 3 de Gaspard de Pingon : deux anges, et au bas la croix de l’Ordre des comtes de Lyon.
 - Dédicace manuscrite, lecture proposée : « À Monsieur l’Abbé de Pingon, hommage empressé du curé de Collonges, Collonges tout l’Évêque [lecture incertaine], le 10 Avril 1908 », signée « Belouet curé + » [nom incertain ; l’annonce écrit « Belonet, Collanges »].
 - Page de titre de l’arrêt, avec une signature manuscrite en haut à droite (lecture incertaine : « Tissot » ?).
 - Vignette de la Justice.

@@ -75,7 +75,7 @@ Personnes : [`louis-prangin`](../../personnes.html#louis-prangin) · [`melchionn
 | Objet | Description | Lien |
 |-------|-------------|------|
 | **Arrêt / armes 1779** | Demandeur nommé côté armes / généalogie (Mola) ; extinction Cusy 1819 | Arrêt Turin ; Foras |
-| **Reliure aux armes** | Exemplaires de l’EO 1779 en veau, **armes dorées Pingon** au premier plat. Quatre vues du fer : écu ovale à la fasce, couronne, deux anges, croix au bas | Livre Rare Book ; Clagahé ; Montolieu ; [`armes-pingon-arret-1779-reliure-2026-12-24.md`](armes-pingon-arret-1779-reliure-2026-12-24.md) |
+| **Reliure aux armes** | Exemplaires de l’EO 1779 en veau, **armes dorées Pingon** au premier plat. Fer n° 3 de Gaspard de Pingon : écu ovale à la fasce, couronne, deux anges, croix des comtes de Lyon au bas | Olivier, série 5, planche 453 ; Clagahé ; Montolieu ; [`armes-pingon-arret-1779-reliure-2026-12-24.md`](armes-pingon-arret-1779-reliure-2026-12-24.md) |
 | **Sallenôves / Marlioz** | Hérite 1773 via Malivers / Livron ; chevalier SS. Maurice et Lazare ; lègue 1823 à La Prunarède (fiche Rhône Médiéval : mort 1823 - croiser †1819 Genève) | [Rhône Médiéval](https://www.rhone-medieval.fr/index.php?chateau=9&dept=74&page=accueil) |
 
 ### Planche cuivre de l’édition 1779 (maison)
