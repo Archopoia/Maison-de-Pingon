@@ -81,11 +81,15 @@
     "francois-1424",
     "antoine-fils-francois",
     "pont-1437-1644",
+    "benoit-aranc",
     "jean-aranc-1644",
+    "claude-francois-pingon-1655",
     "jean-antoine-pingon",
+    "joseph-1649",
     "etienne-pingon",
     "claude-alexis-pere",
     "joseph-mollie",
+    "augustin-lagnieu",
     "claude-francois",
     "augustin-1761",
     "jean-marie",
@@ -2039,7 +2043,12 @@ if (!hit || !hit.href) return label;
         svg.appendChild(inner);
         return;
       }
-      const style = statusDraw(edge.status);
+      const bridgeForDraw = edge.bridgeId ? bridgeById[edge.bridgeId] : null;
+      const tieEdge = !!(bridgeForDraw && (TIE_KINDS.has(bridgeForDraw.kind) || TIE_KINDS.has(bridgeForDraw.status)));
+      const drawStatus = tieEdge
+        ? (bridgeForDraw.kind === "acte" || bridgeForDraw.status === "acte" ? "acte-nomme" : (bridgeForDraw.kind || bridgeForDraw.status))
+        : edge.status;
+      const style = statusDraw(drawStatus);
       path.setAttribute("stroke", style.color);
       path.setAttribute("stroke-width", String(style.width));
       if (style.dash) path.setAttribute("stroke-dasharray", style.dash);
@@ -2054,7 +2063,7 @@ if (!hit || !hit.href) return label;
         path.setAttribute("opacity", "0.28");
         path.dataset.revealOpacity = "0.28";
       }
-      const onSpine = SPINE.includes(edge.from) && SPINE.includes(edge.to);
+      const onSpine = !tieEdge && SPINE.includes(edge.from) && SPINE.includes(edge.to);
       if (onSpine && !branchFade) {
         path.setAttribute("class", `${path.getAttribute("class") || ""} edge-spine`.trim());
         path.setAttribute("stroke", "#1c3568");
