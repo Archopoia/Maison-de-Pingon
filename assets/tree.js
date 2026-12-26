@@ -1195,8 +1195,12 @@ if (!hit || !hit.href) return label;
       const host = hosts[0];
       const hostIsSpouse = spouseIds(person).includes(host) || spouseIds(byId[host] || { spouses: [] }).includes(person.id);
       if (hostIsSpouse && byId[host]) {
-        spouseOnly.add(person.id);
-        full.delete(person.id);
+        /* A Pingon mother with no parents of her own stays a card. Collapsing her
+           onto a husband who is already a spouse chip would hide the whole cluster. */
+        if (!isPingon(person)) {
+          spouseOnly.add(person.id);
+          full.delete(person.id);
+        }
         return;
       }
       sideOf[person.id] = childIds[0];
@@ -1237,6 +1241,24 @@ if (!hit || !hit.href) return label;
       spouseOnly.delete(id);
       delete sideOf[id];
     });
+    // A spouse chip is drawn only under a host card, or under a kin chip of that host.
+    // Otherwise the spouse would vanish with the partner.
+    const kinHasHostCard = (id) => {
+      const host = kinHost[id];
+      if (!host || !byId[host]) return false;
+      if (full.has(host) && !spouseOnly.has(host)) return true;
+      return spouseIds(byId[host]).some((sid) => full.has(sid) && !spouseOnly.has(sid));
+    };
+    [...spouseOnly].forEach((id) => {
+      const partners = spouseIds(byId[id] || { spouses: [] });
+      const hosted = partners.some(
+        (sid) => (full.has(sid) && !spouseOnly.has(sid)) || kinHasHostCard(sid)
+      );
+      if (!hosted) {
+        spouseOnly.delete(id);
+        full.add(id);
+      }
+    });
 
     const nodeIds = [...full].filter((id) => !sideOf[id] || full.has(id));
     const placed = new Set(nodeIds.filter((id) => !sideOf[id]));
@@ -1261,7 +1283,12 @@ if (!hit || !hit.href) return label;
       .filter((sid) => model.spouseOnly.has(sid) && visible(byId[sid]))
       .forEach((sid) => {
         out.push({ id: sid, role: "spouse" });
-        kinChips(sid, model).forEach((kid) => out.push({ id: kid, role: "kin" }));
+        kinChips(sid, model).forEach((kid) => {
+          out.push({ id: kid, role: "kin" });
+          spouseIds(byId[kid] || { spouses: [] })
+            .filter((mate) => model.spouseOnly.has(mate) && visible(byId[mate]))
+            .forEach((mate) => out.push({ id: mate, role: "spouse" }));
+        });
       });
     kinChips(id, model).forEach((kid) => out.push({ id: kid, role: "kin" }));
     return out;

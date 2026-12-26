@@ -1,5 +1,7 @@
 # Vieu-d’Izenave 1725 - suite AD vs collation
 
+Mise à jour : 26 déc. 2026. Le mariage du 18 juin 1725 est lu dans le registre départemental, `LOT114983`, vue 36. Voir [`ad-ain-actes-2026-12-26.md`](ad-ain-actes-2026-12-26.md). Le curé n’écrit pas les parents. La note du 2 décembre, ci-dessous, reste comme trace de la collation d’alors.
+
 Mise à jour : 2 déc. 2026 ~01h (Europe/Zurich).
 
 ## Fait GenWeb

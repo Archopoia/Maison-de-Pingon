@@ -97,8 +97,8 @@
   },
   "joseph-mollie": {
     "occupation": "Merchant",
-    "summary": "Joseph de Pingon, a merchant, marries Thérèse Mollie in 1725 at Vieu-d’Izenave. The marriage is entered in the registers of the town hall of Vieu-d’Izenave; Lucile’s tree dates the ceremony to 18 June. Ain Bugey Histoire gives him as son Augustin, canon of Lagnieu, who died on 28 September 1781. Lucile’s tree and Dubreuil’s tree give him as parents Claude, born in 1668, and Anne Galeroz Jasseron, who died in 1706: he is thus the brother of Alexis, born in 1702. His children, in Dubreuil’s tree, are Claude François, from 1729 to 1799, another Claude François in 1732, and André in 1735.",
-    "dateNote": "Marriage in 1725; children born from 1729 to 1735. Son of Claude, born in 1668."
+    "summary": "Joseph de Pingon, a merchant, marries Thérèse Mollie on 18 June 1725 at Vieu-d’Izenave. The register of the Archives of the Ain, Vieu-d’Izenave, 1721–1726, view 36, holds the act: the priest Laguette gives the nuptial blessing to Joseph Pingon of Aranc and to Thérèse Mollie of Corcellettes, after the three banns. The witnesses are Joseph, François, Benoît and Antoine Moiret, of Vieu, unable to write. The priest writes neither Joseph’s parents nor Thérèse’s.\n\nLucile’s tree and Dubreuil’s tree give him as parents Claude, born in 1668, and Anne Galeroz Jasseron, who died in 1706: he is thus the brother of Alexis, born in 1702. His children, in Dubreuil’s tree, are Claude François, from 1729 to 1799, another Claude François in 1732, and André in 1735. Ain Bugey Histoire also gives him as son Augustin, canon of Lagnieu, who died on 28 September 1781.\n\nAnother Joseph Pingon then lives at Aranc: a farrier, husband of Anne Roland, father of a Claude François baptized on 1 June 1729. The two households are not the same.",
+    "dateNote": "Marriage at Vieu-d’Izenave, 18 June 1725, Archives of the Ain, register 1721–1726, view 36. The priest does not write the parents. Children born from 1729 to 1735 according to the online trees."
   },
   "claude-francois-1732": {
     "occupation": "",
@@ -110,12 +110,12 @@
   },
   "therese-mollie": {
     "occupation": "",
-    "summary": "Thérèse Mollie, whom Dubreuil’s tree calls « de Corcelles », comes from the same hamlet as Félix de Pingon, a ploughman. She marries Joseph de Pingon in 1725 at Vieu-d’Izenave; Lucile’s tree dates the marriage to 18 June. Her children, in Dubreuil’s tree, are Claude François, from 1729 to 1799, another Claude François in 1732, and André in 1735. Ain Bugey Histoire also gives her as son Augustin, canon of Lagnieu, who died on 28 September 1781. The marriage is read in the town-hall registers, in the supplementary register and in the registers of Vieu, 1721-1726, which the family keeps with its own.",
-    "dateNote": "Same marriage of 1725 and the same births. No year of her own."
+    "summary": "Thérèse Mollie, whom Dubreuil’s tree calls « de Corcelles », comes from the same hamlet as Félix de Pingon, a ploughman. She marries Joseph de Pingon on 18 June 1725 at Vieu-d’Izenave. The register of the Archives of the Ain, Vieu-d’Izenave, 1721–1726, view 36, names her Thérèse Mollie of Corcellettes. The priest does not write her parents.\n\nHer children, in Dubreuil’s tree, are Claude François, from 1729 to 1799, another Claude François in 1732, and André in 1735. Ain Bugey Histoire also gives her as son Augustin, canon of Lagnieu, who died on 28 September 1781.",
+    "dateNote": "Marriage at Vieu-d’Izenave, 18 June 1725, Archives of the Ain, register 1721–1726, view 36. The priest does not write her parents. No year of her own."
   },
   "claude-francois": {
     "occupation": "Farmer; styled “écuyer” in 1790 (Jacquet)",
-    "summary": "Claude François de Pingon, born in 1729 and died in 1799, marries on 28 August 1758 at Jujurieux Suzanne Geneviève Cattin, according to Faust’s tree. He is the father of Augustin. At the marriage of his son, in 1789, the register names him « Sr Claude François de pingon », and he signs « De Pingon père ». The inventory of Jacquet, in 1990, describes a dispute of 1790 between demoiselle E. Grand, of Nantua, and sieur C. F. Depingon, écuyer, residing at Aranc, in the court jurisdiction of the marquisate of Rougemont: the initials and the place designate him. Tradition makes him a farmer, and Jacquet documents in the village this style of écuyer."
+    "summary": "Claude François de Pingon, born in 1729 and died in 1799, marries on 28 August 1758 at Jujurieux Suzanne Geneviève Cattin, according to Faust’s tree. He is the father of Augustin. At the marriage of his son, in 1789, the register names him « Sr Claude François de pingon », and he signs « De Pingon père ». The inventory of Jacquet, in 1990, describes a dispute of 1790 between demoiselle E. Grand, of Nantua, and sieur C. F. Depingon, écuyer, residing at Aranc, in the court jurisdiction of the marquisate of Rougemont: the initials and the place designate him. Tradition makes him a farmer, and Jacquet documents in the village this style of écuyer.\n\nOn 1 June 1729, at Aranc, another Claude François is baptized, son of Joseph Pingon, farrier, and of Anne Roland. This baptism is not the birth of the farmer of 1729–1799, whom the online trees make son of Joseph, merchant, and of Thérèse Mollie."
   },
   "antoine-francois-1763": {
     "occupation": "",
@@ -536,11 +536,11 @@
     },
     "aranc": {
       "label": "Line of Aranc (living)",
-      "note": "The living line of Aranc rests on the acts: the Rivat contract in 1644 and the testament of 1648, the marriage of Claude and of Anne Jasseron in 1691, the marriage of Joseph and of Thérèse Mollie in the registers of the town hall of Vieu, the marriage of 1789, the esquire in 1790, and the petition of Belley in 1906. This is the cadet line that remained at Aranc, in the continuity of the house."
+      "note": "The living line of Aranc rests on the acts: the Rivat contract in 1644 and the testament of 1648, the marriage of Claude and of Anne Jasseron in 1691, the marriage of Joseph and of Thérèse Mollie on 18 June 1725 in the register of Vieu-d’Izenave, the marriage of 1789, the esquire in 1790, and the petition of Belley in 1906. This is the cadet line that remained at Aranc, in the continuity of the house."
     },
     "collateral": {
       "label": "Collaterals of Aranc",
-      "note": "Alexis is vice-castellan. Agathe is the wife of 1789. Joseph, who died on 22 June 1687, is the first Pingon buried in the chapel of Saint-Michel. Augustin, canon of Lagnieu, dies on 28 September 1781. Antoine, born in 1680, is curate in 1736. This is the same world of Aranc."
+      "note": "Alexis is vice-castellan. Agathe is the wife of 1789. Joseph, who died on 22 June 1687, is the first Pingon buried in the chapel of Saint-Michel. Augustin, canon of Lagnieu, dies on 28 September 1781. Antoine, born in 1680, is curate in 1736. This is the same world of Aranc. In 1677, Jeanne de Pingon is the mother of Claude Neysellon. In October 1705, a Pingon, priest, signs at Aranc. In 1729, a Joseph, farrier, and Anne Roland have a Claude François baptized, distinct from the household of Mollie."
     },
     "pignone-del-carretto": {
       "label": "Pignone del Carretto (Provence · Naples · Alessandria)",
@@ -3473,5 +3473,45 @@
     "occupation": "Rector of Saint-Michel of Aranc",
     "summary": "Pierre de Pingon is named in 1785 as rector of saint-michel of aranc, in the list of rectors of the chapel of Saint-Michel of Aranc. The card is collated: the typescript gives the name, the year and the quality, without a filiation.",
     "dateNote": "List of the rectors of Saint-Michel of Aranc, Pierre-Henri de Pingon, unpublished typescript, chap. III, p. 241. Collated: no kinship is drawn for want of an act."
+  },
+  "joseph-marechal-aranc-1729": {
+    "occupation": "Farrier of Aranc",
+    "summary": "On 1 June 1729, at Aranc, the register names Joseph Pingon, farrier of Aranc, husband of Anne Roland. Their son Claude François is baptized that day. This Joseph is not Joseph, merchant, who marries Thérèse Mollie at Vieu-d’Izenave on 18 June 1725. The two households then live in the same village, and each has a son named Claude François.",
+    "dateNote": "Baptism of his son Claude François, Aranc, 1 June 1729. Archives of the Ain, register of Aranc, 1726–1729, view 20. Distinct from Joseph, merchant, husband of Thérèse Mollie."
+  },
+  "anne-roland": {
+    "occupation": "Wife of Joseph Pingon, farrier",
+    "summary": "Anne Roland is, on 1 June 1729, the wife of Joseph Pingon, farrier of Aranc. The register calls them married. Their son Claude François is baptized that day. She is not Thérèse Mollie.",
+    "dateNote": "Named at the baptism of her son Claude François, Aranc, 1 June 1729."
+  },
+  "claude-francois-marechal-1729": {
+    "occupation": "",
+    "summary": "Claude François de Pingon is baptized at Aranc on 1 June 1729. The register calls him son of Joseph Pingon, farrier of Aranc, and of Anne Roland, a married couple. The godfather is François Bozon; the godmother, Claudine Bernard Besson. He is not the same man as Claude François, 1729–1799, whom the online trees make son of Joseph, merchant, and of Thérèse Mollie.",
+    "dateNote": "Baptized at Aranc on 1 June 1729, Archives of the Ain, register of Aranc, 1726–1729, view 20. Namesake of the farmer Claude François, 1729–1799."
+  },
+  "jeanne-pingon-neysellon": {
+    "occupation": "",
+    "summary": "Jeanne de Pingon is, at the marriage of 6 August 1677 at Aranc, the mother of Claude Neysellon, ploughman of Aranc, widower, who marries Claude Pouget. The groom’s father is Claude Neysellon, ploughman of the same place. The act does not name Jeanne’s parents, and it does not attach her to any other branch.",
+    "dateNote": "Named as mother of Claude Neysellon at the marriage of 6 August 1677, Aranc, register 1658–1679, view 35. No year of her own."
+  },
+  "claude-neysellon-pere": {
+    "occupation": "Ploughman of Aranc",
+    "summary": "Claude Neysellon, ploughman of Aranc, is the father of Claude Neysellon, widower, who marries Claude Pouget on 6 August 1677. The act names Jeanne Pingon as mother.",
+    "dateNote": "Named as father of Claude Neysellon at the marriage of 6 August 1677, Aranc."
+  },
+  "claude-neysellon-1677": {
+    "occupation": "Ploughman of Aranc",
+    "summary": "Claude Neysellon, ploughman of Aranc, widower, marries Claude Pouget on 6 August 1677 at Aranc. The act calls him son of Claude Neysellon, ploughman of the same place, and of Jeanne Pingon.",
+    "dateNote": "Marriage at Aranc, 6 August 1677, Archives of the Ain, register 1658–1679, view 35."
+  },
+  "claude-pouget-1677": {
+    "occupation": "",
+    "summary": "Claude Pouget marries, on 6 August 1677 at Aranc, Claude Neysellon, ploughman of Aranc, widower, son of Claude Neysellon and of Jeanne Pingon.",
+    "dateNote": "Marriage at Aranc, 6 August 1677, with Claude Neysellon."
+  },
+  "pingon-pretre-aranc-1705": {
+    "occupation": "Priest at Aranc (October 1705)",
+    "summary": "In October 1705, at Aranc, a Pingon, priest, buries Philippe, son of Antoine Blanc and of Denise Goyet, of Rougemont, aged one year. The act is signed Pingon, priest; the given name is not written. He is not merged with Antoine, born in 1680, later vicar of Corlier, nor with François and Antoine, rectors of Saint-Michel in 1709, nor with Benoît, parish priest in 1661.",
+    "dateNote": "Signs Pingon, priest, at Aranc, burial of 24–25 October 1705, register of Aranc, 1705–1706, view 6. Given name not written."
   }
 }

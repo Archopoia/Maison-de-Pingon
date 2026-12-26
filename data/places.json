@@ -2,7 +2,7 @@
   "meta": {
     "title": "Lieux de la carte",
     "updated": "2026-12-24",
-    "people": 678,
+    "people": 686,
     "nameTree": 129,
     "unsupportedPeople": [],
     "unsupportedNameTree": [],
@@ -8728,6 +8728,86 @@
       "precision": "commune",
       "from": "place",
       "reason": "place : Dôle"
+    },
+    "joseph-marechal-aranc-1729": {
+      "placeKey": "aranc",
+      "label": "Aranc",
+      "labelEn": "Aranc",
+      "lat": 45.9314,
+      "lon": 5.5186,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Aranc"
+    },
+    "anne-roland": {
+      "placeKey": "aranc",
+      "label": "Aranc",
+      "labelEn": "Aranc",
+      "lat": 45.9314,
+      "lon": 5.5186,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Aranc"
+    },
+    "claude-francois-marechal-1729": {
+      "placeKey": "aranc",
+      "label": "Aranc",
+      "labelEn": "Aranc",
+      "lat": 45.9314,
+      "lon": 5.5186,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Aranc"
+    },
+    "jeanne-pingon-neysellon": {
+      "placeKey": "aranc",
+      "label": "Aranc",
+      "labelEn": "Aranc",
+      "lat": 45.9314,
+      "lon": 5.5186,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Aranc"
+    },
+    "claude-neysellon-pere": {
+      "placeKey": "aranc",
+      "label": "Aranc",
+      "labelEn": "Aranc",
+      "lat": 45.9314,
+      "lon": 5.5186,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Aranc"
+    },
+    "claude-neysellon-1677": {
+      "placeKey": "aranc",
+      "label": "Aranc",
+      "labelEn": "Aranc",
+      "lat": 45.9314,
+      "lon": 5.5186,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Aranc"
+    },
+    "claude-pouget-1677": {
+      "placeKey": "aranc",
+      "label": "Aranc",
+      "labelEn": "Aranc",
+      "lat": 45.9314,
+      "lon": 5.5186,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Aranc"
+    },
+    "pingon-pretre-aranc-1705": {
+      "placeKey": "aranc",
+      "label": "Aranc",
+      "labelEn": "Aranc",
+      "lat": 45.9314,
+      "lon": 5.5186,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Aranc"
     }
   },
   "nameTree": {

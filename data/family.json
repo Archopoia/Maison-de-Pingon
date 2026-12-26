@@ -2,7 +2,7 @@
   "meta": {
     "title": "Maison de Pingon",
     "subtitle": "De la souche aixoise (1225) à la lignée vivante — Bugey et Savoie",
-    "updated": "2026-12-25",
+    "updated": "2026-12-26",
     "bridgeStatus": "aix_stem_chronological_spine",
     "sources": [
       "AD Ain FRAD001_EC LOT2520 (Aranc 1787–1789)",
@@ -59,7 +59,16 @@
       "AD Jura GG 99, Dole, mariage de Claude-Antoine, 19 février 1754",
       "AD Rhône 81GG2, Écully, mariage de Françoise-Magdeleine, 10 mai 1783",
       "Lurion, Nobiliaire de Franche-Comté, 1890, p. 416, Pingon de Vallier",
-      "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, pp. 175–[248]"
+      "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, pp. 175–[248]",
+      "AD Ain LOT114983, Vieu-d’Izenave, vue 36 — mariage de Joseph Pingon et de Thérèse Mollie, 18 juin 1725",
+      "AD Ain LOT2496, Aranc, vue 20 — baptême de Claude François, fils de Joseph, maréchal-ferrant, et d’Anne Roland, 1er juin 1729",
+      "AD Ain LOT2489, Aranc, vue 6 — sépulture signée Pingon, prêtre, 25 octobre 1705",
+      "AD Ain LOT2476, Aranc, vue 35 — mariage de Claude Neysellon, fils de Jeanne Pingon, 6 août 1677",
+      "AD Rhône 1 E 2328 — titres de famille, 1420–1789, consultation en salle",
+      "AD Ain 3 E 1774–1775 — minutes Rivat, Boyeux, hors ligne",
+      "AD Ain 3 E 42141 — minutes Barbier, 1583–1589, hors ligne",
+      "AD Ain 25 B 614–632 — marquisat de Rougemont, 1712–1790, hors ligne",
+      "AD Ain LOT62093–LOT62108, Montgriffon — contrôle négatif, 0 Pingon ; trou 1604–1639"
     ],
     "linkStatuses": [
       {
@@ -83,7 +92,7 @@
         "draw": "dashed"
       }
     ],
-    "peopleCount": 678
+    "peopleCount": 686
   },
   "branches": [
     {
@@ -114,13 +123,13 @@
       "id": "aranc",
       "label": "Lignée d’Aranc (vivante)",
       "color": "#2f5a96",
-      "note": "La lignée vivante d’Aranc tient sur les actes : le contrat Rivat en 1644 et le testament de 1648, le mariage de Claude et d’Anne Jasseron en 1691, le mariage de Joseph et de Thérèse Mollie dans les registres de la mairie de Vieu, le mariage de 1789, l’écuyer en 1790, et la requête de Belley en 1906. C’est la cadette restée à Aranc, dans la continuité de la maison."
+      "note": "La lignée vivante d’Aranc tient sur les actes : le contrat Rivat en 1644 et le testament de 1648, le mariage de Claude et d’Anne Jasseron en 1691, le mariage de Joseph et de Thérèse Mollie le 18 juin 1725 dans le registre de Vieu-d’Izenave, le mariage de 1789, l’écuyer en 1790, et la requête de Belley en 1906. C’est la cadette restée à Aranc, dans la continuité de la maison."
     },
     {
       "id": "collateral",
       "label": "Collatéraux d’Aranc",
       "color": "#5c6d86",
-      "note": "Alexis est vice-châtelain. Agathe est l’épouse de 1789. Joseph, mort le 22 juin 1687, est le premier Pingon enseveli dans la chapelle Saint-Michel. Augustin, chanoine de Lagnieu, meurt le 28 septembre 1781. Antoine, né en 1680, est vicaire en 1736. C’est le même monde arancien."
+      "note": "Alexis est vice-châtelain. Agathe est l’épouse de 1789. Joseph, mort le 22 juin 1687, est le premier Pingon enseveli dans la chapelle Saint-Michel. Augustin, chanoine de Lagnieu, meurt le 28 septembre 1781. Antoine, né en 1680, est vicaire en 1736. C’est le même monde arancien. En 1677, Jeanne de Pingon est mère de Claude Neysellon. En octobre 1705, un Pingon, prêtre, signe à Aranc. En 1729, un Joseph, maréchal-ferrant, et Anne Roland font baptiser un Claude François, distinct du ménage de Mollie."
     },
     {
       "id": "pignone-del-carretto",
@@ -2032,19 +2041,20 @@
       "family": "Pingon",
       "birth": "",
       "death": "",
-      "dateDisplay": "attesté 1725–1735",
-      "dateNote": "Mariage en 1725 ; enfants nés de 1729 à 1735. Fils de Claude, né en 1668.",
+      "dateDisplay": "marié le 18 juin 1725",
+      "dateNote": "Mariage à Vieu-d’Izenave, 18 juin 1725, Archives de l’Ain, registre 1721–1726, vue 36. Le curé n’écrit pas les parents. Enfants nés de 1729 à 1735 selon les arbres en ligne.",
       "layoutYear": 1725,
       "place": "Aranc",
       "sex": "M",
       "branch": "aranc",
       "occupation": "Marchand",
-      "summary": "Joseph de Pingon, marchand, épouse Thérèse Mollie en 1725 à Vieu-d’Izenave. Le mariage est porté dans les registres de la mairie de Vieu-d’Izenave ; l’arbre de Lucile date la cérémonie du 18 juin. Ain Bugey Histoire lui donne pour fils Augustin, chanoine de Lagnieu, mort le 28 septembre 1781.\n\nLes arbres de Lucile et de Dubreuil lui donnent pour parents Claude, né en 1668, et Anne Galeroz Jasseron, morte en 1706 : il est ainsi le frère d’Alexis, né en 1702. Ses enfants, dans l’arbre de Dubreuil, sont Claude François, de 1729 à 1799, un autre Claude François en 1732, et André en 1735.",
+      "summary": "Joseph de Pingon, marchand, épouse Thérèse Mollie le 18 juin 1725 à Vieu-d’Izenave. Le registre des Archives de l’Ain, Vieu-d’Izenave, 1721–1726, vue 36, porte l’acte : le curé Laguette donne la bénédiction nuptiale à Joseph Pingon d’Aranc et à Thérèse Mollie de Corcellettes, après les trois publications. Les témoins sont Joseph, François, Benoît et Antoine Moiret, de Vieu, illettrés. Le curé n’écrit ni les parents de Joseph ni ceux de Thérèse.\n\nLes arbres de Lucile et de Dubreuil lui donnent pour parents Claude, né en 1668, et Anne Galeroz Jasseron, morte en 1706 : il est ainsi le frère d’Alexis, né en 1702. Ses enfants, dans l’arbre de Dubreuil, sont Claude François, de 1729 à 1799, un autre Claude François en 1732, et André en 1735. Ain Bugey Histoire lui donne aussi pour fils Augustin, chanoine de Lagnieu, mort le 28 septembre 1781.\n\nUn autre Joseph Pingon vit alors à Aranc : maréchal-ferrant, époux d’Anne Roland, père d’un Claude François baptisé le 1er juin 1729. Les deux ménages ne se confondent pas.",
       "tags": [
         "lucile1950",
         "dubreuil",
         "1725",
-        "marchand"
+        "marchand",
+        "acte 1725"
       ],
       "parents": [
         "claude-alexis-pere",
@@ -2066,6 +2076,14 @@
         {
           "label": "Ain Bugey Histoire, Augustin fils de Joseph et de Thérèse Mollie",
           "url": "https://ain-bugey-histoire.com/genealogie-ain-bugey-famille/bourgeoisie-noblesse/240-la-famille-pingon"
+        },
+        {
+          "label": "Archives de l’Ain, Vieu-d’Izenave, 1721–1726, vue 36, mariage du 18 juin 1725",
+          "url": "https://www.archives.ain.fr/ark:/22231/vta46a03de0ac2b18b4"
+        },
+        {
+          "label": "Copie du mariage de Joseph Pingon et de Thérèse Mollie, Vieu-d’Izenave, 18 juin 1725",
+          "url": "pieces/vieu-1725-joseph-mollie.png"
         }
       ],
       "parentLinks": [
@@ -2083,6 +2101,14 @@
       "particle": "de",
       "arms": [
         "pingon-pleines"
+      ],
+      "media": [
+        {
+          "src": "pieces/vieu-1725-joseph-mollie.png",
+          "caption": "Mariage de Joseph Pingon et de Thérèse Mollie, Vieu-d’Izenave, 18 juin 1725",
+          "credit": "Archives de l’Ain, Vieu-d’Izenave, 1721–1726, vue 36",
+          "url": "https://www.archives.ain.fr/ark:/22231/vta46a03de0ac2b18b4"
+        }
       ]
     },
     {
@@ -2171,14 +2197,14 @@
       "family": "Mollie",
       "birth": "",
       "death": "",
-      "dateDisplay": "attestée 1725–1735",
-      "dateNote": "Même mariage de 1725 et les mêmes naissances. Pas de millésime propre.",
+      "dateDisplay": "mariée le 18 juin 1725",
+      "dateNote": "Mariage à Vieu-d’Izenave, 18 juin 1725, Archives de l’Ain, registre 1721–1726, vue 36. Le curé n’écrit pas ses parents. Pas de millésime propre.",
       "layoutYear": 1725,
       "place": "Corcelles / Vieu-d’Izenave",
       "sex": "F",
       "branch": "aranc",
       "occupation": "",
-      "summary": "Thérèse Mollie, que l’arbre de Dubreuil dit « de Corcelles », vient du même hameau que Félix de Pingon, laboureur. Elle épouse Joseph de Pingon en 1725 à Vieu-d’Izenave ; l’arbre de Lucile date le mariage du 18 juin.\n\nSes enfants, dans l’arbre de Dubreuil, sont Claude François, de 1729 à 1799, un autre Claude François en 1732, et André en 1735. Ain Bugey Histoire lui donne aussi pour fils Augustin, chanoine de Lagnieu, mort le 28 septembre 1781. Le mariage se lit dans les registres de la mairie, dans le registre complémentaire et dans les registres de Vieu, 1721-1726, que la famille conserve avec les siens.",
+      "summary": "Thérèse Mollie, que l’arbre de Dubreuil dit « de Corcelles », vient du même hameau que Félix de Pingon, laboureur. Elle épouse Joseph de Pingon le 18 juin 1725 à Vieu-d’Izenave. Le registre des Archives de l’Ain, Vieu-d’Izenave, 1721–1726, vue 36, la nomme Thérèse Mollie de Corcellettes. Le curé n’écrit pas ses parents.\n\nSes enfants, dans l’arbre de Dubreuil, sont Claude François, de 1729 à 1799, un autre Claude François en 1732, et André en 1735. Ain Bugey Histoire lui donne aussi pour fils Augustin, chanoine de Lagnieu, mort le 28 septembre 1781.",
       "tags": [
         "1725",
         "Corcelles",
@@ -2196,9 +2222,25 @@
       ],
       "sources": [
         "Geneanet lucile1950",
-        "Geneanet dubreuil"
+        "Geneanet dubreuil",
+        {
+          "label": "Archives de l’Ain, Vieu-d’Izenave, 1721–1726, vue 36, mariage du 18 juin 1725",
+          "url": "https://www.archives.ain.fr/ark:/22231/vta46a03de0ac2b18b4"
+        },
+        {
+          "label": "Copie du mariage de Joseph Pingon et de Thérèse Mollie, Vieu-d’Izenave, 18 juin 1725",
+          "url": "pieces/vieu-1725-joseph-mollie.png"
+        }
       ],
-      "parentLinks": []
+      "parentLinks": [],
+      "media": [
+        {
+          "src": "pieces/vieu-1725-joseph-mollie.png",
+          "caption": "Mariage de Joseph Pingon et de Thérèse Mollie, Vieu-d’Izenave, 18 juin 1725",
+          "credit": "Archives de l’Ain, Vieu-d’Izenave, 1721–1726, vue 36",
+          "url": "https://www.archives.ain.fr/ark:/22231/vta46a03de0ac2b18b4"
+        }
+      ]
     },
     {
       "id": "claude-francois",
@@ -2211,7 +2253,7 @@
       "sex": "M",
       "branch": "aranc",
       "occupation": "Cultivateur ; stylé « écuyer » en 1790 (Jacquet)",
-      "summary": "Claude François de Pingon, né en 1729 et mort en 1799, épouse le 28 août 1758 à Jujurieux Suzanne Geneviève Cattin, d’après l’arbre de Faust. Il est le père d’Augustin. Au mariage de son fils, en 1789, le registre le nomme « Sr Claude François de pingon », et il signe « De Pingon père ».\n\nL’inventaire de Jacquet, en 1990, décrit un litige de 1790 entre la demoiselle E. Grand, de Nantua, et le sieur C. F. Depingon, écuyer, demeurant à Aranc, dans la curialité du marquisat de Rougemont : les initiales et le lieu le désignent. La tradition en fait un cultivateur, et Jacquet documente au village ce style d’écuyer.",
+      "summary": "Claude François de Pingon, né en 1729 et mort en 1799, épouse le 28 août 1758 à Jujurieux Suzanne Geneviève Cattin, d’après l’arbre de Faust. Il est le père d’Augustin. Au mariage de son fils, en 1789, le registre le nomme « Sr Claude François de pingon », et il signe « De Pingon père ».\n\nL’inventaire de Jacquet, en 1990, décrit un litige de 1790 entre la demoiselle E. Grand, de Nantua, et le sieur C. F. Depingon, écuyer, demeurant à Aranc, dans la curialité du marquisat de Rougemont : les initiales et le lieu le désignent. La tradition en fait un cultivateur, et Jacquet documente au village ce style d’écuyer.\n\nLe 1er juin 1729, à Aranc, un autre Claude François est baptisé, fils de Joseph Pingon, maréchal-ferrant, et d’Anne Roland. Ce baptême ne se confond pas avec la naissance du cultivateur de 1729–1799, que les arbres en ligne font fils de Joseph, marchand, et de Thérèse Mollie.",
       "tags": [
         "écuyer",
         "père 1789"
@@ -2235,18 +2277,22 @@
         "Mariage Aranc 22 VI 1789",
         "Geneanet faust3",
         "Faure David-Nillet (14 enfants)",
-        "Jacquet inventaire Aranc 1990 (C.F. Depingon écuyer)"
+        "Jacquet inventaire Aranc 1990 (C.F. Depingon écuyer)",
+        {
+          "label": "Archives de l’Ain, registre d’Aranc, 1726–1729, vue 20, baptême du 1er juin 1729",
+          "url": "https://www.archives.ain.fr/ark:/22231/vtae93f69dcef4ee6e9"
+        }
       ],
       "parentLinks": [
         {
           "id": "joseph-mollie",
           "status": "collige",
-          "source": "Arbre Dubreuil : Claude François, 1729-1799, fils de Joseph. L’acte de 1789 le nomme comme père d’Augustin, pas comme fils de Joseph"
+          "source": "Arbre Dubreuil : Claude François, 1729-1799, fils de Joseph. L’acte de 1789 le nomme comme père d’Augustin, pas comme fils de Joseph. Le baptême du 1er juin 1729 à Aranc nomme un autre Claude François, fils du maréchal-ferrant et d’Anne Roland."
         },
         {
           "id": "therese-mollie",
           "status": "collige",
-          "source": "Arbre Dubreuil : fils de Thérèse Mollie. Le mariage de 1725 à Vieu est cité, l’acte n’a pas été revu"
+          "source": "Arbre Dubreuil : fils de Thérèse Mollie. Le mariage du 18 juin 1725 à Vieu-d’Izenave est lu au registre de Vieu-d’Izenave, 1721–1726, vue 36 ; l’acte ne nomme pas les enfants."
         }
       ],
       "arms": [
@@ -28161,6 +28207,362 @@
       "branch": "dole",
       "occupation": "Épouse de Jean de Pingon",
       "summary": "Demoiselle Claudine de Cœur épouse Jean de Pingon. Le tapuscrit les donne comme grands-parents de Claude-Antoine de Pingon, né à Étrepigney en 1698. Le lien avec Jean-Baptiste, père de Claude-Antoine dans les actes, attend encore un registre primaire."
+    },
+    {
+      "birth": "",
+      "death": "",
+      "parents": [],
+      "spouses": [
+        "anne-roland"
+      ],
+      "children": [
+        "claude-francois-marechal-1729"
+      ],
+      "parentLinks": [],
+      "tags": [
+        "1729",
+        "Aranc",
+        "maréchal-ferrant",
+        "homonyme"
+      ],
+      "sources": [
+        {
+          "label": "Archives de l’Ain, registre d’Aranc, 1726–1729, vue 20, baptême du 1er juin 1729",
+          "url": "https://www.archives.ain.fr/ark:/22231/vtae93f69dcef4ee6e9"
+        },
+        {
+          "label": "Copie du baptême de Claude François, fils de Joseph, maréchal-ferrant, et d’Anne Roland, Aranc, 1er juin 1729",
+          "url": "pieces/aranc-1729-pingon.png"
+        }
+      ],
+      "arms": [
+        "pingon-pleines"
+      ],
+      "id": "joseph-marechal-aranc-1729",
+      "given": "Joseph",
+      "family": "Pingon",
+      "particle": "de",
+      "dateDisplay": "attesté le 1er juin 1729",
+      "dateNote": "Baptême de son fils Claude François, Aranc, 1er juin 1729. Archives de l’Ain, registre d’Aranc, 1726–1729, vue 20. Distinct de Joseph, marchand, époux de Thérèse Mollie.",
+      "layoutYear": 1729,
+      "place": "Aranc",
+      "sex": "M",
+      "branch": "collateral",
+      "occupation": "Maréchal-ferrant d’Aranc",
+      "summary": "Le 1er juin 1729, à Aranc, le registre nomme Joseph Pingon, maréchal-ferrant d’Aranc, époux d’Anne Roland. Leur fils Claude François est baptisé ce jour-là. Ce Joseph n’est pas Joseph, marchand, qui épouse Thérèse Mollie à Vieu-d’Izenave le 18 juin 1725. Les deux ménages vivent alors au même village, et chacun a un fils nommé Claude François.",
+      "media": [
+        {
+          "src": "pieces/aranc-1729-pingon.png",
+          "caption": "Baptême de Claude François, fils de Joseph Pingon, maréchal-ferrant, et d’Anne Roland, Aranc, 1er juin 1729",
+          "credit": "Archives de l’Ain, registre d’Aranc, 1726–1729, vue 20",
+          "url": "https://www.archives.ain.fr/ark:/22231/vtae93f69dcef4ee6e9"
+        }
+      ]
+    },
+    {
+      "birth": "",
+      "death": "",
+      "parents": [],
+      "spouses": [
+        "joseph-marechal-aranc-1729"
+      ],
+      "children": [
+        "claude-francois-marechal-1729"
+      ],
+      "parentLinks": [],
+      "tags": [
+        "1729",
+        "Aranc"
+      ],
+      "sources": [
+        {
+          "label": "Archives de l’Ain, registre d’Aranc, 1726–1729, vue 20, baptême du 1er juin 1729",
+          "url": "https://www.archives.ain.fr/ark:/22231/vtae93f69dcef4ee6e9"
+        }
+      ],
+      "arms": [],
+      "id": "anne-roland",
+      "given": "Anne",
+      "family": "Roland",
+      "dateDisplay": "attestée le 1er juin 1729",
+      "dateNote": "Nommée au baptême de son fils Claude François, Aranc, 1er juin 1729.",
+      "layoutYear": 1729,
+      "place": "Aranc",
+      "sex": "F",
+      "branch": "collateral",
+      "occupation": "Épouse de Joseph Pingon, maréchal-ferrant",
+      "summary": "Anne Roland est, le 1er juin 1729, l’épouse de Joseph Pingon, maréchal-ferrant d’Aranc. Le registre les dit mariés. Leur fils Claude François est baptisé ce jour-là. Elle n’est pas Thérèse Mollie."
+    },
+    {
+      "birth": "1729-06-01",
+      "death": "",
+      "parents": [
+        "joseph-marechal-aranc-1729",
+        "anne-roland"
+      ],
+      "spouses": [],
+      "children": [],
+      "parentLinks": [
+        {
+          "id": "joseph-marechal-aranc-1729",
+          "status": "acte",
+          "source": "Baptême d’Aranc, 1er juin 1729 : fils de Joseph Pingon, maréchal-ferrant, et d’Anne Roland."
+        },
+        {
+          "id": "anne-roland",
+          "status": "acte",
+          "source": "Baptême d’Aranc, 1er juin 1729 : mère Anne Roland."
+        }
+      ],
+      "tags": [
+        "1729",
+        "Aranc",
+        "homonyme"
+      ],
+      "sources": [
+        {
+          "label": "Archives de l’Ain, registre d’Aranc, 1726–1729, vue 20, baptême du 1er juin 1729",
+          "url": "https://www.archives.ain.fr/ark:/22231/vtae93f69dcef4ee6e9"
+        },
+        {
+          "label": "Copie du baptême de Claude François, fils de Joseph, maréchal-ferrant, et d’Anne Roland, Aranc, 1er juin 1729",
+          "url": "pieces/aranc-1729-pingon.png"
+        }
+      ],
+      "arms": [
+        "pingon-pleines"
+      ],
+      "id": "claude-francois-marechal-1729",
+      "given": "Claude François",
+      "family": "Pingon",
+      "particle": "de",
+      "dateDisplay": "baptisé le 1er juin 1729",
+      "dateNote": "Baptême à Aranc, 1er juin 1729, Archives de l’Ain, registre d’Aranc, 1726–1729, vue 20. Homonyme du cultivateur Claude François, 1729–1799.",
+      "layoutYear": 1729,
+      "place": "Aranc",
+      "sex": "M",
+      "branch": "collateral",
+      "occupation": "",
+      "summary": "Claude François de Pingon est baptisé à Aranc le 1er juin 1729. Le registre le dit fils de Joseph Pingon, maréchal-ferrant d’Aranc, et d’Anne Roland, mariés. Le parrain est François Bozon ; la marraine, Claudine Bernard Besson. Il ne se confond pas avec Claude François, 1729–1799, que les arbres en ligne font fils de Joseph, marchand, et de Thérèse Mollie.",
+      "media": [
+        {
+          "src": "pieces/aranc-1729-pingon.png",
+          "caption": "Baptême de Claude François, fils de Joseph Pingon, maréchal-ferrant, et d’Anne Roland, Aranc, 1er juin 1729",
+          "credit": "Archives de l’Ain, registre d’Aranc, 1726–1729, vue 20",
+          "url": "https://www.archives.ain.fr/ark:/22231/vtae93f69dcef4ee6e9"
+        }
+      ]
+    },
+    {
+      "birth": "",
+      "death": "",
+      "parents": [],
+      "spouses": [
+        "claude-neysellon-pere"
+      ],
+      "children": [
+        "claude-neysellon-1677"
+      ],
+      "parentLinks": [],
+      "tags": [
+        "1677",
+        "Aranc"
+      ],
+      "sources": [
+        {
+          "label": "Archives de l’Ain, Aranc, 1658–1679, vue 35, mariage du 6 août 1677",
+          "url": "https://www.archives.ain.fr/ark:/22231/vtac24ca80da0342c94"
+        },
+        {
+          "label": "Copie du mariage de Claude Neysellon et de Claude Pouget, Aranc, 6 août 1677",
+          "url": "pieces/aranc-1677-jeanne-pingon.png"
+        }
+      ],
+      "arms": [
+        "pingon-pleines"
+      ],
+      "id": "jeanne-pingon-neysellon",
+      "given": "Jeanne",
+      "family": "Pingon",
+      "particle": "de",
+      "dateDisplay": "attestée avant 1677",
+      "dateNote": "Nommée mère de Claude Neysellon au mariage du 6 août 1677, Aranc, registre 1658–1679, vue 35. Pas de millésime propre.",
+      "layoutYear": 1650,
+      "place": "Aranc",
+      "sex": "F",
+      "branch": "collateral",
+      "occupation": "",
+      "summary": "Jeanne de Pingon est, au mariage du 6 août 1677 à Aranc, la mère de Claude Neysellon, laboureur d’Aranc, veuf, qui épouse Claude Pouget. Le père du marié est Claude Neysellon, laboureur du même lieu. L’acte ne nomme pas les parents de Jeanne, et il ne la rattache à aucune autre branche.",
+      "media": [
+        {
+          "src": "pieces/aranc-1677-jeanne-pingon.png",
+          "caption": "Mariage de Claude Neysellon et de Claude Pouget, Aranc, 6 août 1677 ; la mère du marié est Jeanne Pingon",
+          "credit": "Archives de l’Ain, Aranc, 1658–1679, vue 35",
+          "url": "https://www.archives.ain.fr/ark:/22231/vtac24ca80da0342c94"
+        }
+      ]
+    },
+    {
+      "birth": "",
+      "death": "",
+      "parents": [],
+      "spouses": [
+        "jeanne-pingon-neysellon"
+      ],
+      "children": [
+        "claude-neysellon-1677"
+      ],
+      "parentLinks": [],
+      "tags": [
+        "1677",
+        "Aranc"
+      ],
+      "sources": [
+        {
+          "label": "Archives de l’Ain, Aranc, 1658–1679, vue 35, mariage du 6 août 1677",
+          "url": "https://www.archives.ain.fr/ark:/22231/vtac24ca80da0342c94"
+        }
+      ],
+      "arms": [],
+      "id": "claude-neysellon-pere",
+      "given": "Claude",
+      "family": "Neysellon",
+      "dateDisplay": "attesté en 1677",
+      "dateNote": "Nommé père de Claude Neysellon au mariage du 6 août 1677, Aranc.",
+      "layoutYear": 1650,
+      "place": "Aranc",
+      "sex": "M",
+      "branch": "collateral",
+      "occupation": "Laboureur d’Aranc",
+      "summary": "Claude Neysellon, laboureur d’Aranc, est le père de Claude Neysellon, veuf, qui épouse Claude Pouget le 6 août 1677. L’acte nomme pour mère Jeanne Pingon."
+    },
+    {
+      "birth": "",
+      "death": "",
+      "parents": [
+        "claude-neysellon-pere",
+        "jeanne-pingon-neysellon"
+      ],
+      "spouses": [
+        "claude-pouget-1677"
+      ],
+      "children": [],
+      "parentLinks": [
+        {
+          "id": "claude-neysellon-pere",
+          "status": "acte",
+          "source": "Mariage d’Aranc, 6 août 1677 : fils de Claude Neysellon, laboureur d’Aranc."
+        },
+        {
+          "id": "jeanne-pingon-neysellon",
+          "status": "acte",
+          "source": "Mariage d’Aranc, 6 août 1677 : fils de Jeanne Pingon."
+        }
+      ],
+      "tags": [
+        "1677",
+        "Aranc"
+      ],
+      "sources": [
+        {
+          "label": "Archives de l’Ain, Aranc, 1658–1679, vue 35, mariage du 6 août 1677",
+          "url": "https://www.archives.ain.fr/ark:/22231/vtac24ca80da0342c94"
+        },
+        {
+          "label": "Copie du mariage de Claude Neysellon et de Claude Pouget, Aranc, 6 août 1677",
+          "url": "pieces/aranc-1677-jeanne-pingon.png"
+        }
+      ],
+      "arms": [],
+      "id": "claude-neysellon-1677",
+      "given": "Claude",
+      "family": "Neysellon",
+      "dateDisplay": "marié le 6 août 1677",
+      "dateNote": "Mariage à Aranc, 6 août 1677, Archives de l’Ain, registre 1658–1679, vue 35.",
+      "layoutYear": 1677,
+      "place": "Aranc",
+      "sex": "M",
+      "branch": "collateral",
+      "occupation": "Laboureur d’Aranc",
+      "summary": "Claude Neysellon, laboureur d’Aranc, veuf, épouse Claude Pouget le 6 août 1677 à Aranc. L’acte le dit fils de Claude Neysellon, laboureur du même lieu, et de Jeanne Pingon."
+    },
+    {
+      "birth": "",
+      "death": "",
+      "parents": [],
+      "spouses": [
+        "claude-neysellon-1677"
+      ],
+      "children": [],
+      "parentLinks": [],
+      "tags": [
+        "1677",
+        "Aranc"
+      ],
+      "sources": [
+        {
+          "label": "Archives de l’Ain, Aranc, 1658–1679, vue 35, mariage du 6 août 1677",
+          "url": "https://www.archives.ain.fr/ark:/22231/vtac24ca80da0342c94"
+        }
+      ],
+      "arms": [],
+      "id": "claude-pouget-1677",
+      "given": "Claude",
+      "family": "Pouget",
+      "dateDisplay": "mariée le 6 août 1677",
+      "dateNote": "Mariage à Aranc, 6 août 1677, avec Claude Neysellon.",
+      "layoutYear": 1677,
+      "place": "Aranc",
+      "sex": "F",
+      "branch": "collateral",
+      "occupation": "",
+      "summary": "Claude Pouget épouse, le 6 août 1677 à Aranc, Claude Neysellon, laboureur d’Aranc, veuf, fils de Claude Neysellon et de Jeanne Pingon."
+    },
+    {
+      "birth": "",
+      "death": "",
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "parentLinks": [],
+      "tags": [
+        "1705",
+        "Aranc",
+        "prêtre"
+      ],
+      "sources": [
+        {
+          "label": "Archives de l’Ain, Aranc, 1705–1706, vue 6, sépulture des 24–25 octobre 1705",
+          "url": "https://www.archives.ain.fr/ark:/22231/vta445ffd009add2bcb"
+        },
+        {
+          "label": "Copie de la sépulture signée Pingon, prêtre, Aranc, 25 octobre 1705",
+          "url": "pieces/aranc-1705-pingon.png"
+        }
+      ],
+      "arms": [
+        "pingon-pleines"
+      ],
+      "id": "pingon-pretre-aranc-1705",
+      "given": "N.",
+      "family": "Pingon",
+      "particle": "de",
+      "dateDisplay": "octobre 1705",
+      "dateNote": "Signe Pingon, prêtre, à Aranc, sépulture des 24–25 octobre 1705, registre d’Aranc, 1705–1706, vue 6. Prénom non écrit.",
+      "layoutYear": 1705,
+      "place": "Aranc",
+      "sex": "M",
+      "branch": "collateral",
+      "occupation": "Prêtre à Aranc (octobre 1705)",
+      "summary": "En octobre 1705, à Aranc, un Pingon, prêtre, ensevelit Philippe, fils d’Antoine Blanc et de Denise Goyet, de Rougemont, âgé d’un an. L’acte est signé Pingon, prêtre ; le prénom n’est pas écrit. On ne le fond ni avec Antoine, né en 1680, plus tard vicaire de Corlier, ni avec François et Antoine, recteurs de Saint-Michel en 1709, ni avec Benoît, curé en 1661.",
+      "media": [
+        {
+          "src": "pieces/aranc-1705-pingon.png",
+          "caption": "Sépulture de Philippe Blanc, Aranc, 25 octobre 1705, signée Pingon, prêtre",
+          "credit": "Archives de l’Ain, Aranc, 1705–1706, vue 6",
+          "url": "https://www.archives.ain.fr/ark:/22231/vta445ffd009add2bcb"
+        }
+      ]
     }
   ],
   "focusLine": [

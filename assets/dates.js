@@ -121,6 +121,9 @@
     2471: "le registre d’Aranc, 1643–1650",
     2470: "le registre d’Aranc, 1641–1643",
     114983: "les registres de Vieu, 1721–1726",
+    2496: "le registre d’Aranc, 1726–1729",
+    2489: "le registre d’Aranc, 1705–1706",
+    2476: "le registre d’Aranc, 1658–1679",
   };
 
   const NOTES = {
@@ -283,6 +286,8 @@
     text = text.replace(/lien exact avec Hyacinthe \/ Marie-Hyacinthe non colligé/g, "le lien exact avec Hyacinthe ou Marie-Hyacinthe n’est pas encore établi par un acte");
     text = text.replace(/acte collationné/g, "acte relu");
     text = text.replace(/non colligé/g, "n’est pas encore établi par un acte");
+    text = text.replace(/captures d’arbres colligés/g, "pages d’arbres en ligne");
+    text = text.replace(/arbres colligés/g, "arbres en ligne");
     text = text.replace(/colligé/g, "rapproché de l’acte");
     text = text.replace(/collation/g, "lecture");
     text = text.replace(/numéro de Sosa/g, "numéro d’arbre");
@@ -342,8 +347,6 @@
     text = text.replace(/fiche abrégée/g, "les arbres de la famille");
     text = text.replace(/fiche, fourchette conservée/g, "les arbres de Lucile et de Faust");
     text = text.replace(/fourchette conservée/g, "les deux années");
-    text = text.replace(/arbres colligés/g, "arbres en ligne");
-    text = text.replace(/captures d’arbres colligés/g, "pages d’arbres en ligne");
     text = text.replace(/\bBMS\b/g, "registres paroissiaux");
     text = text.replace(/arrêt \/ Malte(?: 1560)?/g, "l’arrêt et la preuve de Malte, 1560");
     text = text.replace(/\bAD Ain\b,?/g, "Archives de l’Ain,");
@@ -412,7 +415,8 @@
         .replace(/\bJacquet inventaire Aranc\b/g, "Jacquet Aranc inventory")
         .replace(/\binventaire Aranc\b/g, "Aranc inventory")
         .replace(/\bJacquet inventaire\b/g, "Jacquet inventory")
-        .replace(/\bSource :/g, "Source:");
+        .replace(/\bSource :/g, "Source:")
+        .replace(/1725 = mariage 18 June 1725 à Vieu-d’Izenave/g, "1725 is the marriage of 18 June 1725 at Vieu-d’Izenave");
     }
     return window.PingonI18n ? PingonI18n.tr(text) : text;
   }
