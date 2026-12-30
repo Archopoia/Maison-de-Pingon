@@ -55,7 +55,7 @@ FILMS = [
   f"Le 10 mai 1783, à Écully, {T('francoise-magdeleine-dole','Françoise-Magdeleine de Pingon')} épouse {T('jouffroy-abbans','Claude-François de Jouffroy d’Abbans')}. Le 15 juillet, à Lyon, le bateau à vapeur de son mari remonte la Saône devant la foule.",
   "The Écully wedding and the Pyroscaphe, 1783",
   f"On 10 May 1783, at Écully, {T('francoise-magdeleine-dole','Françoise-Magdeleine de Pingon')} marries {T('jouffroy-abbans','Claude-François de Jouffroy d’Abbans')}. On 15 July, at Lyon, her husband’s steamboat travels up the Saône before the crowd."),
- ("communion", M, '<!-- film:pyroscaphe -->',
+ ("communion", M, 'Roger de Lurion, en 1890',
   "La communion secrète, 1799",
   f"En 1799, à Écully, la maison de {T('francoise-magdeleine-dole','Françoise-Magdeleine')} abrite la première communion secrète du jeune Jean-Marie Vianney, futur curé d’Ars. Le récit est au tapuscrit de Pierre-Henri de Pingon, pages 243 à 245.",
   "The secret communion, 1799",
@@ -89,6 +89,7 @@ ids = set(re.findall(r'"id": "([^"]+)"', (ROOT / "data/family.json").read_text()
 cat_p, hash_p = ROOT / "locales/en/html.json", ROOT / "locales/en/hashes.json"
 cat, hashes = json.loads(cat_p.read_text()), json.loads(hash_p.read_text())
 for k, page, mark, tf, cf, te, ce in FILMS:
+    if not (ROOT / f"assets/films/{k}.mp4").exists(): continue  # film à refaire : pas encore de fichier
     for i in re.findall(r"arbre\.html#([^\"]+)", cf): assert i in ids, i
     cat[norm(f"<strong>{tf}</strong> {cf} <em>{NOTE_FR}</em>")] = f"<strong>{te}</strong> {ce} <em>{NOTE_EN}</em>"
     cat[norm(tf)] = te

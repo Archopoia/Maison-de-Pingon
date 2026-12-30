@@ -1,6 +1,6 @@
 # Films au crayon de couleur, 30 XII 2026
 
-Douze films d'une trentaine de secondes, dans l'Histoire et les Chapitres. Ce sont des dessins d'imagination : ils ne valent pas preuve. Chaque légende dit ce que porte la source.
+Douze films d'une trentaine de secondes prévus dans l'Histoire et les Chapitres. Seul `artaude` est posé ; les onze autres sont à refaire dans la même manière. Ce sont des dessins d'imagination : ils ne valent pas preuve. Chaque légende dit ce que porte la source.
 
 | Film | Page | Source du récit |
 |------|------|-----------------|
@@ -19,6 +19,6 @@ Douze films d'une trentaine de secondes, dans l'Histoire et les Chapitres. Ce so
 
 ## Fabrication
 
-Manière reprise de *L'homme qui plantait des arbres* de Frédéric Back (1987), dessiné au crayon de couleur sur acétate dépoli. Ici, `scripts/films/films.py` dessine les scènes, `crayon.py` pose les hachures, `music.py` compose la musique, originale et synthétique. Les images d'`artaude` viennent d'un générateur vidéo (Canva), passées ensuite au même crayon. La pose dans les pages et les légendes anglaises : `scripts/integrate_films_2026-12-30.py`.
+Manière voulue : *L'homme qui plantait des arbres* de Frédéric Back (1987), crayon de couleur sur acétate dépoli. Les images d'`artaude` viennent d'un générateur vidéo (Canva), montées sans filtre ajouté. Un premier essai, scènes dessinées par programme et hachures posées par filtre, a été écarté : rendu trop chargé. La musique, originale et synthétique, vient de `scripts/films/music.py`. La pose dans les pages et les légendes anglaises : `scripts/integrate_films_2026-12-30.py`, qui ne pose que les films présents dans `assets/films/`.
 
 Films : `assets/films/NOM.mp4`, affiche `NOM.jpg`.
