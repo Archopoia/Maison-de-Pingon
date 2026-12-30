@@ -291,7 +291,7 @@ def ar2(s,t,u):
             n=int(max(0,min(1,k))*len(pts))
             if n>1:s.line(pts[:n],'#3f2c22',5,1,True);pen=pts[n-1]
     c.restore();ca,sa=math.cos(-.05),math.sin(-.05);px=600+pen[0]*ca-pen[1]*sa;py=380+pen[0]*sa+pen[1]*ca
-    s.line([(px+250,py+330),(px+105,py+90)],'#54687c',92);s.line([(px+140,py+148),(px+108,py+92)],'#efe6d2',88);s.ell(px+72,py+48,52,38,SK,1,.8);s.line([(px+66,py+22),(px+26,py-4),(px+14,py-6)],SK,24,1,True);s.line([(px+58,py+48),(px+26,py+18)],mix(SK,'#a8705a',.3),22);quill(s,(px,py),3.0,1)
+    s.line([(px+540,py+810),(px+105,py+90)],'#54687c',92);s.line([(px+140,py+148),(px+108,py+92)],'#efe6d2',88);s.ell(px+72,py+48,52,38,SK,1,.8);s.line([(px+66,py+22),(px+26,py-4),(px+14,py-6)],SK,24,1,True);s.line([(px+58,py+48),(px+26,py+18)],mix(SK,'#a8705a',.3),22);quill(s,(px,py),3.0,1)
 def ar3(s,t,u):
     aranc(s,t);s.church(160,520,.9,'#d2c4a4','#80604f');s.house(1060,530,130,86);meadow(s,520,G2+['#e8c04a','#c86a7a'],105,460,t,'#aeb270',amp=8);s.tree(1010,570,400,41,LF,t)
     for i in range(10):
