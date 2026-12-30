@@ -2941,3 +2941,37 @@ main > h3,
   .map-controls { width: 100%; }
   .map-toolbar { border-radius: 12px 12px 0 0; }
 }
+
+/* Films au crayon de couleur */
+figure.film {
+  margin: 1.6rem auto;
+  max-width: 820px;
+  background: #fff;
+  border: 1px solid var(--rule);
+  border-radius: 12px;
+  overflow: hidden;
+}
+figure.film video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  background: #ece5d2;
+}
+figure.film figcaption {
+  padding: .75rem .85rem .85rem;
+  font-size: .84rem;
+  line-height: 1.5;
+  color: var(--muted);
+  border-top: 1px solid var(--rule);
+  background: var(--panel);
+  font-family: var(--font-ui);
+  text-align: left;
+  hyphens: manual;
+}
+figure.film figcaption strong {
+  display: block;
+  color: var(--ink);
+  margin-bottom: .2rem;
+}
+@media print { figure.film { break-inside: avoid; } }
