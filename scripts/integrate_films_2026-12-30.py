@@ -62,9 +62,9 @@ FILMS = [
   f"In 1799, at Écully, the house of {T('francoise-magdeleine-dole','Françoise-Magdeleine')} shelters the secret first communion of the young Jean-Marie Vianney, the future Curé d’Ars. The story is in the typescript of Pierre-Henri de Pingon, pages 243 to 245."),
  ("aranc", M, 'Ce jour-là, à la vue 108',
   "Les noces d’Aranc, 22 juin 1789",
-  f"À Aranc, le 22 juin 1789, {T('augustin-1761','Augustin')} épouse sa cousine {T('agathe-pingon','Agathe')}. Le curé écrit « de pingon » au registre, et les époux signent.",
+  f"À Aranc, le 22 juin 1789, {T('augustin-1761','Augustin')} épouse {T('agathe-pingon','Agathe')}. Le curé écrit « de pingon » au registre, et les époux signent.",
   "The wedding at Aranc, 22 June 1789",
-  f"At Aranc, on 22 June 1789, {T('augustin-1761','Augustin')} marries his cousin {T('agathe-pingon','Agathe')}. The priest writes “de pingon” in the register, and the couple sign."),
+  f"At Aranc, on 22 June 1789, {T('augustin-1761','Augustin')} marries {T('agathe-pingon','Agathe')}. The priest writes “de pingon” in the register, and the couple sign."),
  ("plume", M, 'Le 26 janvier 1635, à Aranc, dans la maison de l’acheteur',
   "La plume d’Aranc, 1635 et 1767",
   f"Le 26 janvier 1635, {T('benoit-aranc','Benoît de Pingon')} reçoit trois terres « par le bail d’une plume ». En 1767, l’abbé de Pingon lègue au village une maison pour son maître d’école. Le film relie les deux actes par le vol de la plume.",
@@ -129,8 +129,8 @@ def figure(k, title, cap, suite):
     return (f' <!-- film:{k} -->\n <figure class="film" id="film-{k}">\n'
             f' <video controls muted loop playsinline preload="none" width="1280" height="720" poster="{f}.jpg" aria-label="{re.sub("<[^>]+>", "", title)}">'
             f'<source src="{f}.mp4?v=2" type="video/mp4" />'
-            f'<track kind="subtitles" srclang="fr" label="Français" src="{f}.fr.vtt" />'
-            f'<track kind="subtitles" srclang="en" label="English" src="{f}.en.vtt" /></video>\n'
+            f'<track kind="subtitles" srclang="fr" label="Français" src="{f}.fr.vtt?v=2" />'
+            f'<track kind="subtitles" srclang="en" label="English" src="{f}.en.vtt?v=2" /></video>\n'
             f' <figcaption><strong>{title}</strong> {cap} {suite}</figcaption>\n </figure>\n')
 
 pages = {p: (ROOT / p).read_text() for p in (M, C)}
