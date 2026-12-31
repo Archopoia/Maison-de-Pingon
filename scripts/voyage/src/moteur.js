@@ -190,7 +190,7 @@ export class Moteur {
     this.q = new T.Mesh(new T.PlaneGeometry(2, 2), this.mFlou); this.q.frustumCulled = false; this.qs = new T.Scene(); this.qs.add(this.q); this.qc = new T.Camera();
   }
   taille(w, h, dpr) {
-    this.r.setPixelRatio(1); const W = Math.round(w * dpr), H = Math.round(h * dpr); this.r.setSize(W, H, false); this.cam.aspect = W / H; this.cam.updateProjectionMatrix();
+    this.r.setPixelRatio(1); const W = Math.round(w * dpr), H = Math.round(h * dpr); this.r.setSize(W, H, false); this.cam.aspect = W / H; if (W > H * 1.2) this.cam.setViewOffset(W, H, -W * .075, 0, W, H); else this.cam.setViewOffset(W, H, 0, -H * .07, W, H); // la place de l'arbre
     const s = Math.min(1, 1500 / W), a = Math.round(W * s), b = Math.round(H * s);
     this.ref?.dispose(); this.f1?.dispose(); this.f2?.dispose();
     this.ref = new T.WebGLRenderTarget(a, b, { count: 2, type: T.HalfFloatType, minFilter: T.LinearFilter, magFilter: T.LinearFilter, depthBuffer: true });
