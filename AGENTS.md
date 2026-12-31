@@ -54,7 +54,7 @@ The house line the site follows is Aix → Aranc → bras savoisien → cadette 
 
 - `recherche.html` (**Archive** publique): **Pièces only** (separator categories (no hiding subtabs)). Journal / Log / inventory / dig chronology → `pieces/sources/archive-journal.html` (agent-only; keep `data-cat`, search, chips there). Never re-surface Journal on public pages.
 - `pieces/sources/*.md`: working extracts. Keep quotations and cotes. Say plainly what is online, what is salle-only, what an inventaire names without year.
-- `pieces/sources/method-dumps/` (37 guides) and `geneanet-dumps/`: corpus, not the Histoire. Method corpus is **agent-only**: `pieces/sources/method-dumps/`, `pieces/method/`, `methode-pont-agnatique.md` - never linked from public HTML. Village Histoire: `chapitres.html#village`. Do not restyle the dumps into fake family history.
+- `pieces/sources/method-dumps/` (37 guides) and `geneanet-dumps/`: corpus, not the Histoire. Method corpus is **agent-only**: `pieces/sources/method-dumps/`, `pieces/method/` - never linked from public HTML. Village Histoire: `chapitres.html#village`. Do not restyle the dumps into fake family history.
 - `pieces/sources/agent-lock/`: dig mirrors and cote maps for agents. Not linked from public pages (public Archive = pièces; Histoire = conclusions). Notes inventory cotes and prioritize digs that can strengthen the house record.
 - `data/family.json` → `dateAudit.*`: record date variants for agents; do not collapse two dates into one. Public Personnes / Arbre = **lignée de Pierre-Joseph** + **maison titrée** (Aix, maison savoisienne, Dôle, Aranc médiéval). Porteurs du nom sans raccord → inventaire agent `pieces/sources/personnes-hors-ligne-pj.md`, pas le corpus public. Do not change remaining person ids, dates, parent links, or `sources` arrays. Summaries may be rewritten for prose. Current corpus grows with each dig; do not invent people. As of 22 XII 2026 the public tree holds the titled house plus the living line (see `data/family.json` `meta.peopleCount`). A link of status `acte` or `arret` is drawn solid. Every other parent link is drawn dotted.
 - Notes list in Archive · Pièces (`?view=pieces#notes`): curated source notes. Full catalog: `pieces/sources/README.md` (agent; robots Disallow).
@@ -82,17 +82,13 @@ The house line the site follows is Aix → Aranc → bras savoisien → cadette 
 
 ## Agent-only research (not public UI)
 
-Keep ANF / pont-agnatique / filiation-bridge materials under `pieces/sources/` only:
-- `methode-pont-agnatique.md`
-- `chaine-agnatique-etat-*.md`
-- `dig-agnatique-*.md`
+ANF / pont-agnatique / filiation-bridge working notes are kept privately, not in this public repository.
 
-The ANF working file was withdrawn on 31 December 2026 at the owner's request and is kept privately. Do not restore it to this public repository.
+The ANF working file and three filiation working notes were withdrawn on 31 December 2026 at the owner's request. Do not restore them here; give new ones to the owner directly.
 
 Also keep research **méthode** corpus agent-only:
 - `pieces/method/` (guide / catalogue captures)
 - `pieces/sources/method-dumps/`
-- `methode-pont-agnatique.md`
 
 Also keep the **Archive Journal / Log** agent-only:
 - `pieces/sources/archive-journal.html` (full former Journal UI + dated log)

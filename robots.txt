@@ -19,9 +19,6 @@ Disallow: /pieces/sources/README.md
 Disallow: /research/
 
 # Agent-only research (ANF / digs / salles) - not for public surfacing
-Disallow: /pieces/sources/methode-pont-agnatique.md
-Disallow: /pieces/sources/chaine-agnatique-etat-2026-12-02.md
-Disallow: /pieces/sources/dig-agnatique-online-2026-12-03.md
 Disallow: /pieces/sources/dig-pro-maison-2026-12-03.md
 Disallow: /pieces/sources/lignee-1424-1644.md
 Disallow: /pieces/sources/dig-ad-ain-aranc-1424-1644-2026-12-08.md

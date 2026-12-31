@@ -5,9 +5,6 @@
 - `../salles-aranc-xve-xviie.md` (inventaire de cotes)
 - `../dig-ad-ain-aranc-1424-1644-2026-12-08.md`
 - `../vieu-1725-note.md`
-- `../chaine-agnatique-etat-2026-12-02.md`
-- `../methode-pont-agnatique.md`
-- `../dig-agnatique-online-2026-12-03.md`
 
 ## Parallèles & densification (Aix, Malte, Italie)
 
