@@ -71,7 +71,7 @@ Chaque légende dit ce que porte la notice des personnes nommées ; les sources 
 | `rhin` | Jusqu’à Rome et jusqu’au Rhin, 1654–1682 | `charles-tonsure-1654`, `jacques-rhin-1672`, `joseph-pingon-rome-1678`, `isabelle-pingon-1682`, `pauline-pingon-1682` |
 | `ursulines` | Quatre ursulines à Chambéry | `genevieve-philiberte-pingon`, `lucresse-pingon-ursuline`, `claude-marine-cusy`, `madeleine-ursuline-cusy` |
 | `visitandines` | La tante et les nièces du couvent | `catherine-visitandine-annecy`, `marguerite-seyssel`, `jeanne-bernardine-annecy` |
-| `clouterie` | La fabrique du Thiou, 1637 | `antoine-francois-annecy`, `charles-auguste-avocat-annecy`, `jean-francois-annecy-1663` |
+| `clouterie` | La fabrique d’armes du Thiou, 1638 | `antoine-francois-annecy`, `charles-auguste-avocat-annecy`, `jean-francois-annecy-1663` |
 | `moutiers` | L’archer, le bailli et le donateur | `philibert-marthod`, `antoine-bailli-tarentaise`, `francois-duines`, `antoine-pere-gaspard` |
 | `prangin` | Les clefs de Prangin, 1674 | `louis-prangin-1634`, `jacques-louis-prangin`, `francois-eugene-saint-chef`, `antoine-pere-gaspard` |
 | `visite` | La visite de l’archevêque, 1655 | `claude-francois-pingon-1655` |

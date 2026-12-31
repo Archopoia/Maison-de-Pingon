@@ -7403,12 +7403,14 @@
       "place": "Annecy",
       "sex": "M",
       "branch": "savoy",
-      "occupation": "Capitaine et sergent-major d’Annecy ; châtelain d’Annecy ; fabrique du Thiou et mines du Genevois ; général des minières de Genevois, Faucigny et Beaufort",
-      "summary": "Second fils de Charles-Emmanuel de Pingon et de Pétronille de Salins, Antoine-François de Pingon est, d’après le mémoire de Cusy, au feuillet 195v, capitaine d’infanterie et sergent-major de la ville d’Annecy. Vers 1637, il transforme la maison Suchet, au 21 rue Jean-Jacques Rousseau, en fabrique mue par l’eau du Thiou, et un litige d’eau l’oppose au couvent Sainte-Catherine. La mémoire de la famille y place une fabrique d’armes, et fait de lui un officier du roi de France, ingénieur des mines de Savoie. La plaque de la maison, telle que la cite Lake Annecy Story, parle d’une fabrique de clous.\n\nNoble Antoine-François de Pingon est châtelain d’Annecy de 1640 à 1646, dans les listes de l’apanage de Genevois dressées par Laurent Perrillat. En 1654, un contrat est passé au bénéfice d’Isaac Gallatin, ancien premier syndic de Genève, et de noble Antoine de Pingon, pour l’exploitation des mines de l’apanage de Genevois, Faucigny et Beaufort.\n\nIl teste le 18 avril 1662. Le questionnaire du 10 juillet 1663, pièce 27-21, au feuillet 168r, le dit mort le 16 septembre 1663, à onze heures, et inhumé à Saint-Dominique d’Annecy, au tombeau de ses prédécesseurs.\n\nPierre-Henri de Pingon, pages 201–202, le dit cohéritier de Charles-Emmanuel, seigneur de Duines et de Marthod, fixé à Annecy avant 1630 (rôle du 14 juillet 1631), rue Saint-François et au domaine « aux vignes de Metz », près d’Annecy, maison à quatre tours d’angle. Il s’associe à l’exploitation des mines de l’apanage de Genevois-Nemours. Trois mariages, six filles, trois fils. Il meurt à Annecy le 16 septembre 1663, âgé de 63 ans, d’où la naissance vers 1600, et il est inhumé au tombeau des Pingon à Saint-Dominique d’Annecy.\n\nEn 1654, Roger Devos le dit « Général des minières de Genevois, Faucigny et Beaufort » (Histoire de la Savoie, dir. Paul Guichonnet, p. 238), avec Isaac Gallatin pour associé. Il loge rue Saint-François, à Annecy, et vit surtout à Metz, dans la maison-forte des vignes, close de murs et de quatre tours. Trois mariages lui donnent des fils et six filles, dont cinq entrent en religion. Par substitution, son testament rattache sa branche aux barons de Cusy. Il meurt le 16 septembre 1663, à soixante-trois ans, et repose à Saint-Dominique, au tombeau des Pingon. (Tapuscrit de Pierre-Henri de Pingon, p. 201–202.)",
+      "occupation": "Capitaine et sergent-major d’Annecy ; châtelain d’Annecy ; fabrique d’armes à feu sur le Thiou ; général des minières de Genevois, Faucigny et Beaufort",
+      "summary": "Second fils de Charles-Emmanuel de Pingon et de Pétronille de Salins, Antoine-François de Pingon est, d’après le mémoire de Cusy, au feuillet 195v, capitaine d’infanterie et sergent-major de la ville d’Annecy. Général des minières de Savoie, il exploite des mines de fer, de cuivre, de plomb, d’or et d’argent, et crée dans sa maison, au 21 rue Jean-Jacques Rousseau, une forge qui devient une fabrique d’armes à feu et emploie jusqu’à cent vingt ouvriers. En 1638, il est autorisé à installer une roue sur le Thiou, contre un millier de clous à lattes par an pour l’entretien du château. Le couvent Sainte-Catherine lui dispute l’eau ; quand un procès veut faire cesser la fabrique, la ville le soutient. Il fait presser dans la maison la vendange de ses vignes de Veyrier et de Menthon, amenée par bateau. La mémoire de la famille fait aussi de lui un officier du roi de France.\n\nNoble Antoine-François de Pingon est châtelain d’Annecy de 1640 à 1646, dans les listes de l’apanage de Genevois dressées par Laurent Perrillat. En 1654, un contrat est passé au bénéfice d’Isaac Gallatin, ancien premier syndic de Genève, et de noble Antoine de Pingon, pour l’exploitation des mines de l’apanage de Genevois, Faucigny et Beaufort.\n\nIl teste le 18 avril 1662. Le questionnaire du 10 juillet 1663, pièce 27-21, au feuillet 168r, le dit mort le 16 septembre 1663, à onze heures, et inhumé à Saint-Dominique d’Annecy, au tombeau de ses prédécesseurs.\n\nPierre-Henri de Pingon, pages 201–202, le dit cohéritier de Charles-Emmanuel, seigneur de Duines et de Marthod, fixé à Annecy avant 1630 (rôle du 14 juillet 1631), rue Saint-François et au domaine « aux vignes de Metz », près d’Annecy, maison à quatre tours d’angle. Il s’associe à l’exploitation des mines de l’apanage de Genevois-Nemours. Trois mariages, six filles, trois fils. Il meurt à Annecy le 16 septembre 1663, âgé de 63 ans, d’où la naissance vers 1600, et il est inhumé au tombeau des Pingon à Saint-Dominique d’Annecy.\n\nEn 1654, Roger Devos le dit « Général des minières de Genevois, Faucigny et Beaufort » (Histoire de la Savoie, dir. Paul Guichonnet, p. 238), avec Isaac Gallatin pour associé. Il loge rue Saint-François, à Annecy, et vit surtout à Metz, dans la maison-forte des vignes, close de murs et de quatre tours. Trois mariages lui donnent des fils et six filles, dont cinq entrent en religion. Par substitution, son testament rattache sa branche aux barons de Cusy. Il meurt le 16 septembre 1663, à soixante-trois ans, et repose à Saint-Dominique, au tombeau des Pingon. (Tapuscrit de Pierre-Henri de Pingon, p. 201–202.)",
       "tags": [
         "Annecy",
         "1662",
-        "capitaine"
+        "capitaine",
+        "armes à feu",
+        "1638"
       ],
       "sources": [
         "Monographie maison",
@@ -7445,7 +7447,9 @@
           "url": "https://archives.savoie.fr/ark:/77293/q6tw3c7h1rfs",
           "kind": "archive"
         },
-        "Mémoire de la famille : fabrique d’armes, officier du roi de France, ingénieur des mines de Savoie."
+        "Panneau « La maison de Pingon, de siècle en siècle », devant la maison, Annecy : forge, armes à feu, 120 ouvriers, roue de 1638, clous à lattes.",
+        "Notice « La maison de Pingon », 2019 : mêmes faits, Henri Suchet en 1567, procès et soutien de la ville, blason martelé.",
+        "Mémoire de la famille : officier du roi de France."
       ],
       "parents": [
         "charles-emmanuel-pingon",
@@ -7471,7 +7475,7 @@
         }
       ],
       "dateDisplay": "mort le 16 septembre 1663",
-      "dateNote": "Testament le 18 avril 1662. Mort le 16 septembre 1663, inhumé à Saint-Dominique d’Annecy. La fabrique de la maison Suchet est vers 1637.",
+      "dateNote": "Testament le 18 avril 1662. Mort le 16 septembre 1663, inhumé à Saint-Dominique d’Annecy. La roue de la fabrique d’armes est autorisée en 1638.",
       "layoutYear": 1637,
       "media": [
         {

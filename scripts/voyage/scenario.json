@@ -2288,8 +2288,8 @@
  },
  {
   "id": "clouterie-1637",
-  "year": "vers 1637",
-  "yearEn": "about 1637",
+  "year": "1638",
+  "yearEn": "1638",
   "place": "Annecy, au bord du Thiou",
   "placeEn": "Annecy, by the Thiou",
   "walker": {
@@ -2323,12 +2323,16 @@
   "travel": "The feather drifts east; he follows it down to the Rhône, across, and up to Annecy.",
   "lines": [
    {
-    "fr": "Antoine-François fait tourner une fabrique sur le Thiou.",
-    "en": "Antoine-François runs a factory on the Thiou."
+    "fr": "Antoine-François, général des mines de Savoie, fabrique des armes à feu.",
+    "en": "Antoine-François, general of the mines of Savoy, makes firearms."
    },
    {
-    "fr": "L’eau frappe le fer, et le couvent réclame sa rivière.",
-    "en": "The water strikes the iron, and the convent claims its river."
+    "fr": "Cent vingt ouvriers y travaillent. En 1638, le Thiou fait tourner sa roue.",
+    "en": "One hundred and twenty people work there. In 1638, the Thiou turns his wheel."
+   },
+   {
+    "fr": "Pour l’eau, il donne mille clous par an au château. Le couvent proteste, la ville le soutient.",
+    "en": "For the water, he gives the castle a thousand nails a year. The convent protests; the town supports him."
    }
   ],
   "source": "scripts/films/crayon/recits_b.py : clouterie ; data/family.json : antoine-francois-annecy",
