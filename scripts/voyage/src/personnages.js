@@ -1,0 +1,239 @@
+// Personnages : corps (MakeHuman, domaine public), mouvements relevés sur de vraies personnes (Carnegie Mellon), habits taillés ici.
+import { T, matiere, traits, hasard } from './moteur.js';
+const V3 = T.Vector3, Q4 = T.Quaternion, M4 = T.Matrix4;
+let C, CB, A, AB, H, HB; const cache = {};
+const TY = { int16: Int16Array, uint8: Uint8Array, uint16: Uint16Array };
+const lire = (J, B, k) => cache[k + J.nv] ||= new TY[J.buf[k].t](B, J.buf[k].o, J.buf[k].n);
+export async function charge(b) {
+  const j = f => fetch(b + f).then(r => r.json()), a = f => fetch(b + f).then(r => r.arrayBuffer());
+  [C, CB, A, AB, H, HB] = await Promise.all([j('corps.json'), a('corps.bin'), j('anim.json'), a('anim.bin'), j('cheval.json'), a('cheval.bin')]); H.nv = 'h';
+}
+export const col = h => { const c = new T.Color(); c.setStyle(h, T.LinearSRGBColorSpace); return [c.r, c.g, c.b]; };
+const I = {}; 'hips spine chest neck head clavL armL foreL handL thighL shinL footL clavR armR foreR handR thighR shinR footR'.split(' ').forEach((n, i) => I[n] = i);
+export { I as OS };
+// ---- assemblage
+class Amas {
+  constructor() { this.p = []; this.n = []; this.c = []; this.t = []; this.si = []; this.sw = []; this.i = []; }
+  piece(P, F, c, tr, os, vent = 0) { // P [[x,y,z]], F [[a,b,c]], os(i)->[[b,w]..]
+    const o = this.p.length / 3, N = P.map(() => [0, 0, 0]);
+    for (const [a, b, d] of F) {
+      const u = [0, 1, 2].map(k => P[b][k] - P[a][k]), v = [0, 1, 2].map(k => P[d][k] - P[a][k]);
+      const x = [u[1] * v[2] - u[2] * v[1], u[2] * v[0] - u[0] * v[2], u[0] * v[1] - u[1] * v[0]];
+      for (const q of [a, b, d]) for (let k = 0; k < 3; k++) N[q][k] += x[k]; this.i.push(o + a, o + b, o + d);
+    }
+    P.forEach((p, i) => {
+      const n = N[i], l = Math.hypot(...n) || 1; this.p.push(...p); this.n.push(n[0] / l, n[1] / l, n[2] / l);
+      const k = typeof c === 'function' ? c(p, i) : c, w = typeof vent === 'function' ? vent(p, i) : vent; this.c.push(k[0], k[1], k[2], .5 + w); this.t.push(...tr);
+      const b = os(i, p), s = b.reduce((x, y) => x + y[1], 0) || 1; for (let k = 0; k < 4; k++) { this.si.push(b[k] ? b[k][0] : 0); this.sw.push(b[k] ? Math.round(b[k][1] / s * 255) : 0); }
+    });
+  }
+  geo() {
+    const g = new T.BufferGeometry(), F = (k, a, s) => g.setAttribute(k, new T.BufferAttribute(new Float32Array(a), s));
+    F('position', this.p, 3); F('normal', this.n, 3); F('color', this.c, 4); F('trait', this.t, 4);
+    g.setAttribute('skinIndex', new T.BufferAttribute(new Uint8Array(this.si), 4)); g.setAttribute('skinWeight', new T.BufferAttribute(new Uint8Array(this.sw), 4, true));
+    g.setIndex(new T.BufferAttribute(new Uint32Array(this.i), 1)); return g;
+  }
+}
+const lisse = (a, b, x) => { x = Math.max(0, Math.min(1, (x - a) / (b - a))); return x * x * (3 - 2 * x); };
+const TR = { peau: [.020, .0026, 13000, 0], tissu: [.085, .0052, 4200, 0], poil: [.045, .0032, 9000, 0], objet: [.06, .005, 2500, 0] };
+function mise(ha) {
+  const sh = ha.corps || 'homme', J = C.shapes[sh], v = lire(C, CB, 'v_' + sh), vh = lire(C, CB, 'v_homme'), SI = lire(C, CB, 'si'), SW = lire(C, CB, 'sw'), am = new Amas();
+  const e = [], y = i => vh[i * 3 + 1] / 1e4, z = i => vh[i * 3 + 2] / 1e4, x = i => vh[i * 3] / 1e4;
+  const os = i => [0, 1, 2, 3].map(k => [SI[i * 4 + k], SW[i * 4 + k]]);
+  const peau = col(ha.peau || '#eec3a2'), jh = J.j[4], ht = J.e.head[1], ech = (ht - jh[1]) / .1539; // taille de la tête
+  // normales du corps pour gonfler
+  const tire = (g, garde, ep, c, tr, vent) => {
+    const f = lire(C, CB, 'f_' + g), m = new Map(), P = [], O = [], F = [], N = [];
+    for (let k = 0; k < f.length; k += 3) if (garde(f[k]) && garde(f[k + 1]) && garde(f[k + 2])) { const q = []; for (let j = 0; j < 3; j++) { const i = f[k + j]; if (!m.has(i)) { m.set(i, P.length); P.push([v[i * 3] / 1e4, v[i * 3 + 1] / 1e4, v[i * 3 + 2] / 1e4]); O.push(i); N.push([0, 0, 0]); } q.push(m.get(i)); } F.push(q); }
+    if (!F.length) return;
+    for (const [a, b, d] of F) { const u = [0, 1, 2].map(k => P[b][k] - P[a][k]), w = [0, 1, 2].map(k => P[d][k] - P[a][k]), n = [u[1] * w[2] - u[2] * w[1], u[2] * w[0] - u[0] * w[2], u[0] * w[1] - u[1] * w[0]]; for (const q of [a, b, d]) for (let k = 0; k < 3; k++) N[q][k] += n[k]; }
+    P.forEach((p, i) => { const n = N[i], l = Math.hypot(...n) || 1, h = typeof ep === 'function' ? ep(O[i]) : ep; const d = Array.isArray(h) ? h : [n[0] / l * h, n[1] / l * h, n[2] / l * h]; for (let k = 0; k < 3; k++) p[k] += d[k]; });
+    am.piece(P, F, typeof c === 'function' ? (p, i) => c(O[i]) : c, tr, i => os(O[i]), vent);
+  };
+  const dom = i => SI[i * 4], bras = i => [6, 7, 13, 14].includes(dom(i)), main = i => dom(i) === 8 || dom(i) === 15, jambe = i => [9, 10, 16, 17].includes(dom(i)), pied = i => dom(i) === 11 || dom(i) === 18, tete = i => dom(i) === 4;
+  // peau : visage, cou, mains
+  const joue = col('#df8f78'), levre = col('#b8604f'), oeil = col('#3a2c28');
+  const mel = (a, b, t) => a.map((q, i) => q + (b[i] - q) * t);
+  tire('body', i => tete(i) || dom(i) === 3 || main(i) || (ha.brasNus && bras(i)) || (dom(i) === 2 && y(i) > (ha.decollete || 1.43)), 0, i => {
+    if (!tete(i)) return peau; const a = Math.abs(x(i)), Y = y(i), Z = z(i); let c = peau;
+    c = mel(c, joue, .55 * Math.exp(-((a - .045) ** 2 + (Y - 1.605) ** 2) / .0005) * (Z > .06 ? 1 : 0)); c = mel(c, joue, .4 * Math.exp(-((a) ** 2 + (Y - 1.605) ** 2) / .00018) * (Z > .15 ? 1 : 0));
+    if (Z > .118 && a < .026 && Math.abs(Y - 1.5665) < .0075) c = mel(c, levre, .75);
+    if (Z > .10 && a > .016 && a < .052 && Math.abs(Y - 1.648) < .009) c = mel(c, oeil, .45);
+    if (Z > .10 && a > .012 && a < .056 && Math.abs(Y - 1.668 + (a - .03) ** 2 * 4) < .0055) c = mel(c, col(ha.cheveux?.c || '#5b4333'), .8);
+    return c; }, TR.peau);
+  for (const g of ['helper-l-eye', 'helper-r-eye']) tire(g, () => true, 0, oeil, TR.peau);
+  // chausses, souliers, bottes
+  const sj = [jambe]; const hb = ha.bottes;
+  if (ha.bas) tire('helper-tights', i => jambe(i) || dom(i) === 0, i => ha.basEp ?? .004, i => hb && y(i) < (hb.h || .45) ? col(hb.c) : (ha.basBas && y(i) < .52 ? col(ha.basBas) : col(ha.bas)), TR.tissu);
+  tire('body', i => pied(i) || (dom(i) === 10 || dom(i) === 17) && y(i) < .13, i => .008, col(hb?.c || ha.souliers || '#4a3a30'), TR.tissu);
+  // haut
+  const haut = col(ha.haut || '#8a6a4a'), manche = ha.manches || {}, cm = manche.c ? col(manche.c) : haut;
+  tire('helper-tights', i => !jambe(i) && !pied(i) && !(manche.courtes && [7, 14].includes(dom(i))), i => { const d = dom(i); if (d === 6 || d === 13) return (ha.hautEp ?? .012) + (manche.haut || 0); if (d === 7 || d === 14) return (ha.hautEp ?? .012) + (manche.bas || 0); return (ha.hautEp ?? .012) + (ha.ventre && z(i) > .02 && y(i) < 1.25 && y(i) > .95 ? ha.ventre * Math.exp(-((y(i) - 1.08) ** 2) / .012) : 0); }, i => bras(i) ? cm : ha.gilet && z(i) > .08 && Math.abs(x(i)) < .055 + (1.4 - y(i)) * .06 ? col(ha.gilet) : haut, TR.tissu);
+  const L = (yy, ref) => yy; // hauteurs en proportion
+  const kh = J.j[0][1] / .9335, taille = J.j[1][1] + .02 * kh;
+  const loft = (R, n, t0, t1, c, tr, osf, vent) => { const P = [], F = [], W = []; R.forEach((r, k) => { for (let a = 0; a <= n; a++) { const t = t0 + (t1 - t0) * a / n, pl = 1 + (r.pli || 0) * Math.sin(t * (r.np || 13) + k * .15); P.push([(r.cx || 0) + Math.sin(t) * r.rx * pl, r.y, (r.cz || 0) + Math.cos(t) * r.rz * pl]); W.push(k); } }); const s = n + 1; for (let k = 0; k < R.length - 1; k++) for (let a = 0; a < n; a++) { const q = k * s + a; F.push([q, q + s, q + 1], [q + 1, q + s, q + s + 1]); } am.piece(P, F, c, tr, (i, p) => osf(R[W[i]], p, W[i]), vent); };
+  for (const j of [ha.jupe, ha.surjupe].filter(Boolean)) {
+    const c = col(j.c || ha.haut), bas = Math.max(.03, taille * (1 - (j.len ?? 1))), n = 9, R = [];
+    for (let k = 0; k <= n; k++) { const t = k / n; const ev = j.evase ?? .16; R.push({ y: taille + (bas - taille) * t, rx: (.150 + .035 * lisse(0, .22, t) + ev * t ** .8 + (j.bouffant || 0) * Math.sin(Math.min(1, t * 1.6) * Math.PI / 1) * .6 + (j.panier || 0) * lisse(0, .2, t)) * kh, rz: (.118 + .03 * lisse(0, .22, t) + ev * .85 * t ** .8 + (j.bouffant || 0) * Math.sin(Math.min(1, t * 1.6) * Math.PI) * .5) * kh, cz: .012 - (j.traine || 0) * t * t, t, pli: .05 * lisse(.15, 1, t) * (j.plis ?? 1), np: j.np || 14 }); }
+    const o = j.ouvert || 0;
+    loft(R, 40, o, Math.PI * 2 - o, j.motif ? p => mel(c, col(j.motif), .5 + .5 * Math.sin(p[1] * 60)) : c, TR.tissu, (r, p) => { const w = lisse(-.09, .09, p[0] / kh), q = r.t * .82 * (j.raide ? .6 : 1), sh2 = lisse(.55, 1, r.t) * .3 * (j.raide ? .3 : 1); return [[0, 1 - q], [9, q * w * (1 - sh2) + 1e-4], [16, q * (1 - w) * (1 - sh2) + 1e-4], [w > .5 ? 10 : 17, q * sh2 * Math.abs(w - .5) * 2]].sort((a, b) => b[1] - a[1]); }, p => .1 * lisse(taille, bas, p[1]));
+  }
+  if (ha.ceinture) loft([{ y: taille + .025, rx: .162 * kh, rz: .128 * kh, cz: .012 }, { y: taille - .025, rx: .168 * kh, rz: .134 * kh, cz: .012 }], 24, 0, 6.2832, col(ha.ceinture), TR.objet, () => [[0, .6], [1, .4]]);
+  const ep = J.j[6], cou = J.j[3];
+  if (ha.cape) {
+    const k = ha.cape, c = col(k.c), hem = Math.max(.05, cou[1] * (1 - (k.len ?? .85))), R = [], n = 11, o = k.ouvert ?? .95;
+    for (let q = 0; q <= n; q++) { const t = q / n, yy = cou[1] + .015 + (hem - cou[1]) * t, m = lisse(0, .13, t); R.push({ y: yy, rx: (.075 + .165 * m + (k.evase ?? .10) * t) * (ep[0] / .188), rz: (.080 + .075 * m + (k.evase ?? .10) * .8 * t), cz: .0 - .05 * t, t, pli: .06 * lisse(.2, 1, t), np: 11 }); }
+    loft(R, 34, o, Math.PI * 2 - o, k.doublure ? c : c, TR.tissu, (r, p) => { const s = p[0] > 0 ? 6 : 13, e = Math.abs(p[0]) > .15 ? .22 * (1 - r.t) : 0; return [[2, (1 - lisse(.25, .7, r.t)) * (1 - e) + .001], [0, lisse(.25, .7, r.t)], [s, e]]; }, p => .55 * lisse(cou[1] - .3, hem, p[1]));
+  }
+  const tour = (r, c, tr = TR.tissu, o = [3, 1]) => loft(r, 22, 0, 6.2832, c, tr, () => [o]);
+  const cz = cou[2] - .005, cy = cou[1];
+  if (ha.col === 'fraise') { const P = []; for (let k = 0; k < 7; k++) { const t = k / 6 * Math.PI; P.push({ y: cy + .035 + Math.cos(t) * .022, rx: .062 + Math.sin(t) * .075, rz: .062 + Math.sin(t) * .075, cz: cz + .02, pli: .10 * Math.sin(t), np: 18 }); } tour(P, col('#f7f4ec'), TR.peau); }
+  if (ha.col === 'rabat') loft([{ y: cy + .02, rx: .066, rz: .066, cz: cz + .012 }, { y: cy - .03, rx: .13, rz: .10, cz: cz + .012 }, { y: cy - .10, rx: .155, rz: .125, cz: cz + .012 }], 20, -1.15, 1.15, col('#f6f3ea'), TR.peau, () => [[2, 1]]);
+  if (ha.col === 'cravate' || ha.col === 'jabot') { tour([{ y: cy + .045, rx: .058, rz: .06, cz: cz + .02 }, { y: cy - .005, rx: .068, rz: .07, cz: cz + .014 }], col(ha.colC || '#f6f3ea'), TR.peau); loft([{ y: cy + .01, rx: .022, rz: .03, cz: cz + .075 }, { y: cy - .07, rx: .035, rz: .03, cz: cz + .11 }, { y: cy - .16, rx: .022, rz: .02, cz: cz + .13 }], 8, -1.6, 1.6, col(ha.colC || '#f6f3ea'), TR.peau, () => [[2, 1]]); }
+  if (ha.col === 'fourrure') tour([{ y: cy + .02, rx: .075, rz: .08, cz: cz + .01 }, { y: cy - .03, rx: .15, rz: .12, cz: cz + .01 }, { y: cy - .09, rx: .20, rz: .15, cz: cz + .01 }, { y: cy - .11, rx: .19, rz: .14, cz: cz + .01 }], col(ha.colC || '#7a6552'), TR.poil, [2, 1]);
+  if (ha.col === 'mailles') tour([{ y: cy + .09, rx: .078, rz: .085, cz: cz + .02 }, { y: cy + .02, rx: .085, rz: .09, cz }, { y: cy - .07, rx: .18, rz: .135, cz }], col('#9aa0a8'), TR.objet, [2, 1]);
+  // cheveux et barbe
+  const hc = ha.cheveux; const tz = J.j[4][2], ty = ht, dy = (yh) => ht - (1.7599 - yh) * ech; // repère tête
+  const calotte = (c, g, bas = 1.60) => tire('body', i => tete(i) && ((y(i) > 1.704 - lisse(.09, .15, z(i)) * -.006 && z(i) < .16) || (z(i) < .062 && y(i) > bas) || (z(i) < .085 && y(i) > 1.665)), i => g * (y(i) > 1.70 ? 1 : .8), col(c), TR.poil);
+  if (hc && hc.t !== 'chauve') { calotte(hc.c, hc.g || .014, hc.t === 'court' ? 1.60 : 1.57); }
+  if (hc && ['mi', 'long', 'boucles', 'perruque'].includes(hc.t)) { const b = { mi: 1.50, long: 1.32, boucles: 1.40, perruque: 1.30 }[hc.t], g = hc.t === 'perruque' ? .028 : .012, o = hc.t === 'perruque' ? .85 : 1.15; loft([{ y: dy(1.715), rx: .072 + g, rz: .078 + g, cz: tz + .0 }, { y: dy(1.66), rx: .086 + g, rz: .092 + g, cz: tz - .002 }, { y: dy(1.60), rx: .088 + g * 1.3, rz: .092 + g, cz: tz - .012, pli: .05 }, { y: dy((1.6 + b) / 2), rx: .086 + g * 1.8, rz: .085 + g, cz: tz - .018, pli: .07 }, { y: dy(b), rx: .080 + g * 1.5, rz: .07 + g, cz: tz - .03, pli: .09 }], 26, o, Math.PI * 2 - o, col(hc.c), TR.poil, (r, p) => p[1] > dy(1.52) ? [[4, 1]] : [[2, .6], [4, .4]], p => .06 * lisse(dy(1.6), dy(1.3), p[1])); }
+  const boule = (c, x0, y0, z0, r, sy = 1, sz = 1, tr = TR.poil, b = 4) => { const P = [], F = [], n = 10, m = 6; for (let i = 0; i <= m; i++) for (let j = 0; j <= n; j++) { const a = i / m * Math.PI, t = j / n * Math.PI * 2; P.push([x0 + r * Math.sin(a) * Math.sin(t), y0 + r * sy * Math.cos(a), z0 + r * sz * Math.sin(a) * Math.cos(t)]); } for (let i = 0; i < m; i++) for (let j = 0; j < n; j++) { const q = i * (n + 1) + j; F.push([q, q + n + 1, q + 1], [q + 1, q + n + 1, q + n + 2]); } am.piece(P, F, c, tr, () => [[b, 1]]); };
+  if (hc?.t === 'chignon') boule(col(hc.c), 0, dy(1.665), tz - .085, .042);
+  if (hc?.t === 'tresses') for (const s of [-1, 1]) loft([1.6, 1.5, 1.4, 1.28].map((q, k) => ({ y: dy(q), rx: .02, rz: .02, cx: s * (.082 + k * .012), cz: tz + .02 + k * .022 })), 8, 0, 6.2832, col(hc.c), TR.poil, (r, p) => p[1] > dy(1.52) ? [[4, 1]] : [[2, 1]]);
+  if (hc?.t === 'catogan') { calotte(hc.c, .02, 1.58); loft([{ y: dy(1.60), rx: .02, rz: .02, cz: tz - .095 }, { y: dy(1.5), rx: .026, rz: .022, cz: tz - .10 }, { y: dy(1.40), rx: .012, rz: .012, cz: tz - .105 }], 8, 0, 6.2832, col(hc.c), TR.poil, () => [[4, .6], [2, .4]]); for (const s of [-1, 1]) boule(col(hc.c), s * .088, dy(1.628), tz + .0, .022, .8, 1.6); }
+  const ba = ha.barbe, bc = col(ha.barbeC || hc?.c || '#5b4333');
+  if (ba === 'pleine' || ba === 'longue') tire('body', i => tete(i) && y(i) < 1.598 && z(i) > .055 && !(Math.abs(x(i)) < .024 && y(i) > 1.556 && y(i) < 1.575) && y(i) > 1.515, i => { const l = ba === 'longue' ? .085 : .02, m = Math.exp(-(x(i) ** 2) / .0016) * lisse(1.575, 1.53, y(i)); return [x(i) * .16, -l * m - .004, .010 + .012 * m]; }, bc, TR.poil);
+  if (ba === 'bouc') tire('body', i => tete(i) && Math.abs(x(i)) < .022 && y(i) < 1.557 && y(i) > 1.515 && z(i) > .09, i => [0, -.028 * lisse(1.55, 1.52, y(i)), .012], bc, TR.poil);
+  if (ba === 'bouc' || ba === 'moustache' || ba === 'pleine' || ba === 'longue') tire('body', i => tete(i) && z(i) > .115 && Math.abs(x(i)) < (ba === 'moustache' ? .038 : .03) && y(i) > 1.571 && y(i) < 1.592, i => [x(i) * .25, -.006 - Math.abs(x(i)) * .3, .009], bc, TR.poil);
+  // coiffures
+  const co = ha.coiffe, cc = co && col(co.c || '#4a3a30'), y0 = dy(1.70);
+  const ch = (r, c = cc, tr = TR.tissu, o = {}) => loft(r.map(([rr, yy, dz = 0, sx = 1]) => ({ y: y0 + yy * ech, rx: rr * sx * ech, rz: rr * 1.1 * ech, cz: tz + .003 + dz, pli: o.pli || 0, np: o.np || 9 })), 26, 0, 6.2832, c, tr, () => [[4, 1]]);
+  switch (co?.t) {
+    case 'bonnet': ch([[.092, -.02], [.100, .02], [.090, .06], [.055, .085], [.002, .092]]); break;
+    case 'beret': ch([[.085, .005], [.135, .02, -.01], [.14, .04, -.012], [.09, .062, -.01], [.002, .066]]); break;
+    case 'chaperon': ch([[.092, -.01], [.118, .005], [.125, .035], [.105, .06], [.05, .07], [.002, .07]], cc, TR.tissu, { pli: .04 }); loft([{ y: y0 + .04, rx: .03, rz: .04, cx: .10, cz: tz }, { y: y0 - .12, rx: .035, rz: .03, cx: .115, cz: tz - .01 }, { y: y0 - .30, rx: .04, rz: .02, cx: .12, cz: tz - .01 }], 8, 0, 6.28, cc, TR.tissu, () => [[4, .6], [2, .4]]); break;
+    case 'chapeau': ch([[.086, 0], [.17, .002], [.175, .006], [.088, .014], [.082, .075], [.066, .09], [.002, .092]]); break;
+    case 'feutre': ch([[.086, 0], [.21, .012], [.215, .018], [.09, .016], [.08, .085], [.06, .1], [.002, .098]]); loft([{ y: y0 + .03, rx: .016, rz: .05, cx: -.10, cz: tz - .03 }, { y: y0 + .10, rx: .022, rz: .07, cx: -.12, cz: tz - .12 }, { y: y0 + .06, rx: .01, rz: .03, cx: -.13, cz: tz - .24 }], 8, 0, 6.28, col(co.plume || '#efe6d8'), TR.poil, () => [[4, 1]]); break;
+    case 'tricorne': loft([0, 1, 2, 3, 4].map(k => ({ y: 0, k })).map(({ k }) => ({ y: y0 + [.0, .006, .075, .07, .078][k] * 1, rx: [.086, .13, .155, .085, .002][k], rz: [.095, .15, .17, .095, .002][k], cz: tz + [.003, .01, .015, .003, .003][k], pli: k === 2 ? .16 : k === 1 ? .1 : 0, np: 3 })), 36, 0, 6.2832, cc, TR.tissu, () => [[4, 1]]); break;
+    case 'haut': ch([[.086, 0], [.128, .004, 0, .9], [.13, .010, 0, .9], [.088, .014], [.084, .10], [.092, .185], [.090, .19], [.002, .19]]); break;
+    case 'melon': ch([[.086, 0], [.12, .006], [.12, .012], [.088, .014], [.086, .055], [.06, .088], [.002, .096]]); break;
+    case 'casquette': ch([[.09, 0], [.115, .03], [.11, .045], [.05, .055], [.002, .056]]); loft([{ y: y0 + .006, rx: .085, rz: .092, cz: tz }, { y: y0 - .008, rx: .085, rz: .145, cz: tz + .01 }], 12, -1.1, 1.1, cc, TR.tissu, () => [[4, 1]]); break;
+    case 'kepi': ch([[.09, -.005], [.088, .06, .004], [.08, .078, .008], [.002, .08]]); loft([{ y: y0 + .0, rx: .085, rz: .092, cz: tz }, { y: y0 - .015, rx: .08, rz: .145, cz: tz + .01 }], 12, -1.1, 1.1, col('#2a2422'), TR.tissu, () => [[4, 1]]); break;
+    case 'couronne': ch([[.088, .0], [.092, .05]], col('#dcb04a'), TR.objet, { pli: .02 }); break;
+    case 'mitre': ch([[.088, 0], [.094, .08], [.07, .19], [.004, .27]], cc); break;
+    case 'barrette': ch([[.088, 0], [.094, .075], [.10, .08], [.002, .085]], cc, TR.tissu, { pli: .05, np: 4 }); break;
+    case 'casque': ch([[.096, -.03], [.102, .01], [.09, .06], [.05, .095], [.002, .115]], col('#a4aab2'), TR.objet); break;
+    case 'touret': ch([[.09, -.005], [.094, .045]], cc); /* + voile */
+    case 'voile': { const o = 1.0; loft([{ y: dy(1.763), rx: .012, rz: .014, cz: tz }, { y: dy(1.75), rx: .06, rz: .066, cz: tz }, { y: dy(1.70), rx: .092, rz: .098, cz: tz - .002 }, { y: dy(1.6), rx: .104, rz: .10, cz: tz - .012, pli: .03 }, { y: dy(1.5), rx: .115, rz: .10, cz: tz - .025, pli: .05 }, { y: dy(1.32), rx: .155, rz: .12, cz: tz - .045, pli: .07 }], 30, o, Math.PI * 2 - o, col(co.voile || co.c || '#f3efe6'), TR.tissu, (r, p) => p[1] > dy(1.55) ? [[4, 1]] : [[4, .35], [2, .65]], p => .12 * lisse(dy(1.6), dy(1.32), p[1])); break; }
+    case 'attifet': loft([{ y: y0 + .05, rx: .03, rz: .05, cz: tz }, { y: y0 + .03, rx: .085, rz: .085, cz: tz - .005 }, { y: y0 - .06, rx: .10, rz: .09, cz: tz - .015 }, { y: y0 - .1, rx: .085, rz: .08, cz: tz - .03 }], 24, .95, Math.PI * 2 - .95, cc, TR.tissu, () => [[4, 1]]); break;
+    case 'coiffe': ch([[.094, -.045, -.012], [.100, .0, -.006], [.092, .05, -.004], [.05, .078], [.002, .084]], cc, TR.tissu, { pli: .02 }); break;
+    case 'capeline': ch([[.086, 0], [.20, .0], [.205, .006], [.092, .014], [.088, .05], [.06, .075], [.002, .08]], cc, TR.tissu, { pli: .03, np: 5 }); break;
+    case 'capuche': loft([{ y: dy(1.79), rx: .02, rz: .03, cz: tz - .03 }, { y: dy(1.765), rx: .07, rz: .09, cz: tz - .01 }, { y: dy(1.68), rx: .105, rz: .118, cz: tz - .004 }, { y: dy(1.57), rx: .108, rz: .11, cz: tz - .01 }, { y: dy(1.49), rx: .13, rz: .115, cz: tz - .02 }, { y: dy(1.42), rx: .20, rz: .15, cz: tz - .03 }], 28, .78, Math.PI * 2 - .78, cc, TR.tissu, (r, p) => p[1] > dy(1.55) ? [[4, 1]] : [[2, .7], [4, .3]]); break;
+  }
+  // tenu à la main (l'os 19 porte l'objet)
+  for (const t of ha.tient || []) tenir(am, J, t);
+  if (ha.epee) { const y1 = taille - .04, P = [], F = []; const a = [.17 * kh, y1 + .06, .10], b = [.24 * kh, y1 - .48, -.34]; baton(am, a, b, .012, col('#5a4638'), () => [[0, .8], [9, .2]]); baton(am, [.17 * kh, y1 + .06, .10], [.155 * kh, y1 + .16, .19], .011, col('#c9a24a'), () => [[0, 1]]); }
+  return { geo: am.geo(), J };
+}
+export function baton(am, a, b, r, c, os, r2 = r, n = 7, tr = TR.objet) {
+  const A0 = new V3(...a), d = new V3(...b).sub(A0), u = new V3(0, 1, 0).cross(d); if (u.length() < 1e-4) u.set(1, 0, 0); u.normalize(); const w = d.clone().normalize().cross(u), P = [], F = [];
+  for (let k = 0; k < 2; k++) for (let i = 0; i <= n; i++) { const t = i / n * 6.2832, R = k ? r2 : r, p = A0.clone().addScaledVector(d, k).addScaledVector(u, Math.cos(t) * R).addScaledVector(w, Math.sin(t) * R); P.push(p.toArray()); }
+  for (let i = 0; i < n; i++) F.push([i, i + 1, i + n + 1], [i + 1, i + n + 2, i + n + 1]); am.piece(P, F, c, tr, os);
+}
+function tenir(am, J, t) {
+  const s = t.main === 'L' ? 'L' : 'R', h = new V3(...J.j[I['hand' + s]]), e = new V3(...J.e['hand' + s]), d = e.clone().sub(h).normalize(), x = s === 'L' ? 1 : -1, pn = new V3(-.80 * x, -.55, .1).normalize(); pn.addScaledVector(d, -pn.dot(d)).normalize();
+  const libre = !['feuille', 'livre'].includes(t.t), ax = libre ? new V3(0, 1, 0) : d.clone().cross(pn).normalize(); if (libre) { d.set(0, 0, 1); pn.set(1, 0, 0); } else if (ax.x < 0) ax.multiplyScalar(-1);
+  const c0 = libre ? new V3() : h.clone().lerp(e, .92).addScaledVector(pn, .03), os = () => [[libre ? 19 : I['hand' + s], 1]], pt = (k, l = 0, m = 0) => c0.clone().addScaledVector(ax, k).addScaledVector(d, l).addScaledVector(pn, m).toArray();
+  const c = col(t.c || '#8a6a45');
+  if (t.t === 'baton') baton(am, pt(-1.05), pt(.45), .014, c, os);
+  if (t.t === 'epee') { baton(am, pt(.05), pt(.88), .017, col('#b9c0c8'), os, .006, 4); baton(am, pt(-.09), pt(.05), .013, c, os); baton(am, pt(.05, -.1), pt(.05, .1), .011, col('#c9a24a'), os); }
+  if (t.t === 'rouleau') baton(am, pt(-.12), pt(.14), .02, col('#efe3c4'), os, .02, 9, TR.peau);
+  if (t.t === 'feuille' || t.t === 'livre') { const q = t.t === 'livre' ? .012 : .001, w = .10, l = .24, P = [], F = []; for (const m of [-q, q]) for (const [a, b] of [[-w, -.04], [w, -.04], [w, l - .04], [-w, l - .04]]) P.push(pt(a, b, .015 + m)); F.push([0, 1, 2], [0, 2, 3], [4, 6, 5], [4, 7, 6], [0, 4, 5], [0, 5, 1], [1, 5, 6], [1, 6, 2], [2, 6, 7], [2, 7, 3], [3, 7, 4], [3, 4, 0]); am.piece(P, F, col(t.c || (t.t === 'livre' ? '#7a3f34' : '#f6efdc')), TR.peau, os); }
+  if (t.t === 'plume') baton(am, pt(-.03), pt(.17, -.05), .004, col('#f4f0e6'), os, .014, 5, TR.peau);
+  if (t.t === 'beche') { baton(am, pt(-.75), pt(.35), .014, c, os); const P = [pt(-.75, -.09), pt(-.75, .09), pt(-1.02, .07), pt(-1.02, -.07)]; am.piece(P, [[0, 1, 2], [0, 2, 3]], col('#8b8f94'), TR.objet, os); }
+  if (t.t === 'lance') baton(am, pt(-1.0), pt(1.9), .016, c, os);
+  if (t.t === 'banniere') { baton(am, pt(-1.0), pt(2.0), .016, c, os); const P = [], F = [], n = 8, m = 5; for (let i = 0; i <= n; i++) for (let j = 0; j <= m; j++) { const q = pt(1.95 - j / m * .7, 0, 0); q[0] += 0; q[2] -= i / n * 1.0; q[1] += Math.sin(i * .9) * .02; P.push(q); } for (let i = 0; i < n; i++) for (let j = 0; j < m; j++) { const a = i * (m + 1) + j; F.push([a, a + m + 1, a + 1], [a + 1, a + m + 1, a + m + 2]); } const z = col('#3a62ad'), o = col('#d9ae45'); am.piece(P, F, (p, i) => (i % (m + 1)) === 2 || (i % (m + 1)) === 3 ? o : z, TR.tissu, os, (p, i) => .5 * Math.floor(i / (m + 1)) / n); }
+  if (t.t === 'coupe') baton(am, pt(.0), pt(.09), .012, col('#c9a24a'), os, .035, 9);
+  if (t.t === 'lanterne') { baton(am, pt(0, 0, 0), pt(-.12), .004, c, os); baton(am, pt(-.12), pt(-.30), .05, col('#f6cf6a'), os, .05, 6); }
+  if (t.t === 'panier') { baton(am, pt(-.10), pt(-.28), .13, col('#b08a55'), os, .09, 9); }
+}
+// ---- Animation
+const N = 19, par = () => C.bones.map(b => b[1]);
+let PA; const q1 = new Q4(), q2 = new Q4(), v1 = new V3(), v2 = new V3(), v3 = new V3(), m1 = new M4();
+export const duree = n => A[n].f / 15;
+export function clip(n, t, boucle, S = {}) { // t secondes
+  const a = A[n], F = a.f, qb = cache['q' + n] ||= new Int16Array(AB, a.o, F * N * 4), rb = cache['r' + n] ||= new Int16Array(AB, a.o + F * N * 8, F * 3);
+  let f = t * 15; const [d, e] = boucle || [0, F - 1], L = e - d; f = boucle ? d + ((f % L) + L) % L : Math.max(0, Math.min(F - 1.001, f)); const i = Math.floor(f), k = f - i, j = Math.min(i + 1, F - 1);
+  S.q ||= Array.from({ length: N }, () => new Q4()); S.r ||= new V3();
+  for (let b = 0; b < N; b++) { q1.fromArray(qb, (i * N + b) * 4); q2.fromArray(qb, (j * N + b) * 4); q1.normalize(); q2.normalize(); S.q[b].slerpQuaternions(q1, q2, k); }
+  // raccord de boucle
+  if (boucle) { const u = (f - (e - 5)) / 5; if (u > 0) { const g = d - (e - f), gi = Math.max(0, Math.floor(g)); for (let b = 0; b < N; b++) { q1.fromArray(qb, (gi * N + b) * 4).normalize(); S.q[b].slerp(q1, u); } } }
+  S.r.set(rb[i * 3] + (rb[j * 3] - rb[i * 3]) * k, rb[i * 3 + 1] + (rb[j * 3 + 1] - rb[i * 3 + 1]) * k, rb[i * 3 + 2] + (rb[j * 3 + 2] - rb[i * 3 + 2]) * k).multiplyScalar(1 / 2000);
+  { v1.set(0, 0, 1).applyQuaternion(S.q[0]); const y = Math.atan2(v1.x, v1.z) * .92; S.q[0].premultiply(q1.setFromAxisAngle(v2.set(0, 1, 0), -y)); } return S;
+}
+export function mele(a, b, k) { for (let i = 0; i < N; i++) a.q[i].slerp(b.q[i], k); a.r.lerp(b.r, k); return a; }
+export class Humain {
+  constructor(ha, o = {}) {
+    const { geo, J } = mise(ha); this.J = J; this.R = J.j.map(p => new V3(...p)); this.B = {}; for (const k in J.e) this.B[k] = new V3(...J.e[k]);
+    this.k = J.j[0][1] / .9335; this.o = new T.Group(); this.m = matiere(true, .6 + (o.id || 0) * .03); this.mesh = new T.Mesh(geo, this.m); this.mesh.frustumCulled = false; this.o.add(this.mesh);
+    this.o.scale.setScalar(ha.taille || 1);
+    this.tr = traits(geo, { traitU: o.traitU }, o.n || 14000, 3 + (o.id || 0), true); this.tr.material.uniforms.os = this.m.uniforms.os; this.tr.matrixAutoUpdate = true; this.o.add(this.tr);
+    this.G = Array.from({ length: N }, () => new Q4()); this.P = Array.from({ length: N }, () => new V3()); PA ||= par();
+  }
+  vie(k) { this.tr.material.uniforms.vie.value = k; this.m.uniforms.encre.value = k; this.o.visible = k > .01; }
+  chaine(i) { const p = PA[i]; this.P[i].copy(this.R[i]).sub(this.R[p]).applyQuaternion(this.G[p]).add(this.P[p]); }
+  pose(S, racine) { // racine : garder le déplacement x,z du mouvement
+    for (let i = 0; i < N; i++) { if (PA[i] < 0) { this.G[i].copy(S.q[i]); this.P[i].set(racine ? S.r.x : 0, S.r.y * this.k, racine ? S.r.z : 0); } else { this.G[i].copy(this.G[PA[i]]).multiply(S.q[i]); this.chaine(i); } }
+    return this;
+  }
+  enfants(i) { for (let j = i + 1; j < N; j++) if (this.desc(j, i)) this.chaine(j); }
+  desc(j, i) { while (j > i) { j = PA[j]; if (j === i) return true; } return false; }
+  tourne(i, q) { for (let j = i; j < N; j++) if (j === i || this.desc(j, i)) this.G[j].premultiply(q); this.enfants(i); }
+  // deux os vers une cible (repère du personnage)
+  vers(a, cible, pole, k = 1) {
+    const b = a + 1, c = a + 2, p = this.P[a], l1 = this.R[b].distanceTo(this.R[a]), l2 = this.R[c].distanceTo(this.R[b]);
+    const t = v1.copy(this.P[c]).lerp(cible, k).sub(p); let d = Math.min(t.length(), (l1 + l2) * .995); const u = t.clone().normalize(), w = pole.clone().addScaledVector(u, -pole.dot(u)).normalize();
+    const x = (l1 * l1 - l2 * l2 + d * d) / (2 * d), h = Math.sqrt(Math.max(0, l1 * l1 - x * x)), co = p.clone().addScaledVector(u, x).addScaledVector(w, h), ci = p.clone().addScaledVector(u, d);
+    const o1 = this.P[b].clone().sub(p).normalize(); this.tourne(a, new Q4().setFromUnitVectors(o1, co.clone().sub(p).normalize())); this.P[b].copy(co); this.enfants(b);
+    const o2 = this.P[c].clone().sub(co).normalize(); this.tourne(b, new Q4().setFromUnitVectors(o2, ci.sub(co).normalize()));
+  }
+  bras(s, c, k = 1, pole) { this.vers(I['arm' + s], c, pole || new V3(s === 'L' ? .5 : -.5, -1, -.35), k); }
+  jambe(s, c, k = 1, pole) { this.vers(I['thigh' + s], c, pole || new V3(s === 'L' ? .15 : -.15, .1, 1), k); }
+  leve(a) { if (!a) return; const x = new V3(1, 0, 0).applyQuaternion(this.G[2]); this.tourne(3, new Q4().setFromAxisAngle(x, -a * .5)); this.tourne(4, new Q4().setFromAxisAngle(x, -a * .5)); }
+  // direction de l'objet tenu (repère du personnage)
+  objet(dir, main = 'R') { this.od = (this.od || new Q4()).setFromUnitVectors(new V3(0, 1, 0), dir.clone().normalize()); this.om = main; }
+  fin() { const u = this.m.uniforms.os.value; { const s = this.om || 'R', i = I['hand' + s]; u[19].makeRotationFromQuaternion(this.od || new Q4()); u[19].setPosition(v2.copy(this.B['hand' + s]).lerp(this.R[i], .15).sub(this.R[i]).applyQuaternion(this.G[i]).add(this.P[i])); } for (let i = 0; i < N; i++) { u[i].makeRotationFromQuaternion(this.G[i]); u[i].setPosition(v2.copy(this.R[i]).applyQuaternion(this.G[i]).negate().add(this.P[i])); } }
+}
+// ---- Cheval
+let HG;
+export class Cheval {
+  constructor(o = {}) {
+    const v = lire(H, HB, 'v'), f = lire(H, HB, 'f'), p = lire(H, HB, 'p'), g = new T.BufferGeometry(), n = p.length, P = new Float32Array(n * 3), K = new Float32Array(n * 4), S = new Float32Array(n * 4);
+    const r = col(o.robe || '#8a5a3c'), cr = col(o.crin || '#3a2a24'), sel = col(o.selle || '#7a3b34');
+    for (let i = 0; i < n; i++) { for (let k = 0; k < 3; k++) P[i * 3 + k] = v[i * 3 + k] / 1e4; const [x, y, z] = [P[i * 3], P[i * 3 + 1], P[i * 3 + 2]]; let c = r; if (p[i]) c = cr; else if (y < .09) c = [.25, .2, .18]; else if (y < .42) { const t = 1 - (y - .09) / .33; c = r.map((q, k) => q + (cr[k] - q) * t * .7); } else if (z > 1.4) c = r.map(q => q * .7); if (o.selle !== null && !p[i] && z > -.38 && z < .30 && y > .98 && y < 1.6) c = sel; K.set([...c, p[i] ? .62 : .5], i * 4); S.set(p[i] ? [.14, .005, 5000, 0] : [.09, .0055, 4200, 0], i * 4); }
+    g.setAttribute('position', new T.BufferAttribute(P, 3)); g.setIndex(new T.BufferAttribute(new Uint32Array(f), 1)); g.computeVertexNormals(); g.setAttribute('color', new T.BufferAttribute(K, 4)); g.setAttribute('trait', new T.BufferAttribute(S, 4));
+    g.setAttribute('skinIndex', new T.BufferAttribute(lire(H, HB, 'si'), 4)); g.setAttribute('skinWeight', new T.BufferAttribute(lire(H, HB, 'sw'), 4, true));
+    this.o = new T.Group(); this.m = matiere(true, .55); this.mesh = new T.Mesh(g, this.m); this.mesh.frustumCulled = false; this.o.add(this.mesh);
+    this.tr = traits(g, { traitU: o.traitU }, o.n || 16000, 9, true); this.tr.material.uniforms.os = this.m.uniforms.os; this.tr.matrixAutoUpdate = true; this.o.add(this.tr); this.haut = 0;
+    this.R = H.bones.map(b => new V3(...b[2]));
+  }
+  vie(k) { this.tr.material.uniforms.vie.value = k; this.m.uniforms.encre.value = k; this.o.visible = k > .01; }
+  // ph : phase de foulée (tours) ; al : 0 arrêt, 1 pas, 2 trot, 3 galop
+  allure(ph, al, t = 0) {
+    const A2 = 6.2832, u = this.m.uniforms.os.value, G = [], P = []; const k = Math.min(1, al), g = lisse(2, 3, al), tr = lisse(1, 2, al);
+    const dec = { avG: 0, arD: .75 + (0 - .75) * 0, avD: .5, arG: .25 }; dec.arG = .75; dec.arD = .25; if (al > 1.5 && al < 2.5) { dec.arD = 0; dec.arG = .5; } if (al >= 2.5) { dec.avG = 0; dec.avD = .12; dec.arG = .52; dec.arD = .62; }
+    const S = (x) => Math.sin(x * A2); const bob = k * (.012 + .03 * tr + .05 * g) * Math.sin((al >= 2.5 ? 1 : 2) * ph * A2); this.haut = bob; this.tang = g * .07 * S(ph + .2);
+    const amp = .36 + .10 * tr + .28 * g, R = [];
+    const E = (x, y = 0) => new Q4().setFromEuler(new T.Euler(x, y, 0));
+    R[0] = E(this.tang); R[1] = E(-.05 + k * .05 * Math.sin(2 * ph * A2 + 1) + g * .12 + (1 - k) * .06 * Math.sin(t * .5)); R[2] = E(.04 + k * .04 * Math.sin(2 * ph * A2 + 2)); R[3] = E(-.05 - .35 * g, .14 * Math.sin(t * 1.7));
+    H.bones.forEach(([n], i) => {
+      const m = /^(av|ar)([123])([GD])$/.exec(n); if (!m) return; const p = ph + dec[m[1] + m[3]], c = S(p), lev = Math.max(0, S(p + .25)); // c : avancée ; lev : pied levé quand il avance
+      if (m[1] === 'av') R[i] = E(m[2] === '1' ? -c * amp * k * .9 : m[2] === '2' ? lev * k * (.75 + .45 * tr + .5 * g) : lev * k * (.5 + .4 * g) - 0);
+      else R[i] = E(m[2] === '1' ? -c * amp * k * .85 : m[2] === '2' ? lev * k * (.42 + .3 * tr + .3 * g) * 1 : -lev * k * (.62 + .2 * tr + .1 * g) + .0);
+      if (m[1] === 'ar' && m[2] === '2') R[i] = E(lev * k * .35 + c * .10 * k);
+      if (m[1] === 'ar' && m[2] === '3') R[i] = E(lev * k * (.45 + .3 * g));
+    });
+    H.bones.forEach(([n, p], i) => { if (p < 0) { G[i] = R[i]; P[i] = this.R[i].clone(); P[i].y += bob; } else { G[i] = G[p].clone().multiply(R[i]); P[i] = this.R[i].clone().sub(this.R[p]).applyQuaternion(G[p]).add(P[p]); } u[i].makeRotationFromQuaternion(G[i]); u[i].setPosition(this.R[i].clone().applyQuaternion(G[i]).negate().add(P[i])); });
+  }
+}
+export { V3, Q4, lisse, Amas };

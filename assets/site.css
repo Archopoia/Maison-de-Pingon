@@ -3300,3 +3300,9 @@ figure.film.mosaique-solo {
 .mosaique-solo figcaption { padding: .6rem .8rem; }
 @media (prefers-reduced-motion: reduce) { dialog.mosaique, figure.film.mosaique-solo { animation: none; } }
 @media print { .accueil { display: none; } }
+
+/* Cinq entrées et les deux langues sur une ligne de téléphone. */
+@media (max-width: 480px) {
+  .nav { gap: .6rem; font-size: .84rem; }
+  .nav .lang-switch { padding-left: .55rem; }
+}

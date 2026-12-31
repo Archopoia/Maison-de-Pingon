@@ -1,0 +1,3146 @@
+[
+ {
+  "id": "sapaudia-443",
+  "year": "vers 443",
+  "yearEn": "about 443",
+  "place": "Begnins, au bord du Léman",
+  "placeEn": "Begnins, by Lake Geneva",
+  "walker": {
+   "id": null,
+   "name": "un Burgonde",
+   "age": "adulte",
+   "sex": "m",
+   "dress": "undyed wool tunic, rust-brown cloak pinned at the shoulder with a bronze brooch, leg wraps, long hair, wooden staff",
+   "mount": "pied"
+  },
+  "others": [
+   {
+    "id": null,
+    "name": "les siens",
+    "age": "adulte",
+    "sex": "f",
+    "dress": "long grey-green wool dress, shawl, a child by the hand",
+    "role": "walks beside him and sets down her bundle where he stops"
+   },
+   {
+    "id": null,
+    "name": "un paysan du pays",
+    "age": "vieux",
+    "sex": "m",
+    "dress": "short Gallo-Roman ochre tunic, hooded cape",
+    "role": "points out the slope above the lake"
+   }
+  ],
+  "action": "The walker plants his staff in the grass above the lake; the old farmer points along the slope, and the family lay down their bundles.",
+  "set": "Thick dawn mist over Lake Geneva, reeds and a wooded slope; ox-carts are barely visible behind. Almost all white paper, the Alps a single pale line.",
+  "travel": "He comes out of the blank page on foot, from the north, behind ox-carts that fade as he walks.",
+  "lines": [
+   {
+    "fr": "Vers 443, on établit les Burgondes en Sapaudia, autour du Léman.",
+    "en": "About 443, the Burgundians are settled in Sapaudia, around Lake Geneva."
+   },
+   {
+    "fr": "À Begnins, les savants devinent un clan : les Binningi, les gens de Bino.",
+    "en": "At Begnins, scholars make out a clan: the Binningi, the people of Bino."
+   },
+   {
+    "fr": "Bingo, Pingo, Pingon ? Peut-être. Aucune source ne l’établit.",
+    "en": "Bingo, Pingo, Pingon? Perhaps. No source establishes it."
+   }
+  ],
+  "source": "chapitres.html#begnins-binningi",
+  "certainty": "hypothèse"
+ },
+ {
+  "id": "becco-clermont",
+  "year": "VIe siècle",
+  "yearEn": "6th century",
+  "place": "Clermont, en Auvergne",
+  "placeEn": "Clermont, in Auvergne",
+  "walker": {
+   "id": "becco-clermont-vie",
+   "name": "Becco, comte de Clermont",
+   "age": "adulte",
+   "sex": "m",
+   "dress": "Merovingian count: knee-length madder-red tunic with woven borders, broad belt with a large buckle, dark green cloak",
+   "mount": "cheval"
+  },
+  "others": [
+   {
+    "id": null,
+    "name": "un clerc",
+    "age": "adulte",
+    "sex": "m",
+    "dress": "plain off-white tunic, tonsure",
+    "role": "walks up to the horse with a wax tablet and asks the count’s name"
+   }
+  ],
+  "action": "The count reins in his horse; a cleric looks up at him, and scratches the name on a wax tablet.",
+  "set": "A walled late-Roman town on its hill, the volcano chain of the Puy de Dôme blurred behind, wind in dry grass, autumn haze.",
+  "travel": "The lake dissolves; a rider appears on an old Roman road climbing through the hills of Auvergne.",
+  "lines": [
+   {
+    "fr": "Grégoire de Tours nomme un comte de Clermont : Becco, ou « Becgo ».",
+    "en": "Gregory of Tours names a count of Clermont: Becco, or “Becgo”."
+   },
+   {
+    "fr": "Un nom qui ressemble, et rien de plus. Le chemin est dans la brume.",
+    "en": "A name that sounds alike, and no more. The road is in mist."
+   }
+  ],
+  "source": "chapitres.html#bego-bigon ; data/family.json : becco-clermont-vie",
+  "certainty": "hypothèse"
+ },
+ {
+  "id": "begon-816",
+  "year": "816",
+  "yearEn": "816",
+  "place": "À la cour de l’empereur Louis",
+  "placeEn": "At the court of the emperor Louis",
+  "walker": {
+   "id": "begon-paris-816",
+   "name": "Bégon, comte de Paris",
+   "age": "vieux",
+   "sex": "m",
+   "dress": "Carolingian magnate: blue wool tunic with gold-braided hem, cross-gartered legs, long white cloak fastened on the right shoulder, moustache",
+   "mount": "pied"
+  },
+  "others": [
+   {
+    "id": null,
+    "name": "Louis le Pieux, empereur",
+    "age": "adulte",
+    "sex": "m",
+    "dress": "long dark-red tunic, purple-brown cloak with a gold brooch, plain circlet",
+    "role": "opens his arms and embraces his companion"
+   },
+   {
+    "id": "elpheid-alpaide",
+    "name": "Alpaïde, fille de l’empereur",
+    "age": "adulte",
+    "sex": "f",
+    "dress": "long pale-gold gown, white veil held by a band",
+    "role": "stands beside her husband, her hand on his sleeve"
+   },
+   {
+    "id": null,
+    "name": "un annaliste",
+    "age": "vieux",
+    "sex": "m",
+    "dress": "black Benedictine habit",
+    "role": "writes “Picco” on a parchment at a small desk"
+   }
+  ],
+  "action": "The emperor embraces the count as an old companion, while in the corner a monk writes his name with a P.",
+  "set": "A timbered Carolingian hall with round arches, hearth smoke, October light through one high window.",
+  "travel": "On horseback north along the old road, forests opening on a great hall; he dismounts at the door.",
+  "lines": [
+   {
+    "fr": "Le comte Bégon est cher à l’empereur. Un poète l’appelle Bigo, « le bien-aimé ».",
+    "en": "Count Bégon is dear to the emperor. A poet calls him Bigo, “the beloved”."
+   },
+   {
+    "fr": "À sa mort, en 816, des annales écrivent son nom « Picco ».",
+    "en": "At his death, in 816, one chronicle writes his name “Picco”."
+   },
+   {
+    "fr": "Le B devient P. C’est la piste la plus probable du nom, non une filiation.",
+    "en": "B becomes P. It is the likeliest trail for the name, not a line of descent."
+   }
+  ],
+  "source": "chapitres.html#bego-bigon ; data/family.json : begon-paris-816",
+  "certainty": "hypothèse"
+ },
+ {
+  "id": "ad-pigo-832",
+  "year": "juillet 832",
+  "yearEn": "July 832",
+  "place": "Theizé, en Lyonnais",
+  "placeEn": "Theizé, near Lyon",
+  "walker": {
+   "id": null,
+   "name": "Georges, prêtre",
+   "age": "vieux",
+   "sex": "m",
+   "dress": "undyed linen alb, brown wool cloak, tonsure, bare head in the sun",
+   "mount": "pied"
+  },
+  "others": [
+   {
+    "id": null,
+    "name": "un moine de Savigny",
+    "age": "adulte",
+    "sex": "m",
+    "dress": "black Benedictine habit, sleeves rolled",
+    "role": "receives a vine shoot and a rolled deed from the priest’s hands"
+   }
+  ],
+  "action": "The priest puts a rolled deed and a cut vine shoot into the hands of the monk from Savigny.",
+  "set": "Vines in rows on a golden-stone hillside in full July sun, a small house with a thatched roof, cicadas, the monastery far off in heat haze.",
+  "travel": "South on foot along the Saône, then up a white path between vines.",
+  "lines": [
+   {
+    "fr": "Un prêtre donne aux moines de Savigny une maison et des vignes.",
+    "en": "A priest gives the monks of Savigny a house and vines."
+   },
+   {
+    "fr": "Le lieu s’appelle « Adpigo », ou « ad Pigo ».",
+    "en": "The place is called “Adpigo”, or “ad Pigo”."
+   }
+  ],
+  "source": "chapitres.html#adpigo (cartulaire de Savigny, charte 18)",
+  "certainty": "hypothèse"
+ },
+ {
+  "id": "grimoardus-conques",
+  "year": "vers 1076",
+  "yearEn": "about 1076",
+  "place": "Conques, en Rouergue",
+  "placeEn": "Conques, in Rouergue",
+  "walker": {
+   "id": "grimoardus-de-pigon-1076",
+   "name": "Grimoardus de Pigon",
+   "age": "adulte",
+   "sex": "m",
+   "dress": "11th-century landholder: long ochre tunic, belt with a knife, dark blue cloak, short beard",
+   "mount": "pied"
+  },
+  "others": [
+   {
+    "id": "willelmus-grimoardi-1074",
+    "name": "Willelmus Grimoardi",
+    "age": "jeune",
+    "sex": "m",
+    "dress": "short green tunic, brown hose",
+    "role": "waits behind him for his turn to sign"
+   },
+   {
+    "id": null,
+    "name": "un moine de Conques",
+    "age": "vieux",
+    "sex": "m",
+    "dress": "black Benedictine habit",
+    "role": "turns the parchment towards the witness and holds it flat"
+   }
+  ],
+  "action": "Grimoardus bends over the parchment and draws his witness’s cross; Willelmus steps up next.",
+  "set": "A monastic writing room above steep slate roofs and chestnut woods, spring rain on the valley, one candle.",
+  "travel": "West over the high grass plateaus and down a pilgrim path into a narrow wooded valley.",
+  "lines": [
+   {
+    "fr": "À Conques, un témoin signe « de Pigon », puis « de Picon ».",
+    "en": "At Conques, a witness signs “de Pigon”, and then “de Picon”."
+   },
+   {
+    "fr": "Un siècle plus tôt, un vicaire Bego est témoin près d’un autre Grimoardus.",
+    "en": "A century earlier, a vicar, Bego, is witness beside another Grimoardus."
+   },
+   {
+    "fr": "En 1274 encore, un Grimoardus de Pico. La même famille ? On ne peut le dire.",
+    "en": "In 1274 again, a Grimoardus de Pico. The same family? No one can say."
+   }
+  ],
+  "source": "chapitres.html#plus-loin-quaix et #pistes-onomastiques ; data/family.json : grimoardus-de-pigon-1076, bego-vicarius-perigord, grimoardus-de-pico-1274",
+  "certainty": "hypothèse"
+ },
+ {
+  "id": "village-begon-1150",
+  "year": "vers 1150",
+  "yearEn": "about 1150",
+  "place": "Bégon, à La Selve, en Rouergue",
+  "placeEn": "Bégon, at La Selve, in Rouergue",
+  "walker": {
+   "id": "guillaume-alaman-begon-1150",
+   "name": "Guillaume Alaman, seigneur de Bégon",
+   "age": "adulte",
+   "sex": "m",
+   "dress": "mid-12th-century lord: long wine-red bliaut, grey mantle, sword at the belt",
+   "mount": "cheval"
+  },
+  "others": [
+   {
+    "id": null,
+    "name": "un frère du Temple",
+    "age": "adulte",
+    "sex": "m",
+    "dress": "white mantle with a plain red cross over a dark habit, cropped hair, beard",
+    "role": "kneels on one knee, then takes the church key"
+   },
+   {
+    "id": "deusde-de-begoin-1150",
+    "name": "Deusdé de Begoin, prêtre",
+    "age": "vieux",
+    "sex": "m",
+    "dress": "long undyed wool robe, tonsure",
+    "role": "stands in the church door as witness"
+   }
+  ],
+  "action": "The lord gets down from his horse and gives the church key into the Templar’s open hands.",
+  "set": "A tiny stone church and a handful of roofs on a windswept plateau, heather, sheep, big clouds.",
+  "travel": "On horseback across the causse, a bell tower growing on the horizon.",
+  "lines": [
+   {
+    "fr": "Guillaume Alaman donne au Temple l’église et le village de Bégon.",
+    "en": "Guillaume Alaman gives the Templars the church and village of Bégon."
+   },
+   {
+    "fr": "Un savant traduira ce nom en latin : « Piconum, Pigo ».",
+    "en": "A scholar will put this name into Latin as “Piconum, Pigo”."
+   },
+   {
+    "fr": "Des noms, des lieux, des échos. Puis vient Aix, et l’histoire commence.",
+    "en": "Names, places, echoes. Then comes Aix, and the story begins."
+   }
+  ],
+  "source": "chapitres.html#begon-piconum",
+  "certainty": "hypothèse"
+ },
+ {
+  "id": "henry-1225",
+  "year": "1225",
+  "yearEn": "1225",
+  "place": "Aix-en-Provence",
+  "placeEn": "Aix-en-Provence",
+  "walker": {
+   "id": "henry-aix-1225",
+   "name": "Henry de Pingon",
+   "age": "jeune",
+   "sex": "m",
+   "dress": "mail hauberk under a sky-blue surcoat crossed by one horizontal gold band, bare head, brown hair, blue shield with one gold band",
+   "mount": "cheval"
+  },
+  "others": [
+   {
+    "id": null,
+    "name": "un garde de la porte",
+    "age": "adulte",
+    "sex": "m",
+    "dress": "quilted ochre gambeson, iron cap, spear",
+    "role": "lifts his spear to let the knight in"
+   },
+   {
+    "id": null,
+    "name": "une marchande d’herbes",
+    "age": "adulte",
+    "sex": "f",
+    "dress": "russet dress, white headcloth, basket of lavender",
+    "role": "looks up and waves from the roadside"
+   }
+  ],
+  "action": "Henry rides up to the town gate; the guard raises his spear, and Henry lifts his blue shield in greeting.",
+  "set": "First truly clear picture: morning light in Provence, cypresses, olive trees, the walled town and the pale mountain of Sainte-Victoire behind.",
+  "travel": "From the misty plateau the path runs south-east, crosses the Rhône by ferry and comes out in full Provençal light.",
+  "lines": [
+   {
+    "fr": "Aix, 1225. Henry de Pingon est chevalier et citoyen de la ville.",
+    "en": "Aix, 1225. Henry de Pingon is a knight and a citizen of the town."
+   },
+   {
+    "fr": "Son écu est d’azur à la fasce d’or.",
+    "en": "His shield is blue, with a gold band."
+   }
+  ],
+  "source": "monographie.html#antiquite ; scripts/integrate_films.py : henry ; data/family.json : henry-aix-1225",
+  "certainty": "sûr"
+ },
+ {
+  "id": "contrat-1239",
+  "year": "23 juillet 1239",
+  "yearEn": "23 July 1239",
+  "place": "Aix-en-Provence",
+  "placeEn": "Aix-en-Provence",
+  "walker": {
+   "id": "henry-aix-1225",
+   "name": "Henry de Pingon",
+   "age": "adulte",
+   "sex": "m",
+   "dress": "long sky-blue tunic with a gold-braided collar, white linen coif",
+   "mount": "pied"
+  },
+  "others": [
+   {
+    "id": "catherine-oraison",
+    "name": "Catherine d’Oraison",
+    "age": "jeune",
+    "sex": "f",
+    "dress": "pale rose gown with long sleeves, white veil and gold circlet",
+    "role": "lays her hand in his above the contract"
+   },
+   {
+    "id": "guillaume-oraison",
+    "name": "Guillaume d’Oraison",
+    "age": "vieux",
+    "sex": "m",
+    "dress": "dark green long robe, fur-edged mantle",
+    "role": "leads his daughter forward"
+   },
+   {
+    "id": null,
+    "name": "un notaire",
+    "age": "adulte",
+    "sex": "m",
+    "dress": "brown gown, black cap",
+    "role": "holds the parchment open"
+   }
+  ],
+  "action": "Henry and Catherine join hands over the parchment, while her father steps back and the notary dips his pen.",
+  "set": "A cool vaulted hall, shutters half closed against the July heat, a strip of white sunlight across the table.",
+  "travel": "On foot through the shaded lanes of Aix, his mail laid aside.",
+  "lines": [
+   {
+    "fr": "Le 23 juillet 1239, il épouse Catherine d’Oraison.",
+    "en": "On 23 July 1239, he marries Catherine d’Oraison."
+   },
+   {
+    "fr": "Ils auront quatre fils et une fille.",
+    "en": "They will have four sons and a daughter."
+   }
+  ],
+  "source": "scripts/integrate_films.py : henry ; data/family.json : henry-aix-1225",
+  "certainty": "sûr"
+ },
+ {
+  "id": "testament-1253",
+  "year": "octobre 1253",
+  "yearEn": "October 1253",
+  "place": "Aix-en-Provence",
+  "placeEn": "Aix-en-Provence",
+  "walker": {
+   "id": "henry-aix-1225",
+   "name": "Henry de Pingon",
+   "age": "vieux",
+   "sex": "m",
+   "dress": "white linen shirt, blue wool blanket round his shoulders, grey beard",
+   "mount": "pied"
+  },
+  "others": [
+   {
+    "id": "nicolas-aix",
+    "name": "Nicolas",
+    "age": "jeune",
+    "sex": "m",
+    "dress": "blue knee-length tunic, brown hose",
+    "role": "takes the blue shield from his father’s hands"
+   },
+   {
+    "id": "louis-religieux-henry",
+    "name": "Louis",
+    "age": "jeune",
+    "sex": "m",
+    "dress": "plain dark religious habit, tonsure",
+    "role": "stands with joined hands"
+   },
+   {
+    "id": "alexandre-fils-henry",
+    "name": "Alexandre",
+    "age": "jeune",
+    "sex": "m",
+    "dress": "green tunic, leather belt",
+    "role": "stands beside his brothers"
+   },
+   {
+    "id": "jacques-pingon-chieri-1275",
+    "name": "Jacques",
+    "age": "jeune",
+    "sex": "m",
+    "dress": "ochre tunic, travelling cloak on his arm",
+    "role": "looks towards the open window and the mountains"
+   },
+   {
+    "id": "artaude-fille-henry",
+    "name": "Artaude",
+    "age": "jeune",
+    "sex": "f",
+    "dress": "soft green dress, braided hair, white apron",
+    "role": "sits at the bedside, holding her father’s hand"
+   }
+  ],
+  "action": "Old Henry, seated by the fire, passes the blue shield to Nicolas as the five children gather round.",
+  "set": "A candlelit stone room, October dusk, vine leaves turning red at the window.",
+  "travel": "He walks through the same house as its walls grow older, his hair whitening at each step.",
+  "lines": [
+   {
+    "fr": "Octobre 1253. Henry dicte son testament.",
+    "en": "October 1253. Henry dictates his will."
+   },
+   {
+    "fr": "Il y nomme Nicolas, Louis, Alexandre et Jacques. Leur sœur est Artaude.",
+    "en": "It names Nicolas, Louis, Alexandre and Jacques. Their sister is Artaude."
+   }
+  ],
+  "source": "scripts/films/crayon/recits_a.py : fils-henry ; data/family.json : henry-aix-1225",
+  "certainty": "sûr"
+ },
+ {
+  "id": "artaude-fleurs",
+  "year": "XIIIe siècle",
+  "yearEn": "13th century",
+  "place": "En Provence",
+  "placeEn": "In Provence",
+  "walker": {
+   "id": "artaude-fille-henry",
+   "name": "Artaude de Pingon",
+   "age": "jeune",
+   "sex": "f",
+   "dress": "soft green dress, white veil, large white apron gathered in both hands",
+   "mount": "pied"
+  },
+  "others": [
+   {
+    "id": null,
+    "name": "son époux",
+    "age": "adulte",
+    "sex": "m",
+    "dress": "crimson tunic, dark cloak, riding gloves",
+    "role": "catches her by the wrist, then lets go in wonder"
+   },
+   {
+    "id": null,
+    "name": "des pauvres",
+    "age": "vieux",
+    "sex": "m",
+    "dress": "patched grey and brown tunics, bare feet",
+    "role": "wait with open hands by the wall"
+   }
+  ],
+  "action": "Her husband stops her and pulls at the apron; it falls open and carnations, roses and violets pour out instead of bread.",
+  "set": "A dusty lane outside a house gate, low golden evening sun; the flowers are the only strong colours on the page.",
+  "travel": "She leaves the house on foot by the kitchen door, her apron heavy.",
+  "lines": [
+   {
+    "fr": "Artaude porte aux pauvres le pain de sa table.",
+    "en": "Artaude carries bread from her table to the poor."
+   },
+   {
+    "fr": "Son époux la surprend. Le pain s’est changé en œillets, roses et violettes.",
+    "en": "Her husband catches her. The bread has turned to carnations, roses and violets."
+   },
+   {
+    "fr": "C’est la légende que garde la maison.",
+    "en": "That is the legend the family keeps."
+   }
+  ],
+  "source": "scripts/integrate_films.py : artaude ; data/family.json : artaude-fille-henry",
+  "certainty": "tradition"
+ },
+ {
+  "id": "consul-1256",
+  "year": "24 septembre 1256",
+  "yearEn": "24 September 1256",
+  "place": "Aix, la maison commune",
+  "placeEn": "Aix, the town hall",
+  "walker": {
+   "id": "pierre-consul-aix-1255",
+   "name": "Pierre de Pigon",
+   "age": "adulte",
+   "sex": "m",
+   "dress": "long dark-red civic robe, blue hood on the shoulders, white coif",
+   "mount": "pied"
+  },
+  "others": [
+   {
+    "id": null,
+    "name": "Charles d’Anjou, comte de Provence",
+    "age": "adulte",
+    "sex": "m",
+    "dress": "long deep-blue robe, plain gold circlet, no emblem",
+    "role": "holds out a sealed charter"
+   },
+   {
+    "id": null,
+    "name": "Béatrix de Provence",
+    "age": "adulte",
+    "sex": "f",
+    "dress": "gold and red gown, white veil",
+    "role": "sits beside the count and nods"
+   },
+   {
+    "id": null,
+    "name": "les prud’hommes d’Aix",
+    "age": "vieux",
+    "sex": "m",
+    "dress": "long ochre, brown and grey robes",
+    "role": "stand behind Pierre and press forward to see"
+   }
+  ],
+  "action": "Pierre steps forward and receives the sealed charter in both hands, then turns to show it to the townsmen.",
+  "set": "A stone hall open on a crowded square, end-of-summer sun, awnings, pigeons.",
+  "travel": "A short walk back through the town gate, the square filling with people.",
+  "lines": [
+   {
+    "fr": "Aix choisit Pierre de Pigon pour défendre ses franchises.",
+    "en": "Aix chooses Pierre de Pigon to defend its liberties."
+   },
+   {
+    "fr": "Il traite avec Charles d’Anjou et reçoit les privilèges de la ville.",
+    "en": "He negotiates with Charles of Anjou and receives the town’s privileges."
+   }
+  ],
+  "source": "scripts/films/crayon/recits_a.py : franchises ; data/family.json : pierre-consul-aix-1255",
+  "certainty": "sûr"
+ },
+ {
+  "id": "chieri-1275",
+  "year": "17 avril 1275",
+  "yearEn": "17 April 1275",
+  "place": "Chieri, en Piémont",
+  "placeEn": "Chieri, in Piedmont",
+  "walker": {
+   "id": "jacques-pingon-chieri-1275",
+   "name": "Jacques de Pingon",
+   "age": "adulte",
+   "sex": "m",
+   "dress": "knight in travel dress: blue tunic, long brown hooded cloak still wet with snow, sword, high boots",
+   "mount": "cheval"
+  },
+  "others": [
+   {
+    "id": "ambroise-fils-jacques",
+    "name": "Ambroise, son fils",
+    "age": "enfant",
+    "sex": "m",
+    "dress": "small red tunic, wool cap",
+    "role": "slides from the saddle into his father’s arms"
+   },
+   {
+    "id": null,
+    "name": "un notaire de Chieri",
+    "age": "adulte",
+    "sex": "m",
+    "dress": "long black robe, red cap",
+    "role": "presents the deed for his fiefs"
+   }
+  ],
+  "action": "Jacques lifts his son down from the horse, then lays his hand on the deed the notary holds out.",
+  "set": "A red-brick Piedmontese town with tall towers, April orchards in blossom, the snowy Alps he has just crossed closing the horizon.",
+  "travel": "Over the Alps on horseback: a mule track, a snowy pass, fog, then the plain of Piedmont.",
+  "lines": [
+   {
+    "fr": "Jacques, le quatrième fils, a passé les monts.",
+    "en": "Jacques, the fourth son, has crossed the mountains."
+   },
+   {
+    "fr": "À Chieri, en 1275, il reconnaît ses fiefs.",
+    "en": "At Chieri, in 1275, he acknowledges his fiefs."
+   }
+  ],
+  "source": "data/family.json : jacques-pingon-chieri-1275 ; scripts/films/crayon/recits_a.py : fils-henry",
+  "certainty": "sûr"
+ },
+ {
+  "id": "morges-1295",
+  "year": "1295",
+  "yearEn": "1295",
+  "place": "Morges, au bord du Léman",
+  "placeEn": "Morges, by Lake Geneva",
+  "walker": {
+   "id": "jean-1295",
+   "name": "Jean de Pingon",
+   "age": "jeune",
+   "sex": "m",
+   "dress": "squire’s plain blue tunic, then a new mail coat and white surcoat put over it",
+   "mount": "cheval"
+  },
+  "others": [
+   {
+    "id": null,
+    "name": "Louis de Savoie, baron de Vaud",
+    "age": "adulte",
+    "sex": "m",
+    "dress": "long red robe, dark fur-lined mantle",
+    "role": "gives him a letter with a red wax seal"
+   },
+   {
+    "id": null,
+    "name": "un écuyer",
+    "age": "jeune",
+    "sex": "m",
+    "dress": "brown tunic",
+    "role": "brings a new helmet and holds the horse"
+   }
+  ],
+  "action": "Louis of Savoy hands Jean a letter sealed with red wax; a squire brings him a knight’s helmet.",
+  "set": "The lakeshore at Morges, light wind, a flat-bottomed boat, the Alps mirrored in pale water.",
+  "travel": "Back north over the high pass on horseback and down to the lake where the journey began.",
+  "lines": [
+   {
+    "fr": "Jean, petit-fils d’Henry, sert Louis de Savoie, baron de Vaud.",
+    "en": "Jean, Henry’s grandson, serves Louis of Savoy, baron of Vaud."
+   },
+   {
+    "fr": "Il reçoit 200 livres pour s’équiper en chevalier.",
+    "en": "He is given 200 livres to equip himself as a knight."
+   }
+  ],
+  "source": "scripts/films/crayon/recits_a.py : vaud ; data/family.json : jean-1295",
+  "certainty": "sûr"
+ },
+ {
+  "id": "bermond-1332",
+  "year": "23 juillet 1332",
+  "yearEn": "23 July 1332",
+  "place": "Aix-en-Provence",
+  "placeEn": "Aix-en-Provence",
+  "walker": {
+   "id": "bermond-aix-1332",
+   "name": "Bermond de Pingon",
+   "age": "vieux",
+   "sex": "m",
+   "dress": "knight and consul: long azure robe with a gold band at the chest, short mantle, grey beard, sword",
+   "mount": "cheval"
+  },
+  "others": [
+   {
+    "id": "louis-fils-bermond",
+    "name": "Louis",
+    "age": "jeune",
+    "sex": "m",
+    "dress": "short green cotte, hood",
+    "role": "holds his father’s bridle"
+   },
+   {
+    "id": "peyret-fils-bermond",
+    "name": "Peyret",
+    "age": "jeune",
+    "sex": "m",
+    "dress": "short ochre cotte, straw hat",
+    "role": "picks up a handful of earth and shows it to him"
+   },
+   {
+    "id": null,
+    "name": "un notaire",
+    "age": "adulte",
+    "sex": "m",
+    "dress": "black gown, writing case at the belt",
+    "role": "writes standing, on a boy’s back"
+   }
+  ],
+  "action": "Bermond dismounts, lays his palm on the land deed, and his two sons look out with him over the fields.",
+  "set": "Dry hills, stubble fields after harvest, a stone farm-tower, blazing July noon and cicadas.",
+  "travel": "Down the Rhône by boat, then on horseback through the dry hills back to Aix.",
+  "lines": [
+   {
+    "fr": "Le 23 juillet 1332, un nommé Jacques reconnaît tenir un fief de Bermond, chevalier d’Aix.",
+    "en": "On 23 July 1332, one Jacques acknowledges that he holds a fief from Bermond, knight of Aix."
+   },
+   {
+    "fr": "En 1337, sa veuve Alaface achète un bien au nom de leurs fils, Louis et Peyret.",
+    "en": "In 1337, his widow Alaface buys a property in the name of their sons, Louis and Peyret."
+   },
+   {
+    "fr": "Quatre siècles plus tard, des juges reliront ces actes.",
+    "en": "Four centuries later, judges will read these deeds again."
+   }
+  ],
+  "source": "pieces/sources/arret-1779-extraits.md ; pieces/sources/extraits/arret-1779-equessery-germi-ocr.txt",
+  "certainty": "sûr"
+ },
+ {
+  "id": "chancelier-1337",
+  "year": "1337",
+  "yearEn": "1337",
+  "place": "De la Bohême à Orange",
+  "placeEn": "From Bohemia to Orange",
+  "walker": {
+   "id": "guillaume-pingon",
+   "name": "Guillaume de Pingon",
+   "age": "adulte",
+   "sex": "m",
+   "dress": "churchman in office: long black robe, dark-red hooded cape, fur-lined travelling cloak, a seal on a chain",
+   "mount": "cheval"
+  },
+  "others": [
+   {
+    "id": null,
+    "name": "Jean, roi de Bohême",
+    "age": "adulte",
+    "sex": "m",
+    "dress": "long red robe, ermine collar, simple crown",
+    "role": "entrusts him with the great seal"
+   },
+   {
+    "id": null,
+    "name": "un messager",
+    "age": "jeune",
+    "sex": "m",
+    "dress": "short green cotte, muddy boots, satchel",
+    "role": "runs up with letters"
+   }
+  ],
+  "action": "The king closes Guillaume’s fingers round a heavy seal; a messenger holds his horse ready.",
+  "set": "Snow falling on a many-towered northern city by a river; as he rides, the snow turns into Provençal March rain.",
+  "travel": "A very long ride: Rhône valley, German forests in snow, and back again in a few steps.",
+  "lines": [
+   {
+    "fr": "Guillaume, né à Aix, part très loin.",
+    "en": "Guillaume, born at Aix, travels very far."
+   },
+   {
+    "fr": "La maison le dit chancelier de Jean, roi de Bohême, puis de Savoie.",
+    "en": "The family calls him chancellor to John, king of Bohemia, then of Savoy."
+   },
+   {
+    "fr": "Des lettres du 7 mars 1337 le nomment archidiacre d’Orange.",
+    "en": "Letters of 7 March 1337 name him archdeacon of Orange."
+   }
+  ],
+  "source": "scripts/films/crayon/recits_a.py : chancelier ; data/family.json : guillaume-pingon",
+  "certainty": "tradition"
+ },
+ {
+  "id": "nuit-aix-1337",
+  "year": "28 juillet 1337",
+  "yearEn": "28 July 1337",
+  "place": "Aix, la nuit, puis au tribunal",
+  "placeEn": "Aix, by night, then in court",
+  "walker": {
+   "id": "blacas-pigon-1337",
+   "name": "Blacas de Pingon",
+   "age": "jeune",
+   "sex": "m",
+   "dress": "young nobleman: short tight dark-blue cotte, parti-coloured hose, long-tailed hood",
+   "mount": "pied"
+  },
+  "others": [
+   {
+    "id": null,
+    "name": "Hugues Cailhol",
+    "age": "jeune",
+    "sex": "m",
+    "dress": "short dark-red cotte, grey hood",
+    "role": "is seized beside him"
+   },
+   {
+    "id": null,
+    "name": "le juge criminel",
+    "age": "vieux",
+    "sex": "m",
+    "dress": "long scarlet robe, white coif, black cap",
+    "role": "raises his hand and dismisses the charge"
+   },
+   {
+    "id": null,
+    "name": "deux sergents",
+    "age": "adulte",
+    "sex": "m",
+    "dress": "padded gambesons, iron caps, lanterns",
+    "role": "hold the two friends by the arm, then let go"
+   }
+  ],
+  "action": "Lantern light: two sergeants grip Blacas by the arms before the judge, who raises his hand; they let him go.",
+  "set": "Narrow blue-black street with one swinging lantern, which opens into a bright courtroom at dawn.",
+  "travel": "On foot from the southern gate into the sleeping town; hot July night.",
+  "lines": [
+   {
+    "fr": "On accuse Blacas d’être sorti la nuit, en armes, dans les rues d’Aix.",
+    "en": "Blacas is accused of going out armed, by night, in the streets of Aix."
+   },
+   {
+    "fr": "Le 28 juillet 1337, le juge l’acquitte.",
+    "en": "On 28 July 1337, the judge acquits him."
+   }
+  ],
+  "source": "scripts/films/crayon/recits_a.py : blacas ; data/family.json : blacas-pigon-1337",
+  "certainty": "sûr"
+ },
+ {
+  "id": "vers-la-savoie",
+  "year": "vers 1356",
+  "yearEn": "about 1356",
+  "place": "De Provence en Savoie",
+  "placeEn": "From Provence to Savoy",
+  "walker": {
+   "id": "pierre-damoiseau",
+   "name": "Pierre de Pingon",
+   "age": "adulte",
+   "sex": "m",
+   "dress": "damoiseau: quilted blue doublet, low belt, long fur-lined cloak, felt hat, sword on the saddle",
+   "mount": "cheval"
+  },
+  "others": [
+   {
+    "id": null,
+    "name": "Amédée, comte de Savoie",
+    "age": "jeune",
+    "sex": "m",
+    "dress": "green tournament-style doublet, green mantle, gold belt",
+    "role": "raises him from his knee"
+   },
+   {
+    "id": "pernette-orlye",
+    "name": "Pernette d’Orlyé",
+    "age": "jeune",
+    "sex": "f",
+    "dress": "blue-grey gown with hanging sleeves, crespine and veil",
+    "role": "watches from the hall steps and smiles"
+   }
+  ],
+  "action": "Pierre kneels in the snow before the young count, who takes him by the forearms and raises him.",
+  "set": "First snow on a Savoyard castle courtyard, torches, mountains very close, breath in the cold air.",
+  "travel": "The great crossing: on horseback up the Durance, over an Alpine pass in snow, down into Savoy.",
+  "lines": [
+   {
+    "fr": "« Pierre de Pingon venu de Provence en la Cour de Savoye ».",
+    "en": "“Pierre de Pingon, come from Provence to the court of Savoy.”"
+   },
+   {
+    "fr": "Il épouse Pernette d’Orlyé. La maison a changé de montagnes.",
+    "en": "He marries Pernette d’Orlyé. The family has changed mountains."
+   }
+  ],
+  "source": "scripts/integrate_films.py : chemin ; scripts/films/crayon/recits_a.py : fils-damoiseau ; data/family.json : pierre-damoiseau",
+  "certainty": "tradition"
+ },
+ {
+  "id": "yolande-1418",
+  "year": "1418",
+  "yearEn": "1418",
+  "place": "Aix, à la cour de la reine Yolande",
+  "placeEn": "Aix, at Queen Yolande’s court",
+  "walker": {
+   "id": "jean-pingon-aix-1418",
+   "name": "Jean de Pingon",
+   "age": "adulte",
+   "sex": "m",
+   "dress": "royal secretary: long houppelande of dark blue wool with wide sleeves, black chaperon, bunch of keys",
+   "mount": "pied"
+  },
+  "others": [
+   {
+    "id": null,
+    "name": "la reine Yolande",
+    "age": "adulte",
+    "sex": "f",
+    "dress": "crimson high-waisted gown, wide sleeves, tall headdress with a veil",
+    "role": "asks for a charter and takes it from his hands"
+   },
+   {
+    "id": "catherine-pigono-1434",
+    "name": "Catherine, sa fille",
+    "age": "enfant",
+    "sex": "f",
+    "dress": "small ochre gown, loose hair",
+    "role": "carries a candle for her father"
+   }
+  ],
+  "action": "Jean unlocks a great chest, draws out a charter and hands it to the queen, his little girl lighting them with a candle.",
+  "set": "A vaulted archive room with chests and hanging parchments, warm candlelight, blue evening at the window.",
+  "travel": "By barge down the Rhône, then by road to Aix, where the eldest line has stayed.",
+  "lines": [
+   {
+    "fr": "Les aînés sont restés en Provence.",
+    "en": "The elder line has stayed in Provence."
+   },
+   {
+    "fr": "En 1418, Jean garde les archives de la reine Yolande.",
+    "en": "In 1418, Jean keeps the archives of Queen Yolande."
+   }
+  ],
+  "source": "scripts/films/crayon/recits_a.py : yolande ; data/family.json : jean-pingon-aix-1418",
+  "certainty": "sûr"
+ },
+ {
+  "id": "aranc-1424",
+  "year": "1424",
+  "yearEn": "1424",
+  "place": "Aranc, en Bugey",
+  "placeEn": "Aranc, in Bugey",
+  "walker": {
+   "id": "francois-1424",
+   "name": "François de Pingon",
+   "age": "vieux",
+   "sex": "m",
+   "dress": "country nobleman: long brown fur-edged houppelande, dark red hood, stick",
+   "mount": "pied"
+  },
+  "others": [
+   {
+    "id": "antoine-fils-francois",
+    "name": "Antoine, son fils",
+    "age": "jeune",
+    "sex": "m",
+    "dress": "short green doublet, grey hose",
+    "role": "bends to receive his father’s hand on his shoulder"
+   },
+   {
+    "id": "jean-frere-francois",
+    "name": "Jean, son frère, notaire",
+    "age": "vieux",
+    "sex": "m",
+    "dress": "black notary’s gown, pen case",
+    "role": "sits close by, listening"
+   },
+   {
+    "id": "pierre-secretaire",
+    "name": "Pierre, son neveu",
+    "age": "jeune",
+    "sex": "m",
+    "dress": "neat dark blue robe of a ducal secretary",
+    "role": "reads the text aloud"
+   }
+  ],
+  "action": "François dictates by the fire, then lays his hand on his son Antoine’s shoulder: he is the heir.",
+  "set": "A low stone house on the high plateau of Aranc, wide fields, limestone walls, beech woods, smoke, large sky.",
+  "travel": "North again up the Rhône by towed barge, then on foot up through the gorges to the plateau.",
+  "lines": [
+   {
+    "fr": "Aranc, 1424. Noble François dicte son testament.",
+    "en": "Aranc, 1424. The nobleman François dictates his will."
+   },
+   {
+    "fr": "Son fils Antoine sera son héritier.",
+    "en": "His son Antoine will be his heir."
+   },
+   {
+    "fr": "Son neveu Pierre est secrétaire des ducs de Savoie.",
+    "en": "His nephew Pierre is secretary to the dukes of Savoy."
+   }
+  ],
+  "source": "scripts/integrate_films.py : testament ; data/family.json : francois-1424 ; monographie.html#francois-1424-testament",
+  "certainty": "sûr"
+ },
+ {
+  "id": "noces-1437",
+  "year": "3 janvier 1437",
+  "yearEn": "3 January 1437",
+  "place": "Aranc, en hiver",
+  "placeEn": "Aranc, in winter",
+  "walker": {
+   "id": "antoine-fils-francois",
+   "name": "Antoine de Pingon",
+   "age": "adulte",
+   "sex": "m",
+   "dress": "blue pleated doublet with fur collar, tall felt hat, hose and short boots",
+   "mount": "pied"
+  },
+  "others": [
+   {
+    "id": "jeanne-lyobard",
+    "name": "Jeanne de Lyobard",
+    "age": "jeune",
+    "sex": "f",
+    "dress": "dark-red high-waisted gown, fur cuffs, short veil, thick cloak",
+    "role": "gives him her hand as she steps from the sledge"
+   },
+   {
+    "id": null,
+    "name": "Chabodi, notaire",
+    "age": "adulte",
+    "sex": "m",
+    "dress": "black gown, fur cap",
+    "role": "blows on his fingers and holds out the pen"
+   }
+  ],
+  "action": "Antoine helps Jeanne down from a horse-drawn sledge in the snow and leads her by the hand to the notary’s table.",
+  "set": "Aranc under deep snow, blue shadows, low winter sun, lanterns in the doorway, children throwing snow.",
+  "travel": "He only crosses the village; the seasons turn around him until the snow is knee-deep.",
+  "lines": [
+   {
+    "fr": "Le 3 janvier 1437, Antoine épouse Jeanne de Lyobard.",
+    "en": "On 3 January 1437, Antoine marries Jeanne de Lyobard."
+   },
+   {
+    "fr": "Aranc est sous la neige, et la maison continue.",
+    "en": "Aranc lies under snow, and the family goes on."
+   }
+  ],
+  "source": "scripts/films/crayon/recits_a.py : lyobard ; data/family.json : antoine-fils-francois",
+  "certainty": "sûr"
+ },
+ {
+  "id": "sion-1446",
+  "year": "31 août 1446",
+  "yearEn": "31 August 1446",
+  "place": "Sion, château de la Majorie",
+  "placeEn": "Sion, the Majorie castle",
+  "walker": {
+   "id": "humbert-poncin",
+   "name": "Humbert de Pingon",
+   "age": "jeune",
+   "sex": "m",
+   "dress": "clerk and notary: black knee-length gown, round cap, ink-horn and pen case at the belt",
+   "mount": "pied"
+  },
+  "others": [
+   {
+    "id": null,
+    "name": "les envoyés de Savoie",
+    "age": "adulte",
+    "sex": "m",
+    "dress": "red and grey pleated gowns, chains",
+    "role": "lean over the table"
+   },
+   {
+    "id": null,
+    "name": "les envoyés de Berne",
+    "age": "adulte",
+    "sex": "m",
+    "dress": "black and red doublets, broad hats",
+    "role": "shake hands across the table with the men of Valais"
+   },
+   {
+    "id": null,
+    "name": "les envoyés du Valais",
+    "age": "adulte",
+    "sex": "m",
+    "dress": "rough brown and green coats",
+    "role": "hold out their hands"
+   }
+  ],
+  "action": "The envoys clasp hands over the table; Humbert, last in the row of notaries, signs the peace.",
+  "set": "A castle on a rock above the Rhône, vineyards, glaciers catching the late August light through an open window.",
+  "travel": "On foot and by mule along Lake Geneva and up the Rhône valley, between higher and higher walls of rock.",
+  "lines": [
+   {
+    "fr": "La Savoie, Berne et le Valais font la paix.",
+    "en": "Savoy, Bern and the Valais make peace."
+   },
+   {
+    "fr": "Parmi les notaires signe Humbert de Pingon, de Poncin.",
+    "en": "Among the notaries signs Humbert de Pingon, of Poncin."
+   }
+  ],
+  "source": "scripts/films/crayon/recits_a.py : sion ; data/family.json : humbert-poncin",
+  "certainty": "sûr"
+ },
+ {
+  "id": "rhodes-1463",
+  "year": "1463",
+  "yearEn": "1463",
+  "place": "L’île de Rhodes",
+  "placeEn": "The island of Rhodes",
+  "walker": {
+   "id": "amad-rhodes-1463",
+   "name": "Amad de Pingon",
+   "age": "vieux",
+   "sex": "m",
+   "dress": "knight of Rhodes: black mantle with a white eight-pointed cross, light breastplate, grey hair",
+   "mount": "bateau"
+  },
+  "others": [
+   {
+    "id": "nicol-malte-tradition",
+    "name": "Nicod, chevalier de Rhodes",
+    "age": "jeune",
+    "sex": "m",
+    "dress": "same black mantle with white cross, helmet under his arm",
+    "role": "helps him ashore and holds his arm along the quay"
+   }
+  ],
+  "action": "Amad steps from the galley leaning on young Nicod’s arm; he sits down facing the sea and gives him his mantle.",
+  "set": "Harbour of Rhodes, windmills on the mole, honey-coloured ramparts, a very wide and calm sea at sunset.",
+  "travel": "Down to Provence, then the long sea crossing in a galley, oars beating slowly.",
+  "lines": [
+   {
+    "fr": "Amad, filleul du duc Amédée, est chevalier de Rhodes.",
+    "en": "Amad, godson of Duke Amadeus, is a knight of Rhodes."
+   },
+   {
+    "fr": "Il meurt dans l’île, en 1463, loin des montagnes.",
+    "en": "He dies on the island in 1463, far from the mountains."
+   }
+  ],
+  "source": "scripts/integrate_films.py : chevaliers ; data/family.json : amad-rhodes-1463 (mémoire de Cusy)",
+  "certainty": "tradition"
+ },
+ {
+  "id": "missel-1467",
+  "year": "31 août 1467",
+  "yearEn": "31 August 1467",
+  "place": "Chambéry, chez les Dominicains",
+  "placeEn": "Chambéry, at the Dominicans",
+  "walker": {
+   "id": "pierre-secretaire",
+   "name": "Pierre de Pingon",
+   "age": "vieux",
+   "sex": "m",
+   "dress": "ducal councillor: long dark blue gown edged with brown fur, black chaperon, silver-haired",
+   "mount": "pied"
+  },
+  "others": [
+   {
+    "id": "girarde-rovenor",
+    "name": "Girarde, sa femme",
+    "age": "vieux",
+    "sex": "f",
+    "dress": "plum gown, white wimple, dark mantle",
+    "role": "carries the chalice wrapped in linen"
+   },
+   {
+    "id": null,
+    "name": "le prieur des Dominicains",
+    "age": "vieux",
+    "sex": "m",
+    "dress": "white habit, black cape",
+    "role": "receives the book in both arms"
+   }
+  ],
+  "action": "Pierre lays a heavy missal in the prior’s arms; Girarde unwraps the silver chalice.",
+  "set": "Cloister of the Dominicans, late summer afternoon, slanting light, swallows, a painted book page glowing.",
+  "travel": "Home from the sea by ship and mule, over the pass to the ducal town of Chambéry.",
+  "lines": [
+   {
+    "fr": "Pierre, secrétaire des ducs, offre un missel et un calice.",
+    "en": "Pierre, secretary to the dukes, gives a missal and a chalice."
+   },
+   {
+    "fr": "La note de son don se lit encore dans un livre de Chambéry.",
+    "en": "The note of his gift can still be read in a book at Chambéry."
+   }
+  ],
+  "source": "scripts/films/crayon/recits_a.py : missel ; data/family.json : pierre-secretaire",
+  "certainty": "sûr"
+ },
+ {
+  "id": "maison-forte-1480",
+  "year": "vers 1480",
+  "yearEn": "about 1480",
+  "place": "La Motte, près de Chambéry",
+  "placeEn": "La Motte, near Chambéry",
+  "walker": {
+   "id": "louis-ier",
+   "name": "Louis de Pingon",
+   "age": "adulte",
+   "sex": "m",
+   "dress": "ducal squire: short pleated crimson doublet, dark hose, soft black cap, long pointed boots",
+   "mount": "cheval"
+  },
+  "others": [
+   {
+    "id": "bona-gruet",
+    "name": "Bona de Gruet, sa femme",
+    "age": "adulte",
+    "sex": "f",
+    "dress": "blue gown with a square neck, white linen cap and veil",
+    "role": "unrolls the other end of the plan"
+   },
+   {
+    "id": null,
+    "name": "un maître maçon",
+    "age": "adulte",
+    "sex": "m",
+    "dress": "linen shirt, leather apron, compass",
+    "role": "kneels to stretch a line on the ground"
+   },
+   {
+    "id": null,
+    "name": "des maçons",
+    "age": "jeune",
+    "sex": "m",
+    "dress": "rolled sleeves, straw hats",
+    "role": "raise a stone with a wooden hoist"
+   }
+  ],
+  "action": "Louis unrolls his plan on a block of stone and points: the masons haul on the rope and the first corner rises.",
+  "set": "Meadows above the lake of Le Bourget, scaffolding, four towers half built, spring clouds on the mountain.",
+  "travel": "A short ride out of Chambéry through orchards.",
+  "lines": [
+   {
+    "fr": "Vers 1480, Louis bâtit sa maison-forte, à La Motte.",
+    "en": "About 1480, Louis builds his fortified house, at La Motte."
+   },
+   {
+    "fr": "Quatre tours s’élèvent. Le lieu s’appelle encore Pingon.",
+    "en": "Four towers rise. The place is still called Pingon."
+   }
+  ],
+  "source": "scripts/films/crayon/recits_a.py : maison-forte ; data/family.json : louis-ier",
+  "certainty": "sûr"
+ },
+ {
+  "id": "chapelle-1521",
+  "year": "1521",
+  "yearEn": "1521",
+  "place": "Aranc, chapelle Saint-Michel",
+  "placeEn": "Aranc, chapel of Saint-Michel",
+  "walker": {
+   "id": "humbert-recteur-aranc-1513",
+   "name": "Humbert de Pingon",
+   "age": "vieux",
+   "sex": "m",
+   "dress": "country priest: long black cassock, short white surplice, square cap",
+   "mount": "pied"
+  },
+  "others": [
+   {
+    "id": "pierre-recteur-aranc-1521",
+    "name": "Pierre de Pingon",
+    "age": "jeune",
+    "sex": "m",
+    "dress": "black cassock, white surplice",
+    "role": "takes the key and opens the chapel door"
+   },
+   {
+    "id": null,
+    "name": "des villageois",
+    "age": "adulte",
+    "sex": "f",
+    "dress": "brown and blue wool dresses, white caps",
+    "role": "wait on the path with candles"
+   }
+  ],
+  "action": "Humbert puts a large iron key into young Pierre’s palm, and the two push the chapel door open together.",
+  "set": "A small stone chapel at Aranc, golden beech leaves flying, a bell ringing in cold clear October air.",
+  "travel": "Across the Rhône by ferry and up to the plateau of Aranc on foot.",
+  "lines": [
+   {
+    "fr": "À Aranc, un Pingon après l’autre garde la chapelle Saint-Michel.",
+    "en": "At Aranc, one Pingon after another keeps the chapel of Saint-Michel."
+   },
+   {
+    "fr": "Humbert en 1513, Pierre en 1521, et la suite pendant deux siècles et demi.",
+    "en": "Humbert in 1513, Pierre in 1521, and others for two and a half centuries."
+   }
+  ],
+  "source": "scripts/films/crayon/recits_b.py : recteurs (tapuscrit de Pierre-Henri de Pingon)",
+  "certainty": "tradition"
+ },
+ {
+  "id": "naissance-1525",
+  "year": "18 janvier 1525",
+  "yearEn": "18 January 1525",
+  "place": "Chambéry, rue de la Grenaterie",
+  "placeEn": "Chambéry, rue de la Grenaterie",
+  "walker": {
+   "id": "louis-ii",
+   "name": "Louis II de Pingon",
+   "age": "adulte",
+   "sex": "m",
+   "dress": "ducal secretary and burgher: black velvet gown with fur lapels, square-cut white shirt, flat cap",
+   "mount": "pied"
+  },
+  "others": [
+   {
+    "id": "francoise-chabeu",
+    "name": "Françoise de Chabeu",
+    "age": "jeune",
+    "sex": "f",
+    "dress": "in bed, white linen shift, wool shawl, hair in a net",
+    "role": "holds out the newborn"
+   },
+   {
+    "id": "emmanuel-philibert",
+    "name": "Emmanuel-Philibert, nouveau-né",
+    "age": "enfant",
+    "sex": "m",
+    "dress": "swaddled in white linen",
+    "role": "is taken into his father’s arms"
+   }
+  ],
+  "action": "Louis shakes the snow from his gown, takes the newborn from Françoise and carries him to the window.",
+  "set": "A narrow arcaded street in snow; inside, a warm room with a tiled stove and a wooden cradle.",
+  "travel": "Down from the plateau, along the river and into the snowy streets of Chambéry.",
+  "lines": [
+   {
+    "fr": "Rue de la Grenaterie naît Emmanuel-Philibert, l’aîné de huit enfants.",
+    "en": "In rue de la Grenaterie Emmanuel-Philibert is born, the eldest of eight."
+   },
+   {
+    "fr": "C’est lui qui écrira l’histoire de la maison.",
+    "en": "It is he who will write the family’s history."
+   }
+  ],
+  "source": "scripts/films/crayon/recits_b.py : louis-deux ; chapitres.html#filiberto-historiographe ; data/family.json : emmanuel-philibert",
+  "certainty": "sûr"
+ },
+ {
+  "id": "pavie-1525",
+  "year": "1525",
+  "yearEn": "1525",
+  "place": "Vers Pavie, en Italie",
+  "placeEn": "Towards Pavia, in Italy",
+  "walker": {
+   "id": "antoine-pavie",
+   "name": "Antoine de Pingon",
+   "age": "jeune",
+   "sex": "m",
+   "dress": "young soldier: slashed yellow and blue doublet, half-armour, feathered cap, pike",
+   "mount": "cheval"
+  },
+  "others": [
+   {
+    "id": "edouard-pingon",
+    "name": "Édouard, son père",
+    "age": "vieux",
+    "sex": "m",
+    "dress": "dark green gown, flat cap",
+    "role": "embraces him at the stirrup and lets go last"
+   },
+   {
+    "id": null,
+    "name": "des lansquenets",
+    "age": "adulte",
+    "sex": "m",
+    "dress": "striped slashed clothes in ochre, grey and red",
+    "role": "march past in the fog with pikes"
+   }
+  ],
+  "action": "Édouard holds his son in his arms, then the young man mounts and joins a column of pikes that the fog swallows.",
+  "set": "Winter fog on the plain of Lombardy, bare poplars, a forest of pikes, drums far away; no gore.",
+  "travel": "Over the Mont-Cenis on horseback, behind a column of soldiers.",
+  "lines": [
+   {
+    "fr": "Antoine, fils d’Édouard, part à la guerre de Pavie.",
+    "en": "Antoine, Édouard’s son, leaves for the war of Pavia."
+   },
+   {
+    "fr": "Il meurt jeune, et repose à La Motte.",
+    "en": "He dies young, and rests at La Motte."
+   }
+  ],
+  "source": "scripts/films/crayon/recits_b.py : edouard ; data/family.json : antoine-pavie (mémoire de Cusy, f. 183v)",
+  "certainty": "tradition"
+ },
+ {
+  "id": "malte-1549",
+  "year": "1549",
+  "yearEn": "1549",
+  "place": "De La Motte à la mer",
+  "placeEn": "From La Motte to the sea",
+  "walker": {
+   "id": "antoine-malte-1549",
+   "name": "Antoine de Pingon",
+   "age": "jeune",
+   "sex": "m",
+   "dress": "knight of Malta: black doublet, black mantle with white eight-pointed cross, sword",
+   "mount": "bateau"
+  },
+  "others": [
+   {
+    "id": "francoise-chabeu",
+    "name": "Françoise, sa mère",
+    "age": "vieux",
+    "sex": "f",
+    "dress": "black widow’s gown, white linen hood",
+    "role": "fastens the mantle at his neck"
+   },
+   {
+    "id": "emmanuel-philibert",
+    "name": "Emmanuel-Philibert, son frère",
+    "age": "jeune",
+    "sex": "m",
+    "dress": "student’s black gown, white ruffled collar",
+    "role": "gives him his sword and embraces him"
+   },
+   {
+    "id": "humberte-pingon",
+    "name": "Humberte, sa sœur",
+    "age": "jeune",
+    "sex": "f",
+    "dress": "blue-grey gown, small cap",
+    "role": "waves from the tower door"
+   }
+  ],
+  "action": "His mother fastens the white-crossed mantle, his brother embraces him; he goes down to the shore and boards a galley.",
+  "set": "The four towers of Pingon at sunrise, then, a few steps on, a blue sea, a galley with red-striped awning, gulls.",
+  "travel": "Home from Italy over the pass; from the house the road slopes straight down to the Mediterranean.",
+  "lines": [
+   {
+    "fr": "Antoine naît au château de Pingon. En 1549, l’ordre de Malte le reçoit.",
+    "en": "Antoine was born at the castle of Pingon. In 1549 the Order of Malta admits him."
+   },
+   {
+    "fr": "Il dit adieu aux siens et part sur la mer.",
+    "en": "He says farewell to his family and goes to sea."
+   },
+   {
+    "fr": "Un martyrologe le dit tué contre les Turcs, en 1551.",
+    "en": "A martyrology says he was killed fighting the Turks, in 1551."
+   }
+  ],
+  "source": "scripts/films/crayon/recits_b.py : antoine-malte ; data/family.json : antoine-malte-1549",
+  "certainty": "sûr"
+ },
+ {
+  "id": "retour-aix-1560",
+  "year": "février 1560",
+  "yearEn": "February 1560",
+  "place": "Aix, église des Dominicains",
+  "placeEn": "Aix, the Dominican church",
+  "walker": {
+   "id": "emmanuel-philibert",
+   "name": "Emmanuel-Philibert de Pingon",
+   "age": "adulte",
+   "sex": "m",
+   "dress": "scholar and councillor: black doublet, short black cape, small white ruff, notebook, trimmed beard",
+   "mount": "cheval"
+  },
+  "others": [
+   {
+    "id": null,
+    "name": "un frère dominicain",
+    "age": "vieux",
+    "sex": "m",
+    "dress": "white habit, black cape",
+    "role": "lifts a lamp to the painted shield, then shows a silver chalice"
+   },
+   {
+    "id": null,
+    "name": "la veuve de Claude de Pingon",
+    "age": "vieux",
+    "sex": "f",
+    "dress": "black gown, white widow’s veil",
+    "role": "puts a bundle of old contracts into his hands"
+   }
+  ],
+  "action": "By lamplight the friar shows him the gold band on the blue shield; the widow gives him a bundle of very old contracts.",
+  "set": "A dim side chapel, dust in the light, the same blue-and-gold shield as Henry’s, faded on the wall; almond trees in flower outside.",
+  "travel": "By sea to Provence, then on horseback along the same cypress road as in 1225.",
+  "lines": [
+   {
+    "fr": "À Aix, un voyageur de Savoie retrouve la chapelle de ses aïeux.",
+    "en": "At Aix, a traveller from Savoy finds the chapel of his forebears."
+   },
+   {
+    "fr": "Sur le mur, l’écu d’azur et d’or. La veuve de Claude lui donne de vieux actes.",
+    "en": "On the wall, the blue and gold shield. Claude’s widow gives him old deeds."
+   }
+  ],
+  "source": "data/family.json : emmanuel-philibert (Hic vita mea, arrêt de 1779, p. 45-46)",
+  "certainty": "sûr"
+ },
+ {
+  "id": "cusy-1563",
+  "year": "12 mars 1563",
+  "yearEn": "12 March 1563",
+  "place": "À la cour du duc de Savoie",
+  "placeEn": "At the court of the duke of Savoy",
+  "walker": {
+   "id": "emmanuel-philibert",
+   "name": "Emmanuel-Philibert de Pingon",
+   "age": "adulte",
+   "sex": "m",
+   "dress": "black velvet doublet, short cape lined with blue silk, white ruff, sword",
+   "mount": "pied"
+  },
+  "others": [
+   {
+    "id": null,
+    "name": "le duc Emmanuel-Philibert de Savoie",
+    "age": "adulte",
+    "sex": "m",
+    "dress": "steel gorget over a dark red doublet, short cape, cropped hair and beard",
+    "role": "touches him with the sword, embraces him and kisses his right cheek"
+   },
+   {
+    "id": "louis-prangin",
+    "name": "Louis, son frère",
+    "age": "jeune",
+    "sex": "m",
+    "dress": "dark green doublet and trunk hose, white ruff",
+    "role": "in thought, seen as a small vignette before the castle they bought together"
+   }
+  ],
+  "action": "He kneels; the duke lays the sword on his shoulder, raises him, and kisses him on the right cheek.",
+  "set": "A ducal hall with tapestries, March light; through the window, like a dream, the castle of Cusy on its hill with the Bauges mountains.",
+  "travel": "On horseback from Provence to Savoy; the brothers pass Cusy, then the road goes on to the court.",
+  "lines": [
+   {
+    "fr": "En 1560, Emmanuel-Philibert et son frère Louis ont acheté Cusy.",
+    "en": "In 1560, Emmanuel-Philibert and his brother Louis bought Cusy."
+   },
+   {
+    "fr": "Le duc le fait baron, avec l’épée, « et un baiser à la joue dextre ».",
+    "en": "The duke makes him baron, with the sword “and a kiss on the right cheek”."
+   }
+  ],
+  "source": "chapitres.html#cusy-barons ; scripts/films/crayon/recits_b.py : achat-cusy",
+  "certainty": "sûr"
+ },
+ {
+  "id": "armes-1566",
+  "year": "juin 1566",
+  "yearEn": "June 1566",
+  "place": "Aix, Saint-Dominique",
+  "placeEn": "Aix, Saint-Dominique",
+  "walker": {
+   "id": "magdeleine-aix-1566",
+   "name": "Magdeléne de Pingon",
+   "age": "vieux",
+   "sex": "m",
+   "dress": "last knight of the elder line: worn dark blue doublet, short cloak, white beard, sword",
+   "mount": "pied"
+  },
+  "others": [
+   {
+    "id": "francoise-pingon-aix-bologne",
+    "name": "Françoise, sa sœur",
+    "age": "vieux",
+    "sex": "f",
+    "dress": "black gown, white partlet, small cap",
+    "role": "lays her hand beside the shield"
+   },
+   {
+    "id": null,
+    "name": "un envoyé des cousins de Savoie",
+    "age": "jeune",
+    "sex": "m",
+    "dress": "grey riding doublet, boots, leather satchel",
+    "role": "bows and receives the shield"
+   },
+   {
+    "id": null,
+    "name": "Delfin, notaire",
+    "age": "adulte",
+    "sex": "m",
+    "dress": "black gown and cap",
+    "role": "writes the agreement"
+   }
+  ],
+  "action": "Magdeléne lifts the plain blue-and-gold shield from the wall and gives it to the envoy from Savoy.",
+  "set": "The Dominican church in Aix at sunset, long orange light through the door; the town slowly fading back to pencil line.",
+  "travel": "The road back to Aix one last time, on foot, at the pace of an old man.",
+  "lines": [
+   {
+    "fr": "Aix, juin 1566. La lignée des aînés s’éteint.",
+    "en": "Aix, June 1566. The elder line is dying out."
+   },
+   {
+    "fr": "Elle remet ses armes pures, d’azur à la fasce d’or, aux cousins de Savoie.",
+    "en": "It passes its plain arms, blue with a gold band, to the cousins of Savoy."
+   }
+  ],
+  "source": "scripts/films/crayon/recits_b.py : fin-provence ; chapitres.html (arrêt de 1779, notaire Delfin) ; data/family.json : magdeleine-aix-1566",
+  "certainty": "sûr"
+ },
+ {
+  "id": "lettre-1573",
+  "year": "10 mars 1573",
+  "yearEn": "10 March 1573",
+  "place": "De Turin à Annecy",
+  "placeEn": "From Turin to Annecy",
+  "walker": {
+   "id": "berard",
+   "name": "Bérold de Pingon, douze ans",
+   "age": "enfant",
+   "sex": "m",
+   "dress": "schoolboy: brown doublet with a small white collar, knee breeches, satchel",
+   "mount": "pied"
+  },
+  "others": [
+   {
+    "id": "emmanuel-philibert",
+    "name": "Emmanuel-Philibert, son père",
+    "age": "adulte",
+    "sex": "m",
+    "dress": "black gown with fur, small ruff, greying beard",
+    "role": "on the far side of the mountains, folds a letter at a desk covered with old inscriptions"
+   },
+   {
+    "id": null,
+    "name": "un courrier",
+    "age": "jeune",
+    "sex": "m",
+    "dress": "ochre riding coat, post horn",
+    "role": "hands the boy a letter and a tiny packet"
+   }
+  ],
+  "action": "A courier gives the boy a letter; he unwraps a small seal and closes his fist on it.",
+  "set": "Split page: a study in Turin with books and antique stones, and the canals of Annecy under melting snow; the Alps between them.",
+  "travel": "The letter travels: a rider leaves Turin, crosses the snowy pass and comes down to Annecy, where the walker waits as a child.",
+  "lines": [
+   {
+    "fr": "« Il n’y a aultre richesse que de sçavoir. »",
+    "en": "“There is no other wealth than knowledge.”"
+   },
+   {
+    "fr": "De Turin, l’historien écrit à son fils Bérold, écolier à Annecy.",
+    "en": "From Turin, the historian writes to his son Bérold, a schoolboy at Annecy."
+   },
+   {
+    "fr": "Il lui envoie son premier cachet, pour qu’il écrive souvent.",
+    "en": "He sends him his first seal, so that he will write often."
+   }
+  ],
+  "source": "scripts/films/crayon/recits_b.py : lettre-pere",
+  "certainty": "sûr"
+ },
+ {
+  "id": "amour-1585",
+  "year": "4 avril 1585",
+  "yearEn": "4 April 1585",
+  "place": "Château de Cusy",
+  "placeEn": "Castle of Cusy",
+  "walker": {
+   "id": "berard",
+   "name": "Bérold de Pingon",
+   "age": "jeune",
+   "sex": "m",
+   "dress": "young baron: sky-blue doublet, short cape, white ruff, light beard",
+   "mount": "cheval"
+  },
+  "others": [
+   {
+    "id": "charlotte-vautravers",
+    "name": "Charlotte de Vautravers",
+    "age": "jeune",
+    "sex": "f",
+    "dress": "rose gown with a stiff bodice, lace ruff, pearls in her hair",
+    "role": "unfolds the letter and laughs, her hand on her heart"
+   }
+  ],
+  "action": "He draws a flaming heart pierced by an arrow beside his name, rides out and puts the letter in Charlotte’s hands.",
+  "set": "Cusy in spring: cherry trees in blossom, the castle on its height, bright windy sky, petals flying like paper.",
+  "travel": "The schoolboy walks south from Annecy and grows up on the way; at Cusy he takes a horse.",
+  "lines": [
+   {
+    "fr": "Bérold écrit à sa fiancée Charlotte, sa « belle maystresse ».",
+    "en": "Bérold writes to his betrothed Charlotte, his “fair mistress”."
+   },
+   {
+    "fr": "Il signe près d’un cœur percé d’une flèche.",
+    "en": "He signs beside a heart pierced by an arrow."
+   },
+   {
+    "fr": "Trente-trois ans plus tard, leur fils retrouvera la lettre.",
+    "en": "Thirty-three years later, their son will find the letter."
+   }
+  ],
+  "source": "scripts/films/crayon/recits_b.py : lettre-amour ; data/family.json : berard",
+  "certainty": "sûr"
+ },
+ {
+  "id": "bologne-1588",
+  "year": "1588",
+  "yearEn": "1588",
+  "place": "Bologne, l’Archiginnasio",
+  "placeEn": "Bologna, the Archiginnasio",
+  "walker": {
+   "id": "charles-emmanuel-pingon",
+   "name": "Charles-Emmanuel de Pingon",
+   "age": "jeune",
+   "sex": "m",
+   "dress": "student: black short gown, white collar, green hose, books under his arm",
+   "mount": "pied"
+  },
+  "others": [
+   {
+    "id": null,
+    "name": "un peintre",
+    "age": "adulte",
+    "sex": "m",
+    "dress": "linen smock, cap stained with paint",
+    "role": "on a ladder, takes the brush back from him"
+   },
+   {
+    "id": null,
+    "name": "des étudiants",
+    "age": "jeune",
+    "sex": "m",
+    "dress": "black, ochre and wine-red doublets, short capes",
+    "role": "hold the ladder and applaud"
+   }
+  ],
+  "action": "Up on the ladder, Charles-Emmanuel adds the last gold stroke to his painted shield, near his brother’s.",
+  "set": "The arcaded courtyard of the old university, walls covered with hundreds of small painted shields, warm red-brick light.",
+  "travel": "Over the pass once more, then across the misty plain of the Po on foot with other students.",
+  "lines": [
+   {
+    "fr": "À Bologne, les étudiants laissent leur écu sur les murs.",
+    "en": "At Bologna, students leave their shields on the walls."
+   },
+   {
+    "fr": "Celui de Bérold date de 1581, celui de Charles-Emmanuel, de 1588.",
+    "en": "Bérold’s dates from 1581, and that of Charles-Emmanuel from 1588."
+   },
+   {
+    "fr": "Ils y sont toujours.",
+    "en": "They are still there."
+   }
+  ],
+  "source": "scripts/films/crayon/recits_b.py : bologne ; data/family.json : charles-emmanuel-pingon",
+  "certainty": "sûr"
+ },
+ {
+  "id": "duel-1598",
+  "year": "septembre 1598",
+  "yearEn": "September 1598",
+  "place": "Entre Gières et Grenoble",
+  "placeEn": "Between Gières and Grenoble",
+  "walker": {
+   "id": "charles-emmanuel-pingon",
+   "name": "Charles-Emmanuel de Pingon",
+   "age": "adulte",
+   "sex": "m",
+   "dress": "black doublet with the white cross of Saints Maurice and Lazarus, tall boots, felt hat with a feather",
+   "mount": "cheval"
+  },
+  "others": [
+   {
+    "id": null,
+    "name": "Dom Philippin de Savoie",
+    "age": "jeune",
+    "sex": "m",
+    "dress": "white shirt, red breeches, rapier and dagger",
+    "role": "gives him his cloak and hat, then crosses blades"
+   },
+   {
+    "id": null,
+    "name": "Créquy",
+    "age": "adulte",
+    "sex": "m",
+    "dress": "white shirt, dark breeches, rapier and dagger",
+    "role": "salutes, then attacks"
+   }
+  ],
+  "action": "Dom Philippin throws him his cloak; the rapiers cross, and Charles-Emmanuel, the second, watches with the cloak on his arm.",
+  "set": "A meadow by the Isère at first light, river mist to the knees, poplars, the wall of the Chartreuse above.",
+  "travel": "On horseback from Italy to Savoy, then down the valley of the Isère before dawn.",
+  "lines": [
+   {
+    "fr": "Dom Philippin de Savoie se bat en duel contre Créquy.",
+    "en": "Dom Philippin of Savoy fights a duel with Créquy."
+   },
+   {
+    "fr": "Son second est Charles-Emmanuel de Pingon.",
+    "en": "His second is Charles-Emmanuel de Pingon."
+   }
+  ],
+  "source": "scripts/integrate_films.py : duel ; data/family.json : charles-emmanuel-pingon (Guichenon, p. 768 ; tapuscrit, p. 199)",
+  "certainty": "sûr"
+ },
+ {
+  "id": "sales-1603",
+  "year": "2 avril 1603",
+  "yearEn": "2 April 1603",
+  "place": "Château du Crest",
+  "placeEn": "Castle of Le Crest",
+  "walker": {
+   "id": "philiberte-pingon-sales",
+   "name": "Philiberte de Pingon",
+   "age": "jeune",
+   "sex": "f",
+   "dress": "ivory gown with a farthingale, lace collar, small crown of spring flowers",
+   "mount": "pied"
+  },
+  "others": [
+   {
+    "id": "louis-de-sales",
+    "name": "Louis de Sales",
+    "age": "jeune",
+    "sex": "m",
+    "dress": "dark blue doublet, lace collar, short cape",
+    "role": "slips the ring on her finger"
+   },
+   {
+    "id": null,
+    "name": "François de Sales",
+    "age": "adulte",
+    "sex": "m",
+    "dress": "bishop’s violet cassock, white rochet, bald brow, fair beard",
+    "role": "blesses the couple with a raised hand"
+   },
+   {
+    "id": "berard",
+    "name": "Bérold, son père",
+    "age": "adulte",
+    "sex": "m",
+    "dress": "black velvet, white ruff",
+    "role": "leads her in and steps back"
+   }
+  ],
+  "action": "Louis slips on the ring; his brother, Francis de Sales, raises his hand and blesses them.",
+  "set": "A small castle chapel with open doors on a green April meadow, primroses, soft bells.",
+  "travel": "On foot, on her father’s arm, up the path between flowering hedges.",
+  "lines": [
+   {
+    "fr": "Philiberte, fille de Bérold, épouse Louis de Sales.",
+    "en": "Philiberte, Bérold’s daughter, marries Louis de Sales."
+   },
+   {
+    "fr": "Le frère du marié bénit leur mariage : c’est saint François de Sales.",
+    "en": "The groom’s brother blesses the marriage: he is Saint Francis de Sales."
+   }
+  ],
+  "source": "scripts/films/crayon/recits_b.py : sales ; data/family.json : philiberte-pingon-sales",
+  "certainty": "sûr"
+ },
+ {
+  "id": "jumeaux-1620",
+  "year": "28 décembre 1620",
+  "yearEn": "28 December 1620",
+  "place": "Château de Cusy, la nuit",
+  "placeEn": "Castle of Cusy, by night",
+  "walker": {
+   "id": "ayme",
+   "name": "Aymé de Pingon",
+   "age": "jeune",
+   "sex": "m",
+   "dress": "baron at home: loose grey-blue gown over a shirt, falling lace collar, short beard",
+   "mount": "pied"
+  },
+  "others": [
+   {
+    "id": "suzanne-montmayeur",
+    "name": "Suzanne de Montmayeur",
+    "age": "jeune",
+    "sex": "f",
+    "dress": "in bed, white shift, wool shawl",
+    "role": "reaches out towards the babies"
+   },
+   {
+    "id": "philibert-jumeau-1620",
+    "name": "Philibert",
+    "age": "enfant",
+    "sex": "m",
+    "dress": "swaddled in white",
+    "role": "held in his father’s left arm"
+   },
+   {
+    "id": "innocent-jumeau-1620",
+    "name": "Innocent",
+    "age": "enfant",
+    "sex": "m",
+    "dress": "swaddled in white",
+    "role": "held by a nurse beside the hearth"
+   }
+  ],
+  "action": "By the great hearth Aymé wets the foreheads of the two babies; later, alone, he writes two names in his book.",
+  "set": "One firelit room in a dark page; snow falls thickly outside; then the fire becomes a single candle on an open notebook.",
+  "travel": "Across the snow from Le Crest to Cusy, a lantern in his hand.",
+  "lines": [
+   {
+    "fr": "Deux garçons naissent la même nuit. On les baptise sous la cheminée.",
+    "en": "Two boys are born the same night. They are baptised beneath the chimney."
+   },
+   {
+    "fr": "Philibert et Innocent vivent environ quarante heures.",
+    "en": "Philibert and Innocent live about forty hours."
+   },
+   {
+    "fr": "Leur père écrit leurs noms dans son livre.",
+    "en": "Their father writes their names in his book."
+   }
+  ],
+  "source": "scripts/films/crayon/recits_b.py : jumeaux (livre de raison d’Aymé)",
+  "certainty": "sûr"
+ },
+ {
+  "id": "plume-1635",
+  "year": "26 janvier 1635",
+  "yearEn": "26 January 1635",
+  "place": "Aranc, chez Benoît",
+  "placeEn": "Aranc, at Benoît’s house",
+  "walker": {
+   "id": "benoit-aranc",
+   "name": "Benoît de Pingon",
+   "age": "adulte",
+   "sex": "m",
+   "dress": "country gentleman: dark brown doublet, falling white collar, wide breeches, wool stockings",
+   "mount": "pied"
+  },
+  "others": [
+   {
+    "id": null,
+    "name": "Benoît Blanc, laboureur",
+    "age": "vieux",
+    "sex": "m",
+    "dress": "coarse grey coat, clogs, hat in hand",
+    "role": "lays a white feather in his palm"
+   },
+   {
+    "id": null,
+    "name": "Rival, notaire royal",
+    "age": "adulte",
+    "sex": "m",
+    "dress": "black coat, spectacles",
+    "role": "writes the sale"
+   },
+   {
+    "id": null,
+    "name": "les frères Galleyron",
+    "age": "adulte",
+    "sex": "m",
+    "dress": "brown homespun coats, fur caps",
+    "role": "stand as witnesses"
+   }
+  ],
+  "action": "The ploughman lays a white feather on Benoît’s open palm: the land has changed hands. A draught lifts the feather.",
+  "set": "A low-beamed farmhouse room, frost flowers on the panes; through the door the feather drifts over snowy fields.",
+  "travel": "Through the Rhône gorges and up on foot to the plateau of Aranc in hard frost.",
+  "lines": [
+   {
+    "fr": "Aranc, 1635. Noble Benoît achète trois pièces de terre.",
+    "en": "Aranc, 1635. The nobleman Benoît buys three plots of land."
+   },
+   {
+    "fr": "La terre lui est remise selon l’usage : « par le bail d’une plume ».",
+    "en": "The land is made over by custom: “by the handing over of a feather”."
+   }
+  ],
+  "source": "scripts/integrate_films.py : plume ; data/family.json : benoit-aranc ; monographie.html#acquisition-1635",
+  "certainty": "sûr"
+ },
+ {
+  "id": "clouterie-1637",
+  "year": "vers 1637",
+  "yearEn": "about 1637",
+  "place": "Annecy, au bord du Thiou",
+  "placeEn": "Annecy, by the Thiou",
+  "walker": {
+   "id": "antoine-francois-annecy",
+   "name": "Antoine-François de Pingon",
+   "age": "adulte",
+   "sex": "m",
+   "dress": "sergeant-major of the town: buff leather coat, blue sash, wide hat, sword",
+   "mount": "pied"
+  },
+  "others": [
+   {
+    "id": null,
+    "name": "un forgeron",
+    "age": "adulte",
+    "sex": "m",
+    "dress": "leather apron, bare forearms",
+    "role": "holds a red-hot rod under the water-hammer"
+   },
+   {
+    "id": null,
+    "name": "une religieuse de Sainte-Catherine",
+    "age": "vieux",
+    "sex": "f",
+    "dress": "white Cistercian habit, black veil",
+    "role": "arrives on the bridge and points angrily at the diverted water"
+   }
+  ],
+  "action": "He opens the sluice, the wheel turns and the hammer falls on the iron; on the bridge a nun protests, pointing at the river.",
+  "set": "Canal houses of Annecy, green water, a wooden wheel, sparks and steam, the lake pale beyond.",
+  "travel": "The feather drifts east; he follows it down to the Rhône, across, and up to Annecy.",
+  "lines": [
+   {
+    "fr": "Antoine-François fait tourner une clouterie sur le Thiou.",
+    "en": "Antoine-François runs a nail works on the Thiou."
+   },
+   {
+    "fr": "L’eau frappe le fer, et le couvent réclame sa rivière.",
+    "en": "The water strikes the iron, and the convent claims its river."
+   }
+  ],
+  "source": "scripts/films/crayon/recits_b.py : clouterie ; data/family.json : antoine-francois-annecy",
+  "certainty": "sûr"
+ },
+ {
+  "id": "boyeux-1644",
+  "year": "1644",
+  "yearEn": "1644",
+  "place": "Boyeux, puis Aranc",
+  "placeEn": "Boyeux, then Aranc",
+  "walker": {
+   "id": "jean-antoine-pingon",
+   "name": "Jean-Antoine de Pingon",
+   "age": "jeune",
+   "sex": "m",
+   "dress": "village tailor: grey-blue jacket, white shirt, thimble, shears on a cord, wool stockings",
+   "mount": "pied"
+  },
+  "others": [
+   {
+    "id": "anne-morrier",
+    "name": "Anne Morrier",
+    "age": "jeune",
+    "sex": "f",
+    "dress": "brown skirt, red laced bodice, white cap",
+    "role": "takes his hand and climbs the path with him"
+   },
+   {
+    "id": null,
+    "name": "Rivat, notaire",
+    "age": "vieux",
+    "sex": "m",
+    "dress": "black coat, white bands",
+    "role": "blots the marriage contract"
+   }
+  ],
+  "action": "Jean-Antoine puts down his shears, signs, and sets off up the path hand in hand with Anne.",
+  "set": "A hillside village above the Ain valley, early summer, hayfields, the plateau of Aranc in the distance.",
+  "travel": "West again from the lake to the Bugey, down lanes of walnut trees.",
+  "lines": [
+   {
+    "fr": "Jean-Antoine, d’Aranc, épouse Anne Morrier. Il est tailleur et laboureur.",
+    "en": "Jean-Antoine, of Aranc, marries Anne Morrier. He is a tailor and ploughman."
+   },
+   {
+    "fr": "Avec lui s’ouvre la lignée que suivent les registres, jusqu’à nous.",
+    "en": "With him opens the line the registers follow, down to us."
+   }
+  ],
+  "source": "scripts/films/crayon/recits_b.py : jean-antoine ; data/family.json : jean-antoine-pingon",
+  "certainty": "sûr"
+ },
+ {
+  "id": "foire-1651",
+  "year": "25 juin 1651",
+  "yearEn": "25 June 1651",
+  "place": "La foire de Cusy",
+  "placeEn": "The fair at Cusy",
+  "walker": {
+   "id": "jacques-sylvestre-cusy",
+   "name": "Jacques-Sylvestre de Pingon",
+   "age": "jeune",
+   "sex": "m",
+   "dress": "baron: slate-blue doublet, wide lace collar, ribboned breeches, boots, long hair",
+   "mount": "cheval"
+  },
+  "others": [
+   {
+    "id": "claude-eugene-cusy",
+    "name": "Claude-Eugène, son frère",
+    "age": "jeune",
+    "sex": "m",
+    "dress": "ochre soldier’s coat, white collar, a small notebook",
+    "role": "looks up from his notebook at the noise"
+   },
+   {
+    "id": null,
+    "name": "l’avocat Charvet",
+    "age": "adulte",
+    "sex": "m",
+    "dress": "black lawyer’s gown and bands, hat knocked off",
+    "role": "shields his head and runs between the stalls"
+   },
+   {
+    "id": null,
+    "name": "la foule",
+    "age": "adulte",
+    "sex": "f",
+    "dress": "aprons, straw hats, bright kerchiefs",
+    "role": "parts, shouting and laughing; one raised stick, its owner hidden"
+   }
+  ],
+  "action": "The crowd opens: a stick rises above the hats and comes down on the lawyer; baskets overturn, geese scatter.",
+  "set": "Midsummer fair below the castle: stalls, oxen, ribbons, a fiddler, dust and strong sun.",
+  "travel": "Over the Rhône and through the Albanais on horseback to the noise of the fair.",
+  "lines": [
+   {
+    "fr": "Jour de foire à Cusy. L’avocat Charvet est bâtonné devant tout le monde.",
+    "en": "Fair day at Cusy. The lawyer Charvet is beaten with a stick before everyone."
+   },
+   {
+    "fr": "Par qui ? Le texte ne le dit pas. L’affaire va jusqu’au Sénat de Savoie.",
+    "en": "By whom? The text does not say. The case goes up to the Senate of Savoy."
+   }
+  ],
+  "source": "scripts/integrate_films.py : foire (tapuscrit, p. 190-191)",
+  "certainty": "sûr"
+ },
+ {
+  "id": "saint-jean-de-luz",
+  "year": "vers 1660",
+  "yearEn": "about 1660",
+  "place": "Saint-Jean-de-Luz",
+  "placeEn": "Saint-Jean-de-Luz",
+  "walker": {
+   "id": "claude-eugene-cusy",
+   "name": "Claude-Eugène de Pingon, chevalier des Abeilles",
+   "age": "adulte",
+   "sex": "m",
+   "dress": "gentleman of an embassy: gold-brown coat with ribbons, lace cravat, plumed hat, long hair",
+   "mount": "cheval"
+  },
+  "others": [
+   {
+    "id": null,
+    "name": "le président de Chamollet",
+    "age": "vieux",
+    "sex": "m",
+    "dress": "black robe of a magistrate, white bands",
+    "role": "leads him in by the arm"
+   },
+   {
+    "id": null,
+    "name": "Louis XIV",
+    "age": "jeune",
+    "sex": "m",
+    "dress": "richly ribboned red and gold coat, plumed hat",
+    "role": "signs the contract"
+   },
+   {
+    "id": null,
+    "name": "Marie-Thérèse d’Espagne",
+    "age": "jeune",
+    "sex": "f",
+    "dress": "wide silver Spanish farthingale, hair spread wide",
+    "role": "sits very still across the table"
+   }
+  ],
+  "action": "Among the courtiers, hat in hand, he watches the young king sign; then writes a verse, and a bee settles on the page.",
+  "set": "A house by the Atlantic harbour, tall windows, sea light, ships dressed with flags, spray on the jetty.",
+  "travel": "A long ride south-west across France with the envoy of Savoy, to the ocean.",
+  "lines": [
+   {
+    "fr": "Claude-Eugène signe ses vers « le chevalier des Abeilles ».",
+    "en": "Claude-Eugène signs his verses “the Knight of the Bees”."
+   },
+   {
+    "fr": "Le mémoire de la maison le dit présent au contrat de mariage de Louis XIV.",
+    "en": "The family memoir places him at the marriage contract of Louis XIV."
+   }
+  ],
+  "source": "scripts/integrate_films.py : abeilles ; data/family.json : claude-eugene-cusy",
+  "certainty": "tradition"
+ },
+ {
+  "id": "rhin-1672",
+  "year": "Pentecôte 1672",
+  "yearEn": "Whitsun 1672",
+  "place": "Sur le Rhin",
+  "placeEn": "On the Rhine",
+  "walker": {
+   "id": "jacques-rhin-1672",
+   "name": "Jacques de Pingon",
+   "age": "jeune",
+   "sex": "m",
+   "dress": "cavalryman: buff coat, blue sash, breastplate, plumed hat, long hair",
+   "mount": "cheval"
+  },
+  "others": [
+   {
+    "id": null,
+    "name": "des cavaliers",
+    "age": "jeune",
+    "sex": "m",
+    "dress": "buff coats, red and white sashes",
+    "role": "ride into the river on either side of him"
+   }
+  ],
+  "action": "Jacques spurs his horse into the river among the others; the smoke closes, and only the horse reaches the far bank.",
+  "set": "A very wide grey river near the border of Holland, reeds, drifting gun smoke, white June light; restrained, no blood.",
+  "travel": "North by the great roads of France with the cavalry, until the land becomes flat.",
+  "lines": [
+   {
+    "fr": "Jacques, fils de Victor-Amédée, est au bord du Rhin.",
+    "en": "Jacques, son of Victor-Amédée, is on the banks of the Rhine."
+   },
+   {
+    "fr": "Il y est tué le jour de la Pentecôte 1672.",
+    "en": "He is killed there on Whit Sunday 1672."
+   }
+  ],
+  "source": "scripts/films/crayon/recits_b.py : rhin ; data/family.json : jacques-rhin-1672 (tapuscrit)",
+  "certainty": "sûr"
+ },
+ {
+  "id": "etrepigney-1698",
+  "year": "1698",
+  "yearEn": "1698",
+  "place": "Étrepigney, près de Dole",
+  "placeEn": "Étrepigney, near Dole",
+  "walker": {
+   "id": "jean-baptiste-etrepigney",
+   "name": "Jean-Baptiste de Pingon",
+   "age": "adulte",
+   "sex": "m",
+   "dress": "plain long brown coat, white cravat, tricorne, walking stick",
+   "mount": "pied"
+  },
+  "others": [
+   {
+    "id": "francoise-leschenard",
+    "name": "Françoise Leschenard",
+    "age": "adulte",
+    "sex": "f",
+    "dress": "dark green dress, white cap and kerchief",
+    "role": "carries the baby to the font"
+   },
+   {
+    "id": "claude-antoine-1698",
+    "name": "Claude-Antoine, leur fils",
+    "age": "enfant",
+    "sex": "m",
+    "dress": "white christening gown",
+    "role": "is held over the font"
+   },
+   {
+    "id": null,
+    "name": "le curé d’Étrepigney",
+    "age": "vieux",
+    "sex": "m",
+    "dress": "black cassock, white surplice, stole",
+    "role": "pours the water"
+   }
+  ],
+  "action": "Jean-Baptiste holds the candle while the priest pours water on his son’s forehead.",
+  "set": "A small village church in Franche-Comté, edge of the great oak forest of Chaux, soft rain on tiled roofs.",
+  "travel": "From the Rhine south on foot, a pack on his back, through the forests of Franche-Comté.",
+  "lines": [
+   {
+    "fr": "Parti du Bugey, Jean-Baptiste s’établit en Franche-Comté.",
+    "en": "Jean-Baptiste has left Bugey and settled in Franche-Comté."
+   },
+   {
+    "fr": "Son fils Claude-Antoine est baptisé à Étrepigney. C’est la branche de Dole.",
+    "en": "His son Claude-Antoine is baptised at Étrepigney. This is the Dole branch."
+   }
+  ],
+  "source": "scripts/films/crayon/recits_c.py : dole ; data/family.json : jean-baptiste-etrepigney",
+  "certainty": "sûr"
+ },
+ {
+  "id": "danse-1725",
+  "year": "18 juin 1725",
+  "yearEn": "18 June 1725",
+  "place": "Vieu-d’Izenave, en Bugey",
+  "placeEn": "Vieu-d’Izenave, in Bugey",
+  "walker": {
+   "id": "joseph-mollie",
+   "name": "Joseph de Pingon",
+   "age": "jeune",
+   "sex": "m",
+   "dress": "village merchant in his best: blue cloth coat, cream waistcoat, tricorne with a ribbon, buckled shoes",
+   "mount": "pied"
+  },
+  "others": [
+   {
+    "id": "therese-mollie",
+    "name": "Thérèse Mollie",
+    "age": "jeune",
+    "sex": "f",
+    "dress": "striped red skirt, blue bodice, white lace cap, flowers",
+    "role": "dances hand in hand with him"
+   },
+   {
+    "id": null,
+    "name": "Laguette, curé",
+    "age": "vieux",
+    "sex": "m",
+    "dress": "black cassock",
+    "role": "taps his foot by the church door"
+   },
+   {
+    "id": null,
+    "name": "un violoneux",
+    "age": "vieux",
+    "sex": "m",
+    "dress": "brown coat, felt hat",
+    "role": "plays the fiddle on a barrel"
+   }
+  ],
+  "action": "Joseph and Thérèse come out of church and lead a round dance that pulls in the whole village.",
+  "set": "Village green in June, lime trees in flower, trestle tables, swallows, long golden evening.",
+  "travel": "South along the Jura on foot, back to the hills of Bugey, the fiddle heard before the village is seen.",
+  "lines": [
+   {
+    "fr": "Joseph, marchand d’Aranc, épouse Thérèse Mollie.",
+    "en": "Joseph, a merchant of Aranc, marries Thérèse Mollie."
+   },
+   {
+    "fr": "Leur petit-fils Augustin se mariera à Aranc, en 1789.",
+    "en": "Their grandson Augustin will marry at Aranc, in 1789."
+   }
+  ],
+  "source": "scripts/films/crayon/recits_c.py : mollie ; data/family.json : joseph-mollie",
+  "certainty": "sûr"
+ },
+ {
+  "id": "metz-1737",
+  "year": "12 février 1737",
+  "yearEn": "12 February 1737",
+  "place": "Metz, paroisse Saint-Martin",
+  "placeEn": "Metz, parish of Saint-Martin",
+  "walker": {
+   "id": "philippe-eugene-metz",
+   "name": "Philippe-Eugène de Pingon",
+   "age": "jeune",
+   "sex": "m",
+   "dress": "discharged soldier: worn light-grey infantry coat, white gaiters, tricorne, knapsack",
+   "mount": "pied"
+  },
+  "others": [
+   {
+    "id": "barbe-bastien-metz",
+    "name": "Barbe Bastien",
+    "age": "jeune",
+    "sex": "f",
+    "dress": "dark blue wool dress, white cap, red cloak",
+    "role": "takes his tricorne off, laughing, and gives him her arm"
+   },
+   {
+    "id": null,
+    "name": "un sergent",
+    "age": "vieux",
+    "sex": "m",
+    "dress": "same grey coat with red cuffs",
+    "role": "shakes his hand and takes back the musket"
+   }
+  ],
+  "action": "He gives his musket back to the sergeant, and Barbe takes his arm at the church door.",
+  "set": "Metz in February: yellow stone, frozen Moselle, chimney smoke, light snow.",
+  "travel": "North-east by the soldiers’ road, knapsack on his back.",
+  "lines": [
+   {
+    "fr": "Philippe-Eugène a quitté le régiment de Navarre.",
+    "en": "Philippe-Eugène has left the Navarre regiment."
+   },
+   {
+    "fr": "À Metz, il épouse Barbe Bastien. Ils auront treize enfants.",
+    "en": "At Metz, he marries Barbe Bastien. They will have thirteen children."
+   }
+  ],
+  "source": "scripts/films/crayon/recits_c.py : metz ; data/family.json : philippe-eugene-metz",
+  "certainty": "sûr"
+ },
+ {
+  "id": "rousseau-1738",
+  "year": "1738",
+  "yearEn": "1738",
+  "place": "Chambéry",
+  "placeEn": "Chambéry",
+  "walker": {
+   "id": "marie-hyacinthe-malte",
+   "name": "François-Marie-Hyacinthe de Pingon",
+   "age": "jeune",
+   "sex": "m",
+   "dress": "young nobleman: pale blue coat, embroidered waistcoat, white stockings, hair tied back",
+   "mount": "pied"
+  },
+  "others": [
+   {
+    "id": null,
+    "name": "Jean-Jacques Rousseau",
+    "age": "jeune",
+    "sex": "m",
+    "dress": "modest grey coat, plain cravat, brown hair, no wig",
+    "role": "turns the page and draws a ship on the slate"
+   }
+  ],
+  "action": "Rousseau turns a page of the big book on his knees; a drawn ship slides off the paper, and the pupil runs after it.",
+  "set": "A garden above Chambéry, periwinkles, a bench under a vine, summer; at the page’s edge the lawn becomes sea with a galley of Malta.",
+  "travel": "By coach from Lorraine to Savoy, the last stretch on foot among the vines.",
+  "lines": [
+   {
+    "fr": "Un jeune maître lui donne des leçons : Jean-Jacques Rousseau.",
+    "en": "A young tutor gives him lessons: Jean-Jacques Rousseau."
+   },
+   {
+    "fr": "L’élève sera capitaine de galères de l’ordre de Malte.",
+    "en": "The pupil will be a galley captain of the Order of Malta."
+   }
+  ],
+  "source": "scripts/integrate_films.py : rousseau (tapuscrit, p. 218)",
+  "certainty": "sûr"
+ },
+ {
+  "id": "voltaire-1761",
+  "year": "22 mars 1761",
+  "yearEn": "22 March 1761",
+  "place": "Feuillasse, près de Ferney",
+  "placeEn": "Feuillasse, near Ferney",
+  "walker": {
+   "id": "hiacynthe-sallenoves",
+   "name": "Hyacinthe de Pingon, comte de Sallenôves",
+   "age": "adulte",
+   "sex": "m",
+   "dress": "country count: plum velvet coat, cream waistcoat, powdered wig, cane",
+   "mount": "pied"
+  },
+  "others": [
+   {
+    "id": null,
+    "name": "Voltaire",
+    "age": "vieux",
+    "sex": "m",
+    "dress": "thin, long brown dressing gown, red cap, lively eyes",
+    "role": "at a window desk across the fields, seals a letter"
+   },
+   {
+    "id": null,
+    "name": "un valet",
+    "age": "jeune",
+    "sex": "m",
+    "dress": "grey livery, muddy shoes",
+    "role": "runs across the fields and bows with the letter"
+   },
+   {
+    "id": "aime-vincent",
+    "name": "Aimé-Vincent, son fils",
+    "age": "enfant",
+    "sex": "m",
+    "dress": "small blue coat, white stockings",
+    "role": "tries to read over his father’s arm"
+   }
+  ],
+  "action": "The valet hands over the letter; Hyacinthe reads, smiles, sits down and writes his answer on his knee.",
+  "set": "Flat meadows between two country houses, Lake Geneva and Mont Blanc behind, March wind, first crocuses.",
+  "travel": "By sea back to Provence, up the Rhône to Lake Geneva, on foot along an avenue of bare elms.",
+  "lines": [
+   {
+    "fr": "Voltaire écrit à son voisin, Hyacinthe de Pingon.",
+    "en": "Voltaire writes to his neighbour, Hyacinthe de Pingon."
+   },
+   {
+    "fr": "Il est question de la terre de Feuillasse, à céder à vie.",
+    "en": "It concerns the estate of Feuillasse, to be made over for life."
+   },
+   {
+    "fr": "Le comte répond le 28 mars.",
+    "en": "The count replies on 28 March."
+   }
+  ],
+  "source": "chapitres.html#voltaire-feuillasse ; scripts/integrate_films.py : voltaire ; data/family.json : hiacynthe-sallenoves",
+  "certainty": "sûr"
+ },
+ {
+  "id": "arret-1779",
+  "year": "1779",
+  "yearEn": "1779",
+  "place": "De Turin à Dole",
+  "placeEn": "From Turin to Dole",
+  "walker": {
+   "id": "augustin-charles-dole",
+   "name": "Augustin-Charles de Pingon",
+   "age": "jeune",
+   "sex": "m",
+   "dress": "sober dark green coat, white stock, hair powdered and tied",
+   "mount": "cheval"
+  },
+  "others": [
+   {
+    "id": "francoise-magdeleine-dole",
+    "name": "Françoise-Magdeleine, sa sœur",
+    "age": "jeune",
+    "sex": "f",
+    "dress": "light blue dress, white fichu, straw hat",
+    "role": "holds the freshly printed sheet up to the light"
+   },
+   {
+    "id": "anne-philippe-augustine-dole",
+    "name": "Anne-Philippe-Augustine, sa sœur",
+    "age": "jeune",
+    "sex": "f",
+    "dress": "pale yellow dress, white fichu",
+    "role": "unrolls the old family tree beside it"
+   },
+   {
+    "id": null,
+    "name": "un imprimeur",
+    "age": "adulte",
+    "sex": "m",
+    "dress": "ink-stained apron, rolled sleeves, paper cap",
+    "role": "pulls the bar of the press"
+   }
+  ],
+  "action": "The printer pulls the press; Augustin-Charles lifts the damp sheet and the three of them read the first name: Aix.",
+  "set": "A printing shop with sheets drying on lines like white birds; on them the small figures of Bermond, Louis and Peyret walk past.",
+  "travel": "He carries the judgment on horseback from Turin over the pass and through the Jura.",
+  "lines": [
+   {
+    "fr": "Le 19 janvier 1779, les juges de Turin ont relu les vieux actes d’Aix.",
+    "en": "On 19 January 1779, the judges of Turin have reread the old deeds of Aix."
+   },
+   {
+    "fr": "Ils reconnaissent la maison. À Dole, trois jeunes gens font imprimer l’arrêt.",
+    "en": "They recognise the family. At Dole, three young people have the decree printed."
+   }
+  ],
+  "source": "scripts/films/crayon/recits_c.py : arret ; data/family.json : augustin-charles-dole",
+  "certainty": "sûr"
+ },
+ {
+  "id": "pyroscaphe-1783",
+  "year": "15 juillet 1783",
+  "yearEn": "15 July 1783",
+  "place": "Lyon, sur la Saône",
+  "placeEn": "Lyon, on the Saône",
+  "walker": {
+   "id": "francoise-magdeleine-dole",
+   "name": "Françoise-Magdeleine de Pingon",
+   "age": "jeune",
+   "sex": "f",
+   "dress": "white muslin dress with a blue sash, wide straw hat with ribbons",
+   "mount": "pied"
+  },
+  "others": [
+   {
+    "id": "jouffroy-abbans",
+    "name": "Claude-François de Jouffroy d’Abbans, son mari",
+    "age": "jeune",
+    "sex": "m",
+    "dress": "blue coat, buff waistcoat, sleeves black with soot",
+    "role": "waves his hat from the deck beside the smoking boiler"
+   },
+   {
+    "id": null,
+    "name": "la foule de Lyon",
+    "age": "adulte",
+    "sex": "m",
+    "dress": "coats and dresses of every colour, children on shoulders",
+    "role": "runs along the quay and throws hats in the air"
+   }
+  ],
+  "action": "Two huge wheels beat the water; Jouffroy raises his hat from the deck and she runs along the quay beside the boat.",
+  "set": "The Saône at Lyon in July heat, tall quayside houses, black smoke turning white, a boat moving upstream with no sail or horse.",
+  "travel": "By stagecoach from Dole to Écully, then down to the quays of Lyon on foot.",
+  "lines": [
+   {
+    "fr": "Le 10 mai, à Écully, elle a épousé l’inventeur Jouffroy d’Abbans.",
+    "en": "On 10 May, at Écully, she married the inventor Jouffroy d’Abbans."
+   },
+   {
+    "fr": "Le 15 juillet, son bateau à vapeur remonte la Saône devant la foule.",
+    "en": "On 15 July, his steamboat travels up the Saône before the crowd."
+   }
+  ],
+  "source": "scripts/integrate_films.py : pyroscaphe ; data/family.json : francoise-magdeleine-dole, jouffroy-abbans",
+  "certainty": "sûr"
+ },
+ {
+  "id": "noces-1789",
+  "year": "22 juin 1789",
+  "yearEn": "22 June 1789",
+  "place": "Aranc",
+  "placeEn": "Aranc",
+  "walker": {
+   "id": "augustin-1761",
+   "name": "Augustin de Pingon",
+   "age": "jeune",
+   "sex": "m",
+   "dress": "farmer in Sunday dress: brown coat, red waistcoat, white stockings, round hat",
+   "mount": "pied"
+  },
+  "others": [
+   {
+    "id": "agathe-pingon",
+    "name": "Agathe",
+    "age": "jeune",
+    "sex": "f",
+    "dress": "blue-grey striped dress, white fichu, lace cap, wild flowers",
+    "role": "takes the pen after him and signs"
+   },
+   {
+    "id": null,
+    "name": "le curé d’Aranc",
+    "age": "vieux",
+    "sex": "m",
+    "dress": "black cassock, surplice, stole",
+    "role": "turns the register towards them"
+   },
+   {
+    "id": "jean-baptiste-cf",
+    "name": "Jean-Baptiste, son frère",
+    "age": "jeune",
+    "sex": "m",
+    "dress": "dark green coat",
+    "role": "stands close behind, his hand on Augustin’s back"
+   }
+  ],
+  "action": "Augustin signs the register, blows on the ink and passes the pen to Agathe; the bells begin.",
+  "set": "The church of Aranc at midsummer, doors open on ripe hay and larks; the calm of a last summer before the Revolution.",
+  "travel": "East from Lyon across the plain and up through the gorges to the plateau, on foot.",
+  "lines": [
+   {
+    "fr": "Augustin épouse Agathe. Le curé écrit « de pingon » au registre.",
+    "en": "Augustin marries Agathe. The priest writes “de pingon” in the register."
+   },
+   {
+    "fr": "Trois semaines plus tard, à Paris, la Bastille tombe.",
+    "en": "Three weeks later, in Paris, the Bastille falls."
+   }
+  ],
+  "source": "monographie.html#mariage-1789 ; scripts/integrate_films.py : aranc ; data/family.json : augustin-1761",
+  "certainty": "sûr"
+ },
+ {
+  "id": "noel-1790",
+  "year": "25 décembre 1790",
+  "yearEn": "25 December 1790",
+  "place": "Château de Marlioz, en Savoie",
+  "placeEn": "Castle of Marlioz, in Savoy",
+  "walker": {
+   "id": "gaspard-chanoine-lyon",
+   "name": "Gaspard de Pingon, chanoine-comte de Lyon",
+   "age": "vieux",
+   "sex": "m",
+   "dress": "old canon in flight: black coat and heavy grey travelling cloak, silver-buckled shoes, white hair under a tricorne",
+   "mount": "cheval"
+  },
+  "others": [
+   {
+    "id": "louise-chanoinesse-saint-antoine",
+    "name": "Louise, chanoinesse",
+    "age": "vieux",
+    "sex": "f",
+    "dress": "black canoness’s dress, white collar, shawl",
+    "role": "opens the door with a lamp and pulls him in from the cold"
+   },
+   {
+    "id": "jeanne-reine-pingon",
+    "name": "Jeanne-Reine",
+    "age": "adulte",
+    "sex": "f",
+    "dress": "dark red winter dress, white fichu",
+    "role": "brings a blanket"
+   }
+  ],
+  "action": "The old man knocks at the castle door in the snow; it opens, lamplight falls on him, and he is drawn inside.",
+  "set": "Christmas night, deep blue snow, one lit window, church bells muffled, tracks of a single horse.",
+  "travel": "From the plateau down to Lyon; then flight by night on horseback, stopped at Belley, over the Rhône into Savoy.",
+  "lines": [
+   {
+    "fr": "Le chanoine Gaspard fuit Lyon et la Révolution. Il a soixante-douze ans.",
+    "en": "Canon Gaspard flees Lyon and the Revolution. He is seventy-two."
+   },
+   {
+    "fr": "Arrêté à Belley, il repart. À Noël, il frappe à la porte de Marlioz.",
+    "en": "Arrested at Belley, he sets off again. At Christmas, he knocks at Marlioz."
+   }
+  ],
+  "source": "scripts/films/crayon/recits_c.py : noel ; data/family.json : gaspard-chanoine-lyon (tapuscrit)",
+  "certainty": "sûr"
+ },
+ {
+  "id": "communion-1799",
+  "year": "1799",
+  "yearEn": "1799",
+  "place": "Écully, en secret",
+  "placeEn": "Écully, in secret",
+  "walker": {
+   "id": "francoise-magdeleine-dole",
+   "name": "Françoise-Magdeleine de Pingon",
+   "age": "adulte",
+   "sex": "f",
+   "dress": "plain grey high-waisted dress, dark shawl, simple white cap",
+   "mount": "pied"
+  },
+  "others": [
+   {
+    "id": null,
+    "name": "Jean-Marie Vianney",
+    "age": "enfant",
+    "sex": "m",
+    "dress": "peasant boy: clean brown jacket, white armband, clogs in hand",
+    "role": "kneels and receives communion"
+   },
+   {
+    "id": null,
+    "name": "un prêtre clandestin",
+    "age": "adulte",
+    "sex": "m",
+    "dress": "workman’s blue smock, a white stole over it",
+    "role": "gives communion"
+   },
+   {
+    "id": null,
+    "name": "des paysannes",
+    "age": "adulte",
+    "sex": "f",
+    "dress": "dark skirts, shawls",
+    "role": "shield the candle with their hands"
+   }
+  ],
+  "action": "She closes the shutters and draws the curtain; behind it, a candle; the boy kneels before a priest dressed as a workman.",
+  "set": "A country house near Lyon at dawn, a hay cart pushed against the window, a single candle in a shuttered room.",
+  "travel": "Back over the Rhône and west to Écully, on foot, by side paths, before daylight.",
+  "lines": [
+   {
+    "fr": "Le culte se cache. Françoise-Magdeleine ouvre sa maison d’Écully.",
+    "en": "Worship is in hiding. Françoise-Magdeleine opens her house at Écully."
+   },
+   {
+    "fr": "Un petit paysan y fait sa première communion : le futur curé d’Ars.",
+    "en": "A peasant boy makes his first communion there: the future Curé d’Ars."
+   }
+  ],
+  "source": "scripts/integrate_films.py : communion (tapuscrit, p. 243-245) ; data/family.json : francoise-magdeleine-dole",
+  "certainty": "sûr"
+ },
+ {
+  "id": "la-force-1799",
+  "year": "août 1799",
+  "yearEn": "August 1799",
+  "place": "Paris, prison de La Force",
+  "placeEn": "Paris, La Force prison",
+  "walker": {
+   "id": "aime-vincent",
+   "name": "Aimé-Vincent-Gaspard de Pingon",
+   "age": "adulte",
+   "sex": "m",
+   "dress": "prisoner: worn dark blue coat, open collar, unpowdered grey hair",
+   "mount": "pied"
+  },
+  "others": [
+   {
+    "id": null,
+    "name": "le docteur Guillotin",
+    "age": "vieux",
+    "sex": "m",
+    "dress": "black physician’s coat, white cravat, cane",
+    "role": "writes, and sees his letter passed through the bars"
+   },
+   {
+    "id": null,
+    "name": "un gardien",
+    "age": "adulte",
+    "sex": "m",
+    "dress": "blue carmagnole jacket, ring of keys",
+    "role": "slides the letter through the hatch"
+   }
+  ],
+  "action": "A letter comes through the hatch; he unfolds it in the ray of light and lifts his head.",
+  "set": "A bare cell, one high barred window, a square of August sun on the wall.",
+  "travel": "North by the road to Paris between two gendarmes.",
+  "lines": [
+   {
+    "fr": "Aimé-Vincent, comte et officier, est enfermé à Paris.",
+    "en": "Aimé-Vincent, count and officer, is locked up in Paris."
+   },
+   {
+    "fr": "Un médecin lui vient en aide : le docteur Guillotin.",
+    "en": "A physician comes to his aid: Doctor Guillotin."
+   },
+   {
+    "fr": "En 1800, il est libre et repart vers la Savoie.",
+    "en": "In 1800 he is free, and sets off again for Savoy."
+   }
+  ],
+  "source": "scripts/films/crayon/recits_c.py : guillotin ; data/family.json : aime-vincent",
+  "certainty": "sûr"
+ },
+ {
+  "id": "aranc-1860",
+  "year": "19 novembre 1860",
+  "yearEn": "19 November 1860",
+  "place": "Aranc",
+  "placeEn": "Aranc",
+  "walker": {
+   "id": "jean-louis",
+   "name": "Jean-Louis de Pingon",
+   "age": "adulte",
+   "sex": "m",
+   "dress": "farmer: dark blue smock, corduroy trousers, clogs, broad black hat, moustache",
+   "mount": "pied"
+  },
+  "others": [
+   {
+    "id": "henriette-brunet",
+    "name": "Claudine Henriette Brunet, sa femme",
+    "age": "jeune",
+    "sex": "f",
+    "dress": "brown wool dress, checked shawl, white cap",
+    "role": "tucks the shawl round the baby"
+   },
+   {
+    "id": "jean-aime",
+    "name": "Jean Aimé, six ans",
+    "age": "enfant",
+    "sex": "m",
+    "dress": "grey smock, wool cap, clogs",
+    "role": "stands on tiptoe to see his brother"
+   },
+   {
+    "id": "jean-julien",
+    "name": "Jean Julien, nouveau-né",
+    "age": "enfant",
+    "sex": "m",
+    "dress": "swaddled in white",
+    "role": "is held down for his brother to see"
+   }
+  ],
+  "action": "Jean-Louis comes in from the field and bends down so that little Jean Aimé can see his newborn brother.",
+  "set": "The same Aranc farmhouse as in 1635, November fog, ploughed earth, crows, warm hearth; on the barn door, carved: A. Pingon, 1798.",
+  "travel": "East from Paris by coach, then on foot up to the plateau he has always come back to.",
+  "lines": [
+   {
+    "fr": "À Aranc, la Révolution a emporté le « de », pas la famille.",
+    "en": "At Aranc, the Revolution took away the “de”, not the family."
+   },
+   {
+    "fr": "Jean-Louis a deux fils : Jean Aimé, puis Jean Julien, qui sera prêtre.",
+    "en": "Jean-Louis has two sons: Jean Aimé, then Jean Julien, who will be a priest."
+   }
+  ],
+  "source": "scripts/films/crayon/recits_c.py : jean-louis, particule, revolution ; data/family.json : jean-louis, jean-julien, jean-aime",
+  "certainty": "sûr"
+ },
+ {
+  "id": "belley-1906",
+  "year": "9 mai 1906",
+  "yearEn": "9 May 1906",
+  "place": "Belley, au tribunal",
+  "placeEn": "Belley, at the courthouse",
+  "walker": {
+   "id": "jean-julien",
+   "name": "L’abbé Jean Julien",
+   "age": "adulte",
+   "sex": "m",
+   "dress": "priest: black cassock with buttons, broad round hat, worn leather bag full of papers",
+   "mount": "pied"
+  },
+  "others": [
+   {
+    "id": null,
+    "name": "un greffier",
+    "age": "vieux",
+    "sex": "m",
+    "dress": "black suit, sleeve protectors, pince-nez",
+    "role": "compares the old register with the new one, and picks up his pen"
+   },
+   {
+    "id": null,
+    "name": "un juge",
+    "age": "adulte",
+    "sex": "m",
+    "dress": "black robe, white bands",
+    "role": "nods"
+   }
+  ],
+  "action": "The priest opens the register of 1789 at the signature and lays his finger on it; the clerk adds the two missing letters.",
+  "set": "A provincial courtroom in May, chestnut trees in flower outside, high windows, dust, stacks of registers.",
+  "travel": "Down from the plateau to Belley on foot, his bag under his arm.",
+  "lines": [
+   {
+    "fr": "L’abbé Jean Julien remonte, acte par acte, jusqu’aux noces de 1789.",
+    "en": "Deed by deed, the priest Jean Julien goes back to the wedding of 1789."
+   },
+   {
+    "fr": "À Belley, le nom retrouve sa particule : de Pingon.",
+    "en": "At Belley, the name regains its particle: de Pingon."
+   }
+  ],
+  "source": "monographie.html#belley-1906 ; scripts/films/crayon/recits_c.py : particule",
+  "certainty": "sûr"
+ },
+ {
+  "id": "lyon-1923",
+  "year": "19 août 1923",
+  "yearEn": "19 August 1923",
+  "place": "Lyon",
+  "placeEn": "Lyon",
+  "walker": {
+   "id": "clement",
+   "name": "Clément de Pingon",
+   "age": "adulte",
+   "sex": "m",
+   "dress": "1920s town dress: light grey suit, waistcoat, soft hat, moustache",
+   "mount": "pied"
+  },
+  "others": [
+   {
+    "id": "marie-jeanne-deloble",
+    "name": "Marie Deloble, sa femme",
+    "age": "jeune",
+    "sex": "f",
+    "dress": "loose cream 1920s dress, short hair, shawl",
+    "role": "holds the newborn girl"
+   },
+   {
+    "id": "pierre-joseph",
+    "name": "Pierre-Joseph, un an",
+    "age": "enfant",
+    "sex": "m",
+    "dress": "white smock, first shoes",
+    "role": "takes a few steps and stacks wooden blocks"
+   },
+   {
+    "id": "colette-marie",
+    "name": "Colette, nouveau-née",
+    "age": "enfant",
+    "sex": "f",
+    "dress": "white blanket",
+    "role": "sleeps"
+   }
+  ],
+  "action": "Clément crouches with open arms; his small son takes a few steps towards him, then goes back to stack one more block.",
+  "set": "A Lyon apartment with tall windows open on the Rhône, August light, a tram bell, bridges.",
+  "travel": "By train from Belley to Lyon: the first railway of the journey.",
+  "lines": [
+   {
+    "fr": "Clément, né à Aranc, a sa famille à Lyon.",
+    "en": "Clément, born at Aranc, has his family in Lyon."
+   },
+   {
+    "fr": "Pierre-Joseph a un an, et Colette vient de naître. Maurice sera leur frère.",
+    "en": "Pierre-Joseph is one, and Colette has just been born. Maurice will join them."
+   }
+  ],
+  "source": "scripts/films/crayon/recits_c.py : clement ; data/family.json : clement, pierre-joseph, colette-marie",
+  "certainty": "sûr"
+ },
+ {
+  "id": "grues-1949",
+  "year": "1949",
+  "yearEn": "1949",
+  "place": "Annecy",
+  "placeEn": "Annecy",
+  "walker": {
+   "id": "pierre-joseph",
+   "name": "Pierre-Joseph de Pingon",
+   "age": "jeune",
+   "sex": "m",
+   "dress": "engineer: white shirt with rolled sleeves, grey trousers, tie loosened, pencil behind the ear",
+   "mount": "pied"
+  },
+  "others": [
+   {
+    "id": null,
+    "name": "un soudeur",
+    "age": "adulte",
+    "sex": "m",
+    "dress": "blue overalls, mask pushed up",
+    "role": "welds the first triangle of the jib"
+   },
+   {
+    "id": null,
+    "name": "un grutier",
+    "age": "jeune",
+    "sex": "m",
+    "dress": "blue overalls, cap",
+    "role": "climbs the mast and waves from the top"
+   }
+  ],
+  "action": "He draws one triangle on the paper; it lifts off the sheet, and becomes the arm of a tower crane rising over the lake.",
+  "set": "A small drawing office above Lake Annecy, lamp, tracing paper; outside, building sites of the post-war years, clear morning.",
+  "travel": "By road from Lyon to Annecy, the wooden blocks becoming a drawing board.",
+  "lines": [
+   {
+    "fr": "À Annecy, Pierre-Joseph ouvre son bureau d’études.",
+    "en": "At Annecy, Pierre-Joseph opens his design office."
+   },
+   {
+    "fr": "Il dessine une grue plus légère, au bras triangulé.",
+    "en": "He draws a lighter crane, with a triangulated jib."
+   },
+   {
+    "fr": "Les grues Pingon iront jusqu’au Brésil et à Moscou.",
+    "en": "Pingon cranes will go as far as Brazil and Moscow."
+   }
+  ],
+  "source": "scripts/integrate_films.py : grues ; scripts/films/crayon/recits_c.py : ingenieur ; data/family.json : pierre-joseph",
+  "certainty": "sûr"
+ },
+ {
+  "id": "cables-1958",
+  "year": "1958",
+  "yearEn": "1958",
+  "place": "Dans la neige, en Savoie",
+  "placeEn": "In the snow, in Savoy",
+  "walker": {
+   "id": "pierre-joseph",
+   "name": "Pierre-Joseph de Pingon",
+   "age": "adulte",
+   "sex": "m",
+   "dress": "dark red ski jumper, ski trousers, leather boots, wool hat",
+   "mount": "pied"
+  },
+  "others": [
+   {
+    "id": "maurice",
+    "name": "Maurice, son frère",
+    "age": "adulte",
+    "sex": "m",
+    "dress": "navy anorak, ski trousers",
+    "role": "throws the lever that starts the cable"
+   },
+   {
+    "id": null,
+    "name": "Marcel Arnaud, ingénieur",
+    "age": "adulte",
+    "sex": "m",
+    "dress": "brown sheepskin jacket, beret",
+    "role": "checks the pylon with a spirit level"
+   },
+   {
+    "id": null,
+    "name": "des skieurs",
+    "age": "jeune",
+    "sex": "f",
+    "dress": "1950s bright jumpers, wooden skis",
+    "role": "sit down on the first chairs and swing up into the clouds"
+   }
+  ],
+  "action": "Maurice throws the lever; the cable tightens, and the first skiers rise past Pierre-Joseph into the cloud.",
+  "set": "Wide white slope, pylons in line, blue shadows, sun breaking through cloud; nearly blank paper again.",
+  "travel": "Up from the lake by a mountain road, then on foot in the snow.",
+  "lines": [
+   {
+    "fr": "Après les grues, les câbles qui montent dans la neige : Transcâble.",
+    "en": "After the cranes, cables climbing through the snow: Transcâble."
+   },
+   {
+    "fr": "Maurice, son frère, dirige l’entreprise.",
+    "en": "His brother Maurice runs the company."
+   },
+   {
+    "fr": "En 1998, Belley donnera à Pierre-Joseph le nom d’une rue.",
+    "en": "In 1998, Belley will name a street after Pierre-Joseph."
+   }
+  ],
+  "source": "scripts/films/crayon/recits_c.py : transcable ; data/family.json : pierre-joseph, maurice",
+  "certainty": "sûr"
+ },
+ {
+  "id": "aujourdhui",
+  "year": "aujourd’hui",
+  "yearEn": "today",
+  "place": "Au bord du lac d’Annecy",
+  "placeEn": "By Lake Annecy",
+  "walker": {
+   "id": null,
+   "name": "la génération d’aujourd’hui",
+   "age": "adulte",
+   "sex": "m",
+   "dress": "plain present-day clothes: dark blue coat, no face shown",
+   "mount": "pied"
+  },
+  "others": [
+   {
+    "id": null,
+    "name": "",
+    "age": "vieux",
+    "sex": "m",
+    "dress": "grey coat, scarf",
+    "role": "seen from behind, makes room for the walker"
+   },
+   {
+    "id": null,
+    "name": "",
+    "age": "adulte",
+    "sex": "f",
+    "dress": "ochre jacket, hair loose in the wind",
+    "role": "seen from behind, puts her hand on the walker’s shoulder"
+   },
+   {
+    "id": null,
+    "name": "",
+    "age": "jeune",
+    "sex": "f",
+    "dress": "green jumper",
+    "role": "seen from behind, sitting on the low wall"
+   },
+   {
+    "id": null,
+    "name": "",
+    "age": "jeune",
+    "sex": "m",
+    "dress": "light shirt",
+    "role": "seen from behind, pointing at something across the lake"
+   },
+   {
+    "id": null,
+    "name": "",
+    "age": "enfant",
+    "sex": "f",
+    "dress": "red cardigan",
+    "role": "runs up last and slips her hand into the walker’s"
+   }
+  ],
+  "action": "The walker stops for the first time, joins the others at the water’s edge, and a child takes the walker’s hand. No one turns round.",
+  "set": "Early morning at the lake, still water, white mist; in the reflection, very faintly, all the earlier walkers stand behind them.",
+  "travel": "Down from the snow on foot, slower and slower, to the shore.",
+  "lines": [
+   {
+    "fr": "Ils vivent à Annecy, à Paris, et ailleurs encore.",
+    "en": "They live in Annecy, in Paris, and in other places too."
+   },
+   {
+    "fr": "Ils portent un nom que d’autres ont porté avant eux.",
+    "en": "They bear a name that others bore before them."
+   },
+   {
+    "fr": "Le chemin continue.",
+    "en": "The road goes on."
+   }
+  ],
+  "source": "scripts/films/crayon/recits_c.py : lac ; scripts/frise/scenes.txt : aujourdhui",
+  "certainty": "sûr"
+ }
+]

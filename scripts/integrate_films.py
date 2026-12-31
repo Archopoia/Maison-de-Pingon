@@ -299,12 +299,12 @@ for p, s in pages.items():
     if TAG not in s:
         at = s.index('<script src="assets/site-ux.js" defer></script>')
         s = s[:at] + TAG + s[at:]
-    s = re.sub(r'assets/site\.css(\?v=[\w-]+)?"', 'assets/site.css?v=20261231-mur"', s)
+    s = re.sub(r'assets/site\.css(\?v=[\w-]+)?"', 'assets/site.css?v=20261231-voyage"', s)
     (ROOT / p).write_text(s)
 for q in ROOT.glob("*.html"):
     if q.name not in pages:
         t = q.read_text()
-        u = re.sub(r'assets/site\.css\?v=[\w-]+"', 'assets/site.css?v=20261231-mur"', t)
+        u = re.sub(r'assets/site\.css\?v=[\w-]+"', 'assets/site.css?v=20261231-voyage"', t)
         if u != t: q.write_text(u)
 MOSA = '<script src="assets/mosaique.js?v=3"></script>\n'  # tout de suite après <body> : l'accueil passe avant la page
 for q in ROOT.glob("*.html"):
