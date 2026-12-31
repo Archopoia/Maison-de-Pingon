@@ -3094,9 +3094,9 @@ figure.film { scroll-margin-top: 5.75rem; }
   --frise-h: 300px;
   --frise-noms: 6px;
   --frise-leg: 66px;
-  background: #d7c5b2;
-  color: #2b2118;
-  border-bottom: 1px solid #bfa98f;
+  background: #fff;
+  color: var(--ink);
+  border-bottom: 1px solid var(--rule);
   min-height: calc(var(--frise-h) + var(--frise-noms) + var(--frise-leg) + 1px);
 }
 .frise[hidden] { display: none; }
@@ -3149,25 +3149,25 @@ figure.film { scroll-margin-top: 5.75rem; }
   white-space: nowrap;
   text-align: center;
   text-decoration: none;
-  color: #2b2118;
+  color: var(--ink);
   font: 600 13px/1.15 var(--font-ui);
   pointer-events: auto;
   border-radius: 3px;
-  text-shadow: 0 0 3px #d7c5b2, 0 0 3px #d7c5b2, 0 0 6px #d7c5b2;
+  text-shadow: 0 0 3px #fff, 0 0 3px #fff, 0 0 6px #fff;
 }
 .frise-noms span, .frise-noms small { display: block; }
 .frise-noms small { font-size: 11px; font-weight: 400; }
 .est-place .frise-noms a { visibility: visible; }
-.frise-noms a.sur-dessin { background: rgba(226, 210, 190, .9); }
+.frise-noms a.sur-dessin { background: rgba(255, 255, 255, .88); }
 .frise-noms a:hover, .frise-noms a:focus-visible { background: var(--azure-deep); color: #fff; text-shadow: none; }
-.frise-noms i { position: absolute; width: 1px; background: rgba(43, 33, 24, .5); }
+.frise-noms i { position: absolute; width: 1px; background: rgba(26, 36, 54, .45); }
 .frise-scene figcaption {
   height: var(--frise-leg);
   margin: 0;
   padding: 0 22px;
   text-align: center;
   font: 400 .92rem/1.32 var(--font-body);
-  color: #2b2118;
+  color: var(--ink);
   overflow: hidden;
   text-wrap: balance;
 }
@@ -3200,9 +3200,10 @@ figure.film { scroll-margin-top: 5.75rem; }
   align-items: center;
   justify-content: center;
   text-align: center;
-  background: radial-gradient(ellipse 62vmin 60vmin at center, rgba(255, 255, 255, .97) 45%, rgba(255, 255, 255, 0) 100%);
+  background: radial-gradient(ellipse 62vmin 60vmin at center, rgba(252, 255, 252, .97) 45%, rgba(252, 255, 252, 0) 100%);
 }
-.accueil-armes img { width: min(46vmin, 520px); height: auto; }
+.accueil-armes img { width: min(46vmin, 520px); height: auto; opacity: 0; transition: opacity .8s ease; }
+.accueil-armes img.est-la { opacity: 1; }
 .accueil-nom {
   margin: 1.2rem 0 0;
   font-family: var(--font-display);
@@ -3246,7 +3247,8 @@ dialog.mosaique::backdrop { background: #fcfffc; }
   aspect-ratio: calc(var(--cols) * 16) / calc(var(--rows) * 9);
   transition: opacity .4s;
 }
-.mosaique-film { display: block; width: 100%; height: 100%; }
+.mosaique-film { display: block; width: 100%; height: 100%; opacity: 0; transition: opacity 1.6s ease; }
+.mosaique-film.est-la { opacity: 1; }
 .mosaique-cases {
   position: absolute;
   inset: 0;

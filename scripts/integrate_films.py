@@ -302,19 +302,20 @@ for p, s in pages.items():
     if TAG not in s:
         at = s.index('<script src="assets/site-ux.js" defer></script>')
         s = s[:at] + TAG + s[at:]
-    s = re.sub(r'assets/site\.css(\?v=[\w-]+)?"', 'assets/site.css?v=20261231-mosaique"', s)
+    s = re.sub(r'assets/site\.css(\?v=[\w-]+)?"', 'assets/site.css?v=20261231-blanc"', s)
     (ROOT / p).write_text(s)
 for q in ROOT.glob("*.html"):
     if q.name not in pages:
         t = q.read_text()
-        u = re.sub(r'assets/site\.css\?v=[\w-]+"', 'assets/site.css?v=20261231-mosaique"', t)
+        u = re.sub(r'assets/site\.css\?v=[\w-]+"', 'assets/site.css?v=20261231-blanc"', t)
         if u != t: q.write_text(u)
-MOSA = '<script src="assets/mosaique.js?v=1"></script>\n'  # tout de suite après <body> : l'accueil passe avant la page
+MOSA = '<script src="assets/mosaique.js?v=2"></script>\n'  # tout de suite après <body> : l'accueil passe avant la page
 for q in ROOT.glob("*.html"):
     t = q.read_text()
     if '<div class="frise"' not in t: continue
     u = re.sub(r'<script src="assets/mosaique\.js[^\n]*\n', "", t)
     u = re.sub(r"<body[^>]*>\n", lambda m: m[0] + MOSA, u, count=1)
+    u = re.sub(r'data-frise="\d+"', 'data-frise="5"', u)
     u = re.sub(r"assets/frise\.js\?v=\d+", "assets/frise.js?v=4", u)
     assert MOSA in u, q.name
     q.write_text(u)

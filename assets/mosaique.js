@@ -1,8 +1,9 @@
 /* La mosaïque : tous les films jouent ensemble (assets/films/mosaique-*.mp4, écrits par scripts/films/mosaique.py).
-   1. À l'arrivée sur le site, derrière les armes : un geste, ou trois secondes, et elle s'efface. Une fois par visite.
+   1. À l'arrivée sur le site, les armes sur fond blanc ; les films chargés, la mosaïque paraît en fondu, reste
+      trois secondes et s'efface. Un geste, à tout moment, fait entrer dans le site. Une fois par visite.
    2. En pleine page, d'un clic sur la frise : chaque case ouvre son film. */
 (function () {
-  const V = "?v=1", F = "assets/films/", KEY = "pingon:accueil";
+  const V = "?v=2", F = "assets/films/", KEY = "pingon:accueil";
   let en = false, T;
   // Ce fichier passe avant i18n.js : la langue se lit au moment d'ouvrir.
   const langue = () => {
@@ -26,12 +27,23 @@
     v.setAttribute("muted", "");
     v.setAttribute("aria-hidden", "true");
     v.tabIndex = -1;
-    v.poster = nom + ".jpg" + V;
-    if (!calm.matches) {
+    v.preload = "auto";
+    // « v.pret » : la vidéo est assez chargée pour jouer sans s'arrêter ; elle sort alors du blanc.
+    v.pret = new Promise((ok) => {
+      const la = () => { v.classList.add("est-la"); ok(); };
+      const image = () => {
+        v.poster = nom + ".jpg" + V;
+        const i = new Image();
+        i.onload = i.onerror = la;
+        i.src = v.poster;
+      };
+      if (calm.matches) return image();
+      v.addEventListener("canplaythrough", () => { v.play().then(la, image); }, { once: true });
+      v.addEventListener("error", image, { once: true });
       v.src = nom + ".mp4" + V;
-      const p = v.play();
-      if (p) p.catch(() => {});
-    }
+      // Certains téléphones ne chargent rien avant la demande de lecture, ou la refusent (économie d'énergie).
+      v.play().catch((e) => { if (e.name === "NotAllowedError") image(); });
+    });
     return v;
   }
   const drop = (v) => { v.pause(); v.removeAttribute("src"); v.load(); };
@@ -46,6 +58,7 @@
     const v = wall();
     const mid = el("div", "accueil-armes");
     const img = el("img");
+    img.onload = () => img.classList.add("est-la");
     img.src = "pieces/aesthetics/armes-pingon-accueil.webp";
     img.alt = "";
     img.width = 760;
@@ -67,11 +80,10 @@
       }, 1100);
     };
     acts.forEach((n) => window.addEventListener(n, leave, { capture: true, passive: true }));
-    // Trois secondes à partir du moment où l'image est là ; jamais plus de cinq en tout.
-    timer = setTimeout(leave, 5000);
-    const poster = new Image();
-    poster.onload = () => { if (!gone) { clearTimeout(timer); timer = setTimeout(leave, 3000); } };
-    poster.src = v.poster;
+    // Trois secondes à partir du moment où tous les films sont là (le fondu compris dans l'attente, en plus).
+    v.pret.then(() => { if (!gone) { clearTimeout(timer); timer = setTimeout(leave, 1600 + 3000); } });
+    // Garde-fou : si le réseau ne répond pas, le site s'ouvre quand même.
+    timer = setTimeout(leave, 25000);
   }
   welcome();
 

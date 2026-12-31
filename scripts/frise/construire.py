@@ -6,8 +6,9 @@ et un dossier de dessins 1536 x 864 nommés CLÉ.png. Usage : python3 scripts/fr
 """
 import json,re,sys,pathlib,cv2,numpy as np,os,subprocess
 ICI=pathlib.Path(__file__).resolve().parent;R=str(ICI.parents[1])+'/';SRC=sys.argv[1] if len(sys.argv)>1 else None;O=R+'assets/frise/';os.makedirs(O,exist_ok=True)
+TMP=f'/tmp/frise-{os.getpid()}.png'
 P={p['id']:p for p in json.load(open(R+'data/family.json'))['people']};pos={l.split()[0]:[tuple(map(float,a.split(','))) for a in l.split()[1:]] for l in open(ICI/'tetes.txt') if l.strip()}
-T=np.array([178,197,215],np.float32) # papier #d7c5b2
+T=np.array([255,255,255],np.float32)*1.012 # papier blanc, comme les films
 yr=lambda s:(re.fullmatch(r'(\d{4})(?:-\d\d(?:-\d\d)?)?',s or '') or [None,None])[1]
 living={'jean-1952','pierre-1952','pascal','pierre-1992','hugues','julia-pierre','anne-pierre','laureline','louis-jean','charles-jean','claude-pj','yannick-micheline'}
 def date(p):
@@ -31,8 +32,8 @@ for l in open(ICI/'scenes.txt'):
         o=im/((c[0]*(1-X)+c[1]*X)*(1-Y)+(c[2]*(1-X)+c[3]*X)*Y)
         e=np.minimum(X,1-X)/.045;a=np.clip(e,0,1);a=a*a*(3-2*a);v=np.clip(np.minimum(Y,1-Y)/.035,0,1);a=a*v;o=1+(o-1)*1.22*a
         o=np.clip(o*T,0,255).astype(np.uint8)
-        cv2.imwrite('/tmp/frise.png',o)
-        for W,q in((1280,80),(720,76)):subprocess.run(['ffmpeg','-v','error','-y','-i','/tmp/frise.png','-vf',f'scale={W}:-2:flags=area','-c:v','libwebp','-quality',str(q),f'{O}{k}-{W}.webp'],check=True)
+        cv2.imwrite(TMP,o)
+        for W,q in((1280,80),(720,76)):subprocess.run(['ffmpeg','-v','error','-y','-i',TMP,'-vf',f'scale={W}:-2:flags=area','-c:v','libwebp','-quality',str(q),f'{O}{k}-{W}.webp'],check=True)
     g=[]
     for i,(x,y) in zip(ids,pos[k]):
         n=fix.get(i,P[i]['given']);q=[i,n,date(P[i]),x,y]
