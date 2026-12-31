@@ -75,7 +75,8 @@ Recherche plein texte dans Internet Archive, le même jour : « Pingones », « 
   - L'évêque de Hildesheim, présent en 1221, 1227 et 1230, fait tenir les quatre actes ensemble. L'identité avec le prévôt Henri de Bingen (Mayence, 26 février 1226) est une proposition de Heinemann, 1895, p. 20.
 - **Ce n'est pas Henry d'Aix** : clerc d'un côté, marié en 1239 et testateur en 1253 de l'autre. Rencontre de nom et d'années.
 - **Laïcs « de Pinguia »** : Walbert avoué 1148 ; Reginbodo père et fils, chevaliers, 1181, puis 1209 et 1213 ; Dragebodo, Embricho et leur neveu Henri, 1186-1189 (Darmstadt A 2 n° 17, Hippchen). En 1213, deux chanoines Henri à la fois : *Heinricus Rufus* et *Heinricus Suidelgart* ; l'un des deux peut être celui de 1221. 1148 et 1181 : lus en extrait, dans des ouvrages du XIXe siècle.
-- Plus tard, sans fiche : Mathias 1249, Diele 1312, Emelricus, Balthazar 1481. Surnom de ville, familles diverses.
+- Avec fiche depuis : Gérard avoué 1213, Gerlach écoutète 1209-1213, Arnold le Roux, Henri le Roux et Henri Suidelgart 1213, Mathias de Cologne 1249, Gérard dit l’Avoué et Gertrude 1256. Branche « Bingen » de l’arbre, sans filiation avec la maison.
+- Plus tard, sans fiche : Diele 1312, Emelricus, Balthazar 1481. Surnom de ville, familles diverses.
 - **« Pingones », « Pinguonis », « Bingonis »** : aucun porteur médiéval. Les réponses sont des coquilles de lecture (*Ringonis* chez Saxo, *Hugone* chez Migne), les Pinzón d'Espagne ou des mots modernes.
 - « D. de Pingonio militem » (Histoire de Languedoc) : Jean de Picquigny, vidame d'Amiens. À ne pas relier.
 - *Pinguis* (Bernard, Étienne, Guy, Ponce, en Bourgogne et en Lyonnais) : « le Gros », autre surnom.

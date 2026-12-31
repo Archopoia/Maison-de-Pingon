@@ -46,6 +46,8 @@
     "arret": { dash: "", color: "#8f7328", width: 3.1, label: "" },
     tradition: { dash: "1.2 3.4", color: "#1e3d6e", width: 1.8, label: "" },
     "collige": { dash: "1.2 3.4", color: "#1e3d6e", width: 1.8, label: "" },
+    /* Same name or same office, no kinship stated. */
+    rapprochement: { dash: "1.2 3.4", color: "#7a6a3a", width: 1.8, label: "" },
     // Non-filiation ties (distinct width / colour / dash from filiation & marriage).
     /* A branch hands its arms or lands to another branch of the house. */
     transmission: { dash: "", color: "#b0302a", width: 4.4, label: "" },
@@ -66,6 +68,7 @@
     "arret": "Arrêt de 1779",
     tradition: "Tradition familiale",
     "collige": "Sources familiales",
+    rapprochement: "Rapprochement",
     transmission: "Transmission",
     reconnaissance: "Reconnaissance",
     donation: "Donation",
@@ -125,7 +128,7 @@
    * The house stays one band so the spine keeps a single row when the branch name changes.
    */
   const SWIM_BANDS = [
-    { id: "begnins", label: "Begnins et Bingen", color: "#4a6741", branches: ["binningi-begnins", "bingen-pinguia"] },
+    { id: "begnins", label: "Begnins", color: "#4a6741", branches: ["binningi-begnins"] },
     {
       id: "begon",
       label: "Bégon",
@@ -145,6 +148,7 @@
         "piemont-pinzonus",
       ],
     },
+    { id: "bingen", label: "Bingen", color: "#7a6a3a", branches: ["bingen-pinguia"] },
     {
       id: "maison",
       label: "Maison de Pingon",
@@ -155,7 +159,8 @@
   ];
 
   const FILTER_GROUPS = [
-    { id: "begnins", label: "Begnins et Bingen", branches: ["binningi-begnins", "bingen-pinguia"] },
+    { id: "begnins", label: "Begnins", branches: ["binningi-begnins"] },
+    { id: "bingen", label: "Bingen", branches: ["bingen-pinguia"] },
     {
       id: "begon",
       label: "Bégon",
@@ -188,7 +193,7 @@
   ];
 
   /** Name parallels start dimmed; the house chips start lit. */
-  const DEFAULT_OFF_GROUPS = new Set(["begnins", "begon", "picon", "pignone"]);
+  const DEFAULT_OFF_GROUPS = new Set(["begnins", "bingen", "begon", "picon", "pignone"]);
 
   /** Cadet branch written on the Cusy memoir, folios 183r and 183v. */
   const CUSY_MEMOIR_IDS = [
@@ -2202,7 +2207,8 @@ if (!hit || !hit.href) return label;
     if (branch === "aranc") return "aranc";
     if (branch === "collateral") return "collateral";
     if (branch === "dole") return "dole";
-    if (branch === "binningi-begnins" || branch === "bingen-pinguia") return "begnins";
+    if (branch === "binningi-begnins") return "begnins";
+    if (branch === "bingen-pinguia") return "bingen";
     if (branch.indexOf("begon") === 0 || branch === "forstemann-attestations") return "begon";
     if (branch === "pignone-del-carretto") return "pignone";
     if (
@@ -3211,6 +3217,14 @@ if (!hit || !hit.href) return label;
       const res = await fetch("data/family.json", { cache: "no-store" });
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       data = await res.json();
+      if (inEnglish()) {
+        (data.bridges || []).forEach((bridge) => {
+          ["label", "source", "edgeLabel"].forEach((field) => {
+            const text = bridge[field] && PingonI18n.bridge(bridge.id, field);
+            if (text) bridge[field] = text;
+          });
+        });
+      }
       byId = Object.fromEntries(data.people.map((p) => [p.id, p]));
       try {
         const pres = await fetch("data/passages.json", { cache: "no-store" });

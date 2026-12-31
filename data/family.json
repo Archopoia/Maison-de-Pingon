@@ -145,9 +145,9 @@
     },
     {
       "id": "bingen-pinguia",
-      "label": "Bingen, Pinguia, et le Pingonis de 1064",
+      "label": "Bingen et Pinguia, sur le Rhin",
       "color": "#7a6a3a",
-      "note": "Sur le Rhin, les chartes écrivent la ville de Bingen Pinge en 821, Pinguia en 983. En 1064, un témoin d’Alsace s’appelle Rozelino Pingonis. Ces formes en Ping- enrichissent l’arbre du nom ; aucune filiation ne les relie à la maison."
+      "note": "De 1064 à 1256, des témoins, des chevaliers, des avoués et des chanoines portent un nom en Ping-, celui de la ville de Bingen que les chartes écrivent Pinguia. C’est une branche du nom, tracée à part ; aucune filiation ne la relie à la maison."
     },
     {
       "id": "begon-paris",
@@ -29677,6 +29677,277 @@
         "magister Henricus"
       ],
       "arms": []
+    },
+    {
+      "id": "gerard-avoue-bingen-1213",
+      "given": "Gérard",
+      "family": "Pinguia",
+      "particle": "de",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "témoin le 16 avril 1213",
+      "layoutYear": 1213,
+      "place": "Bingen",
+      "sex": "M",
+      "branch": "bingen-pinguia",
+      "occupation": "Chevalier, avoué de Bingen",
+      "summary": "Le 16 avril 1213, les moines de Saint-Alban de Mayence vendent au couvent du Rupertsberg, celui de sainte Hildegarde, une vigne nommée « Ad Ferrum ». Parmi les chevaliers témoins vient « Gerhardus aduocatus », Gérard, l’avoué de Bingen, qui tient la charge que Walbert portait en 1148. L’acte ne dit pas s’ils étaient parents.",
+      "tags": [
+        "1213",
+        "Bingen",
+        "chevalier"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Hippchen, régestes du fonds de Bingen, Archives d’État de Darmstadt, A 2 n° 17",
+          "url": "https://regionalgeschichte.net/fileadmin/Rheinhessenportal/Teilnehmer/hg-bingen/Hippchen-Staatsarchiv_Darmstadt-Regesten.pdf"
+        }
+      ],
+      "parentLinks": [],
+      "aliases": [
+        "Gerhardus aduocatus"
+      ],
+      "arms": []
+    },
+    {
+      "id": "gerlach-ecoutete-bingen-1209",
+      "given": "Gerlach",
+      "family": "Pinguia",
+      "particle": "de",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "écoutète de Bingen, 1209–1213",
+      "layoutYear": 1209,
+      "place": "Bingen",
+      "sex": "M",
+      "branch": "bingen-pinguia",
+      "occupation": "Chevalier, écoutète de Bingen",
+      "summary": "Gerlach est « scultetus in Pinguia », l’écoutète, l’officier qui préside la justice de la ville. Il est témoin de l’archevêque de Mayence le 1er avril 1209, à côté de Reginbodo de Bingen. En 1213, il paraît parmi les chevaliers avec son gendre, qui s’appelle Gerlach comme lui.",
+      "tags": [
+        "1209",
+        "1213",
+        "Bingen",
+        "chevalier"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Hippchen, régestes du fonds de Bingen, Archives d’État de Darmstadt, A 2 n° 17",
+          "url": "https://regionalgeschichte.net/fileadmin/Rheinhessenportal/Teilnehmer/hg-bingen/Hippchen-Staatsarchiv_Darmstadt-Regesten.pdf"
+        }
+      ],
+      "parentLinks": [],
+      "aliases": [
+        "Gerlacus scultetus"
+      ],
+      "arms": []
+    },
+    {
+      "id": "arnold-roux-bingen-1213",
+      "given": "Arnold le Roux",
+      "family": "Pinguia",
+      "particle": "de",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "témoin le 16 avril 1213",
+      "layoutYear": 1213,
+      "place": "Bingen",
+      "sex": "M",
+      "branch": "bingen-pinguia",
+      "occupation": "Chevalier de Bingen",
+      "summary": "Le 16 avril 1213, les moines de Saint-Alban de Mayence vendent au couvent du Rupertsberg, celui de sainte Hildegarde, une vigne nommée « Ad Ferrum ». « Arnoldus Rufus », Arnold le Roux, ferme la liste des chevaliers de Bingen qui en sont témoins.",
+      "tags": [
+        "1213",
+        "Bingen",
+        "chevalier"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Hippchen, régestes du fonds de Bingen, Archives d’État de Darmstadt, A 2 n° 17",
+          "url": "https://regionalgeschichte.net/fileadmin/Rheinhessenportal/Teilnehmer/hg-bingen/Hippchen-Staatsarchiv_Darmstadt-Regesten.pdf"
+        }
+      ],
+      "parentLinks": [],
+      "aliases": [
+        "Arnoldus Rufus de Pinguia"
+      ],
+      "arms": []
+    },
+    {
+      "id": "henri-roux-bingen-1213",
+      "given": "Henri le Roux",
+      "family": "",
+      "particle": "",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "témoin le 16 avril 1213",
+      "layoutYear": 1213,
+      "place": "Bingen",
+      "sex": "M",
+      "branch": "bingen-pinguia",
+      "occupation": "Chanoine de Bingen",
+      "summary": "Le 16 avril 1213, les moines de Saint-Alban de Mayence vendent au couvent du Rupertsberg, celui de sainte Hildegarde, une vigne nommée « Ad Ferrum ». Quatre chanoines de Bingen sont témoins, et deux s’appellent Henri. L’un est « Heinricus Rufus ». Huit ans plus tard, le pape écrit à ce même chapitre au sujet d’un chanoine Henri, le futur maître Henri de Bingen : ce peut être l’un de ces deux hommes, sans que l’acte le dise.",
+      "tags": [
+        "1213",
+        "Bingen"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Hippchen, régestes du fonds de Bingen, Archives d’État de Darmstadt, A 2 n° 17",
+          "url": "https://regionalgeschichte.net/fileadmin/Rheinhessenportal/Teilnehmer/hg-bingen/Hippchen-Staatsarchiv_Darmstadt-Regesten.pdf"
+        }
+      ],
+      "parentLinks": [],
+      "aliases": [
+        "Heinricus Rufus"
+      ],
+      "arms": []
+    },
+    {
+      "id": "henri-suidelgart-bingen-1213",
+      "given": "Henri Suidelgart",
+      "family": "",
+      "particle": "",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "témoin le 16 avril 1213",
+      "layoutYear": 1213,
+      "place": "Bingen",
+      "sex": "M",
+      "branch": "bingen-pinguia",
+      "occupation": "Chanoine de Bingen",
+      "summary": "Le 16 avril 1213, les moines de Saint-Alban de Mayence vendent au couvent du Rupertsberg, celui de sainte Hildegarde, une vigne nommée « Ad Ferrum ». Quatre chanoines de Bingen sont témoins, et deux s’appellent Henri. L’un est « Heinricus Suidelgart ». Huit ans plus tard, le pape écrit à ce même chapitre au sujet d’un chanoine Henri, le futur maître Henri de Bingen : ce peut être l’un de ces deux hommes, sans que l’acte le dise.",
+      "tags": [
+        "1213",
+        "Bingen"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Hippchen, régestes du fonds de Bingen, Archives d’État de Darmstadt, A 2 n° 17",
+          "url": "https://regionalgeschichte.net/fileadmin/Rheinhessenportal/Teilnehmer/hg-bingen/Hippchen-Staatsarchiv_Darmstadt-Regesten.pdf"
+        }
+      ],
+      "parentLinks": [],
+      "aliases": [
+        "Heinricus Suidelgart"
+      ],
+      "arms": []
+    },
+    {
+      "id": "gerard-vogt-bingen-1256",
+      "given": "Gérard",
+      "family": "Pinguia",
+      "particle": "de",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "8 novembre 1256",
+      "layoutYear": 1256,
+      "place": "Bingen",
+      "sex": "M",
+      "branch": "bingen-pinguia",
+      "occupation": "Dit l’Avoué, de Bingen",
+      "summary": "« Gerhardus dictus Aduocatus de Pinguia », Gérard dit l’Avoué, avait longtemps tourmenté les moines d’Eberbach, « contre la justice et sans raison », avoue-t-il lui-même. Le 8 novembre 1256, pour le salut de son âme et de celle de sa femme Gertrude, il leur donne des maisons qu’il a dans Bingen, avec leurs rentes en deniers et en chapons, et met son sceau à l’acte.\n\nSon surnom est celui de la charge qu’un autre Gérard tenait en 1213. Peut-être est-il son héritier ; l’acte ne le dit pas.",
+      "tags": [
+        "1256",
+        "Bingen"
+      ],
+      "parents": [],
+      "spouses": [
+        "gertrude-bingen-1256"
+      ],
+      "children": [],
+      "sources": [
+        {
+          "label": "Hippchen, régestes du fonds de Bingen, Archives d’État de Darmstadt, A 2 n° 17",
+          "url": "https://regionalgeschichte.net/fileadmin/Rheinhessenportal/Teilnehmer/hg-bingen/Hippchen-Staatsarchiv_Darmstadt-Regesten.pdf"
+        }
+      ],
+      "parentLinks": [],
+      "aliases": [
+        "Gerhardus dictus Aduocatus de Pinguia"
+      ],
+      "arms": []
+    },
+    {
+      "id": "gertrude-bingen-1256",
+      "given": "Gertrude",
+      "family": "",
+      "particle": "",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "8 novembre 1256",
+      "layoutYear": 1256,
+      "place": "Bingen",
+      "sex": "F",
+      "branch": "bingen-pinguia",
+      "occupation": "Épouse de Gérard dit l’Avoué",
+      "summary": "Gertrude consent, le 8 novembre 1256, au don que son mari Gérard fait aux moines d’Eberbach. Les deux époux gardent leur vie durant la rente des maisons.",
+      "tags": [
+        "1256",
+        "Bingen"
+      ],
+      "parents": [],
+      "spouses": [
+        "gerard-vogt-bingen-1256"
+      ],
+      "children": [],
+      "sources": [
+        {
+          "label": "Hippchen, régestes du fonds de Bingen, Archives d’État de Darmstadt, A 2 n° 17",
+          "url": "https://regionalgeschichte.net/fileadmin/Rheinhessenportal/Teilnehmer/hg-bingen/Hippchen-Staatsarchiv_Darmstadt-Regesten.pdf"
+        }
+      ],
+      "parentLinks": [],
+      "aliases": [],
+      "arms": []
+    },
+    {
+      "id": "mathias-pinguia-1249",
+      "given": "Mathias",
+      "family": "Pinguia",
+      "particle": "de",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "bourgeois de Cologne, 1249",
+      "layoutYear": 1249,
+      "place": "Bingen",
+      "sex": "M",
+      "branch": "bingen-pinguia",
+      "occupation": "Bourgeois de Cologne",
+      "summary": "En 1249, Mathias, « dictus de Pinguia », est bourgeois de Cologne et possède un domaine à Windesheim. Le nom de Bingen a descendu le Rhin avec lui et, loin de la ville, il est devenu le nom d’un homme.",
+      "tags": [
+        "1249",
+        "Bingen",
+        "Cologne"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Beurkundeter Inhalt der fürstlichen Salm…, 1773, acte de 1249",
+          "url": "https://archive.org/details/10323613bsb"
+        }
+      ],
+      "parentLinks": [],
+      "aliases": [
+        "Mathias dictus de Pinguia"
+      ],
+      "arms": []
     }
   ],
   "focusLine": [
@@ -32731,6 +33002,90 @@
       "status": "acte",
       "edgeLabel": "1E2328",
       "source": "Le testament de 1424, conservé sous la cote 1E2328, fait un legs à Pierre, neveu de François. L’arrêt de 1779 cite ce legs."
+    },
+    {
+      "id": "pont-rozelino-henry",
+      "kind": "continuite",
+      "label": "Rozelino Pingonis et Henry d’Aix",
+      "from": "rozelino-pingonis-1064",
+      "to": "henry-aix-1225",
+      "status": "rapprochement",
+      "layoutYear": 1225,
+      "source": "Pingonis en 1064, Pingon à Aix : parallèle de nom, filiation non établie.",
+      "insert": false,
+      "edge": true,
+      "edgeLabel": "Pingonis",
+      "reach": true
+    },
+    {
+      "id": "pont-maitre-henri-henry",
+      "kind": "continuite",
+      "label": "Maître Henri de Bingen et Henry d’Aix",
+      "from": "maitre-henri-bingen-1221",
+      "to": "henry-aix-1225",
+      "status": "rapprochement",
+      "layoutYear": 1225,
+      "source": "Deux hommes du même prénom, au nom en Ping-, dans les mêmes années : 1221–1230 et 1225. Aucun acte ne les relie.",
+      "insert": false,
+      "edge": true,
+      "edgeLabel": "mêmes années",
+      "reach": true
+    },
+    {
+      "id": "lien-dragebodo-embricho",
+      "kind": "kinship",
+      "label": "Dragebodo et son frère Embricho",
+      "from": "dragebodo-bingen-1187",
+      "to": "embricho-bingen-1187",
+      "status": "acte",
+      "layoutYear": 1187,
+      "source": "« Dragebodo et frater eius Embricho », 1186–1189.",
+      "insert": false,
+      "edge": true,
+      "edgeLabel": "frères",
+      "reach": true
+    },
+    {
+      "id": "lien-embricho-henri",
+      "kind": "kinship",
+      "label": "Henri, neveu de Dragebodo et d’Embricho",
+      "from": "embricho-bingen-1187",
+      "to": "henri-neveu-bingen-1187",
+      "status": "acte",
+      "layoutYear": 1189,
+      "source": "« Henricus nepos eorundem », 1186–1189.",
+      "insert": false,
+      "edge": true,
+      "edgeLabel": "neveu",
+      "reach": true
+    },
+    {
+      "id": "lien-walbert-gerard",
+      "kind": "continuite",
+      "label": "Les avoués de Bingen",
+      "from": "walbert-avoue-bingen-1148",
+      "to": "gerard-avoue-bingen-1213",
+      "status": "rapprochement",
+      "layoutYear": 1213,
+      "source": "Même charge d’avoué de Bingen, en 1148 et en 1213. Leur parenté n’est pas dite.",
+      "insert": false,
+      "edge": true,
+      "edgeLabel": "même charge",
+      "reach": true
+    },
+    {
+      "id": "lien-gerard-gerard",
+      "kind": "continuite",
+      "label": "Gérard l’avoué et Gérard dit l’Avoué",
+      "from": "gerard-avoue-bingen-1213",
+      "to": "gerard-vogt-bingen-1256",
+      "status": "rapprochement",
+      "layoutYear": 1256,
+      "source": "Même prénom et même surnom, en 1213 et en 1256. Leur parenté n’est pas dite.",
+      "insert": false,
+      "edge": true,
+      "edgeLabel": "même nom",
+      "reach": true
     }
   ],
   "armsCatalog": {

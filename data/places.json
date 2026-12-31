@@ -2,7 +2,7 @@
   "meta": {
     "title": "Lieux de la carte",
     "updated": "2026-12-24",
-    "people": 714,
+    "people": 722,
     "nameTree": 134,
     "unsupportedPeople": [],
     "unsupportedNameTree": [],
@@ -9088,6 +9088,86 @@
       "reason": "place : Bingen"
     },
     "maitre-henri-bingen-1221": {
+      "placeKey": "bingen",
+      "label": "Bingen",
+      "labelEn": "Bingen",
+      "lat": 49.9668,
+      "lon": 7.895,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Bingen"
+    },
+    "gerard-avoue-bingen-1213": {
+      "placeKey": "bingen",
+      "label": "Bingen",
+      "labelEn": "Bingen",
+      "lat": 49.9668,
+      "lon": 7.895,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Bingen"
+    },
+    "gerlach-ecoutete-bingen-1209": {
+      "placeKey": "bingen",
+      "label": "Bingen",
+      "labelEn": "Bingen",
+      "lat": 49.9668,
+      "lon": 7.895,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Bingen"
+    },
+    "arnold-roux-bingen-1213": {
+      "placeKey": "bingen",
+      "label": "Bingen",
+      "labelEn": "Bingen",
+      "lat": 49.9668,
+      "lon": 7.895,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Bingen"
+    },
+    "henri-roux-bingen-1213": {
+      "placeKey": "bingen",
+      "label": "Bingen",
+      "labelEn": "Bingen",
+      "lat": 49.9668,
+      "lon": 7.895,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Bingen"
+    },
+    "henri-suidelgart-bingen-1213": {
+      "placeKey": "bingen",
+      "label": "Bingen",
+      "labelEn": "Bingen",
+      "lat": 49.9668,
+      "lon": 7.895,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Bingen"
+    },
+    "gerard-vogt-bingen-1256": {
+      "placeKey": "bingen",
+      "label": "Bingen",
+      "labelEn": "Bingen",
+      "lat": 49.9668,
+      "lon": 7.895,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Bingen"
+    },
+    "gertrude-bingen-1256": {
+      "placeKey": "bingen",
+      "label": "Bingen",
+      "labelEn": "Bingen",
+      "lat": 49.9668,
+      "lon": 7.895,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Bingen"
+    },
+    "mathias-pinguia-1249": {
       "placeKey": "bingen",
       "label": "Bingen",
       "labelEn": "Bingen",

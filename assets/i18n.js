@@ -51,6 +51,11 @@
     return (row && row[field]) || "";
   }
 
+  function bridge(id, field) {
+    const row = (peopleMap._bridges || {})[id];
+    return (row && row[field]) || "";
+  }
+
   function group(id, field) {
     const row = (peopleMap._groups || {})[id];
     return (row && row[field]) || "";
@@ -198,7 +203,7 @@
     ready,
     tr,
     person,
-    branch,
+    branch, bridge,
     group,
     norm,
     apply,
