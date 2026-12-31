@@ -150,3 +150,10 @@ Top left: a small French provincial courtroom in 1906 with wooden benches: three
 Top right: same scene, the presiding judge has raised his hand to give his ruling, the priest has closed his eyes with a smile and presses his hat to his heart.
 Bottom left: a village registry office: a clerk with a moustache writes with a steel pen in the margin of a large register, the priest stands beside him looking on; a window opens on wooded mountains.
 Bottom right: same scene, the clerk blots the page and turns the register towards the priest, who lays his hand on it; swallows fly past the window.
+
+## aixD
+
+Top left: Aix-en-Provence, February 1448, a walled garden with almond trees in blossom outside the city: a man of sixty in a long dark scholar's gown and cap stands among his vegetable beds with a key in his hand.
+Top right: same scene, a royal treasurer in a red gown with a purse and an account book has come in through the gate, and the man in the dark gown bows to him.
+Bottom left: the treasurer counts gold coins onto a stone bench, a clerk writes in the account book, faint grey illegible lines.
+Bottom right: same garden later, the wall is down and gardeners plant young trees in a wide royal garden; the man in the dark gown watches with a smile beside an elderly king in a plain fur-trimmed coat.

@@ -125,7 +125,7 @@
    * The house stays one band so the spine keeps a single row when the branch name changes.
    */
   const SWIM_BANDS = [
-    { id: "begnins", label: "Begnins", color: "#4a6741", branches: ["binningi-begnins"] },
+    { id: "begnins", label: "Begnins et Bingen", color: "#4a6741", branches: ["binningi-begnins", "bingen-pinguia"] },
     {
       id: "begon",
       label: "Bégon",
@@ -155,7 +155,7 @@
   ];
 
   const FILTER_GROUPS = [
-    { id: "begnins", label: "Begnins", branches: ["binningi-begnins"] },
+    { id: "begnins", label: "Begnins et Bingen", branches: ["binningi-begnins", "bingen-pinguia"] },
     {
       id: "begon",
       label: "Bégon",
@@ -2202,7 +2202,7 @@ if (!hit || !hit.href) return label;
     if (branch === "aranc") return "aranc";
     if (branch === "collateral") return "collateral";
     if (branch === "dole") return "dole";
-    if (branch === "binningi-begnins") return "begnins";
+    if (branch === "binningi-begnins" || branch === "bingen-pinguia") return "begnins";
     if (branch.indexOf("begon") === 0 || branch === "forstemann-attestations") return "begon";
     if (branch === "pignone-del-carretto") return "pignone";
     if (

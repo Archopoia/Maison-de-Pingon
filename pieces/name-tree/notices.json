@@ -23,6 +23,18 @@
     },
     "href": "chapitres.html#begnins-binningi"
   },
+  "branch-bingen": {
+    "kind": "branch",
+    "title": {
+      "fr": "Sur le Rhin : Bingen / Pinguia",
+      "en": "On the Rhine: Bingen / Pinguia"
+    },
+    "summary": {
+      "fr": "Cette bande réunit les formes en Ping- du Rhin : la ville de Bingen, écrite Pinge et Pinguia, ceux qui en portent le nom, et le témoin Rozelino Pingonis de 1064. Elle éclaire le nom, sans filiation vers la maison.",
+      "en": "This band gathers the Ping- forms of the Rhine: the town of Bingen, written Pinge and Pinguia, those who bear its name, and the witness Rozelino Pingonis of 1064. It sheds light on the name, with no filiation toward the house."
+    },
+    "href": "chapitres.html#bingen"
+  },
   "branch-rouergate": {
     "kind": "branch",
     "title": {
@@ -486,8 +498,8 @@
       "en": "de Pigono"
     },
     "summary": {
-      "fr": "De Pigono est la forme latine aixoise que portent Adelasia, Bermond, Blacas et Jean. Artefeuil l’écrit « de Pigono or Pingon ».",
-      "en": "De Pigono is the Aix Latin form borne by Adelasia, Bermond, Blacas and Jean. Artefeuil writes “de Pigono or Pingon”."
+      "fr": "De Pigono est la forme latine aixoise que portent Adelasia, Bermond, Blacas, Pierre le notaire et Jean. Noël Coulet y voit « une vieille lignée aixoise, noble à l’origine ». Artefeuil l’écrit « de Pigono or Pingon ».",
+      "en": "De Pigono is the Aix Latin form borne by Adelasia, Bermond, Blacas, Pierre the notary and Jean. Noël Coulet sees there “an old lineage of Aix, noble in origin”. Artefeuil writes “de Pigono or Pingon”."
     },
     "href": "chapitres.html#aix-xiiie"
   },
@@ -670,6 +682,66 @@
       "en": "The registers of Aranc write pigoz; Depingon also appears. These are local spellings of Pingon, not a second house name."
     },
     "href": "monographie.html#aranc"
+  },
+  "rozelino": {
+    "kind": "person",
+    "title": {
+      "fr": "Rozelino Pingonis (1064)",
+      "en": "Rozelino Pingonis (1064)"
+    },
+    "summary": {
+      "fr": "Le 2 mai 1064, près de l’abbaye d’Andlau, en Alsace, « Rozelino Pingonis » est témoin d’un acte de l’archevêque de Mayence. On y lit Rozelin, fils ou homme de Pingo, ou un homme de Bingen. C’est la plus ancienne écriture connue de Pingonis. La parenté avec la maison n’est pas dite.",
+      "en": "On 2 May 1064, near the abbey of Andlau, in Alsace, “Rozelino Pingonis” witnesses an act of the archbishop of Mainz. One may read Rozelin, son or man of Pingo, or a man of Bingen. It is the oldest known writing of Pingonis. Kinship with the house is not stated."
+    },
+    "href": "arbre.html#rozelino-pingonis-1064"
+  },
+  "de-pinguia": {
+    "kind": "person",
+    "title": {
+      "fr": "de Pinguia (Hildegarde)",
+      "en": "de Pinguia (Hildegard)"
+    },
+    "summary": {
+      "fr": "De Pinguia veut dire « de Bingen ». Le prévôt Henri le porte en 1123 ; sainte Hildegarde, abbesse au Rupertsberg, est la plus illustre de ces porteurs du nom.",
+      "en": "De Pinguia means “of Bingen”. The provost Henry bears it in 1123; Saint Hildegard, abbess on the Rupertsberg, is the most illustrious of these bearers of the name."
+    },
+    "href": "arbre.html#hildegarde-bingen"
+  },
+  "pinguins": {
+    "kind": "person",
+    "title": {
+      "fr": "Pinguins (Vienne 1234)",
+      "en": "Pinguins (Vienne 1234)"
+    },
+    "summary": {
+      "fr": "Jean Pinguins fait son testament à Vienne, sur le Rhône, le 26 octobre 1234. C’est la forme en Ping- la plus proche des premiers actes d’Aix. La parenté n’est pas dite.",
+      "en": "Jean Pinguins makes his will at Vienne, on the Rhône, on 26 October 1234. It is the form in Ping- closest to the first acts of Aix. Kinship is not stated."
+    },
+    "href": "arbre.html#jean-pinguins-vienne-1234"
+  },
+  "pinge": {
+    "kind": "place",
+    "title": {
+      "fr": "Bingen : Pinge (821)",
+      "en": "Bingen: Pinge (821)"
+    },
+    "summary": {
+      "fr": "Bingen, sur le Rhin, est le Bingium des Romains. Les chartes l’écrivent Pinger marca en 757, Pinge en 821 et Pingua en 824. B et P s’y échangent, comme le suppose la piste de Bingo à Pingo.",
+      "en": "Bingen, on the Rhine, is the Bingium of the Romans. The charters write it Pinger marca in 757, Pinge in 821 and Pingua in 824. B and P change places there, as the trail from Bingo to Pingo supposes."
+    },
+    "href": "chapitres.html#bingen"
+  },
+  "pinguia": {
+    "kind": "place",
+    "title": {
+      "fr": "Pinguia (983)",
+      "en": "Pinguia (983)"
+    },
+    "summary": {
+      "fr": "Pinguia est, depuis 983, le nom latin courant de Bingen, à côté de Bingin et de Bingun au début du XIᵉ siècle.",
+      "en": "Pinguia is, from 983, the usual Latin name of Bingen, beside Bingin and Bingun at the beginning of the eleventh century."
+    },
+    "href": "chapitres.html#bingen"
   },
   "binges": {
     "kind": "place",

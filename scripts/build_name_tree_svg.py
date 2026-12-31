@@ -74,6 +74,11 @@ NODES: dict[str, tuple[float, float, str, str, bool]] = {
     "piconum": (1560, 495, "Piconum / Pigo", "place", False),
     "begonhes": (1740, 445, "Bégonhès…", "place", False),
     "la-selve": (1380, 495, "La Selve", "place", False),
+    # --- Sur le Rhin : Bingen (y 460–510) ---
+    "pinge": (470, 470, "Bingen : Pinge (821)", "place", False),
+    "pinguia": (660, 470, "Pinguia (983)", "place", False),
+    "de-pinguia": (860, 470, "de Pinguia (Hildegarde)", "person", False),
+    "rozelino": (660, 510, "Rozelino Pingonis 1064", "person", False),
     # --- Branche de Conques / Guyenne (y 530–600) ---
     "conques-bego": (340, 555, "Bego, abbé de Conques 852", "person", False),
     "conques-place": (340, 600, "Conques", "place", False),
@@ -109,6 +114,7 @@ NODES: dict[str, tuple[float, float, str, str, bool]] = {
     "les-picons": (980, 910, "Les Picons (Vaunaveys)", "place", False),
     "les-pangons": (980, 955, "Les Pangons (Margès)", "place", False),
     "piconus-pinerolo": (1000, 850, "Piconus (Pinerolo 1183)", "person", False),
+    "pinguins": (1180, 910, "Pinguins (Vienne 1234)", "person", False),
     "pinzonus": (1180, 850, "Pinzonus / Pinzanus", "person", False),
     "de-pingono": (1460, 900, "de Pingono (Novare)", "person", False),
     "pinconus-chieri": (1620, 850, "Pinconus (Chieri)", "person", False),
@@ -180,6 +186,8 @@ LABELS_EN: dict[str, str] = {
     "de-pico": "de Pico 1126–1274",
     "pinconus-montcaret": "Pinconus (Montcaret)",
     "de-pigono": "de Pigono",
+    "pinge": "Bingen: Pinge (821)",
+    "de-pinguia": "de Pinguia (Hildegard)",
     "piconis-grenoble": "Piconis (c. 1100)",
     "pango-ovorio": "Pango (Ovorio 1133)",
     "picino-1040": "Picino (1040)",
@@ -256,6 +264,11 @@ EDGES: list[tuple[str, str, str]] = [
     ("pinningos", "pingos", "piste"),
     ("pingos", "pingon-b", "piste"),
     ("pingon-b", "pionneins", "var"),
+    # --- Rhin ---
+    ("pinge", "pinguia", "var"),
+    ("pinguia", "de-pinguia", "var"),
+    ("pinguia", "rozelino", "para"),
+    ("pinzonus", "pinguins", "para"),
     # --- Lyonnais ---
     ("adpigo", "ad-pigo", "var"),
     ("adpigo", "theize", "var"),
@@ -381,6 +394,7 @@ BRANCHES_FR = [
     (220, "Hypothèse : Bingo / Binningi", "branch-burgonde"),
     (355, "Branche lyonnaise", "branch-lyonnaise"),
     (445, "Branche rouergate", "branch-rouergate"),
+    (490, "Sur le Rhin : Bingen", "branch-bingen"),
     (555, "Branche de Conques", "branch-conques"),
     (700, "Chaîne d’Aix à la Savoie", "branch-provence"),
     (860, "Homonymes et parallèles", "branch-savoie"),
@@ -391,6 +405,7 @@ BRANCHES_EN = [
     (220, "Hypothesis: Bingo / Binningi", "branch-burgonde"),
     (355, "Lyonnais branch", "branch-lyonnaise"),
     (445, "Rouergue branch", "branch-rouergate"),
+    (490, "On the Rhine: Bingen", "branch-bingen"),
     (555, "Conques branch", "branch-conques"),
     (700, "Aix-to-Savoy chain", "branch-provence"),
     (860, "Homonyms and parallels", "branch-savoie"),
@@ -722,6 +737,15 @@ def _build_notices() -> None:
         "chapitres.html#begnins-binningi",
     )
     _n(
+        "branch-bingen",
+        "branch",
+        "Sur le Rhin : Bingen / Pinguia",
+        "On the Rhine: Bingen / Pinguia",
+        "Cette bande réunit les formes en Ping- du Rhin : la ville de Bingen, écrite Pinge et Pinguia, ceux qui en portent le nom, et le témoin Rozelino Pingonis de 1064. Elle éclaire le nom, sans filiation vers la maison.",
+        "This band gathers the Ping- forms of the Rhine: the town of Bingen, written Pinge and Pinguia, those who bear its name, and the witness Rozelino Pingonis of 1064. It sheds light on the name, with no filiation toward the house.",
+        "chapitres.html#bingen",
+    )
+    _n(
         "branch-rouergate",
         "branch",
         "Branche rouergate",
@@ -1004,8 +1028,8 @@ def _build_notices() -> None:
         "de-pigono": (
             "de Pigono",
             "de Pigono",
-            "De Pigono est la forme latine aixoise que portent Adelasia, Bermond, Blacas et Jean. Artefeuil l’écrit « de Pigono or Pingon ».",
-            "De Pigono is the Aix Latin form borne by Adelasia, Bermond, Blacas and Jean. Artefeuil writes “de Pigono or Pingon”.",
+            "De Pigono est la forme latine aixoise que portent Adelasia, Bermond, Blacas, Pierre le notaire et Jean. Noël Coulet y voit « une vieille lignée aixoise, noble à l’origine ». Artefeuil l’écrit « de Pigono or Pingon ».",
+            "De Pigono is the Aix Latin form borne by Adelasia, Bermond, Blacas, Pierre the notary and Jean. Noël Coulet sees there “an old lineage of Aix, noble in origin”. Artefeuil writes “de Pigono or Pingon”.",
             "chapitres.html#aix-xiiie",
         ),
         "piconis-grenoble": (
@@ -1114,10 +1138,47 @@ def _build_notices() -> None:
             "monographie.html#aranc",
         ),
     }
+    people.update({
+        "rozelino": (
+            "Rozelino Pingonis (1064)",
+            "Rozelino Pingonis (1064)",
+            "Le 2 mai 1064, près de l’abbaye d’Andlau, en Alsace, « Rozelino Pingonis » est témoin d’un acte de l’archevêque de Mayence. On y lit Rozelin, fils ou homme de Pingo, ou un homme de Bingen. C’est la plus ancienne écriture connue de Pingonis. La parenté avec la maison n’est pas dite.",
+            "On 2 May 1064, near the abbey of Andlau, in Alsace, “Rozelino Pingonis” witnesses an act of the archbishop of Mainz. One may read Rozelin, son or man of Pingo, or a man of Bingen. It is the oldest known writing of Pingonis. Kinship with the house is not stated.",
+            "arbre.html#rozelino-pingonis-1064",
+        ),
+        "de-pinguia": (
+            "de Pinguia (Hildegarde)",
+            "de Pinguia (Hildegard)",
+            "De Pinguia veut dire « de Bingen ». Le prévôt Henri le porte en 1123 ; sainte Hildegarde, abbesse au Rupertsberg, est la plus illustre de ces porteurs du nom.",
+            "De Pinguia means “of Bingen”. The provost Henry bears it in 1123; Saint Hildegard, abbess on the Rupertsberg, is the most illustrious of these bearers of the name.",
+            "arbre.html#hildegarde-bingen",
+        ),
+        "pinguins": (
+            "Pinguins (Vienne 1234)",
+            "Pinguins (Vienne 1234)",
+            "Jean Pinguins fait son testament à Vienne, sur le Rhône, le 26 octobre 1234. C’est la forme en Ping- la plus proche des premiers actes d’Aix. La parenté n’est pas dite.",
+            "Jean Pinguins makes his will at Vienne, on the Rhône, on 26 October 1234. It is the form in Ping- closest to the first acts of Aix. Kinship is not stated.",
+            "arbre.html#jean-pinguins-vienne-1234",
+        ),
+    })
     for nid, (tf, te, fr, en, href) in people.items():
         _n(nid, "person", tf, te, fr, en, href)
 
     places = {
+        "pinge": (
+            "Bingen : Pinge (821)",
+            "Bingen: Pinge (821)",
+            "Bingen, sur le Rhin, est le Bingium des Romains. Les chartes l’écrivent Pinger marca en 757, Pinge en 821 et Pingua en 824. B et P s’y échangent, comme le suppose la piste de Bingo à Pingo.",
+            "Bingen, on the Rhine, is the Bingium of the Romans. The charters write it Pinger marca in 757, Pinge in 821 and Pingua in 824. B and P change places there, as the trail from Bingo to Pingo supposes.",
+            "chapitres.html#bingen",
+        ),
+        "pinguia": (
+            "Pinguia (983)",
+            "Pinguia (983)",
+            "Pinguia est, depuis 983, le nom latin courant de Bingen, à côté de Bingin et de Bingun au début du XIᵉ siècle.",
+            "Pinguia is, from 983, the usual Latin name of Bingen, beside Bingin and Bingun at the beginning of the eleventh century.",
+            "chapitres.html#bingen",
+        ),
         "binges": (
             "Binges / Benges",
             "Binges / Benges",

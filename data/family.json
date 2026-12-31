@@ -2,7 +2,7 @@
   "meta": {
     "title": "Maison de Pingon",
     "subtitle": "De la souche aixoise (1225) à la lignée vivante — Bugey et Savoie",
-    "updated": "2026-12-26",
+    "updated": "2026-12-31",
     "bridgeStatus": "aix_stem_chronological_spine",
     "sources": [
       "AD Ain FRAD001_EC LOT2520 (Aranc 1787–1789)",
@@ -142,6 +142,12 @@
       "label": "Binningi et nobles de Begnins",
       "color": "#4a6741",
       "note": "Les Binningi de Begnins, famille de Bino et de Bingo dans la Sapaudia burgonde, et les nobles de Begnins, vassaux des Prangins dès 1145. Même bassin géographique que les titres Pingon de Prangin ; le lien onomastique vers Pingon reste une hypothèse possible, non une filiation établie."
+    },
+    {
+      "id": "bingen-pinguia",
+      "label": "Bingen, Pinguia, et le Pingonis de 1064",
+      "color": "#7a6a3a",
+      "note": "Sur le Rhin, les chartes écrivent la ville de Bingen Pinge en 821, Pinguia en 983. En 1064, un témoin d’Alsace s’appelle Rozelino Pingonis. Ces formes en Ping- enrichissent l’arbre du nom ; aucune filiation ne les relie à la maison."
     },
     {
       "id": "begon-paris",
@@ -380,7 +386,7 @@
       "sex": "M",
       "branch": "aranc-medieval",
       "occupation": "Secrétaire ducal de Savoie ; conseiller d’État ; chambellan",
-      "summary": "Avec Pierre de Pingon, la maison entre au service des ducs de Savoie. L’arrêt de 1779 le dit fils de Jean, le frère de François, et neveu de François dans les actes de 1424 et de 1445. Le répertoire de Turin le montre notaire dès le 14 août 1433, aux côtés de son père, le notaire Giovannetto ; le 4 juillet 1452, il est secrétaire ducal et commissaire des rentes emphytéotiques du mandement de Bâgé. En 1448, il sert à Chambéry.\n\nDès 1442, les Mémoires et documents de Genève, au tome 22, lui font recevoir une quittance comme notaire Pierre de Pingon, de Chambéry : le nom, la ville et les années sont bien ceux du secrétaire. L’arrêt de 1779 cite encore le contrat du 7 décembre 1445, reçu par le notaire Billoeti, par lequel noble Jean Siron vend à Pierre, neveu de François, ainsi qu’un certificat des émoluments du conseil de Chambéry pour 1443 et 1444.\n\nRévérend du Mesnil, à la page 518, imprime la note de Curlando, où titres et années se répondent dans l’ordre des lignes : Pierre y est vice-secrétaire à Chambéry, puis « de Poncin en Bresse », secrétaire ducal, en 1445 et en 1448 ; le premier millésime, imprimé « 4433 », se lit 1433. Le catalogue Coste situe la même note entre 1453 et 1511. Les mots « de Poncin en Bresse » sont ceux de l’archiviste de 1779 : ils désignent le même secrétaire, et non un autre titre médiéval ni une autre souche.\n\nGuichenon le nomme premier maître d’hôtel d’Amédée VII et aïeul de Louis II ; les preuves de Malte de 1548 et 1549 nomment ce même aïeul conseiller ou chambellan. Il est le père de Louis Ier. Le 4 juin 1432, il épouse Girarde du Boulor, que les pièces appellent aussi du Rovenor, de Boulte ou de Boulo ; le mémoire de Cusy la dit fille de Guillaume, seigneur de Rouvanor.\n\nSa piété a laissé des traces. Le 29 janvier 1457, il fait une donation à Michel, chapelain d’Aranc. Le 31 août 1467, le missel dominicain de Chambéry enregistre son offrande ; un extrait des Manuscrits médiévaux de Chambéry, en 1998, nomme chapelle de saint Martin, chez les Dominicains, celle à laquelle il donne ce missel. Le mémoire de Cusy le fait tester le 25 janvier 1472 et mourir en 1473, enseveli dans sa chapelle de Saint-Dominique de Chambéry ; l’arbre d’une page, pièce 16-428, écrit « mort 1468 ». Les actes le montrent à l’œuvre de 1433 à 1467.\n\nLe mémoire de Cusy, au feuillet 183r, lui donne sept fils et deux filles : Louis ; Yolande, morte jeune ; Pernette, femme d’Étienne de Sancy en 1462 ; Guillaume, mort sans enfants avant son père ; Guid, protonotaire ; Jean-Michel, protonotaire et poète, que le mémoire présente comme le Giovanni Michele de Piccone ; Nicod, chevalier de Rhodes ; Guillaume second du nom, prieur de Villard-Sallet ; et Pierre, conseiller et chambellan de Blanche de Montferrat, par lettres de Turin du 3 mai 1488, testateur le 24 octobre 1502, inhumé à Saint-Dominique de Chambéry. Le Guido Pingonis, prieur en 1494, est un autre homme que Guid le protonotaire, puisque le mémoire donne le prieuré à Guillaume II.",
+      "summary": "Avec Pierre de Pingon, la maison entre au service des ducs de Savoie. L’arrêt de 1779 le dit fils de Jean, le frère de François, et neveu de François dans les actes de 1424 et de 1445. Le répertoire de Turin le montre notaire dès le 14 août 1433, aux côtés de son père, le notaire Giovannetto ; le 4 juillet 1452, il est secrétaire ducal et commissaire des rentes emphytéotiques du mandement de Bâgé. En 1448, il sert à Chambéry.\n\nDès 1442, les Mémoires et documents de Genève, au tome 22, lui font recevoir une quittance comme notaire Pierre de Pingon, de Chambéry : le nom, la ville et les années sont bien ceux du secrétaire. L’arrêt de 1779 cite encore le contrat du 7 décembre 1445, reçu par le notaire Billoeti, par lequel noble Jean Siron vend à Pierre, neveu de François, ainsi qu’un certificat des émoluments du conseil de Chambéry pour 1443 et 1444.\n\nRévérend du Mesnil, à la page 518, imprime la note de Curlando, où titres et années se répondent dans l’ordre des lignes : Pierre y est vice-secrétaire à Chambéry, puis « de Poncin en Bresse », secrétaire ducal, en 1445 et en 1448 ; le premier millésime, imprimé « 4433 », se lit 1433. Le catalogue Coste situe la même note entre 1453 et 1511. Les mots « de Poncin en Bresse » sont ceux de l’archiviste de 1779 : ils désignent le même secrétaire, et non un autre titre médiéval ni une autre souche.\n\nGuichenon le nomme premier maître d’hôtel d’Amédée VII et aïeul de Louis II ; les preuves de Malte de 1548 et 1549 nomment ce même aïeul conseiller ou chambellan. Il est le père de Louis Ier. Le 4 juin 1432, il épouse Girarde du Boulor, que les pièces appellent aussi du Rovenor, de Boulte ou de Boulo ; le mémoire de Cusy la dit fille de Guillaume, seigneur de Rouvanor.\n\nSa piété a laissé des traces. Le 29 janvier 1457, il fait une donation à Michel, chapelain d’Aranc. Le 31 août 1467, le missel dominicain de Chambéry enregistre son offrande ; un extrait des Manuscrits médiévaux de Chambéry, en 1998, nomme chapelle de saint Martin, chez les Dominicains, celle à laquelle il donne ce missel. Le mémoire de Cusy le fait tester le 25 janvier 1472 et mourir en 1473, enseveli dans sa chapelle de Saint-Dominique de Chambéry ; l’arbre d’une page, pièce 16-428, écrit « mort 1468 ». Les actes le montrent à l’œuvre de 1433 à 1467.\n\nLe mémoire de Cusy, au feuillet 183r, lui donne sept fils et deux filles : Louis ; Yolande, morte jeune ; Pernette, femme d’Étienne de Sancy en 1462 ; Guillaume, mort sans enfants avant son père ; Guid, protonotaire ; Jean-Michel, protonotaire et poète, que le mémoire présente comme le Giovanni Michele de Piccone ; Nicod, chevalier de Rhodes ; Guillaume second du nom, prieur de Villard-Sallet ; et Pierre, conseiller et chambellan de Blanche de Montferrat, par lettres de Turin du 3 mai 1488, testateur le 24 octobre 1502, inhumé à Saint-Dominique de Chambéry. Le Guido Pingonis, moine noble de Saint-Jean de Genève et prieur en 1494, pourrait être Guid le protonotaire ; le mémoire, lui, donne le prieuré de Villard-Sallet à Guillaume II.\n\nLes registres de la chancellerie de Savoie permettent de suivre sa carrière pas à pas. Notaire en 1433, il est secrétaire ducal dès le 11 octobre 1437, sert le conseil de Chambéry en 1445, dresse les reconnaissances du Bugey en 1451, devient syndic de Chambéry en 1458. En 1472, un acte le dit conseiller et premier secrétaire d’État. Il tient un fief à La Motte et des maisons rue de la Grenaterie, là où naîtra Emmanuel-Philibert. Il meurt avant le 1er juillet 1474. Son père est Jean, dit Iohannetus, notaire de Poncin.\n\nEmmanuel-Philibert a recopié les vers gravés sur sa tombe de marbre, à Chambéry : « Hic claro est Petrus de Pingon sanguine cretus. Hoc saxum nati tres posuere patri », ici repose Pierre de Pingon, né d’un sang illustre ; ses trois fils ont posé cette pierre pour leur père. Louis, Pierre et Michel la signent.",
       "tags": [
         "secrétaire ducal",
         "noble Aranc",
@@ -434,7 +440,15 @@
         },
         "Montpellier, BIU médecine, H 97, pièce 27-23, mémoire de la maison de Cusy envoyé à Guichenon, vers 1660. Transcription du 14 décembre 2026.",
         "Guichenon H 97 pièce 27-18bis",
-        "Guichenon H 97, pièce 27-18bis, preuves de Malte, 1548–1549"
+        "Guichenon H 97, pièce 27-18bis, preuves de Malte, 1548–1549",
+        {
+          "label": "Sigot, Cancellieri e cancelleria nel ducato sabaudo, IIe partie",
+          "url": "https://vivant.it/wordpress/wp-content/uploads/2020/04/Sigot_parteII.pdf"
+        },
+        {
+          "label": "Pasini, Codices manuscripti Bibliothecae Regii Taurinensis Athenaei, t. II, 1749",
+          "url": "https://archive.org/details/Codices_Manuscripti_Bibliothecae_Regii2"
+        }
       ],
       "parentLinks": [
         {
@@ -6658,7 +6672,7 @@
       "sex": "M",
       "branch": "savoy-tradition",
       "occupation": "Chevalier d’Aix (lettres 23 VII 1332) ; consul d’Aix (tradition)",
-      "summary": "Bermond de Pingon, chevalier et consul d’Aix, est l’homme des lettres du 23 juillet 1332. Nostredame le dit présent quand Jean de Tulle reçoit la charge de sénéchal. Mari d’Alsacie (Alaface), fille d’Adrian. Reconnaissances de fiefs, dont une en sa faveur le 23 juillet 1332, devant le notaire Guillaume Equessery. Quittance du 23 octobre 1337 à sa veuve, pour un legs de 20 livres à Sainte-Marie-Madeleine d’Aix. Provincia le dit baile-clavaire de Villeneuve et Vence (3 mai 1318), viguier de Tarascon (14 novembre 1334), chambellan du roi Robert (1334), conseiller municipal d’Aix (1327), mort avant 1339. L’arrêt de Turin de 1779 et l’arbre de Malte de 1560 le citent, puis nomment Louis et Peyret au titre du 9 janvier 1337.\n\nL’arrêt le place au-dessus de Pierre Ier, père de Jean et de François d’Aranc : il est la souche, et la maison le tient fermement.\n\nLes actes d’Aix l’écrivent aussi de Pigono (AD13 B 1518, 1318 et 1334). Emmanuel-Philibert se dit trinepos (arrière-arrière-petit-fils) de Bermond de Pingon, chevalier d’Aix.",
+      "summary": "Bermond de Pingon, chevalier et consul d’Aix, est l’homme des lettres du 23 juillet 1332. Nostredame le dit présent quand Jean de Tulle reçoit la charge de sénéchal. Mari d’Alsacie (Alaface), fille d’Adrian. Reconnaissances de fiefs, dont une en sa faveur le 23 juillet 1332, devant le notaire Guillaume Equessery. Quittance du 23 octobre 1337 à sa veuve, pour un legs de 20 livres à Sainte-Marie-Madeleine d’Aix. Provincia le dit baile-clavaire de Villeneuve et Vence (3 mai 1318), viguier de Tarascon (14 novembre 1334), chambellan du roi Robert (1334), conseiller municipal d’Aix (1327), mort avant 1339. L’arrêt de Turin de 1779 et l’arbre de Malte de 1560 le citent, puis nomment Louis et Peyret au titre du 9 janvier 1337.\n\nL’arrêt le place au-dessus de Pierre Ier, père de Jean et de François d’Aranc : il est la souche, et la maison le tient fermement.\n\nLes actes d’Aix l’écrivent aussi de Pigono (AD13 B 1518, 1318 et 1334). Emmanuel-Philibert se dit trinepos (arrière-arrière-petit-fils) de Bermond de Pingon, chevalier d’Aix.\n\nNoël Coulet, l’historien d’Aix au Moyen Âge, voit dans les Pigono les « descendants d’une vieille lignée aixoise, noble à l’origine ». Le catalogue des officiers de Provence, qui suit ses travaux, les dit établis dans la ville depuis au moins le début du XIIIe siècle. Il nomme Bermond damoiseau puis chevalier, siégeant au conseil d’Aix le 21 août 1327, et le place à l’origine de trois générations de marchands et de juristes. Sa femme, Alasacie, aurait peut-être été la nourrice de Raymond Bérenger, fils du roi Charles II. Ses fils sont Louis et Peyret, les mêmes que ceux de l’arrêt de 1779.",
       "tags": [
         "tradition 27-23",
         "arrêt 1779",
@@ -6682,6 +6696,10 @@
         {
           "label": "Provincia, catalogue des officiers du comte de Provence",
           "url": "https://officiersgrepsomm.uqam.ca/page/biographie.php?tri=P"
+        },
+        {
+          "label": "Noël Coulet, « Une famille aixoise d’origine florentine », La Toscane et les Toscans autour de la Renaissance, 1999, p. 257-269",
+          "url": "https://books.google.com/books?id=u8VGAAAAMAAJ"
         }
       ],
       "parents": [
@@ -13286,13 +13304,17 @@
       "sex": "M",
       "branch": "savoy",
       "occupation": "Protonotaire apostolique",
-      "summary": "Le mémoire de Cusy, au feuillet 183r, nomme Guid de Pingon, protonotaire apostolique, parmi les fils de Pierre le secrétaire ducal et de Girarde. Il est mentionné au testament de son père, à côté de Louis Ier, de Jean-Michel, de Nicod et de Guillaume II.",
+      "summary": "Le mémoire de Cusy, au feuillet 183r, nomme Guid de Pingon, protonotaire apostolique, parmi les fils de Pierre le secrétaire ducal et de Girarde. Il est mentionné au testament de son père, à côté de Louis Ier, de Jean-Michel, de Nicod et de Guillaume II.\n\nLes archives du Vatican nomment dans ces années un Guido Pingonis, noble, moine du prieuré Saint-Jean hors les murs de Genève. Le 17 mars 1494, il demande une église du diocèse de Lausanne ; le 11 juillet, il est prieur de « Villasoletum », au diocèse de Maurienne, et sollicite la charge de sacristain de Saint-Jean. Il est mort avant le 17 mai 1502, curé de Saint-Pierre de Villario, près de Payerne. C’est sans doute le même homme.",
       "tags": [
         "mémoire 27-23",
         "protonotaire"
       ],
       "sources": [
-        "Montpellier, BIU médecine, H 97, pièce 27-23, f. 183r"
+        "Montpellier, BIU médecine, H 97, pièce 27-23, f. 183r",
+        {
+          "label": "Wirz, Regesten zur Schweizergeschichte aus den päpstlichen Archiven, t. 6, nos 156, 187 et 844",
+          "url": "https://archive.org/details/RegestenZurSchweizergeschichte4yr1918"
+        }
       ],
       "parents": [
         "pierre-secretaire",
@@ -13329,14 +13351,22 @@
       "sex": "M",
       "branch": "savoy",
       "occupation": "Protonotaire du Saint-Siège ; poète",
-      "summary": "Le mémoire de Cusy, au feuillet 183r, nomme Jean-Michel de Pingon, protonotaire du Saint-Siège, citoyen de Rome et poète, fils de Pierre le secrétaire. Le mémoire le présente comme le Giovanni Michele dont parle Piccone.",
+      "summary": "Le mémoire de Cusy, au feuillet 183r, nomme Jean-Michel de Pingon, protonotaire du Saint-Siège, citoyen de Rome et poète, fils de Pierre le secrétaire. Le mémoire le présente comme le Giovanni Michele dont parle Piccone.\n\nEmmanuel-Philibert a écrit la Vie de ce grand-oncle : né à Chambéry en mars 1451, dernier des frères, instruit en Savoie et à Paris, puis parti pour Rome, où il meurt en 1505. Il lui attribue un panégyrique du duc Philibert II, conservé à Turin. Les historiens rendent aujourd’hui ce poème à un autre poète de Rome, Johannes Michael Nagonius, dont le nom était presque le sien.",
       "tags": [
         "mémoire 27-23",
         "protonotaire",
         "poète"
       ],
       "sources": [
-        "Montpellier, BIU médecine, H 97, pièce 27-23, f. 183r"
+        "Montpellier, BIU médecine, H 97, pièce 27-23, f. 183r",
+        {
+          "label": "Pasini, Codices manuscripti Bibliothecae Regii Taurinensis Athenaei, t. II, 1749",
+          "url": "https://archive.org/details/Codices_Manuscripti_Bibliothecae_Regii2"
+        },
+        {
+          "label": "Paul Gwynne, Poets and Princes : the Panegyric Poetry of Johannes Michael Nagonius, 2012",
+          "url": "https://doi.org/10.1484/m.courts-eb.5.112496"
+        }
       ],
       "parents": [
         "pierre-secretaire",
@@ -13373,7 +13403,7 @@
       "sex": "M",
       "branch": "savoy",
       "occupation": "Prieur de Villard-Sallet",
-      "summary": "Le mémoire de Cusy, au feuillet 183r, nomme Guillaume II de Pingon, prieur de Villard-Sallet, parmi les fils de Pierre le secrétaire. Le Guido Pingonis, prieur en 1494, est un autre homme : le mémoire donne le prieuré à Guillaume II.",
+      "summary": "Le mémoire de Cusy, au feuillet 183r, nomme Guillaume II de Pingon, prieur de Villard-Sallet, parmi les fils de Pierre le secrétaire. Un Guido Pingonis est prieur de « Villasoletum », au diocèse de Maurienne, en 1494 : les deux noms, Guid et Guillaume, se suivent ainsi autour du même prieuré.",
       "tags": [
         "mémoire 27-23",
         "Villard-Sallet"
@@ -14061,7 +14091,7 @@
       "sex": "M",
       "branch": "savoy-tradition",
       "occupation": "Chevalier, citoyen d’Aix ; continue l’aînée provençale",
-      "summary": "Le mémoire de Cusy fait d’Hugonet de Pingon, chevalier et citoyen d’Aix, le fils de Louis qui continue la posterité des aînés en Provence. L’arrêt cite, au 4 novembre 1352, Hugue parmi les enfants de feu Louis, sous la tutelle de Pierre.",
+      "summary": "Le mémoire de Cusy fait d’Hugonet de Pingon, chevalier et citoyen d’Aix, le fils de Louis qui continue la posterité des aînés en Provence. L’arrêt cite, au 4 novembre 1352, Hugue parmi les enfants de feu Louis, sous la tutelle de Pierre.\n\nLes registres d’Aix lui donnent pour femme Catherine de Tabia.",
       "tags": [
         "Provence",
         "mémoire 27-23",
@@ -14069,12 +14099,18 @@
       ],
       "sources": [
         "Mémoire 27-23",
-        "Arrêt 1779 (acte 1352)"
+        "Arrêt 1779 (acte 1352)",
+        {
+          "label": "Annales de Provence, Société d’études provençales, 1913 et 1921, notices Pigono",
+          "url": "https://books.google.com/books?id=taxNAAAAMAAJ"
+        }
       ],
       "parents": [
         "louis-fils-bermond"
       ],
-      "spouses": [],
+      "spouses": [
+        "catherine-tabia"
+      ],
       "children": [
         "jean-pingon-aix-1418",
         "guillelme-pigono-1473"
@@ -14103,7 +14139,7 @@
       "sex": "M",
       "branch": "savoy-tradition",
       "occupation": "Chevalier ; secrétaire et archiviste de la reine Yolande",
-      "summary": "Le mémoire de Cusy nomme Jean de Pingon, chevalier, fils d’Hugonet, secrétaire et archiviste de la reine Yolande en 1418. Il continue à Aix la ligne des aînés. Jean de Pingon, archivaire royal à Aix, enregistre le 20 mars 1428 une sentence rendue le 4 mars 1428. Nostredame (p. 560) le dit gentilhomme d’Aix « la descendance et postérité duquel est pour le iourd’huy en lustre et authorité en Piedmont ». Père de Catherine (1434), de Bernard, et de Jean, époux d’Anthonette Guiran.\n\nLe 26 juillet 1442, la Gallia Christiana Novissima (t. II, Marseille, n° 744 ; Arch. Bouches-du-Rhône, Reg. Dosit, f. 274) nomme « Johanni de Pigono … archivariis regiis ». Les formes latines de la famille aixoise courent de Picono (Bertrand, 1244), de Pigone (1246), de Pigon (Pierre, 1256) à de Pigono (1434, 1442), les mêmes écritures que Grimoardus de Pigon / de Picon et que les Piconis de Johannes.",
+      "summary": "Le mémoire de Cusy nomme Jean de Pingon, chevalier, fils d’Hugonet, secrétaire et archiviste de la reine Yolande en 1418. Il continue à Aix la ligne des aînés. Jean de Pingon, archivaire royal à Aix, enregistre le 20 mars 1428 une sentence rendue le 4 mars 1428. Nostredame (p. 560) le dit gentilhomme d’Aix « la descendance et postérité duquel est pour le iourd’huy en lustre et authorité en Piedmont ». Père de Catherine (1434), de Bernard, et de Jean, époux d’Anthonette Guiran.\n\nLe 26 juillet 1442, la Gallia Christiana Novissima (t. II, Marseille, n° 744 ; Arch. Bouches-du-Rhône, Reg. Dosit, f. 274) nomme « Johanni de Pigono … archivariis regiis ». Les formes latines de la famille aixoise courent de Picono (Bertrand, 1244), de Pigone (1246), de Pigon (Pierre, 1256) à de Pigono (1434, 1442), les mêmes écritures que Grimoardus de Pigon / de Picon et que les Piconis de Johannes.\n\nLe 26 février 1448, le roi René paie les terres qu’il réunit pour son jardin d’Aix. Parmi les vendeurs, le compte nomme « maistre Jehan de Pigon, pour son jardrin », soixante florins : c’est sans doute l’archivaire.\n\nIl est fils de Hugues et de Catherine de Tabia. Il épouse d’abord Bertranne Drogoli, nièce d’un maître rational, puis Jeanne, veuve d’un Terras, comme le disent à la fois le mémoire de Cusy et les registres d’Aix.",
       "tags": [
         "Provence",
         "mémoire 27-23",
@@ -14126,13 +14162,28 @@
         {
           "label": "Gallia Christiana Novissima t. II, n° 744 (26 VII 1442)",
           "url": "https://archive.org/details/galliachristiana02albauoft"
+        },
+        {
+          "label": "Lecoy de la Marche, Extraits des comptes et mémoriaux du roi René, 1873, n° 347",
+          "url": "https://archive.org/details/extraitsdescompt00lecouoft"
+        },
+        {
+          "label": "Noël Coulet, « Les juristes dans les villes de la Provence médiévale », 1991, p. 322-324",
+          "url": "https://books.google.com/books?id=Lui4AAAAIAAJ"
+        },
+        {
+          "label": "Annales de Provence, Société d’études provençales, 1913 et 1921, notices Pigono",
+          "url": "https://books.google.com/books?id=taxNAAAAMAAJ"
         }
       ],
       "parents": [
-        "hugonet-pingon-aix"
+        "hugonet-pingon-aix",
+        "catherine-tabia"
       ],
       "spouses": [
-        "claire-vigouroux"
+        "claire-vigouroux",
+        "bertranne-drogoli",
+        "jeanne-veuve-terras"
       ],
       "children": [
         "hugues-pingon-aix-1456",
@@ -14145,6 +14196,11 @@
           "id": "hugonet-pingon-aix",
           "status": "tradition",
           "source": "Mémoire 27-23 : Jean, fils d’Hugonet, secrétaire de la reine Yolande."
+        },
+        {
+          "id": "catherine-tabia",
+          "status": "preuve",
+          "source": "Annales de Provence, 1913 et 1921 : enfant de Hugues et de Catherine de Tabia."
         }
       ],
       "id": "jean-pingon-aix-1418",
@@ -14164,14 +14220,18 @@
       "sex": "M",
       "branch": "savoy-tradition",
       "occupation": "Chevalier ; docteur ès droits ; avocat des pauvres",
-      "summary": "Le mémoire de Cusy nomme noble Hugues de Pingon, chevalier, docteur ès droits, avocat des pauvres, dans la suite de l’aînée d’Aix, et cite un acte du 24 août 1456.",
+      "summary": "Le mémoire de Cusy nomme noble Hugues de Pingon, chevalier, docteur ès droits, avocat des pauvres, dans la suite de l’aînée d’Aix, et cite un acte du 24 août 1456.\n\nUn bail d’Aix, vers 1462, le nomme « noble Hugues de Pigono, juriste d’Aix ».",
       "tags": [
         "Provence",
         "mémoire 27-23",
         "1456"
       ],
       "sources": [
-        "Mémoire 27-23"
+        "Mémoire 27-23",
+        {
+          "label": "Anciennes familles de Provence, Gaufridi",
+          "url": "https://anciennesfamillesdeprovence.fr/provence/Gaufridi.htm"
+        }
       ],
       "parents": [
         "jean-pingon-aix-1418"
@@ -22137,13 +22197,14 @@
       "sex": "F",
       "branch": "savoy-tradition",
       "occupation": "Épouse du président Hugues d’Andurin",
-      "summary": "Guillelme de Pingon, épouse du président Hugues d’Andurin, est mère de Catherine d’Andurin, qui institue héritière sa cousine germaine Catherine de Pingon (testament du 3 novembre 1473).",
+      "summary": "Guillelme de Pingon, épouse du président Hugues d’Andurin, est mère de Catherine d’Andurin, qui institue héritière sa cousine germaine Catherine de Pingon (testament du 3 novembre 1473).\n\nLe mémoire de Cusy l’appelle Guillamette et la dit femme de noble Hugues d’Anduzain, à Aix, « le 8 mars 1408 ». Un registre de notaire d’Aix, cité par les Annales de Provence en 1913, assigne sa dot le même jour, le 8 mars 1408, et la dit fille de Hugues et de Catherine de Tabia. Deux siècles et demi plus tard, la maison tenait donc encore ses actes d’Aix.",
       "tags": [
         "Aix",
         "1473"
       ],
       "parents": [
-        "hugonet-pingon-aix"
+        "hugonet-pingon-aix",
+        "catherine-tabia"
       ],
       "spouses": [
         "hugues-andurin"
@@ -22153,6 +22214,10 @@
         {
           "label": "Anciennes familles de Provence, Duranti",
           "url": "http://www.anciennesfamillesdeprovence.fr/provence/Duranti1.htm"
+        },
+        {
+          "label": "Annales de Provence, Société d’études provençales, 1913 et 1921, notices Pigono",
+          "url": "https://books.google.com/books?id=taxNAAAAMAAJ"
         }
       ],
       "parentLinks": [
@@ -22160,6 +22225,11 @@
           "id": "hugonet-pingon-aix",
           "status": "tradition",
           "source": "Duranti : Guillelme, sœur de Jean de Pingon ; sa fille Catherine d’Andurin est cousine germaine de Catherine de Pingon."
+        },
+        {
+          "id": "catherine-tabia",
+          "status": "preuve",
+          "source": "Annales de Provence, 1913 et 1921 : enfant de Hugues et de Catherine de Tabia."
         }
       ],
       "particle": "de",
@@ -28574,6 +28644,821 @@
           "url": "https://www.archives.ain.fr/ark:/22231/vta445ffd009add2bcb"
         }
       ]
+    },
+    {
+      "id": "jean-pigone-prieur-1405",
+      "given": "Jean",
+      "family": "Pigone",
+      "particle": "de",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "noble d’Aix, prieur en 1405",
+      "layoutYear": 1405,
+      "place": "Aix-en-Provence · Sospel",
+      "sex": "M",
+      "branch": "savoy-tradition",
+      "occupation": "Noble d’Aix ; prieur au pays de Sospel",
+      "summary": "En 1405, un acte passé à Sospel, dans l’arrière-pays de Nice, nomme « nobilis Joannis de Pigone de Aquis », noble Jean de Pigone, d’Aix. Son procureur est un prélat : Pierre, évêque de Vintimille. L’évêque charge le notaire Jacques Alberti de prendre possession, pour Jean, d’une église de Sospel et de l’église Saint-Jean de Balbetto, dont il est prieur.\n\nLe nom, la qualité de noble et la ville d’Aix tiennent ainsi dans une même ligne, dix ans avant que Jean de Pingon paraisse comme archiviste de la reine Yolande. L’acte ne dit pas s’il s’agit du même homme ou d’un parent.",
+      "tags": [
+        "1405",
+        "Aix",
+        "prieur"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Rossi, Documenti inediti riguardanti la chiesa di Ventimiglia, Miscellanea di storia italiana, 3e série, t. XI, 1906",
+          "url": "https://archive.org/details/miscellaneadist01patrgoog"
+        }
+      ],
+      "parentLinks": [],
+      "aliases": [
+        "de Pigone",
+        "Pigone"
+      ],
+      "arms": [
+        "pingon-aix"
+      ]
+    },
+    {
+      "id": "bermond-pigon-consul-1399",
+      "given": "Bermond",
+      "family": "Pigon",
+      "particle": "de",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "consul d’Aix, 1399",
+      "layoutYear": 1399,
+      "place": "Aix-en-Provence",
+      "sex": "M",
+      "branch": "savoy-tradition",
+      "occupation": "Consul d’Aix",
+      "summary": "En septembre 1399, Guillaume Aymeric, Bernard Pignoly et Bermond de Pigon, consuls d’Aix, demandent au roi Louis II de confirmer le traité que la ville avait conclu en 1387. Honoré Bouche les nomme tous trois dans son Histoire de Provence, en 1664.\n\nSoixante ans après la mort du chevalier Bermond, le même prénom revient donc à la tête de la ville. L’usage de transmettre les prénoms fait penser à un descendant ; Bouche ne nomme pas son père.",
+      "tags": [
+        "1399",
+        "Aix",
+        "consul"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Honoré Bouche, Histoire de Provence, t. II, 1664, sous l’année 1387",
+          "url": "https://archive.org/details/bub_gb_T5SdfK4DyLoC"
+        }
+      ],
+      "parentLinks": [],
+      "aliases": [
+        "Pigon",
+        "de Pigono"
+      ],
+      "arms": [
+        "pingon-aix"
+      ]
+    },
+    {
+      "id": "pierre-pigono-notaire-1420",
+      "given": "Pierre",
+      "family": "Pigono",
+      "particle": "de",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "notaire à Aix, 1420",
+      "layoutYear": 1420,
+      "place": "Aix-en-Provence",
+      "sex": "M",
+      "branch": "savoy-tradition",
+      "occupation": "Notaire d’Aix",
+      "summary": "Pierre de Pigon est notaire à Aix. Les Archives des Bouches-du-Rhône gardent encore son registre de 1420, dans le fonds des notaires de la ville. L’historien Noël Coulet a retrouvé son mariage : le notaire Pierre de Pigono épouse Jeanne, fille de Chiaro di Bernardo, marchand florentin établi à Aix. La maison touche ainsi au monde des marchands de Toscane qui animent la Provence du roi René et de ses devanciers.",
+      "tags": [
+        "1420",
+        "Aix",
+        "notaire"
+      ],
+      "parents": [],
+      "spouses": [
+        "jeanne-chiaro-bernardo"
+      ],
+      "children": [],
+      "sources": [
+        {
+          "label": "Archives des Bouches-du-Rhône, 301 E, état sommaire par étude",
+          "url": "https://archives13.fr/data/etat_sommaire_par_etude_7.pdf"
+        },
+        {
+          "label": "Noël Coulet, « Mort et résurrection d’un village : Mimet », Provence historique, 2014",
+          "url": "https://cinumedpub.mmsh.fr/Provence-historique/Pdf/2014-64-256_17.pdf"
+        },
+        {
+          "label": "Noël Coulet, « Une famille aixoise d’origine florentine », La Toscane et les Toscans autour de la Renaissance, 1999, p. 257-269",
+          "url": "https://books.google.com/books?id=u8VGAAAAMAAJ"
+        }
+      ],
+      "parentLinks": [],
+      "aliases": [
+        "Pigon",
+        "de Pigono"
+      ],
+      "arms": [
+        "pingon-aix"
+      ]
+    },
+    {
+      "id": "jeanne-chiaro-bernardo",
+      "given": "Jeanne",
+      "family": "di Bernardo",
+      "particle": "",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "fille d’un marchand florentin d’Aix",
+      "layoutYear": 1422,
+      "place": "Aix-en-Provence",
+      "sex": "F",
+      "branch": "savoy-tradition",
+      "occupation": "Épouse du notaire Pierre de Pigono",
+      "summary": "Jeanne est la fille de Chiaro di Bernardo, marchand florentin établi à Aix. Elle épouse le notaire Pierre de Pigono. Noël Coulet a relevé leur union en suivant les familles florentines de la ville.",
+      "tags": [
+        "Aix",
+        "Florence"
+      ],
+      "parents": [],
+      "spouses": [
+        "pierre-pigono-notaire-1420"
+      ],
+      "children": [],
+      "sources": [
+        {
+          "label": "Noël Coulet, « Mort et résurrection d’un village : Mimet », Provence historique, 2014",
+          "url": "https://cinumedpub.mmsh.fr/Provence-historique/Pdf/2014-64-256_17.pdf"
+        },
+        {
+          "label": "Noël Coulet, « Une famille aixoise d’origine florentine », La Toscane et les Toscans autour de la Renaissance, 1999, p. 257-269",
+          "url": "https://books.google.com/books?id=u8VGAAAAMAAJ"
+        }
+      ],
+      "parentLinks": [],
+      "aliases": [],
+      "arms": []
+    },
+    {
+      "id": "dame-mimet-pigono",
+      "given": "N.",
+      "family": "Pigono",
+      "particle": "de",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "dame de Mimet, avant 1438",
+      "layoutYear": 1430,
+      "place": "Mimet · Aix-en-Provence",
+      "sex": "F",
+      "branch": "savoy-tradition",
+      "occupation": "Épouse de Pierre Chaussegros, seigneur de Mimet",
+      "summary": "Une dame de la maison épouse en troisièmes noces le seigneur de Mimet, Pierre Chaussegros. Noël Coulet la dit membre de « la famille notable aixoise de Pigono » ; son prénom n’est pas donné. Deux filles naissent de ce mariage, Honorade et Jacobée, nommées dans un acte du 22 mai 1438. Mimet, perché au-dessus d’Aix, est un village que le seigneur cherche alors à relever.",
+      "tags": [
+        "Mimet",
+        "1438"
+      ],
+      "parents": [],
+      "spouses": [
+        "pierre-chaussegros-mimet"
+      ],
+      "children": [
+        "honorade-chaussegros",
+        "jacobee-chaussegros"
+      ],
+      "sources": [
+        {
+          "label": "Noël Coulet, « Mort et résurrection d’un village : Mimet », Provence historique, 2014",
+          "url": "https://cinumedpub.mmsh.fr/Provence-historique/Pdf/2014-64-256_17.pdf"
+        },
+        {
+          "label": "Noël Coulet, « Une famille aixoise d’origine florentine », La Toscane et les Toscans autour de la Renaissance, 1999, p. 257-269",
+          "url": "https://books.google.com/books?id=u8VGAAAAMAAJ"
+        }
+      ],
+      "parentLinks": [],
+      "aliases": [
+        "de Pigono"
+      ],
+      "arms": [
+        "pingon-aix"
+      ]
+    },
+    {
+      "id": "pierre-chaussegros-mimet",
+      "given": "Pierre",
+      "family": "Chaussegros",
+      "particle": "",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "seigneur de Mimet, 1438",
+      "layoutYear": 1428,
+      "place": "Mimet",
+      "sex": "M",
+      "branch": "savoy-tradition",
+      "occupation": "Seigneur de Mimet",
+      "summary": "Pierre Chaussegros est seigneur de Mimet, près d’Aix. En troisièmes noces, il épouse une dame de la famille de Pigono, dont il a deux filles, Honorade et Jacobée.",
+      "tags": [
+        "Mimet"
+      ],
+      "parents": [],
+      "spouses": [
+        "dame-mimet-pigono"
+      ],
+      "children": [
+        "honorade-chaussegros",
+        "jacobee-chaussegros"
+      ],
+      "sources": [
+        {
+          "label": "Noël Coulet, « Mort et résurrection d’un village : Mimet », Provence historique, 2014",
+          "url": "https://cinumedpub.mmsh.fr/Provence-historique/Pdf/2014-64-256_17.pdf"
+        }
+      ],
+      "parentLinks": [],
+      "aliases": [],
+      "arms": []
+    },
+    {
+      "id": "honorade-chaussegros",
+      "given": "Honorade",
+      "family": "Chaussegros",
+      "particle": "",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "nommée le 22 mai 1438",
+      "layoutYear": 1436,
+      "place": "Mimet",
+      "sex": "F",
+      "branch": "savoy-tradition",
+      "occupation": "Fille du seigneur de Mimet",
+      "summary": "Honorade Chaussegros est fille de Pierre, seigneur de Mimet, et d’une dame de la famille de Pigono d’Aix. Un acte du 22 mai 1438 la nomme avec sa sœur.",
+      "tags": [
+        "1438"
+      ],
+      "parents": [
+        "pierre-chaussegros-mimet",
+        "dame-mimet-pigono"
+      ],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Noël Coulet, « Mort et résurrection d’un village : Mimet », Provence historique, 2014",
+          "url": "https://cinumedpub.mmsh.fr/Provence-historique/Pdf/2014-64-256_17.pdf"
+        }
+      ],
+      "parentLinks": [
+        {
+          "id": "pierre-chaussegros-mimet",
+          "status": "preuve",
+          "source": "Acte du 22 mai 1438, cité par Noël Coulet, Provence historique, 2014."
+        },
+        {
+          "id": "dame-mimet-pigono",
+          "status": "preuve",
+          "source": "Acte du 22 mai 1438, cité par Noël Coulet, Provence historique, 2014."
+        }
+      ],
+      "aliases": [],
+      "arms": []
+    },
+    {
+      "id": "jacobee-chaussegros",
+      "given": "Jacobée",
+      "family": "Chaussegros",
+      "particle": "",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "nommée le 22 mai 1438",
+      "layoutYear": 1436,
+      "place": "Mimet",
+      "sex": "F",
+      "branch": "savoy-tradition",
+      "occupation": "Fille du seigneur de Mimet",
+      "summary": "Jacobée Chaussegros est fille de Pierre, seigneur de Mimet, et d’une dame de la famille de Pigono d’Aix. Un acte du 22 mai 1438 la nomme avec sa sœur.",
+      "tags": [
+        "1438"
+      ],
+      "parents": [
+        "pierre-chaussegros-mimet",
+        "dame-mimet-pigono"
+      ],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Noël Coulet, « Mort et résurrection d’un village : Mimet », Provence historique, 2014",
+          "url": "https://cinumedpub.mmsh.fr/Provence-historique/Pdf/2014-64-256_17.pdf"
+        }
+      ],
+      "parentLinks": [
+        {
+          "id": "pierre-chaussegros-mimet",
+          "status": "preuve",
+          "source": "Acte du 22 mai 1438, cité par Noël Coulet, Provence historique, 2014."
+        },
+        {
+          "id": "dame-mimet-pigono",
+          "status": "preuve",
+          "source": "Acte du 22 mai 1438, cité par Noël Coulet, Provence historique, 2014."
+        }
+      ],
+      "aliases": [],
+      "arms": []
+    },
+    {
+      "id": "aysselene-pigone-1412",
+      "given": "Aysselène",
+      "family": "Pigone",
+      "particle": "de",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "nommée en 1412",
+      "layoutYear": 1410,
+      "place": "Provence",
+      "sex": "F",
+      "branch": "savoy-tradition",
+      "occupation": "Dame provençale",
+      "summary": "Aysselène de Pigone est nommée dans une transaction provençale de 1412. Des biens venus d’elle appartiennent alors en propre à noble Huguette de Bellaye, femme d’Henri Rostang. L’historien du droit Bonnecorse de Lubières a retenu cet acte parce que ces biens restaient à la libre disposition de l’épouse, chose rare en Provence. Le lien de parenté entre les deux femmes n’est pas dit.",
+      "tags": [
+        "1412"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "G. de Bonnecorse de Lubières, La condition des gens mariés en Provence, 1929, p. 111",
+          "url": "https://archive.org/details/IA41522117_0017"
+        }
+      ],
+      "parentLinks": [],
+      "aliases": [
+        "de Pigone"
+      ],
+      "arms": [
+        "pingon-aix"
+      ]
+    },
+    {
+      "id": "florimond-pingon-1498",
+      "given": "Florimond",
+      "family": "Pingon",
+      "particle": "",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "docteur en droit, Turin, 31 juillet 1498",
+      "layoutYear": 1498,
+      "place": "Turin · diocèse de Mâcon",
+      "sex": "M",
+      "branch": "savoy",
+      "occupation": "Docteur en l’un et l’autre droit",
+      "summary": "Le 31 juillet 1498, Florimond Pingon reçoit à Turin les insignes de docteur en droit civil et en droit canon. Il est du diocèse de Mâcon, et il entre ensuite au collège des docteurs juristes de l’université.\n\nLes Archives de la Côte-d’Or connaissent aussi un Nicolas de Pingon, prévôt de Mâcon. Deux Pingon tiennent ainsi au même pays ; aucun acte connu ne dit leur parenté.",
+      "tags": [
+        "1498",
+        "Turin",
+        "docteur"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Rosso et Naso, Insignia doctoralia, n° 14",
+          "url": "https://iris.unito.it/retrieve/e27ce430-a79d-2581-e053-d805fe0acbaa/Rosso_Insignia.pdf"
+        }
+      ],
+      "parentLinks": [],
+      "aliases": [],
+      "arms": []
+    },
+    {
+      "id": "pierre-pingon-etudiant-turin",
+      "given": "Pierre",
+      "family": "Pingon",
+      "particle": "de",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "étudiant à Turin, XVe siècle",
+      "layoutYear": 1470,
+      "place": "Chambéry · Turin",
+      "sex": "M",
+      "branch": "savoy",
+      "occupation": "Maître ; étudiant à Turin",
+      "summary": "Deux beaux manuscrits de la bibliothèque de Turin gardent la trace d’un Pierre de Pingon, de Chambéry, étudiant dans cette ville. L’un, les Commentaires de César sur la guerre civile, porte : « Magister Petrus de Pingone de Chamberiaco scribi faciebat Taurini studens ». L’autre, une encyclopédie de Bandini d’Arezzo, fut copié pour « magnifique seigneur Pierre de Pingone, de Savoie, étudiant à Turin ».\n\nLe catalogue de 1749 imprime les années 1396 et 1397, et remarque lui-même que la date ne peut convenir : le livre de Bandini parle de comètes vues en 1402. On hésite donc à dire lequel des Pierre de la maison faisait ainsi copier ses livres.",
+      "tags": [
+        "Turin",
+        "manuscrits"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Pasini, Codices manuscripti Bibliothecae Regii Taurinensis Athenaei, t. II, 1749",
+          "url": "https://archive.org/details/Codices_Manuscripti_Bibliothecae_Regii2"
+        }
+      ],
+      "parentLinks": [],
+      "aliases": [
+        "Petrus de Pingone"
+      ],
+      "arms": [
+        "pingon-pleines"
+      ]
+    },
+    {
+      "id": "rozelino-pingonis-1064",
+      "given": "Rozelino",
+      "family": "Pingonis",
+      "particle": "",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "témoin près d’Andlau, 2 mai 1064",
+      "layoutYear": 1064,
+      "place": "Andlau",
+      "sex": "M",
+      "branch": "bingen-pinguia",
+      "occupation": "Témoin en Alsace",
+      "summary": "Le 2 mai 1064, l’archevêque de Mayence, Siegfried, de retour d’un pèlerinage à Rome, consacre un oratoire près de l’abbaye d’Andlau, en Alsace. Un moine, Godefroy, l’a bâti et y a planté huit vignes. Parmi les témoins, entre deux prévôts, se tient « Rozelino Pingonis ».\n\nC’est la plus ancienne écriture connue de « Pingonis », près de quatre siècles avant les notaires de Poncin. On peut y lire Rozelin, fils ou homme d’un nommé Pingo ; on peut aussi penser à Bingen, ville du diocèse de Mayence, que les chartes écrivent Pinguia. L’acte ne tranche pas, et rien ne relie ce témoin à la maison.",
+      "tags": [
+        "1064",
+        "Pingonis",
+        "Alsace"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Grandidier, Histoire d’Alsace, pièces justificatives, t. II, titre 466, p. CXXII-CXXIII",
+          "url": "https://archive.org/details/GrandidierPieces2"
+        }
+      ],
+      "parentLinks": [],
+      "aliases": [
+        "Rozelin",
+        "Pingonis",
+        "Pingo"
+      ],
+      "arms": []
+    },
+    {
+      "id": "henri-prevot-bingen-1123",
+      "given": "Henri",
+      "family": "",
+      "particle": "",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "prévôt de Bingen, 1123",
+      "layoutYear": 1123,
+      "place": "Bingen",
+      "sex": "M",
+      "branch": "bingen-pinguia",
+      "occupation": "Prévôt de Bingen, chanoine de Saint-Victor de Mayence",
+      "summary": "Un acte donné à Erfurt le 18 juin 1123 passe par la main d’Henri, « Heinrici Pinguensis prepositi », prévôt de Bingen et chanoine de Saint-Victor de Mayence. Son surnom vient de la ville : « Pinguensis », c’est « de Bingen ». Son prénom est celui du premier ancêtre de la maison, un siècle plus tard à Aix ; ce n’est qu’une rencontre de noms.",
+      "tags": [
+        "1123",
+        "Bingen"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Böhmer et Will, Regesta archiepiscoporum Maguntinensium, t. I",
+          "url": "https://archive.org/details/bub_gb_9mRHAAAAYAAJ"
+        }
+      ],
+      "parentLinks": [],
+      "aliases": [
+        "Heinricus Pinguensis"
+      ],
+      "arms": []
+    },
+    {
+      "id": "hildegarde-bingen",
+      "given": "Hildegarde",
+      "family": "Bingen",
+      "particle": "de",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "1098–1179",
+      "layoutYear": 1140,
+      "place": "Bingen",
+      "sex": "F",
+      "branch": "bingen-pinguia",
+      "occupation": "Abbesse du Rupertsberg, près de Bingen ; compositrice, visionnaire, docteur de l’Église",
+      "summary": "Sainte Hildegarde est la plus illustre porteuse du nom de Bingen, que le latin de son siècle écrit « de Pinguia ». Elle est née dans la famille noble de Bermersheim ; le nom de Bingen lui vient du couvent qu’elle fonda au Rupertsberg, en face de la ville.\n\nSes lettres passaient les Alpes et le Jura : sa Vie raconte la guérison d’une dame de Lausanne, Sibylle, et cinq abbés de Bourgogne lui écrivirent ensemble. Elle figure ici pour le nom, non comme parente.",
+      "tags": [
+        "Bingen",
+        "sainte"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Vie de sainte Hildegarde, Acta Sanctorum, 17 septembre",
+          "url": "https://actasanctorum.org/september/day-17/hildegard.html"
+        },
+        {
+          "label": "Neue Deutsche Biographie, Hildegard von Bingen",
+          "url": "https://deutsche-biographie.de/118550993.html"
+        }
+      ],
+      "parentLinks": [],
+      "aliases": [
+        "Hildegard von Bingen",
+        "de Pinguia"
+      ],
+      "arms": []
+    },
+    {
+      "id": "jean-pinguins-vienne-1234",
+      "given": "Jean",
+      "family": "Pinguins",
+      "particle": "",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "Vienne, 26 octobre 1234",
+      "layoutYear": 1234,
+      "place": "Vienne",
+      "sex": "M",
+      "branch": "dauphine-piconis",
+      "occupation": "Tenancier de l’abbaye Saint-André-le-Haut",
+      "summary": "Le 26 octobre 1234, à Vienne, Jean Pinguins fait son testament en faveur de Sibylle, abbesse de Saint-André-le-Haut. Il lui remet onze livres et dix sous qu’elle lui devait, et la vigne qu’il tenait d’elle à Sainte-Blandine.\n\nC’est, dans le pays du Rhône, le nom en « Ping- » le plus voisin des actes d’Aix par la date. La parenté n’est pas dite.",
+      "tags": [
+        "1234",
+        "Vienne"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Regeste dauphinois, t. II, n° 7342, d’après Charvet",
+          "url": "https://archive.org/details/bub_man_ac40d0db4bc128759432545d8e1b246a"
+        }
+      ],
+      "parentLinks": [],
+      "aliases": [],
+      "arms": []
+    },
+    {
+      "id": "bego-macon-980",
+      "given": "Bego",
+      "family": "",
+      "particle": "",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "Mâcon, 971–986",
+      "layoutYear": 980,
+      "place": "Mâcon",
+      "sex": "M",
+      "branch": "begon-cluny-savigny",
+      "occupation": "Propriétaire en Mâconnais",
+      "summary": "Bego vient à Mâcon, devant le comte Otton, l’évêque et les chanoines, réclamer une terre que l’évêque Adon avait donnée à Saint-Vincent, au village de Cavannas. Le comte et ses fidèles donnent raison à l’église, et Bego renonce à sa plainte.",
+      "tags": [
+        "Mâcon",
+        "Bego"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Ragut, Cartulaire de Saint-Vincent de Mâcon, 1864, nos 409 et 441",
+          "url": "https://archive.org/details/cartulairedesain00ragu"
+        }
+      ],
+      "parentLinks": [],
+      "aliases": [],
+      "arms": []
+    },
+    {
+      "id": "beggo-macon-odon",
+      "given": "Beggo",
+      "family": "",
+      "particle": "",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "Mâcon, vers 1031–1060",
+      "layoutYear": 1045,
+      "place": "Mâcon",
+      "sex": "M",
+      "branch": "begon-cluny-savigny",
+      "occupation": "Donateur de Saint-Vincent de Mâcon",
+      "summary": "Beggo donne à Saint-Vincent de Mâcon sa part de l’église de Vescours, au diocèse de Lyon, pour que son fils Odon y soit reçu chanoine. Son nom s’ajoute à ceux des Bego du Mâconnais, qui paraissent dès le Xe siècle entre Mâcon et Cluny.",
+      "tags": [
+        "Mâcon",
+        "Bego"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [
+        "odon-fils-beggo"
+      ],
+      "sources": [
+        {
+          "label": "Ragut, Cartulaire de Saint-Vincent de Mâcon, 1864, nos 409 et 441",
+          "url": "https://archive.org/details/cartulairedesain00ragu"
+        }
+      ],
+      "parentLinks": [],
+      "aliases": [
+        "Bego"
+      ],
+      "arms": []
+    },
+    {
+      "id": "odon-fils-beggo",
+      "given": "Odon",
+      "family": "",
+      "particle": "",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "chanoine de Mâcon, XIe siècle",
+      "layoutYear": 1055,
+      "place": "Mâcon",
+      "sex": "M",
+      "branch": "begon-cluny-savigny",
+      "occupation": "Chanoine de Saint-Vincent de Mâcon",
+      "summary": "Odon est le fils de Beggo, qui donne sa part de l’église de Vescours pour lui ouvrir le chapitre de Mâcon.",
+      "tags": [
+        "Mâcon"
+      ],
+      "parents": [
+        "beggo-macon-odon"
+      ],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Ragut, Cartulaire de Saint-Vincent de Mâcon, 1864, nos 409 et 441",
+          "url": "https://archive.org/details/cartulairedesain00ragu"
+        }
+      ],
+      "parentLinks": [
+        {
+          "id": "beggo-macon-odon",
+          "status": "preuve",
+          "source": "Cartulaire de Saint-Vincent de Mâcon, n° 441 : « pro canonica filii mei Oddonis »."
+        }
+      ],
+      "aliases": [],
+      "arms": []
+    },
+    {
+      "id": "pierre-pegonis-1484",
+      "given": "Pierre",
+      "family": "Pegonis",
+      "particle": "",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "chanoine d’Aix, 1484",
+      "layoutYear": 1484,
+      "place": "Aix-en-Provence",
+      "sex": "M",
+      "branch": "aix-picono-witnesses",
+      "occupation": "Chanoine de Saint-Sauveur d’Aix",
+      "summary": "En 1484, le chapitre d’Aix fait sculpter le portail et les portes de Saint-Sauveur. Au bas du marché, un chanoine signe de sa main : « Ita est Pegonis manu propria ». L’histoire de l’université d’Aix écrit son nom « Pigonis ». Il est aussi l’un des trois commissaires chargés du tombeau du comte Charles, le dernier de Provence. Sa parenté avec les « de Pigono » de la ville n’est pas dite.",
+      "tags": [
+        "1484",
+        "Aix",
+        "chanoine"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Réunion des sociétés des beaux-arts, Portail et portes de Saint-Sauveur à Aix",
+          "url": "https://archive.org/details/runiondessoci20franuoft"
+        }
+      ],
+      "parentLinks": [],
+      "aliases": [
+        "Pigonis"
+      ],
+      "arms": []
+    },
+    {
+      "id": "catherine-tabia",
+      "given": "Catherine",
+      "family": "Tabia",
+      "particle": "de",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "épouse d’Hugonet, avant 1408",
+      "layoutYear": 1375,
+      "place": "Aix-en-Provence",
+      "sex": "F",
+      "branch": "savoy-tradition",
+      "occupation": "Épouse d’Hugonet de Pingon",
+      "summary": "Catherine de Tabia est la femme d’Hugues, ou Hugonet, de Pigono, et la mère de Jean l’archivaire et de Guillemette. Les Tabia sont une famille venue de Ligurie : Louis de Tabia, juriste, compte alors parmi les grands officiers de Provence.",
+      "tags": [
+        "Aix"
+      ],
+      "parents": [],
+      "spouses": [
+        "hugonet-pingon-aix"
+      ],
+      "children": [
+        "jean-pingon-aix-1418",
+        "guillelme-pigono-1473"
+      ],
+      "sources": [
+        {
+          "label": "Annales de Provence, Société d’études provençales, 1913 et 1921, notices Pigono",
+          "url": "https://books.google.com/books?id=taxNAAAAMAAJ"
+        },
+        {
+          "label": "Noël Coulet, « Une famille aixoise d’origine florentine », La Toscane et les Toscans autour de la Renaissance, 1999, p. 257-269",
+          "url": "https://books.google.com/books?id=u8VGAAAAMAAJ"
+        }
+      ],
+      "parentLinks": [],
+      "aliases": [],
+      "arms": []
+    },
+    {
+      "id": "bertranne-drogoli",
+      "given": "Bertranne",
+      "family": "Drogoli",
+      "particle": "",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "première épouse de Jean, vers 1414",
+      "layoutYear": 1414,
+      "place": "Aix-en-Provence",
+      "sex": "F",
+      "branch": "savoy-tradition",
+      "occupation": "Épouse de Jean de Pingon, archivaire",
+      "summary": "Bertranne est la fille de Brémond Drogoli et la nièce d’un maître rational de Provence. Le mémoire de Cusy, qui l’appelle Bertranette, donne la date de son contrat avec Jean : le 14 février 1414. Noël Coulet la retrouve de son côté dans les registres d’Aix.",
+      "tags": [
+        "1414",
+        "Aix"
+      ],
+      "parents": [],
+      "spouses": [
+        "jean-pingon-aix-1418"
+      ],
+      "children": [],
+      "sources": [
+        {
+          "label": "Noël Coulet, « Les juristes dans les villes de la Provence médiévale », 1991, p. 322-324",
+          "url": "https://books.google.com/books?id=Lui4AAAAIAAJ"
+        },
+        {
+          "label": "Annales de Provence, Société d’études provençales, 1913 et 1921, notices Pigono",
+          "url": "https://books.google.com/books?id=taxNAAAAMAAJ"
+        }
+      ],
+      "parentLinks": [],
+      "aliases": [],
+      "arms": []
+    },
+    {
+      "id": "jeanne-veuve-terras",
+      "given": "Jeanne",
+      "family": "",
+      "particle": "",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "seconde épouse de Jean, 1437–1438",
+      "layoutYear": 1437,
+      "place": "Aix-en-Provence",
+      "sex": "F",
+      "branch": "savoy-tradition",
+      "occupation": "Épouse de Jean de Pingon, archivaire",
+      "summary": "Jeanne, dite aussi Magdeleine, est veuve d’un Terras quand elle épouse Jean, l’archivaire. Le mémoire de Cusy date leur contrat du 15 mai 1437 ; un acte d’Aix montre Jean remarié avec elle le 19 avril 1438.",
+      "tags": [
+        "1437",
+        "Aix"
+      ],
+      "parents": [],
+      "spouses": [
+        "jean-pingon-aix-1418"
+      ],
+      "children": [],
+      "sources": [
+        {
+          "label": "Noël Coulet, « Les juristes dans les villes de la Provence médiévale », 1991, p. 322-324",
+          "url": "https://books.google.com/books?id=Lui4AAAAIAAJ"
+        },
+        {
+          "label": "Annales de Provence, Société d’études provençales, 1913 et 1921, notices Pigono",
+          "url": "https://books.google.com/books?id=taxNAAAAMAAJ"
+        }
+      ],
+      "parentLinks": [],
+      "aliases": [],
+      "arms": []
     }
   ],
   "focusLine": [

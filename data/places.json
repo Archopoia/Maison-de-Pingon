@@ -2,8 +2,8 @@
   "meta": {
     "title": "Lieux de la carte",
     "updated": "2026-12-24",
-    "people": 686,
-    "nameTree": 127,
+    "people": 708,
+    "nameTree": 133,
     "unsupportedPeople": [],
     "unsupportedNameTree": [],
     "note": "Un lieu par fiche. La carte lit data/family.json et pieces/name-tree/notices.json ; une fiche nouvelle dont le lieu figure au gazetteer est placée même sans entrée dédiée."
@@ -855,6 +855,27 @@
       "precision": "commune",
       "label": "Morges",
       "labelEn": "Morges"
+    },
+    "vienne": {
+      "lat": 45.5253,
+      "lon": 4.8745,
+      "precision": "commune",
+      "label": "Vienne",
+      "labelEn": "Vienne"
+    },
+    "bingen": {
+      "lat": 49.9668,
+      "lon": 7.895,
+      "precision": "commune",
+      "label": "Bingen",
+      "labelEn": "Bingen"
+    },
+    "andlau": {
+      "lat": 48.387,
+      "lon": 7.417,
+      "precision": "commune",
+      "label": "Andlau",
+      "labelEn": "Andlau"
     },
     "binges": {
       "lat": 47.333,
@@ -1814,6 +1835,10 @@
     "Binnins": "begnins",
     "Bignins": "begnins",
     "Morges": "morges",
+    "Vienne": "vienne",
+    "Bingen": "bingen",
+    "Pinguia": "bingen",
+    "Andlau": "andlau",
     "Binges": "binges",
     "Binges / Benges": "binges",
     "Pionneins": "pionneins",
@@ -1919,6 +1944,7 @@
     "pignone-del-carretto": "naples",
     "binningi-begnins": "begnins",
     "begon-paris": "paris",
+    "bingen-pinguia": "bingen",
     "forstemann-attestations": "francie",
     "begon-asti": "casasco",
     "begon-cluny-savigny": "lyonnais",
@@ -8790,6 +8816,226 @@
       "precision": "commune",
       "from": "place",
       "reason": "place : Aranc"
+    },
+    "jean-pigone-prieur-1405": {
+      "placeKey": "aix",
+      "label": "Aix-en-Provence",
+      "labelEn": "Aix-en-Provence",
+      "lat": 43.5297,
+      "lon": 5.4474,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Aix-en-Provence · Sospel"
+    },
+    "bermond-pigon-consul-1399": {
+      "placeKey": "aix",
+      "label": "Aix-en-Provence",
+      "labelEn": "Aix-en-Provence",
+      "lat": 43.5297,
+      "lon": 5.4474,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Aix-en-Provence"
+    },
+    "pierre-pigono-notaire-1420": {
+      "placeKey": "aix",
+      "label": "Aix-en-Provence",
+      "labelEn": "Aix-en-Provence",
+      "lat": 43.5297,
+      "lon": 5.4474,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Aix-en-Provence"
+    },
+    "jeanne-chiaro-bernardo": {
+      "placeKey": "aix",
+      "label": "Aix-en-Provence",
+      "labelEn": "Aix-en-Provence",
+      "lat": 43.5297,
+      "lon": 5.4474,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Aix-en-Provence"
+    },
+    "dame-mimet-pigono": {
+      "placeKey": "aix",
+      "label": "Aix-en-Provence",
+      "labelEn": "Aix-en-Provence",
+      "lat": 43.5297,
+      "lon": 5.4474,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Mimet · Aix-en-Provence"
+    },
+    "pierre-chaussegros-mimet": {
+      "placeKey": "aix",
+      "label": "Aix-en-Provence",
+      "labelEn": "Aix-en-Provence",
+      "lat": 43.5297,
+      "lon": 5.4474,
+      "precision": "region",
+      "from": "branch-seat",
+      "reason": "siège de branche, lieu personnel non nommé sur la fiche (savoy-tradition)"
+    },
+    "honorade-chaussegros": {
+      "placeKey": "aix",
+      "label": "Aix-en-Provence",
+      "labelEn": "Aix-en-Provence",
+      "lat": 43.5297,
+      "lon": 5.4474,
+      "precision": "region",
+      "from": "branch-seat",
+      "reason": "siège de branche, lieu personnel non nommé sur la fiche (savoy-tradition)"
+    },
+    "jacobee-chaussegros": {
+      "placeKey": "aix",
+      "label": "Aix-en-Provence",
+      "labelEn": "Aix-en-Provence",
+      "lat": 43.5297,
+      "lon": 5.4474,
+      "precision": "region",
+      "from": "branch-seat",
+      "reason": "siège de branche, lieu personnel non nommé sur la fiche (savoy-tradition)"
+    },
+    "aysselene-pigone-1412": {
+      "placeKey": "provence",
+      "label": "Provence",
+      "labelEn": "Provence",
+      "lat": 43.7,
+      "lon": 5.5,
+      "precision": "region",
+      "from": "place",
+      "reason": "place : Provence"
+    },
+    "florimond-pingon-1498": {
+      "placeKey": "turin",
+      "label": "Turin",
+      "labelEn": "Turin",
+      "lat": 45.0703,
+      "lon": 7.6869,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Turin · diocèse de Mâcon"
+    },
+    "pierre-pingon-etudiant-turin": {
+      "placeKey": "chambery",
+      "label": "Chambéry",
+      "labelEn": "Chambéry",
+      "lat": 45.5646,
+      "lon": 5.9178,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Chambéry · Turin"
+    },
+    "rozelino-pingonis-1064": {
+      "placeKey": "andlau",
+      "label": "Andlau",
+      "labelEn": "Andlau",
+      "lat": 48.387,
+      "lon": 7.417,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Andlau"
+    },
+    "henri-prevot-bingen-1123": {
+      "placeKey": "bingen",
+      "label": "Bingen",
+      "labelEn": "Bingen",
+      "lat": 49.9668,
+      "lon": 7.895,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Bingen"
+    },
+    "hildegarde-bingen": {
+      "placeKey": "bingen",
+      "label": "Bingen",
+      "labelEn": "Bingen",
+      "lat": 49.9668,
+      "lon": 7.895,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Bingen"
+    },
+    "jean-pinguins-vienne-1234": {
+      "placeKey": "vienne",
+      "label": "Vienne",
+      "labelEn": "Vienne",
+      "lat": 45.5253,
+      "lon": 4.8745,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Vienne"
+    },
+    "bego-macon-980": {
+      "placeKey": "macon",
+      "label": "Mâcon",
+      "labelEn": "Mâcon",
+      "lat": 46.3069,
+      "lon": 4.8283,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Mâcon"
+    },
+    "beggo-macon-odon": {
+      "placeKey": "macon",
+      "label": "Mâcon",
+      "labelEn": "Mâcon",
+      "lat": 46.3069,
+      "lon": 4.8283,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Mâcon"
+    },
+    "odon-fils-beggo": {
+      "placeKey": "macon",
+      "label": "Mâcon",
+      "labelEn": "Mâcon",
+      "lat": 46.3069,
+      "lon": 4.8283,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Mâcon"
+    },
+    "pierre-pegonis-1484": {
+      "placeKey": "aix",
+      "label": "Aix-en-Provence",
+      "labelEn": "Aix-en-Provence",
+      "lat": 43.5297,
+      "lon": 5.4474,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Aix-en-Provence"
+    },
+    "catherine-tabia": {
+      "placeKey": "aix",
+      "label": "Aix-en-Provence",
+      "labelEn": "Aix-en-Provence",
+      "lat": 43.5297,
+      "lon": 5.4474,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Aix-en-Provence"
+    },
+    "bertranne-drogoli": {
+      "placeKey": "aix",
+      "label": "Aix-en-Provence",
+      "labelEn": "Aix-en-Provence",
+      "lat": 43.5297,
+      "lon": 5.4474,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Aix-en-Provence"
+    },
+    "jeanne-veuve-terras": {
+      "placeKey": "aix",
+      "label": "Aix-en-Provence",
+      "labelEn": "Aix-en-Provence",
+      "lat": 43.5297,
+      "lon": 5.4474,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Aix-en-Provence"
     }
   },
   "nameTree": {
@@ -8813,6 +9059,17 @@
       "precision": "commune",
       "from": "summary",
       "reason": "Binningi de Begnins",
+      "kind": "branch"
+    },
+    "branch-bingen": {
+      "placeKey": "bingen",
+      "label": "Bingen",
+      "labelEn": "Bingen",
+      "lat": 49.9668,
+      "lon": 7.895,
+      "precision": "commune",
+      "from": "summary",
+      "reason": "Bingen, sur le Rhin",
       "kind": "branch"
     },
     "branch-rouergate": {
@@ -9408,6 +9665,61 @@
       "from": "summary",
       "reason": "registres d’Aranc",
       "kind": "person"
+    },
+    "rozelino": {
+      "placeKey": "andlau",
+      "label": "Andlau",
+      "labelEn": "Andlau",
+      "lat": 48.387,
+      "lon": 7.417,
+      "precision": "commune",
+      "from": "summary",
+      "reason": "Andlau, 1064",
+      "kind": "person"
+    },
+    "de-pinguia": {
+      "placeKey": "bingen",
+      "label": "Bingen",
+      "labelEn": "Bingen",
+      "lat": 49.9668,
+      "lon": 7.895,
+      "precision": "commune",
+      "from": "summary",
+      "reason": "Bingen",
+      "kind": "person"
+    },
+    "pinguins": {
+      "placeKey": "vienne",
+      "label": "Vienne",
+      "labelEn": "Vienne",
+      "lat": 45.5253,
+      "lon": 4.8745,
+      "precision": "commune",
+      "from": "title",
+      "reason": "Vienne, 1234",
+      "kind": "person"
+    },
+    "pinge": {
+      "placeKey": "bingen",
+      "label": "Bingen",
+      "labelEn": "Bingen",
+      "lat": 49.9668,
+      "lon": 7.895,
+      "precision": "commune",
+      "from": "title",
+      "reason": "Bingen",
+      "kind": "place"
+    },
+    "pinguia": {
+      "placeKey": "bingen",
+      "label": "Bingen",
+      "labelEn": "Bingen",
+      "lat": 49.9668,
+      "lon": 7.895,
+      "precision": "commune",
+      "from": "summary",
+      "reason": "Bingen",
+      "kind": "place"
     },
     "binges": {
       "placeKey": "binges",

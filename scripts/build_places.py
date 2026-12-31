@@ -154,6 +154,9 @@ add("andrezel", 48.6050, 2.8120, "commune", "Andrezel", aliases=["Andrezel (Brie
 add("constantinople", 41.0082, 28.9784, "commune", "Constantinople", "Constantinople", ["Constantinople"])
 add("begnins", 46.4410, 6.2470, "commune", "Begnins", aliases=["Begnins (Vaud)", "Begnins", "Sapaudia / Begnins", "Sapaudia / pays de Begnins (Vaud)", "*Binningos", "Binningi", "Bingins", "Binnins", "Bignins"])
 add("morges", 46.5110, 6.4980, "commune", "Morges", aliases=["Pays de Vaud / Morges"])
+add("vienne", 45.5253, 4.8745, "commune", "Vienne", aliases=["Vienne"])
+add("bingen", 49.9668, 7.8950, "commune", "Bingen", aliases=["Bingen", "Pinguia"])
+add("andlau", 48.3870, 7.4170, "commune", "Andlau", aliases=["Andlau"])
 add("binges", 47.3330, 5.3220, "commune", "Binges", aliases=["Binges", "Binges / Benges"])
 add("pionneins", 46.0500, 4.9500, "commune", "Pionneins", aliases=["Pionneins", "Pionneins / château", "*Pinningos", "*Pingos"])
 add("montluel", 45.8510, 5.0570, "commune", "Le Pingon, Montluel", "Le Pingon, Montluel", ["Le Pingon (Montluel)"])
@@ -457,6 +460,12 @@ NAME_TREE_PLACE = {
     "branch-germanique": ("clermont", "summary", "comte Becco de Clermont"),
     "branch-burgonde": ("begnins", "summary", "Binningi de Begnins"),
     "branch-rouergate": ("la-selve", "summary", "Bégon à La Selve"),
+    "branch-bingen": ("bingen", "summary", "Bingen, sur le Rhin"),
+    "pinge": ("bingen", "title", "Bingen"),
+    "pinguia": ("bingen", "summary", "Bingen"),
+    "de-pinguia": ("bingen", "summary", "Bingen"),
+    "rozelino": ("andlau", "summary", "Andlau, 1064"),
+    "pinguins": ("vienne", "title", "Vienne, 1234"),
     "branch-conques": ("conques", "summary", "Conques"),
     "branch-lyonnaise": ("theize", "summary", "Adpigo à Theizé"),
     "branch-provence": ("aix", "summary", "chaîne d’Aix"),
@@ -593,6 +602,7 @@ BRANCH_SEAT = {
     "pignone-del-carretto": "naples",
     "binningi-begnins": "begnins",
     "begon-paris": "paris",
+    "bingen-pinguia": "bingen",
     "forstemann-attestations": "francie",
     "begon-asti": "casasco",
     "begon-cluny-savigny": "lyonnais",
