@@ -125,6 +125,8 @@ RECIT = {
  "plume": f"{M}#acquisition-1635", "foire": "#cusy-barons", "abeilles": "#cusy-barons",
  "rousseau": "#malte-offices", "voltaire": "#voltaire-feuillasse", "pyroscaphe": f"{M}#dole",
  "aranc": f"{M}#mariage-1789", "communion": f"{M}#dole", "grues": "#xxe",
+ "cloche-thonon": "#cloche-thonon", "branches-reunies": "#reunion-branches", "reconnus": "#reunion-branches", "ferney": "#comedie-ferney",
+ "deux-sous": "#deux-sous-1786", "roi-lyon": "#roi-lyon-1790", "aumone": "#voeu-rumilly", "guillotin": "#aime-vincent-revolution",
 }
 
 # Chapitre des films : tous, dans l'ordre du temps, par siècle.
@@ -133,9 +135,9 @@ SIECLES = [
  ("xiii", "XIII<sup>e</sup> siècle", "13th century", "henry artaude fils-henry franchises vaud"),
  ("xiv", "XIV<sup>e</sup> siècle", "14th century", "saint-paul chemin blacas chancelier nazaret"),
  ("xv", "XV<sup>e</sup> siècle", "15th century", "fils-damoiseau yolande testament notaires lyobard trois-soeurs sion symond missel neuf-enfants maison-forte chambellan"),
- ("xvi", "XVI<sup>e</sup> siècle", "16th century", "edouard louis-deux chevaliers soeurs antoine-malte monsu philibert achat-cusy luyrieu filles-turin fin-provence nantua lettre-pere quinze-articles bologne lettre-amour quatre-freres duel"),
- ("xvii", "XVII<sup>e</sup> siècle", "17th century", "sales antoine-louis jumeaux trois-freres plume clouterie moutiers jardin ursulines visitandines jean-antoine foire visite abeilles registres rhin prangin passeport heritage-malte"),
- ("xviii", "XVIII<sup>e</sup> siècle", "18th century", "dole rougemont corlier recteurs mollie alexis marechal metz rousseau semoir voltaire gaspard givors arret pyroscaphe aranc noel revolution guillotin communion"),
+ ("xvi", "XVI<sup>e</sup> siècle", "16th century", "edouard louis-deux chevaliers soeurs antoine-malte monsu philibert achat-cusy luyrieu filles-turin fin-provence nantua lettre-pere quinze-articles bologne lettre-amour quatre-freres cloche-thonon duel"),
+ ("xvii", "XVII<sup>e</sup> siècle", "17th century", "sales antoine-louis jumeaux trois-freres plume clouterie moutiers jardin ursulines visitandines jean-antoine foire visite abeilles registres rhin prangin passeport heritage-malte branches-reunies"),
+ ("xviii", "XVIII<sup>e</sup> siècle", "18th century", "dole rougemont corlier recteurs mollie alexis marechal metz rousseau semoir voltaire ferney gaspard givors arret reconnus pyroscaphe deux-sous aranc roi-lyon noel revolution guillotin communion aumone"),
  ("xix-xxi", "Du XIX<sup>e</sup> siècle à nos jours", "From the 19th century to today", "jean-louis particule clement ingenieur grues transcable lac"),
 ]
 
@@ -150,15 +152,15 @@ GROUPES = [
  (M, '<p>Guichenon fait de Louis II le petit-fils', "missel neuf-enfants"),
  (M, '<p>De Pierre le chambellan et', "chambellan edouard"),
  (M, '<p>Louis II naît en juin 1483', "louis-deux monsu"),
- (M, '<p>En 1566, il est baron de Cusy et seigneur', "filles-turin bologne lettre-pere quinze-articles lettre-amour sales"),
+ (M, '<p>En 1566, il est baron de Cusy et seigneur', "filles-turin bologne lettre-pere quinze-articles lettre-amour cloche-thonon sales"),
  (M, '<p>Son frère <a href="arbre.html#pierre-marie-pingon">', "nantua soeurs"),
  (M, '<p><a href="arbre.html#louis-ier">Louis I<sup>er</sup></a>, secrétaire', "maison-forte"),
  (M, '<p>Antoine, petit-fils de Louis I<sup>er</sup>, entre à Malte', "antoine-malte"),
  (M, '<p>Le 10 mars 1560, l’année même de la plaque', "achat-cusy luyrieu"),
- (M, '<p>Le tapuscrit de Pierre-Henri de Pingon donne à Aymé huit enfants', "jumeaux trois-freres passeport heritage-malte antoine-louis jardin rhin quatre-freres ursulines visitandines clouterie moutiers"),
- (M, '<p>En 1773, <a href="arbre.html#aime-vincent">', "semoir guillotin"),
- (M, '<p>Le carton 1E2329 fait d’', "prangin gaspard"),
- (M, '<p>L’arrêt de 1779 suit François', "arret"),
+ (M, '<p>Le tapuscrit de Pierre-Henri de Pingon donne à Aymé huit enfants', "jumeaux trois-freres passeport heritage-malte branches-reunies antoine-louis jardin rhin quatre-freres ursulines visitandines clouterie moutiers"),
+ (M, '<p>En 1773, <a href="arbre.html#aime-vincent">', "semoir ferney guillotin aumone"),
+ (M, '<p>Le carton 1E2329 fait d’', "prangin gaspard deux-sous roi-lyon"),
+ (M, '<p>L’arrêt de 1779 suit François', "arret reconnus"),
  (M, '<p>Un autre fils de Jean-Baptiste et de Françoise', "dole metz"),
  (M, '<p>Au milieu du XVII<sup>e</sup> siècle, <a href="arbre.html#jean-antoine-pingon">', "jean-antoine"),
  (M, '<p>Après Jean-Antoine, les actes paroissiaux', "rougemont mollie alexis marechal"),
@@ -186,6 +188,12 @@ GROUPES = [
  (C, '<p>Le 6 août 1677, à Aranc, Claude Neysellon', "registres mollie"),
  (C, '<p>Salagnat, le hameau du pré acheté', "visite saint-paul"),
  (C, '<p>L’<a href="monographie.html#collateral">histoire</a> mène à <a href="arbre.html#pierre-joseph">', "ingenieur transcable"),
+ (C, '<p>Au début de 1598, à Thonon', "cloche-thonon"),
+ (C, '<p>À Annecy, <a href="arbre.html#francois-duines">', "branches-reunies"),
+ (C, '<p>Deux ans plus tôt, l’arrêt de Turin', "reconnus"),
+ (C, '<p>Hyacinthe est homme de son siècle', "ferney"),
+ (C, '<p id="voeu-rumilly">', "aumone"),
+ (C, '<p>Le 16 décembre, il part en chaise', "deux-sous roi-lyon"),
  (C, '<p>À Annecy, la maison porte encore le nom. ', "clouterie"),
 ]
 
@@ -244,7 +252,8 @@ for k, _, _, _, tf, te, cf, ce, _ in A + B + D:
     for i in re.findall(r"arbre\.html#([^\"]+)", cf): assert i in ids, i
     ajoute(tf, te)
     ajoute(re.sub("<[^>]+>", "", tf), re.sub("<[^>]+>", "", te))
-    lire = (f'<a href="{M}#film-{k}">Lire le récit</a>', f'<a href="{M}#film-{k}">Read the story</a>')
+    la = RECIT.get(k, f"{M}#film-{k}")
+    lire = (f'<a href="{la}">Lire le récit</a>', f'<a href="{la}">Read the story</a>')
     tous = (f'<a href="{C}#films">Voir tous les films</a>', f'<a href="{C}#films">Watch all the films</a>')
     for fr, en in (lire, tous):
         ajoute(f"<strong>{tf}</strong> {cf} {fr}", f"<strong>{te}</strong> {ce} {en}")
