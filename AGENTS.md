@@ -84,7 +84,9 @@ The house line the site follows is Aix → Aranc → bras savoisien → cadette 
 
 ANF / pont-agnatique / filiation-bridge working notes are kept privately, not in this public repository.
 
-The ANF working file and three filiation working notes were withdrawn on 31 December 2026 at the owner's request. Do not restore them here; give new ones to the owner directly.
+The ANF working file and three filiation working notes were withdrawn on 31 December 2026 at the owner's request. Do not restore them here.
+
+**Where they are:** the owner's private Google Drive, folder `LIFE / Maison de Pingon - private research` (reachable through the owner's Drive connector). Save new private notes there. This repository is public: never put the folder's link or ID, or what the notes say, in it.
 
 Also keep research **méthode** corpus agent-only:
 - `pieces/method/` (guide / catalogue captures)
