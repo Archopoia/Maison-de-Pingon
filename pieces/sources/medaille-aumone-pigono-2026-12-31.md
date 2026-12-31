@@ -29,7 +29,7 @@ Photographie du propriétaire : `pieces/rumilly-deliberation-1808.jpg`. Extrait 
 
 ## 3. Registres de Millau et *de Pigono*
 
-- **Marseille.** Archives des Bouches-du-Rhône, B 278, B 284 et B 293 (serments de Millau, dénombrement du Gévaudan) ; copie parallèle, Archives de la Lozère, G 455 ; Temple et Hôpital, 56 H. Cotes données par *Heresis*, 2020 ; voir aussi Belmon, genealogie-aveyron.fr, article 517. **Non numérisés à notre connaissance ; non lus.** Aucun *Pigon* dans ce qui en est publié.
+- **Marseille.** Archives des Bouches-du-Rhône, B 278, B 284 et B 293 (serments de Millau, dénombrement du Gévaudan) ; copie parallèle, Archives de la Lozère, G 455 ; Temple et Hôpital, 56 H. Cotes données par *Heresis*, 2020 ; voir aussi Belmon, genealogie-aveyron.fr, article 517. **Non numérisés à notre connaissance ; non lus.** (Corrigé le même jour : les trois cotes sont en ligne et ont été lues, voir [`marseille-b278-b284-b293-2026-12-31.md`](marseille-b278-b284-b293-2026-12-31.md).) Aucun *Pigon* dans ce qui en est publié.
 - **Bégon autour des comtes** : Bégon de Creissels et Bégon de Sévérac, chevaliers ; château de Sévérac tenu du comte de Barcelone en 1150 ; Frotard Begon, 1154, hôpital de Creissels. Bonnecombe, 1216 : *Ego Uga Amiliavi […] et ego Bego Amiliavi*.
 - **Bernard, chanoine d'Albi** : Jean XXII, *Lettres communes*, t. VII, n° 30442 (A. 29, f. 307, 19 novembre 1327), « Bernardo de Begono » ; n° 30786 (A. 29, f. 533), « Bernardo Begonis ». Même registre, n° 40122 (f. 659, janvier 1328), « Bertrando de Pigono ». Éclaire la forme ; ne prouve pas de parenté.
 - **Arnold, fils de Pigo de Luxembourg** : t. V, n° 21092 (A. 22, f. 332 ; fin novembre 1324) : « Arnoldo nato Pigonis de Lucemborg prov. canon. […] s. Castoris in Confluentia, Treveren. di., consid. Joannis Bohemiae regis ». Le roi Jean est celui dont le mémoire 27-23 dit Guillaume chancelier. Parenté non dite.
@@ -39,5 +39,5 @@ Photographie du propriétaire : `pieces/rumilly-deliberation-1808.jpg`. Extrait 
 
 ## 4. À chercher
 
-1. À Marseille, en salle : B 278, B 284, B 293, à *Pigon*, *Pigo*, *Bego*.
+1. À Marseille : B 278, B 284, B 293, à *Pigon*, *Pigo*, *Bego*. Fait en ligne le 31 décembre 2026, voir [la note](marseille-b278-b284-b293-2026-12-31.md).
 2. À Luxembourg : un *Pigo*, échevin ou bourgeois, vers 1290-1324.
