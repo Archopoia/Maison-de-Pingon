@@ -6,10 +6,11 @@ Note de travail, non liée aux pages publiques. Question : un homme nommé Pigon
 
 **Aucune source trouvée ne comble le manque.** Aucun acte lu ne nomme le même homme en Rouergue et à Aix sous le nom de Pigon, Picon ou Bégon.
 
-Deux résultats changent l'état du dossier :
+Trois résultats changent l'état du dossier :
 
 1. **La preuve par le dictionnaire de Guérard s'affaiblit beaucoup.** L'entrée « Piconum, Pigo, Bégon » est très probablement tirée du surnom de Bertrand lui-même. Elle ne peut donc pas servir à prouver d'où il venait.
 2. **La route est attestée, pour d'autres hommes.** Un Bertrand de Milhau traite à Aix avec le comte de Provence en juillet 1192. Le passage du Rouergue à Aix a donc existé, mais ces hommes s'appellent « de Millau ».
+3. **Un lieu-dit « Pigon » existe à Aix, vers 1276.** Le surnom de Bertrand peut donc venir d'un lieu d'Aix, ou ce lieu de sa famille. Voir le complément, section 7.
 
 L'hypothèse n'est ni prouvée ni exclue. Elle repose désormais sur la ressemblance des noms et sur un itinéraire possible.
 
@@ -91,6 +92,33 @@ Antoine du Bourg, [*Histoire du Grand-Prieuré de Toulouse*](https://archive.org
 - **Le chanoine de 1246.** L'acte n° 1035 oppose le prévôt de Pignans à un prieur de Saint-Victor. « Bertrandi de Pigone canonici » est donné sans nom de chapitre. Il a pu être chanoine de Pignans autant que d'Aix : hypothèse, à vérifier.
 - **Bermond Jourdain, 1256.** À Nîmes, à la mi-juillet 1256 (jour mal lu par la machine), l'archevêque d'Aix juge une affaire de l'abbaye de Silvanès. Témoin : « Bermundo Jordano, priore Beate Marie de Sede Aquensi » (Silvanès, n° 508, p. 443). Il porte le même nom que Bego Jordani, prieur de Lavergne en 1235. Nom courant ; aucune parenté dite.
 
+## 7. Complément : Google Livres et OpenEdition
+
+Recherches par mots. Google ne montre que des extraits : une absence de résultat n'est pas une preuve d'absence.
+
+**La Selve.** [Ourliac et Magnou, *Le cartulaire de La Selve*](https://books.google.com/books?id=HMwAEQAAQBAJ), 1985. Index, p. 360 : « Joan de Begon, 180 ». L'acte n° 180, p. 244, nomme « Joan de Begon e Segalar ». Un autre acte, p. 208, nomme « lo preveire da Begon ».
+
+- Attesté : on pouvait s'appeler « de Begon » autour de La Selve, et ce nom s'y écrit avec un B.
+- *Pigon*, *Pigo*, *Pico* et *Picon* ne donnent aucun résultat, ni *Ermengaud*. *Aquis* et *Aix* ne donnent que « aquis » au sens d'eaux et un lieu d'édition.
+- Ne prouve pas qu'un Joan de Begon soit venu en Provence.
+
+**Un lieu-dit à Aix.** [Inventaire-sommaire des Archives des Bouches-du-Rhône, chapitre Saint-Sauveur d'Aix](https://books.google.com/books?id=O7dEAQAAMAAJ), 1910.
+
+- P. 14, acte classé juste avant le n° 187 (1276) : « … Guillaume Gavaudan d'une ferrage au lieu dit Pigon, prix 7 l. de provençaux coronat. »
+- P. 19, près du n° 263 (1285) : « … Pigon, sur le chemin du moulin de Sainte-Marguerite ».
+- P. 5, juste avant le n° 68 bis (1249) : « … Pigon, prix 4 l. coronat. » L'extrait ne dit pas s'il s'agit du lieu ou d'un homme.
+
+Attesté : un lieu nommé Pigon à Aix vers 1276, trente ans après Bertrand. Hypothèse : le surnom vient de ce lieu, ou le lieu a pris le nom de la famille. Dans les deux cas, le Rouergue n'est plus nécessaire pour expliquer le nom. Dates à contrôler sur les pièces.
+
+**Une seule personne, trois graphies.** [*L'enquête générale de Leopardo da Foligno en Provence occidentale*](https://books.google.com/books?id=6-EYM_WKuF4C), 2013, AD13 B 1109, île de Saint-Geniès (Martigues). Index, p. 747 : « Pigono / Pignono / Pingono, Bermundus de, olim bajulus (1323) », fol. 6 v, 11 v et 31 v. P. 36 : « Sa femme Alasacia a été nourrice de Raymond Bérenger, fils de Charles II, fol. 89, 90, 91 ».
+
+- Attesté : le registre écrit le même homme Pigono, Pignono et Pingono. Deux actes cités sont du 1er mai et du 9 décembre 1323.
+- L'éditeur fait d'Alasacia, dite aussi « Adalacia de Pigono », la femme de Bermond. Le site a deux fiches, Adelasia de Pigone et Alsacie, femme de Bermond : ce serait une seule personne. Le site le donne déjà comme possible ; rien n'est modifié.
+
+**Pierre de Pigono, syndic d'Aix.** Pitton, 1666 : « 1359. Jean Sire, Bertrand Estaphany, Pierre de Pigono. 1361. Robert de Saint Martin… » L'année manquante dans la note Aix, Bingen, Aranc est donc 1359, selon cette mise en page.
+
+**OpenEdition.** Sept études lues par mots sur le Temple, l'Hôpital et le Rouergue : aucun Pigon, aucun Bégon, aucun chanoine d'Aix. HAL : aucun texte pour « Pigono ».
+
 ## Recherches sans résultat
 
 Aucun *Pigon*, *Pigo* ou *Picon* venu du Rouergue dans : Hospitaliers, t. I à IV ; d'Albon, *Temple* ; GCN Aix, Marseille, Arles et Avignon ; Layettes ; *Histoire de Languedoc*, t. V et VIII ; Blancard, *Commerce de Marseille* ; Baratier, *Enquêtes de Charles Ier*. Dans ce dernier, *Li Picont* de Saint-Maximin sont des tenanciers sans origine indiquée.
@@ -100,15 +128,17 @@ Texte reconnu automatiquement : une forme mal lue a pu échapper. Les passages c
 ## Non consultés
 
 - Benoit, *Recueil des actes des comtes de Provence* (1925) : c'est l'ouvrage imprimé le plus utile ; pas de texte libre trouvé.
-- Ourliac et Magnou, *Le cartulaire de La Selve* (1985) : noms des frères du Temple ; pas de texte libre trouvé.
+- Ourliac et Magnou, *Le cartulaire de La Selve* (1985) : cherché par mots dans l'aperçu de Google Livres (section 7), pas lu en entier.
 - Carraz, *L'ordre du Temple dans la basse vallée du Rhône* : seulement signalé.
 - Constans, *Le Livre de l'Épervier* (Millau, 1882) : pas trouvé sur archive.org.
-- Gallica, Persée, OpenEdition, Google Livres et les Archives des Bouches-du-Rhône : non accessibles depuis cette machine.
-- Registres B 278, B 284 et B 293, à Marseille : non lus.
+- Gallica : refuse les visites automatiques (blocage du site lui-même). Persée : interdit la lecture automatique dans son fichier robots ; une seule recherche faite (« Pigono » et Aix, aucun résultat), puis arrêt.
+- Benoit : les notices de Google Livres n'offrent aucune page.
+- B 278, B 284 et B 293, à Marseille : en ligne, lus en partie le même jour dans une autre recherche ; aucun Pigon, aucun lien avec Aix.
 
 ## Ce qui trancherait, dans l'ordre
 
 1. L'index de Benoit, à *Pigon*, *Picon*, *Bego*.
-2. L'index d'Ourliac et Magnou : un frère du Temple « de Begon » passé à Aix ou à Bayle, ou Raimond Ermengaud.
-3. Les registres de Millau à Marseille.
+2. Le n° 180 de La Selve en entier, avec sa date, et toute trace de ce « Joan de Begon » hors du Rouergue.
+   Et les pièces 2 G 5 à 2 G 19 des Archives des Bouches-du-Rhône (1249 à 1285) : elles diront depuis quand le lieu-dit « Pigon » existe à Aix.
+3. Le reste des liasses de Millau à Marseille.
 4. L'image du manuscrit H(1) 630 pour l'acte de 1246, et les listes de chanoines de Pignans.
