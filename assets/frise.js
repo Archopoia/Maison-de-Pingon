@@ -16,6 +16,7 @@
     return e;
   };
   const base = new URL("assets/frise/", document.baseURI).href;
+  const V = "?v=" + (box.dataset.frise || "1");
 
   fetch(base + "frise.json?v=" + (box.dataset.frise || "1"))
     .then((r) => { if (!r.ok) throw new Error(r.status); return r.json(); })
@@ -122,8 +123,8 @@
     const show = (it) => {
       if (!it.img.src) {
         it.img.sizes = Math.round(it.img.clientWidth || 533) + "px";
-        it.img.srcset = base + it.s.k + "-720.webp 720w, " + base + it.s.k + "-1280.webp 1280w";
-        it.img.src = base + it.s.k + "-1280.webp";
+        it.img.srcset = base + it.s.k + "-720.webp" + V + " 720w, " + base + it.s.k + "-1280.webp" + V + " 1280w";
+        it.img.src = base + it.s.k + "-1280.webp" + V;
       }
       if (!it.fig.classList.contains("est-place")) place(it);
     };

@@ -2,7 +2,7 @@
 
 Entrées : scenes.txt (clé|lieu et date|phrase|anglais|anglais|personnes de gauche à droite), tetes.txt (haut de chaque tête, en % du dessin)
 et un dossier de dessins 1536 x 864 nommés CLÉ.png. Usage : python3 scripts/frise/construire.py DOSSIER
-(sans dossier, seul frise.json est réécrit).
+(seules les scènes présentes dans le dossier sont refaites ; sans dossier, seul frise.json est réécrit).
 """
 import json,re,sys,pathlib,cv2,numpy as np,os,subprocess
 ICI=pathlib.Path(__file__).resolve().parent;R=str(ICI.parents[1])+'/';SRC=sys.argv[1] if len(sys.argv)>1 else None;O=R+'assets/frise/';os.makedirs(O,exist_ok=True)
@@ -23,7 +23,7 @@ S=[]
 for l in open(ICI/'scenes.txt'):
     if not l.strip():continue
     k,tf,cf,te,ce,ids=l.strip().split('|');ids=ids.split();cf=re.sub(' ([;:?!»])','\u00a0\\1',cf).replace('« ','«\u00a0');assert len(ids)==len(pos[k]),k
-    if SRC:
+    if SRC and pathlib.Path(f'{SRC}/{k}.png').exists():
         im=cv2.imread(f'{SRC}/{k}.png').astype(np.float32);h,w=im.shape[:2]
         # même papier partout : on ramène le papier de chaque dessin au ton commun
         g=cv2.GaussianBlur(im,(0,0),12);c=[np.median(g[y0:y1,x0:x1].reshape(-1,3),0) for y0,y1,x0,x1 in((4,90,4,300),(4,90,w-300,w-4),(h-26,h-3,4,300),(h-26,h-3,w-300,w-4))]
