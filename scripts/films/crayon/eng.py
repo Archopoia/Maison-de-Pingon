@@ -180,6 +180,16 @@ def water(y0,y1,a=2.4,x0=0,x1=1):
 def wind(x,y,r,a=2.5,sp=3.2):
     g=np.exp(-(((XX/pw-x)**2+(YY/pw-y)**2)/(2*r*r)))
     return lambda im,t:RM(im,(XX+g*a*np.sin(t*sp+YY*.05+XX*.03)).astype(np.float32),(YY+g*a*.6*np.sin(t*sp*.9+XX*.06)).astype(np.float32),cv2.INTER_LINEAR)
+def geste(x,y,r,deg=4,keys=((2,1),(4.2,0)),dy=.12,dur=.9):
+    """Un geste : la zone ronde (x,y,r) tourne un peu autour d'un point placé dy plus bas (la nuque, le coude)."""
+    d=np.sqrt((XX/pw-x)**2+(YY/pw-y)**2)/r;g=1-smooth(d,.95,1.9);cx,cy=x*pw,(y+dy)*pw
+    def f(im,t):
+        t=math.floor(t*12)/12;v=0.
+        for a,b in keys:v=v+(b-v)*st(a,a+dur,t)
+        if abs(v)<.01:return im
+        a=-math.radians(deg*v)*g;c,s=np.cos(a),np.sin(a);X,Y=XX-cx,YY-cy
+        return RM(im,cx+c*X-s*Y,cy+s*X+c*Y,cv2.INTER_CUBIC,borderMode=cv2.BORDER_REPLICATE)
+    return f
 def dots(scr,M,k,t,n,col,size,vx,vy,seed,box=(.05,.05,.95,.6),al=.8,ell=1.,sway=.02):
     r=np.random.RandomState(seed);X=r.rand(n,6);x0,y0,x1,y1=box;s=M[0,0]*pw
     ov=scr.copy()

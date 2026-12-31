@@ -27,6 +27,8 @@ S={'artaude':(50,'dor',60,[0,5,3,4,0,3,4,0],'tendre',['vent','oiseaux2']),'phili
 'abeilles':(48,'maj',66,[0,4,5,3,0,3,4,0],'tendre',['abeilles','oiseaux']),'rousseau':(50,'maj',70,[0,3,4,5,3,1,4,0],'tendre',['mer']),
 'voltaire':(55,'maj',104,[0,4,5,3,1,4,3,0],'danse',['oiseaux2']),'pyroscaphe':(53,'maj',84,[0,3,4,0,5,3,4,0],'elan',['cloche','vapeur']),
 'communion':(45,'dor',52,[0,3,6,4,0,3,4,0],'priere',['vent','aube']),'aranc':(50,'mix',108,[0,3,4,0,3,6,4,0],'danse',['cloche','foule']),
+'siecles':(50,'maj',80,[0,4,5,3,0,3,4,0],'elan',['vent2','oiseaux']),'henry':(50,'dor',68,[0,3,4,0,5,3,4,0],'tendre',['vent','cloche']),
+'chemin':(45,'dor',72,[0,6,3,4,0,5,4,0],'elan',['vent']),'testament':(55,'dor',84,[0,3,0,4,5,3,4,0],'danse',['oiseaux2']),'chevaliers':(48,'dor',76,[0,5,6,4,3,5,4,0],'elan',['vent']),
 'plume':(52,'dor',62,[0,5,3,6,0,3,4,0],'tendre',['vent']),'grues':(48,'maj',88,[0,5,3,4,0,1,4,0],'elan',['vent2'])}
 def make(name,D):
     root,mode,bpm,prog,ch,amb=S[name];rng=np.random.default_rng(sum(map(ord,name)));R=random.Random(name);sc=MODE[mode];n=int(SR*(D+3));L=np.zeros(n);Rr=np.zeros(n);beat=60/bpm
@@ -88,4 +90,4 @@ def make(name,D):
 from multiprocessing import Pool
 def g(a):make(*a)
 if __name__=='__main__':
-    with Pool(2) as p:p.map(g,[(k,36 if k=='artaude' else 30) for k in S])
+    with Pool(2) as p:p.map(g,[(k,36 if k=='artaude' else 34) for k in (sys.argv[1:] or S)])

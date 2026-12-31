@@ -1,5 +1,7 @@
 # Planches des films de l’Histoire, à dessiner
 
+Cinq films tirés de la frise couvrent déjà ces récits : `siecles`, `henry`, `chemin`, `testament`, `chevaliers`. Les planches ci-dessous servent à les redessiner ou à en ajouter.
+
 Neuf films prévus, dans l’ordre du temps : `henry` (he), `consul` (cs), `chancelier` (gu), `chemin` (ch), `rhodes` (rh), `maisonforte` (mf), `pavie` (pa), `refuge` (ga), `belley` (be). Deux planches par film, quatre cases par planche, 1536 × 1024. La planche `heA` est faite (`planches/heA.jpg`). Chaque demande commence par l’en-tête commun.
 
 ## Où les poser, et ce que dit la source
@@ -16,7 +18,7 @@ Neuf films prévus, dans l’ordre du temps : `henry` (he), `consul` (cs), `chan
 | `refuge` | après `#prangin-xviiie` | Gaspard, chanoine-comte de Lyon, quitte Lyon en décembre 1790 ; vérifier sa notice |
 | `belley` | `#belley-1906` | L'abbé Jean Julien et le jugement de Belley, 9 mai 1906 |
 
-Avant de poser un film : relire la notice de la personne dans `data/family.json`, effacer toute fleur de lis (la bannière de `heA`, à droite de la salle voûtée, en porte), et mettre à jour le compte « douze films » (français, anglais, AGENTS.md).
+Avant de poser un film : relire la notice de la personne dans `data/family.json`, effacer toute fleur de lis (la bannière de `heA`, à droite de la salle voûtée, en porte), et mettre à jour le compte « dix-sept films » (français, anglais, AGENTS.md).
 
 ## En-tête commun
 

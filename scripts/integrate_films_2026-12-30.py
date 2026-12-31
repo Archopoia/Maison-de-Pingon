@@ -75,11 +75,50 @@ FILMS = [
   f"À Annecy, {T('pierre-joseph','Pierre-Joseph')} dessine une grue à tour plus légère, au bras triangulé. Les grues Pingon gagnent ensuite le Brésil et, en 1964, la foire de Moscou.",
   "Pierre-Joseph and the Pingon cranes",
   f"At Annecy, {T('pierre-joseph','Pierre-Joseph')} draws a lighter tower crane with a triangulated jib. Pingon cranes then reach Brazil and, in 1964, the Moscow fair."),
+ ("siecles", M, '<p class="lede">La maison a porté les titres de comte de Sallenôves',
+  "Huit siècles en une demi-minute",
+  f"{T('henry-aix-1225','Henry')} à Aix en 1225, {T('francois-1424','François')} à Aranc en 1424, {T('emmanuel-philibert','Emmanuel-Philibert')} à Turin, {T('hiacynthe-sallenoves','Hyacinthe')} et la lettre de Voltaire en 1761, les noces d’Aranc en 1789, puis la génération d’aujourd’hui.",
+  "Eight centuries in half a minute",
+  f"{T('henry-aix-1225','Henry')} at Aix in 1225, {T('francois-1424','François')} at Aranc in 1424, {T('emmanuel-philibert','Emmanuel-Philibert')} at Turin, {T('hiacynthe-sallenoves','Hyacinthe')} and Voltaire’s letter in 1761, the wedding at Aranc in 1789, then today’s generation."),
+ ("henry", M, '<p>La maison naît à Aix. La généalogie conservée',
+  "Henry d’Aix et les siens, 1225–1295",
+  f"{T('henry-aix-1225','Henry')}, chevalier et citoyen d’Aix en 1225, épouse Catherine d’Oraison par contrat du 23 juillet 1239. Ils ont quatre fils et une fille, {T('artaude-fille-henry','Artaude')}. {T('jacques-pingon-chieri-1275','Jacques')} s’établit à Chieri, en Piémont ; {T('jean-1295','Jean')}, petit-fils d’Henry, tient ses lettres de 1295.",
+  "Henry of Aix and his family, 1225–1295",
+  f"{T('henry-aix-1225','Henry')}, knight and citizen of Aix in 1225, marries Catherine d’Oraison by contract of 23 July 1239. They have four sons and a daughter, {T('artaude-fille-henry','Artaude')}. {T('jacques-pingon-chieri-1275','Jacques')} settles at Chieri, in Piedmont; {T('jean-1295','Jean')}, Henry’s grandson, holds his letters of 1295."),
+ ("chemin", M, '<p><a href="arbre.html#jean-1295">Jean</a> tient des lettres de 1295',
+  "D’Aix à la cour de Savoie, au XIV<sup>e</sup> siècle",
+  f"{T('bermond-aix-1332','Bermond')} reconnaît Equessery le 23 juillet 1332. Ses fils {T('louis-fils-bermond','Louis')} et {T('peyret-fils-bermond','Peyret')} vendent Germi le 9 janvier 1337. La maison fait de {T('guillaume-pingon','Guillaume')} un chancelier du roi de Bohême. {T('pierre-damoiseau','Pierre')}, dit un arbre de la famille, est « venu de Provence en la Cour de Savoye ».",
+  "From Aix to the court of Savoy, in the 14th century",
+  f"{T('bermond-aix-1332','Bermond')} acknowledges Equessery on 23 July 1332. His sons {T('louis-fils-bermond','Louis')} and {T('peyret-fils-bermond','Peyret')} sell Germi on 9 January 1337. The family makes {T('guillaume-pingon','Guillaume')} a chancellor to the king of Bohemia. {T('pierre-damoiseau','Pierre')}, says one family tree, “came from Provence to the court of Savoy”."),
+ ("testament", M, '<p>En 1424, noble François de Pingon, d’Aranc, fils du damoiseau',
+  "D’Aranc à la maison-forte de Pingon, 1424–1480",
+  f"En 1424, {T('francois-1424','François')} dicte son testament et fait de son fils {T('antoine-fils-francois','Antoine')} son héritier. Son neveu {T('pierre-secretaire','Pierre')} est secrétaire des ducs de Savoie. Vers 1480, {T('louis-ier','Louis')}, fils de Pierre, bâtit à La Motte la maison-forte de Pingon.",
+  "From Aranc to the fortified house of Pingon, 1424–1480",
+  f"In 1424, {T('francois-1424','François')} dictates his will and makes his son {T('antoine-fils-francois','Antoine')} his heir. His nephew {T('pierre-secretaire','Pierre')} is secretary to the dukes of Savoy. About 1480, {T('louis-ier','Louis')}, Pierre’s son, builds the fortified house of Pingon at La Motte."),
+ ("chevaliers", M, '<p>Antoine, petit-fils de Louis I<sup>er</sup>, entre à Malte',
+  "Rhodes, Pavie et Malte",
+  f"D’après le mémoire de Cusy, {T('amad-rhodes-1463','Amad')}, chevalier de Rhodes, meurt dans l’île en 1463, et le jeune {T('antoine-pavie','Antoine')} part à la guerre de Pavie. Un autre {T('antoine-malte-1549','Antoine')} est chevalier de Malte en 1549. Au XVIII<sup>e</sup> siècle, {T('marie-hyacinthe-malte','François-Marie-Hyacinthe')} sert l’ordre comme capitaine de galères.",
+  "Rhodes, Pavia and Malta",
+  f"According to the Cusy memoir, {T('amad-rhodes-1463','Amad')}, knight of Rhodes, dies on the island in 1463, and the young {T('antoine-pavie','Antoine')} goes to the war of Pavia. Another {T('antoine-malte-1549','Antoine')} is a knight of Malta in 1549. In the 18th century, {T('marie-hyacinthe-malte','François-Marie-Hyacinthe')} serves the Order as a galley captain."),
 ]
 
-# Chapitres : les douze films à la suite, dans l'ordre du temps. Le lien mène au récit.
+# Récits des Chapitres montrés aussi dans l'Histoire, là où elle parle de la même personne.
+HISTOIRE = {
+ "artaude": '<p>Le feuillet 175 du mémoire présente',
+ "philibert": '<p>Il fait son droit à Padoue',
+ "duel": '<p>Le 23 avril 1560, à Labalme, dans l’Ain',
+ "foire": '<p><a href="arbre.html#ayme">Aymé</a>, fils de Jean-Bérold',
+ "abeilles": '<p>Le tapuscrit de Pierre-Henri de Pingon donne à Aymé huit enfants',
+ "voltaire": '<p>En 1773, <a href="arbre.html#aime-vincent">',
+ "rousseau": '<p>Le même tapuscrit dit Hyacinthe né en 1714',
+ "grues": '<p>La lignée entre dans le XX<sup>e</sup> siècle avec',
+}
+
+# Chapitres : tous les films à la suite, dans l'ordre du temps. Le lien mène au récit.
 ORDRE = {
- "artaude": "#memorie", "philibert": "#filiberto-historiographe", "duel": "#filiberto-historiographe",
+ "siecles": M, "henry": f"{M}#antiquite", "artaude": "#memorie",
+ "chemin": f"{M}#antiquite", "testament": f"{M}#francois-1424-testament", "chevaliers": f"{M}#malte-antoine-recit",
+ "philibert": "#filiberto-historiographe", "duel": "#filiberto-historiographe",
  "plume": f"{M}#acquisition-1635", "foire": "#cusy-barons", "abeilles": "#cusy-barons",
  "rousseau": "#malte-offices", "voltaire": "#voltaire-feuillasse", "pyroscaphe": f"{M}#dole",
  "aranc": f"{M}#mariage-1789", "communion": f"{M}#dole", "grues": "#xxe",
@@ -88,7 +127,7 @@ ORDRE = {
 def figure(k, title, cap, suite):
     f = f"assets/films/{k}"
     return (f' <!-- film:{k} -->\n <figure class="film" id="film-{k}">\n'
-            f' <video controls muted loop playsinline preload="none" width="1280" height="720" poster="{f}.jpg" aria-label="{title}">'
+            f' <video controls muted loop playsinline preload="none" width="1280" height="720" poster="{f}.jpg" aria-label="{re.sub("<[^>]+>", "", title)}">'
             f'<source src="{f}.mp4?v=2" type="video/mp4" />'
             f'<track kind="subtitles" srclang="fr" label="Français" src="{f}.fr.vtt" />'
             f'<track kind="subtitles" srclang="en" label="English" src="{f}.en.vtt" /></video>\n'
@@ -106,16 +145,20 @@ figures, plan = {}, {}
 for k, page, mark, tf, cf, te, ce in FILMS:
     if not (ROOT / f"assets/films/{k}.mp4").exists(): continue  # film à refaire : pas encore de fichier
     for i in re.findall(r"arbre\.html#([^\"]+)", cf): assert i in ids, i
+    nu = lambda x: re.sub("<[^>]+>", "", x)
     ajoute(tf, te)
+    ajoute(nu(tf), nu(te))
     lire = (f'<a href="{ORDRE[k]}">Lire le récit</a>', f'<a href="{ORDRE[k]}">Read the story</a>')
-    tous = (f'<a href="{C}#films">Voir les douze films</a>', f'<a href="{C}#films">Watch the twelve films</a>')
-    for fr, en in (lire, tous) if page == M else (lire,):
+    tous = (f'<a href="{C}#films">Voir les dix-sept films</a>', f'<a href="{C}#films">Watch the seventeen films</a>')
+    recit = tuple(x.replace('href="#', f'href="{C}#') for x in lire)  # depuis l'Histoire, vers le chapitre
+    suites = (lire, tous) if page == M else (lire, recit)
+    for fr, en in suites:
         ajoute(f"<strong>{tf}</strong> {cf} {fr}", f"<strong>{te}</strong> {ce} {en}")
     figures[k] = figure(k, tf, cf, lire[0])
     plan[k] = f' <a href="#film-{k}">{tf}</a>\n'
-    if page != M: continue
-    s = pages[M]  # l'Histoire garde ses quatre films à leur place
-    fig = figure(k, tf, cf, tous[0])
+    if page != M: mark = HISTOIRE[k]
+    s = pages[M]
+    fig = figure(k, tf, cf, suites[1][0])
     if f'id="film-{k}"' in s:
         b = s.index(f" <!-- film:{k} -->\n"); e = s.index("</figure>\n", b) + len("</figure>\n")
         pages[M] = s[:b] + fig + s[e:]
@@ -138,7 +181,7 @@ for p, s in pages.items():
     if TAG not in s:
         at = s.index('<script src="assets/site-ux.js" defer></script>')
         s = s[:at] + TAG + s[at:]
-    s = re.sub(r'assets/site\.css(\?v=[\w-]+)?"', 'assets/site.css?v=20261231-chapitres"', s)
+    s = re.sub(r'assets/site\.css(\?v=[\w-]+)?"', 'assets/site.css?v=20261231-films17"', s)
     (ROOT / p).write_text(s)
 for path, obj in ((cat_p, cat), (hash_p, hashes)):
     raw = path.read_text()
