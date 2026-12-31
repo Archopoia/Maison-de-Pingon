@@ -4,7 +4,7 @@
 Relançable : la figure d'un film déjà posé est refaite à sa place.
 Pas de mention « dessin d'imagination » (demande du propriétaire) ; la légende dit ce que porte la source.
 """
-import json, math, pathlib, re, sys
+import json, pathlib, re, sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
 sys.path[:0] = [str(ROOT / "scripts"), str(ROOT / "scripts/films/crayon")]
@@ -281,15 +281,12 @@ places = " ".join(x[3] for x in SIECLES).split()
 assert sorted(set(figures)) == sorted(k for k in places if k in figures), set(figures) ^ set(places)
 pages[C] = entre(pages[C], "films", corps)
 pages[C] = entre(pages[C], "plan-films", plan)
-# Liste de la mosaïque (assets/mosaique.js, scripts/films/mosaique.py) : [colonnes, rangs], puis les films dans l'ordre.
+# Liste de la mosaïque (assets/mosaique.js, scripts/films/apercus.py).
 nus = lambda t: re.sub("<[^>]+>", "", t)
 noms = {x[0]: (nus(x[3]), nus(x[5])) for x in FILMS} | {x[0]: (nus(x[4]), nus(x[5])) for x in A + B + D}
 suite = [k for k in places if k in figures]
-def grille(r):  # la forme la plus proche de l'écran qui loge tous les films
-    n = len(suite)
-    return min(([c, -(-n // c)] for c in range(2, 40)), key=lambda g: (abs(math.log(g[0] * 16 / (g[1] * 9) / r)) + (g[0] * g[1] - n) / n))
 (ROOT / "assets/films/mosaique.json").write_text(json.dumps(
-    {"paysage": grille(1.65), "portrait": grille(0.49), "films": [[k, *noms[k]] for k in suite]}, ensure_ascii=False, separators=(",", ":")))
+    {"films": [[k, *noms[k]] for k in suite]}, ensure_ascii=False, separators=(",", ":")))
 INTRO = ("Les épisodes de la maison, dessinés au crayon de couleur et rangés dans l’ordre du temps, d’Henry d’Aix à nos jours. Chaque film dure une demi-minute et part seul quand il arrive à l’écran. Sous l’image, un lien mène au récit et à ses sources. On peut aussi tous les regarder à la suite, comme un seul grand film.",
  "Episodes in the life of the house, drawn in coloured pencil and set in order of time, from Henry of Aix to our own day. Each film lasts half a minute and starts by itself when it comes on screen. Below the picture, a link leads to the story and its sources. You can also watch them all in a row, as one long film.")
 ajoute(*INTRO)
@@ -302,14 +299,14 @@ for p, s in pages.items():
     if TAG not in s:
         at = s.index('<script src="assets/site-ux.js" defer></script>')
         s = s[:at] + TAG + s[at:]
-    s = re.sub(r'assets/site\.css(\?v=[\w-]+)?"', 'assets/site.css?v=20261231-blanc"', s)
+    s = re.sub(r'assets/site\.css(\?v=[\w-]+)?"', 'assets/site.css?v=20261231-mur"', s)
     (ROOT / p).write_text(s)
 for q in ROOT.glob("*.html"):
     if q.name not in pages:
         t = q.read_text()
-        u = re.sub(r'assets/site\.css\?v=[\w-]+"', 'assets/site.css?v=20261231-blanc"', t)
+        u = re.sub(r'assets/site\.css\?v=[\w-]+"', 'assets/site.css?v=20261231-mur"', t)
         if u != t: q.write_text(u)
-MOSA = '<script src="assets/mosaique.js?v=2"></script>\n'  # tout de suite après <body> : l'accueil passe avant la page
+MOSA = '<script src="assets/mosaique.js?v=3"></script>\n'  # tout de suite après <body> : l'accueil passe avant la page
 for q in ROOT.glob("*.html"):
     t = q.read_text()
     if '<div class="frise"' not in t: continue

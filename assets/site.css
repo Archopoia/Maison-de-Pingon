@@ -3191,7 +3191,6 @@ figure.film { scroll-margin-top: 5.75rem; }
   transition: opacity 1s ease;
 }
 .accueil.s-ouvre { opacity: 0; }
-.accueil .mosaique-film { width: 100%; height: 100%; object-fit: cover; }
 .accueil-armes {
   position: absolute;
   inset: 0;
@@ -3237,47 +3236,36 @@ dialog.mosaique {
 }
 dialog.mosaique::backdrop { background: #fcfffc; }
 @keyframes mosaique-vient { from { opacity: 0; } }
-.mosaique-grille {
-  --ratio: calc(var(--cols) * 16 / (var(--rows) * 9));
-  position: absolute;
-  inset: 0;
-  margin: auto;
-  width: min(100vw, 100vh * var(--ratio));
-  width: min(100vw, 100dvh * var(--ratio));
-  aspect-ratio: calc(var(--cols) * 16) / calc(var(--rows) * 9);
-  transition: opacity .4s;
-}
-.mosaique-film { display: block; width: 100%; height: 100%; opacity: 0; transition: opacity 1.6s ease; }
-.mosaique-film.est-la { opacity: 1; }
-.mosaique-cases {
-  position: absolute;
-  inset: 0;
-  display: grid;
-  grid-template: repeat(var(--rows), 1fr) / repeat(var(--cols), 1fr);
-}
-.mosaique-cases a { position: relative; border-radius: 4px; }
-.mosaique-cases a:hover, .mosaique-cases a:focus-visible { outline: 3px solid var(--azure); outline-offset: -2px; z-index: 1; }
-.mosaique-cases span {
+.mur { position: absolute; inset: 0; overflow: hidden; background: #fcfffc; transition: opacity .4s; }
+dialog .mur { touch-action: none; cursor: grab; user-select: none; -webkit-user-select: none; }
+dialog .mur:active { cursor: grabbing; }
+.mur-couche { position: absolute; inset: 0; will-change: transform; }
+.tuile { position: absolute; top: 0; left: 0; display: block; }
+.tuile video { display: block; width: 100%; height: 100%; object-fit: cover; opacity: 0; pointer-events: none; }
+.tuile video.est-la { opacity: 1; transition: opacity 1.6s ease; }
+/* Les bords se fondent dans le papier */
+.tuile::after { content: ""; position: absolute; inset: -1px; box-shadow: inset 0 0 14px 9px #fcfffc; pointer-events: none; }
+.tuile:focus-visible { outline: 3px solid var(--azure); outline-offset: -4px; z-index: 1; }
+.tuile span {
   position: absolute;
   left: 50%;
-  bottom: 100%;
+  bottom: 16px;
+  z-index: 1;
   width: max-content;
-  max-width: 230px;
-  padding: .3em .6em;
+  max-width: calc(100% - 32px);
+  padding: .3em .7em;
   border-radius: .35em;
   background: var(--azure-deep);
   color: #fff;
-  font: 600 .84rem/1.3 var(--font-ui);
+  font: 600 .92rem/1.3 var(--font-ui);
   text-align: center;
   transform: translateX(-50%);
   opacity: 0;
+  transition: opacity .2s;
   pointer-events: none;
 }
-.mosaique-cases .en-haut span { bottom: auto; top: 100%; }
-.mosaique-cases .a-gauche span { left: 0; transform: none; }
-.mosaique-cases .a-droite span { left: auto; right: 0; transform: none; }
-@media (hover: hover) { .mosaique-cases a:hover span { opacity: 1; } }
-.mosaique-cases a:focus-visible span { opacity: 1; }
+@media (hover: hover) { .tuile:hover span { opacity: 1; } }
+.tuile:focus-visible span { opacity: 1; }
 .mosaique-fermer {
   position: absolute;
   top: 12px;
@@ -3295,7 +3283,7 @@ dialog.mosaique::backdrop { background: #fcfffc; }
   cursor: pointer;
 }
 .mosaique-fermer:focus-visible { outline: 2px solid var(--azure); }
-.mosaique.a-solo .mosaique-grille { opacity: .12; pointer-events: none; }
+.mosaique.a-solo .mur { opacity: .12; pointer-events: none; }
 figure.film.mosaique-solo {
   position: absolute;
   inset: 0;
