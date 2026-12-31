@@ -21,21 +21,24 @@ document.addEventListener('visibilitychange', () => { if (document.hidden) M.for
 // ---- plein écran
 const grand = $('#grand'); if (!document.documentElement.requestFullscreen) grand.hidden = true; grand.onclick = () => document.fullscreenElement ? document.exitFullscreen() : document.documentElement.requestFullscreen().catch(() => {});
 document.addEventListener('fullscreenchange', () => { const f = !!document.fullscreenElement; grand.classList.toggle('ouvert', f); grand.setAttribute('aria-label', f ? (en ? 'Exit full screen' : 'Quitter le plein écran') : (en ? 'Full screen' : 'Plein écran')); });
-// ---- l'année et la ligne
+// ---- l'année et la ligne : l'année toujours seule en tête, à la même place ; le jour, le mois ou « vers » à sa droite
+const jourE = $('#jour'); let jT = '';
+const reste = (a, n) => a.replace(new RegExp('\\s*\\b' + n + '\\b'), '').trim();
+function date(n, j = '') { n = String(n); if (n !== aT) an.textContent = aT = n; if (j && j !== jT) jourE.textContent = jT = j; jourE.classList.toggle('la', !!j); if (!j) jT = ''; }
 let aT = '', lT = null, fondu = 0;
 function ecris(t) {
   const tf = t - v.recul; corps.classList.toggle('recul', tf > 1); if (tf > 1) return ecrisFin(tf);
-  const i = v.ou(t), r = v.S[i], s = r.s, tl = t - r.a, d = r.b - r.a; let a, p = '', n = r.annee;
-  if (tl < -1.1 && i > 0) { const q = v.S[i - 1], x0 = q.b + .7, x1 = r.a - 1.1, u = borne(0, 1, (t - x0) / (x1 - x0)), e = u * u * (3 - 2 * u); n = Math.round(q.annee + (n - q.annee) * e); a = String(n); }
-  else if (tl > d + .7 && i < v.S.length - 1) { const q = v.S[i + 1], x0 = r.b + .7, x1 = q.a - 1.1, u = borne(0, 1, (t - x0) / (x1 - x0)), e = u * u * (3 - 2 * u); n = Math.round(r.annee + (q.annee - r.annee) * e); a = String(n); }
-  else { a = s.a[L]; p = s.l[L]; }
-  if (a !== aT) { an.textContent = aT = a; an.classList.toggle('mots', !/^\d+$/.test(a)); } if (lieu.textContent !== p && p) lieu.textContent = p; lieu.classList.toggle('la', !!p);
+  const i = v.ou(t), r = v.S[i], s = r.s, tl = t - r.a, d = r.b - r.a; let a = '', p = '', n = r.annee;
+  if (tl < -1.1 && i > 0) { const q = v.S[i - 1], x0 = q.b + .7, x1 = r.a - 1.1, u = borne(0, 1, (t - x0) / (x1 - x0)), e = u * u * (3 - 2 * u); n = Math.round(q.annee + (n - q.annee) * e); }
+  else if (tl > d + .7 && i < v.S.length - 1) { const q = v.S[i + 1], x0 = r.b + .7, x1 = q.a - 1.1, u = borne(0, 1, (t - x0) / (x1 - x0)), e = u * u * (3 - 2 * u); n = Math.round(r.annee + (q.annee - r.annee) * e); }
+  else { a = reste(s.a[L], n); p = s.l[L]; }
+  date(n, a); if (lieu.textContent !== p && p) lieu.textContent = p; lieu.classList.toggle('la', !!p);
   const D = -2.0, F = d + 1.6, m = s.t.length, k = Math.floor((tl - D) / (F - D) * m), u = ((tl - D) / (F - D) * m) % 1, seg = (F - D) / m, ici = k >= 0 && (k < m || i === v.S.length - 1) ? s.t[Math.min(k, m - 1)][L] : ''; const bout = i === v.S.length - 1 && k >= m - 1; const la = ici && (bout || (u * seg > .12 && (1 - u) * seg > .45));
   if (ici && ici !== lT) { ligne.textContent = lT = ici; } ligne.classList.toggle('la', !!la); return n;
 }
 // ---- le dernier recul : l'année remonte de rang en rang, puis tout le chemin d'un coup
 function ecrisFin(tf) {
-  const loin = tf > TITRE.t, a = loin ? TITRE.a : String(annee(tf)), p = loin ? TITRE.l[L] : ''; if (a !== aT) an.textContent = aT = a; an.classList.remove('mots'); if (p && lieu.textContent !== p) lieu.textContent = p; lieu.classList.toggle('la', !!p);
+  const loin = tf > TITRE.t, p = loin ? TITRE.l[L] : ''; date(annee(tf), loin ? TITRE.a[L] : ''); if (p && lieu.textContent !== p) lieu.textContent = p; lieu.classList.toggle('la', !!p);
   const x = TEXTES.find(q => tf >= q[0] && tf < q[1]); if (x && x[2][L] !== lT) ligne.textContent = lT = x[2][L]; ligne.classList.toggle('la', !!x); return 2026;
 }
 // ---- l'arbre des proches : il descend pendant la marche d'un moment à l'autre
@@ -49,17 +52,24 @@ function descend(t) {
 // ---- la fin : le monde entier s'efface dans le blanc, puis l'histoire s'ouvre
 let bout = 0, parti = false;
 function fin(dt) {
-  if (parti) return 0; const la = !doigt && t > v.duree - .4 && but > v.duree - .4; bout = la ? bout + dt : 0; corps.classList.toggle('fini', bout > 1.6);
+  if (parti) return 0; const la = !doigt && tire === null && t > v.duree - .4 && but > v.duree - .4; bout = la ? bout + dt : 0; corps.classList.toggle('fini', bout > 1.6);
   if (bout > 5.4) { parti = true; history.replaceState(null, '', location.pathname + location.search); location.href = $('#maison').href; }
   return borne(0, 1, (bout - 1.6) / 3.6);
 }
 addEventListener('pageshow', e => { if (e.persisted && parti) location.reload(); });
+// ---- le fil du temps : un trait à peine visible au bas de l'écran, qui avance avec le voyage et que l'on peut tirer
+const fil = $('#fil'); let tire = null, filN = -1;
+const file = e => { if (!v) return; t = but = borne(0, 1, e.clientX / innerWidth) * (v.duree - .05); vit = 0; touche(); };
+fil.addEventListener('pointerdown', e => { if (e.pointerType === 'mouse' && e.button) return; tire = e.pointerId; try { fil.setPointerCapture(tire); } catch (x) { /* pointeur déjà levé */ } fil.classList.add('tenu'); file(e); });
+fil.addEventListener('pointermove', e => { if (e.pointerId === tire) file(e); });
+for (const e of ['pointerup', 'pointercancel', 'lostpointercapture']) fil.addEventListener(e, x => { if (x.pointerId !== tire) return; tire = null; fil.classList.remove('tenu'); touche(); });
+function avance() { const u = t / v.duree; fil.style.setProperty('--u', u.toFixed(5)); const p = Math.round(u * 100); if (p !== filN) { filN = p; fil.setAttribute('aria-valuenow', p); fil.setAttribute('aria-valuetext', jT ? aT + ', ' + jT : aT); } }
 // ---- marche : la page ne défile pas ; la molette, le doigt et les touches déplacent le temps du voyage
 let vit = 0, doigt = null, bouge = false; const touche = () => { main = performance.now(); };
 const pousse = s => { but = borne(0, v ? v.duree - .05 : 0, but + s); touche(); }, simple = () => corps.classList.contains('sans3d');
 addEventListener('wheel', e => { if (simple() || e.ctrlKey) return; e.preventDefault(); vit = 0; pousse(e.deltaY * (e.deltaMode === 1 ? 18 : e.deltaMode === 2 ? innerHeight : 1) / K); }, { passive: false });
 addEventListener('keydown', e => { if (simple() || e.ctrlKey || e.metaKey || e.altKey) return; const p = { ArrowDown: 1, ArrowRight: 1, ArrowUp: -1, ArrowLeft: -1, PageDown: 9, PageUp: -9, ' ': e.shiftKey ? -9 : 9, Home: -1e5, End: 1e5 }[e.key]; if (!p || (e.key === ' ' && e.target.closest?.('button,a'))) return; e.preventDefault(); vit = 0; pousse(p); });
-addEventListener('pointerdown', e => { if (simple() || e.target.closest?.('button,a') || (e.pointerType === 'mouse' && e.button)) return; doigt = { id: e.pointerId, y: e.clientY, n: e.timeStamp }; vit = 0; bouge = false; });
+addEventListener('pointerdown', e => { if (simple() || e.target.closest?.('button,a,#fil') || (e.pointerType === 'mouse' && e.button)) return; doigt = { id: e.pointerId, y: e.clientY, n: e.timeStamp }; vit = 0; bouge = false; });
 addEventListener('pointermove', e => { if (!doigt || e.pointerId !== doigt.id) return; const d = doigt.y - e.clientY, n = Math.max(1, e.timeStamp - doigt.n); if (!bouge && Math.abs(d) < 6) return; bouge = true; vit = vit * .6 + d / K / n * 1000 * .4; doigt.y = e.clientY; doigt.n = e.timeStamp; pousse(d / K); });
 for (const e of ['pointerup', 'pointercancel']) addEventListener(e, x => { if (!doigt || x.pointerId !== doigt.id) return; if (!bouge || x.timeStamp - doigt.n > 90) vit = 0; doigt = null; if (bouge) touche(); });
 let hq = 1, px = 1, somme = 0, compte = 0; const PX = 2.0e6;
@@ -70,9 +80,9 @@ let av = 0, blanc = 0, lim = 12; // soixante images par seconde si la machine su
 function image(n) {
   requestAnimationFrame(image); const ec = n - dernier; if (ec < lim) return; const dt = Math.min(.25, ec / 1000); dernier = n; if (document.hidden) return; tt += dt;
   if (!doigt && Math.abs(vit) > .15) { pousse(vit * dt); vit *= Math.exp(-dt * 2.6); }
-  if ((doigt && bouge) || n - main < 1700 || calme) { av = 0; const e = but - t; if (Math.abs(e) > 40) t = but; else t += e * (1 - Math.exp(-dt * 6)); }
+  if ((doigt && bouge) || tire !== null || n - main < 1700 || calme) { av = 0; const e = but - t; if (Math.abs(e) > 40) t = but; else t += e * (1 - Math.exp(-dt * 6)); }
   else { if (av === 0) but = t; av = Math.min(1, av + dt / .8); if (v.pret(t)) t = but = Math.min(v.duree - .05, t + dt * av); }
-  const la = v.prepare(t, v.pret(t) ? 6 : 24); const an0 = ecris(t); descend(t); musique(an0, dt, 1 - fin(dt));
+  const la = v.prepare(t, v.pret(t) ? 6 : 24); const an0 = ecris(t); descend(t); avance(); musique(an0, dt, 1 - fin(dt));
   if (!la) { blanc = 1; cv.classList.add('blanc'); return; } if (blanc) { blanc = 0; cv.classList.remove('blanc'); }
   const g = performance.now(); v.image(t, tt, 0); if (!vu) { vu = true; corps.classList.add('pret'); } mesure(Math.max(ec, performance.now() - g));
 }
