@@ -71,6 +71,7 @@ NODES: dict[str, tuple[float, float, str, str, bool]] = {
     "begonin": (1200, 445, "Begonin 1150", "place", False),
     "begonh": (1380, 445, "Begonh", "place", False),
     "begon": (1560, 445, "Bégon", "both", False),
+    "de-begono": (1750, 495, "de Begono / Begonis 1327", "person", False),
     "piconum": (1560, 495, "Piconum / Pigo", "place", False),
     "begonhes": (1740, 445, "Bégonhès…", "place", False),
     "la-selve": (1380, 495, "La Selve", "place", False),
@@ -80,6 +81,7 @@ NODES: dict[str, tuple[float, float, str, str, bool]] = {
     "de-pinguia": (860, 470, "de Pinguia (Hildegarde)", "person", False),
     "rozelino": (660, 510, "Rozelino Pingonis 1064", "person", False),
     "henricus-pinguensis": (900, 510, "Henricus Pinguensis 1221", "person", False),
+    "pigo-lux": (1130, 500, "Pigo (Luxembourg 1324)", "person", False),
     # --- Branche de Conques / Guyenne (y 530–600) ---
     "conques-bego": (340, 555, "Bego, abbé de Conques 852", "person", False),
     "conques-place": (340, 600, "Conques", "place", False),
@@ -90,6 +92,7 @@ NODES: dict[str, tuple[float, float, str, str, bool]] = {
     "de-pico": (1340, 580, "de Pico 1126–1274", "person", False),
     "pinconus-montcaret": (1560, 555, "Pinconus (Montcaret)", "person", False),
     # --- Chaîne documentée Aix → Savoie (y 640–780) ---
+    "henry-1225": (960, 655, "Henry de Pingon 1225", "person", False),
     "picont": (960, 700, "Picont / Picon", "person", False),
     "picono": (1140, 655, "de Picono 1244", "person", False),
     "piconus": (1140, 710, "Picono / Piconus", "person", False),
@@ -119,6 +122,8 @@ NODES: dict[str, tuple[float, float, str, str, bool]] = {
     "pinzonus": (1180, 850, "Pinzonus / Pinzanus", "person", False),
     "de-pingono": (1460, 900, "de Pingono (Novare)", "person", False),
     "pinconus-chieri": (1620, 850, "Pinconus (Chieri)", "person", False),
+    "de-pigono-genes": (1550, 942, "de Pigono (Gênes 1255)", "person", False),
+    "picon-pincon-1310": (1220, 942, "de Picon / de Pinçon 1310", "person", False),
     "pignonus": (1720, 900, "Petrus Pignonus 1299", "person", False),
     "pignone": (1880, 900, "Pignone (Naples)", "person", False),
     "pincon-forms": (1920, 850, "Pincon / Pinconus / Pinconio", "person", False),
@@ -187,6 +192,7 @@ LABELS_EN: dict[str, str] = {
     "de-pico": "de Pico 1126–1274",
     "pinconus-montcaret": "Pinconus (Montcaret)",
     "de-pigono": "de Pigono",
+    "de-pigono-genes": "de Pigono (Genoa 1255)",
     "pinge": "Bingen: Pinge (821)",
     "de-pinguia": "de Pinguia (Hildegard)",
     "piconis-grenoble": "Piconis (c. 1100)",
@@ -285,6 +291,9 @@ EDGES: list[tuple[str, str, str]] = [
     ("begon", "begonhes", "var"),
     ("begonh", "la-selve", "var"),
     ("piconum", "picono", "piste"),
+    ("begon", "de-begono", "var"),
+    ("de-begono", "pigono-ou", "piste"),
+    ("pigo-lux", "piconum", "para"),
     # --- Conques / Guyenne ---
     ("conques-bego", "conques-begonis", "var"),
     ("conques-begonis", "conques-begonem", "var"),
@@ -298,6 +307,8 @@ EDGES: list[tuple[str, str, str]] = [
     ("de-pico", "picono", "piste"),
     ("pinconus-montcaret", "piconus", "piste"),
     # --- Documented Aix → Savoie spine ---
+    ("henry-1225", "picono", "var"),
+    ("grimoard", "henry-1225", "piste"),
     ("picono", "pigone", "id"),
     ("picono", "piconus", "var"),
     ("picono", "picont", "var"),
@@ -328,6 +339,8 @@ EDGES: list[tuple[str, str, str]] = [
     ("pinzonus", "pinconus-chieri", "var"),
     ("pingon-aix", "de-pingono", "para"),
     ("pinco", "pinzonus", "para"),
+    ("de-pigono", "de-pigono-genes", "para"),
+    ("pinzonus", "picon-pincon-1310", "para"),
     ("pignonus", "pignone", "var"),
     ("pingone", "pignone", "para"),
     ("pingonis", "pignonus", "para"),
@@ -487,7 +500,7 @@ def node_box(nid: str, x: float, y: float, label: str, kind: str, recon: bool) -
     return f"""<g class="nt-node nt-{kind}" data-id="{esc(nid)}" tabindex="0" role="button">
   {dual}
   <rect x="{x0:.1f}" y="{y0:.1f}" width="{w:.1f}" height="{h}" rx="{rx}" fill="{fill}" stroke="{stroke}" stroke-width="1.4"/>
-  <text x="{x:.1f}" y="{y + 4:.1f}" text-anchor="middle" font-size="11" font-family="Source Serif 4, Georgia, serif"{italic} fill="#1a1f2a">{esc(label)}</text>
+  <text x="{x:.1f}" y="{y + 4:.1f}" text-anchor="middle" font-size="13" font-family="Source Serif 4, Georgia, serif"{italic} fill="#1a1f2a">{esc(label)}</text>
 </g>"""
 
 
@@ -673,7 +686,7 @@ def build(*, lang: str = "fr") -> str:
         )
         parts.append(
             f'<text x="{(x0 + x1) / 2:.1f}" y="22" text-anchor="middle" '
-            f'font-size="12" font-family="IBM Plex Sans, sans-serif" '
+            f'font-size="14" font-family="IBM Plex Sans, sans-serif" '
             f'fill="#1c3568" font-weight="600">{esc(label)}</text>'
         )
     for y, _label, bid in branches:
@@ -1690,8 +1703,42 @@ def _build_notices() -> None:
         _n(nid, "place", tf, te, fr, en, href)
 
 
+def _recent_notices() -> None:
+    _n(
+        "henry-1225", "person", "Henry de Pingon, 1225", "Henry de Pingon, 1225",
+        "Henry, chevalier et citoyen d’Aix en 1225, ouvre la chaîne de la maison. Le mémoire de la maison écrit son nom de Pingon ; son acte d’époque reste à retrouver. Sept chemins peuvent mener jusqu’à lui, et celui du Rouergue est aujourd’hui le plus probable.",
+        "Henry, knight and citizen of Aix in 1225, opens the chain of the house. The memoir of the house writes his name de Pingon; his original deed has yet to be found. Seven paths may lead to him, and that of the Rouergue is today the most probable.",
+        "chapitres.html#voies-henry",
+    )
+    _n(
+        "de-begono", "person", "de Begono / Begonis, 1327", "de Begono / Begonis, 1327",
+        "Le 19 novembre 1327, les clercs de Jean XXII écrivent Bernard de Begono un chanoine d’Albi qu’ils nomment aussi Bernard Begonis. Deux mois plus tard, dans le même registre, ils écrivent Bertrand de Pigono le chanoine d’Aix. Le prénom Bego devient de Begono, à deux lettres de de Pigono.",
+        "On 19 November 1327 the clerks of John XXII write Bernard de Begono for a canon of Albi whom they also name Bernard Begonis. Two months later, in the same register, they write Bertrand de Pigono for the canon of Aix. The forename Bego becomes de Begono, two letters away from de Pigono.",
+        "chapitres.html#begonis-begono",
+    )
+    _n(
+        "pigo-lux", "person", "Pigo de Luxembourg, 1324", "Pigo of Luxembourg, 1324",
+        "À la fin de novembre 1324, Jean XXII promet une place de chanoine à Coblence à Arnold, fils de Pigo de Luxembourg, par égard pour Jean, roi de Bohême. C’est le roi dont la maison dit Guillaume, né à Aix, le chancelier en 1337. Pigo est ici un prénom.",
+        "At the end of November 1324 John XXII promises a canon’s place at Koblenz to Arnold, son of Pigo of Luxembourg, out of regard for John, king of Bohemia. He is the king whose chancellor, in 1337, the house says was Guillaume, born at Aix. Pigo is a forename here.",
+        "chapitres.html#pigo-luxembourg",
+    )
+    _n(
+        "de-pigono-genes", "person", "de Pigono, à Gênes, 1255", "de Pigono, at Genoa, 1255",
+        "Le 8 avril 1255, Girardo, fils de feu Romito de Pigono, vend ses terres à ses frères. En 1278, la veuve de Guiberto de Pigono prête vingt livres. C’est la forme exacte d’Aix ; ici, elle vient de Pignone, village de Ligurie.",
+        "On 8 April 1255 Girardo, son of the late Romito de Pigono, sells his lands to his brothers. In 1278 the widow of Guiberto de Pigono lends twenty pounds. It is the exact form of Aix; here it comes from Pignone, a village of Liguria.",
+        "chapitres.html#pigono-genes",
+    )
+    _n(
+        "picon-pincon-1310", "person", "de Picon / de Pinçon, 1310", "de Picon / de Pinçon, 1310",
+        "Frère Gautier, Templier du diocèse de Cambrai, est détenu à Paris en 1310. Une liste l’écrit Galterus de Picon, les deux autres de Pinçon : une même plume glissait d’une forme à l’autre.",
+        "Brother Gautier, a Templar of the diocese of Cambrai, is held in Paris in 1310. One list writes him Galterus de Picon, the two others de Pinçon: one and the same pen slipped from one form to the other.",
+        "chapitres.html#gautier-temple-1310",
+    )
+
+
 def write_notices() -> None:
     _build_notices()
+    _recent_notices()
     # Ensure every node and branch has a notice.
     missing = []
     for nid, (_x, _y, label_fr, kind, _r) in NODES.items():

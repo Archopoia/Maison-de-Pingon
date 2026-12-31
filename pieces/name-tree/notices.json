@@ -1606,5 +1606,65 @@
       "en": "Pingon, in Rasht, is a village that bears the same place-name. The tree places it in parallel only: a toponym, with no link to Pignone of Naples or to other dossiers."
     },
     "href": "chapitres.html#pingon-tadjikistan"
+  },
+  "henry-1225": {
+    "kind": "person",
+    "title": {
+      "fr": "Henry de Pingon, 1225",
+      "en": "Henry de Pingon, 1225"
+    },
+    "summary": {
+      "fr": "Henry, chevalier et citoyen d’Aix en 1225, ouvre la chaîne de la maison. Le mémoire de la maison écrit son nom de Pingon ; son acte d’époque reste à retrouver. Sept chemins peuvent mener jusqu’à lui, et celui du Rouergue est aujourd’hui le plus probable.",
+      "en": "Henry, knight and citizen of Aix in 1225, opens the chain of the house. The memoir of the house writes his name de Pingon; his original deed has yet to be found. Seven paths may lead to him, and that of the Rouergue is today the most probable."
+    },
+    "href": "chapitres.html#voies-henry"
+  },
+  "de-begono": {
+    "kind": "person",
+    "title": {
+      "fr": "de Begono / Begonis, 1327",
+      "en": "de Begono / Begonis, 1327"
+    },
+    "summary": {
+      "fr": "Le 19 novembre 1327, les clercs de Jean XXII écrivent Bernard de Begono un chanoine d’Albi qu’ils nomment aussi Bernard Begonis. Deux mois plus tard, dans le même registre, ils écrivent Bertrand de Pigono le chanoine d’Aix. Le prénom Bego devient de Begono, à deux lettres de de Pigono.",
+      "en": "On 19 November 1327 the clerks of John XXII write Bernard de Begono for a canon of Albi whom they also name Bernard Begonis. Two months later, in the same register, they write Bertrand de Pigono for the canon of Aix. The forename Bego becomes de Begono, two letters away from de Pigono."
+    },
+    "href": "chapitres.html#begonis-begono"
+  },
+  "pigo-lux": {
+    "kind": "person",
+    "title": {
+      "fr": "Pigo de Luxembourg, 1324",
+      "en": "Pigo of Luxembourg, 1324"
+    },
+    "summary": {
+      "fr": "À la fin de novembre 1324, Jean XXII promet une place de chanoine à Coblence à Arnold, fils de Pigo de Luxembourg, par égard pour Jean, roi de Bohême. C’est le roi dont la maison dit Guillaume, né à Aix, le chancelier en 1337. Pigo est ici un prénom.",
+      "en": "At the end of November 1324 John XXII promises a canon’s place at Koblenz to Arnold, son of Pigo of Luxembourg, out of regard for John, king of Bohemia. He is the king whose chancellor, in 1337, the house says was Guillaume, born at Aix. Pigo is a forename here."
+    },
+    "href": "chapitres.html#pigo-luxembourg"
+  },
+  "de-pigono-genes": {
+    "kind": "person",
+    "title": {
+      "fr": "de Pigono, à Gênes, 1255",
+      "en": "de Pigono, at Genoa, 1255"
+    },
+    "summary": {
+      "fr": "Le 8 avril 1255, Girardo, fils de feu Romito de Pigono, vend ses terres à ses frères. En 1278, la veuve de Guiberto de Pigono prête vingt livres. C’est la forme exacte d’Aix ; ici, elle vient de Pignone, village de Ligurie.",
+      "en": "On 8 April 1255 Girardo, son of the late Romito de Pigono, sells his lands to his brothers. In 1278 the widow of Guiberto de Pigono lends twenty pounds. It is the exact form of Aix; here it comes from Pignone, a village of Liguria."
+    },
+    "href": "chapitres.html#pigono-genes"
+  },
+  "picon-pincon-1310": {
+    "kind": "person",
+    "title": {
+      "fr": "de Picon / de Pinçon, 1310",
+      "en": "de Picon / de Pinçon, 1310"
+    },
+    "summary": {
+      "fr": "Frère Gautier, Templier du diocèse de Cambrai, est détenu à Paris en 1310. Une liste l’écrit Galterus de Picon, les deux autres de Pinçon : une même plume glissait d’une forme à l’autre.",
+      "en": "Brother Gautier, a Templar of the diocese of Cambrai, is held in Paris in 1310. One list writes him Galterus de Picon, the two others de Pinçon: one and the same pen slipped from one form to the other."
+    },
+    "href": "chapitres.html#gautier-temple-1310"
   }
 }
