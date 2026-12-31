@@ -66,8 +66,8 @@
       "en": "Aix-to-Savoy chain"
     },
     "summary": {
-      "fr": "Ici commence la continuité documentée de la maison, et sa suite savoisienne. À Aix : de Picono en 1244, de Pigone en 1246, de Pigon et de Pigono en 1256, puis de Pingon, avec Equessery et Germi. En Bugey et en Savoie : de Pingone, Pingonis, Pingon à Aranc, Pingone et Pingonius à Turin, la maison-forte de La Motte, Cusy, Prangin et les offices de Chambéry. Guichenon, Emmanuel-Philibert et l’arrêt de 1779 retiennent cette souche.",
-      "en": "Here begins the documented continuity of the house, and its Savoyard continuation. At Aix: de Picono in 1244, de Pigone in 1246, de Pigon and de Pigono in 1256, then de Pingon, with Equessery and Germi. In Bugey and Savoy: de Pingone, Pingonis, Pingon at Aranc, Pingone and Pingonius at Turin, the manor of La Motte, Cusy, Prangin and the offices of Chambéry. Guichenon, Emmanuel-Philibert and the judgment of 1779 retain this stem."
+      "fr": "Ici commence la continuité documentée de la maison, et sa suite savoisienne. À Aix : de Picono en 1244, de Pigone en 1246, de Pigon et de Pigono en 1256, puis de Pingon, dans les actes de 1332 et de 1337. En Bugey et en Savoie : de Pingone, Pingonis, Pingon à Aranc, Pingone et Pingonius à Turin, la maison-forte de La Motte, Cusy, Prangin et les offices de Chambéry. Guichenon, Emmanuel-Philibert et l’arrêt de 1779 retiennent cette souche.",
+      "en": "Here begins the documented continuity of the house, and its Savoyard continuation. At Aix: de Picono in 1244, de Pigone in 1246, de Pigon and de Pigono in 1256, then de Pingon, in the deeds of 1332 and 1337. In Bugey and Savoy: de Pingone, Pingonis, Pingon at Aranc, Pingone and Pingonius at Turin, the manor of La Motte, Cusy, Prangin and the offices of Chambéry. Guichenon, Emmanuel-Philibert and the judgment of 1779 retain this stem."
     },
     "href": "monographie.html#savoy"
   },
@@ -438,8 +438,8 @@
       "en": "Picono / Piconus"
     },
     "summary": {
-      "fr": "Picono et Piconus déclinent le nom à Aix au XIIIᵉ siècle. De là sortent de Pigon, Pigono, puis de Pingon, avec Equessery et Germi.",
-      "en": "Picono and Piconus decline the name at Aix in the thirteenth century. From there come de Pigon, Pigono, then de Pingon, with Equessery and Germi."
+      "fr": "Picono et Piconus déclinent le nom à Aix au XIIIᵉ siècle. De là sortent de Pigon, Pigono, puis de Pingon, dans les actes de 1332 et de 1337.",
+      "en": "Picono and Piconus decline the name at Aix in the thirteenth century. From there come de Pigon, Pigono, then de Pingon, in the deeds of 1332 and 1337."
     },
     "href": "chapitres.html#aix"
   },
@@ -1002,32 +1002,8 @@
       "en": "Aix"
     },
     "summary": {
-      "fr": "Aix-en-Provence est la souche de la maison. Henry y est chevalier et citoyen en 1225 ; les chartes y écrivent de Picono, de Pigone, puis de Pingon ; Equessery et Germi y tiennent les fiefs.",
-      "en": "Aix-en-Provence is the stem of the house. Henry is knight and citizen there in 1225; the charters write de Picono, de Pigone, then de Pingon; Equessery and Germi hold the fiefs there."
-    },
-    "href": "chapitres.html#aix"
-  },
-  "equessery": {
-    "kind": "place",
-    "title": {
-      "fr": "Equessery",
-      "en": "Equessery"
-    },
-    "summary": {
-      "fr": "Equessery est le fief que Bermond reconnaît en 1332. Avec Germi, il ancre la souche aixoise dans l’arrêt de 1779.",
-      "en": "Equessery is the fief that Bermond acknowledges in 1332. With Germi, it anchors the Aix stem in the judgment of 1779."
-    },
-    "href": "chapitres.html#aix"
-  },
-  "germi": {
-    "kind": "place",
-    "title": {
-      "fr": "Germi",
-      "en": "Germi"
-    },
-    "summary": {
-      "fr": "Germi est le fief de Louis et de Peyret en 1337. Avec Equessery, il figure parmi les preuves que l’arrêt de 1779 retient.",
-      "en": "Germi is the fief of Louis and Peyret in 1337. With Equessery, it figures among the proofs that the judgment of 1779 retains."
+      "fr": "Aix-en-Provence est la souche de la maison. Henry y est chevalier et citoyen en 1225 ; les chartes y écrivent de Picono, de Pigone, puis de Pingon ; un fief y est reconnu à Bermond en 1332.",
+      "en": "Aix-en-Provence is the stem of the house. Henry is knight and citizen there in 1225; the charters write de Picono, de Pigone, then de Pingon; a fief is acknowledged to Bermond there in 1332."
     },
     "href": "chapitres.html#aix"
   },

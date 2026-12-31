@@ -3,7 +3,7 @@
     "title": "Lieux de la carte",
     "updated": "2026-12-24",
     "people": 686,
-    "nameTree": 129,
+    "nameTree": 127,
     "unsupportedPeople": [],
     "unsupportedNameTree": [],
     "note": "Un lieu par fiche. La carte lit data/family.json et pieces/name-tree/notices.json ; une fiche nouvelle dont le lieu figure au gazetteer est placée même sans entrée dédiée."
@@ -22,20 +22,6 @@
       "precision": "commune",
       "label": "Le Pigonnet, Aix-en-Provence",
       "labelEn": "Le Pigonnet, Aix-en-Provence"
-    },
-    "equessery": {
-      "lat": 43.545,
-      "lon": 5.455,
-      "precision": "commune",
-      "label": "Equessery, près d’Aix",
-      "labelEn": "Equessery, near Aix"
-    },
-    "germi": {
-      "lat": 43.538,
-      "lon": 5.43,
-      "precision": "commune",
-      "label": "Germi, près d’Aix",
-      "labelEn": "Germi, near Aix"
     },
     "aranc": {
       "lat": 45.9314,
@@ -1694,10 +1680,6 @@
     "Pigonnet": "aix",
     "Le Pigonnet, Aix-en-Provence": "pigonnet",
     "Le Pigonnet": "pigonnet",
-    "Equessery, près d’Aix": "equessery",
-    "Equessery": "equessery",
-    "Germi, près d’Aix": "germi",
-    "Germi": "germi",
     "Pingon (Aranc)": "aranc",
     "Corcelles, Aranc": "corcelles",
     "Corcelles": "corcelles",
@@ -9733,28 +9715,6 @@
       "precision": "commune",
       "from": "title",
       "reason": "Aix",
-      "kind": "place"
-    },
-    "equessery": {
-      "placeKey": "equessery",
-      "label": "Equessery, près d’Aix",
-      "labelEn": "Equessery, near Aix",
-      "lat": 43.545,
-      "lon": 5.455,
-      "precision": "commune",
-      "from": "title",
-      "reason": "Equessery",
-      "kind": "place"
-    },
-    "germi": {
-      "placeKey": "germi",
-      "label": "Germi, près d’Aix",
-      "labelEn": "Germi, near Aix",
-      "lat": 43.538,
-      "lon": 5.43,
-      "precision": "commune",
-      "from": "title",
-      "reason": "Germi",
       "kind": "place"
     },
     "pigonnet": {

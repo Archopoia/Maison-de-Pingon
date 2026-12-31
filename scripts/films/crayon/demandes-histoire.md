@@ -11,7 +11,7 @@ Neuf films prévus, dans l’ordre du temps : `henry` (he), `consul` (cs), `chan
 | `henry` | `#antiquite` | Henry, chevalier et citoyen d'Aix en 1225 ; contrat avec Catherine d'Oraison, 23 juillet 1239 ; quatre fils et une fille ; testament d'octobre 1253 (mémoire de Cusy, H 97, 27-23) |
 | `consul` | `#antiquite` | Pierre, syndic d'Aix le 24 septembre 1256 pour les franchises, avec Charles d'Anjou et Béatrix ; encore premier syndic en 1265. Il n'est pas parmi les fils nommés d'Henry |
 | `chancelier` | `#antiquite` | Guillaume, que la maison dit chancelier du roi de Bohême : tradition, à dire comme telle |
-| `chemin` | `#antiquite` ou `#medieval` | Bermond à Equessery, 23 juillet 1332 ; vente de Germi, 9 janvier 1337 ; Pierre « venu de Provence » |
+| `chemin` | `#antiquite` ou `#medieval` | fief reconnu à Bermond, 23 juillet 1332 ; achat d’Alaface pour Louis et Peyret, 9 janvier 1337 ; Pierre « venu de Provence » |
 | `rhodes` | `#antiquite` | Amad, chevalier de Rhodes, mort en 1463 ; vérifier sa notice avant d'écrire les lignes |
 | `maisonforte` | `#louis-et-pierre` | Pierre, secrétaire des ducs, et Louis Ier, qui bâtit la maison-forte |
 | `pavie` | `#savoie` | Antoine à Pavie, 1525 ; vérifier sa notice |

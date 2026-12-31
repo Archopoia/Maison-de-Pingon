@@ -100,8 +100,6 @@ NODES: dict[str, tuple[float, float, str, str, bool]] = {
     "pinconius": (1920, 710, "Pinconius 1643", "person", False),
     "pigoz": (1920, 760, "pigoz / Depingon", "person", False),
     "aix-place": (1140, 800, "Aix", "place", False),
-    "equessery": (1340, 800, "Equessery", "place", False),
-    "germi": (1540, 800, "Germi", "place", False),
     "pigonnet": (1740, 800, "Pigonnet", "place", False),
     # --- Homonymes: under the forms they echo (y 840–920); seat rail is below ---
     "piconis-grenoble": (400, 850, "Piconis (vers 1100)", "person", False),
@@ -295,8 +293,6 @@ EDGES: list[tuple[str, str, str]] = [
     ("pigono-ou", "pingon-aix", "var"),
     ("de-pigono", "pingon-aix", "var"),
     ("picono", "aix-place", "var"),
-    ("aix-place", "equessery", "var"),
-    ("equessery", "germi", "var"),
     ("pingon-aix", "pigonnet", "var"),
     ("pingon-aix", "humbert", "var"),
     ("humbert", "pingonis", "var"),
@@ -355,7 +351,7 @@ EDGES: list[tuple[str, str, str]] = [
 SEAT_RAIL_Y = 968.0
 SEAT_SUBRAIL_Y = 1205.0
 SEAT_RAIL_FEEDERS: list[tuple[str, float]] = [
-    ("equessery", 1340.0),
+    ("aix-place", 1340.0),
     ("pigonnet", 1780.0),
 ]
 SEAT_SUBRAIL_FEEDERS: list[float] = [1490.0, 1900.0]
@@ -757,8 +753,8 @@ def _build_notices() -> None:
         "branch",
         "Chaîne d’Aix à la Savoie",
         "Aix-to-Savoy chain",
-        "Ici commence la continuité documentée de la maison, et sa suite savoisienne. À Aix : de Picono en 1244, de Pigone en 1246, de Pigon et de Pigono en 1256, puis de Pingon, avec Equessery et Germi. En Bugey et en Savoie : de Pingone, Pingonis, Pingon à Aranc, Pingone et Pingonius à Turin, la maison-forte de La Motte, Cusy, Prangin et les offices de Chambéry. Guichenon, Emmanuel-Philibert et l’arrêt de 1779 retiennent cette souche.",
-        "Here begins the documented continuity of the house, and its Savoyard continuation. At Aix: de Picono in 1244, de Pigone in 1246, de Pigon and de Pigono in 1256, then de Pingon, with Equessery and Germi. In Bugey and Savoy: de Pingone, Pingonis, Pingon at Aranc, Pingone and Pingonius at Turin, the manor of La Motte, Cusy, Prangin and the offices of Chambéry. Guichenon, Emmanuel-Philibert and the judgment of 1779 retain this stem.",
+        "Ici commence la continuité documentée de la maison, et sa suite savoisienne. À Aix : de Picono en 1244, de Pigone en 1246, de Pigon et de Pigono en 1256, puis de Pingon, dans les actes de 1332 et de 1337. En Bugey et en Savoie : de Pingone, Pingonis, Pingon à Aranc, Pingone et Pingonius à Turin, la maison-forte de La Motte, Cusy, Prangin et les offices de Chambéry. Guichenon, Emmanuel-Philibert et l’arrêt de 1779 retiennent cette souche.",
+        "Here begins the documented continuity of the house, and its Savoyard continuation. At Aix: de Picono in 1244, de Pigone in 1246, de Pigon and de Pigono in 1256, then de Pingon, in the deeds of 1332 and 1337. In Bugey and Savoy: de Pingone, Pingonis, Pingon at Aranc, Pingone and Pingonius at Turin, the manor of La Motte, Cusy, Prangin and the offices of Chambéry. Guichenon, Emmanuel-Philibert and the judgment of 1779 retain this stem.",
         "monographie.html#savoy",
     )
     _n(
@@ -980,8 +976,8 @@ def _build_notices() -> None:
         "piconus": (
             "Picono / Piconus",
             "Picono / Piconus",
-            "Picono et Piconus déclinent le nom à Aix au XIIIᵉ siècle. De là sortent de Pigon, Pigono, puis de Pingon, avec Equessery et Germi.",
-            "Picono and Piconus decline the name at Aix in the thirteenth century. From there come de Pigon, Pigono, then de Pingon, with Equessery and Germi.",
+            "Picono et Piconus déclinent le nom à Aix au XIIIᵉ siècle. De là sortent de Pigon, Pigono, puis de Pingon, dans les actes de 1332 et de 1337.",
+            "Picono and Piconus decline the name at Aix in the thirteenth century. From there come de Pigon, Pigono, then de Pingon, in the deeds of 1332 and 1337.",
             "chapitres.html#aix",
         ),
         "pierre-pigon": (
@@ -1314,22 +1310,8 @@ def _build_notices() -> None:
         "aix-place": (
             "Aix",
             "Aix",
-            "Aix-en-Provence est la souche de la maison. Henry y est chevalier et citoyen en 1225 ; les chartes y écrivent de Picono, de Pigone, puis de Pingon ; Equessery et Germi y tiennent les fiefs.",
-            "Aix-en-Provence is the stem of the house. Henry is knight and citizen there in 1225; the charters write de Picono, de Pigone, then de Pingon; Equessery and Germi hold the fiefs there.",
-            "chapitres.html#aix",
-        ),
-        "equessery": (
-            "Equessery",
-            "Equessery",
-            "Equessery est le fief que Bermond reconnaît en 1332. Avec Germi, il ancre la souche aixoise dans l’arrêt de 1779.",
-            "Equessery is the fief that Bermond acknowledges in 1332. With Germi, it anchors the Aix stem in the judgment of 1779.",
-            "chapitres.html#aix",
-        ),
-        "germi": (
-            "Germi",
-            "Germi",
-            "Germi est le fief de Louis et de Peyret en 1337. Avec Equessery, il figure parmi les preuves que l’arrêt de 1779 retient.",
-            "Germi is the fief of Louis and Peyret in 1337. With Equessery, it figures among the proofs that the judgment of 1779 retains.",
+            "Aix-en-Provence est la souche de la maison. Henry y est chevalier et citoyen en 1225 ; les chartes y écrivent de Picono, de Pigone, puis de Pingon ; un fief y est reconnu à Bermond en 1332.",
+            "Aix-en-Provence is the stem of the house. Henry is knight and citizen there in 1225; the charters write de Picono, de Pigone, then de Pingon; a fief is acknowledged to Bermond there in 1332.",
             "chapitres.html#aix",
         ),
         "pigonnet": (

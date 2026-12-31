@@ -2,13 +2,13 @@
 
 Mise à jour : 3 déc. 2026 ~15h45 (Europe/Paris).
 
-Faits sourcés. Lecture retenue : **souche aixoise** (Henry / Bermond Equessery 1332 / Louis & Peyret Germi 1337 / Guillaume) qu’Emmanuel-Philibert, Guichenon 27-23 et l’arrêt 1779 tiennent - branche `savoy-tradition` - **plus** un bras bugiste–savoisien (Aranc → Pierre secrétaire noble → Cusy, la seigneurie de Prangin, Dôle). Pierre est secrétaire ducal (1448), conseiller, chambellan - neveu de François d’Aranc. Fascicules nobiliaires : salle pour extinctions / branches. Prochaines salles : originaux 1332/1337 (AD13 / Turin) ; densification villageoise (Rivat, Barbier, 1E2328).
+Faits sourcés. Lecture retenue : **souche aixoise** (Henry / Bermond 1332 (notaire Equessery) / Louis & Peyret 1337 (notaire Germi) / Guillaume) qu’Emmanuel-Philibert, Guichenon 27-23 et l’arrêt 1779 tiennent - branche `savoy-tradition` - **plus** un bras bugiste–savoisien (Aranc → Pierre secrétaire noble → Cusy, la seigneurie de Prangin, Dôle). Pierre est secrétaire ducal (1448), conseiller, chambellan - neveu de François d’Aranc. Fascicules nobiliaires : salle pour extinctions / branches. Prochaines salles : originaux 1332/1337 (AD13 / Turin) ; densification villageoise (Rivat, Barbier, 1E2328).
 
 ## 1. Souche Aix + bras Bugey
 
 | Source | Ce qu’elle dit |
 |--------|----------------|
-| Arrêt 1779 + OCR | **Bermond d’Aix**, reconnaissance Equessery **23 VII 1332** ; **Alaface / Louis & Peyret**, vente Germi **9 I 1337** - souche |
+| Arrêt 1779 + OCR | **Bermond d’Aix**, fief reconnu en sa faveur le **23 VII 1332** (notaire Equessery) ; **Alaface / Louis & Peyret**, achat du **9 I 1337** (notaire Germi) - souche |
 | Guichenon 27-23 + Emmanuel-Philibert | Origine **Pigon / Aix** (Henry 1225) - même souche |
 | Arrêt 1779 + inventaire 1E2328 | **Pierre, secrétaire ducal**, **neveu de François d’Aranc** (legs 1424) et **fils de Jean** (1457) ; Louis II remonte à ce Pierre - bras |
 | Guichenon H 97, 27-18bis | Malte Anthoine 1548–49 : château de Pingon, **La Motte / Chambéry** - ancre du bras |

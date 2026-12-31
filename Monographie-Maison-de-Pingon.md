@@ -4,7 +4,7 @@
 
 Histoire web : [`monographie.html#antiquite`](monographie.html#antiquite) — **spine chronologique** (Henry 1225 → bras Bugey–Savoie → vivants), sans onglets qui cachent. Chapitres : [`chapitres.html`](chapitres.html).
 
-**Une souche, un bras.** (1) Généalogie de la maison 27-23 / Emmanuel-Philibert / arrêt 1779 - **souche aixoise** (Henry 1225, Bermond Equessery 1332, Louis & Peyret Germi 1337, Guillaume). (2) Preuves de Malte / La Motte / Aranc - ancrage de terrain de la cadette savoisienne. Les deux se complètent ; le second n’efface pas le premier. Le site public **ouvre sur (1)**.
+**Une souche, un bras.** (1) Généalogie de la maison 27-23 / Emmanuel-Philibert / arrêt 1779 - **souche aixoise** (Henry 1225, Bermond 1332 (notaire Equessery), Louis & Peyret 1337 (notaire Germi), Guillaume). (2) Preuves de Malte / La Motte / Aranc - ancrage de terrain de la cadette savoisienne. Les deux se complètent ; le second n’efface pas le premier. Le site public **ouvre sur (1)**.
 
 ---
 
@@ -19,7 +19,7 @@ Les Pignone de Naples restent un dossier parallèle. On ne les fond pas dans la 
 
 ## D’où ils viennent
 
-La maison commence à **Aix**. Henry, chevalier, citoyen d’Aix en **1225** ; Bermond, reconnaissance Equessery **23 VII 1332** ; Louis et Peyret, vente Germi **9 I 1337** ; Guillaume, archidiacre d’Orange, chancelier (Bohême / Naples selon les écritures) ; extinction de l’aînée provençale en **1566**, reprise des armes pleines par les Savoisiens. C’est la souche que l’arrêt de Turin du **19 janvier 1779** retient encore.
+La maison commence à **Aix**. Henry, chevalier, citoyen d’Aix en **1225** ; Bermond, à qui un fief est reconnu le **23 VII 1332** ; Louis et Peyret, pour qui leur mère Alaface achète un bien le **9 I 1337** ; Guillaume, archidiacre d’Orange, chancelier (Bohême / Naples selon les écritures) ; extinction de l’aînée provençale en **1566**, reprise des armes pleines par les Savoisiens. C’est la souche que l’arrêt de Turin du **19 janvier 1779** retient encore.
 
 Le bras savoisien s’installe au service du duc. Au XVᵉ siècle, autour d’**Aranc** et de **Poncin**, on lit déjà des Pingon **nobles** : François damoiseau, Antoine, Pierre **secrétaire ducal**, conseiller, chambellan - neveu de François, chaînon que l’arrêt et le carton 1E2328 font remonter jusqu’à Louis II. C’est la lignée titrée, déjà *noble* dans les actes, qui sert à Chambéry.
 
@@ -51,7 +51,7 @@ Emmanuel-Philibert est l’homme fort de la famille - et **l’une des sources m
 
 Président du conseil de Genevois, conseiller d’État, référendaire, vice-chancelier, baron de Cusy, gouverneur d’Ivrée, réformateur de l’université de Turin. **Historiographe.** Il se détache des chroniques (Cabaret) : cite archives et monuments épigraphiques, dote l’*Augustae Taurinorum* (1577) d’un index, écrit la *Sindon evangelica* et l’*Arbor gentilitia* (1581), laisse l’autobiographie *Hic vita mea* (imprimée avec l’arrêt de 1779). Grillet loue ses talents et son érudition. À Turin, une *roba* / *antichità di monsù Pingone* désigne encore une vieillerie - son nom est passé dans le langage populaire ; Gramegna en tire un roman (*Monssu Pingon*, 1906–1978).
 
-Dans son voyage en Provence (Aix, Arles), il relève les traces de Pigon / Pingon d’Aix. Il transmet cette **souche** - Henry, Bermond, Guillaume - que le mémoire de Cusy écrit dans la pièce 27-23, envoyée à Guichenon, et que l’arrêt de **1779** confirme par titres datés (Equessery 1332, Germi 1337). Le site le lit comme **voix de maison et instrument de travail** : généalogie, Sindon, Augusta, Vita, arbre - pas comme une note marginale.
+Dans son voyage en Provence (Aix, Arles), il relève les traces de Pigon / Pingon d’Aix. Il transmet cette **souche** - Henry, Bermond, Guillaume - que le mémoire de Cusy écrit dans la pièce 27-23, envoyée à Guichenon, et que l’arrêt de **1779** confirme par titres datés (1332, 1337). Le site le lit comme **voix de maison et instrument de travail** : généalogie, Sindon, Augusta, Vita, arbre - pas comme une note marginale.
 
 Cadette savoisienne de Pingon d’Aix, armes d’azur à la fasce d’or, reprise des armes pleines en 1566. Nostredame (1614) place déjà la descendance « en Piedmont ». À la page 409, sous MCCCLIX, il nomme Alazie et Catherine de Pingon, religieuses du monastère de Nazaret d’Aix, sans filiation dite. Perachino (1792) aligne Aix, Prangin, Marlioz, la Motta et la fasce d’or ; sa note écrit 1369 et cite Hauteville pour Artauda.
 
@@ -69,7 +69,7 @@ On y trouve aussi **Guillaume de Pingon**. On le dit originaire d’Aix, grand c
 
 Puis on arrive aux gens qu’on connaît mieux. Louys II. Le château de Pingon. **Philibert, baron de Cusy**. Le contrat d’Aix de **1566**, où les Savoisiens se font associer aux héritages des « Pingons de Provence » éteints, et reprennent les armes pleines. Ensuite Bérard, Aymé, les branches d’Annecy et de Tarentaise, et la seigneurie de Prangin.
 
-Tout ça lit comme l’histoire de la maison - **retenue**. Guichenon, dans 27-21, demande encore une **preuve littérale** du chancelierat de Guillaume ; la réponse cite la carte en parchemin, l’inventaire de Cusy et Nostradamus. Pièces à colliger, pas à effacer. L’arrêt de 1779, lui, cite Equessery et Germi avec dates et noms de notaires.
+Tout ça lit comme l’histoire de la maison - **retenue**. Guichenon, dans 27-21, demande encore une **preuve littérale** du chancelierat de Guillaume ; la réponse cite la carte en parchemin, l’inventaire de Cusy et Nostradamus. Pièces à colliger, pas à effacer. L’arrêt de 1779, lui, cite les deux actes avec leurs dates et leurs notaires, Equessery et Germi.
 
 ---
 
@@ -113,7 +113,7 @@ Il y a en gros **deux écritures** de la même famille, qui s’emboîtent.
 
 | Écriture | Ce qu’elle dit | Statut sur le site |
 |----------|----------------|-------------------|
-| Généalogie Guichenon 27-23, Emmanuel-Philibert, arrêt de 1779 | Aix en 1225, Equessery 1332, Germi 1337, Provence, Guillaume | **Souche** - retenue |
+| Généalogie Guichenon 27-23, Emmanuel-Philibert, arrêt de 1779 | Aix en 1225, actes de 1332 et de 1337, Provence, Guillaume | **Souche** - retenue |
 | Preuves de Malte, témoignages, carrière documentée | La Motte, Chambéry, le Genevois, Cusy, le service des ducs | **Bras de terrain** - solide |
 
 Les deux écritures s’empilent : antiquité aixoise et terrain savoisien (La Motte, Cusy, Aranc).

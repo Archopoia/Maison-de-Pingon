@@ -35,8 +35,6 @@ def add(key, lat, lon, precision, label, label_en=None, aliases=None):
 # --- communes and named seats ---
 add("aix", 43.5297, 5.4474, "commune", "Aix-en-Provence", aliases=["Aix", "Aix-en-Provence", "Aix / Provence", "Aix / Barcelone", "Arles / Aix", "Provence (Mayol, Aix)", "Savoie / Aix", "Pigonnet"])
 add("pigonnet", 43.5165, 5.4680, "commune", "Le Pigonnet, Aix-en-Provence", "Le Pigonnet, Aix-en-Provence", ["Pigonnet", "Le Pigonnet"])
-add("equessery", 43.5450, 5.4550, "commune", "Equessery, près d’Aix", "Equessery, near Aix", ["Equessery"])
-add("germi", 43.5380, 5.4300, "commune", "Germi, près d’Aix", "Germi, near Aix", ["Germi"])
 add("aranc", 45.9314, 5.5186, "commune", "Aranc", aliases=["Aranc", "Haranc (Aranc)", "Aranc (chapelle Saint-Michel)", "Aranc (Corcelles)", "Aranc / Corcelles", "Aranc / Boyeux-Saint-Jérôme", "Aranc / Rougemont", "Lagnieu / Aranc", "Nivollet-Montgriffon / Aranc", "Pingon (Aranc)"])
 add("corcelles", 45.9380, 5.5300, "commune", "Corcelles, Aranc", "Corcelles, Aranc", ["Corcelles", "Corcelles / Vieu-d’Izenave"])
 add("vieu", 46.0856, 5.5453, "commune", "Vieu-d’Izenave", aliases=["Vieu-d’Izenave", "Vieu"])
@@ -534,8 +532,6 @@ NAME_TREE_PLACE = {
     "pigotiere": ("oingt", "summary", "Oingt"),
     "picotiere": ("oingt", "summary", "Oingt"),
     "aix-place": ("aix", "title", "Aix"),
-    "equessery": ("equessery", "title", "Equessery"),
-    "germi": ("germi", "title", "Germi"),
     "pigonnet": ("pigonnet", "title", "Pigonnet"),
     "poncin": ("poncin", "title", "Poncin"),
     "aranc-place": ("aranc", "title", "Aranc"),
