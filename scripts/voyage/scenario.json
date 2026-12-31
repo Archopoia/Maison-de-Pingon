@@ -1057,6 +1057,10 @@
    {
     "fr": "Le 28 juillet 1337, le juge l’acquitte.",
     "en": "On 28 July 1337, the judge acquits him."
+   },
+   {
+    "fr": "En 1348, Blacas est parmi les conseillers d’Aix, à genoux devant la reine Jeanne.",
+    "en": "In 1348, Blacas is among the councillors of Aix, kneeling before Queen Joanna."
    }
   ],
   "source": "scripts/films/crayon/recits_a.py : blacas ; data/family.json : blacas-pigon-1337",
@@ -3437,6 +3441,10 @@
    {
     "fr": "Puis il la donne à la ville. Son nom reste au-dessus de la porte.",
     "en": "Then he gives it to the town. His name remains above the door."
+   },
+   {
+    "fr": "En 1808, Rumilly veut laisser « à la postérité un monument public » de sa reconnaissance.",
+    "en": "In 1808, Rumilly wants to leave “to posterity a public monument” of its gratitude."
    }
   ],
   "source": "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 230–231 ; S. Bochaton, Notre-Dame de l’Aumône de Rumilly, 2019 ; pieces/sources/pierre-henri-p201-238-2026-12-31.md",
@@ -3775,12 +3783,16 @@
   "travel": "Down from the snow on foot, slower and slower, to the shore.",
   "lines": [
    {
-    "fr": "Ils vivent à Annecy, à Paris, et ailleurs encore.",
-    "en": "They live in Annecy, in Paris, and in other places too."
+    "fr": "Claude, Jean et Pierre-Henri ; Yannick et Pascal ; François.",
+    "en": "Claude, Jean and Pierre-Henri; Yannick and Pascal; François."
    },
    {
-    "fr": "Ils portent un nom que d’autres ont porté avant eux.",
-    "en": "They bear a name that others bore before them."
+    "fr": "Anne, Julia, Laureline, Louis, Charles, Hugues, Pierre, Guillaume, Alice et Claire.",
+    "en": "Anne, Julia, Laureline, Louis, Charles, Hugues, Pierre, Guillaume, Alice and Claire."
+   },
+   {
+    "fr": "Ils viennent après tous les autres.",
+    "en": "They come after all the others."
    },
    {
     "fr": "Le chemin continue.",

@@ -126,7 +126,7 @@ def arbre(s, avant):
 def nom(i):
     p = D[i]
     if i == 'anne-morrier': return ['Anne', 'Morrier']
-    if VIVANT(i): return ['', '']                             # les vivants : un point, sans nom
+    if VIVANT(i): return [p['given'].split()[0], '' if 'pingon' in (p.get('family') or '').lower() else (p.get('family') or '').strip()]  # les vivants : le prénom d'usage (demande du propriétaire, 31 XII 2026)
     g = re.sub(r'\s*\(.*?\)', '', p['given']).split(',')[0].strip(); g = '-'.join(g.split('-')[:2]); g = ' '.join(g.split()[:2])
     fa = p.get('family') or ''
     if 'pingon' in fa.lower() or 'pigon' in fa.lower(): return [g, '']
@@ -135,18 +135,18 @@ def nom(i):
     if fa and g.endswith(' ' + fa.split()[-1]): g = g[:-len(fa.split()[-1]) - 1]
     return [g, fa]
 def aujourdhui():
-    """Pierre-Joseph, sa sœur, son frère ; puis leurs enfants et petits-enfants, sans nom."""
+    """Pierre-Joseph, sa sœur, son frère ; puis leurs enfants et petits-enfants, sur trois lignes pour que les prénoms ne se touchent pas."""
     pl, pas, x = {}, .5, 0
     for a in ('maurice', 'pierre-joseph', 'colette-marie'):
         xa = []
         for b in enf(a):
             k = [c for c in enf(b)]; xb = []
             for c in k or [None]:
-                if c: pl[c] = (x, 2)
-                xb.append(x); x += pas
+                if c: pl[c] = (x, 2 + .47 * (sum(1 for z in pl.values() if z[1] >= 2) % 3))
+                xb.append(x); x += pas if c else pas * 1.7
             pl[b] = (sum(xb) / len(xb), 1); xa.append(pl[b][0])
         pl[a] = (sum(xa) / len(xa) if xa else x, 0); x += pas if a != 'colette-marie' else 0
-    return None, [], {i: (round(a * .63, 2), b) for i, (a, b) in pl.items()}, 2026
+    return None, [], {i: (round(a * .605, 2), b) for i, (a, b) in pl.items()}, 2026
 O, noms, avant, avant_id = {}, {}, None, [None]
 for s in S:
     a = aujourdhui() if s['id'] == 'aujourdhui' else arbre(s, avant)
@@ -163,13 +163,10 @@ for s in S:
             d.append([ps, i, 0 if st.get(ps[0]) in ('acte', 'arret') else 1])
     for i in pl: noms[i] = nom(i)
     O[s['id']] = {'p': [[i, x, y, 2 if i == w and s['id'] != 'aujourdhui' else 1 if i in dits else 0, 0 if VIVANT(i) or i == 'maurice' else 1 if (MORT(i) or NE.get(i, n) + 72) < n else 0] for i, (x, y) in pl.items()], 'c': c, 'd': d}
-A = O['aujourdhui']; noms['m'] = ['', '']                       # aujourd'hui, Maurice est un point comme les autres vivants
-for q in A['p']: q[0] = 'm' if q[0] == 'maurice' else q[0]
-for q in A['d']: q[0] = ['m' if z == 'maurice' else z for z in q[0]]
 j = lambda o: json.dumps(o, ensure_ascii=False, separators=(',', ':'))
 (R / 'scripts/voyage/src/arbre.js').write_text('// Écrit par scripts/voyage/arbre.py. p : personne, colonne, rang, 2 marcheur 1 présent, 1 mort ; c : couples ; d : parents, enfant, 1 pointillé.\nexport const NOMS = {\n' + ',\n'.join(j(k) + ':' + j(v) for k, v in sorted(noms.items())) + '\n};\nexport const ARBRE = {\n' + ',\n'.join(j(k) + ':' + j(v) for k, v in O.items()) + '\n};\n', encoding='utf8')
 if 'voir' in sys.argv:
     for k, o in O.items():
         print('==', k)
-        for r in range(max([p[2] for p in o['p']] + [-1]) + 1): print('  ', '  '.join(f"{p[1]:g}:{noms[p[0]][0] or '·'}{' ' + noms[p[0]][1] if noms[p[0]][1] else ''}{'*' * p[3]}{'†' if p[4] else ''}" for p in sorted(o['p'], key=lambda p: p[1]) if p[2] == r))
+        for r in sorted({p[2] for p in o['p']}): print('  ', '  '.join(f"{p[1]:g}:{noms[p[0]][0] or '·'}{' ' + noms[p[0]][1] if noms[p[0]][1] else ''}{'*' * p[3]}{'†' if p[4] else ''}" for p in sorted(o['p'], key=lambda p: p[1]) if p[2] == r))
         xs = collections.Counter((p[1], p[2]) for p in o['p']); [print('   !! superposés', z) for z, m in xs.items() if m > 1]

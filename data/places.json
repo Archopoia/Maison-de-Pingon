@@ -1499,6 +1499,34 @@
       "precision": "commune",
       "label": "Nocera",
       "labelEn": "Nocera"
+    },
+    "albi": {
+      "lat": 43.9289,
+      "lon": 2.1464,
+      "precision": "commune",
+      "label": "Albi",
+      "labelEn": "Albi"
+    },
+    "luxembourg": {
+      "lat": 49.6117,
+      "lon": 6.1319,
+      "precision": "commune",
+      "label": "Luxembourg",
+      "labelEn": "Luxembourg"
+    },
+    "coblence": {
+      "lat": 50.3569,
+      "lon": 7.589,
+      "precision": "commune",
+      "label": "Coblence",
+      "labelEn": "Koblenz"
+    },
+    "millau": {
+      "lat": 44.0986,
+      "lon": 3.0783,
+      "precision": "commune",
+      "label": "Millau",
+      "labelEn": "Millau"
     }
   },
   "aliases": {

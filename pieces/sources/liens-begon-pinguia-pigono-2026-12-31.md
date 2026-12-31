@@ -56,6 +56,10 @@ Desjardins, *Cartulaire*, texte relu (OCR).
 - Jean *Pinguins* (Vienne, 1234) et les *Pinguis* : surnom « le Gros » possible.
 - Aucun *Bingo* / *Pingo* suivi du Rhin à Aix.
 
+## 6 bis. Suite du 31 XII
+
+*Begonis / de Begono / de Pigono* dans un même registre du pape, Arnold fils de *Pigo* de Luxembourg, Blacas en 1348, cotes de Millau : [medaille-aumone-pigono-2026-12-31.md](medaille-aumone-pigono-2026-12-31.md).
+
 ## 7. Ce qui trancherait
 
 1. L'acte de 1225, 1239 ou 1253 pour Henry, en original : Archives des Bouches-du-Rhône, séries B et 1 H (Saint-Victor), chapitre d'Aix.

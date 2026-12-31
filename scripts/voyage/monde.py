@@ -12,7 +12,7 @@ def ascend(i):
     for p in par(i):
         if p not in G: G.add(p); ascend(p)
 for i in list(VU): ascend(i)
-for b in ('maurice', 'pierre-joseph', 'colette-marie'): G.update(enf(b))  # la génération d'avant celle du lac, sans nom
+for b in ('maurice', 'pierre-joseph', 'colette-marie'): G.update(enf(b))  # la génération d'avant celle du lac
 G = [i for i in G if bon(i)]; S_ = set(G)
 P_ = {i: [p for p in par(i) if p in S_] for i in G}; E_ = {i: [e for e in epo(i) if e in S_ and not (i in SEULS and e in SEULS)] for i in G}
 E_.update({i: epo(i) for i in SEULS if i in S_})
@@ -108,7 +108,7 @@ z = lambda k: round(3.2 + k * PAS, 2)
 gens, idx = [], {}
 for q in range(len(rangs)):
     for i in sorted(R_[q], key=lambda i: X[i]):
-        idx[i] = len(gens); h = habit(i); n = nom(i) if i != 'maurice' else ['', '']
+        idx[i] = len(gens); h = habit(i); n = nom(i)
         gens.append([round(X[i], 2), z(q), AN(i), 1 if D[i].get('sex') == 'F' else 0, ' '.join(n).strip(), 0, ':'.join(h) if h else 0, MONTE.get(i, 0)])
 an_s = {s['id']: N[s['id']] for s in S}; cote = collections.Counter()
 for (s, k_), (fr, en) in AMIS.items():

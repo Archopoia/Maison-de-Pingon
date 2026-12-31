@@ -16,7 +16,7 @@ Fichiers locaux : [`../aesthetics/`](../aesthetics/).
 | **Variante Bologna Béraud** | Blasonario rattache Beroldus 1582 à la brisure Cusy (pointes) ; photo peinte = sautoir argent/azur + fasce (restauration retenu) | Béraud / Beroldus Pingon, Bologna **1581–82** · Imago Univ. **n. 688** | Archiginnasio ID 688 ; Blasonario - `blasonario-pingonc.JPG` (légende Cusy) |
 | **Variante** | *De gueules à trois gerbes d’or* | Cité en parallèle (Foras / Armorial de France) - **à croiser** en salle ; **pas** l’écu d’usage du dig | Armorial de France ; WP Armorial Savoie |
 | **Devise maison** | **Soli Deo Gloria** | Notices secondaires + Blasonario | Armorial de France ; État de Savoie PDF ; Blasonario |
-| **Devise personnelle** | **Sapienter aude** | Médaille d’Emmanuel-Philibert (Ruspagiari) | WP ; Treccani ; Armand ; NumisBids |
+| **Devise personnelle** | **Sapienter aude** | Médaille d’Emmanuel-Philibert (attribuée à Ruspagiari par Armand ; contesté par Hill) | WP ; Treccani ; Armand ; NumisBids |
 
 **Lecture graphique pour le site :** azur + or + argent (brisure) ; gerbes = variante gueules/or à ne pas confondre avec les armes d’usage ; colombes / arbre-paon-aigle = motif *personnel* de la médaille, pas l’écu.
 
@@ -28,7 +28,7 @@ Rendu vectoriel public : Commons [`Blason_famille_Pingon.svg`](https://commons.w
 
 | Objet | Description | Lien / fichier |
 |-------|-------------|----------------|
-| **Médaille à l’antique** | Droit : buste + *PHILIB. PINGONIVS. CVSIACI. BARO. SAB.…* ; revers *SAPIENTER AUDE*. Dates citées **1571** (WP), **1573** (Armand / NumisBids), **1574** (lamoneta). Ø ~50 mm ; bronze ; graveur **Alfonso Ruspagiari**. WP : deux colombes ; lot Cambi & Crippa 2025 : **arbre + paon + aigle** - croiser planche EO 1779 | WP ; Armand I/262 & III/100 ; [NumisBids 535](https://www.numisbids.com/sale/9947/lot/535) |
+| **Médaille à l’antique** | Droit : buste + *PHILIB. PINGONIVS. CVSIACI. BARO. SAB.…* ; revers *SAPIENTER AUDE*. Dates citées **1571** (WP), **1573** (Armand / NumisBids), **1574** (lamoneta). Ø ~50 mm ; bronze ; graveur discuté : Ruspagiari selon Armand, non selon Hill ([note](medaille-aumone-pigono-2026-12-31.md)). WP : deux colombes ; lot Cambi & Crippa 2025 : **arbre + paon + aigle** - confirmé par la planche de 1779 et cinq catalogues | WP ; Armand I/262 & III/100 ; [NumisBids 535](https://www.numisbids.com/sale/9947/lot/535) |
 | **Œuvres imprimées** | *Augustae Taurinorum* 1577 (carte de Turin xylographiée) ; *Sindon evangelica* 1581 (écus, devises) ; *Inclytorum Saxoniae Sabaudiaeque Principum Arbor Gentilitia* 1581 (arbre ~3,2 m, 43 cadres, 6 portraits) | Treccani ; Bolaffi ; Penn / UVa |
 | **Autobiographie** | *Emmanuelis Philiberti Pingonii… Vita…* annexée à l’arrêt 1779 | Montolieu / Saffroy 47512 |
 | **Ms. Chambéry** | Famille Pingon propriétaire / intervenant IRHT ; blasonnement IRHT = lecture Cusy | [Initiale IRHT](https://initiale.irht.cnrs.fr/en/intervenant/1340) - Chambéry BM 006 |
