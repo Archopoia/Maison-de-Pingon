@@ -1143,6 +1143,13 @@
       "label": "Serarches",
       "labelEn": "Serarches"
     },
+    "vabres": {
+      "lat": 43.946,
+      "lon": 2.838,
+      "precision": "commune",
+      "label": "Vabres",
+      "labelEn": "Vabres"
+    },
     "vergna": {
       "lat": 45.6,
       "lon": 5.9,
@@ -1892,6 +1899,8 @@
     "Gruyère": "gruyere",
     "La Tuille": "la-tuille",
     "Sales": "sales",
+    "Vabres": "vabres",
+    "Vabres (Rouergue)": "vabres",
     "Roches-sur-Rognon": "roches-rognon",
     "Abbans": "abbans",
     "Orange": "orange",
@@ -7618,14 +7627,14 @@
       "reason": "place : Lyonnais (pago Lugdunensi)"
     },
     "bego-jordani-vergna": {
-      "placeKey": "vergna",
-      "label": "Vergna",
-      "labelEn": "Vergna",
-      "lat": 45.6,
-      "lon": 5.9,
-      "precision": "region",
+      "placeKey": "vabres",
+      "label": "Vabres",
+      "labelEn": "Vabres",
+      "lat": 43.946,
+      "lon": 2.838,
+      "precision": "commune",
       "from": "place",
-      "reason": "place : Vergna"
+      "reason": "place : Vabres (Rouergue)"
     },
     "ellirada-casasco-899": {
       "placeKey": "casasco",

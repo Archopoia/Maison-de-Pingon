@@ -1,5 +1,49 @@
 [
  {
+  "id": "bingium-107",
+  "year": "vers 107",
+  "yearEn": "about 107",
+  "place": "Bingen, sur le Rhin",
+  "placeEn": "Bingen, on the Rhine",
+  "walker": {
+   "id": null,
+   "name": "un soldat romain",
+   "age": "adulte",
+   "sex": "m",
+   "dress": "",
+   "mount": "pied"
+  },
+  "others": [
+   {
+    "id": null,
+    "name": "Tacite",
+    "age": "vieux",
+    "sex": "m",
+    "dress": "",
+    "role": ""
+   }
+  ],
+  "action": "",
+  "set": "",
+  "travel": "",
+  "lines": [
+   {
+    "fr": "Vers 107, Tacite nomme un pont et un bourg du Rhin : « Bingium ».",
+    "en": "About 107, Tacitus names a bridge and a town on the Rhine: “Bingium”."
+   },
+   {
+    "fr": "Là, les vagues se brisent sur les rochers. Le nom viendrait de là.",
+    "en": "There the waves break on the rocks. The name may come from that."
+   },
+   {
+    "fr": "Il commence par un B.",
+    "en": "It begins with a B."
+   }
+  ],
+  "source": "chapitres.html#ce-qui-relie",
+  "certainty": "hypothèse"
+ },
+ {
   "id": "sapaudia-443",
   "year": "vers 443",
   "yearEn": "about 443",
@@ -92,6 +136,41 @@
   "certainty": "hypothèse"
  },
  {
+  "id": "pinger-757",
+  "year": "757",
+  "yearEn": "757",
+  "place": "Bingen, sur le Rhin",
+  "placeEn": "Bingen, on the Rhine",
+  "walker": {
+   "id": null,
+   "name": "un moine du Rhin",
+   "age": "adulte",
+   "sex": "m",
+   "dress": "",
+   "mount": "pied"
+  },
+  "others": [],
+  "action": "",
+  "set": "",
+  "travel": "",
+  "lines": [
+   {
+    "fr": "En 757, un acte écrit « Pinger marca », la terre de Bingen.",
+    "en": "In 757, a charter writes “Pinger marca”, the land of Bingen."
+   },
+   {
+    "fr": "Sur le Rhin, le B se dit et s’écrit souvent P. On lira bientôt « Pingua », « Pinguia ».",
+    "en": "On the Rhine, B is often said and written P. Soon we read “Pingua”, “Pinguia”."
+   },
+   {
+    "fr": "C’est un nom de lieu. Il ressemble à Pingon ; rien ne les relie encore.",
+    "en": "It is the name of a place. It sounds like Pingon; nothing links them yet."
+   }
+  ],
+  "source": "chapitres.html#ce-qui-relie",
+  "certainty": "hypothèse"
+ },
+ {
   "id": "begon-816",
   "year": "816",
   "yearEn": "816",
@@ -140,12 +219,12 @@
     "en": "Count Bégon is dear to the emperor. A poet calls him Bigo, “the beloved”."
    },
    {
-    "fr": "À sa mort, en 816, des annales écrivent son nom « Picco ».",
-    "en": "At his death, in 816, one chronicle writes his name “Picco”."
+    "fr": "Mais à Lorsch, près de Bingen, un moine écrit son nom « Picco ».",
+    "en": "But at Lorsch, near Bingen, a monk writes his name “Picco”."
    },
    {
-    "fr": "Le B devient P. C’est la piste la plus probable du nom, non une filiation.",
-    "en": "B becomes P. It is the likeliest trail for the name, not a line of descent."
+    "fr": "Le B devient P, comme à Bingen. C’est la piste du nom la plus probable, non une filiation.",
+    "en": "B becomes P, as at Bingen. It is the likeliest trail for the name, not a line of descent."
    }
   ],
   "source": "chapitres.html#bego-bigon ; data/family.json : begon-paris-816",
@@ -241,6 +320,76 @@
    }
   ],
   "source": "chapitres.html#plus-loin-quaix et #pistes-onomastiques ; data/family.json : grimoardus-de-pigon-1076, bego-vicarius-perigord, grimoardus-de-pico-1274",
+  "certainty": "hypothèse"
+ },
+ {
+  "id": "conques-1095",
+  "year": "23 juillet 1095",
+  "yearEn": "23 July 1095",
+  "place": "De Sélestat à Conques",
+  "placeEn": "From Sélestat to Conques",
+  "walker": {
+   "id": "begon-iii-conques",
+   "name": "Bégon, abbé de Conques",
+   "age": "adulte",
+   "sex": "m",
+   "dress": "",
+   "mount": "pied"
+  },
+  "others": [],
+  "action": "",
+  "set": "",
+  "travel": "",
+  "lines": [
+   {
+    "fr": "Le 23 juillet 1095, l’évêque de Strasbourg et ses frères donnent Sélestat, en Alsace, à Conques.",
+    "en": "On 23 July 1095, the bishop of Strasbourg and his brothers give Sélestat, in Alsace, to Conques."
+   },
+   {
+    "fr": "L’abbé de Conques s’appelle Bégon. L’abbaye a aussi des terres près de Genève.",
+    "en": "The abbot of Conques is named Bégon. The abbey also has lands near Geneva."
+   },
+   {
+    "fr": "Rouergue, Genève, Alsace : une seule abbaye relie ces routes.",
+    "en": "Rouergue, Geneva, Alsace: a single abbey joins these roads."
+   }
+  ],
+  "source": "chapitres.html#ce-qui-relie",
+  "certainty": "hypothèse"
+ },
+ {
+  "id": "douce-1112",
+  "year": "3 février 1112",
+  "yearEn": "3 February 1112",
+  "place": "Marseille, à Saint-Victor",
+  "placeEn": "Marseille, at Saint-Victor",
+  "walker": {
+   "id": null,
+   "name": "Douce de Provence",
+   "age": "adulte",
+   "sex": "f",
+   "dress": "",
+   "mount": "pied"
+  },
+  "others": [],
+  "action": "",
+  "set": "",
+  "travel": "",
+  "lines": [
+   {
+    "fr": "Le 3 février 1112, Douce épouse Raimond-Bérenger, comte de Barcelone.",
+    "en": "On 3 February 1112, Douce marries Raimond-Bérenger, count of Barcelona."
+   },
+   {
+    "fr": "Elle lui apporte la Provence, et Millau, en Rouergue.",
+    "en": "She brings him Provence, and Millau, in Rouergue."
+   },
+   {
+    "fr": "Aix et Millau ont les mêmes princes. Le nom a pu suivre cette route.",
+    "en": "Aix and Millau have the same princes. The name may have taken that road."
+   }
+  ],
+  "source": "chapitres.html#ce-qui-relie",
   "certainty": "hypothèse"
  },
  {
@@ -342,6 +491,41 @@
   ],
   "source": "monographie.html#antiquite ; scripts/integrate_films.py : henry ; data/family.json : henry-aix-1225",
   "certainty": "sûr"
+ },
+ {
+  "id": "vabres-1235",
+  "year": "22 décembre 1235",
+  "yearEn": "22 December 1235",
+  "place": "Vabres, en Rouergue",
+  "placeEn": "Vabres, in Rouergue",
+  "walker": {
+   "id": "bego-jordani-vergna",
+   "name": "Bego Jordani, prieur",
+   "age": "adulte",
+   "sex": "m",
+   "dress": "",
+   "mount": "pied"
+  },
+  "others": [],
+  "action": "",
+  "set": "",
+  "travel": "",
+  "lines": [
+   {
+    "fr": "En Rouergue, le 22 décembre 1235, un prieur nommé Bego est au cloître de Vabres.",
+    "en": "In Rouergue, on 22 December 1235, a prior named Bego is in the cloister of Vabres."
+   },
+   {
+    "fr": "Avec ses frères, il promet obéissance à l’abbé de Saint-Victor de Marseille.",
+    "en": "With his brothers, he promises obedience to the abbot of Saint-Victor in Marseille."
+   },
+   {
+    "fr": "Neuf ans plus tard, le même recueil nomme à Aix Bertrand « de Picono ».",
+    "en": "Nine years later, the same collection names Bertrand “de Picono” at Aix."
+   }
+  ],
+  "source": "chapitres.html#ce-qui-relie",
+  "certainty": "hypothèse"
  },
  {
   "id": "contrat-1239",

@@ -195,6 +195,7 @@ add("belletruche", 45.9000, 5.7000, "region", "Belletruche", aliases=["Belletruc
 add("la-tuille", 45.6500, 5.9200, "region", "La Tuille", aliases=["La Tuille / Sales"])
 add("sales", 45.8700, 6.0500, "commune", "Sales", aliases=["Sales"])
 add("serarches", 45.7000, 5.9500, "region", "Serarches", aliases=["Serarches"])
+add("vabres", 43.9460, 2.8380, "commune", "Vabres", aliases=["Vabres (Rouergue)"])
 add("vergna", 45.6000, 5.9000, "region", "Vergna", aliases=["Vergna"])
 add("reynex", 45.6200, 5.8800, "region", "Reynex", aliases=["Reynex"])
 add("monet", 45.9000, 5.6500, "region", "Monet / Macognin", aliases=["Monet / Macognin"])

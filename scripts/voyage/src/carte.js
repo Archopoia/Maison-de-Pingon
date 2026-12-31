@@ -2,6 +2,7 @@
 // LIEUX : largeur montrée en kilomètres, puis un ou deux points [latitude, longitude, nom fr, nom en] ; 'flou' : le lieu exact n'est pas connu, on ne pose pas de point.
 const AIX = [43.53, 5.447, 'Aix'], ARANC = [45.931, 5.519, 'Aranc'], CHY = [45.565, 5.918, 'Chambéry'], CUSY = [45.768, 6.027, 'Cusy'], ANNECY = [45.899, 6.129, 'Annecy'], TURIN = [45.07, 7.687, 'Turin'], LYON = [45.764, 4.836, 'Lyon'];
 export const LIEUX = {
+  'bingium-107': [620, [49.967, 7.895, 'Bingen']], 'pinger-757': [420, [49.967, 7.895, 'Bingen']], 'conques-1095': [900, [48.26, 7.454, 'Sélestat'], [44.599, 2.397, 'Conques']], 'douce-1112': [520, [44.1, 3.078, 'Millau'], [43.29, 5.365, 'Marseille']], 'vabres-1235': [420, [43.946, 2.838, 'Vabres']],
   'sapaudia-443': [260, [46.441, 6.247, 'Begnins']], 'becco-clermont': [420, [45.777, 3.087, 'Clermont']], 'begon-816': [900, [50.2, 5.6], 'flou'], 'ad-pigo-832': [240, [45.937, 4.617, 'Theizé']],
   'grimoardus-conques': [380, [44.599, 2.397, 'Conques']], 'village-begon-1150': [360, [44.09, 2.548, 'La Selve']],
   'henry-1225': [380, AIX], 'contrat-1239': [340, AIX], 'testament-1253': [340, AIX], 'artaude-fleurs': [380, [43.62, 5.5], 'flou'], 'consul-1256': [340, AIX], 'chieri-1275': [380, [45.011, 7.821, 'Chieri']], 'morges-1295': [260, [46.511, 6.498, 'Morges']],

@@ -1,6 +1,6 @@
 """Le dernier plan du voyage : tous les personnages rangés par génération derrière les vivants, leurs liens, leurs habits.
 python3 scripts/voyage/monde.py   écrit scripts/voyage/src/plan.js (à refaire après arbre.py quand data/family.json change)
-Les personnes : celles des soixante-huit moments, leurs conjoints et tous leurs ascendants. Trait plein : acte ou arrêt ; pointillé : mémoire de la maison ou lien colligé."""
+Les personnes : celles des soixante-treize moments, leurs conjoints et tous leurs ascendants. Trait plein : acte ou arrêt ; pointillé : mémoire de la maison ou lien colligé."""
 import json, re, pathlib, collections, unicodedata, sys
 ICI = pathlib.Path(__file__).resolve().parent
 src = (ICI / 'arbre.py').read_text(encoding='utf8').split('O, noms, avant')[0].replace('__file__', repr(str(ICI / 'arbre.py')))

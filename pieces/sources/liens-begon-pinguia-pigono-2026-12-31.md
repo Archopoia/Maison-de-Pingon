@@ -36,7 +36,12 @@ Desjardins, *Cartulaire*, texte relu (OCR).
 - Bernard puis Richard de Millau, abbés de Saint-Victor ; l'abbaye tient Sainte-Marie de Millau, Castelnau, Saint-Léons. Douce, 1112, porte Millau et la Provence à la maison de Barcelone (résumés de J. Belmon et notices Wikipédia ; diplômes non lus).
 - Saint-Victor n° 1005, 22 février 1213 : « Ego Berengarius de Amiliavo, publicus notarius Massilie ».
 - N° 948, 1244 : « fratris Stephani Bertrandi de Picono », à Aix ; n° 1035, 1246 : « Bertrandi de Pigone canonici ». Le n° 948 peut se couper autrement (« Stephani, Bertrandi de Picono ») ; l'index en fait un seul homme avec le n° 1035.
-- Table : « Jordani (Bego), prior de Vergna », n° 892. Acte non retrouvé dans l'OCR : à lire sur l'image.
+- **N° 892, Vabres, 22 décembre 1235**, retrouvé et lu dans l'OCR (la table imprime « Jordani (Bego), prior de Vergna » ; le texte donne *Laverna*) : « Anno Domini secundum carnem mccxxxv, scilicet xi kalendas januarii », au cloître. P. de Prolian, abbé de Vabres, « Bego Jordani, prior ecclesie de Laverna », les prieurs de Ponte, Bornac, Ferret, Saint-Erice, Vedoce et tous les moines promettent obéissance à P. W., abbé de Saint-Victor ; présents : « M. prioris Amiliavi » (Millau), P. Bermundi, R. Petri prieur de Saletis, Pons prieur de Saint-Geniès. Notaire P. Andree. L'image de la page n'a pas été vue.
+- *Laverna* : très probablement Lavernhe, près de Sévérac, prieuré de Vabres fondé en 943 ou 945 (Belmon). Identification nôtre. Des Jourdain tiennent Montlaur en Vabrais dès 1207 (Barrau) ; lien non prouvé avec Bego.
+- Vabres soumis à Saint-Victor : n° 827 (1061), 890 (1127), 891 (1217).
+- Vicomte Bégon, 855/856–vers 868, dans l'entourage de Frédelon et de Raimond I : premier vicomte attesté par les chartes rouergates ; rien ne montre qu'il exerça en Rouergue, ni que les vicomtes suivants en descendent (J. Belmon, https://genealogie-aveyron.fr/spip.php?article517=).
+- Millau et les comtes de Provence : avril 1204, traité et engagement de Millau ; 2 février 1222, Noves, Raimond-Bérenger V accorde Millau à la comtesse Éléonore (M. Alvira Cabrer, citant Benoit, *Recueil*, RB V, n° 55). Censiers et serments de Millau copiés pour les comtes : AD13, série B (Belmon).
+- Écarté : les prélats Montlaur d'Aix et de Marseille viennent sans doute du Bas-Languedoc, non du Rouergue.
 
 ## 5. Le N
 
@@ -51,7 +56,7 @@ Desjardins, *Cartulaire*, texte relu (OCR).
 ## 7. Ce qui trancherait
 
 1. L'acte de 1225, 1239 ou 1253 pour Henry, en original : Archives des Bouches-du-Rhône, séries B et 1 H (Saint-Victor), chapitre d'Aix.
-2. Saint-Victor n° 892, et les hommes d'Aix venus de Millau.
+2. Les registres de Millau dans la série B des Bouches-du-Rhône : chercher un *Pigon* ou un *Bego* nommé à Millau et à Aix.
 3. Une comparaison d'ADN du chromosome Y, si une lignée masculine d'un autre nom se présentait.
 
 Limites : archive.org fermé à la session, OCR locaux et pages publiques seulement.

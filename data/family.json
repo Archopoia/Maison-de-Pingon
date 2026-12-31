@@ -23678,15 +23678,18 @@
       "particle": "",
       "birth": "",
       "death": "",
-      "dateDisplay": "prieur de Vergna (Saint-Victor)",
-      "layoutYear": 1050,
-      "place": "Vergna",
+      "dateDisplay": "Vabres, 22 décembre 1235",
+      "layoutYear": 1235,
+      "place": "Vabres (Rouergue)",
       "sex": "M",
-      "branch": "begon-cluny-savigny",
-      "occupation": "Prieur de Vergna",
-      "summary": "Bego Jordani est prieur de Vergna dans le cartulaire de Saint-Victor. Le prénom Bego, déjà porté par le comte de Paris et par les abbés de Conques, paraît ainsi dans le même horizon provençal et rhodanien que les chartes d’Aix.",
+      "branch": "seigneurs-picon",
+      "occupation": "Moine de Vabres, prieur de Laverna",
+      "summary": "Le 22 décembre 1235, au cloître de Vabres, en Rouergue, Bego Jordani, « prior ecclesie de Laverna », promet avec ses frères obéissance à l’abbé de Saint-Victor de Marseille. Le prieur de Millau est présent. Son prieuré est sans doute Lavernhe, près de Sévérac, fondé par Vabres en 943. Bego vit dix ans après Henry et neuf ans avant Bertrand de Picono, que le même recueil nomme à Aix. L’acte relie le Rouergue à Marseille ; il ne dit aucune parenté.",
       "tags": [
         "Bego",
+        "1235",
+        "Vabres",
+        "Rouergue",
         "Saint-Victor",
         "piste"
       ],
@@ -23695,16 +23698,24 @@
       "children": [],
       "sources": [
         {
+          "label": "Chapitres · Ce qui relie les trois noms",
+          "url": "chapitres.html#ce-qui-relie"
+        },
+        {
           "label": "Chapitres · Bego, Begonis, Bigon",
           "url": "chapitres.html#bego-bigon"
         },
         {
-          "label": "Guérard, Cartulaire de Saint-Victor",
+          "label": "Guérard, Cartulaire de Saint-Victor de Marseille, t. II, n° 892",
           "url": "https://archive.org/details/cartulairedelabb02marsuoft"
         }
       ],
       "parentLinks": [],
-      "marks": []
+      "marks": [],
+      "aliases": [
+        "Bego Jordani, prior de Laverna",
+        "Bego Jordani, prior de Vergna"
+      ]
     },
     {
       "id": "ellirada-casasco-899",
