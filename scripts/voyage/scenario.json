@@ -584,6 +584,41 @@
   "certainty": "sûr"
  },
  {
+  "id": "temple-1244",
+  "year": "16 juin 1244",
+  "yearEn": "16 June 1244",
+  "place": "Aix, sous le porche de l’avocat Valentin",
+  "placeEn": "Aix, under the porch of the lawyer Valentin",
+  "walker": {
+   "id": "bertrand-picono-1244",
+   "name": "Bertrand de Picono",
+   "age": "adulte",
+   "sex": "m",
+   "dress": "",
+   "mount": "pied"
+  },
+  "others": [],
+  "action": "",
+  "set": "",
+  "travel": "",
+  "lines": [
+   {
+    "fr": "Le 16 juin 1244, à Aix, les Templiers plaident contre un prieur de Saint-Victor.",
+    "en": "On 16 June 1244, at Aix, the Templars go to law against a prior of Saint-Victor."
+   },
+   {
+    "fr": "Parmi les témoins, un nom : « de Picono ». L’éditeur de l’acte le traduit par Bégon.",
+    "en": "Among the witnesses, a name: “de Picono”. The editor of the act translates it as Bégon."
+   },
+   {
+    "fr": "Bégon, en Rouergue, est aux Templiers depuis 1150. Est-ce la route du nom ? Rien ne le prouve encore.",
+    "en": "Bégon, in Rouergue, has been the Templars’ since 1150. Is this the road of the name? Nothing proves it yet."
+   }
+  ],
+  "source": "chapitres.html#ce-qui-relie",
+  "certainty": "hypothèse"
+ },
+ {
   "id": "testament-1253",
   "year": "octobre 1253",
   "yearEn": "October 1253",

@@ -1,4 +1,4 @@
-// Les 224 silhouettes du dernier plan, habillées et posées par le moteur même du voyage, allégées puis rangées dans assets/voyage/foule.bin (gzip).
+// Les 225 silhouettes du dernier plan, habillées et posées par le moteur même du voyage, allégées puis rangées dans assets/voyage/foule.bin (gzip).
 // node scripts/voyage/foule.js DOSSIER_DE_TRAVAIL   (après monde.py ; esbuild et three comme pour construire.sh, playwright pour le navigateur)
 const { chromium } = require('playwright'), fs = require('fs'), path = require('path'), http = require('http'), zlib = require('zlib'), cp = require('child_process');
 const R = path.resolve(__dirname, '../..'), T = process.argv[2];
