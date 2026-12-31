@@ -2,7 +2,7 @@
   "meta": {
     "title": "Lieux de la carte",
     "updated": "2026-12-24",
-    "people": 773,
+    "people": 775,
     "nameTree": 134,
     "unsupportedPeople": [],
     "unsupportedNameTree": [],
@@ -1556,6 +1556,13 @@
       "label": "Nocera",
       "labelEn": "Nocera"
     },
+    "peyrieu": {
+      "lat": 45.678,
+      "lon": 5.679,
+      "precision": "commune",
+      "label": "Peyrieu, en Bugey",
+      "labelEn": "Peyrieu, in Bugey"
+    },
     "pignone-ligurie": {
       "lat": 44.178,
       "lon": 9.724,
@@ -2018,6 +2025,7 @@
     "Saintonge": "saintonge",
     "Levant": "levant",
     "Nocera": "nocera",
+    "Peyrieu, en Bugey": "peyrieu",
     "Pignone, en Ligurie": "pignone-ligurie",
     "Pignone (Ligurie)": "pignone-ligurie"
   },
@@ -9773,6 +9781,26 @@
       "precision": "commune",
       "from": "place",
       "reason": "place : Pignone (Ligurie)"
+    },
+    "claude-touviere": {
+      "placeKey": "peyrieu",
+      "label": "Peyrieu, en Bugey",
+      "labelEn": "Peyrieu, in Bugey",
+      "lat": 45.678,
+      "lon": 5.679,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Peyrieu, en Bugey"
+    },
+    "claire-chabeu": {
+      "placeKey": "peyrieu",
+      "label": "Peyrieu, en Bugey",
+      "labelEn": "Peyrieu, in Bugey",
+      "lat": 45.678,
+      "lon": 5.679,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Peyrieu, en Bugey"
     }
   },
   "nameTree": {

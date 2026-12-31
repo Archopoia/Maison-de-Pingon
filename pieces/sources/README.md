@@ -64,6 +64,7 @@ Mise à jour : 26 déc. 2026 - Actes d’Aranc et de Vieu, 1677, 1705, 1725, 172
 | Perrillat 2018 | [HAL hal-04916109](https://hal.science/hal-04916109/document) | [`perrillat-2018-note.md`](perrillat-2018-note.md) |
 | Réponse à Perrillat, origine d’Aix | Arrêt 1779, Mareschal 1893, Cordey 1911, H 97 | [`perrillat-reponse-2026-12-31.md`](perrillat-reponse-2026-12-31.md) |
 | Pigono et Pignone | Libri Iurium I/5, Bezzina, Acta Sanctorum | [`pigono-pignone-2026-12-31.md`](pigono-pignone-2026-12-31.md) |
+| Pignone, Menochio et les frères Pingon | Aldimari 1691, Menochio I, 30, Guichenon 1650, registres angevins | [`pignone-menochio-2026-12-31.md`](pignone-menochio-2026-12-31.md) |
 | Vettier-Bondot, *Le Bugey* n° 109, 2022 | [sommaire](https://www.lebugey.org/la-revue?view=article&id=131:le-bugey-109&catid=19) | [`vettier-bondot-le-bugey-109-2022-note.md`](vettier-bondot-le-bugey-109-2022-note.md). Faits sur Pierre-Joseph (grues, Belley, Mécalac). Pas le PDF. |
 | B.T.P. Matériels Magazine n° 38, mars–avril 1991 | [BnF ISSN 0299-1705](https://catalogue.bnf.fr/ark:/12148/cb34397738m) | [`btp-materiels-magazine-1991-note.md`](btp-materiels-magazine-1991-note.md). « Pierre de Pingon, 40 ans de création ». Pas les images ni le texte intégral. |
 | Cadette Dôle / Étrepigney 1698 | Inventaire AD Rhône 1E2328 + arrêt | [`dole-etrepigney-note.md`](dole-etrepigney-note.md) |
