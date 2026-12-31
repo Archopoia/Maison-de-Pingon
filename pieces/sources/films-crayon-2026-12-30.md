@@ -1,6 +1,6 @@
 # Films au crayon de couleur, 30 XII 2026
 
-Douze films d'une trentaine de secondes, posés le 31 XII 2026 dans l'Histoire et les Chapitres. Ce sont des dessins d'imagination : ils ne valent pas preuve. Chaque légende dit ce que porte la source.
+Douze films d'une trentaine de secondes, posés le 31 XII 2026. Les douze se suivent, dans l'ordre du temps, au chapitre `chapitres.html#films` ; quatre restent aussi à leur place dans l'Histoire. La colonne « Page » dit où se lit le récit. Ce sont des dessins d'imagination : ils ne valent pas preuve. Chaque légende dit ce que porte la source.
 
 | Film | Page | Source du récit |
 |------|------|-----------------|

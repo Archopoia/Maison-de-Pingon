@@ -78,45 +78,68 @@ FILMS = [
 ]
 NOTE_FR, NOTE_EN = "Dessin animé d’imagination, au crayon de couleur.", "An imagined scene, animated in coloured pencil."
 
-def figure(k, title, cap):
+# Chapitres : les douze films à la suite, dans l'ordre du temps. Le lien mène au récit.
+ORDRE = {
+ "artaude": "#memorie", "philibert": "#filiberto-historiographe", "duel": "#filiberto-historiographe",
+ "plume": f"{M}#acquisition-1635", "foire": "#cusy-barons", "abeilles": "#cusy-barons",
+ "rousseau": "#malte-offices", "voltaire": "#voltaire-feuillasse", "pyroscaphe": f"{M}#dole",
+ "aranc": f"{M}#mariage-1789", "communion": f"{M}#dole", "grues": "#xxe",
+}
+
+def figure(k, title, cap, suite):
     f = f"assets/films/{k}"
     return (f' <!-- film:{k} -->\n <figure class="film" id="film-{k}">\n'
             f' <video controls muted loop playsinline preload="none" width="1280" height="720" poster="{f}.jpg" aria-label="{title}">'
             f'<source src="{f}.mp4?v=2" type="video/mp4" />'
             f'<track kind="subtitles" srclang="fr" label="Français" src="{f}.fr.vtt" />'
             f'<track kind="subtitles" srclang="en" label="English" src="{f}.en.vtt" /></video>\n'
-            f' <figcaption><strong>{title}</strong> {cap} <em>{NOTE_FR}</em></figcaption>\n </figure>\n')
+            f' <figcaption><strong>{title}</strong> {cap} <em>{NOTE_FR}</em> {suite}</figcaption>\n </figure>\n')
 
 pages = {p: (ROOT / p).read_text() for p in (M, C)}
 ids = set(re.findall(r'"id": "([^"]+)"', (ROOT / "data/family.json").read_text()))
 cat_p, hash_p = ROOT / "locales/en/html.json", ROOT / "locales/en/hashes.json"
 cat, hashes = json.loads(cat_p.read_text()), json.loads(hash_p.read_text())
+def ajoute(fr, en):
+    cat[norm(fr)] = en
+    hashes[norm(fr)] = sha(fr)
+
+figures, plan = {}, {}
 for k, page, mark, tf, cf, te, ce in FILMS:
     if not (ROOT / f"assets/films/{k}.mp4").exists(): continue  # film à refaire : pas encore de fichier
     for i in re.findall(r"arbre\.html#([^\"]+)", cf): assert i in ids, i
-    cat[norm(f"<strong>{tf}</strong> {cf} <em>{NOTE_FR}</em>")] = f"<strong>{te}</strong> {ce} <em>{NOTE_EN}</em>"
-    cat[norm(tf)] = te
-    for key in (f"<strong>{tf}</strong> {cf} <em>{NOTE_FR}</em>", tf): hashes[norm(key)] = sha(key)
-    s = pages[page]
-    if f'id="film-{k}"' in s:  # déjà posé : on refait seulement la figure
+    ajoute(tf, te)
+    lire = (f'<a href="{ORDRE[k]}">Lire le récit</a>', f'<a href="{ORDRE[k]}">Read the story</a>')
+    tous = (f'<a href="{C}#films">Voir les douze films</a>', f'<a href="{C}#films">Watch the twelve films</a>')
+    for fr, en in (lire, tous) if page == M else (lire,):
+        ajoute(f"<strong>{tf}</strong> {cf} <em>{NOTE_FR}</em> {fr}", f"<strong>{te}</strong> {ce} <em>{NOTE_EN}</em> {en}")
+    figures[k] = figure(k, tf, cf, lire[0])
+    plan[k] = f' <a href="#film-{k}">{tf}</a>\n'
+    if page != M: continue
+    s = pages[M]  # l'Histoire garde ses quatre films à leur place
+    fig = figure(k, tf, cf, tous[0])
+    if f'id="film-{k}"' in s:
         b = s.index(f" <!-- film:{k} -->\n"); e = s.index("</figure>\n", b) + len("</figure>\n")
-        pages[page] = s[:b] + figure(k, tf, cf) + s[e:]
+        pages[M] = s[:b] + fig + s[e:]
         continue
-    if mark.startswith("<!-- film"):
-        at = s.index("</figure>\n", s.index(mark)) + len("</figure>\n")
-    else:
-        assert s.count(mark) == 1, (k, s.count(mark))
-        at = s.index("\n", s.index(mark)) + 1
-        if mark.startswith("<h3"): at = s.index("\n", s.index("<p", at)) + 1
-    # une ligne de sources qui suit le paragraphe reste avec lui
+    assert s.count(mark) == 1, (k, s.count(mark))
+    at = s.index("\n", s.index(mark)) + 1
     if s[at:].lstrip().startswith('<p class="src"'): at = s.index("\n", s.index('<p class="src"', at)) + 1
-    pages[page] = s[:at] + figure(k, tf, cf) + s[at:]
-TAG = '<script src="assets/films.js" defer></script>\n'
+    pages[M] = s[:at] + fig + s[at:]
+
+def entre(s, nom, contenu):
+    a, b = f" <!-- {nom} -->\n", f" <!-- /{nom} -->\n"
+    return s[:s.index(a) + len(a)] + contenu + s[s.index(b):]
+
+ordre = [k for k in ORDRE if k in figures]
+pages[C] = entre(pages[C], "films", "".join(figures[k] for k in ordre))
+pages[C] = entre(pages[C], "plan-films", "".join(plan[k] for k in ordre))
+TAG = '<script src="assets/films.js?v=20261231b" defer></script>\n'
 for p, s in pages.items():
+    s = re.sub(r'<script src="assets/films\.js[^\n]*\n', '', s)
     if TAG not in s:
         at = s.index('<script src="assets/site-ux.js" defer></script>')
         s = s[:at] + TAG + s[at:]
-    s = re.sub(r'assets/site\.css(\?v=[\w-]+)?"', 'assets/site.css?v=20261231-films"', s)
+    s = re.sub(r'assets/site\.css(\?v=[\w-]+)?"', 'assets/site.css?v=20261231-chapitres"', s)
     (ROOT / p).write_text(s)
 for path, obj in ((cat_p, cat), (hash_p, hashes)):
     raw = path.read_text()

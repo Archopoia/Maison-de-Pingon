@@ -91,15 +91,37 @@
   });
 
   if (!("IntersectionObserver" in window)) return;
+  // Un seul film joue à la fois : celui qui est le plus près du milieu de l'écran.
+  const seen = new Set();
+  let wait = 0;
+  function pick() {
+    wait = 0;
+    if (document.fullscreenElement) return;
+    const mid = window.innerHeight / 2;
+    let best = null;
+    let near = Infinity;
+    seen.forEach((f) => {
+      const r = f.video.getBoundingClientRect();
+      const d = Math.abs((r.top + r.bottom) / 2 - mid);
+      if (d < near) [best, near] = [f, d];
+    });
+    films.forEach((f) => {
+      if (f !== best) f.video.pause();
+      else if (!f.stopped && f.video.paused) f.start();
+    });
+  }
+  const soon = () => wait || (wait = setTimeout(pick, 120));
   const watch = new IntersectionObserver(
-    (list) =>
+    (list) => {
       list.forEach((e) => {
         const film = films.find((f) => f.video === e.target);
-        if (e.intersectionRatio >= 0.5) {
-          if (!film.stopped) film.start();
-        } else if (!film.video.paused && !document.fullscreenElement) film.video.pause();
-      }),
+        if (e.intersectionRatio >= 0.5) seen.add(film);
+        else seen.delete(film);
+      });
+      soon();
+    },
     { threshold: [0, 0.5] }
   );
   films.forEach((f) => watch.observe(f.video));
+  window.addEventListener("scroll", () => seen.size > 1 && soon(), { passive: true });
 })();

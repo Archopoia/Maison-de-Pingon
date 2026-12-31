@@ -410,6 +410,13 @@
   }
 
   bindViewport();
+  // L’arbre se mesure à l’écran : on l’ajuste quand son chapitre s’ouvre la première fois.
+  document.addEventListener("pingon:chapitre", function fit() {
+    if (!viewport.closest("[hidden]") && svgRoot) {
+      fitView();
+      document.removeEventListener("pingon:chapitre", fit);
+    }
+  });
   const boot = window.PingonI18n && PingonI18n.ready ? PingonI18n.ready : Promise.resolve();
   boot.then(load);
   window.PingonNameTree = {
