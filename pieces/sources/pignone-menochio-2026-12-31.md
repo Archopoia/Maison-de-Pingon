@@ -43,3 +43,18 @@ Demande du propriétaire : trouver l'acte qui relie les Pigono d'Aix et les Pign
 - Aix, AD13, B : comptes du péage et de la baillie de Castellane, 1289-1291.
 - Naples : notes de De Lellis et de Sicola sur les Campagnola.
 - Turin, Sénat de Savoie, Ain : procès de Peyrieu, vers 1560-1572.
+
+## Rencontres entre les deux maisons (comparaison des 200 cartes Pignone et des cartes Pingon)
+
+Aucune famille alliée commune. Rencontres de lieu, de prince ou d'ordre, sans parenté dite :
+
+- Charles d'Anjou : Pierre de Pigon à Aix, 1256 ; Giacomo di Campagnola à Naples, 1266.
+- Castellane : Guillelmus Picono, 1256 ; Rostaino Pignone, 1290.
+- Finances angevines : Petrus de Pigone, 1289 ; Petrus Pignonus, 1299-1300.
+- Roi Robert : Guillaume de Pingon, grand chancelier selon Nostredame ; Roberto di Campagnola parmi les barons de l'expédition de Sicile, 1325 (Candida Gonzaga, IV, article de Luca).
+- Ordre de Malte : Antoine de Pingon, 1549 ; Prospero Pignone, ambassadeur en 1571 (nobili-napoletani.it ; date de réception non trouvée).
+- Maison de Savoie : Emmanuel-Philibert ; l'amiral Alessandro, mort à Turin en 1920.
+
+## Titres
+
+Décret du 22 mars 1899 : prince d'Alessandria, marquis d'Oriolo, marquis de Lupara, « trasmissibili per maschi primogeniti ». Lupara passe aux Musso en 1935. Ettore, 1892-1971, « privo di discendenza, con lui si estinse il casato » (nobili-napoletani.it, d'après Perfetti, 1984). Titres créés en 1558 et 1653 pour les descendants du titulaire : une parenté du treizième siècle n'y donne aucun droit. La République italienne ne reconnaît plus les titres de noblesse (Constitution, disposition XIV).

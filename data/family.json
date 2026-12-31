@@ -4631,6 +4631,10 @@
         {
           "label": "Menochio, Consilia, livre I, conseil 30",
           "url": "https://archive.org/details/bub_gb_rztB2BVg5xMC"
+        },
+        {
+          "label": "Chapitres · Pingon et Pignone, de siècle en siècle",
+          "url": "chapitres.html#pingon-pignone-rencontres"
         }
       ],
       "parentLinks": [
@@ -5945,6 +5949,10 @@
         {
           "label": "Goussancourt 1643, f. 829 — Frère Antoine Pingon (lecture 1552)",
           "url": "https://archive.org/details/bub_gb_-IwL8ntNeU8C"
+        },
+        {
+          "label": "Chapitres · Pingon et Pignone, de siècle en siècle",
+          "url": "chapitres.html#pingon-pignone-rencontres"
         }
       ],
       "links": [
@@ -14468,7 +14476,7 @@
       "sex": "M",
       "branch": "pignone-del-carretto",
       "occupation": "Noble milite provençal venu avec Charles Ier d'Anjou ; capitaine de Montereale, d'Amatrice et de Brescia ; maréchal en Romanie ; justicier des Abruzzes et de la Terre de Bari ; seigneur d'Ortona, Carreto, Colle Pagano et Marsicello",
-      "summary": "Giacomo di Campagnola, dit Pignone, est la souche de la maison Pignone. Aldimari (1691) et Candida Gonzaga (1878) écrivent que la famille vient de Provence, où elle possédait plusieurs châteaux, « segnatamente la signoria di Campagnola ». Giacomo suit Charles Ier d’Anjou à Naples en 1265-1266, dix ans après que le syndic Pierre de Pigon eût négocié à Aix avec le même comte de Provence ; il est armé chevalier par Charles Ier en 1272, justicier de Terre de Bari en 1288, capitaine de Naples en 1296 et maître huissier en 1302. Ses fiefs comprennent la baillie de Castellana et Campagnola en Provence. Ses descendants portent son surnom, Pignone, et ses armes, d’azur à la fasce d’or accompagnée de cinq pommes de pin d’or, le même champ et la même fasce que les Pingon d’Aix. Parmi ses fils : Roberto, Pietro, Bernardo, et, dans la même maison, Rostaino et Federico. En Provence, la commune de Pignans (Var) porte d’azur aux trois pommes de pin tigées et feuillées d’or : même champ d’azur, même or et même meuble, trois pignes seules là où les Pignone en portent cinq autour de la fasce. Ce parallèle est héraldique, et aucune source ne relie la commune aux Pignone. À Gênes, au même siècle, un même village s’écrit Pignono et Pigono : le nom de Giacomo et celui des Pigono d’Aix sont très probablement un seul nom. Aucun acte ne dit encore leur parenté. En 1691, Aldimari dit que sa famille vit encore en Provence et renvoie à un conseil de Menochio, qui parle des frères Pingon.",
+      "summary": "Giacomo di Campagnola, dit Pignone, est la souche de la maison Pignone. Aldimari (1691) et Candida Gonzaga (1878) écrivent que la famille vient de Provence, où elle possédait plusieurs châteaux, « segnatamente la signoria di Campagnola ». Giacomo suit Charles Ier d’Anjou à Naples en 1265-1266, dix ans après que le syndic Pierre de Pigon eût négocié à Aix avec le même comte de Provence ; il est armé chevalier par Charles Ier en 1272, justicier de Terre de Bari en 1288, capitaine de Naples en 1296 et maître huissier en 1302. Ses fiefs comprennent la baillie de Castellana et Campagnola en Provence. Ses descendants portent son surnom, Pignone, et ses armes, d’azur à la fasce d’or accompagnée de cinq pommes de pin d’or, le même champ et la même fasce que les Pingon d’Aix. Parmi ses fils : Roberto, Pietro, Bernardo, et, dans la même maison, Rostaino et Federico. En Provence, la commune de Pignans (Var) porte d’azur aux trois pommes de pin tigées et feuillées d’or : même champ d’azur, même or et même meuble, trois pignes seules là où les Pignone en portent cinq autour de la fasce. Ce parallèle est héraldique, et aucune source ne relie la commune aux Pignone. À Gênes, au même siècle, un même village s’écrit Pignono et Pigono : le nom de Giacomo et celui des Pigono d’Aix sont très probablement un seul nom. La parenté des deux maisons est vraisemblable ; l’acte qui la nommerait reste à trouver. En 1691, Aldimari dit que sa famille vit encore en Provence et renvoie à un conseil de Menochio, qui parle des frères Pingon.",
       "tags": [
         "souche provençale",
         "Provence",
@@ -14565,7 +14573,7 @@
       "sex": "M",
       "branch": "pignone-del-carretto",
       "occupation": "2e seigneur d'Ortona, Carreto, Colle Pagano et Marsicello ; seigneur de Li Galli ; patrice napolitain du siège de Porto",
-      "summary": "Roberto Pignone, fils de Giacomo, succède à son père dans les seigneuries d'Ortona, Carreto, Colle Pagano et Marsicello, et tient Li Galli près de Nocera. Il suit Charles, duc de Calabre, en Toscane en 1320, et siège au patriciat napolitain du siège de Porto. Parmi les barons du royaume, il suit en 1336 Charles, duc de Calabre, dans l’entreprise de Sicile.",
+      "summary": "Roberto Pignone, fils de Giacomo, succède à son père dans les seigneuries d'Ortona, Carreto, Colle Pagano et Marsicello, et tient Li Galli près de Nocera. Il suit Charles, duc de Calabre, en Toscane en 1320, et siège au patriciat napolitain du siège de Porto. Parmi les barons du royaume, il suit en 1336 Charles, duc de Calabre, dans l’entreprise de Sicile. En 1325, Roberto di Campagnola est parmi les barons qui suivent Charles, duc de Calabre et fils du roi Robert, dans l’expédition de Sicile.",
       "tags": [],
       "parents": [
         "pignone-giacomo-campagnola",
@@ -14584,6 +14592,10 @@
         {
           "label": "Candida Gonzaga, Memorie delle famiglie nobili, vol. IV, 1878",
           "url": "https://archive.org/details/MemorieDelleFamiglieNobiliDelleProv1"
+        },
+        {
+          "label": "Chapitres · Pingon et Pignone, de siècle en siècle",
+          "url": "chapitres.html#pingon-pignone-rencontres"
         }
       ],
       "parentLinks": [
@@ -15374,7 +15386,7 @@
       "sex": "M",
       "branch": "pignone-del-carretto",
       "occupation": "Chevalier de Jérusalem, défenseur de Malte ; ambassadeur auprès du Saint-Siège (1571)",
-      "summary": "Prospero Pignone, patrice napolitain et chevalier de Jérusalem, défend Malte contre les Turcs et représente son ordre comme ambassadeur auprès du Saint-Siège en 1571.\n\nIl est le fils de Aurelio Pignone.",
+      "summary": "Prospero Pignone, patrice napolitain et chevalier de Jérusalem, défend Malte contre les Turcs et représente son ordre comme ambassadeur auprès du Saint-Siège en 1571.\n\nIl est le fils de Aurelio Pignone.\n\nIl est de la génération d’Antoine de Pingon, reçu dans le même ordre en 1549.",
       "tags": [
         "Malte"
       ],
@@ -15385,7 +15397,11 @@
       "children": [],
       "sources": [
         "Genmarenostrum, PIGNONE",
-        "nobili-napoletani.it, Famiglia Pignone"
+        "nobili-napoletani.it, Famiglia Pignone",
+        {
+          "label": "Chapitres · Pingon et Pignone, de siècle en siècle",
+          "url": "chapitres.html#pingon-pignone-rencontres"
+        }
       ],
       "parentLinks": [
         {
@@ -15432,7 +15448,11 @@
       "sources": [
         "Genmarenostrum, PIGNONE",
         "nobili-napoletani.it, Famiglia Pignone",
-        "Wikipédia italien, Alessandria del Carretto"
+        "Wikipédia italien, Alessandria del Carretto",
+        {
+          "label": "Chapitres · Pingon et Pignone, de siècle en siècle",
+          "url": "chapitres.html#pingon-pignone-rencontres"
+        }
       ],
       "parentLinks": [
         {
@@ -20564,7 +20584,11 @@
       "children": [],
       "sources": [
         "Genmarenostrum, PIGNONE DEL CARRETTO",
-        "nobili-napoletani.it, Famiglia Pignone"
+        "nobili-napoletani.it, Famiglia Pignone",
+        {
+          "label": "Chapitres · Pingon et Pignone, de siècle en siècle",
+          "url": "chapitres.html#pingon-pignone-rencontres"
+        }
       ],
       "parentLinks": [
         {
@@ -21509,7 +21533,7 @@
       "sex": "M",
       "branch": "pignone-del-carretto",
       "occupation": "11e prince d'Alessandria ; 13e marquis d'Oriolo ; peintre ; chevalier de Saint-Georges de Carinthie",
-      "summary": "Ettore Pignone del Carretto, né à Resina en 1892, fils de Luigi, devient prince d'Alessandria et marquis d'Oriolo à la mort de son cousin Gaetano. Peintre, il meurt à Positano en 1971.",
+      "summary": "Ettore Pignone del Carretto, né à Resina en 1892, fils de Luigi, devient prince d'Alessandria et marquis d'Oriolo à la mort de son cousin Gaetano. Peintre, il meurt à Positano en 1971. Il ne laisse pas d’enfant, et la maison s’éteint avec lui.",
       "tags": [
         "dernier prince"
       ],
@@ -21522,7 +21546,11 @@
       "sources": [
         "Genmarenostrum, PIGNONE DEL CARRETTO",
         "nobili-napoletani.it, Famiglia Pignone",
-        "Elenco generale della nobiltà italiana, 1966, p. 227"
+        "Elenco generale della nobiltà italiana, 1966, p. 227",
+        {
+          "label": "Chapitres · Pingon et Pignone, de siècle en siècle",
+          "url": "chapitres.html#pingon-pignone-rencontres"
+        }
       ],
       "parentLinks": [
         {
@@ -34116,7 +34144,7 @@
       "to": "pignone-giacomo-campagnola",
       "status": "liaison-pignone",
       "edgeLabel": "Aix, Provence",
-      "source": "Henry de Pingon, chevalier et citoyen d'Aix en 1225 ; Pierre de Pingon, premier consul d'Aix, reçoit les privilèges de Charles Ier vers 1255 (Nostredame, 1614, p. 219). Giacomo di Campagnola, dit Pignone, noble milite provençal, passe à Naples avec Charles Ier d'Anjou en 1266. Même ville, même prince, même siècle, même fasce d'or sur azur. À Gênes, un même village s’écrit Pignono en 1248 et Pigono en 1255 : les deux noms sont très probablement un seul nom. La parenté reste une hypothèse.",
+      "source": "Henry de Pingon, chevalier et citoyen d'Aix en 1225 ; Pierre de Pingon, premier consul d'Aix, reçoit les privilèges de Charles Ier vers 1255 (Nostredame, 1614, p. 219). Giacomo di Campagnola, dit Pignone, noble milite provençal, passe à Naples avec Charles Ier d'Anjou en 1266. Même ville, même prince, même siècle, même fasce d'or sur azur. À Gênes, un même village s’écrit Pignono en 1248 et Pigono en 1255 : les deux noms sont très probablement un seul nom. En 1691, Aldimari tient les deux maisons pour une seule famille.",
       "layoutYear": 1260
     },
     {
@@ -35594,15 +35622,28 @@
     {
       "id": "pont-aldimari-menochio",
       "kind": "kinship",
-      "label": "Naples, 1691 : les Pingon cités pour les Pignone",
+      "label": "Naples, 1691 : Pingon et Pignone, une seule famille",
       "from": "emmanuel-philibert",
       "to": "pignone-marcello-1522",
       "edge": true,
       "reach": true,
       "status": "liaison-pignone",
-      "edgeLabel": "Aldimari, 1691",
-      "source": "Aldimari, en 1691, dit que la famille Pignone vit en Provence et renvoie au conseil 30 de Menochio. Ce conseil défend les « illustres frères de Pingnonibus » : Emmanuel-Philibert et ses frères. C’est l’avis d’un généalogiste, et non un acte de parenté.",
+      "edgeLabel": "Une seule famille, Aldimari 1691",
+      "source": "En 1691, l’historien Biagio Aldimari écrit que la famille des Pignone vit alors en Provence, et renvoie au conseil 30 de Menochio. Ce conseil défend les « illustres frères de Pingnonibus » : Emmanuel-Philibert et ses frères. Pour lui, les deux maisons n’en font qu’une. C’est l’avis d’un généalogiste.",
       "layoutYear": 1558
+    },
+    {
+      "id": "pont-malte-pingon-pignone",
+      "kind": "kinship",
+      "from": "antoine-malte-1549",
+      "to": "pignone-prospero",
+      "edge": true,
+      "reach": true,
+      "status": "liaison-pignone",
+      "layoutYear": 1560,
+      "label": "Deux chevaliers de Malte",
+      "edgeLabel": "Ordre de Malte",
+      "source": "Antoine de Pingon est reçu chevalier de Malte en 1549. Prospero Pignone défend l’île contre les Turcs et représente l’ordre à Rome en 1571. Deux maisons, un même ordre, une même génération."
     }
   ],
   "armsCatalog": {
