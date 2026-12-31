@@ -1804,6 +1804,50 @@
   "certainty": "sûr"
  },
  {
+  "id": "cloche-1598",
+  "year": "12 février 1598",
+  "yearEn": "12 February 1598",
+  "place": "Annecy",
+  "placeEn": "Annecy",
+  "walker": {
+   "id": "louis-prangin",
+   "name": "Louis de Pingon, baron de Cusy",
+   "age": "vieux",
+   "sex": "m",
+   "dress": "old baron: dark blue doublet, ruff, short fur cape",
+   "mount": "pied"
+  },
+  "others": [
+   {
+    "id": null,
+    "name": "François de Sales, prévôt de l’église de Genève",
+    "age": "jeune",
+    "sex": "m",
+    "dress": "black cassock, white surplice, fair beard",
+    "role": "hands him the letter"
+   }
+  ],
+  "action": "Francis de Sales hands him the letter for the duke; Louis reads it and looks up at the bell.",
+  "set": "Snowy square before a church, the bell hanging in an open belfry, the lake behind.",
+  "travel": "By road, from the scene before.",
+  "lines": [
+   {
+    "fr": "Un billet de François de Sales, pour Louis de Pingon.",
+    "en": "A note from Francis de Sales, for Louis de Pingon."
+   },
+   {
+    "fr": "À Thonon, les protestants veulent sonner la cloche des catholiques.",
+    "en": "At Thonon, the Protestants want to ring the Catholics’ bell."
+   },
+   {
+    "fr": "« Portez ma lettre au duc. » Il signe : votre très humble neveu.",
+    "en": "“Carry my letter to the duke.” He signs: your very humble nephew."
+   }
+  ],
+  "source": "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 204 ; Œuvres de saint François de Sales, t. XI, lettre CV ; pieces/sources/pierre-henri-p201-238-2026-12-31.md",
+  "certainty": "sûr"
+ },
+ {
   "id": "duel-1598",
   "year": "septembre 1598",
   "yearEn": "September 1598",
@@ -2328,6 +2372,58 @@
   "certainty": "sûr"
  },
  {
+  "id": "donation-1712",
+  "year": "1712",
+  "yearEn": "1712",
+  "place": "Annecy",
+  "placeEn": "Annecy",
+  "walker": {
+   "id": "antoine-pere-gaspard",
+   "name": "Antoine de Pingon, seigneur de Prangin",
+   "age": "adulte",
+   "sex": "m",
+   "dress": "former captain: red coat, long dark curls",
+   "mount": "pied"
+  },
+  "others": [
+   {
+    "id": "francois-duines",
+    "name": "François de Pingon, seigneur de Duines",
+    "age": "vieux",
+    "sex": "m",
+    "dress": "dark blue coat, long white hair",
+    "role": "seated, gives him the deed"
+   },
+   {
+    "id": null,
+    "name": "un notaire",
+    "age": "adulte",
+    "sex": "m",
+    "dress": "black gown and cap",
+    "role": "writes the deed"
+   }
+  ],
+  "action": "The old man, seated by the fire, hands the deed to his cousin, who bows; the notary writes.",
+  "set": "A panelled room at Annecy: hearth, table, coffer, papers.",
+  "travel": "By road, from the scene before.",
+  "lines": [
+   {
+    "fr": "François, d’Annecy, est vieux et n’a pas de fils à qui laisser ses terres.",
+    "en": "François, of Annecy, is old and has no son to leave his lands to."
+   },
+   {
+    "fr": "« Selon la volonté de ses ancêtres », il donne tout à Antoine, de Prangin.",
+    "en": "“By the will of his ancestors”, he gives everything to Antoine, of Prangin."
+   },
+   {
+    "fr": "Les branches se rejoignent dans la maison et famille de Pingon.",
+    "en": "The branches come together in the house and family of Pingon."
+   }
+  ],
+  "source": "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 203 et 232 ; pieces/sources/pierre-henri-p201-238-2026-12-31.md",
+  "certainty": "sûr"
+ },
+ {
   "id": "danse-1725",
   "year": "18 juin 1725",
   "yearEn": "18 June 1725",
@@ -2532,6 +2628,66 @@
   "certainty": "sûr"
  },
  {
+  "id": "comedie-1765",
+  "year": "25 septembre 1765",
+  "yearEn": "25 September 1765",
+  "place": "Ferney, chez Voltaire",
+  "placeEn": "Ferney, at Voltaire’s",
+  "walker": {
+   "id": "louise-malyvert",
+   "name": "Louise-Catherine, comtesse de Pingon",
+   "age": "adulte",
+   "sex": "f",
+   "dress": "country countess: rose silk gown, white cap",
+   "mount": "pied"
+  },
+  "others": [
+   {
+    "id": null,
+    "name": "Voltaire",
+    "age": "vieux",
+    "sex": "m",
+    "dress": "long brown dressing gown, red cap",
+    "role": "welcomes her among the stones"
+   },
+   {
+    "id": null,
+    "name": "les mariés et la noce",
+    "age": "jeune",
+    "sex": "m",
+    "dress": "light silks",
+    "role": "follow her"
+   },
+   {
+    "id": null,
+    "name": "un maçon",
+    "age": "adulte",
+    "sex": "m",
+    "dress": "shirt and cap",
+    "role": "at work on the house"
+   }
+  ],
+  "action": "Voltaire bows, points at the scaffolding and the stones, then invites the wedding party in.",
+  "set": "The house at Ferney with its scaffolding, blocks of stone, lake and Mont Blanc behind.",
+  "travel": "By road, from the scene before.",
+  "lines": [
+   {
+    "fr": "Il y a une noce chez les Pingon. Voltaire invite tout le monde.",
+    "en": "There is a wedding at the Pingons’. Voltaire invites everyone."
+   },
+   {
+    "fr": "« Je voudrais avoir des lits pour vous, mais je n’ai que des pierres et des maçons. »",
+    "en": "“I wish I had beds for you, but I have only stones and masons.”"
+   },
+   {
+    "fr": "« On joue la Comédie vendredi à quatre heures. Venez avec la noce. »",
+    "en": "“The play is on Friday at four o’clock. Come with the wedding party.”"
+   }
+  ],
+  "source": "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 215–216 ; R. Avezou, Revue savoisienne, 1934 ; pieces/sources/pierre-henri-p201-238-2026-12-31.md",
+  "certainty": "sûr"
+ },
+ {
   "id": "arret-1779",
   "year": "1779",
   "yearEn": "1779",
@@ -2588,6 +2744,74 @@
   "certainty": "sûr"
  },
  {
+  "id": "reconnus-1781",
+  "year": "20 avril 1781",
+  "yearEn": "20 April 1781",
+  "place": "Lyon, chez le notaire",
+  "placeEn": "Lyon, at the notary’s",
+  "walker": {
+   "id": "gaspard-chanoine-lyon",
+   "name": "Gaspard de Pingon, chanoine-comte de Lyon",
+   "age": "vieux",
+   "sex": "m",
+   "dress": "canon: black cassock, blue sash, white hair",
+   "mount": "pied"
+  },
+  "others": [
+   {
+    "id": "augustin-charles-dole",
+    "name": "Augustin-Charles, de Dole",
+    "age": "jeune",
+    "sex": "m",
+    "dress": "green coat",
+    "role": "brings the deeds"
+   },
+   {
+    "id": "francoise-magdeleine-dole",
+    "name": "Françoise-Magdeleine",
+    "age": "jeune",
+    "sex": "f",
+    "dress": "blue gown, straw hat",
+    "role": "watches him sign"
+   },
+   {
+    "id": "anne-philippe-augustine-dole",
+    "name": "Anne-Philippe-Augustine",
+    "age": "jeune",
+    "sex": "f",
+    "dress": "yellow gown",
+    "role": "beside her sister"
+   },
+   {
+    "id": null,
+    "name": "le notaire Dugueyt",
+    "age": "adulte",
+    "sex": "m",
+    "dress": "black gown",
+    "role": "draws up the deed"
+   }
+  ],
+  "action": "Gaspard reads an old parchment, signs, and takes the hand of his cousin from Dole.",
+  "set": "A notary’s office at Lyon: shelves of bundles, table, window.",
+  "travel": "By road, from the scene before.",
+  "lines": [
+   {
+    "fr": "Le chanoine Gaspard a lu les vieux titres, un à un.",
+    "en": "Canon Gaspard has read the old deeds, one by one."
+   },
+   {
+    "fr": "Savoie, Aranc et Dole sortent du même Pierre de Pingon.",
+    "en": "Savoy, Aranc and Dole come from the same Pierre de Pingon."
+   },
+   {
+    "fr": "Devant notaires, il « les reconnaît pour ses parents ».",
+    "en": "Before notaries, he “recognises them as his kin”."
+   }
+  ],
+  "source": "Archives du Rhône, minutes Dugueyt, E3 9460 ; Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 233–234 ; pieces/sources/pierre-henri-p201-238-2026-12-31.md",
+  "certainty": "sûr"
+ },
+ {
   "id": "pyroscaphe-1783",
   "year": "15 juillet 1783",
   "yearEn": "15 July 1783",
@@ -2633,6 +2857,50 @@
    }
   ],
   "source": "scripts/integrate_films.py : pyroscaphe ; data/family.json : francoise-magdeleine-dole, jouffroy-abbans",
+  "certainty": "sûr"
+ },
+ {
+  "id": "deux-sous-1786",
+  "year": "août 1786",
+  "yearEn": "August 1786",
+  "place": "Lyon",
+  "placeEn": "Lyon",
+  "walker": {
+   "id": "gaspard-chanoine-lyon",
+   "name": "Gaspard de Pingon, chanoine-comte de Lyon",
+   "age": "vieux",
+   "sex": "m",
+   "dress": "canon: black cassock, blue sash, long white hair",
+   "mount": "pied"
+  },
+  "others": [
+   {
+    "id": null,
+    "name": "les ouvriers en soie",
+    "age": "adulte",
+    "sex": "m",
+    "dress": "work shirts and caps, sticks in hand",
+    "role": "listen to him, then lower their sticks"
+   }
+  ],
+  "action": "He raises both hands before the workers, speaks, and shakes the hand of the first.",
+  "set": "A riverside tavern garden at Lyon: tables, barrels, vines, the Saône and its houses.",
+  "travel": "By road, from the scene before.",
+  "lines": [
+   {
+    "fr": "Les ouvriers en soie de Lyon demandent deux sous de plus.",
+    "en": "The silk workers of Lyon ask for two sous more."
+   },
+   {
+    "fr": "Le chanoine Gaspard va leur parler, de guinguette en guinguette.",
+    "en": "Canon Gaspard goes to talk to them, from tavern to tavern."
+   },
+   {
+    "fr": "Ils rentrent chez eux. La ville le chante : « fort honnête, mais bredouillon ».",
+    "en": "They go home. The city sings of him: “most honest, but a mumbler”."
+   }
+  ],
+  "source": "Monfalcon, Histoire de Lyon, t. III, p. 10 ; Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 221–222 ; pieces/sources/pierre-henri-p201-238-2026-12-31.md",
   "certainty": "sûr"
  },
  {
@@ -2689,6 +2957,58 @@
    }
   ],
   "source": "monographie.html#mariage-1789 ; scripts/integrate_films.py : aranc ; data/family.json : augustin-1761",
+  "certainty": "sûr"
+ },
+ {
+  "id": "roi-1790",
+  "year": "automne 1790",
+  "yearEn": "autumn 1790",
+  "place": "Lyon, chez Gaspard",
+  "placeEn": "Lyon, at Gaspard’s",
+  "walker": {
+   "id": "gaspard-chanoine-lyon",
+   "name": "Gaspard de Pingon, chanoine-comte de Lyon",
+   "age": "vieux",
+   "sex": "m",
+   "dress": "old canon in black, white hair",
+   "mount": "pied"
+  },
+  "others": [
+   {
+    "id": null,
+    "name": "d’Escars, envoyé du roi",
+    "age": "adulte",
+    "sex": "m",
+    "dress": "dark red coat, powdered wig",
+    "role": "unfolds a letter"
+   },
+   {
+    "id": null,
+    "name": "Denis Monnet, maître-ouvrier en soie",
+    "age": "adulte",
+    "sex": "m",
+    "dress": "grey coat, plain hair",
+    "role": "listens and approves"
+   }
+  ],
+  "action": "By candlelight, Gaspard introduces the two men, who shake hands over the table.",
+  "set": "A canon’s sitting room at night: closed shutters, table, one candle, bookshelves.",
+  "travel": "By road, from the scene before.",
+  "lines": [
+   {
+    "fr": "À soixante-douze ans, Gaspard veut faire venir Louis XVI à Lyon.",
+    "en": "At seventy-two, Gaspard wants to bring Louis XVI to Lyon."
+   },
+   {
+    "fr": "Il réunit un envoyé du roi et Denis Monnet, ouvrier en soie.",
+    "en": "He brings together an envoy of the king and Denis Monnet, a silk worker."
+   },
+   {
+    "fr": "Le roi hésite, le secret est éventé. Il faut partir.",
+    "en": "The king hesitates, the secret is out. It is time to leave."
+   }
+  ],
+  "source": "E. Vingtrinier, La contre-révolution, 1924, t. I, p. 82–83 et 340 ; Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 222–224 ; pieces/sources/pierre-henri-p201-238-2026-12-31.md",
   "certainty": "sûr"
  },
  {
@@ -2845,6 +3165,58 @@
    }
   ],
   "source": "scripts/films/crayon/recits_c.py : guillotin ; data/family.json : aime-vincent",
+  "certainty": "sûr"
+ },
+ {
+  "id": "aumone-1805",
+  "year": "1805",
+  "yearEn": "1805",
+  "place": "Rumilly, Notre-Dame de l’Aumône",
+  "placeEn": "Rumilly, Notre-Dame de l’Aumône",
+  "walker": {
+   "id": "aime-vincent",
+   "name": "Aimé-Vincent-Gaspard de Pingon",
+   "age": "vieux",
+   "sex": "m",
+   "dress": "dark blue coat, grey hair",
+   "mount": "pied"
+  },
+  "others": [
+   {
+    "id": null,
+    "name": "un prêtre",
+    "age": "adulte",
+    "sex": "m",
+    "dress": "surplice",
+    "role": "opens the chapel"
+   },
+   {
+    "id": null,
+    "name": "des habitants de Rumilly",
+    "age": "adulte",
+    "sex": "m",
+    "dress": "country clothes",
+    "role": "follow with flowers"
+   }
+  ],
+  "action": "He takes off his hat before the chapel, hands the key to the priest and looks up at the marble above the door.",
+  "set": "A small stone chapel by a river at Rumilly, marble tympanum, spring trees.",
+  "travel": "By road, from the scene before.",
+  "lines": [
+   {
+    "fr": "En prison, il avait fait un vœu, s’il échappait à la guillotine.",
+    "en": "In prison, he had made a vow, if he escaped the guillotine."
+   },
+   {
+    "fr": "Il rachète pour cinquante louis la vieille chapelle de Rumilly.",
+    "en": "For fifty louis he buys back the old chapel of Rumilly."
+   },
+   {
+    "fr": "Puis il la donne à la ville. Son nom reste au-dessus de la porte.",
+    "en": "Then he gives it to the town. His name remains above the door."
+   }
+  ],
+  "source": "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 230–231 ; S. Bochaton, Notre-Dame de l’Aumône de Rumilly, 2019 ; pieces/sources/pierre-henri-p201-238-2026-12-31.md",
   "certainty": "sûr"
  },
  {
