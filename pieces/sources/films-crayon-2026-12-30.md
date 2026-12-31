@@ -22,3 +22,5 @@ Douze films d'une trentaine de secondes prévus dans l'Histoire et les Chapitres
 Manière voulue : *L'homme qui plantait des arbres* de Frédéric Back (1987), crayon de couleur sur acétate dépoli. Les images d'`artaude` viennent d'un générateur vidéo (Canva), montées sans filtre ajouté. Un premier essai, scènes dessinées par programme et hachures posées par filtre, a été écarté : rendu trop chargé. La musique, originale et synthétique, vient de `scripts/films/music.py`. La pose dans les pages et les légendes anglaises : `scripts/integrate_films_2026-12-30.py`, qui ne pose que les films présents dans `assets/films/`.
 
 Films : `assets/films/NOM.mp4`, affiche `NOM.jpg`.
+
+Plans à générer pour les onze films : [`films-plans-flow-2026-12-31.md`](films-plans-flow-2026-12-31.md).
