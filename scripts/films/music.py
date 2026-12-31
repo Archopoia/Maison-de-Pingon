@@ -88,4 +88,4 @@ def make(name,D):
 from multiprocessing import Pool
 def g(a):make(*a)
 if __name__=='__main__':
-    with Pool(2) as p:p.map(g,[(k,25.4 if k=='artaude' else 30) for k in S])
+    with Pool(2) as p:p.map(g,[(k,36 if k=='artaude' else 30) for k in S])

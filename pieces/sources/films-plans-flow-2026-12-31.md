@@ -1,5 +1,7 @@
 # Films : liste des plans à générer (Google Flow)
 
+> Plan non suivi : les films ont été faits autrement, voir [`films-crayon-2026-12-30.md`](films-crayon-2026-12-30.md).
+
 Onze films, quatre plans de 8 secondes chacun. Réglages : Veo 3.1 Lite, 16:9, 8 s, un seul résultat par demande. Compter 10 crédits par plan, 50 offerts par jour d'après l'aide de Google : vérifier le coût affiché avant de lancer. N'accepter aucun achat ni abonnement.
 
 Premier essai : `abeilles-1` seul, à montrer avant de continuer. Garder ensuite le même réglage pour tout le film ; si Flow le permet, donner la dernière bonne image du film comme référence de personnage.

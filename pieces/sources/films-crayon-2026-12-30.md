@@ -1,6 +1,6 @@
 # Films au crayon de couleur, 30 XII 2026
 
-Douze films d'une trentaine de secondes prévus dans l'Histoire et les Chapitres. Seul `artaude` est posé ; les onze autres sont à refaire dans la même manière. Ce sont des dessins d'imagination : ils ne valent pas preuve. Chaque légende dit ce que porte la source.
+Douze films d'une trentaine de secondes, posés le 31 XII 2026 dans l'Histoire et les Chapitres. Ce sont des dessins d'imagination : ils ne valent pas preuve. Chaque légende dit ce que porte la source.
 
 | Film | Page | Source du récit |
 |------|------|-----------------|
@@ -19,8 +19,8 @@ Douze films d'une trentaine de secondes prévus dans l'Histoire et les Chapitres
 
 ## Fabrication
 
-Manière voulue : *L'homme qui plantait des arbres* de Frédéric Back (1987), crayon de couleur sur acétate dépoli. Les images d'`artaude` viennent d'un générateur vidéo (Canva), montées sans filtre ajouté. Un premier essai, scènes dessinées par programme et hachures posées par filtre, a été écarté : rendu trop chargé. La musique, originale et synthétique, vient de `scripts/films/music.py`. La pose dans les pages et les légendes anglaises : `scripts/integrate_films_2026-12-30.py`, qui ne pose que les films présents dans `assets/films/`.
+Manière voulue : *L'homme qui plantait des arbres* de Frédéric Back (1987), crayon de couleur sur acétate dépoli. Les dessins sont générés (Figma ; Canva pour `artaude`), puis animés par programme : `scripts/films/crayon/` et, pour `artaude`, `scripts/films/anime/`. Mode d'emploi : `scripts/films/crayon/LISEZMOI.md`. Musique originale et synthétique : `scripts/films/music.py`.
 
-Films : `assets/films/NOM.mp4`, affiche `NOM.jpg`.
+Fichiers : `assets/films/NOM.mp4`, affiche `NOM.jpg`, lignes de texte `NOM.fr.vtt` et `NOM.en.vtt` (écrites par `scripts/films/legendes.py`). Pose dans les pages et légendes : `scripts/integrate_films_2026-12-30.py`. Lecture : `assets/films.js` ; le film joue seul et sans son quand il est à l'écran, sauf si le lecteur a demandé moins de mouvement.
 
-Plans à générer pour les onze films : [`films-plans-flow-2026-12-31.md`](films-plans-flow-2026-12-31.md).
+Imaginé dans les dessins : visages, costumes, lieux et gestes. Corrigé à la main : bannières et cachet qui portaient des fleurs de lis.

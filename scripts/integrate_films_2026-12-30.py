@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Pose les films au crayon dans l'Histoire et les Chapitres, et leurs légendes dans le catalogue anglais.
 
-Relançable : un film déjà posé (id présent) est laissé tel quel.
+Relançable : la figure d'un film déjà posé est refaite à sa place.
 Les films sont des dessins d'imagination ; la légende dit ce que porte la source.
 """
 import json, pathlib, re, sys
@@ -79,9 +79,12 @@ FILMS = [
 NOTE_FR, NOTE_EN = "Dessin animé d’imagination, au crayon de couleur.", "An imagined scene, animated in coloured pencil."
 
 def figure(k, title, cap):
+    f = f"assets/films/{k}"
     return (f' <!-- film:{k} -->\n <figure class="film" id="film-{k}">\n'
-            f' <video controls playsinline preload="none" width="1280" height="720" poster="assets/films/{k}.jpg" aria-label="{title}">'
-            f'<source src="assets/films/{k}.mp4" type="video/mp4" /></video>\n'
+            f' <video controls muted loop playsinline preload="none" width="1280" height="720" poster="{f}.jpg" aria-label="{title}">'
+            f'<source src="{f}.mp4?v=2" type="video/mp4" />'
+            f'<track kind="subtitles" srclang="fr" label="Français" src="{f}.fr.vtt" />'
+            f'<track kind="subtitles" srclang="en" label="English" src="{f}.en.vtt" /></video>\n'
             f' <figcaption><strong>{title}</strong> {cap} <em>{NOTE_FR}</em></figcaption>\n </figure>\n')
 
 pages = {p: (ROOT / p).read_text() for p in (M, C)}
@@ -95,7 +98,10 @@ for k, page, mark, tf, cf, te, ce in FILMS:
     cat[norm(tf)] = te
     for key in (f"<strong>{tf}</strong> {cf} <em>{NOTE_FR}</em>", tf): hashes[norm(key)] = sha(key)
     s = pages[page]
-    if f'id="film-{k}"' in s: continue
+    if f'id="film-{k}"' in s:  # déjà posé : on refait seulement la figure
+        b = s.index(f" <!-- film:{k} -->\n"); e = s.index("</figure>\n", b) + len("</figure>\n")
+        pages[page] = s[:b] + figure(k, tf, cf) + s[e:]
+        continue
     if mark.startswith("<!-- film"):
         at = s.index("</figure>\n", s.index(mark)) + len("</figure>\n")
     else:
@@ -105,7 +111,13 @@ for k, page, mark, tf, cf, te, ce in FILMS:
     # une ligne de sources qui suit le paragraphe reste avec lui
     if s[at:].lstrip().startswith('<p class="src"'): at = s.index("\n", s.index('<p class="src"', at)) + 1
     pages[page] = s[:at] + figure(k, tf, cf) + s[at:]
-for p, s in pages.items(): (ROOT / p).write_text(s)
+TAG = '<script src="assets/films.js" defer></script>\n'
+for p, s in pages.items():
+    if TAG not in s:
+        at = s.index('<script src="assets/site-ux.js" defer></script>')
+        s = s[:at] + TAG + s[at:]
+    s = re.sub(r'assets/site\.css(\?v=[\w-]+)?"', 'assets/site.css?v=20261231-films"', s)
+    (ROOT / p).write_text(s)
 for path, obj in ((cat_p, cat), (hash_p, hashes)):
     raw = path.read_text()
     out = json.dumps(obj, ensure_ascii=False, indent=2) + ("\n" if raw.endswith("\n") else "")
