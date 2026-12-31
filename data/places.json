@@ -3,7 +3,7 @@
     "title": "Lieux de la carte",
     "updated": "2026-12-24",
     "people": 775,
-    "nameTree": 134,
+    "nameTree": 139,
     "unsupportedPeople": [],
     "unsupportedNameTree": [],
     "note": "Un lieu par fiche. La carte lit data/family.json et pieces/name-tree/notices.json ; une fiche nouvelle dont le lieu figure au gazetteer est placée même sans entrée dédiée."
@@ -11277,6 +11277,61 @@
       "from": "title",
       "reason": "Pingon, Rasht",
       "kind": "place"
+    },
+    "henry-1225": {
+      "placeKey": "aix",
+      "label": "Aix-en-Provence",
+      "labelEn": "Aix-en-Provence",
+      "lat": 43.5297,
+      "lon": 5.4474,
+      "precision": "commune",
+      "from": "summary",
+      "reason": "citoyen d’Aix",
+      "kind": "person"
+    },
+    "de-begono": {
+      "placeKey": "albi",
+      "label": "Albi",
+      "labelEn": "Albi",
+      "lat": 43.9289,
+      "lon": 2.1464,
+      "precision": "commune",
+      "from": "summary",
+      "reason": "chanoine d’Albi",
+      "kind": "person"
+    },
+    "pigo-lux": {
+      "placeKey": "luxembourg",
+      "label": "Luxembourg",
+      "labelEn": "Luxembourg",
+      "lat": 49.6117,
+      "lon": 6.1319,
+      "precision": "commune",
+      "from": "title",
+      "reason": "Luxembourg, 1324",
+      "kind": "person"
+    },
+    "de-pigono-genes": {
+      "placeKey": "genes",
+      "label": "Gênes",
+      "labelEn": "Genoa",
+      "lat": 44.4056,
+      "lon": 8.9463,
+      "precision": "commune",
+      "from": "title",
+      "reason": "Gênes, 1255",
+      "kind": "person"
+    },
+    "picon-pincon-1310": {
+      "placeKey": "paris",
+      "label": "Paris",
+      "labelEn": "Paris",
+      "lat": 48.8566,
+      "lon": 2.3522,
+      "precision": "commune",
+      "from": "summary",
+      "reason": "détenu à Paris",
+      "kind": "person"
     }
   }
 }

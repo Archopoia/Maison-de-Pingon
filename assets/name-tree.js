@@ -10,13 +10,16 @@
   const srcEn = host.getAttribute("data-src-en") || "pieces/name-tree/arbre-du-nom.en.svg";
   const noticesUrl = "pieces/name-tree/notices.json";
 
-  const MIN_SCALE = 0.2;
+  const MIN_SCALE = 0.12;
+  // Point de départ : Henry, la chaîne d’Aix et les bandes qui la précèdent, à une taille lisible.
+  const START = { id: "henry-1225", x: 960, y: 655 };
   const MAX_SCALE = 3.2;
 
   let view = { x: 0, y: 0, scale: 1 };
   let dragging = false;
   let dragOrigin = null;
   let panMoved = false;
+  let engaged = false;
   let panFromEmpty = false;
   /** @type {{ x: number, y: number }|null} */
   let panStart = null;
@@ -95,8 +98,36 @@
   }
 
   function resetView() {
-    view = { x: 16, y: 12, scale: 1 };
+    const rect = viewport.getBoundingClientRect();
+    const wide = rect.width > 900;
+    const scale = wide ? Math.max(0.8, Math.min(1, rect.width / 1400)) : 0.72;
+    view.scale = scale;
+    view.x = wide ? 0 : rect.width / 2 - START.x * scale;
+    view.y = Math.min(0, rect.height * (wide ? 0.72 : 0.6) - START.y * scale);
     applyView();
+  }
+
+  function centerOn(id) {
+    const box = svgRoot && svgRoot.querySelector(`.nt-node[data-id="${CSS.escape(id)}"]`);
+    if (!box) return;
+    const b = box.getBBox();
+    const rect = viewport.getBoundingClientRect();
+    view.x = rect.width / 2 - (b.x + b.width / 2) * view.scale;
+    view.y = rect.height / 2 - (b.y + b.height / 2) * view.scale;
+    applyView();
+  }
+
+  function setFull(on) {
+    const app = document.getElementById("name-tree-app");
+    const btn = document.getElementById("name-tree-full");
+    const figure = document.getElementById("arbre-du-nom-visuel");
+    if (!app || !btn || !figure) return;
+    figure.classList.toggle("is-full", on);
+    document.documentElement.classList.toggle("name-tree-full", on);
+    btn.setAttribute("aria-pressed", String(on));
+    btn.textContent = on ? tr("Fermer", "Close") : tr("Plein écran", "Full screen");
+    resetView();
+    if (!on) figure.scrollIntoView({ behavior: "instant" });
   }
 
   function pinchMetrics() {
@@ -282,16 +313,21 @@
       onActivate(ev);
     });
     emptyDrawer();
-    fitView();
+    resetView();
     const raw = (location.hash || "").replace(/^#/, "");
     const noticeId = raw.startsWith("nom-") ? raw.slice(4) : raw;
-    if (noticeId && notices[noticeId]) openNotice(noticeId);
+    if (raw.startsWith("nom-") && notices[noticeId]) {
+      openNotice(noticeId);
+      centerOn(noticeId);
+    }
   }
 
   function bindViewport() {
     viewport.addEventListener(
       "wheel",
       (ev) => {
+        // La page défile tant qu’on n’a pas pris l’arbre en main.
+        if (!engaged && !ev.ctrlKey && !ev.metaKey) return;
         ev.preventDefault();
         zoomBy(ev.deltaY < 0 ? 1.1 : 1 / 1.1, ev.clientX, ev.clientY);
       },
@@ -300,7 +336,11 @@
     ["gesturestart", "gesturechange", "gestureend"].forEach((type) => {
       viewport.addEventListener(type, (ev) => ev.preventDefault(), { passive: false });
     });
+    viewport.addEventListener("pointerleave", () => {
+      if (!activePointers.size) engaged = false;
+    });
     viewport.addEventListener("pointerdown", (ev) => {
+      engaged = true;
       if (ev.pointerType !== "touch" && ev.button !== 0) return;
       const point = localPoint(ev.clientX, ev.clientY);
       const onNode = !!(ev.target.closest && ev.target.closest(".nt-node, button, a, input"));
@@ -371,6 +411,16 @@
     document.getElementById("name-tree-zoom-out")?.addEventListener("click", () => zoomBy(1 / 1.18));
     document.getElementById("name-tree-zoom-fit")?.addEventListener("click", () => fitView());
     document.getElementById("name-tree-zoom-reset")?.addEventListener("click", () => resetView());
+    document.getElementById("name-tree-full")?.addEventListener("click", () => {
+      setFull(!document.getElementById("arbre-du-nom-visuel").classList.contains("is-full"));
+    });
+    // « Voir le contexte » mène au texte : on quitte le plein écran.
+    drawer.addEventListener("click", (ev) => {
+      if (ev.target.closest("a[href]") && document.documentElement.classList.contains("name-tree-full")) setFull(false);
+    });
+    document.addEventListener("keydown", (ev) => {
+      if (ev.key === "Escape" && document.documentElement.classList.contains("name-tree-full")) setFull(false);
+    });
   }
 
   async function load() {
@@ -406,6 +456,7 @@
           "The tree is shown as an image. The interactive panel could not load."
         )
       )} (${escapeHtml(err.message)}).</p>`;
+      drawer.classList.add("is-open");
     }
   }
 
@@ -413,7 +464,8 @@
   // L’arbre se mesure à l’écran : on l’ajuste quand son chapitre s’ouvre la première fois.
   document.addEventListener("pingon:chapitre", function fit() {
     if (!viewport.closest("[hidden]") && svgRoot) {
-      fitView();
+      resetView();
+      if (activeId) centerOn(activeId);
       document.removeEventListener("pingon:chapitre", fit);
     }
   });
@@ -427,7 +479,11 @@
     },
     selected: () => activeId,
   };
+  // Sur téléphone, la barre d’adresse change la hauteur seule : on ne bouge que si la largeur change.
+  let lastWidth = window.innerWidth;
   window.addEventListener("resize", () => {
-    if (svgRoot) fitView();
+    if (!svgRoot || window.innerWidth === lastWidth) return;
+    lastWidth = window.innerWidth;
+    resetView();
   });
 })();
