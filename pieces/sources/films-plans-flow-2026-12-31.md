@@ -6,7 +6,7 @@ Onze films, quatre plans de 8 secondes chacun. Réglages : Veo 3.1 Lite, 16:9, 8
 
 Premier essai : `abeilles-1` seul, à montrer avant de continuer. Garder ensuite le même réglage pour tout le film ; si Flow le permet, donner la dernière bonne image du film comme référence de personnage.
 
-Fichiers : `NOM-1.mp4` à `NOM-4.mp4`. Montage : fondus d'une demi-seconde, aucun filtre, musique de `scripts/films/music.py`, sortie `assets/films/NOM.mp4` et affiche `NOM.jpg`, puis `scripts/integrate_films_2026-12-30.py`, qui porte déjà les légendes françaises et anglaises. Faits et sources : [`films-crayon-2026-12-30.md`](films-crayon-2026-12-30.md).
+Fichiers : `NOM-1.mp4` à `NOM-4.mp4`. Montage : fondus d'une demi-seconde, aucun filtre, musique de `scripts/films/music.py`, sortie `assets/films/NOM.mp4` et affiche `NOM.jpg`, puis `scripts/integrate_films.py`, qui porte déjà les légendes françaises et anglaises. Faits et sources : [`films-crayon-2026-12-30.md`](films-crayon-2026-12-30.md).
 
 ## `abeilles` · Le chevalier des Abeilles
 

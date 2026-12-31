@@ -2,6 +2,8 @@ import cv2,numpy as np,subprocess,sys,math
 cv2.setNumThreads(1)
 W,H,FPS=1280,720,24;pw,ph=768,512
 P=np.array([178,197,215],np.float32)
+eng_crf='27'
+BL=255/P*1.012
 cl=lambda x,a=0.,b=1.:min(b,max(a,x))
 def st(a,b,x):x=cl((x-a)/(b-a));return x*x*(3-2*x)
 rs=np.random.RandomState(7)
@@ -165,9 +167,9 @@ def film(name,scenes,check=None,out=None):
                     M=s.M;s.over(lambda sp,X,Y,w,**a:put(scr,sp,M[0,0]*X*pw+M[0,2],M[0,0]*Y*pw+M[1,2],w*pw*M[0,0],**{**a,'al':a.get('al',1)*k}),t-s.t0,(scr,M,k))
         f=st(T-1.7,T-.15,t);
         if f>0:scr+= (P-scr)*f
-        return np.clip(scr,0,255).astype(np.uint8)
+        return np.clip(scr*BL,0,255).astype(np.uint8)  # papier rendu blanc : la page le teinte (mix-blend-mode)
     if check is not None:return [frame(t) for t in check]
-    ff=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','bgr24','-s',f'{W}x{H}','-r',str(FPS),'-i','-','-i',f'../w/{name}.wav','-t',f'{n/FPS:.3f}','-af',f'afade=t=out:st={T-2:.2f}:d=2','-c:v','libx264','-threads','1','-preset','medium','-crf','25','-tune','animation','-pix_fmt','yuv420p','-c:a','aac','-b:a','96k','-movflags','+faststart',out or f'o/{name}.mp4'],stdin=subprocess.PIPE)
+    ff=subprocess.Popen(['ffmpeg','-v','error','-y','-f','rawvideo','-pix_fmt','bgr24','-s',f'{W}x{H}','-r',str(FPS),'-i','-','-i',f'../w/{name}.wav','-t',f'{n/FPS:.3f}','-af',f'afade=t=out:st={T-2:.2f}:d=2','-c:v','libx264','-threads','1','-preset','medium','-crf',eng_crf,'-tune','animation','-pix_fmt','yuv420p','-c:a','aac','-b:a','96k','-movflags','+faststart',out or f'o/{name}.mp4'],stdin=subprocess.PIPE)
     for i in range(n):ff.stdin.write(frame(i/FPS).tobytes())
     ff.stdin.close();ff.wait();return T
 # --- effets dans le dessin
@@ -199,7 +201,7 @@ def dots(scr,M,k,t,n,col,size,vx,vy,seed,box=(.05,.05,.95,.6),al=.8,ell=1.,sway=
         px,py=(x0+x*(x1-x0))*s+M[0,2],(y0+y*(y1-y0))*s+M[1,2];rr=max(1,size*z*s)*(.6+.4*e);c=col[int(a[4]*len(col))]
         cv2.ellipse(ov,((px,py),(2*rr,2*rr*ell*(abs(math.sin(t*2*z+a[5]*6))*.7+.3 if ell<1 else 1)),(a[5]*360+t*60*z)%360),c,-1,cv2.LINE_AA)
     cv2.addWeighted(ov,al*k,scr,1-al*k,0,scr)
-snow=lambda n=90,**o:lambda put,t,c:dots(*c,t,n,[(240,246,250)],.0028,-.02,.09,3,**o)
+snow=lambda n=90,**o:lambda put,t,c:dots(*c,t,n,[(240,246,250),(186,186,176)],.0028,-.02,.09,3,**o)
 petals=lambda n=40,col=((205,205,240),(225,225,250),(185,170,228)),**o:lambda put,t,c:dots(*c,t,n,list(col),.0058,.02,.07,5,ell=.6,**o)
 leaves=lambda n=34,**o:petals(n,((60,120,205),(70,150,215),(55,85,170)),**o)
 def bees(path,n=9,size=.034,r=.05,flap=True):

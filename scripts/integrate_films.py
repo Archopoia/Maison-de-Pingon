@@ -7,8 +7,11 @@ Pas de mention « dessin d'imagination » (demande du propriétaire) ; la légen
 import json, pathlib, re, sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-sys.path.insert(0, str(ROOT / "scripts"))
+sys.path[:0] = [str(ROOT / "scripts"), str(ROOT / "scripts/films/crayon")]
 from i18n_status import norm, sha
+from recits_a import A
+from recits_b import B
+from recits_c import D
 
 T = lambda i, s: f'<a href="arbre.html#{i}">{s}</a>'
 M, C = "monographie.html", "chapitres.html"
@@ -114,8 +117,8 @@ HISTOIRE = {
  "grues": '<p>La lignée entre dans le XX<sup>e</sup> siècle avec',
 }
 
-# Chapitres : tous les films à la suite, dans l'ordre du temps. Le lien mène au récit.
-ORDRE = {
+# Le lien « Lire le récit » des premiers films, dans le chapitre des films.
+RECIT = {
  "siecles": M, "henry": f"{M}#antiquite", "artaude": "#memorie",
  "chemin": f"{M}#antiquite", "testament": f"{M}#francois-1424-testament", "chevaliers": f"{M}#malte-antoine-recit",
  "philibert": "#filiberto-historiographe", "duel": "#filiberto-historiographe",
@@ -124,13 +127,75 @@ ORDRE = {
  "aranc": f"{M}#mariage-1789", "communion": f"{M}#dole", "grues": "#xxe",
 }
 
-def figure(k, title, cap, suite):
+# Chapitre des films : tous, dans l'ordre du temps, par siècle.
+SIECLES = [
+ ("ouverture", "D’un siècle à l’autre", "From century to century", "siecles armes lieux-nom"),
+ ("xiii", "XIII<sup>e</sup> siècle", "13th century", "henry artaude fils-henry franchises vaud"),
+ ("xiv", "XIV<sup>e</sup> siècle", "14th century", "saint-paul chemin blacas chancelier nazaret"),
+ ("xv", "XV<sup>e</sup> siècle", "15th century", "fils-damoiseau yolande testament notaires lyobard trois-soeurs sion symond missel neuf-enfants maison-forte chambellan"),
+ ("xvi", "XVI<sup>e</sup> siècle", "16th century", "edouard louis-deux chevaliers soeurs antoine-malte monsu philibert achat-cusy luyrieu filles-turin fin-provence nantua lettre-pere quinze-articles bologne lettre-amour quatre-freres duel"),
+ ("xvii", "XVII<sup>e</sup> siècle", "17th century", "sales antoine-louis jumeaux trois-freres plume clouterie moutiers jardin ursulines visitandines jean-antoine foire visite abeilles registres rhin prangin passeport heritage-malte"),
+ ("xviii", "XVIII<sup>e</sup> siècle", "18th century", "dole rougemont corlier recteurs mollie alexis marechal metz rousseau semoir voltaire gaspard givors arret pyroscaphe aranc noel revolution guillotin communion"),
+ ("xix-xxi", "Du XIX<sup>e</sup> siècle à nos jours", "From the 19th century to today", "jean-louis particule clement ingenieur grues transcable lac"),
+]
+
+# Où les récits de recits_*.py se posent : (page, repère, films). Le groupe suit le paragraphe, ses sources et le film déjà là.
+GROUPES = [
+ (M, '<p>Du vivant d’Henry, les chartes', "fils-henry franchises"),
+ (M, '<p>Les écritures de la maison font de', "vaud chancelier blacas nazaret"),
+ (M, '<p>En 1614, Nostredame consacre', "yolande fin-provence"),
+ (M, '<p>Le 7 décembre 1307, jeudi avant', "saint-paul"),
+ (M, '<p>Le même fonds conserve la vente du 26 janvier 1635', "fils-damoiseau lyobard trois-soeurs"),
+ (M, '<p>Deux Antoine vivent ainsi', "notaires sion symond"),
+ (M, '<p>Guichenon fait de Louis II le petit-fils', "missel neuf-enfants"),
+ (M, '<p>De Pierre le chambellan et', "chambellan edouard"),
+ (M, '<p>Louis II naît en juin 1483', "louis-deux monsu"),
+ (M, '<p>En 1566, il est baron de Cusy et seigneur', "filles-turin bologne lettre-pere quinze-articles lettre-amour sales"),
+ (M, '<p>Son frère <a href="arbre.html#pierre-marie-pingon">', "nantua soeurs"),
+ (M, '<p><a href="arbre.html#louis-ier">Louis I<sup>er</sup></a>, secrétaire', "maison-forte"),
+ (M, '<p>Antoine, petit-fils de Louis I<sup>er</sup>, entre à Malte', "antoine-malte"),
+ (M, '<p>Le 10 mars 1560, l’année même de la plaque', "achat-cusy luyrieu"),
+ (M, '<p>Le tapuscrit de Pierre-Henri de Pingon donne à Aymé huit enfants', "jumeaux trois-freres passeport heritage-malte antoine-louis jardin rhin quatre-freres ursulines visitandines clouterie moutiers"),
+ (M, '<p>En 1773, <a href="arbre.html#aime-vincent">', "semoir guillotin"),
+ (M, '<p>Le carton 1E2329 fait d’', "prangin gaspard"),
+ (M, '<p>L’arrêt de 1779 suit François', "arret"),
+ (M, '<p>Un autre fils de Jean-Baptiste et de Françoise', "dole metz"),
+ (M, '<p>Au milieu du XVII<sup>e</sup> siècle, <a href="arbre.html#jean-antoine-pingon">', "jean-antoine"),
+ (M, '<p>Après Jean-Antoine, les actes paroissiaux', "rougemont mollie alexis marechal"),
+ (M, '<p>De 1793 à 1799, un J. B. de Pingon', "revolution noel"),
+ (M, '<p>Le 9 mai 1906, par le ministère', "particule jean-louis"),
+ (M, '<p>L’église paroissiale est Saint-Paul', "visite recteurs"),
+ (M, '<p>Le service d’église se poursuit au village', "corlier registres"),
+ (M, '<p>À Saint-Romain-en-Gier, des maçons', "givors"),
+ (M, '<p>Viennent ensuite les remontées mécaniques', "transcable ingenieur"),
+ (M, '<p>Il est le père de Claude, de', "clement lac"),
+ (M, '<p>Relire la maison d’un seul trait', "armes lieux-nom"),
+ (C, '<p>Avant même que Bermond ne signe Equessery', "franchises"),
+ (C, '<p>À la page 409, sous l’année 1359', "nazaret chancelier"),
+ (C, '<p>L’arrêt du 19 janvier 1779 ne donne pas le jour', "fin-provence"),
+ (C, '<p><a href="arbre.html#emmanuel-philibert">Emmanuel-Philibert</a> naît le 18 janvier 1525, rue de la Grenaterie', "monsu nantua"),
+ (C, '<p><a href="arbre.html#berard">Jean-Bérold</a>, né le 4 janvier 1561', "bologne filles-turin"),
+ (C, '<p>Clément de Mareschal de Luciane publie en 1893', "lettre-pere quinze-articles lettre-amour"),
+ (C, '<p>Les Archives de la Savoie gardent l’entrée de la maison à Cusy', "achat-cusy luyrieu"),
+ (C, '<p>Le même fonds garde les procès portés devant', "jumeaux trois-freres passeport heritage-malte"),
+ (C, '<p>Le tapuscrit de Pierre-Henri de Pingon, chapitre III, reprend cette fin', "semoir guillotin"),
+ (C, '<p>Le frère d’Emmanuel-Philibert, <a href="arbre.html#pierre-marie-pingon">', "sion notaires"),
+ (C, '<p>Le premier chevalier est <a href="arbre.html#antoine-malte-1549">', "antoine-malte"),
+ (C, '<p><a href="arbre.html#gaspard-chanoine-lyon">Gaspard</a>, né en 1718, est le fils', "gaspard noel"),
+ (C, '<p><a href="arbre.html#antoine-1680">Antoine</a> naît le 28 février 1680', "corlier recteurs"),
+ (C, '<p>Le 6 août 1677, à Aranc, Claude Neysellon', "registres mollie"),
+ (C, '<p>Salagnat, le hameau du pré acheté', "visite saint-paul"),
+ (C, '<p>L’<a href="monographie.html#collateral">histoire</a> mène à <a href="arbre.html#pierre-joseph">', "ingenieur transcable"),
+ (C, '<p>À Annecy, la maison porte encore le nom. ', "clouterie"),
+]
+
+def figure(k, title, cap, suite, ancre=True):
     f = f"assets/films/{k}"
-    return (f' <!-- film:{k} -->\n <figure class="film" id="film-{k}">\n'
-            f' <video controls muted loop playsinline preload="none" width="1280" height="720" poster="{f}.jpg" aria-label="{re.sub("<[^>]+>", "", title)}">'
-            f'<source src="{f}.mp4?v=2" type="video/mp4" />'
-            f'<track kind="subtitles" srclang="fr" label="Français" src="{f}.fr.vtt?v=2" />'
-            f'<track kind="subtitles" srclang="en" label="English" src="{f}.en.vtt?v=2" /></video>\n'
+    return (f' <!-- film:{k} -->\n <figure class="film"{ancre and f' id="film-{k}"' or ""}>\n'
+            f' <video controls muted loop playsinline preload="none" width="1280" height="720" data-poster="{f}.jpg?v=3" aria-label="{re.sub("<[^>]+>", "", title)}">'
+            f'<source src="{f}.mp4?v=3" type="video/mp4" />'
+            f'<track kind="subtitles" srclang="fr" label="Français" src="{f}.fr.vtt?v=3" />'
+            f'<track kind="subtitles" srclang="en" label="English" src="{f}.en.vtt?v=3" /></video>\n'
             f' <figcaption><strong>{title}</strong> {cap} {suite}</figcaption>\n </figure>\n')
 
 pages = {p: (ROOT / p).read_text() for p in (M, C)}
@@ -141,21 +206,20 @@ def ajoute(fr, en):
     cat[norm(fr)] = en
     hashes[norm(fr)] = sha(fr)
 
-figures, plan = {}, {}
+figures = {}
 for k, page, mark, tf, cf, te, ce in FILMS:
     if not (ROOT / f"assets/films/{k}.mp4").exists(): continue  # film à refaire : pas encore de fichier
     for i in re.findall(r"arbre\.html#([^\"]+)", cf): assert i in ids, i
     nu = lambda x: re.sub("<[^>]+>", "", x)
     ajoute(tf, te)
     ajoute(nu(tf), nu(te))
-    lire = (f'<a href="{ORDRE[k]}">Lire le récit</a>', f'<a href="{ORDRE[k]}">Read the story</a>')
-    tous = (f'<a href="{C}#films">Voir les dix-sept films</a>', f'<a href="{C}#films">Watch the seventeen films</a>')
+    lire = (f'<a href="{RECIT[k]}">Lire le récit</a>', f'<a href="{RECIT[k]}">Read the story</a>')
+    tous = (f'<a href="{C}#films">Voir tous les films</a>', f'<a href="{C}#films">Watch all the films</a>')
     recit = tuple(x.replace('href="#', f'href="{C}#') for x in lire)  # depuis l'Histoire, vers le chapitre
     suites = (lire, tous) if page == M else (lire, recit)
     for fr, en in suites:
         ajoute(f"<strong>{tf}</strong> {cf} {fr}", f"<strong>{te}</strong> {ce} {en}")
     figures[k] = figure(k, tf, cf, lire[0])
-    plan[k] = f' <a href="#film-{k}">{tf}</a>\n'
     if page != M: mark = HISTOIRE[k]
     s = pages[M]
     fig = figure(k, tf, cf, suites[1][0])
@@ -172,17 +236,70 @@ def entre(s, nom, contenu):
     a, b = f" <!-- {nom} -->\n", f" <!-- /{nom} -->\n"
     return s[:s.index(a) + len(a)] + contenu + s[s.index(b):]
 
-ordre = [k for k in ORDRE if k in figures]
-pages[C] = entre(pages[C], "films", "".join(figures[k] for k in ordre))
-pages[C] = entre(pages[C], "plan-films", "".join(plan[k] for k in ordre))
-TAG = '<script src="assets/films.js?v=20261231c" defer></script>\n'
+lien = lambda t: re.sub(r"\[([\w-]+)\|([^\]]+)\]", lambda m: T(m[1], m[2]), t)
+recits = {}
+for k, _, _, _, tf, te, cf, ce, _ in A + B + D:
+    if not (ROOT / f"assets/films/{k}.mp4").exists(): continue
+    cf, ce = lien(cf), lien(ce)
+    for i in re.findall(r"arbre\.html#([^\"]+)", cf): assert i in ids, i
+    ajoute(tf, te)
+    ajoute(re.sub("<[^>]+>", "", tf), re.sub("<[^>]+>", "", te))
+    lire = (f'<a href="{M}#film-{k}">Lire le récit</a>', f'<a href="{M}#film-{k}">Read the story</a>')
+    tous = (f'<a href="{C}#films">Voir tous les films</a>', f'<a href="{C}#films">Watch all the films</a>')
+    for fr, en in (lire, tous):
+        ajoute(f"<strong>{tf}</strong> {cf} {fr}", f"<strong>{te}</strong> {ce} {en}")
+    recits[k] = (tf, cf, tous[0])
+    figures[k] = figure(k, tf, cf, lire[0])
+
+poses = {M: [], C: []}
+for n, (p, mark, ks) in enumerate(GROUPES):
+    s, nom = pages[p], f"films-{ks.split()[0]}"
+    if f" <!-- {nom} -->\n" not in s:
+        assert s.count(mark) == 1, (mark, s.count(mark))
+        at = s.index("\n", s.index(mark)) + 1
+        while True:  # après les sources et le film qui suivent le paragraphe
+            suite = s[at:].lstrip()
+            if suite.startswith('<p class="src"'): at = s.index("\n", s.index('<p class="src"', at)) + 1
+            elif suite.startswith("<!-- film:"): at = s.index("</figure>\n", at) + len("</figure>\n")
+            else: break
+        s = s[:at] + f" <!-- {nom} -->\n <!-- /{nom} -->\n" + s[at:]
+    ks = [k for k in ks.split() if k in recits]
+    poses[p] += ks
+    corps = "".join(figure(k, *recits[k], ancre=p == M) for k in ks)
+    pages[p] = entre(s, nom, f' <div class="films-rang">\n{corps} </div>\n' if len(ks) > 1 else corps)
+assert sorted(poses[M]) == sorted(recits), set(recits) ^ set(poses[M])
+
+corps = plan = ""
+for cle, tf, te, ks in SIECLES:
+    ks = [k for k in ks.split() if k in figures]
+    if not ks: continue
+    ajoute(tf, te)
+    ajoute(f'<a href="#films-{cle}">{tf}</a>', f'<a href="#films-{cle}">{te}</a>')
+    plan += f' <a href="#films-{cle}">{tf}</a>\n'
+    corps += f' <h3 id="films-{cle}">{tf}</h3>\n <div class="films-rang">\n' + "".join(figures[k] for k in ks) + " </div>\n"
+places = " ".join(x[3] for x in SIECLES).split()
+assert sorted(set(figures)) == sorted(k for k in places if k in figures), set(figures) ^ set(places)
+pages[C] = entre(pages[C], "films", corps)
+pages[C] = entre(pages[C], "plan-films", plan)
+INTRO = ("Les épisodes de la maison, dessinés au crayon de couleur et rangés dans l’ordre du temps, d’Henry d’Aix à nos jours. Chaque film dure une demi-minute et part seul quand il arrive à l’écran. Sous l’image, un lien mène au récit et à ses sources. On peut aussi tous les regarder à la suite, comme un seul grand film.",
+ "Episodes in the life of the house, drawn in coloured pencil and set in order of time, from Henry of Aix to our own day. Each film lasts half a minute and starts by itself when it comes on screen. Below the picture, a link leads to the story and its sources. You can also watch them all in a row, as one long film.")
+ajoute(*INTRO)
+pages[C] = re.sub(r"<p>Dix-sept épisodes de la maison[^\n]*</p>", lambda m: f"<p>{INTRO[0]}</p>", pages[C])
+for d in (cat, hashes):  # les anciennes formules ne sont plus dans les pages
+    for k in [k for k in d if "Voir les dix-sept films" in k or k.startswith("Dix-sept épisodes")]: del d[k]
+TAG = '<script src="assets/films.js?v=20261231e" defer></script>\n'
 for p, s in pages.items():
     s = re.sub(r'<script src="assets/films\.js[^\n]*\n', '', s)
     if TAG not in s:
         at = s.index('<script src="assets/site-ux.js" defer></script>')
         s = s[:at] + TAG + s[at:]
-    s = re.sub(r'assets/site\.css(\?v=[\w-]+)?"', 'assets/site.css?v=20261231-films17"', s)
+    s = re.sub(r'assets/site\.css(\?v=[\w-]+)?"', 'assets/site.css?v=20261231-films90"', s)
     (ROOT / p).write_text(s)
+for q in ROOT.glob("*.html"):
+    if q.name not in pages:
+        t = q.read_text()
+        u = re.sub(r'assets/site\.css\?v=[\w-]+"', 'assets/site.css?v=20261231-films90"', t)
+        if u != t: q.write_text(u)
 for path, obj in ((cat_p, cat), (hash_p, hashes)):
     raw = path.read_text()
     out = json.dumps(obj, ensure_ascii=False, indent=2) + ("\n" if raw.endswith("\n") else "")

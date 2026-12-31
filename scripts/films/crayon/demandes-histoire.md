@@ -18,7 +18,7 @@ Neuf films prévus, dans l’ordre du temps : `henry` (he), `consul` (cs), `chan
 | `refuge` | après `#prangin-xviiie` | Gaspard, chanoine-comte de Lyon, quitte Lyon en décembre 1790 ; vérifier sa notice |
 | `belley` | `#belley-1906` | L'abbé Jean Julien et le jugement de Belley, 9 mai 1906 |
 
-Avant de poser un film : relire la notice de la personne dans `data/family.json`, effacer toute fleur de lis (la bannière de `heA`, à droite de la salle voûtée, en porte), et mettre à jour le compte « dix-sept films » (français, anglais, AGENTS.md).
+Avant de poser un film : relire la notice de la personne dans `data/family.json`, effacer toute fleur de lis (la bannière de `heA`, à droite de la salle voûtée, en porte), et lui donner son siècle et sa place dans `scripts/integrate_films.py`.
 
 ## En-tête commun
 
