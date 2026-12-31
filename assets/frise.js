@@ -199,6 +199,7 @@
     view.addEventListener("keydown", (e) => {
       if (e.target !== view) return;
       if (e.key === "ArrowRight" || e.key === "ArrowLeft") { e.preventDefault(); step(e.key === "ArrowRight" ? 1 : -1); }
+      else if (e.key === "Enter" && window.PingonMosaique) window.PingonMosaique.ouvrir();
       else if (e.key === " ") { e.preventDefault(); on = !on; holdUntil = 0; } // au clavier : espace arrête ou relance
     });
     view.addEventListener("focusin", (e) => {
@@ -244,6 +245,10 @@
     window.addEventListener("pointerup", drop);
     window.addEventListener("pointercancel", drop);
     window.addEventListener("blur", () => { drag = null; view.classList.remove("est-prise"); });
+    /* Un clic, sans glisser : tous les films ensemble, en pleine page (mosaique.js). */
+    view.addEventListener("click", (e) => {
+      if (!e.target.closest("a") && window.PingonMosaique) window.PingonMosaique.ouvrir();
+    });
     let finger = false;
     view.addEventListener("touchstart", () => { finger = true; }, { passive: true });
     ["touchend", "touchcancel"].forEach((n) => view.addEventListener(n, () => { finger = false; hold(2500); }, { passive: true }));

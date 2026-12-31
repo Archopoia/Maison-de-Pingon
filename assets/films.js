@@ -108,6 +108,18 @@
     return film;
   }
   document.querySelectorAll("figure.film video").forEach(mount);
+  // La mosaïque (mosaique.js) ouvre un film à la fois avec le même lecteur.
+  window.PingonFilms = {
+    mount(video) {
+      films.forEach((f) => f.video.pause());
+      return mount(video);
+    },
+    unmount(film) {
+      if (document.fullscreenElement) document.exitFullscreen();
+      film.video.pause();
+      films.splice(films.indexOf(film), 1);
+    },
+  };
 
   // « Tous les films à la suite » : un seul lecteur qui passe d'un film au suivant, avec la musique.
   const plan = document.querySelector('[aria-labelledby="films"] .chapitre-plan');
@@ -170,7 +182,7 @@
   let wait = 0;
   function pick() {
     wait = 0;
-    if (document.fullscreenElement || films.some((f) => f.seul && !f.video.paused)) return;
+    if (document.fullscreenElement || films.some((f) => f.seul && !f.video.paused) || document.documentElement.classList.contains("a-mosaique")) return;
     const mid = window.innerHeight / 2;
     let best = null;
     let near = Infinity;
