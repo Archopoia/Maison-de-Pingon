@@ -257,6 +257,7 @@ add("septimanie", 43.6100, 3.8800, "region", "Septimanie", "Septimania", ["Septi
 add("saintonge", 45.7450, -0.6330, "region", "Saintonge", aliases=["Saintonge"])
 add("levant", 34.0000, 35.0000, "region", "Levant", aliases=["Levant"])
 add("nocera", 40.7450, 14.6400, "commune", "Nocera", aliases=["Nocera"])
+add("pignone-ligurie", 44.1780, 9.7240, "commune", "Pignone, en Ligurie", "Pignone, in Liguria", ["Pignone (Ligurie)"])
 
 # Explicit resolution of every current family.json place string.
 PLACE_RESOLVE = {

@@ -2,7 +2,7 @@
   "meta": {
     "title": "Lieux de la carte",
     "updated": "2026-12-24",
-    "people": 771,
+    "people": 773,
     "nameTree": 139,
     "unsupportedPeople": [],
     "unsupportedNameTree": [],
@@ -1555,6 +1555,13 @@
       "precision": "commune",
       "label": "Nocera",
       "labelEn": "Nocera"
+    },
+    "pignone-ligurie": {
+      "lat": 44.178,
+      "lon": 9.724,
+      "precision": "commune",
+      "label": "Pignone, en Ligurie",
+      "labelEn": "Pignone, in Liguria"
     }
   },
   "aliases": {
@@ -2010,7 +2017,9 @@
     "Septimanie": "septimanie",
     "Saintonge": "saintonge",
     "Levant": "levant",
-    "Nocera": "nocera"
+    "Nocera": "nocera",
+    "Pignone, en Ligurie": "pignone-ligurie",
+    "Pignone (Ligurie)": "pignone-ligurie"
   },
   "branchSeats": {
     "savoy-tradition": "aix",
@@ -9744,6 +9753,26 @@
       "precision": "commune",
       "from": "place",
       "reason": "place : Aix-en-Provence"
+    },
+    "giorgio-pignono": {
+      "placeKey": "pignone-ligurie",
+      "label": "Pignone, en Ligurie",
+      "labelEn": "Pignone, in Liguria",
+      "lat": 44.178,
+      "lon": 9.724,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Pignone (Ligurie)"
+    },
+    "rustichino-pignono-1248": {
+      "placeKey": "pignone-ligurie",
+      "label": "Pignone, en Ligurie",
+      "labelEn": "Pignone, in Liguria",
+      "lat": 44.178,
+      "lon": 9.724,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Pignone (Ligurie)"
     }
   },
   "nameTree": {
