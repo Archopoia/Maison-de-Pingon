@@ -60,7 +60,7 @@ function mise(ha) {
     if (Z > .118 && a < .026 && Math.abs(Y - 1.5665) < .0075) c = mel(c, levre, .75);
     if (Z > .10 && a > .016 && a < .052 && Math.abs(Y - 1.648) < .009) c = mel(c, oeil, .45);
     if (Z > .10 && a > .012 && a < .056 && Math.abs(Y - 1.668 + (a - .03) ** 2 * 4) < .0055) c = mel(c, col(ha.cheveux?.c || '#5b4333'), .8);
-    return c; }, TR.peau);
+    return c; }, TR.peau, -.1);
   for (const g of ['helper-l-eye', 'helper-r-eye']) tire(g, () => true, 0, oeil, TR.peau);
   // chausses, souliers, bottes
   const sj = [jambe]; const hb = ha.bottes;

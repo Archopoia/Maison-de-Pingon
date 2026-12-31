@@ -40,7 +40,7 @@ void main(){float nt=1.;if(encre<.995){nt=encre*1.25-fb(vW.xy*vec2(.5,.7)+vW.z*.
  float l=dot(n,soleil),s=ombre(vW,n);float k=smoothstep(-.45,.70,l)*mix(.40,1.,s);k=mix(k,.8,plat);k=mix(k,.80,smoothstep(12.,110.,vZ)*.74);
  vec3 c=mix(vC.rgb,vec3(1.),.15);float g=fb(vW.xz*.35+vW.y*.4)-.5;c*=1.+g*.22;
  vec3 clair=c*jour*1.10+.08,sombre;clair/=max(1.,max(clair.r,max(clair.g,clair.b)));clair=mix(clair,papier,.10);sombre=c*ombreC*.94;
- sombre=mix(sombre,ombreC*.62,.18);
+ sombre=mix(sombre,ombreC*.62,.18);if(vC.a<.45)sombre=mix(sombre,c*vec3(.93,.80,.76),.72);
  vec3 r=mix(sombre,clair,k);r+=max(0.,n.y)*.03;
  r=mix(vec3(dot(r,vec3(.32,.5,.18))),r,sat);r=mix(r,papier,.05);
  float f=smoothstep(brume.x,brume.y,vZ)*brume.z;
@@ -78,7 +78,7 @@ void main(){gl_Position=vec4(9.,9.,9.,1.);vId=0.;vDz=0.;vU=vec2(0.);vCo=vec4(0.)
 #ifdef PEAU
  mat4 m=peau();p=m*p;n=mat3(m)*n;
 #endif
- p=modelMatrix*p;n=normalize(mat3(modelMatrix)*n);p.xyz=souffle(p.xyz,iV*.24);
+ p=modelMatrix*p;n=normalize(mat3(modelMatrix)*n);p.xyz=souffle(p.xyz,max(0.,iV)*.24);
  vec4 v=viewMatrix*p;float z=-v.z;if(z<.3)return;vec4 q=projectionMatrix*v;vec2 a=q.xy/q.w;if(abs(a.x)>1.03||abs(a.y)>1.03)return;
  float kind=iS.w;vec3 vn=mat3(viewMatrix)*n;float face=dot(normalize(-v.xyz),vn);if(kind<.5&&face<-.02)return;
  vec2 uv=a*.5+.5;vec4 g=textureLod(geoT,uv,0.),c=textureLod(refT,uv,0.);
@@ -89,7 +89,7 @@ void main(){gl_Position=vec4(9.,9.,9.,1.);vId=0.;vDz=0.;vU=vec2(0.);vCo=vec4(0.)
  // bords du dessin laissés au papier
  vec2 b=abs(a)*vec2(1.,.96);float bord=smoothstep(1.04,.66,max(b.x,b.y)+(fb(a*2.6+13.)-.5)*.5);
  d*=mix(.12,1.,bord);
- float pc=s3;if(d<.02||clamp(d*1.5+.12,0.,1.)*mix(.25,1.,bord)<pc)return;
+ if(iV<-.05)d*=.42;float pc=s3;if(d<.02||clamp(d*1.5+.12,0.,1.)*mix(.25,1.,bord)<pc)return;
  float fr=floor(mod(cran+s*3.,3.));
  float ang=-.92+(s4-.5)*.42+(h1(s+fr)-.5)*.05;
  vec3 t=cross(vn,vec3(0.,0.,1.));float tl=length(t.xy);
@@ -108,7 +108,7 @@ void main(){gl_Position=vec4(9.,9.,9.,1.);vId=0.;vDz=0.;vU=vec2(0.);vCo=vec4(0.)
  vec3 comp=vec3(k.b,k.r*.6+k.b*.4,k.r);                 // couleur rompue
  k=mix(k,comp,.10*step(.72,h1(s*23.1)));
  float dec=step(kind,.5)*step(g.z,.5);k*=mix(mix(.68,.80,max(dec,step(.5,kind))),.97,h1(s*29.7));k=mix(vec3(dot(k,vec3(.33))),k,1.24);
- k=mix(k,vec3(.40,.35,.50),.34*(1.-smoothstep(.1,.6,lu)));k=mix(k,min(c.rgb*1.25+.2,1.),clairT);
+ if(iV<-.05)k=mix(k,c.rgb*vec3(.93,.80,.74),.75);k=mix(k,vec3(.40,.35,.50),(iV<-.05?.05:.34)*(1.-smoothstep(.1,.6,lu)));k=mix(k,min(c.rgb*1.25+.2,1.),clairT);
  vCo=vec4(clamp(k,0.,1.),clamp(mix(.24+d*.50,.08+d*.66,dec),0.,.72)*force*mix(1.,.85,clairT)*smoothstep(0.,.12,vie-s2+.02));
  vU=vec2(position.x+.5,position.y);vG=s;vId=kind>.5?-1.:g.z;vDz=g.w;
  gl_Position=vec4(a+o*2./ecran,0.,1.);}`;
@@ -134,7 +134,7 @@ export function traits(geo, M, n, graine = 1, peau = false) {
     const x = R() * tot; let lo = 0, hi = nt - 1; while (lo < hi) { const m = lo + hi >> 1; if (cum[m] < x) lo = m + 1; else hi = m; }
     let r1 = R(), r2 = R(); if (r1 + r2 > 1) { r1 = 1 - r1; r2 = 1 - r2; } const r0 = 1 - r1 - r2, a = I[lo * 3], b = I[lo * 3 + 1], c = I[lo * 3 + 2];
     for (let j = 0; j < 3; j++) { ip[k * 3 + j] = P[a * 3 + j] * r0 + P[b * 3 + j] * r1 + P[c * 3 + j] * r2; inn[k * 3 + j] = N[a * 3 + j] * r0 + N[b * 3 + j] * r1 + N[c * 3 + j] * r2; }
-    is[k * 4] = R(); is[k * 4 + 1] = S[a * 4]; is[k * 4 + 2] = S[a * 4 + 1]; is[k * 4 + 3] = S[a * 4 + 3]; iv[k] = Math.max(0, C[a * 4 + 3] - .5);
+    is[k * 4] = R(); is[k * 4 + 1] = S[a * 4]; is[k * 4 + 2] = S[a * 4 + 1]; is[k * 4 + 3] = S[a * 4 + 3]; iv[k] = C[a * 4 + 3] < .45 ? -.1 : Math.max(0, C[a * 4 + 3] - .5);
     if (peau) { const m = r0 > r1 && r0 > r2 ? a : r1 > r2 ? b : c; for (let j = 0; j < 4; j++) { si[k * 4 + j] = SI[m * 4 + j]; sw[k * 4 + j] = SW[m * 4 + j]; } }
   }
   const g = new T.InstancedBufferGeometry(); g.setAttribute('position', new T.BufferAttribute(quad, 3)); g.setIndex([0, 1, 2, 0, 2, 3]);
