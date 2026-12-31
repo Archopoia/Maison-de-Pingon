@@ -3061,3 +3061,125 @@ figure.film { scroll-margin-top: 5.75rem; }
   .chapitre-plan a { padding: .3rem 0; }
   figure.film { scroll-margin-top: 8.75rem; }
 }
+
+/* Frise des ancêtres, entre la navigation et le titre */
+.frise {
+  --frise-h: 300px;
+  --frise-noms: 6px;
+  --frise-leg: 58px;
+  background: #d7c5b2;
+  color: #2b2118;
+  border-bottom: 1px solid #bfa98f;
+  min-height: calc(var(--frise-h) + var(--frise-noms) + var(--frise-leg) + 43px);
+}
+.frise[hidden] { display: none; }
+.frise-vue {
+  overflow-x: auto;
+  overflow-y: hidden;
+  scrollbar-width: none;
+  scroll-behavior: auto;
+  overscroll-behavior-x: contain;
+  cursor: grab;
+  opacity: 1;
+  transition: opacity 1.5s ease;
+}
+.frise-vue::-webkit-scrollbar { display: none; }
+.frise-vue:focus-visible { outline: 3px solid var(--azure); outline-offset: -3px; }
+.frise.s-efface .frise-vue { opacity: 0; }
+.frise-vue.est-prise { cursor: grabbing; user-select: none; }
+.frise-vue.est-prise a { pointer-events: none; }
+.frise-rang {
+  display: flex;
+  width: max-content;
+  padding-inline: max(0px, 50vw - var(--frise-h) * 16 / 9) max(0px, 50vw - var(--frise-h) * 8 / 9);
+}
+.frise-scene {
+  position: relative;
+  flex: none;
+  width: calc(var(--frise-h) * 16 / 9);
+  margin: 0;
+  padding-top: var(--frise-noms);
+}
+.frise-scene img {
+  display: block;
+  width: 100%;
+  height: var(--frise-h);
+  max-width: none;
+  object-fit: cover;
+  user-select: none;
+  -webkit-user-drag: none;
+}
+.frise-noms { position: absolute; inset: 0; margin: 0; padding: 0; list-style: none; pointer-events: none; }
+.frise-noms li { margin: 0; }
+.frise-noms a {
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 1;
+  display: block;
+  padding: 1px 3px;
+  visibility: hidden;
+  white-space: nowrap;
+  text-align: center;
+  text-decoration: none;
+  color: #2b2118;
+  font: 600 13px/1.15 var(--font-ui);
+  pointer-events: auto;
+  border-radius: 3px;
+  text-shadow: 0 0 3px #d7c5b2, 0 0 3px #d7c5b2, 0 0 6px #d7c5b2;
+}
+.frise-noms span, .frise-noms small { display: block; }
+.frise-noms small { font-size: 11px; font-weight: 400; }
+.est-place .frise-noms a { visibility: visible; }
+.frise-noms a.sur-dessin { background: rgba(226, 210, 190, .9); }
+.frise-noms a:hover, .frise-noms a:focus-visible { background: var(--azure-deep); color: #fff; text-shadow: none; }
+.frise-noms i { position: absolute; width: 1px; background: rgba(43, 33, 24, .5); }
+.frise-scene figcaption {
+  height: var(--frise-leg);
+  margin: 0;
+  padding: 0 22px;
+  text-align: center;
+  font: 400 .92rem/1.32 var(--font-body);
+  color: #2b2118;
+  overflow: hidden;
+  text-wrap: balance;
+}
+.frise-scene figcaption b { display: block; font: 600 .8rem/1.4 var(--font-ui); color: var(--azure-deep); }
+.frise-fil { height: 2px; background: rgba(43, 33, 24, .14); }
+.frise-fil i { display: block; width: 0; height: 100%; background: var(--or-deep); }
+.frise-barre {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  max-width: 1180px;
+  height: 40px;
+  margin: 0 auto;
+  padding: 0 1.25rem;
+}
+.frise-note { margin: 0; font: 400 .8rem/1.3 var(--font-ui); color: #4a3b2c; text-align: left; }
+.frise-touches { display: flex; gap: .3rem; flex: none; }
+.frise-touches button {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 34px;
+  padding: 0;
+  border: 0;
+  border-radius: 8px;
+  background: transparent;
+  color: var(--azure-deep);
+  cursor: pointer;
+}
+.frise-touches button:hover { background: rgba(28, 53, 104, .12); }
+.frise-touches button:focus-visible { outline: 2px solid var(--azure); outline-offset: 1px; }
+@media (max-width: 720px) {
+  .frise { --frise-h: 234px; --frise-noms: 46px; --frise-leg: 78px; }
+  .frise-noms a { font-size: 11.5px; }
+  .frise-noms small { font-size: 10.5px; }
+  .frise-scene figcaption { font-size: .86rem; padding: 0 16px; }
+  .frise-barre { height: 48px; padding: 0 .9rem; }
+  .frise-note { font-size: .72rem; }
+  .frise-touches button { width: 44px; height: 44px; }
+}
+@media print { .frise { display: none; } }
