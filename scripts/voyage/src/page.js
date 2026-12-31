@@ -1,6 +1,7 @@
 // La page du voyage : il avance seul ; la molette, le doigt ou les touches l'explorent dans les deux sens.
 import { Voyage } from './voyage.js';
 import { Genealogie } from './genealogie.js';
+import { Carte } from './carte.js';
 const en = window.PingonLang?.lang === 'en', L = en ? 1 : 0, $ = s => document.querySelector(s), corps = document.body;
 const cv = $('#toile'), an = $('#an'), lieu = $('#lieu'), ligne = $('#ligne'), BASE = 'assets/voyage/', V = '?v=1';
 const calme = matchMedia('(prefers-reduced-motion: reduce)').matches, borne = (a, b, x) => Math.min(b, Math.max(a, x));
@@ -12,7 +13,7 @@ try { muet = localStorage.getItem('pingon:voyage-son') === 'non'; } catch (e) { 
 const piste = i => M[i] ||= Object.assign(new Audio(BASE + 'musique-' + i + '.m4a' + V), { loop: true, volume: 0, preload: 'auto' });
 function etat() { const l = muet || !ouvert; son.classList.toggle('muet', l); son.setAttribute('aria-pressed', String(!l)); son.setAttribute('aria-label', l ? (en ? 'Turn the music on' : 'Mettre la musique') : (en ? 'Turn the music off' : 'Couper la musique')); }
 function chante() { if (muet || ouvert) return; const a = piste(ep); a.play().then(() => { ouvert = true; etat(); }, () => { /* le navigateur attend un geste */ }); }
-let ep = 0; function musique(n, dt) { ep = EP.findIndex(e => n < e); if (!ouvert) return; const joue = !muet && !document.hidden; if (joue) piste(ep); M.forEach((a, i) => { if (!a) return; const c = joue && i === ep ? .62 : 0, x = a.volume + borne(-dt / 2.4, dt / 2.4, c - a.volume); a.volume = borne(0, 1, x); if (c && a.paused) a.play().catch(() => {}); else if (!c && x < .004 && !a.paused) a.pause(); }); }
+let ep = 0; function musique(n, dt, fort = 1) { ep = EP.findIndex(e => n < e); if (!ouvert) return; const joue = !muet && !document.hidden; if (joue) piste(ep); M.forEach((a, i) => { if (!a) return; const c = joue && i === ep ? .62 * fort : 0, x = a.volume + borne(-dt / 2.4, dt / 2.4, c - a.volume); a.volume = borne(0, 1, x); if (c && a.paused) a.play().catch(() => {}); else if (!c && x < .004 && !a.paused) a.pause(); }); }
 son.onclick = () => { if (!ouvert) { muet = false; chante(); } else muet = !muet; try { localStorage.setItem('pingon:voyage-son', muet ? 'non' : 'oui'); } catch (e) { /* idem */ } etat(); };
 for (const e of ['pointerup', 'keydown', 'touchend']) addEventListener(e, x => { if (!x.target.closest?.('#son')) chante(); }, { passive: true });
 document.addEventListener('visibilitychange', () => { if (document.hidden) M.forEach(a => a?.pause()); });
@@ -31,13 +32,22 @@ function ecris(t) {
   if (ici && ici !== lT) { ligne.textContent = lT = ici; } ligne.classList.toggle('la', !!la); return n;
 }
 // ---- l'arbre des proches : il descend pendant la marche d'un moment à l'autre
-const arbre = new Genealogie($('#arbre'));
+const arbre = new Genealogie($('#arbre')); let carte = null;
 function descend(t) {
   const i = v.ou(t), r = v.S[i], id = k => v.S[k].s.id, cran = Math.floor(tt * 5); let j = i, k = i, u = 0;
   const pas = (a, b) => borne(0, 1, (t - (v.S[a].b + .2)) / Math.max(.5, v.S[b].a - .9 - (v.S[a].b + .2)));
   if (t < r.a && i > 0) { j = i - 1; u = pas(j, i); } else if (t > r.b && i < v.S.length - 1) { k = i + 1; u = pas(i, k); }
-  if (u >= 1) { j = k; u = 0; } arbre.dessine(id(j), id(k), u, cran);
+  if (u >= 1) { j = k; u = 0; } arbre.dessine(id(j), id(k), u, cran); carte?.dessine(j, k, u, borne(0, 1, (t - r.a) / Math.max(1, r.b - r.a)), Math.floor(tt * 2.5));
 }
+// ---- la fin : la dernière image s'efface dans le blanc, puis on revient à la page d'où l'on était parti
+let bout = 0, parti = false; const CLE = 'voyage-depuis';
+try { const d = new URL(document.referrer); if (d.origin === location.origin && !/\/voyage(\.html)?$/.test(d.pathname)) sessionStorage.setItem(CLE, d.href); } catch { }
+function fin(dt) {
+  if (parti) return 0; const la = !doigt && t > v.duree - .4 && but > v.duree - .4; bout = la ? bout + dt : 0; corps.classList.toggle('fini', bout > 3.2);
+  if (bout > 7.2) { parti = true; history.replaceState(null, '', location.pathname + location.search); let d = null; try { d = sessionStorage.getItem(CLE); sessionStorage.removeItem(CLE); } catch { } if (d && d === document.referrer && history.length > 1) history.back(); else location.href = d || $('#maison').href; }
+  return borne(0, 1, (bout - 3.2) / 3.6);
+}
+addEventListener('pageshow', e => { if (e.persisted && parti) location.reload(); });
 // ---- marche : la page ne défile pas ; la molette, le doigt et les touches déplacent le temps du voyage
 let vit = 0, doigt = null, bouge = false; const touche = () => { main = performance.now(); };
 const pousse = s => { but = borne(0, v ? v.duree - .05 : 0, but + s); touche(); }, simple = () => corps.classList.contains('sans3d');
@@ -48,7 +58,7 @@ addEventListener('pointermove', e => { if (!doigt || e.pointerId !== doigt.id) r
 for (const e of ['pointerup', 'pointercancel']) addEventListener(e, x => { if (!doigt || x.pointerId !== doigt.id) return; if (!bouge || x.timeStamp - doigt.n > 90) vit = 0; doigt = null; if (bouge) touche(); });
 let hq = 1, px = 1, somme = 0, compte = 0; const PX = 2.0e6;
 function taille() { const w = innerWidth, h = cv.clientHeight || innerHeight; const d = Math.min(devicePixelRatio || 1, 2, Math.sqrt(PX * px / (w * h))); v.taille(w, h, d); }
-function change() { taille(); arbre.taille(innerWidth, innerHeight); }
+function change() { taille(); arbre.taille(innerWidth, innerHeight); if (carte) carte.taille(); }
 function mesure(ms) { somme += Math.min(ms, 220); if (++compte < 45) return; const m = somme / compte; somme = compte = 0; if (m > 44 && (px > .3 || hq > .4)) { if (px > .55) px *= .75; else if (hq > .4) { hq *= .72; v.allege(hq); } else px *= .75; taille(); } }
 let av = 0, blanc = 0;
 function image(n) {
@@ -56,7 +66,7 @@ function image(n) {
   if (!doigt && Math.abs(vit) > .15) { pousse(vit * dt); vit *= Math.exp(-dt * 2.6); }
   if ((doigt && bouge) || n - main < 1700 || calme) { av = 0; const e = but - t; if (Math.abs(e) > 40) t = but; else t += e * (1 - Math.exp(-dt * 6)); }
   else { if (av === 0) but = t; av = Math.min(1, av + dt / .8); if (v.pret(t)) t = but = Math.min(v.duree - .05, t + dt * av); }
-  const la = v.prepare(t, v.pret(t) ? 6 : 24); const an0 = ecris(t); descend(t); musique(an0, dt);
+  const la = v.prepare(t, v.pret(t) ? 6 : 24); const an0 = ecris(t); descend(t); musique(an0, dt, 1 - fin(dt));
   if (!la) { blanc = 1; cv.classList.add('blanc'); return; } if (blanc) { blanc = 0; cv.classList.remove('blanc'); }
   const g = performance.now(); v.image(t, tt, 0); if (!vu) { vu = true; corps.classList.add('pret'); } mesure(Math.max(ec, performance.now() - g));
 }
@@ -66,6 +76,7 @@ function sansTrois() { corps.classList.add('sans3d', 'pret'); import('./recit.js
   if (en) { $('#langue').textContent = 'FR'; $('#langue').lang = $('#langue').hreflang = 'fr'; $('#langue').href = 'voyage.html'; $('#maison').href = 'monographie.html?lang=en'; document.title = 'The journey · Maison de Pingon'; } $('#langue').onclick = e => window.PingonLang.go(e, en ? 'fr' : 'en');
   etat(); try { const g = document.createElement('canvas').getContext('webgl2'); if (!g) throw new Error('webgl2'); g.getExtension('WEBGL_lose_context')?.loseContext(); v = new Voyage(cv, BASE); await v.charge(); } catch (e) { console.warn(e); return sansTrois(); }
   window.voyage = v; window.voyageIci = () => v.S[v.ou(t)].s.id; window.voyageVers = x => { t = but = x; touche(); }; change(); addEventListener('resize', change);
+  const ca = new Carte($('#carte'), v.S.map(r => r.s.id), L); ca.charge(BASE + 'carte.bin' + V).then(() => { carte = ca; $('#carte').classList.add('la'); }, e => console.warn(e));
   const saut = () => { const h = decodeURIComponent(location.hash.slice(1)); if (!h) return; const r = v.S.find(r => r.s.id === h) || (/^\d+$/.test(h) && v.S.find(r => r.annee >= +h)); if (r) { t = but = Math.max(0, r.a - 2.5); vit = 0; } }; saut(); addEventListener('hashchange', saut);
   while (!v.prepare(t, 30)) await new Promise(r => setTimeout(r)); chante(); dernier = performance.now(); requestAnimationFrame(image);
 })();

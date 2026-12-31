@@ -52,6 +52,10 @@ body:not(.sans3d) { position: fixed; inset: 0; overflow: hidden; touch-action: n
 #arbre { display: block; margin: .9rem 0 0 -.75rem; overflow: visible; font-family: "Source Serif 4", Georgia, serif; opacity: var(--la, 0); }
 #arbre text { paint-order: stroke; stroke: #fff; stroke-width: 3.5px; stroke-linejoin: round; }
 .pret #temps { opacity: 1; }
+#carte { position: fixed; top: -1.2rem; right: -1.4rem; width: clamp(20rem, 33vw, 31rem); height: clamp(15rem, 25vw, 23rem); pointer-events: none; opacity: 0; transition: opacity 2.4s; background: radial-gradient(closest-side, rgba(255,255,255,.9), rgba(255,255,255,.75) 60%, rgba(255,255,255,0)); -webkit-mask-image: radial-gradient(closest-side, #000 38%, rgba(0,0,0,.55) 66%, transparent); mask-image: radial-gradient(closest-side, #000 38%, rgba(0,0,0,.55) 66%, transparent); }
+.pret #carte.la { opacity: .82; }
+#fin { position: fixed; inset: 0; z-index: 5; background: #fff; opacity: 0; pointer-events: none; transition: opacity 1.2s ease; }
+.fini #fin { opacity: 1; transition: opacity 3.6s ease; }
 #an { margin: 0; font-family: "Fraunces", "Source Serif 4", Georgia, serif; font-weight: 500; font-size: clamp(2.1rem, 5.4vw, 4rem); line-height: 1; color: #4b4358; text-shadow: 0 0 .35em #fff, 0 0 .7em #fff; font-variant-numeric: tabular-nums lining-nums; letter-spacing: -.01em; }
 #an.mots { font-size: clamp(1.55rem, 3.5vw, 2.7rem); line-height: 1.1; }
 #lieu { margin: .45rem 0 0; font-size: clamp(.92rem, 1.25vw, 1.1rem); font-style: italic; color: #675e74; text-shadow: 0 0 .4em #fff, 0 0 .4em #fff, 0 0 .9em #fff; opacity: 0; transition: opacity .7s; }
@@ -77,12 +81,12 @@ body:not(.sans3d) { position: fixed; inset: 0; overflow: hidden; touch-action: n
 #pied a:hover { text-decoration: underline; }
 #pied img { display: block; width: 1.55rem; height: auto; }
 a:focus-visible, button:focus-visible { outline: 2px solid #2c4f8c; outline-offset: 3px; border-radius: 4px; }
-.sans3d #scene, .sans3d #temps, .sans3d #ligne, .sans3d .bouton { display: none; }
+.sans3d #scene, .sans3d #carte, .sans3d #temps, .sans3d #ligne, .sans3d .bouton { display: none; }
 .sans3d #titre { position: static; opacity: 1; padding: 3rem 1.5rem 1rem; }
 .recit { max-width: 42rem; margin: 0 auto 5rem; padding: 0 1.5rem; list-style: none; line-height: 1.6; }
 .recit li { margin: 0 0 1.1rem; }
 .recit strong { display: block; font-weight: 600; color: #1c3568; }
-@media (max-width: 760px) { #ligne { bottom: 4.6rem; max-width: calc(100vw - 2.4rem); } }
+@media (max-width: 760px) { #ligne { bottom: 4.6rem; max-width: calc(100vw - 2.4rem); } #carte { width: 14.5rem; height: 10rem; top: -1.6rem; right: -1.6rem; } }
 @media (max-height: 460px) { #an { font-size: 1.7rem; } #temps { top: .8rem; } #ligne { bottom: .9rem; } }
 @media (prefers-reduced-motion: reduce) { #toile, #titre, #ligne, #lieu { transition-duration: .01s; } }
 </style>
@@ -91,13 +95,15 @@ a:focus-visible, button:focus-visible { outline: 2px solid #2c4f8c; outline-offs
 <main>
  <div id="titre"><img src="pieces/aesthetics/armes-pingon-foras-header.png" width="65" height="54" alt="" /><h1 data-en="The journey of the House of Pingon">Le voyage de la maison de Pingon</h1></div>
  <div id="scene"><canvas id="toile" role="img" aria-label="Un marcheur traverse l’histoire de la maison, dessinée au crayon" data-en="A walker crosses the history of the house, drawn in pencil"></canvas></div>
+ <canvas id="carte" aria-hidden="true"></canvas>
  <div id="temps"><p id="an"></p><p id="lieu"></p><svg id="arbre" aria-hidden="true"></svg></div>
  <p id="ligne" aria-live="polite"></p>
  <noscript><p style="position:relative;max-width:36rem;margin:4rem auto;padding:0 1.5rem">Le voyage se dessine dans le navigateur, avec JavaScript. L’histoire se lit aussi en entier sur la page <a href="monographie.html">Histoire</a>.</p></noscript>
+ <div id="fin" aria-hidden="true"></div>
 </main>
 <button class="bouton" id="son" type="button" aria-label="Mettre la musique"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5v5h3.6L12 18.5v-13L7.6 9.5z" /><path class="ondes" d="M15.3 9a4.2 4.2 0 0 1 0 6M17.8 6.6a7.6 7.6 0 0 1 0 10.8" /><path class="croix" d="M16 9.6l4.8 4.8M20.8 9.6L16 14.4" /></svg></button>
 <button class="bouton" id="grand" type="button" aria-label="Plein écran" data-en="Full screen"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="ouvre" d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5" /><path class="ferme" d="M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5" /></svg></button>
 <nav id="pied" aria-label="Site"><a href="monographie.html" id="maison" data-en="The history">L’histoire</a><a lang="en" hreflang="en" href="voyage.html?lang=en" id="langue">EN</a></nav>
-<script type="module" src="assets/voyage/voyage.js?v=2"></script>
+<script type="module" src="assets/voyage/voyage.js?v=3"></script>
 </body>
 </html>
