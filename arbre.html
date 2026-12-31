@@ -52,7 +52,7 @@ window.PingonLang = (function () {
 <link rel="stylesheet" href="assets/vendor/leaflet/leaflet.css" />
 <link rel="stylesheet" href="assets/vendor/leaflet.markercluster/MarkerCluster.css" />
 <link rel="stylesheet" href="assets/vendor/leaflet.markercluster/MarkerCluster.Default.css" />
-<link rel="stylesheet" href="assets/site.css?v=20261231-voyage" />
+<link rel="stylesheet" href="assets/site.css?v=20261231-transmission" />
 </head>
 <body class="arbre-page">
 <script src="assets/mosaique.js?v=3"></script>
@@ -108,6 +108,8 @@ window.PingonLang = (function () {
  <span><i class="leg-line dotted"></i>Trait pointillé : continuité de la lignée</span>
  <span><i class="leg-ally"></i>Familles alliées : époux, épouses et leur parenté</span>
  <span><i class="leg-marriage"></i><i class="leg-marriage-chip"></i>Double trait : mariage</span>
+ <span><i class="leg-line leg-transmission"></i>Flèche rouge : une branche remet ses armes ou ses terres à une autre</span>
+ <span><i class="leg-line leg-reconnaissance"></i>Trait rouge pointillé : une branche en reconnaît une autre pour parente</span>
  <span><i class="leg-line leg-donation"></i>Donation</span>
  <span><i class="leg-line leg-legs"></i>Legs / testament</span>
  <span><i class="leg-line leg-kinship"></i>Parenté nommée</span>
@@ -130,6 +132,8 @@ window.PingonLang = (function () {
  <button type="button" class="chip" id="btn-all" aria-pressed="true">Tout</button>
  <button type="button" class="chip" id="btn-line" aria-pressed="false">Ligne directe</button>
  <button type="button" class="chip" id="btn-lineage-tour" aria-pressed="false">Parcourir la lignée</button>
+ <button type="button" class="chip" id="btn-transmission" aria-pressed="false">Transmission de la maison</button>
+ <button type="button" class="chip" id="btn-transmission-tour" aria-pressed="false">Suivre la transmission</button>
  </div>
  <button type="button" class="btn btn-ghost" id="btn-expand" data-tree-only>Vue d’ensemble</button>
  <span class="timeline-scale" data-tree-only aria-label="Largeur de la frise">
@@ -890,9 +894,9 @@ window.PingonLang = (function () {
 <script src="assets/cite.js" defer></script>
 <script src="assets/vendor/leaflet/leaflet.js" defer></script>
 <script src="assets/vendor/leaflet.markercluster/leaflet.markercluster.js" defer></script>
-<script src="assets/tree.js?v=20261225-drawer3" defer></script>
+<script src="assets/tree.js?v=20261231-transmission" defer></script>
 <script src="assets/map.js?v=20261225-drawer3" defer></script>
-<script src="assets/lineage-tour.js?v=20261225-drawer2" defer></script>
+<script src="assets/lineage-tour.js?v=20261231-transmission" defer></script>
 <script src="assets/arbre-stats.js" defer></script>
 <script src="assets/site-ux.js" defer></script>
 </body>

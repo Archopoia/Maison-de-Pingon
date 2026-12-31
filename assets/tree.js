@@ -47,6 +47,9 @@
     tradition: { dash: "1.2 3.4", color: "#1e3d6e", width: 1.8, label: "" },
     "collige": { dash: "1.2 3.4", color: "#1e3d6e", width: 1.8, label: "" },
     // Non-filiation ties (distinct width / colour / dash from filiation & marriage).
+    /* A branch hands its arms or lands to another branch of the house. */
+    transmission: { dash: "", color: "#b0302a", width: 4.4, label: "" },
+    reconnaissance: { dash: "2 5", color: "#b0302a", width: 2.8, label: "" },
     donation: { dash: "", color: "#4f6b3c", width: 2.55, label: "" },
     legs: { dash: "5 3", color: "#6a7a3e", width: 2.15, label: "" },
     kinship: { dash: "3 2.6", color: "#7a4558", width: 1.65, label: "" },
@@ -63,6 +66,8 @@
     "arret": "Arrêt de 1779",
     tradition: "Tradition familiale",
     "collige": "Sources familiales",
+    transmission: "Transmission",
+    reconnaissance: "Reconnaissance",
     donation: "Donation",
     legs: "Legs / testament",
     kinship: "Parenté nommée",
@@ -73,7 +78,7 @@
     "liaison-pignone": "Lien Pingon et Pignone",
   };
 
-  const TIE_KINDS = new Set(["donation", "legs", "kinship", "office", "chapel", "patronage", "acte", "acte-nomme"]);
+  const TIE_KINDS = new Set(["transmission", "reconnaissance", "donation", "legs", "kinship", "office", "chapel", "patronage", "acte", "acte-nomme"]);
 
   /* Dark-blue line: agnatic ancestors who transmit the house to living Pingons,
      plus those living Pingons. pont-1437-1644 stays so the dotted continuity
@@ -227,7 +232,9 @@
   /** @type {Set<string>} */
   let focusSet = new Set();
   let selectedId = null;
+  /** false, "line" (direct line) or "transmission" (how the house passes between branches). */
   let lineMode = false;
+  let transmissionSet = new Set();
   /** First paint streams cards left→right; later re-renders paint at once. */
   let treePaintDone = false;
   /** @type {number|null} */
@@ -259,6 +266,7 @@
 
   function applyView() {
     stage.style.transform = `translate(${view.x}px, ${view.y}px) scale(${view.scale})`;
+    stage.style.setProperty("--tree-scale", String(view.scale));
     const label = document.getElementById("zoom-label");
     if (label) label.textContent = `${Math.round(view.scale * 100)} %`;
     paintLaneLabels();
@@ -583,8 +591,29 @@
     );
   }
 
+  /* Last holder of each branch: with their fathers they draw every path of the house. */
+  const TRANSMISSION_ENDS = [
+    "magdeleine-aix-1566",
+    "victor-amedee-pingon",
+    "francois-duines",
+    "gaspard-chanoine-lyon",
+    "aime-vincent",
+    "augustin-charles-dole",
+  ];
+
+  function buildTransmissionSet() {
+    transmissionSet = new Set([...SPINE, "pont-dole"]);
+    TRANSMISSION_ENDS.forEach((start) => {
+      let person = byId[start];
+      while (person && !transmissionSet.has(person.id)) {
+        transmissionSet.add(person.id);
+        person = byId[agnaticParentId(person)];
+      }
+    });
+  }
+
   function setSpineLineMode(on) {
-    lineMode = !!on;
+    lineMode = on ? (on === "transmission" ? "transmission" : "line") : false;
     applyAllFilters();
     renderChips();
     renderTree();
@@ -1045,7 +1074,9 @@ if (!hit || !hit.href) return label;
     const allBtn = document.getElementById("btn-all");
     const lineBtn = document.getElementById("btn-line");
     if (allBtn) allBtn.setAttribute("aria-pressed", String(filtersAreDefault()));
-    if (lineBtn) lineBtn.setAttribute("aria-pressed", String(!!lineMode));
+    if (lineBtn) lineBtn.setAttribute("aria-pressed", String(lineMode === "line"));
+    const passBtn = document.getElementById("btn-transmission");
+    if (passBtn) passBtn.setAttribute("aria-pressed", String(lineMode === "transmission"));
   }
 
   function renderChips() {
@@ -2156,6 +2187,7 @@ if (!hit || !hit.href) return label;
         : `${bridge.label} ${bridge.source}`.toLowerCase();
       return !hay.includes(query);
     }
+    if (lineMode === "transmission") return !transmissionSet.has(id);
     if (lineMode) return !SPINE.includes(id);
     return false;
   }
@@ -2328,6 +2360,9 @@ if (!hit || !hit.href) return label;
       text.textContent = String(year);
       svg.appendChild(text);
     }
+    const defs = document.createElementNS("http://www.w3.org/2000/svg", "defs");
+    defs.innerHTML = '<marker id="arrow-transmission" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="4" markerHeight="4" markerUnits="strokeWidth" orient="auto"><path d="M0 0 L10 5 L0 10 z" fill="#b0302a"/></marker>';
+    svg.appendChild(defs);
     stage.appendChild(svg);
 
     const orderedIds = Object.keys(geom).sort((a, b) => {
@@ -2402,14 +2437,34 @@ if (!hit || !hit.href) return label;
       }
       const bridgeForDraw = edge.bridgeId ? bridgeById[edge.bridgeId] : null;
       const tieEdge = !!(bridgeForDraw && (TIE_KINDS.has(bridgeForDraw.kind) || TIE_KINDS.has(bridgeForDraw.status)));
+      const passes = !!bridgeForDraw && (bridgeForDraw.kind === "transmission" || bridgeForDraw.kind === "reconnaissance");
       const drawStatus = tieEdge
-        ? (bridgeForDraw.kind === "acte" || bridgeForDraw.status === "acte" ? "acte-nomme" : (bridgeForDraw.kind || bridgeForDraw.status))
+        ? passes ? bridgeForDraw.kind : (bridgeForDraw.kind === "acte" || bridgeForDraw.status === "acte" ? "acte-nomme" : (bridgeForDraw.kind || bridgeForDraw.status))
         : edge.status;
       const style = statusDraw(drawStatus);
       path.setAttribute("stroke", style.color);
       path.setAttribute("stroke-width", String(style.width));
       if (style.dash) path.setAttribute("stroke-dasharray", style.dash);
-      const fade = dimmed(edge.from, query) && dimmed(edge.to, query);
+      if (passes) {
+        path.setAttribute("class", `edge-passes edge-${drawStatus}`);
+        if (drawStatus === "transmission") {
+          /* Drawn from giver to receiver, with a vertex halfway to carry the arrow. */
+          let pts = [route.p0, route.p1, route.p2, route.p3];
+          if (route.mode === "vertical" && a.y > b2.y) pts = pts.reverse();
+          const mid = (p, q) => ({ x: (p.x + q.x) / 2, y: (p.y + q.y) / 2 });
+          const [q0, q1, q2] = [mid(pts[0], pts[1]), mid(pts[1], pts[2]), mid(pts[2], pts[3])];
+          const [r0, r1] = [mid(q0, q1), mid(q1, q2)];
+          const xy = (p) => `${p.x} ${p.y}`;
+          path.setAttribute("d", `M ${xy(pts[0])} C ${xy(q0)}, ${xy(r0)}, ${xy(mid(r0, r1))} C ${xy(r1)}, ${xy(q2)}, ${xy(pts[3])}`);
+          path.setAttribute("marker-mid", "url(#arrow-transmission)");
+          path.setAttribute("marker-end", "url(#arrow-transmission)");
+        }
+      }
+      /* In the transmission view, a line leaving the paths of the house steps back too. */
+      const fade = lineMode === "transmission" && !query
+        ? dimmed(edge.from, query) || dimmed(edge.to, query)
+          || (tieEdge && !["transmission", "reconnaissance", "legs"].includes(drawStatus))
+        : dimmed(edge.from, query) && dimmed(edge.to, query);
       const branchFade = edgeBranchDimmed(edge.from, edge.to);
       if (fade) {
         path.setAttribute("opacity", "0.18");
@@ -2520,7 +2575,14 @@ if (!hit || !hit.href) return label;
         label.setAttribute("x", String(placed.x));
         label.setAttribute("y", String(placed.y));
         label.setAttribute("class", bridgeId ? "edge-label edge-label-bridge" : "edge-label");
-        if (bridgeId && caption.length > 18) label.style.fontSize = "11px";
+        if (passes) {
+          /* Beside the middle of the line, so that the arrow stays clear. */
+          const half = cubicPoint(route.p0, route.p1, route.p2, route.p3, 0.5);
+          label.setAttribute("class", "edge-label edge-label-bridge edge-label-passes");
+          label.setAttribute("x", String(half.x + 34));
+          label.setAttribute("y", String(half.y + 5));
+        }
+        else if (bridgeId && caption.length > 18) label.style.fontSize = "11px";
         if (fade) {
           label.setAttribute("opacity", "0.25");
           label.dataset.revealOpacity = "0.25";
@@ -2615,6 +2677,7 @@ if (!hit || !hit.href) return label;
   }
 
   function renderTree() {
+    stage?.classList.toggle("is-transmission", lineMode === "transmission");
     const query = (searchInput?.value || "").trim().toLowerCase();
     const model = buildModel();
     const years = assignYears(model);
@@ -2872,6 +2935,8 @@ if (!hit || !hit.href) return label;
     const to = byId[bridge.to];
     const isTie = TIE_KINDS.has(bridge.kind) || TIE_KINDS.has(bridge.status);
     const tieBlurb = {
+      transmission: "Transmission par acte : une branche remet ses armes ou ses terres à une autre branche de la maison.",
+      reconnaissance: "Reconnaissance par acte : une branche en déclare une autre issue du même Pierre de Pingon.",
       donation: "Lien d’acte : une donation nommée entre deux personnes de l’arbre.",
       legs: "Lien d’acte : un legs ou une disposition testamentaire.",
       kinship: "Parenté nommée hors filiation directe (oncle, cousin, neveu…).",
@@ -2890,7 +2955,9 @@ if (!hit || !hit.href) return label;
       ${drawerCloseHtml()}
       <h2>${escapeHtml(tr(bridge.label))}</h2>
       <p class="drawer-occupation">${escapeHtml(tr(occupation))}</p>
-      <p class="summary">${linkedText(bridge.source)}</p>
+      <p class="summary">${bridge.kind === "transmission" || bridge.kind === "reconnaissance"
+        ? `${escapeHtml(tr(bridge.source))}</p><p class="src"><a href="chapitres.html#reunion-branches">${escapeHtml(tr("Comment la maison se transmet, 1566–1781"))}</a>`
+        : linkedText(bridge.source)}</p>
       ${bridge.from ? `<p class="section-title">${escapeHtml(tr("De"))}</p>
       <ul class="rel-list"><li><button type="button" data-goto="${escapeHtml(bridge.from)}">${escapeHtml(from ? displayName(from) : bridge.from)}</button></li></ul>` : ""}
       ${bridge.to ? `<p class="section-title">${escapeHtml(tr("Vers"))}</p>
@@ -3049,7 +3116,7 @@ if (!hit || !hit.href) return label;
         return {
           id: other && other.given ? otherId : bridge.id,
           name,
-          status: bridge.status,
+          status: bridge.kind === "transmission" || bridge.kind === "reconnaissance" ? bridge.kind : bridge.status,
           source: bridge.source,
         };
       });
@@ -3153,6 +3220,7 @@ if (!hit || !hit.href) return label;
       }
       focusSet = new Set(data.focusLine || []);
       buildCusyMembers();
+      buildTransmissionSet();
       applyDefaultFilters();
       renderChips();
       renderConflicts();
@@ -3284,8 +3352,14 @@ if (!hit || !hit.href) return label;
     renderTree();
     requestAnimationFrame(() => fitIds(null, 0.9));
   });
+  document.getElementById("btn-transmission")?.addEventListener("click", () => {
+    setSpineLineMode("transmission");
+    selectPerson("convention-1566", false);
+    /* Frame the deeds themselves: from the two sons of Pierre to the deed of 1781. */
+    requestAnimationFrame(() => fitIds(["francois-1424", "jean-frere-francois", ...TRANSMISSION_ENDS, "emmanuel-philibert", "louis-prangin-1634", "antoine-pere-gaspard"], 0.9));
+  });
   document.getElementById("btn-line")?.addEventListener("click", () => {
-    lineMode = true;
+    lineMode = "line";
     applyAllFilters();
     renderChips();
     renderTree();

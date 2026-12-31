@@ -1,0 +1,208 @@
+{
+  "meta": {
+    "title": {
+      "fr": "Parcours de la transmission",
+      "en": "Journey of the handing-on"
+    }
+  },
+  "steps": [
+    {
+      "id": "henry-aix-1225",
+      "ids": [
+        "henry-aix-1225",
+        "nicolas-aix",
+        "bermond-aix-1332"
+      ],
+      "title": {
+        "fr": "Aix, la souche",
+        "en": "Aix, the root"
+      },
+      "body": {
+        "fr": "La maison commence à Aix avec Henry, chevalier et citoyen en 1225, puis Nicolas et Bermond. Elle porte d’azur à la fasce d’or : ce sont les armes pleines.",
+        "en": "The house begins in Aix with Henry, knight and citizen in 1225, then Nicolas and Bermond. It bears azure with a gold fess: these are the undifferenced arms."
+      },
+      "link": {
+        "fr": "De Bermond partent la branche d’Aix et celle de Pierre.",
+        "en": "From Bermond come the Aix branch and that of Pierre."
+      }
+    },
+    {
+      "id": "pierre-damoiseau",
+      "ids": [
+        "pierre-damoiseau",
+        "jean-frere-francois",
+        "francois-1424"
+      ],
+      "title": {
+        "fr": "Pierre et ses deux fils",
+        "en": "Pierre and his two sons"
+      },
+      "body": {
+        "fr": "Pierre, damoiseau d’Aranc, a deux fils. De Jean vient la branche de Savoie ; de François, celle d’Aranc. En 1424, François teste : son fils Antoine hérite, et il laisse des legs à son frère Jean et à son neveu Pierre, secrétaire ducal.",
+        "en": "Pierre, damoiseau of Aranc, has two sons. From Jean comes the Savoy branch; from François, that of Aranc. In 1424 François makes his will: his son Antoine inherits, and he leaves legacies to his brother Jean and his nephew Pierre, the ducal secretary."
+      },
+      "link": {
+        "fr": "Trois branches portent désormais le nom : Aix, la Savoie, Aranc.",
+        "en": "Three branches now bear the name: Aix, Savoy, Aranc."
+      }
+    },
+    {
+      "id": "magdeleine-aix-1566",
+      "ids": [
+        "magdeleine-aix-1566",
+        "emmanuel-philibert"
+      ],
+      "title": {
+        "fr": "1566 : Aix remet les armes pleines",
+        "en": "1566: Aix hands over the full arms"
+      },
+      "body": {
+        "fr": "La branche d’Aix s’éteint. En juin 1566, Clémence Risse, veuve, et ses filles Magdelaine et Françoise traitent avec Emmanuel-Philibert. Les armes pleines passent d’Aix à la Savoie.",
+        "en": "The Aix branch is dying out. In June 1566, Clémence Risse, a widow, and her daughters Magdelaine and Françoise treat with Emmanuel-Philibert. The undifferenced arms pass from Aix to Savoy."
+      },
+      "link": {
+        "fr": "Suivez la flèche rouge.",
+        "en": "Follow the red arrow."
+      }
+    },
+    {
+      "id": "emmanuel-philibert",
+      "ids": [
+        "emmanuel-philibert",
+        "louis-prangin"
+      ],
+      "title": {
+        "fr": "Deux frères, une règle",
+        "en": "Two brothers, one rule"
+      },
+      "body": {
+        "fr": "Le 20 octobre 1566, les deux frères partagent leurs biens, et Louis garde le château et la seigneurie de Pingon. Par son testament, Emmanuel-Philibert fixe la règle : quand une branche s’éteint, ses biens vont aux hommes des autres branches.",
+        "en": "On 20 October 1566 the two brothers divide their goods, and Louis keeps the castle and lordship of Pingon. In his will, Emmanuel-Philibert sets the rule: when a branch dies out, its goods go to the men of the other branches."
+      },
+      "link": {
+        "fr": "Le tapuscrit de Pierre-Henri y voit la règle des actes suivants.",
+        "en": "Pierre-Henri’s typescript sees in it the rule behind the deeds that follow."
+      }
+    },
+    {
+      "id": "victor-amedee-pingon",
+      "ids": [
+        "victor-amedee-pingon",
+        "louis-prangin-1634"
+      ],
+      "title": {
+        "fr": "1695 : Pingon passe à Prangin",
+        "en": "1695: Pingon passes to Prangin"
+      },
+      "body": {
+        "fr": "Victor-Amédée, seigneur de Pingon, a perdu un fils à Rome et un autre au combat. Le 19 mai 1695, il confirme ses cessions à Louis, de Prangin, « pour conserver ses biens dans la maison et famille de Pingon ».",
+        "en": "Victor-Amédée, lord of Pingon, has lost one son in Rome and another in battle. On 19 May 1695 he confirms his grants to Louis, of Prangin, “to preserve his goods in the house and family of Pingon”."
+      },
+      "link": {
+        "fr": "Louis tient alors Prangin et Pingon.",
+        "en": "Louis now holds both Prangin and Pingon."
+      }
+    },
+    {
+      "id": "francois-duines",
+      "ids": [
+        "francois-duines",
+        "antoine-pere-gaspard"
+      ],
+      "title": {
+        "fr": "1712 : Annecy passe à Prangin",
+        "en": "1712: Annecy passes to Prangin"
+      },
+      "body": {
+        "fr": "François, seigneur de Duines, de Cornillon et de Marthod, donne tout à son cousin Antoine, fils de Louis, « se conformant à la volonté de ses ancêtres ».",
+        "en": "François, lord of Duines, Cornillon and Marthod, gives everything to his cousin Antoine, son of Louis, “conforming to the will of his ancestors”."
+      },
+      "link": {
+        "fr": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "antoine-pere-gaspard",
+      "ids": [
+        "antoine-pere-gaspard",
+        "hiacynthe-sallenoves",
+        "gaspard-chanoine-lyon"
+      ],
+      "title": {
+        "fr": "Antoine réunit les branches",
+        "en": "Antoine unites the branches"
+      },
+      "body": {
+        "fr": "Prangin lui vient de son père, Pingon de Victor-Amédée, Duines, Cornillon et Marthod de François. Les branches de Savoie « s’étaient réunies sur la tête d’Antoine de Pingon ». Hyacinthe et Gaspard sont ses fils.",
+        "en": "Prangin comes to him from his father, Pingon from Victor-Amédée, and Duines, Cornillon and Marthod from François. The branches of Savoy “had come together on the head of Antoine de Pingon”. Hyacinthe and Gaspard are his sons."
+      },
+      "link": {
+        "fr": "",
+        "en": ""
+      }
+    },
+    {
+      "id": "gaspard-chanoine-lyon",
+      "ids": [
+        "gaspard-chanoine-lyon",
+        "augustin-charles-dole"
+      ],
+      "title": {
+        "fr": "1781 : la Savoie, Aranc et Dole se reconnaissent",
+        "en": "1781: Savoy, Aranc and Dole recognised as one"
+      },
+      "body": {
+        "fr": "L’arrêt de Turin l’a dit en 1779. Le 20 avril 1781, à Lyon, Gaspard le déclare devant notaires : les Pingon de Savoie, d’Aranc et de Dole descendent du même Pierre. Il reconnaît Augustin-Charles et ses sœurs « pour ses parents ». La branche d’Aranc, dit-il, « y subsiste encore ».",
+        "en": "The Turin ruling said so in 1779. On 20 April 1781, in Lyon, Gaspard declares it before notaries: the Pingons of Savoy, of Aranc and of Dole descend from the same Pierre. He recognises Augustin-Charles and his sisters “as his kin”. The Aranc branch, he says, “still subsists there”."
+      },
+      "link": {
+        "fr": "Ici, une parenté est reconnue ; aucun bien ne change de main.",
+        "en": "Here kinship is recognised; no property changes hands."
+      }
+    },
+    {
+      "id": "aime-vincent",
+      "ids": [
+        "aime-vincent",
+        "hiacynthe-sallenoves"
+      ],
+      "title": {
+        "fr": "Aimé-Vincent, en Savoie",
+        "en": "Aimé-Vincent, in Savoy"
+      },
+      "body": {
+        "fr": "Fils d’Hyacinthe, Aimé-Vincent est seigneur de Pingon, de Marlioz et de Prangin. Il traverse la Révolution et la prison, et meurt à Genève. Avec lui, la continuité documentée de la branche de Savoie s’arrête en 1820.",
+        "en": "Son of Hyacinthe, Aimé-Vincent is lord of Pingon, Marlioz and Prangin. He lives through the Revolution and prison, and dies in Geneva. With him, the documented continuity of the Savoy branch stops in 1820."
+      },
+      "link": {
+        "fr": "Le village d’Aranc continue la maison.",
+        "en": "The village of Aranc continues the house."
+      }
+    },
+    {
+      "id": "claude-francois",
+      "ids": [
+        "claude-francois",
+        "augustin-1761",
+        "jean-marie",
+        "jean-louis",
+        "jean-aime",
+        "clement",
+        "pierre-joseph"
+      ],
+      "title": {
+        "fr": "Aranc, la lignée vivante",
+        "en": "Aranc, the living line"
+      },
+      "body": {
+        "fr": "Au moment où Gaspard parle, Claude François et son fils Augustin vivent à Aranc. D’Augustin, la ligne va de père en fils jusqu’à Pierre-Joseph et aux siens. Entre 1437 et 1644, le trait reste pointillé : aucun acte unique n’y nomme chaque génération.",
+        "en": "As Gaspard speaks, Claude François and his son Augustin live at Aranc. From Augustin, the line runs from father to son down to Pierre-Joseph and his family. Between 1437 and 1644 the line stays dotted: no single deed names every generation there."
+      },
+      "link": {
+        "fr": "Fin du parcours. Vous pouvez le reprendre, ou revenir à l’arbre entier.",
+        "en": "End of the journey. You can begin again, or return to the full tree."
+      }
+    }
+  ]
+}

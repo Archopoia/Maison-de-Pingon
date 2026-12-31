@@ -672,6 +672,11 @@ p.src::before {
   pointer-events: none;
   z-index: 2;
 }
+/* The lines between branches keep a readable width when the tree is seen from afar. */
+.tree-svg .edge-transmission,
+.tree-svg .edge-bridge.edge-transmission.is-selected { stroke-width: max(4.4px, calc(2.6px / var(--tree-scale, 1))); }
+.tree-svg .edge-reconnaissance,
+.tree-svg .edge-bridge.edge-reconnaissance.is-selected { stroke-width: max(2.8px, calc(2px / var(--tree-scale, 1))); stroke-dasharray: calc(max(2.8px, 2px / var(--tree-scale, 1)) * 1.2) calc(max(2.8px, 2px / var(--tree-scale, 1)) * 1.8); }
 .tree-svg .edge-bridge-hit,
 .tree-svg .edge-label-bridge {
   pointer-events: stroke;
@@ -683,6 +688,15 @@ p.src::before {
 .tree-svg .edge-bridge.is-selected {
   stroke-width: 3.25px;
   filter: drop-shadow(0 0 0.5px rgba(122, 69, 88, 0.55));
+}
+.tree-svg .edge-label-passes {
+  fill: #8f231e;
+  text-anchor: start;
+  font-weight: 600;
+  font-size: min(38px, max(12.5px, calc(12.5px / var(--tree-scale, 1))));
+}
+.is-transmission .tree-svg .edge-label-passes {
+  font-size: min(92px, max(12.5px, calc(12.5px / var(--tree-scale, 1))));
 }
 .tree-svg .edge-label-bridge.is-selected {
   fill: #5a2436;
@@ -1338,6 +1352,8 @@ body.is-lineage-tour #tree-drawer {
 .legend i.leg-line.trad { border-bottom-style: dashed; border-bottom-width: 2px; border-bottom-color: #a67c2a; }
 .legend i.leg-line.gen { border-bottom-style: dashed; border-bottom-color: #3d6b8a; }
 .legend i.leg-line.dotted { border-bottom-style: dotted; border-bottom-color: #1e3d6e; border-bottom-width: 2px; }
+.legend i.leg-line.leg-transmission { border-bottom: 4px solid #b0302a; }
+.legend i.leg-line.leg-reconnaissance { border-bottom: 3px dotted #b0302a; }
 .legend i.leg-line.leg-donation {
   border-bottom-style: solid;
   border-bottom-color: #4f6b3c;

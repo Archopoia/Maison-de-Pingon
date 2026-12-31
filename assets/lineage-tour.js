@@ -1,8 +1,12 @@
 (() => {
-  const btn = document.getElementById("btn-lineage-tour");
+  const TOURS = [
+    { btn: document.getElementById("btn-lineage-tour"), url: "data/lineage-tour.json", name: "Parcours de la lignée", mode: "line" },
+    { btn: document.getElementById("btn-transmission-tour"), url: "data/transmission-tour.json", name: "Parcours de la transmission", mode: "transmission" },
+  ].filter((tour) => tour.btn);
+  let current = TOURS[0];
   const app = document.querySelector(".tree-app");
   const viewport = document.getElementById("tree-viewport");
-  if (!btn || !app || !viewport) return;
+  if (!current || !app || !viewport) return;
 
   const AUTO_MS = 11000;
   const CAM_MS = 780;
@@ -84,10 +88,14 @@
   }
 
   async function loadTour() {
-    if (tourData) return tourData;
-    const res = await fetch("data/lineage-tour.json", { cache: "no-store" });
+    if (current.data) {
+      tourData = current.data;
+      return tourData;
+    }
+    const res = await fetch(current.url, { cache: "no-store" });
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
-    tourData = await res.json();
+    current.data = await res.json();
+    tourData = current.data;
     return tourData;
   }
 
@@ -744,12 +752,14 @@
   async function start() {
     try {
       buildUi();
+      overlay.setAttribute("aria-label", tr(current.name));
+      overlay.querySelector(".lineage-tour-kicker").textContent = tr(current.name);
       await loadTour();
       const t = await waitTree();
       if (!t) return;
       savedView = t.getView();
       savedLineMode = false;
-      t.setSpineLineMode(true);
+      t.setSpineLineMode(current.mode);
       // Let the tree reflow spine cards before camera work.
       await new Promise((r) => requestAnimationFrame(() => requestAnimationFrame(r)));
       await ensureTreeInView();
@@ -761,7 +771,7 @@
       overlay.hidden = false;
       document.body.classList.add("is-lineage-tour");
       app.classList.add("is-lineage-tour");
-      btn.setAttribute("aria-pressed", "true");
+      current.btn.setAttribute("aria-pressed", "true");
       await showStep(0, { animateFrom: false });
     } catch (err) {
       console.error(err);
@@ -796,7 +806,7 @@
     if (overlay) overlay.hidden = true;
     document.body.classList.remove("is-lineage-tour");
     app.classList.remove("is-lineage-tour");
-    btn.setAttribute("aria-pressed", "false");
+    current.btn.setAttribute("aria-pressed", "false");
     const t = tree();
     if (t) {
       t.cancelPanAnim();
@@ -844,9 +854,16 @@
     }
   }
 
-  btn.addEventListener("click", () => {
-    if (active) stop();
-    else start();
+  TOURS.forEach((tour) => {
+    tour.btn.addEventListener("click", () => {
+      const same = tour === current;
+      if (active) {
+        stop();
+        if (same) return;
+      }
+      current = tour;
+      start();
+    });
   });
   /* Space in capture so it wins over focused buttons; other keys bubble. */
   window.addEventListener("keydown", onKeyDown, true);
