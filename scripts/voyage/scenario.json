@@ -40,8 +40,8 @@
     "en": "About 443, the Burgundians are settled in Sapaudia, around Lake Geneva."
    },
    {
-    "fr": "À Begnins, les savants devinent un clan : les Binningi, les gens de Bino.",
-    "en": "At Begnins, scholars make out a clan: the Binningi, the people of Bino."
+    "fr": "À Begnins, les historiens devinent un clan : les Binningi, les gens de Bino.",
+    "en": "At Begnins, historians make out a clan: the Binningi, the people of Bino."
    },
    {
     "fr": "Bingo, Pingo, Pingon ? Peut-être. Aucune source ne l’établit.",
@@ -284,8 +284,8 @@
     "en": "Guillaume Alaman gives the Templars the church and village of Bégon."
    },
    {
-    "fr": "Un savant traduira ce nom en latin : « Piconum, Pigo ».",
-    "en": "A scholar will put this name into Latin as “Piconum, Pigo”."
+    "fr": "Un historien traduira ce nom en latin : « Piconum, Pigo ».",
+    "en": "A historian will put this name into Latin as “Piconum, Pigo”."
    },
    {
     "fr": "Des noms, des lieux, des échos. Puis vient Aix, et l’histoire commence.",
@@ -1462,7 +1462,7 @@
    "name": "Emmanuel-Philibert de Pingon",
    "age": "adulte",
    "sex": "m",
-   "dress": "scholar and councillor: black doublet, short black cape, small white ruff, notebook, trimmed beard",
+   "dress": "historian and councillor: black doublet, short black cape, small white ruff, notebook, trimmed beard",
    "mount": "cheval"
   },
   "others": [
@@ -1497,6 +1497,58 @@
    }
   ],
   "source": "data/family.json : emmanuel-philibert (Hic vita mea, arrêt de 1779, p. 45-46)",
+  "certainty": "sûr"
+ },
+ {
+  "id": "nostradamus-1560",
+  "year": "février 1560",
+  "yearEn": "February 1560",
+  "place": "Aix, à l’hôtellerie",
+  "placeEn": "Aix, at the inn",
+  "walker": {
+   "id": "emmanuel-philibert",
+   "name": "Emmanuel-Philibert de Pingon",
+   "age": "adulte",
+   "sex": "m",
+   "dress": "historian and councillor: black doublet, short black cape, small white ruff, notebook, trimmed beard",
+   "mount": "pied"
+  },
+  "others": [
+   {
+    "id": null,
+    "name": "Michel Nostradamus",
+    "age": "vieux",
+    "sex": "m",
+    "dress": "doctor’s long dark green gown, square cap, long beard",
+    "role": "judges him on the spot"
+   },
+   {
+    "id": null,
+    "name": "l’hôte",
+    "age": "adulte",
+    "sex": "m",
+    "dress": "shirt and leather waistcoat",
+    "role": "welcomes the traveller"
+   }
+  ],
+  "action": "He enters the inn; Nostradamus looks at him, points upward, and foretells a wife, a middling fortune and a greater prince.",
+  "set": "The room of an inn at night: hearth, table, almanac and candle.",
+  "travel": "From the church to the inn, in the same town.",
+  "lines": [
+   {
+    "fr": "À l’hôtellerie, le hasard lui fait croiser Michel Nostradamus.",
+    "en": "At the inn, chance brings him face to face with Michel Nostradamus."
+   },
+   {
+    "fr": "« Tu songes à prendre femme. Tu en auras une très féconde. »",
+    "en": "“You are thinking of taking a wife. You will have a most fruitful one.”"
+   },
+   {
+    "fr": "Deux mois plus tard, il se marie. Ils auront neuf enfants.",
+    "en": "Two months later, he marries. They will have nine children."
+   }
+  ],
+  "source": "Hic vita mea, arrêt de 1779, p. 45 ; pieces/sources/nostradamus-annecy-2026-12-31.md",
   "certainty": "sûr"
  },
  {
@@ -2008,8 +2060,8 @@
   "travel": "The feather drifts east; he follows it down to the Rhône, across, and up to Annecy.",
   "lines": [
    {
-    "fr": "Antoine-François fait tourner une clouterie sur le Thiou.",
-    "en": "Antoine-François runs a nail works on the Thiou."
+    "fr": "Antoine-François fait tourner une fabrique sur le Thiou.",
+    "en": "Antoine-François runs a factory on the Thiou."
    },
    {
     "fr": "L’eau frappe le fer, et le couvent réclame sa rivière.",

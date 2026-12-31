@@ -312,7 +312,7 @@ for q in ROOT.glob("*.html"):
     if '<div class="frise"' not in t: continue
     u = re.sub(r'<script src="assets/mosaique\.js[^\n]*\n', "", t)
     u = re.sub(r"<body[^>]*>\n", lambda m: m[0] + MOSA, u, count=1)
-    u = re.sub(r'data-frise="\d+"', 'data-frise="5"', u)
+    u = re.sub(r'data-frise="\d+"', 'data-frise="6"', u)
     u = re.sub(r"assets/frise\.js\?v=\d+", "assets/frise.js?v=4", u)
     assert MOSA in u, q.name
     q.write_text(u)
