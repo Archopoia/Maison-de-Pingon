@@ -32,5 +32,4 @@ Images JPEG, 100 dpi, en gris : `small/{preuves,m21,m22,gene}/`.
 
 - Transcriptions Folia : référencées ci-dessus (`transcriptions/` dans le store Folia d’origine - à réimporter si absentes du dépôt). Aperçus JPEG dans `pieces/guichenon/`.
 - [`Monographie-Maison-de-Pingon.md`](./Monographie-Maison-de-Pingon.md). Synthèse **exhaustive** (restaurée).
-- - Notes ANF / filiation : `pieces/sources/dossier-anf-pingon.md` (**agent-only**, non lié depuis les pages).
 - [`AGENTS.md`](./AGENTS.md). Conventions agents.

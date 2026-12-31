@@ -7,7 +7,6 @@
 - `../vieu-1725-note.md`
 - `../chaine-agnatique-etat-2026-12-02.md`
 - `../methode-pont-agnatique.md`
-- `../dossier-anf-pingon.md`
 - `../dig-agnatique-online-2026-12-03.md`
 
 ## Parallèles & densification (Aix, Malte, Italie)

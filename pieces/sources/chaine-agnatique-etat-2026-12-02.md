@@ -12,7 +12,7 @@ Relu sur les pièces déjà dans le dossier. Maison continue Aix → Aranc → b
 
 L’arrêt de Turin du 19 janvier 1779 suit la postérité de François d’Aranc vers **Dôle** et confirme la souche aixoise. Les preuves de Malte (1548–1549) et l’arrêt portent la maison titrée. Les minutes Rivat / Barbier / 1E2328 restent à ouvrir en salle pour le bout villageois.
 
-Chemin ANF (agent) : filiation mâle jusqu’à un auteur muni d’un acte récognitif — voir `dossier-anf-pingon.md`. Particule 1789 et rectification Belley 1906 sont déjà au dossier.
+Chemin ANF (agent) : filiation mâle jusqu’à un auteur muni d’un acte récognitif. Particule 1789 et rectification Belley 1906 sont déjà au dossier.
 
 ## Inventaire imprimé, relu le 2 décembre 2026
 

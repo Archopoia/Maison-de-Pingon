@@ -76,7 +76,6 @@ The house line the site follows is Aix → Aranc → bras savoisien → cadette 
 | `REGLE-ARCHIVES.md` | Permanent archive rule |
 | `branches.html` | Redirect → `monographie.html` (page retired; content lives in Histoire / Arbre) |
 | `data/family.json` | Source of truth for people |
-| `pieces/sources/dossier-anf-pingon.md` | **Agent-only** - chemin ANF / filiation (not linked on public pages) |
 | `Monographie-Maison-de-Pingon.md` | Long-form synthesis (keep exhaustive) |
 | `pieces/aesthetics/` | Heraldic / aesthetic captures |
 
@@ -84,10 +83,11 @@ The house line the site follows is Aix → Aranc → bras savoisien → cadette 
 ## Agent-only research (not public UI)
 
 Keep ANF / pont-agnatique / filiation-bridge materials under `pieces/sources/` only:
-- `dossier-anf-pingon.md`
 - `methode-pont-agnatique.md`
 - `chaine-agnatique-etat-*.md`
 - `dig-agnatique-*.md`
+
+The ANF working file was withdrawn on 31 December 2026 at the owner's request and is kept privately. Do not restore it to this public repository.
 
 Also keep research **méthode** corpus agent-only:
 - `pieces/method/` (guide / catalogue captures)
