@@ -2,6 +2,22 @@
 
 Neuf films prévus, dans l’ordre du temps : `henry` (he), `consul` (cs), `chancelier` (gu), `chemin` (ch), `rhodes` (rh), `maisonforte` (mf), `pavie` (pa), `refuge` (ga), `belley` (be). Deux planches par film, quatre cases par planche, 1536 × 1024. La planche `heA` est faite (`planches/heA.jpg`). Chaque demande commence par l’en-tête commun.
 
+## Où les poser, et ce que dit la source
+
+| Film | Ancre dans l'Histoire | Récit |
+|------|-----------------------|-------|
+| `henry` | `#antiquite` | Henry, chevalier et citoyen d'Aix en 1225 ; contrat avec Catherine d'Oraison, 23 juillet 1239 ; quatre fils et une fille ; testament d'octobre 1253 (mémoire de Cusy, H 97, 27-23) |
+| `consul` | `#antiquite` | Pierre, syndic d'Aix le 24 septembre 1256 pour les franchises, avec Charles d'Anjou et Béatrix ; encore premier syndic en 1265. Il n'est pas parmi les fils nommés d'Henry |
+| `chancelier` | `#antiquite` | Guillaume, que la maison dit chancelier du roi de Bohême : tradition, à dire comme telle |
+| `chemin` | `#antiquite` ou `#medieval` | Bermond à Equessery, 23 juillet 1332 ; vente de Germi, 9 janvier 1337 ; Pierre « venu de Provence » |
+| `rhodes` | `#antiquite` | Amad, chevalier de Rhodes, mort en 1463 ; vérifier sa notice avant d'écrire les lignes |
+| `maisonforte` | `#louis-et-pierre` | Pierre, secrétaire des ducs, et Louis Ier, qui bâtit la maison-forte |
+| `pavie` | `#savoie` | Antoine à Pavie, 1525 ; vérifier sa notice |
+| `refuge` | après `#prangin-xviiie` | Gaspard, chanoine-comte de Lyon, quitte Lyon en décembre 1790 ; vérifier sa notice |
+| `belley` | `#belley-1906` | L'abbé Jean Julien et le jugement de Belley, 9 mai 1906 |
+
+Avant de poser un film : relire la notice de la personne dans `data/family.json`, effacer toute fleur de lis (la bannière de `heA`, à droite de la salle voûtée, en porte), et mettre à jour le compte « douze films » (français, anglais, AGENTS.md).
+
 ## En-tête commun
 
 A sheet of exactly FOUR separate drawings in a strict grid of 2 columns by 2 rows, each a wide landscape vignette, separated by broad empty bands of plain warm beige paper (#d7c5b2). No frames, no lines between drawings, no text, no numbers. In each row, the RIGHT drawing is exactly the same scene as the LEFT one a moment later: identical framing, identical background, only the people have moved.
