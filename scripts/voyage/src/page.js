@@ -2,6 +2,7 @@
 import { Voyage } from './voyage.js';
 import { Genealogie } from './genealogie.js';
 import { Carte } from './carte.js';
+import { annee, TEXTES, TITRE } from './monde.js';
 const en = window.PingonLang?.lang === 'en', L = en ? 1 : 0, $ = s => document.querySelector(s), corps = document.body;
 const cv = $('#toile'), an = $('#an'), lieu = $('#lieu'), ligne = $('#ligne'), BASE = 'assets/voyage/', V = '?v=1';
 const calme = matchMedia('(prefers-reduced-motion: reduce)').matches, borne = (a, b, x) => Math.min(b, Math.max(a, x));
@@ -23,6 +24,7 @@ document.addEventListener('fullscreenchange', () => { const f = !!document.fulls
 // ---- l'année et la ligne
 let aT = '', lT = null, fondu = 0;
 function ecris(t) {
+  const tf = t - v.recul; corps.classList.toggle('recul', tf > 1); if (tf > 1) return ecrisFin(tf);
   const i = v.ou(t), r = v.S[i], s = r.s, tl = t - r.a, d = r.b - r.a; let a, p = '', n = r.annee;
   if (tl < -1.1 && i > 0) { const q = v.S[i - 1], x0 = q.b + .7, x1 = r.a - 1.1, u = borne(0, 1, (t - x0) / (x1 - x0)), e = u * u * (3 - 2 * u); n = Math.round(q.annee + (n - q.annee) * e); a = String(n); }
   else if (tl > d + .7 && i < v.S.length - 1) { const q = v.S[i + 1], x0 = r.b + .7, x1 = q.a - 1.1, u = borne(0, 1, (t - x0) / (x1 - x0)), e = u * u * (3 - 2 * u); n = Math.round(r.annee + (q.annee - r.annee) * e); a = String(n); }
@@ -30,6 +32,11 @@ function ecris(t) {
   if (a !== aT) { an.textContent = aT = a; an.classList.toggle('mots', !/^\d+$/.test(a)); } if (lieu.textContent !== p && p) lieu.textContent = p; lieu.classList.toggle('la', !!p);
   const D = -2.0, F = d + 1.6, m = s.t.length, k = Math.floor((tl - D) / (F - D) * m), u = ((tl - D) / (F - D) * m) % 1, seg = (F - D) / m, ici = k >= 0 && (k < m || i === v.S.length - 1) ? s.t[Math.min(k, m - 1)][L] : ''; const bout = i === v.S.length - 1 && k >= m - 1; const la = ici && (bout || (u * seg > .12 && (1 - u) * seg > .45));
   if (ici && ici !== lT) { ligne.textContent = lT = ici; } ligne.classList.toggle('la', !!la); return n;
+}
+// ---- le dernier recul : l'année remonte de rang en rang, puis tout le chemin d'un coup
+function ecrisFin(tf) {
+  const loin = tf > TITRE.t, a = loin ? TITRE.a : String(annee(tf)), p = loin ? TITRE.l[L] : ''; if (a !== aT) an.textContent = aT = a; an.classList.remove('mots'); if (p && lieu.textContent !== p) lieu.textContent = p; lieu.classList.toggle('la', !!p);
+  const x = TEXTES.find(q => tf >= q[0] && tf < q[1]); if (x && x[2][L] !== lT) ligne.textContent = lT = x[2][L]; ligne.classList.toggle('la', !!x); return 2026;
 }
 // ---- l'arbre des proches : il descend pendant la marche d'un moment à l'autre
 const arbre = new Genealogie($('#arbre')); let carte = null;
@@ -39,13 +46,12 @@ function descend(t) {
   if (t < r.a && i > 0) { j = i - 1; u = pas(j, i); } else if (t > r.b && i < v.S.length - 1) { k = i + 1; u = pas(i, k); }
   if (u >= 1) { j = k; u = 0; } arbre.dessine(id(j), id(k), u, cran); carte?.dessine(j, k, u, borne(0, 1, (t - r.a) / Math.max(1, r.b - r.a)), Math.floor(tt * 2.5));
 }
-// ---- la fin : la dernière image s'efface dans le blanc, puis on revient à la page d'où l'on était parti
-let bout = 0, parti = false; const CLE = 'voyage-depuis';
-try { const d = new URL(document.referrer); if (d.origin === location.origin && !/\/voyage(\.html)?$/.test(d.pathname)) sessionStorage.setItem(CLE, d.href); } catch { }
+// ---- la fin : le monde entier s'efface dans le blanc, puis l'histoire s'ouvre
+let bout = 0, parti = false;
 function fin(dt) {
-  if (parti) return 0; const la = !doigt && t > v.duree - .4 && but > v.duree - .4; bout = la ? bout + dt : 0; corps.classList.toggle('fini', bout > 3.2);
-  if (bout > 7.2) { parti = true; history.replaceState(null, '', location.pathname + location.search); let d = null; try { d = sessionStorage.getItem(CLE); sessionStorage.removeItem(CLE); } catch { } if (d && d === document.referrer && history.length > 1) history.back(); else location.href = d || $('#maison').href; }
-  return borne(0, 1, (bout - 3.2) / 3.6);
+  if (parti) return 0; const la = !doigt && t > v.duree - .4 && but > v.duree - .4; bout = la ? bout + dt : 0; corps.classList.toggle('fini', bout > 1.6);
+  if (bout > 5.4) { parti = true; history.replaceState(null, '', location.pathname + location.search); location.href = $('#maison').href; }
+  return borne(0, 1, (bout - 1.6) / 3.6);
 }
 addEventListener('pageshow', e => { if (e.persisted && parti) location.reload(); });
 // ---- marche : la page ne défile pas ; la molette, le doigt et les touches déplacent le temps du voyage
@@ -59,10 +65,10 @@ for (const e of ['pointerup', 'pointercancel']) addEventListener(e, x => { if (!
 let hq = 1, px = 1, somme = 0, compte = 0; const PX = 2.0e6;
 function taille() { const w = innerWidth, h = cv.clientHeight || innerHeight; const d = Math.min(devicePixelRatio || 1, 2, Math.sqrt(PX * px / (w * h))); v.taille(w, h, d); }
 function change() { taille(); arbre.taille(innerWidth, innerHeight); if (carte) carte.taille(); }
-function mesure(ms) { somme += Math.min(ms, 220); if (++compte < 45) return; const m = somme / compte; somme = compte = 0; if (m > 44 && (px > .3 || hq > .4)) { if (px > .55) px *= .75; else if (hq > .4) { hq *= .72; v.allege(hq); } else px *= .75; taille(); } }
-let av = 0, blanc = 0;
+function mesure(ms) { somme += Math.min(ms, 220); if (++compte < 45) return; const m = somme / compte; somme = compte = 0; if (lim < 30 && m > 21) { lim = 30; return; } if (m > 44 && (px > .3 || hq > .4)) { if (px > .55) px *= .75; else if (hq > .4) { hq *= .72; v.allege(hq); } else px *= .75; taille(); } }
+let av = 0, blanc = 0, lim = 12; // soixante images par seconde si la machine suit, sinon trente bien régulières
 function image(n) {
-  requestAnimationFrame(image); const ec = n - dernier; if (ec < 30) return; const dt = Math.min(.25, ec / 1000); dernier = n; if (document.hidden) return; tt += dt;
+  requestAnimationFrame(image); const ec = n - dernier; if (ec < lim) return; const dt = Math.min(.25, ec / 1000); dernier = n; if (document.hidden) return; tt += dt;
   if (!doigt && Math.abs(vit) > .15) { pousse(vit * dt); vit *= Math.exp(-dt * 2.6); }
   if ((doigt && bouge) || n - main < 1700 || calme) { av = 0; const e = but - t; if (Math.abs(e) > 40) t = but; else t += e * (1 - Math.exp(-dt * 6)); }
   else { if (av === 0) but = t; av = Math.min(1, av + dt / .8); if (v.pret(t)) t = but = Math.min(v.duree - .05, t + dt * av); }

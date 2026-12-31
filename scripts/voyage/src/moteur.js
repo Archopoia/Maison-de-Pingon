@@ -2,7 +2,6 @@
 // accrochés aux surfaces, sur un fond d'estompe et de papier blanc.
 import * as T from 'three';
 export { T };
-const NB = 20;
 const BRUIT = `
 float h1(float n){return fract(sin(n*91.345)*47453.5453);}
 float h2(vec2 p){p=fract(p*vec2(.1031,.1030));p+=dot(p,p.yx+33.33);return fract((p.x+p.y)*p.x);}
@@ -10,7 +9,7 @@ float vn(vec2 p){vec2 i=floor(p),f=fract(p);f=f*f*(3.-2.*f);return mix(mix(h2(i)
 float fb(vec2 p){return vn(p)*.55+vn(p*2.1+7.)*.3+vn(p*4.3+3.)*.15;}`;
 const PEAU = `
 #ifdef PEAU
-in vec4 skinIndex;in vec4 skinWeight;uniform mat4 os[${NB}];
+in vec4 skinIndex;in vec4 skinWeight;uniform mat4 os[PEAU];
 mat4 peau(){return os[int(skinIndex.x)]*skinWeight.x+os[int(skinIndex.y)]*skinWeight.y+os[int(skinIndex.z)]*skinWeight.z+os[int(skinIndex.w)]*skinWeight.w;}
 #endif
 uniform float temps;uniform float vent;
@@ -19,7 +18,7 @@ export const commun = {
   temps: { value: 0 }, vent: { value: 1 }, soleil: { value: new T.Vector3(-.5, .8, .45).normalize() },
   ombreM: { value: new T.Matrix4() }, ombreT: { value: null }, brume: { value: new T.Vector3(40, 190, 1) },
   jour: { value: new T.Color(1.04, 1.02, .97) }, ombreC: { value: new T.Color(.56, .55, .74) }, papier: { value: new T.Color(1, 1, 1) },
-  foyer: { value: new T.Vector3() }, sat: { value: .86 }, nuit: { value: 0 },
+  foyer: { value: new T.Vector3() }, sat: { value: .86 }, loin: { value: 1 }, nuit: { value: 0 },
 };
 const VS = `
 in vec3 position;in vec3 normal;in vec4 color;uniform mat4 modelMatrix,viewMatrix,projectionMatrix;
@@ -33,11 +32,11 @@ p=modelMatrix*p;n=normalize(mat3(modelMatrix)*n);p.xyz=souffle(p.xyz,max(0.,colo
 vec4 v=viewMatrix*p;vZ=-v.z;vN=n;vW=p.xyz;vC=color;gl_Position=projectionMatrix*v;}`;
 const FS = `precision highp float;precision highp int;
 in vec3 vN,vW;in vec4 vC;in float vZ;layout(location=0) out vec4 o0;layout(location=1) out vec4 o1;
-uniform vec3 soleil,jour,ombreC,papier,brume,foyer;uniform mat4 ombreM,viewMatrix;uniform sampler2D ombreT;uniform float ident,encre,nuit,plat,sat;
+uniform vec3 soleil,jour,ombreC,papier,brume,foyer;uniform mat4 ombreM,viewMatrix;uniform sampler2D ombreT;uniform float ident,encre,nuit,plat,sat,loin;
 ${BRUIT}
 float ombre(vec3 w,vec3 n){vec4 s=ombreM*vec4(w+n*.06,1.);vec3 q=s.xyz*.5+.5;if(q.x<.0||q.x>1.||q.y<0.||q.y>1.||q.z>1.)return 1.;float r=0.;for(int i=0;i<4;i++){vec2 d=vec2(float(i&1)-.5,float(i>>1)-.5)*1.6/1024.;r+=step(q.z-.0018,texture(ombreT,q.xy+d).r);}return r*.25;}
 void main(){float nt=1.;if(encre<.995){nt=encre*1.25-fb(vW.xy*vec2(.5,.7)+vW.z*.31)*1.05;if(nt<0.)discard;nt=smoothstep(0.,.30,nt);}vec3 n=normalize(vN);if(!gl_FrontFacing)n=-n;
- float l=dot(n,soleil),s=ombre(vW,n);float k=smoothstep(-.45,.70,l)*mix(.40,1.,s);k=mix(k,.8,plat);k=mix(k,.80,smoothstep(12.,110.,vZ)*.74);
+ float l=dot(n,soleil),s=ombre(vW,n);float k=smoothstep(-.45,.70,l)*mix(.40,1.,s);k=mix(k,.8,plat);k=mix(k,.80,smoothstep(12.*loin,110.*loin,vZ)*.74);
  vec3 c=mix(vC.rgb,vec3(1.),.15);float g=fb(vW.xz*.35+vW.y*.4)-.5;c*=1.+g*.22;
  vec3 clair=c*jour*1.10+.08,sombre;clair/=max(1.,max(clair.r,max(clair.g,clair.b)));clair=mix(clair,papier,.10);sombre=c*ombreC*.94;
  sombre=mix(sombre,ombreC*.62,.18);if(vC.a<.45)sombre=mix(sombre,c*vec3(.93,.80,.76),.72);
@@ -57,9 +56,9 @@ void main(){float nt=1.;if(encre<.995){nt=encre*1.25-fb(vW.xy*vec2(.5,.7)+vW.z*.
  vec3 v=normalize(mat3(viewMatrix)*n);o1=vec4(v.xy,nt<.97||(vC.a>.545&&ident<.5)?-1.:ident,vZ);}`;
 const FSO = `precision highp float;out vec4 o;void main(){o=vec4(1.);}`;
 export function matiere(peau, ident = .2, o = {}) {
-  const d = peau ? { PEAU: 1 } : {};
+  const d = peau ? { PEAU: +peau === 1 ? 20 : +peau } : {};
   const u = { ...commun, ident: { value: ident }, encre: { value: 1 }, plat: { value: o.plat || 0 } };
-  if (peau) u.os = { value: Array.from({ length: NB }, () => new T.Matrix4()) };
+  if (peau) u.os = { value: Array.from({ length: d.PEAU }, () => new T.Matrix4()) };
   const m = new T.RawShaderMaterial({ glslVersion: T.GLSL3, vertexShader: VS, fragmentShader: FS, uniforms: u, defines: d, side: T.DoubleSide });
   m.ombre = new T.RawShaderMaterial({ glslVersion: T.GLSL3, vertexShader: VS, fragmentShader: FSO, uniforms: u, defines: d, side: T.DoubleSide });
   return m;
@@ -90,8 +89,8 @@ void main(){gl_Position=vec4(9.,9.,9.,1.);vId=0.;vDz=0.;vU=vec2(0.);vCo=vec4(0.)
  vec2 b=abs(a)*vec2(1.,.96);float bord=smoothstep(1.04,.66,max(b.x,b.y)+(fb(a*2.6+13.)-.5)*.5);
  d*=mix(.12,1.,bord);
  if(iV<-.05)d*=.42;float pc=s3;if(d<.02||clamp(d*1.5+.12,0.,1.)*mix(.25,1.,bord)<pc)return;
- float fr=floor(mod(cran+s*3.,3.));
- float ang=-.92+(s4-.5)*.42+(h1(s+fr)-.5)*.05;
+ float fc=mod(cran+s*3.,3.),fr=floor(fc),f2=mod(fr+1.,3.),fk=smoothstep(.0,1.,fc-fr);
+ float ang=-.92+(s4-.5)*.42+(mix(h1(s+fr),h1(s+f2),fk)-.5)*.05;
  vec3 t=cross(vn,vec3(0.,0.,1.));float tl=length(t.xy);
  if(kind<.5&&tl>.25){float at=atan(t.y,t.x);float dl=at-ang;dl-=3.14159*floor(dl/3.14159+.5);ang+=dl*smoothstep(.25,1.,tl)*.42;}
  if(kind>1.5&&kind<2.5)ang=1.57+(s4-.5)*.9;            // herbe
@@ -102,7 +101,7 @@ void main(){gl_Position=vec4(9.,9.,9.,1.);vId=0.;vDz=0.;vU=vec2(0.);vCo=vec4(0.)
  vec2 dir=vec2(cos(ang),sin(ang)),nor=vec2(-dir.y,dir.x);
  float courbe=(s3-.5)*.16*L*(1.-position.x*position.x*4.);
  vec2 o=dir*position.x*L+nor*(position.y*W+courbe);
- o+=(vec2(h1(s*5.+fr),h1(s*9.+fr))-.5)*1.1*pas;
+ o+=(mix(vec2(h1(s*5.+fr),h1(s*9.+fr)),vec2(h1(s*5.+f2),h1(s*9.+f2)),fk)-.5)*1.1*pas;
  vec3 k=c.rgb;
  float clairT=step(.9,h1(s*17.3))*step(.18,d);         // touches claires
  vec3 comp=vec3(k.b,k.r*.6+k.b*.4,k.r);                 // couleur rompue
@@ -141,14 +140,14 @@ export function traits(geo, M, n, graine = 1, peau = false) {
   const A = (nm, ar, s, no) => g.setAttribute(nm, new T.InstancedBufferAttribute(ar, s, no));
   A('iP', ip, 3); A('iN', inn, 3); A('iS', is, 4); A('iV', iv, 1); if (peau) { A('skinIndex', si, 4); A('skinWeight', sw, 4, true); }
   g.instanceCount = n;
-  const m = new T.RawShaderMaterial({ glslVersion: T.GLSL3, vertexShader: TV, fragmentShader: TF, defines: peau ? { PEAU: 1 } : {}, transparent: true, depthTest: false, depthWrite: false, side: T.DoubleSide,
+  const m = new T.RawShaderMaterial({ glslVersion: T.GLSL3, vertexShader: TV, fragmentShader: TF, defines: peau ? { PEAU: +peau === 1 ? 20 : +peau } : {}, transparent: true, depthTest: false, depthWrite: false, side: T.DoubleSide,
     uniforms: { ...commun, ...M.traitU, vie: { value: 1 }, force: { value: 1 }, ...(peau ? { os: null } : {}) } });
   const o = new T.Mesh(g, m); o.frustumCulled = false; o.layers.set(1); o.matrixAutoUpdate = false; return o;
 }
 // ---- Plein écran
 const PV = `in vec3 position;out vec2 uv;void main(){uv=position.xy*.5+.5;gl_Position=vec4(position,1.);}`;
 const FLOU = `precision highp float;in vec2 uv;out vec4 o;uniform sampler2D t;uniform vec2 d;void main(){vec4 s=vec4(0.);float w=0.;for(int i=-5;i<=5;i++){float k=exp(-float(i*i)*.09);vec4 c=texture(t,uv+d*float(i));s+=vec4(c.rgb*c.a,c.a)*k;w+=k;}o=vec4(s.a>0.?s.rgb/s.a:vec3(1.),s.a/w);}`;
-const FOND = `precision highp float;in vec2 uv;out vec4 o;uniform sampler2D refT,geoT,flouT,grainT;uniform vec2 ecran;uniform float cran,pas,contour,voile;uniform vec3 papier;uniform vec3 ciel;
+const FOND = `precision highp float;in vec2 uv;out vec4 o;uniform sampler2D refT,geoT,flouT,grainT;uniform vec2 ecran;uniform float cran,pas,contour,voile,loin;uniform vec3 papier;uniform vec3 ciel;
 ${BRUIT}
 vec4 geo(vec2 u){return textureLod(geoT,u,0.);}
 float bordure(vec2 u,vec2 e){vec4 c=geo(u),a=geo(u+vec2(e.x,0.)),b=geo(u-vec2(e.x,0.)),d=geo(u+vec2(0.,e.y)),f=geo(u-vec2(0.,e.y));
@@ -156,9 +155,9 @@ float bordure(vec2 u,vec2 e){vec4 c=geo(u),a=geo(u+vec2(e.x,0.)),b=geo(u-vec2(e.
  float dz=abs(a.w-b.w)+abs(d.w-f.w);float k=smoothstep(.025,.16,dz/z*.6);
  float nn=length(a.xy-b.xy)+length(d.xy-f.xy);float fig=step(.5,max(c.z,max(a.z,b.z)));k=max(k,smoothstep(.75,1.7,nn)*mix(.55,.8,fig));
  k=max(k,step(.02,abs(a.z-b.z)+abs(d.z-f.z))*.8);
- if(min(c.z,min(min(a.z,b.z),min(d.z,f.z)))<-.5)k*=.07;return k*mix(1.,.12,smoothstep(16.,75.,z))*mix(.55,1.,fig);}
+ if(min(c.z,min(min(a.z,b.z),min(d.z,f.z)))<-.5)k*=.07;return k*mix(1.,.12,smoothstep(16.*loin,75.*loin,z))*mix(.55,1.,fig);}
 void main(){vec2 px=1./ecran;vec2 a=uv*2.-1.;float g=texture(grainT,gl_FragCoord.xy/(256.*pas)).r;
- vec2 w=(vec2(vn(uv*ecran/(38.*pas)+cran*3.1),vn(uv*ecran/(38.*pas)+40.+cran*1.7))-.5);
+ vec2 w=(vec2(vn(uv*ecran/(38.*pas)+cran*.17),vn(uv*ecran/(38.*pas)+40.-cran*.13))-.5);
  vec4 net=texture(refT,uv+w*px*2.*pas),fl=texture(flouT,uv+w*px*12.*pas);vec4 gg=geo(uv);
  vec2 b=abs(a)*vec2(1.,.96);float bord=smoothstep(1.06,.62,max(b.x,b.y)+(fb(a*2.6+13.)-.5)*.55);
  float fig=step(.5,gg.z);
@@ -186,7 +185,7 @@ export class Moteur {
     this.traitU = { refT: { value: null }, geoT: { value: null }, grainT: { value: this.grain }, ecran: { value: new T.Vector2() }, cran: { value: 0 }, echelle: { value: 1 }, pas: { value: 1 } };
     const fs = (f, u) => new T.RawShaderMaterial({ glslVersion: T.GLSL3, vertexShader: PV, fragmentShader: f, uniforms: u, depthTest: false, depthWrite: false });
     this.mFlou = fs(FLOU, { t: { value: null }, d: { value: new T.Vector2() } });
-    this.mFond = fs(FOND, { ...this.traitU, papier: commun.papier, flouT: { value: null }, contour: { value: 1 }, voile: { value: 0 }, ciel: { value: new T.Color(.80, .87, .95) } });
+    this.mFond = fs(FOND, { ...this.traitU, papier: commun.papier, loin: commun.loin, flouT: { value: null }, contour: { value: 1 }, voile: { value: 0 }, ciel: { value: new T.Color(.80, .87, .95) } });
     this.q = new T.Mesh(new T.PlaneGeometry(2, 2), this.mFlou); this.q.frustumCulled = false; this.qs = new T.Scene(); this.qs.add(this.q); this.qc = new T.Camera();
   }
   taille(w, h, dpr) {
@@ -200,10 +199,10 @@ export class Moteur {
     this.mFond.uniforms.flouT.value = this.f2.texture;
   }
   passe(m, c) { this.q.material = m; this.r.setRenderTarget(c); this.r.render(this.qs, this.qc); }
-  dessine(t, foyer) {
-    const r = this.r, S = this.scene, c = this.cam; commun.temps.value = t; this.traitU.cran.value = Math.floor(t * 7) % 97;
+  dessine(t, foyer, demi = 26) {
+    const r = this.r, S = this.scene, c = this.cam; commun.temps.value = t; this.traitU.cran.value = (t * 1.6) % 3000;
     this.traitU.echelle.value = this.traitU.ecran.value.y / (2 * Math.tan(c.fov * Math.PI / 360));
-    commun.foyer.value.copy(foyer); const l = this.lum; l.position.copy(foyer).addScaledVector(commun.soleil.value, 80); l.lookAt(foyer); l.updateMatrixWorld(); l.updateProjectionMatrix();
+    commun.foyer.value.copy(foyer); const l = this.lum; if (l.right !== demi) { l.left = l.bottom = -demi; l.right = l.top = demi; l.far = 160 + (demi - 26) * 2.6; } l.position.copy(foyer).addScaledVector(commun.soleil.value, 80 + (demi - 26) * 1.3); l.lookAt(foyer); l.updateMatrixWorld(); l.updateProjectionMatrix();
     commun.ombreM.value.multiplyMatrices(l.projectionMatrix, l.matrixWorldInverse);
     const ms = []; S.traverseVisible(o => { if (o.isMesh && o.layers.mask === 1) ms.push(o); });
     c.layers.set(0); const ec = commun.ombreT.value; commun.ombreT.value = this.grain;

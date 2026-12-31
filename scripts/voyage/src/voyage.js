@@ -1,4 +1,5 @@
 // Le voyage : une seule marche, du Léman des Burgondes à aujourd'hui. Tout dépend du temps, donc on peut avancer et reculer.
+import { Monde, chargeFoule, vue, DUREE } from './monde.js';
 import { Moteur, T, commun, matiere, traits, hasard } from './moteur.js';
 import * as P from './personnages.js';
 import { Decor, C } from './decors.js';
@@ -90,9 +91,17 @@ class Acteur {
     return { x: x / n, z: z / n, d: d / n, v: (d1 - d0) / (2 * H), vn, r: tourA(0, ra / n), tr: Math.abs(r1 - r0) / (2 * H) };
   }
   W(a, b, e = .7) { return t => L(a - e, a + .05, t) * (1 - L(b - .05, b + e, t)); }
-  corps(t, tt) {
-    const s = this.s, h = this.h, w = this.w = this.ou(t), k0 = h.k * (s.h.taille || 1); this.t = t; const J = s.jeu || [];
-    let p = 1; if (this.c) { p = 0; if (s.descend) { const [a, b] = s.descend, D = 1.9; p = Math.min(borne((t - a) / D, 0, 1), borne((b - t) / D, 0, 1)); } } this.p = p; // 0 en selle, 1 à terre
+  // pieds plantés : on parcourt une fois toute la marche et l'on retient de combien chaque pied glisserait
+  appuis() {
+    if (!this.s.va || this.c) return; const n = 30, t0 = -9, t1 = (this.s.dur || this.sc.s.dur || 9) + 9, F = Math.ceil((t1 - t0) * n) + 1, A = new Float32Array(F * 6), E = [0, 1].map(() => ({ l: null, c: V(), p: null })); this.ap = null;
+    for (let f = 0; f < F; f++) { const t = t0 + f / n; this.pas(t, t); for (let j = 0; j < 2; j++) { const e = E[j], q = this.h.P[P.OS[j ? 'footR' : 'footL']], y = q.y, m = q.clone().multiplyScalar(this.s.h.taille || 1).applyAxisAngle(AY, this.w.r).add(V(this.w.x, 0, this.w.z)).setY(0), vx = e.p ? m.distanceTo(e.p) * n : 9; e.p = m; const bas = y < .125 * this.h.k;
+        if (bas && (e.l || vx < 1.1)) { if (!e.l) e.l = m.clone().add(e.c); e.c.copy(e.l).sub(m); if (e.c.length() > .20) e.l = null; } else e.l = null; if (!e.l) e.c.multiplyScalar(.80); A[f * 6 + j * 3] = e.c.x; A[f * 6 + j * 3 + 1] = e.l ? 1 : 0; A[f * 6 + j * 3 + 2] = e.c.z; } }
+    for (let j = 0; j < 6; j++) { const c = Float32Array.from({ length: F }, (_, f) => A[f * 6 + j]); for (let f = 0; f < F; f++) { let q = 0, w = 0; for (let d = -2; d <= 2; d++) { const k = [6, 4, 1][Math.abs(d)]; q += c[borne(f + d, 0, F - 1)] * k; w += k; } A[f * 6 + j] = q / w; } } this.ap = { A, F, t0, n };
+  }
+  prepare() { if (this.c) { if (!this.c.Q) this.c.marche(t => this.ou(t), -9, (this.s.dur || this.sc.s.dur || 9) + 9, this.id); } else if (this.s.va && !this.ap) this.appuis(); }
+  // la marche seule : mouvement relevé, repos vivant, pieds posés
+  pas(t, tt) {
+    const s = this.s, h = this.h, w = this.w = this.ou(t), k0 = h.k * (s.h.taille || 1), J = s.jeu || [], p = this.p ?? 1;
     const m = this.m = w.vn ? L(.05, .85, w.v / Math.min(1.2, w.vn)) : 0, sol = this.c ? (p > .97 ? 1 : 0) : 1, mm = m * sol, [rn, rt] = REPOS[this.id % 4];
     P.clip(rn, rt, undefined, this.S); let calme = 1 - mm;
     if (mm > .01) { const kc = L(1.9, 2.8, w.v); P.clip('marche', w.d / (1.33 * k0) + this.ph0, PAS.marche[0], this.S2); if (kc > .01) { P.clip('course', w.d / (3.2 * k0) + this.ph0, [1, 11], this.S3); P.mele(this.S2, this.S3, kc); } P.mele(this.S, this.S2, mm); }
@@ -100,11 +109,18 @@ class Acteur {
     for (const [a, b, n, q] of J) if (n[0] === '=') { const k = this.W(a, b)(t) * (1 - mm); if (k > .01) { P.clip(n.slice(1), Math.max(0, t - a) * (q?.v ?? 1) + (q?.t0 || 0), q?.boucle, this.S3); P.mele(this.S, this.S3, k); calme *= 1 - k; } }
     h.pose(this.S); const y0 = h.P[0].y;
     if (calme > .01) { // debout : les pieds restent posés, le poids passe doucement d'une jambe à l'autre, on respire
-      const f = tt + this.ph0 * 3, q = h.k, av = (this.id % 2 ? .05 : -.04), zh = h.P[0].z, cible = (g, x, z) => h.P[P.OS[g]].clone().lerp(V(x * q, .088 * q, zh + z * q), calme), fl = cible('footL', .105, -.03 + av), fr = cible('footR', -.105, -.03 - av); h.P[0].y = mixn(h.P[0].y, .932 * q, calme); h.P[0].x += .016 * Math.sin(f * .45) * calme; h.P[0].y -= (.006 + .004 * Math.sin(f * .9)) * calme; h.enfants(0); h.jambe('L', fl); h.jambe('R', fr);
-      h.tourne(1, qx(AX, (-.05 + .008 * Math.sin(f * 1.5)) * calme)); h.tourne(2, qx(AZ, -.018 * Math.sin(f * .45) * calme)); h.tourne(1, qx(AY, .05 * Math.sin(f * .31) * calme)); }
+      const f = tt + this.ph0 * 3, q = h.k, av = (this.id % 2 ? .045 : -.035), zh = h.P[0].z, cible = (g, x, z) => h.P[P.OS[g]].clone().lerp(V(x * q, .088 * q, zh + z * q), calme), fl = cible('footL', .105, .078 + av), fr = cible('footR', -.105, .078 - av); h.P[0].y = mixn(h.P[0].y, .9455 * q, calme); h.P[0].x += .016 * Math.sin(f * .45) * calme; h.P[0].y -= (.003 + .002 * Math.sin(f * .9)) * calme; h.enfants(0); h.jambe('L', fl); h.jambe('R', fr);
+      h.tourne(1, qx(AX, (-.03 + .008 * Math.sin(f * 1.5)) * calme)); h.tourne(2, qx(AZ, -.018 * Math.sin(f * .45) * calme)); h.tourne(1, qx(AY, .05 * Math.sin(f * .31) * calme)); for (const [o, a, d] of [['armL', .045, 0], ['armR', .045, 1.9], ['foreL', .07, .8], ['foreR', .07, 2.6], ['handL', .10, 1.3], ['handR', .10, 3.4]]) h.tourne(P.OS[o], qx(AX, a * (Math.sin(f * .53 + d) + .5 * Math.sin(f * 1.17 + d * 2)) * calme)); h.tourne(4, qx(AY, .05 * Math.sin(f * .43 + 1) * calme)); }
+    if (this.ap) { const a = this.ap, f = borne((t - a.t0) * a.n, 0, a.F - 1.001), i = Math.floor(f), u = f - i, g = j => a.A[i * 6 + j] + (a.A[i * 6 + 6 + j] - a.A[i * 6 + j]) * u, T_ = s.h.taille || 1; for (let j = 0; j < 2; j++) { const d = V(g(j * 3), 0, g(j * 3 + 2)); if (d.lengthSq() < 1e-6) continue; d.applyAxisAngle(AY, -w.r).divideScalar(T_); const S = j ? 'R' : 'L', q = h.G[P.OS['foot' + S]].clone(); h.jambe(S, h.P[P.OS['foot' + S]].clone().add(d), 1, V(0, .1, 1).applyQuaternion(h.G[P.OS['thigh' + S]]).setY(.1)); h.G[P.OS['foot' + S]].copy(q); } }
+    return y0;
+  }
+  corps(t, tt) {
+    this.prepare(); const s = this.s, h = this.h, w = this.w = this.ou(t); this.t = t; const J = s.jeu || [];
+    let p = 1; if (this.c) { p = 0; if (s.descend) { const [a, b] = s.descend, D = 1.9; p = Math.min(borne((t - a) / D, 0, 1), borne((b - t) / D, 0, 1)); } } this.p = p; // 0 en selle, 1 à terre
+    const y0 = this.pas(t, tt);
     // bas du corps
     for (const [a, b, n, q0] of J) if (BAS[n]) { const k = this.W(a, b, 1)(t); if (k < .01) continue; const B = BAS[n](h, q0), q = h.k; const dy = (B.y * (q0?.abs ? 1 : q) - h.P[0].y) * k; h.P[0].y += dy; h.enfants(0); h.tourne(1, qx(AX, .35 * Math.sin(k * PI) * .6)); h.jambe('L', B.l[0].clone().multiplyScalar(q), k, B.l[1]); h.jambe('R', B.r[0].clone().multiplyScalar(q), k, B.r[1]); if (n === 'assis' || n === 'lit2') { h.bras('L', V(.11, B.y + .13, .28).multiplyScalar(q), k * .85); h.bras('R', V(-.11, B.y + .13, .26).multiplyScalar(q), k * .85); } }
-    let bob = 0; if (this.c) { const al = s.allure ?? (w.vn > 4.6 ? 3 : w.vn > 3.3 ? 2 : 1), pas = al >= 3 ? 3.4 : al >= 2 ? 2.4 : 1.75; this.c.allure(w.d / pas, al * L(.03, .8, w.v / (w.vn || 1)), tt); this.c.o.position.set(w.x, 0, w.z); this.c.o.rotation.y = w.r; bob = this.c.haut; }
+    let bob = 0; if (this.c) { this.c.joue(t); this.c.o.position.set(w.x, 0, w.z); this.c.o.rotation.y = w.r; bob = this.c.haut; }
     const co = s.cote || 1, dx = this.c ? .78 * L(.30, .86, p) : 0;
     if (p < 1) { // en selle, monter, descendre
       const pl = [h.P[P.OS.footL].clone(), h.P[P.OS.footR].clone()], near = co > 0 ? 'L' : 'R', loin = co > 0 ? 'R' : 'L', cx = -co * dx, py = h.P[0].y; h.P[0].y = mixn(SELLE + .04 + bob, py, L(.42, .98, p)) + .16 * Math.sin(borne(p / .7, 0, 1) * PI); h.P[0].z -= .0; h.enfants(0); h.tourne(1, qx(AX, .06 + .34 * Math.sin(p * PI)));
@@ -137,7 +153,7 @@ class Scene {
   constructor(i, s, o) { this.i = i; this.s = s; this.po = o; this.o = new T.Group(); this.A = {}; this.ob = []; this.fait = 0; this.pret = false; }
   *batir() {
     const s = this.s, o = this.po; const d = this.d = new Decor(this.i + 2); d.dc = s.dist || 14; d.pre = this.pv; d.sui = this.nx; s.decor(d); this.contourne(d.obs); yield; this.o.add(d.fini(o, s.traits || 62000)); yield;
-    let id = this.i * 3; for (const [n, a] of Object.entries({ moi: s.moi, ...s.gens })) { this.A[n] = new Acteur(a, this, o, id++); yield; }
+    let id = this.i * 3; for (const [n, a] of Object.entries({ moi: s.moi, ...s.gens })) { this.A[n] = new Acteur(a, this, o, id++); yield; this.A[n].prepare(); yield; }
     for (const q of s.objets || []) { const { g, d } = objet(q.t, o, q.c); this.o.add(g); this.ob.push({ ...q, g, d }); } this.liens(); this.mob = []; for (const m of s.mob || []) { const e = new Decor(this.i * 7 + this.mob.length); e.dc = 22; m.f(e); const g = new T.Group(); g.add(e.fini(o, 5000)); this.o.add(g); this.mob.push({ e, g, a: m.a }); yield; } this.o.position.x = this.X; this.allege(o.hq); this.pret = true;
   }
   // le chemin de celui qu'on suit passe devant (ou derrière) les gens et les meubles, jamais au travers
@@ -202,7 +218,7 @@ export class Voyage {
     this.m = new Moteur(cv); this.base = base; this.o = { traitU: this.m.traitU, hq: 1 }; this.sc = new Map(); this.p = {}; this.t = 0;
     let T0 = 0, X = 0; this.S = SCENES.map((s, i) => { const din = s.din ?? (s.moi.mont ? 13 : 5.6), dout = s.dout ?? (s.moi.mont ? 11 : 5.2), v = s.moi.mont ? (s.v || 3.0) : 1.36; X += din; const r = { s, i, T0, X, din, dout, a: T0 + din / v, b: T0 + din / v + (s.dur || 9), v }; T0 = r.fin = r.b + dout / v; X += dout; r.annee = s.n;
       const w = s.moi, mk = s.marque || [0, 0], act = s.dur || 9; w.va = [[-din / v, -din, 0], [0, mk[0], mk[1], w.r ?? 0], ...(w.route || [[act, mk[0], mk[1], w.r ?? 0]]), dout < 1 ? [act + 3, mk[0], mk[1], w.r ?? 0] : [act + dout / v, dout, 0]]; return r; });
-    this.duree = T0; for (const n in TYPES) { this.p[n] = new Poudre(n, this.o); this.m.scene.add(this.p[n].m); }
+    this.recul = T0 - .01; this.duree = T0 + DUREE; for (const n in TYPES) { this.p[n] = new Poudre(n, this.o); this.m.scene.add(this.p[n].m); }
     this.file = []; this.A = null; this.cam = { c: V(), l: V() }; this.hq = 1;
   }
   async charge() { await P.charge(this.base); }
@@ -212,7 +228,7 @@ export class Voyage {
   // une image
   image(t, tt, ms = 7) {
     t = Math.max(0, Math.min(this.duree - .01, t)); const i = this.ou(t), r = this.S[i], tl = t - r.a; const cur = this.scene(i, true); const D = 1.25;
-    const e = Math.min(1, (t - r.T0) / D), f = Math.min(1, (r.fin - t) / D); const vois = t - r.T0 < D && i > 0 ? i - 1 : r.fin - t < D * 1.0 && i < this.S.length - 1 ? i + 1 : null;
+    const e = Math.min(1, (t - r.T0) / D), f = i === this.S.length - 1 ? 1 : Math.min(1, (r.fin - t) / D), tf = t - this.recul; const vois = t - r.T0 < D && i > 0 ? i - 1 : r.fin - t < D * 1.0 && i < this.S.length - 1 ? i + 1 : null;
     for (const [j, q] of this.sc) { if (Math.abs(j - i) > 1) { q.jette(); this.sc.delete(j); } else if (j !== i && j !== vois) q.o.visible = false; }
     const u = .5 + .5 * e, w = .5 + .5 * f; const k = i > 0 ? L(.0, 1, u) : L(0, 1, (t - r.T0) / 2.5), kb = Math.min(k, i < this.S.length - 1 ? L(0, 1, w) : 1); const amb = this.lum(r.s); let A = amb;
     const kmix = Math.min(i > 0 ? u : 1, i < this.S.length - 1 ? w : 1);
@@ -223,18 +239,25 @@ export class Voyage {
     const n0 = performance.now(); for (const j of [i + 1, i - 1]) { const q = this.scene(j); while (q && !q.pret && performance.now() - n0 < ms) q.g.next(); }
     // caméra
     const cz = (rr, tl) => { const s = rr.s, c = s.cam || {}, a = L(-1.6, 1.4, tl) * (1 - L(s.dur || 9, (s.dur || 9) + 1.8, tl)), an = this.scene(rr.i, true).A.moi, xm = an.ou(tl), sens = rr.i % 2 ? 1 : -1; const g = (n, d0, d1) => mixn(s.int ? (c[n + '0'] ?? (n === 'd' ? 8.6 : d0)) : (c[n + '0'] ?? d0), c[n] ?? d1, a); const mont = s.moi.mont ? 1 : 0; const act = s.dur || 9, q = Math.max(0, Math.min(1, tl / act)); return { x: mixn(rr.X + xm.x + .9, rr.X + (c.x ?? (s.marque?.[0] || 0) + .6), a), z: mixn(0, c.z ?? 0, a), d: g('d', 12.5 + mont * 2.5, s.int ? 6.6 : 8.4) * (1 - .07 * q), h: g('h', 2.0 + mont * .3, s.int ? 1.75 : 1.8), y: g('y', s.int ? 1.35 : 1.75 + mont * .45, 1.3), a: g('a', .10 * sens, .20 * sens) + sens * .07 * (q - .5), f: g('f', 30, 30) }; };
-    let c = cz(r, tl); if (vois !== null) { const d = cz(this.S[vois], t - this.S[vois].a), q = L(0, 1, 1 - kmix); for (const n in c) c[n] = mixn(c[n], d[n], q); }
+    let c = cz(r, Math.min(tl, this.recul - r.a)); if (vois !== null) { const d = cz(this.S[vois], t - this.S[vois].a), q = L(0, 1, 1 - kmix); for (const n in c) c[n] = mixn(c[n], d[n], q); }
     if (this.portrait) { c.d *= 1.2; c.f = 40; c.y -= .55; c.h -= .1; }
     const K = this.m.cam; K.fov = c.f; const fl = Math.sin(tt * .21) * .06; K.position.set(c.x + Math.sin(c.a) * c.d + fl, c.h + Math.sin(tt * .17) * .03, c.z + Math.cos(c.a) * c.d); K.lookAt(c.x, c.y, c.z); K.updateProjectionMatrix(); K.updateMatrixWorld();
-    this.m.dessine(tt, V(c.x, 0, c.z)); return { i, tl, r, kmix, vois };
+    if (tf > 0) return this.fin(tf, tt, r, c, A); if (this.mo) this.mo.o.visible = false; commun.loin.value = 1; this.m.dessine(tt, V(c.x, 0, c.z)); return { i, tl, r, kmix, vois };
+  }
+  // le monde entier, derrière les vivants
+  monde(ms = 5) { const m = this.mo ||= new Monde(this.o, this.m); if (!m.o.parent) { m.o.position.x = this.S[this.S.length - 1].X; this.m.scene.add(m.o); } const n0 = performance.now(); while (!m.pret && performance.now() - n0 < ms) if (m.g.next().value === 'attend') break; return m; }
+  fin(tf, tt, r, c, A) {
+    const m = this.monde(0), K = this.m.cam, a = vue(0), b = vue(tf), k = L(0, 4.5, tf), u = L(22, 35, tf), po = this.portrait ? 1 : 0, X = r.X; const o = [c.z, c.y, c.d, c.h, c.f, c.x - X], q = b.map((v, i) => mixn(o[i] + v - a[i], v, k)); if (po) { q[2] *= 1 + .55 * u; q[3] *= 1 + .5 * u; q[4] += 6 * k * (1 - u); }
+    const an = c.a * (1 - k) + .05 * Math.sin(tf * .16) * k * (1 - u); K.fov = q[4]; K.position.set(X + q[5] + Math.sin(an) * q[2] + Math.sin(tt * .21) * .06, q[3], q[0] + Math.cos(an) * q[2]); K.lookAt(X + q[5], q[1], q[0]); K.updateProjectionMatrix(); K.updateMatrixWorld();
+    m.joue(tf, tt, K); commun.soleil.value.set(mixn(A.soleil[0], -.62, k), mixn(A.soleil[1], .82, k), mixn(A.soleil[2], .55, k)).normalize(); const e = q[2] / 9; commun.loin.value = Math.max(1, e * 1.05); commun.brume.value.set(mixn(A.brume[0], 170, k * .4 + u * .6), mixn(A.brume[1], 620, k * .4 + u * .6), 1); this.m.dessine(tt, V(X, 0, q[0] - 4 * u), 26 + 60 * u + 8 * k); return { i: r.i, tl: 0, r, kmix: 1, vois: null };
   }
   lum(s) { const a = { ...AMBIANCES.jour, ...AMBIANCES[s.lum || 'jour'], ...(s.L || {}) }; const c = n => P.col(a[n]); return { papier: c('papier'), ciel: c('ciel'), jour: a.jour, ombre: a.ombre, soleil: a.soleil, brume: a.brume, vent: [a.vent ?? 1], sat: [s.sat] }; }
   melL(a, b, k) { const o = {}; for (const n in a) o[n] = a[n].map((v, i) => mixn(v, b[n][i], k)); return o; }
   pose(A, k, sv, s) { commun.papier.value.setRGB(...A.papier); this.m.mFond.uniforms.ciel.value.setRGB(...A.ciel); commun.jour.value.setRGB(...A.jour); commun.ombreC.value.setRGB(...A.ombre); commun.soleil.value.set(...A.soleil).normalize(); commun.brume.value.set(A.brume[0], A.brume[1], 1); commun.vent.value = A.vent[0]; commun.sat.value = A.sat[0]; for (const n in this.p) { const q = this.p[n], f = (s.air?.includes(n) ? k : 0) + (sv?.air?.includes(n) ? 1 - k : 0); q.m.visible = f > .01; q.u.force.value = f; if (!q.feu) q.u.centre.value.copy(this.m.cam.position).add(V(0, 3 - this.m.cam.position.y, -11)); } }
   // qualité selon la machine
-allege(k) { this.o.hq = k; for (const q of this.sc.values()) if (q.pret) q.allege(k); }
-  pret(t) { const i = this.ou(t), r = this.S[i], q = this.sc.get(i), D = 1.25; if (!q?.pret) return false; const v = t - r.T0 < D && i > 0 ? i - 1 : r.fin - t < D && i < this.S.length - 1 ? i + 1 : i; return !!this.sc.get(v)?.pret; }
+allege(k) { this.o.hq = k; this.mo?.allege(k); for (const q of this.sc.values()) if (q.pret) q.allege(k); }
+  pret(t) { const i = this.ou(t), r = this.S[i], q = this.sc.get(i), D = 1.25; if (!q?.pret || (t > this.recul + 1 && !this.mo?.pret)) return false; const v = t - r.T0 < D && i > 0 ? i - 1 : r.fin - t < D && i < this.S.length - 1 ? i + 1 : i; return !!this.sc.get(v)?.pret; }
   // construire peu à peu les scènes autour d'un moment ; vrai quand tout ce qu'il faut est là
-  prepare(t, ms) { const i = this.ou(t), n0 = performance.now(); for (const j of [i, i + 1, i - 1]) { const q = this.scene(j); while (q && !q.pret && performance.now() - n0 < ms) q.g.next(); } for (const [j, q] of this.sc) if (Math.abs(j - i) > 1) { q.jette(); this.sc.delete(j); } return this.pret(t); }
+  prepare(t, ms) { const i = this.ou(t), n0 = performance.now(), N = this.S.length; if (i >= N - 4) chargeFoule(this.base + 'foule.bin'); if (i >= N - 2 && this.sc.get(i)?.pret) this.monde(t > this.recul ? ms : Math.min(ms, 5)); if (this.mo && i < N - 3) { this.mo.jette(); this.mo = null; } for (const j of [i, i + 1, i - 1]) { const q = this.scene(j); while (q && !q.pret && performance.now() - n0 < ms) q.g.next(); } for (const [j, q] of this.sc) if (Math.abs(j - i) > 1) { q.jette(); this.sc.delete(j); } return this.pret(t); }
 }
-export { SCENES };
+export { SCENES, Acteur };

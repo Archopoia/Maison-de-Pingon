@@ -1,12 +1,13 @@
 // Personnages : corps (MakeHuman, domaine public), mouvements relevés sur de vraies personnes (Carnegie Mellon), habits taillés ici.
 import { T, matiere, traits, hasard } from './moteur.js';
+import { allures } from './allures.js';
 const V3 = T.Vector3, Q4 = T.Quaternion, M4 = T.Matrix4;
 let C, CB, A, AB, H, HB; const cache = {};
-const TY = { int16: Int16Array, uint8: Uint8Array, uint16: Uint16Array };
+const TY = { int8: Int8Array, int16: Int16Array, uint8: Uint8Array, uint16: Uint16Array };
 const lire = (J, B, k) => cache[k + J.nv] ||= new TY[J.buf[k].t](B, J.buf[k].o, J.buf[k].n);
 export async function charge(b) {
   const j = f => fetch(b + f).then(r => r.json()), a = f => fetch(b + f).then(r => r.arrayBuffer());
-  [C, CB, A, AB, H, HB] = await Promise.all([j('corps.json'), a('corps.bin'), j('anim.json'), a('anim.bin'), j('cheval.json'), a('cheval.bin')]); H.nv = 'h';
+  [C, CB, A, AB, H, HB] = await Promise.all([j('corps.json'), a('corps.bin'), j('anim.json'), a('anim.bin'), j('cheval.json?v=2'), a('cheval.bin?v=2')]); H.nv = 'h';
 }
 export const col = h => { const c = new T.Color(); c.setStyle(h, T.LinearSRGBColorSpace); return [c.r, c.g, c.b]; };
 const I = {}; 'hips spine chest neck head clavL armL foreL handL thighL shinL footL clavR armR foreR handR thighR shinR footR'.split(' ').forEach((n, i) => I[n] = i);
@@ -37,10 +38,14 @@ class Amas {
 const lisse = (a, b, x) => { x = Math.max(0, Math.min(1, (x - a) / (b - a))); return x * x * (3 - 2 * x); };
 const TR = { peau: [.020, .0026, 13000, 0], tissu: [.085, .0052, 4200, 0], poil: [.045, .0032, 9000, 0], objet: [.06, .005, 2500, 0] };
 function mise(ha) {
-  const sh = ha.corps || 'homme', J = C.shapes[sh], v = lire(C, CB, 'v_' + sh), vh = lire(C, CB, 'v_homme'), SI = lire(C, CB, 'si'), SW = lire(C, CB, 'sw'), am = new Amas();
+  const sh = ha.corps || 'homme', J = C.shapes[sh], v = lire(C, CB, 'v_' + sh).slice(), vh = lire(C, CB, 'v_homme'), SI = lire(C, CB, 'si'), SW = lire(C, CB, 'sw'), am = new Amas();
   const e = [], y = i => vh[i * 3 + 1] / 1e4, z = i => vh[i * 3 + 2] / 1e4, x = i => vh[i * 3] / 1e4;
   const os = i => [0, 1, 2, 3].map(k => [SI[i * 4 + k], SW[i * 4 + k]]);
   const peau = col(ha.peau || '#eec3a2'), jh = J.j[4], ht = J.e.head[1], ech = (ht - jh[1]) / .1539; // taille de la tête
+  // mains au repos : doigts réunis, doucement repliés vers la paume (sauf le bout des os, qui sert aux objets)
+  for (const s of ['L', 'R']) { const h = J.j[I['hand' + s]], e = J.e['hand' + s], x = s === 'L' ? 1 : -1, d = new V3(...e).sub(new V3(...h)), lm = d.length(); d.normalize(); const pn = new V3(-.80 * x, -.55, .1); pn.addScaledVector(d, -pn.dot(d)).normalize(); const la = d.clone().cross(pn).normalize(), id = I['hand' + s];
+    for (let i = 0; i < SI.length / 4; i++) { if (SI[i * 4] !== id) continue; const p = new V3(v[i * 3] / 1e4 - h[0], v[i * 3 + 1] / 1e4 - h[1], v[i * 3 + 2] / 1e4 - h[2]); let a = p.dot(d), b = p.dot(pn), c = p.dot(la); const u = a - lm * .92; if (u <= 0) continue; const an = Math.min(1.25, u * 11), r = 1 / 11; const cx = u < 1.25 / 11 ? Math.sin(an) * r : Math.sin(1.25) * r + (u - 1.25 / 11) * Math.cos(1.25), cy = u < 1.25 / 11 ? (1 - Math.cos(an)) * r : (1 - Math.cos(1.25)) * r + (u - 1.25 / 11) * Math.sin(1.25); a = lm * .92 + cx - b * Math.sin(an); b = cy + b * Math.cos(an); c *= 1 - .28 * lisse(0, .05, u);
+      p.set(0, 0, 0).addScaledVector(d, a).addScaledVector(pn, b).addScaledVector(la, c); v[i * 3] = (p.x + h[0]) * 1e4; v[i * 3 + 1] = (p.y + h[1]) * 1e4; v[i * 3 + 2] = (p.z + h[2]) * 1e4; } }
   // normales du corps pour gonfler
   const tire = (g, garde, ep, c, tr, vent) => {
     const f = lire(C, CB, 'f_' + g), m = new Map(), P = [], O = [], F = [], N = [];
@@ -61,7 +66,7 @@ function mise(ha) {
     if (Z > .10 && a > .016 && a < .052 && Math.abs(Y - 1.648) < .009) c = mel(c, oeil, .45);
     if (Z > .10 && a > .012 && a < .056 && Math.abs(Y - 1.668 + (a - .03) ** 2 * 4) < .0055) c = mel(c, col(ha.cheveux?.c || '#5b4333'), .8);
     return c; }, TR.peau, -.1);
-  for (const g of ['helper-l-eye', 'helper-r-eye']) tire(g, () => true, 0, oeil, TR.peau);
+  for (const g of ['helper-l-eye', 'helper-r-eye']) { let zm = -9; for (const i of lire(C, CB, 'f_' + g)) zm = Math.max(zm, z(i)); tire(g, () => true, 0, i => z(i) > zm - .0035 ? oeil : [.93, .89, .86], TR.peau); }
   // chausses, souliers, bottes
   const sj = [jambe]; const hb = ha.bottes;
   if (ha.bas) tire('helper-tights', i => jambe(i) || dom(i) === 0, i => ha.basEp ?? .004, i => hb && y(i) < (hb.h || .45) ? col(hb.c) : (ha.basBas && y(i) < .52 ? col(ha.basBas) : col(ha.bas)), TR.tissu);
@@ -165,10 +170,13 @@ export function clip(n, t, boucle, S = {}) { // t secondes
   const a = A[n], F = a.f, qb = cache['q' + n] ||= new Int16Array(AB, a.o, F * N * 4), rb = cache['r' + n] ||= new Int16Array(AB, a.o + F * N * 8, F * 3);
   let f = t * 15; const [d, e] = boucle || [0, F - 1], L = e - d; f = boucle ? d + ((f % L) + L) % L : Math.max(0, Math.min(F - 1.001, f)); const i = Math.floor(f), k = f - i, j = Math.min(i + 1, F - 1);
   S.q ||= Array.from({ length: N }, () => new Q4()); S.r ||= new V3();
-  for (let b = 0; b < N; b++) { q1.fromArray(qb, (i * N + b) * 4); q2.fromArray(qb, (j * N + b) * 4); q1.normalize(); q2.normalize(); S.q[b].slerpQuaternions(q1, q2, k); }
+  // courbe souple par quatre images voisines (et non d'une image à l'autre), pour un mouvement sans à-coups
+  const h = Math.max(0, i - 1), l = Math.min(i + 2, F - 1), k2 = k * k, k3 = k2 * k, w0 = (-k3 + 2 * k2 - k) / 2, w1 = (3 * k3 - 5 * k2 + 2) / 2, w2 = (-3 * k3 + 4 * k2 + k) / 2, w3 = (k3 - k2) / 2;
+  for (let b = 0; b < N; b++) { const A0 = (h * N + b) * 4, B0 = (i * N + b) * 4, C0 = (j * N + b) * 4, D0 = (l * N + b) * 4, sg = o => qb[o] * qb[B0] + qb[o + 1] * qb[B0 + 1] + qb[o + 2] * qb[B0 + 2] + qb[o + 3] * qb[B0 + 3] < 0 ? -1 : 1, a0 = w0 * sg(A0), c0 = w2 * sg(C0), d0 = w3 * sg(D0), v = m => qb[A0 + m] * a0 + qb[B0 + m] * w1 + qb[C0 + m] * c0 + qb[D0 + m] * d0; S.q[b].set(v(0), v(1), v(2), v(3)).normalize(); }
   // raccord de boucle
   if (boucle) { const u = (f - (e - 5)) / 5; if (u > 0) { const g = d - (e - f), gi = Math.max(0, Math.floor(g)); for (let b = 0; b < N; b++) { q1.fromArray(qb, (gi * N + b) * 4).normalize(); S.q[b].slerp(q1, u); } } }
-  S.r.set(rb[i * 3] + (rb[j * 3] - rb[i * 3]) * k, rb[i * 3 + 1] + (rb[j * 3 + 1] - rb[i * 3 + 1]) * k, rb[i * 3 + 2] + (rb[j * 3 + 2] - rb[i * 3 + 2]) * k).multiplyScalar(1 / 2000);
+  const rr = m => (rb[h * 3 + m] * w0 + rb[i * 3 + m] * w1 + rb[j * 3 + m] * w2 + rb[l * 3 + m] * w3) / 2000; S.r.set(rr(0), rr(1), rr(2));
+  if (boucle) { const u = (f - (e - 5)) / 5; if (u > 0) { const g = Math.max(0, Math.floor(d - (e - f))); S.r.y += (rb[g * 3 + 1] / 2000 - S.r.y) * u; } }
   { v1.set(0, 0, 1).applyQuaternion(S.q[0]); const y = Math.atan2(v1.x, v1.z) * .92; S.q[0].premultiply(q1.setFromAxisAngle(v2.set(0, 1, 0), -y)); } return S;
 }
 export function mele(a, b, k) { for (let i = 0; i < N; i++) a.q[i].slerp(b.q[i], k); a.r.lerp(b.r, k); return a; }
@@ -204,36 +212,44 @@ export class Humain {
   objet(dir, main = 'R') { this.od = (this.od || new Q4()).setFromUnitVectors(new V3(0, 1, 0), dir.clone().normalize()); this.om = main; }
   fin() { const u = this.m.uniforms.os.value; { const s = this.om || 'R', i = I['hand' + s]; u[19].makeRotationFromQuaternion(this.od || new Q4()); u[19].setPosition(v2.copy(this.B['hand' + s]).lerp(this.R[i], .15).sub(this.R[i]).applyQuaternion(this.G[i]).add(this.P[i])); } for (let i = 0; i < N; i++) { u[i].makeRotationFromQuaternion(this.G[i]); u[i].setPosition(v2.copy(this.R[i]).applyQuaternion(this.G[i]).negate().add(this.P[i])); } }
 }
-// ---- Cheval
-let HG;
+// ---- Cheval : la marche est calculée une fois le long de son chemin (sabots plantés, crins qui traînent), puis relue à n'importe quel instant
+const EC = .94, AVANT = -.15, IPS = 30; // taille, place de la selle sous le cavalier, images calculées par seconde
 export class Cheval {
   constructor(o = {}) {
-    const v = lire(H, HB, 'v'), f = lire(H, HB, 'f'), p = lire(H, HB, 'p'), g = new T.BufferGeometry(), n = p.length, P = new Float32Array(n * 3), K = new Float32Array(n * 4), S = new Float32Array(n * 4);
-    const r = col(o.robe || '#8a5a3c'), cr = col(o.crin || '#3a2a24'), sel = col(o.selle || '#7a3b34');
-    for (let i = 0; i < n; i++) { for (let k = 0; k < 3; k++) P[i * 3 + k] = v[i * 3 + k] / 1e4; const [x, y, z] = [P[i * 3], P[i * 3 + 1], P[i * 3 + 2]]; let c = r; if (p[i]) c = cr; else if (y < .09) c = [.25, .2, .18]; else if (y < .42) { const t = 1 - (y - .09) / .33; c = r.map((q, k) => q + (cr[k] - q) * t * .7); } else if (z > 1.4) c = r.map(q => q * .7); if (o.selle !== null && !p[i] && z > -.38 && z < .30 && y > .98 && y < 1.6) c = sel; K.set([...c, p[i] ? .62 : .5], i * 4); S.set(p[i] ? [.14, .005, 5000, 0] : [.09, .0055, 4200, 0], i * 4); }
-    g.setAttribute('position', new T.BufferAttribute(P, 3)); g.setIndex(new T.BufferAttribute(new Uint32Array(f), 1)); g.computeVertexNormals(); g.setAttribute('color', new T.BufferAttribute(K, 4)); g.setAttribute('trait', new T.BufferAttribute(S, 4));
-    g.setAttribute('skinIndex', new T.BufferAttribute(lire(H, HB, 'si'), 4)); g.setAttribute('skinWeight', new T.BufferAttribute(lire(H, HB, 'sw'), 4, true));
-    this.o = new T.Group(); this.m = matiere(true, .55); this.mesh = new T.Mesh(g, this.m); this.mesh.frustumCulled = false; this.o.add(this.mesh);
-    this.tr = traits(g, { traitU: o.traitU }, o.n || 16000, 9, true); this.tr.material.uniforms.os = this.m.uniforms.os; this.tr.matrixAutoUpdate = true; this.o.add(this.tr); this.haut = 0;
-    this.R = H.bones.map(b => new V3(...b[2]));
+    const L = k => lire(H, HB, k), v = L('v'), nn = L('n'), p = L('p'), oc = L('o'), ma = L('m'), ve = L('w'), n = p.length, g = new T.BufferGeometry(), P = new Float32Array(n * 3), M = new Float32Array(n * 3), K = new Float32Array(n * 4), S = new Float32Array(n * 4);
+    const r = col(o.robe || '#8a5a3c'), cr = col(o.crin || '#3a2a24'), cl = r[0] + r[1] + r[2] > 2.1, pt = cl ? r.map(q => q * .72) : cr, sel = col(o.selle || '#7a3b34'), cu = [.40, .25, .17], C = [r, cr, sel, cu, [.84, .68, .32], [.10, .08, .09], cl ? [.55, .50, .46] : [.24, .20, .19]];
+    for (let i = 0; i < n; i++) { for (let k = 0; k < 3; k++) { P[i * 3 + k] = v[i * 3 + k] / 1e4; M[i * 3 + k] = nn[i * 3 + k] / 127; } const q = p[i], d = oc[i] / 255, e = q === 0 ? ma[i] / 255 * (cl ? .8 : .85) : 0; for (let k = 0; k < 3; k++) { const b = C[q][k], c = b + (pt[k] - b) * e; K[i * 4 + k] = c * (q === 0 ? .52 + .52 * d : q === 1 ? .45 + .65 * d : 1); } K[i * 4 + 3] = .5 + ve[i] / 255 * .55; S.set(q === 1 ? [.15, .0042, 5200, 0] : q === 0 ? [P[i * 3 + 1] < .75 || P[i * 3] > 1.1 ? .045 : .075, .0044, 5200, 0] : [.05, .0045, 3200, 0], i * 4); }
+    const nu = o.selle === null ? H.nu : H.buf.f.n; g.setAttribute('position', new T.BufferAttribute(P, 3)); g.setAttribute('normal', new T.BufferAttribute(M, 3)); g.setIndex(new T.BufferAttribute(new Uint32Array(L('f').subarray(0, nu)), 1)); g.setAttribute('color', new T.BufferAttribute(K, 4)); g.setAttribute('trait', new T.BufferAttribute(S, 4));
+    g.setAttribute('skinIndex', new T.BufferAttribute(L('si'), 4)); g.setAttribute('skinWeight', new T.BufferAttribute(L('sw'), 4, true));
+    const N = this.N = H.bones.length; this.o = new T.Group(); const c = new T.Group(); c.rotation.y = -Math.PI / 2; c.position.z = AVANT; c.scale.setScalar(EC); this.o.add(c); this.m = matiere(N, .55); this.mesh = new T.Mesh(g, this.m); this.mesh.frustumCulled = false; c.add(this.mesh);
+    this.tr = traits(g, { traitU: o.traitU }, o.n || 22000, 9, true); this.tr.material.defines.PEAU = N; this.tr.material.uniforms.os = this.m.uniforms.os; this.tr.matrixAutoUpdate = true; c.add(this.tr); this.haut = 0; this.avance = 0; this.tang = 0;
+    this.R = H.bones.map(b => new V3(...b[2])); this.G = this.R.map(() => new Q4()); this.P = this.R.map(() => new V3());
   }
   vie(k) { this.tr.material.uniforms.vie.value = k; this.m.uniforms.encre.value = k; this.o.visible = k > .01; }
-  // ph : phase de foulée (tours) ; al : 0 arrêt, 1 pas, 2 trot, 3 galop
-  allure(ph, al, t = 0) {
-    const A2 = 6.2832, u = this.m.uniforms.os.value, G = [], P = []; const k = Math.min(1, al), g = lisse(2, 3, al), tr = lisse(1, 2, al);
-    const dec = { avG: 0, arD: .75 + (0 - .75) * 0, avD: .5, arG: .25 }; dec.arG = .75; dec.arD = .25; if (al > 1.5 && al < 2.5) { dec.arD = 0; dec.arG = .5; } if (al >= 2.5) { dec.avG = 0; dec.avD = .12; dec.arG = .52; dec.arD = .62; }
-    const S = (x) => Math.sin(x * A2); const bob = k * (.012 + .03 * tr + .05 * g) * Math.sin((al >= 2.5 ? 1 : 2) * ph * A2); this.haut = bob; this.tang = g * .07 * S(ph + .2);
-    const amp = .36 + .10 * tr + .28 * g, R = [];
-    const E = (x, y = 0) => new Q4().setFromEuler(new T.Euler(x, y, 0));
-    R[0] = E(this.tang); R[1] = E(-.05 + k * .05 * Math.sin(2 * ph * A2 + 1) + g * .12 + (1 - k) * .06 * Math.sin(t * .5)); R[2] = E(.04 + k * .04 * Math.sin(2 * ph * A2 + 2)); R[3] = E(-.05 - .35 * g, .14 * Math.sin(t * 1.7));
-    H.bones.forEach(([n], i) => {
-      const m = /^(av|ar)([123])([GD])$/.exec(n); if (!m) return; const p = ph + dec[m[1] + m[3]], c = S(p), lev = Math.max(0, S(p + .25)); // c : avancée ; lev : pied levé quand il avance
-      if (m[1] === 'av') R[i] = E(m[2] === '1' ? -c * amp * k * .9 : m[2] === '2' ? lev * k * (.75 + .45 * tr + .5 * g) : lev * k * (.5 + .4 * g) - 0);
-      else R[i] = E(m[2] === '1' ? -c * amp * k * .85 : m[2] === '2' ? lev * k * (.42 + .3 * tr + .3 * g) * 1 : -lev * k * (.62 + .2 * tr + .1 * g) + .0);
-      if (m[1] === 'ar' && m[2] === '2') R[i] = E(lev * k * .35 + c * .10 * k);
-      if (m[1] === 'ar' && m[2] === '3') R[i] = E(lev * k * (.45 + .3 * g));
-    });
-    H.bones.forEach(([n, p], i) => { if (p < 0) { G[i] = R[i]; P[i] = this.R[i].clone(); P[i].y += bob; } else { G[i] = G[p].clone().multiply(R[i]); P[i] = this.R[i].clone().sub(this.R[p]).applyQuaternion(G[p]).add(P[p]); } u[i].makeRotationFromQuaternion(G[i]); u[i].setPosition(this.R[i].clone().applyQuaternion(G[i]).negate().add(P[i])); });
+  // ou(t) -> {x, z, r} dans la scène ; calcule toute la marche entre t0 et t1
+  marche(ou, t0, t1, decal = 0) {
+    const N = this.N, n = Math.ceil((t1 - t0) * IPS) + 1, B = H.bones.map(b => { const x = new T.Object3D(); x.name = b[0]; return x; }), by = {}; H.bones.forEach(([nm, pa, at], i) => { by[nm] = B[i]; B[i].position.set(...at); if (pa >= 0) { B[i].position.sub(this.R[pa]); B[pa].add(B[i]); } });
+    const gr = new T.Group(); gr.add(B[0]); const M = allures(T, H, { bones: by }, gr), mem = new Map(), pl = t => { const u = ou(t); return { x: (u.x + Math.sin(u.r) * AVANT) / EC, z: (u.z + Math.cos(u.r) * AVANT) / EC, h: u.r - Math.PI / 2 }; };
+    const pt = i => { let q = mem.get(i); if (!q) mem.set(i, q = pl(t0 + i / IPS)); return q; }, ch = t => { const f = Math.max(-IPS, (t - t0) * IPS), i = Math.floor(f), k = f - i, a = pt(i), b = pt(i + 1); let d = b.h - a.h; d -= 6.283185 * Math.round(d / 6.283185); return { x: a.x + (b.x - a.x) * k, z: a.z + (b.z - a.z) * k, h: a.h + d * k, v: Math.hypot(b.x - a.x, b.z - a.z) * IPS }; };
+    this.t0 = t0; this.nf = n; const Q = this.Q = new Float32Array(n * N * 4), W = this.W = new Float32Array(n * 3); M.depart(ch, t0); M.phase = (decal * .37) % 1; for (let i = 0; i < 90; i++) { M.time = t0; M.update(0); }
+    // crins de la queue : une chaîne de points que l'air freine et que le poids rappelle
+    const K = ['tail5', 'crin1', 'crin2', 'crin3'].map(k => B.indexOf(by[k])), bout = new V3(-.890, .40, 0), RL = K.map((k, i) => (i < 3 ? this.R[K[i + 1]] : bout).clone().sub(this.R[k])), lg = RL.map(x => x.length()), X = RL.map(() => new V3()), Y = RL.map(() => new V3()), D = [new V3(-.05, -1, 0)], q = new Q4(), a = new V3(), b = new V3(), c = new V3(), PW = by.pelvis; let pret = 0; const h = 1 / IPS / 2;
+    for (let f = 0; f < n; f++) {
+      for (let s = 0; s < 2; s++) { M.update(h); by.tail5.getWorldPosition(a); by.tail4.getWorldPosition(b); const dr = c.copy(a).sub(b).normalize().clone();
+        if (!pret) { let p = a; X.forEach((x, i) => { x.copy(p).add(b.set(0, -lg[i], 0)); Y[i].copy(x); p = x; }); pret = 1; }
+        X.forEach((x, i) => { b.copy(x).sub(Y[i]).multiplyScalar(.965 - .010 * i); Y[i].copy(x); x.add(b); x.y -= 9.8 * h * h; x.z += Math.sin(M.time * 1.3 + i * .8) * .00025; });
+        for (let it = 0; it < 4; it++) { let p = a; X.forEach((x, i) => { b.copy(x).sub(p); if (i === 0) b.normalize().lerp(dr, .25); b.setLength(lg[i]); x.copy(p).add(b); p = x; }); PW.getWorldPosition(b); const ca = Math.cos(M.heading), sa = -Math.sin(M.heading); for (const x of X) { const d = (x.x - b.x) * ca + (x.z - b.z) * sa, lim = -.46; if (d > lim) { x.x -= (d - lim) * ca; x.z -= (d - lim) * sa; } } } }
+      const hq = new Q4().setFromAxisAngle(new V3(0, 1, 0), -M.heading), pw = a.clone(); // directions de la queue dans le repère du cheval
+      B.forEach((o, i) => { const pa = H.bones[i][1]; if (pa < 0) q.copy(o.quaternion); else q.copy(this.G[pa]).multiply(o.quaternion); const k = K.indexOf(i); if (k >= 0) { b.copy(X[k]).sub(k ? X[k - 1] : pw).applyQuaternion(hq).normalize(); q.setFromUnitVectors(c.copy(RL[k]).normalize(), b); } this.G[i].copy(q); if (f) { const z = ((f - 1) * N + i) * 4; if (q.x * Q[z] + q.y * Q[z + 1] + q.z * Q[z + 2] + q.w * Q[z + 3] < 0) q.set(-q.x, -q.y, -q.z, -q.w); } q.toArray(Q, (f * N + i) * 4); });
+      B[0].position.toArray(W, f * 3);
+    }
+  }
+  joue(t) {
+    const N = this.N, u = this.m.uniforms.os.value, Q = this.Q, W = this.W, f = Math.max(0, Math.min(this.nf - 1.001, (t - this.t0) * IPS)), i = Math.floor(f), k = f - i, G = this.G, P = this.P;
+    for (let b = 0; b < N; b++) { const x = (i * N + b) * 4, y = x + N * 4, q = G[b].set(Q[x] + (Q[y] - Q[x]) * k, Q[x + 1] + (Q[y + 1] - Q[x + 1]) * k, Q[x + 2] + (Q[y + 2] - Q[x + 2]) * k, Q[x + 3] + (Q[y + 3] - Q[x + 3]) * k).normalize(), pa = H.bones[b][1];
+      if (pa < 0) P[b].set(W[i * 3] + (W[i * 3 + 3] - W[i * 3]) * k, W[i * 3 + 1] + (W[i * 3 + 4] - W[i * 3 + 1]) * k, W[i * 3 + 2] + (W[i * 3 + 5] - W[i * 3 + 2]) * k); else P[b].copy(this.R[b]).sub(this.R[pa]).applyQuaternion(G[pa]).add(P[pa]);
+      u[b].makeRotationFromQuaternion(q); u[b].setPosition(v2.copy(this.R[b]).applyQuaternion(q).negate().add(P[b])); }
+    v1.set(.10, 1.6, 0); v2.copy(v1).applyMatrix4(u[0]).sub(v1).multiplyScalar(EC); this.haut = v2.y; this.avance = v2.x; this.cote = v2.z; this.tang = 2 * Math.asin(Math.max(-1, Math.min(1, G[0].z)));
   }
 }
 export { V3, Q4, lisse, Amas };
