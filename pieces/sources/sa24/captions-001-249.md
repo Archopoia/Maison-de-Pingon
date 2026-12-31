@@ -1206,289 +1206,289 @@
 
 **EN :** Verso of the same parchment, unfolded, almost blank, marked with chequered folds. The left edge is torn; on the left side, two short old notes that are hard to read. On the right edge, a parchment strip and a folded fragment sticking out.
 
-## Image 202 — media_202.jpg
+## Image 202 — ../../sa24-cusy/media_202.jpg
 
 **FR :** Chemise : « N° 31. », 1694, « 31. Mars », « Province de Savoie ». « Testament solemnel de Claude Eugene de Pingon Baron de Cusy par le quel il institue pour ses heritiers universels L’Ordre de Malthe, le Grand Maître, et les Chevaliers de cette Religion jusqu’à l’infini à la charge, et condition très-expresse que de son Chateau, et Baronnie de Cusy joins à ses autres terres, et revenus, il en sera fait, et erigée une Commanderie qu’il a creü et fait dès lors poser avoir toute sa force après sa mort en faveur de la d.te Religion, qui sera appellée la Commanderie de S.t Joseph à Cusy, avec plusieurs autres conditions y inserées. » Puis : « Ensemble diverses Ecritures touchant le Procès qu’il y avoit entre la d.te Religion, et M.re de S.t Ange pour la Baronnie de Cusy, qui a été adjugée à cette derniere, comme la plus proche à succeder au susdit Baron, par Arrêt du Senat de Savoie du 18. Août 1702. dont la d.te Religion a demandé la revision. » Le bord gauche est déchiré ; en bas, « Paquet 11. » et « Cusy ».
 
 **EN :** Wrapper: “N° 31.”, 1694, “31. Mars”, “Province de Savoie”. “Testament solemnel de Claude Eugene de Pingon Baron de Cusy par le quel il institue pour ses heritiers universels L’Ordre de Malthe, le Grand Maître, et les Chevaliers de cette Religion jusqu’à l’infini à la charge, et condition très-expresse que de son Chateau, et Baronnie de Cusy joins à ses autres terres, et revenus, il en sera fait, et erigée une Commanderie qu’il a creü et fait dès lors poser avoir toute sa force après sa mort en faveur de la d.te Religion, qui sera appellée la Commanderie de S.t Joseph à Cusy, avec plusieurs autres conditions y inserées.” Then: “Ensemble diverses Ecritures touchant le Procès qu’il y avoit entre la d.te Religion, et M.re de S.t Ange pour la Baronnie de Cusy, qui a été adjugée à cette derniere, comme la plus proche à succeder au susdit Baron, par Arrêt du Senat de Savoie du 18. Août 1702. dont la d.te Religion a demandé la revision.” The left edge is torn; at the bottom, “Paquet 11.” and “Cusy”.
 
-## Image 203 — media_203.jpg
+## Image 203 — ../../sa24-cusy/media_203.jpg
 
 **FR :** Imprimé ouvert : à gauche, le verso blanc d’une feuille ; à droite, la page de titre. « Extrait des Archives du Souverain Senat de Savoye. » « TESTAMENT SOLEMNEL De Noble, & Illustre Seigneur Messire Claude Eugene de Pingon Baron de Cusy &c. » Sous-titre en italique, puis « SOLI DEO GLORIA » et le début du texte, avec une grande initiale ornée « E ». Des notes marginales imprimées à droite.
 
 **EN :** Printed item opened: on the left, the blank verso of a sheet; on the right, the title page. “Extrait des Archives du Souverain Senat de Savoye.” “TESTAMENT SOLEMNEL De Noble, & Illustre Seigneur Messire Claude Eugene de Pingon Baron de Cusy &c.” Subtitle in italics, then “SOLI DEO GLORIA” and the start of the text, with a large ornamented initial “E”. Printed marginal notes on the right.
 
-## Image 204 — media_204.jpg
+## Image 204 — ../../sa24-cusy/media_204.jpg
 
 **FR :** Imprimé, deux pages en regard, suite du texte du testament, avec des notes marginales. La page de droite se termine par « Cusy le 31. Mars 1694 », la signature « CLAUDE EUGENE DE PINGON DE CUSY ST. OURS DE L’ACCADEMIE ROYALE », la réclame « A 2 » et la mention « Ver… ».
 
 **EN :** Printed, two facing pages, continuation of the text of the will, with marginal notes. The right-hand page ends with “Cusy le 31. Mars 1694”, the signature “CLAUDE EUGENE DE PINGON DE CUSY ST. OURS DE L’ACCADEMIE ROYALE”, the catchword “A 2” and the note “Ver…”.
 
-## Image 205 — media_205.jpg
+## Image 205 — ../../sa24-cusy/media_205.jpg
 
 **FR :** Imprimé, deux pages en regard. À gauche, « Verbal du Notaire ecrit sur le dos du dit Testament. », suivi de la signature « CLAUDE EUGENE DE PINGON DE CUSY ST. OURS » et d’une liste de legs commençant par « M. Monseur [?] scellé du scel de mes armoiries ». À droite, la suite, puis le titre « Codicille du Seigneur Baron de Cuzy du 28. Decembre 1698. » et le début de ce codicille. Notes marginales.
 
 **EN :** Printed, two facing pages. On the left, “Verbal du Notaire ecrit sur le dos du dit Testament.”, followed by the signature “CLAUDE EUGENE DE PINGON DE CUSY ST. OURS” and a list of bequests beginning “M. Monseur [?] scellé du scel de mes armoiries”. On the right, the continuation, then the heading “Codicille du Seigneur Baron de Cuzy du 28. Decembre 1698.” and the start of that codicil. Marginal notes.
 
-## Image 206 — media_206.jpg
+## Image 206 — ../../sa24-cusy/media_206.jpg
 
 **FR :** Imprimé, deux pages en regard, paginées 6 et 7. À gauche, la suite du texte, signée « RICHARD NOTAIRE », puis le titre « Autre Codicille du dit Seigneur Baron de Cusy, par lequel il nomme premier Commandeur le feu dit Seigneur Marquis de Sales. » À droite, la suite, avec des notes marginales.
 
 **EN :** Printed, two facing pages, numbered 6 and 7. On the left, the continuation of the text, signed “RICHARD NOTAIRE”, then the heading “Autre Codicille du dit Seigneur Baron de Cusy, par lequel il nomme premier Commandeur le feu dit Seigneur Marquis de Sales.” On the right, the continuation, with marginal notes.
 
-## Image 207 — media_207.jpg
+## Image 207 — ../../sa24-cusy/media_207.jpg
 
 **FR :** Imprimé, deux pages en regard, la page de droite paginée 9. À gauche, la suite, signée « RICHARD NOTAIRE », puis le titre « Autre, & dernier Codicille du dit Seigneur de Cusy, par lequel il nomme le Seigneur Marquis de Sales son Executeur Testamentaire, & luy legue les fruits, & revenus de tous ses biens. » À droite, la suite, signée « RICHARD NOTAIRE », puis « Verbal d’expedition desdits Actes. » ; notes marginales.
 
 **EN :** Printed, two facing pages, the right-hand page numbered 9. On the left, the continuation, signed “RICHARD NOTAIRE”, then the heading “Autre, & dernier Codicille du dit Seigneur de Cusy, par lequel il nomme le Seigneur Marquis de Sales son Executeur Testamentaire, & luy legue les fruits, & revenus de tous ses biens.” On the right, the continuation, signed “RICHARD NOTAIRE”, then “Verbal d’expedition desdits Actes.”; marginal notes.
 
-## Image 208 — media_208.jpg
+## Image 208 — ../../sa24-cusy/media_208.jpg
 
 **FR :** Imprimé, deux pages en regard, paginées 10 à gauche. À gauche, la fin d’un texte signé « CLERC Substitut aux Archives du Senat de Savoye. » et « Scellé du sceau, & armoiries de S. A. R. », puis le titre « Verbal du Seigneur Senateur Reveyron Commissaire deputé pour l’ouverture du Testament Solemnel du Seigneur Baron de Cusy. » À droite, la suite, avec des notes marginales, dont « Reconnoissance du Testament. »
 
 **EN :** Printed, two facing pages, the left one numbered 10. On the left, the end of a text signed “CLERC Substitut aux Archives du Senat de Savoye.” and “Scellé du sceau, & armoiries de S. A. R.”, then the heading “Verbal du Seigneur Senateur Reveyron Commissaire deputé pour l’ouverture du Testament Solemnel du Seigneur Baron de Cusy.” On the right, the continuation, with marginal notes, including “Reconnoissance du Testament.”
 
-## Image 209 — media_209.jpg
+## Image 209 — ../../sa24-cusy/media_209.jpg
 
 **FR :** Imprimé, deux pages en regard, paginées 12 et 13. À gauche, la suite, signée « REVEYRON. Et scellé. », puis « Verbal du Secretaire. », signé « Pointet Secretaire. » À droite, le titre « Acte d’addition, & acceptation de l’hoirie du Seigneur Baron de Cuzy, par la Sacrée Religion de Malthe. », « Extrait des Registres du Greffe Civile du Souverain Senat de Savoye. », puis le titre « Acte de mise en possession en faveur de l’Ordre, & Religion de Malthe. »
 
 **EN :** Printed, two facing pages, numbered 12 and 13. On the left, the continuation, signed “REVEYRON. Et scellé.”, then “Verbal du Secretaire.”, signed “Pointet Secretaire.” On the right, the heading “Acte d’addition, & acceptation de l’hoirie du Seigneur Baron de Cuzy, par la Sacrée Religion de Malthe.”, “Extrait des Registres du Greffe Civile du Souverain Senat de Savoye.”, then the heading “Acte de mise en possession en faveur de l’Ordre, & Religion de Malthe.”
 
-## Image 210 — media_210.jpg
+## Image 210 — ../../sa24-cusy/media_210.jpg
 
 **FR :** Imprimé, deux pages en regard, la page de gauche paginée 14. À gauche, la suite d’un acte, signé « RICHARD NOTAIRE. » À droite, le titre « Decret du Conseil de Malthe concernant l’addition, & acceptation de l’heredité du Seigneur Baron de Cuzy. », suivi d’un texte en latin.
 
 **EN :** Printed, two facing pages, the left one numbered 14. On the left, the continuation of a deed, signed “RICHARD NOTAIRE.” On the right, the heading “Decret du Conseil de Malthe concernant l’addition, & acceptation de l’heredité du Seigneur Baron de Cuzy.”, followed by a text in Latin.
 
-## Image 211 — media_211.jpg
+## Image 211 — ../../sa24-cusy/media_211.jpg
 
 **FR :** Imprimé, deux pages en regard, la page de gauche paginée 16. À gauche, la fin d’un texte en latin, « Registrata in Cancellaria. », signé « FR. D. FERDINANDUS CONTRERAS Vice-Cancellarius. » À droite, le titre « Acte de Procuration de S. Eminence Monseigneur le Grand Maître, & de son Sacré Conseil, sur l’acceptation de l’heredité du Seig. Baron de Cuzy contenant ratification des actes precedemment faits. », suivi d’un texte en latin.
 
 **EN :** Printed, two facing pages, the left one numbered 16. On the left, the end of a text in Latin, “Registrata in Cancellaria.”, signed “FR. D. FERDINANDUS CONTRERAS Vice-Cancellarius.” On the right, the heading “Acte de Procuration de S. Eminence Monseigneur le Grand Maître, & de son Sacré Conseil, sur l’acceptation de l’heredité du Seig. Baron de Cuzy contenant ratification des actes precedemment faits.”, followed by a text in Latin.
 
-## Image 212 — media_212.jpg
+## Image 212 — ../../sa24-cusy/media_212.jpg
 
 **FR :** Imprimé, deux pages en regard, la page de gauche paginée 18. Suite d’un texte en latin sur les deux pages ; dans la marge gauche, une note imprimée.
 
 **EN :** Printed, two facing pages, the left one numbered 18. Continuation of a text in Latin on both pages; in the left margin, a printed note.
 
-## Image 213 — media_213.jpg
+## Image 213 — ../../sa24-cusy/media_213.jpg
 
 **FR :** Imprimé, deux pages en regard, la page de gauche paginée 20. À gauche, la fin d’un texte en latin, signé « FR. D. FERDINANDUS CONTRERAS Vice-Cancellarius. » À droite, le titre « Lettre du Seigneur Baron de Cuzy à Monsieur De Sentange du Mois de Novembre 1698. », commençant par « MONSIEUR. »
 
 **EN :** Printed, two facing pages, the left one numbered 20. On the left, the end of a text in Latin, signed “FR. D. FERDINANDUS CONTRERAS Vice-Cancellarius.” On the right, the heading “Lettre du Seigneur Baron de Cuzy à Monsieur De Sentange du Mois de Novembre 1698.”, beginning “MONSIEUR.”
 
-## Image 214 — media_214.jpg
+## Image 214 — ../../sa24-cusy/media_214.jpg
 
 **FR :** Imprimé, deux pages en regard, feuillets d’une autre série (signature « A »). À gauche, la suite d’une lettre signée « DE CUZY St. OURS. », puis le titre « Lettre de Monsieur le Baron de Cuzy à S. Ex. Monsieur le Marquis de Dronéro Gouverneur de Savoye. du 27. Decembre 1698. » À droite, la suite, puis le titre « Lettre de Monsieur le Baron de Cuzy à Monsieur le Marquis de Sales, du 27. Decembre 1698. »
 
 **EN :** Printed, two facing pages, sheets of another series (signature “A”). On the left, the continuation of a letter signed “DE CUZY St. OURS.”, then the heading “Lettre de Monsieur le Baron de Cuzy à S. Ex. Monsieur le Marquis de Dronéro Gouverneur de Savoye. du 27. Decembre 1698.” On the right, the continuation, then the heading “Lettre de Monsieur le Baron de Cuzy à Monsieur le Marquis de Sales, du 27. Decembre 1698.”
 
-## Image 215 — media_215.jpg
+## Image 215 — ../../sa24-cusy/media_215.jpg
 
 **FR :** Imprimé, deux pages en regard, paginées 4 et 5. À gauche, le titre « Lettre de Monsieur le Baron de Cuzy, à Monsieur le President Delecheraine du Chatelar du 28. Decembre 1698. », signée « DE CUZY St. OURS. » À droite, le titre « Lettre Circulaire de Monsieur le Baron de Cuzy à Messieurs ses Amis Du 28 Decembre 1698. », puis « Lettre de Monsieur de Sentange à Monsieur le Marquis de Sales. Du Cuzy le 13. Janvier 1699. »
 
 **EN :** Printed, two facing pages, numbered 4 and 5. On the left, the heading “Lettre de Monsieur le Baron de Cuzy, à Monsieur le President Delecheraine du Chatelar du 28. Decembre 1698.”, signed “DE CUZY St. OURS.” On the right, the heading “Lettre Circulaire de Monsieur le Baron de Cuzy à Messieurs ses Amis Du 28 Decembre 1698.”, then “Lettre de Monsieur de Sentange à Monsieur le Marquis de Sales. Du Cuzy le 13. Janvier 1699.”
 
-## Image 216 — media_216.jpg
+## Image 216 — ../../sa24-cusy/media_216.jpg
 
 **FR :** Imprimé, deux pages en regard, paginées 6 et 7. À gauche, le titre « Lettre de St. Francois De Sales Evêc de Geneve, à Madame la Baronne de Cuzy, sur la fondation du Couvent D’Annissy, & Ordre de la Visitation, dont elle devoit etre Fondatrice. » [sous-titre en partie peu lisible], datée « Du 23. Avril 1619. », signée « FRANCOIS E. DE GENEVE. », puis « Remarques sur la même Lettre. » À droite, la suite de ces remarques.
 
 **EN :** Printed, two facing pages, numbered 6 and 7. On the left, the heading “Lettre de St. Francois De Sales Evêc de Geneve, à Madame la Baronne de Cuzy, sur la fondation du Couvent D’Annissy, & Ordre de la Visitation, dont elle devoit etre Fondatrice.” [subtitle partly hard to read], dated “Du 23. Avril 1619.”, signed “FRANCOIS E. DE GENEVE.”, then “Remarques sur la même Lettre.” On the right, the continuation of these remarks.
 
-## Image 217 — media_217.jpg
+## Image 217 — ../../sa24-cusy/media_217.jpg
 
 **FR :** Imprimé, deux pages en regard. À gauche, une page presque blanche où transparaît le texte imprimé du verso. À droite, page paginée 25, le titre « Lettre de Monsieur le Baron de Cuzy à Monsieur le Marquis de Sales du 28. Novembre 1698. », puis le texte commençant par « NOUS avons esté si traversés… ».
 
 **EN :** Printed, two facing pages. On the left, an almost blank page with the printed text of the reverse showing through. On the right, page numbered 25, the heading “Lettre de Monsieur le Baron de Cuzy à Monsieur le Marquis de Sales du 28. Novembre 1698.”, then the text beginning “NOUS avons esté si traversés…”.
 
-## Image 218 — media_218.jpg
+## Image 218 — ../../sa24-cusy/media_218.jpg
 
 **FR :** Imprimé, deux pages en regard, la page de gauche paginée 26. À gauche, la fin d’une lettre datée « A Cuzy le 22. Novembre 1698. » et signée « BARON DE CUZY SAINT OURS. », puis le titre « Lettre de Monsieur le Baron de Cuzy à Monsieur le Marquis de Sales du dernier Decembre 1698. », datée « Du dernier Decembre 1698. » et signée « DE CUZY SAINT OURS. » À droite, le titre « Lettre de S. Ex. Monsieur le Marquis de Dronay des Princes d’Este, Lieutenant general, Gouverneur de Savoye, à Monsieur le Baron de Cuzy du 4. Jan. 1699. », datée « A Chambery le 4. Janvier 1699. » et signée « D. CHARLES PHILIBERT DESTE ».
 
 **EN :** Printed, two facing pages, the left one numbered 26. On the left, the end of a letter dated “A Cuzy le 22. Novembre 1698.” and signed “BARON DE CUZY SAINT OURS.”, then the heading “Lettre de Monsieur le Baron de Cuzy à Monsieur le Marquis de Sales du dernier Decembre 1698.”, dated “Du dernier Decembre 1698.” and signed “DE CUZY SAINT OURS.” On the right, the heading “Lettre de S. Ex. Monsieur le Marquis de Dronay des Princes d’Este, Lieutenant general, Gouverneur de Savoye, à Monsieur le Baron de Cuzy du 4. Jan. 1699.”, dated “A Chambery le 4. Janvier 1699.” and signed “D. CHARLES PHILIBERT DESTE”.
 
-## Image 219 — media_219.jpg
+## Image 219 — ../../sa24-cusy/media_219.jpg
 
 **FR :** Imprimé, deux pages en regard, paginées 28 et 31. À gauche, le titre « Declaration de Monsieur de Sonnaz Curé de Cuzy sur la derniere disposition de Seig. Baron de Cuzy. », signée « Victor De Gerbaix De Sonnaz Curé de Cuzy. » À droite, le titre « Lettre de Monsieur l’Avocat General à Monsieur le Marquis de Sales du 12. Janvier 1699. », datée « Chambery le 12. Janvier 1699. » et signée « G. DEVILLE ».
 
 **EN :** Printed, two facing pages, numbered 28 and 31. On the left, the heading “Declaration de Monsieur de Sonnaz Curé de Cuzy sur la derniere disposition de Seig. Baron de Cuzy.”, signed “Victor De Gerbaix De Sonnaz Curé de Cuzy.” On the right, the heading “Lettre de Monsieur l’Avocat General à Monsieur le Marquis de Sales du 12. Janvier 1699.”, dated “Chambery le 12. Janvier 1699.” and signed “G. DEVILLE”.
 
-## Image 220 — media_220.jpg
+## Image 220 — ../../sa24-cusy/media_220.jpg
 
 **FR :** Imprimé, deux pages en regard, paginées 22 et 23. À gauche, le titre « Acte de declaration, & opposition faites au cachettement des effects du Chateau de Cuzy, au nom du Seigneur Marquis de Sales, par le Reverend Prevost de Sales son Frere. », puis le début de l’acte. À droite, la suite, signée « DE SALES P. DE GENEVE comparant & opposant au cachetement. », suivie d’une liste de présents : « DAVIET CURE D’HAIRY », « DE GERBAIS DE SONNAZ », « C. DECRAY VIC. », « PERREARD CURE’ », « BAUQUIS CURE’ DE CHENAZ », « C. DAGANT », « CALLIET PRETRE », « GUICHON JUGE », « GROS », « GUICHON Temoin ».
 
 **EN :** Printed, two facing pages, numbered 22 and 23. On the left, the heading “Acte de declaration, & opposition faites au cachettement des effects du Chateau de Cuzy, au nom du Seigneur Marquis de Sales, par le Reverend Prevost de Sales son Frere.”, then the start of the deed. On the right, the continuation, signed “DE SALES P. DE GENEVE comparant & opposant au cachetement.”, followed by a list of those present: “DAVIET CURE D’HAIRY”, “DE GERBAIS DE SONNAZ”, “C. DECRAY VIC.”, “PERREARD CURE’”, “BAUQUIS CURE’ DE CHENAZ”, “C. DAGANT”, “CALLIET PRETRE”, “GUICHON JUGE”, “GROS”, “GUICHON Temoin”.
 
-## Image 221 — media_221.jpg
+## Image 221 — ../../sa24-cusy/media_221.jpg
 
 **FR :** Imprimé, deux pages en regard. À gauche, le titre « Lettre de Monsieur D’Evidonne à Monsieur le Marquis de Sales. », commençant par « MONSIEUR. », datée « A Villy ce 20. 1700. » et signée « M. D’EVIDONNE. » À droite, une page blanche où transparaît légèrement le texte.
 
 **EN :** Printed, two facing pages. On the left, the heading “Lettre de Monsieur D’Evidonne à Monsieur le Marquis de Sales.”, beginning “MONSIEUR.”, dated “A Villy ce 20. 1700.” and signed “M. D’EVIDONNE.” On the right, a blank page with the text faintly showing through.
 
-## Image 222 — media_222.jpg
+## Image 222 — ../../sa24-cusy/media_222.jpg
 
 **FR :** Couverture en papier rose d’un dossier, portant en haut à droite, à la main : « Testament de M.rs le Baron de Cusy, et autres actes en faveur de la Religion de Malte. » Un petit trou au centre.
 
 **EN :** Pink paper cover of a file, with a handwritten note at the upper right: “Testament de M.rs le Baron de Cusy, et autres actes en faveur de la Religion de Malte.” A small hole in the centre.
 
-## Image 223 — media_223.jpg
+## Image 223 — ../../sa24-cusy/media_223.jpg
 
 **FR :** Page manuscrite en français, écrite sur deux colonnes. En haut à gauche, « 2. » et « Ordre de Malte » ; en haut à droite, « Sentiment ». Le texte traite des privilèges de l’Ordre de Malte et cite des actes des ducs de Savoie, dont le 19 juillet 1663 [?], le 18 mars 1562 et le 15 février 1620. Le bord droit est déchiré.
 
 **EN :** Handwritten page in French, written in two columns. At the upper left, “2.” and “Ordre de Malte”; at the upper right, “Sentiment”. The text concerns the privileges of the Order of Malta and cites acts of the dukes of Savoy, including 19 July 1663 [?], 18 March 1562 and 15 February 1620. The right edge is torn.
 
-## Image 224 — media_224.jpg
+## Image 224 — ../../sa24-cusy/media_224.jpg
 
 **FR :** Revers d’une feuille pliée, presque blanc, marqué d’un pli central. En haut à droite : « Supplique p la Religion de Malte » et, en dessous, « 49. » Le bord inférieur est déchiré.
 
 **EN :** Back of a folded sheet, almost blank, with a central fold. At the upper right: “Supplique p la Religion de Malte” and, below it, “49.” The lower edge is torn.
 
-## Image 225 — media_225.jpg
+## Image 225 — ../../sa24-cusy/media_225.jpg
 
 **FR :** Page manuscrite en français, écrite dans la moitié gauche ; la moitié droite est blanche et laisse transparaître le texte du verso. En haut à gauche, « 3 » ; en haut à droite, « 1 ». Le texte cite des édits d’« Emanuel Philibert du 13 fev.r 1560 » et des décisions des successeurs sur les révisions [?] des suppliques pour la Savoie.
 
 **EN :** Handwritten page in French, written in the left half; the right half is blank and shows the text of the reverse. At the upper left, “3”; at the upper right, “1”. The text cites edicts of “Emanuel Philibert du 13 fev.r 1560” and decisions of his successors on the revisions [?] of petitions for Savoy.
 
-## Image 226 — media_226.jpg
+## Image 226 — ../../sa24-cusy/media_226.jpg
 
 **FR :** Feuille manuscrite ouverte en deux pages, en français. À gauche, la suite du texte, qui mentionne la Religion de Malte et la baronnie de Cusy. À droite, page numérotée « 2 », la fin du texte, puis un paragraphe « C’est ce que l’on met en consideration à S.r Monsieur le premier President Ricard [?], parce que le Senat de Savoye ne manque pas de faire les susdittes representations… ». En bas à droite, une courte note écrite de côté.
 
 **EN :** Handwritten sheet opened as two pages, in French. On the left, the continuation of the text, which mentions the Religion de Malte and the barony of Cusy. On the right, page numbered “2”, the end of the text, then a paragraph “C’est ce que l’on met en consideration à S.r Monsieur le premier President Ricard [?], parce que le Senat de Savoye ne manque pas de faire les susdittes representations…”. At the lower right, a short note written sideways.
 
-## Image 227 — media_227.jpg
+## Image 227 — ../../sa24-cusy/media_227.jpg
 
 **FR :** Revers d’une feuille pliée, presque blanc. À gauche, plusieurs lignes écrites de côté, peu lisibles. En haut à droite, une mention : « pour la Cause entre la Religion de Malte & M.rs de S.t Ange pr la baronnie de Cusy » [?]. Le bord inférieur est usé.
 
 **EN :** Back of a folded sheet, almost blank. On the left, several lines written sideways, hard to read. At the upper right, a note: “pour la Cause entre la Religion de Malte & M.rs de S.t Ange pr la baronnie de Cusy” [?]. The lower edge is worn.
 
-## Image 228 — media_228.jpg
+## Image 228 — ../../sa24-cusy/media_228.jpg
 
 **FR :** Page manuscrite en français, de même teneur que l’image 225, écrite dans la moitié gauche ; la moitié droite laisse transparaître le verso. En haut à gauche, « 3 bis » ; en haut à droite, « 1 ». Le texte cite l’édit d’« Emanuel Philibert du 13 fevrier 1560 ».
 
 **EN :** Handwritten page in French, with the same content as image 225, written in the left half; the right half shows the reverse. At the upper left, “3 bis”; at the upper right, “1”. The text cites the edict of “Emanuel Philibert du 13 fevrier 1560”.
 
-## Image 229 — media_229.jpg
+## Image 229 — ../../sa24-cusy/media_229.jpg
 
 **FR :** Feuille manuscrite ouverte en deux pages, en français. À gauche, la suite du texte. À droite, page numérotée « 2 », quelques lignes de fin : « …pourroit dire que l’on les luy devroit plustot accorder que del l’engager a accorder la revision en Piémont. » Le reste de la page de droite est blanc.
 
 **EN :** Handwritten sheet opened as two pages, in French. On the left, the continuation of the text. On the right, page numbered “2”, a few closing lines: “…pourroit dire que l’on les luy devroit plustot accorder que del l’engager a accorder la revision en Piémont.” The rest of the right-hand page is blank.
 
-## Image 230 — media_230.jpg
+## Image 230 — ../../sa24-cusy/media_230.jpg
 
 **FR :** Feuille manuscrite en italien, pliée, écrite dans la moitié droite ; la moitié gauche est blanche et laisse transparaître le verso. En haut à gauche, « 4 » ; en haut à droite, « 1 ». Le texte commence par « Sovra le supplicate suppliche che vengono date p parte della Religione de Cavalieri di Malta ad effetto che S. M. si compiacia… » et traite de la confirmation de leurs privilèges.
 
 **EN :** Handwritten sheet in Italian, folded, written in the right half; the left half is blank and shows the reverse. At the upper left, “4”; at the upper right, “1”. The text begins “Sovra le supplicate suppliche che vengono date p parte della Religione de Cavalieri di Malta ad effetto che S. M. si compiacia…” and concerns the confirmation of their privileges.
 
-## Image 231 — media_231.jpg
+## Image 231 — ../../sa24-cusy/media_231.jpg
 
 **FR :** Feuille manuscrite ouverte en deux pages, en italien, suite du texte de l’image précédente. À gauche, le titre « Vittorio Amedeo &c. » et la suite, avec une note dans la marge inférieure gauche. À droite, page numérotée « 2 », quelques lignes en haut. Deux grandes taches brunes et des déchirures au bas des pages.
 
 **EN :** Handwritten sheet opened as two pages, in Italian, continuation of the text of the previous image. On the left, the heading “Vittorio Amedeo &c.” and the continuation, with a note in the lower left margin. On the right, page numbered “2”, a few lines at the top. Two large brown stains and tears at the bottom of the pages.
 
-## Image 232 — media_232.jpg
+## Image 232 — ../../sa24-cusy/media_232.jpg
 
 **FR :** Revers d’une feuille pliée, presque blanc. En haut à droite, le titre : « Per la Confirmatione de Privileggi supplicati dalla Religione di Malta ». Une tache brune au centre ; à gauche, un texte qui transparaît, écrit de côté. Bords déchirés.
 
 **EN :** Back of a folded sheet, almost blank. At the upper right, the title: “Per la Confirmatione de Privileggi supplicati dalla Religione di Malta”. A brown stain in the centre; on the left, text showing through, written sideways. Torn edges.
 
-## Image 233 — media_233.jpg
+## Image 233 — ../../sa24-cusy/media_233.jpg
 
 **FR :** Page manuscrite en italien, couverte d’une écriture serrée. En haut, un titre : « Copia di supplicata a S. A. R. dalla Sac.a Religione di Malta, et dal Sig.r Marchese di Sales » [?] ; à gauche, le numéro « 5 ». Dans la marge gauche, une note écrite de côté. Le texte cite notamment une date de 1699.
 
 **EN :** Handwritten page in Italian, covered in a close hand. At the top, a heading: “Copia di supplicata a S. A. R. dalla Sac.a Religione di Malta, et dal Sig.r Marchese di Sales” [?]; on the left, the number “5”. In the left margin, a note written sideways. The text cites, among others, a date in 1699.
 
-## Image 234 — media_234.jpg
+## Image 234 — ../../sa24-cusy/media_234.jpg
 
 **FR :** Feuille manuscrite ouverte en deux pages, en italien, suite du texte précédent. À droite, page numérotée « 2 », deux passages introduits par « Copia de decreto » [?] et « Copia d’altro decreto » [?].
 
 **EN :** Handwritten sheet opened as two pages, in Italian, continuation of the previous text. On the right, page numbered “2”, two passages introduced by “Copia de decreto” [?] and “Copia d’altro decreto” [?].
 
-## Image 235 — media_235.jpg
+## Image 235 — ../../sa24-cusy/media_235.jpg
 
 **FR :** Revers d’une feuille pliée. En haut, plusieurs lignes manuscrites en italien, dont une mentionne Cusy [?] et les dates de 1699 et 1702 [?]. En dessous, le texte du recto transparaît, écrit à l’envers. En bas à droite, une note écrite de côté mentionnant des copies [?].
 
 **EN :** Back of a folded sheet. At the top, several handwritten lines in Italian, one of which mentions Cusy [?] and the dates 1699 and 1702 [?]. Below, the text of the front shows through, written upside down. At the lower right, a note written sideways mentioning copies [?].
 
-## Image 236 — media_236.jpg
+## Image 236 — ../../sa24-cusy/media_236.jpg
 
 **FR :** Page manuscrite en italien, sur papier timbré : en haut, un cachet imprimé orné, encadré à gauche de « 6 » et de « Sell. » [?] et à droite de « 1699 » [?]. Le texte commence par « Espongono p parte della Sacra Religione di Malta… » et mentionne le baron de Cusy et son testament. Dans la marge gauche, une note écrite de côté, « Supplica della Religione di Malta » [?].
 
 **EN :** Handwritten page in Italian, on stamped paper: at the top, an ornamented printed stamp, with “6” and “Sell.” [?] on the left and “1699” [?] on the right. The text begins “Espongono p parte della Sacra Religione di Malta…” and mentions the baron of Cusy and his will. In the left margin, a note written sideways, “Supplica della Religione di Malta” [?].
 
-## Image 237 — media_237.jpg
+## Image 237 — ../../sa24-cusy/media_237.jpg
 
 **FR :** Feuille manuscrite ouverte en deux pages, en italien. À gauche, la suite du texte en deux paragraphes, le second commençant par « Finalmente » ; la page de droite est blanche.
 
 **EN :** Handwritten sheet opened as two pages, in Italian. On the left, the continuation of the text in two paragraphs, the second beginning “Finalmente”; the right-hand page is blank.
 
-## Image 238 — media_238.jpg
+## Image 238 — ../../sa24-cusy/media_238.jpg
 
 **FR :** Feuille manuscrite en italien, pliée, écrite dans la moitié droite ; la moitié gauche est blanche et laisse transparaître le verso. En haut à gauche, « 7 » ; en haut à droite, « 1 ». Le texte commence par « La Sacra Religione di Malta dimanda concedersele la revisione d’un arresto del Senato di Savoia contro della med.ma proferto sotto li 18. agosto 1702… ».
 
 **EN :** Handwritten sheet in Italian, folded, written in the right half; the left half is blank and shows the reverse. At the upper left, “7”; at the upper right, “1”. The text begins “La Sacra Religione di Malta dimanda concedersele la revisione d’un arresto del Senato di Savoia contro della med.ma proferto sotto li 18. agosto 1702…”.
 
-## Image 239 — media_239.jpg
+## Image 239 — ../../sa24-cusy/media_239.jpg
 
 **FR :** Feuille manuscrite ouverte en deux pages, en italien, suite du texte précédent. À droite, page numérotée « 2 » ; dans la marge intérieure gauche, une courte note.
 
 **EN :** Handwritten sheet opened as two pages, in Italian, continuation of the previous text. On the right, page numbered “2”; in the inner left margin, a short note.
 
-## Image 240 — media_240.jpg
+## Image 240 — ../../sa24-cusy/media_240.jpg
 
 **FR :** Feuille manuscrite ouverte en deux pages, en italien, suite du texte précédent. À droite, page numérotée « 3 » ; le texte comprend des paragraphes commençant par « Quanto alla », « Ebenche » et « Sarebbe ».
 
 **EN :** Handwritten sheet opened as two pages, in Italian, continuation of the previous text. On the right, page numbered “3”; the text includes paragraphs beginning “Quanto alla”, “Ebenche” and “Sarebbe”.
 
-## Image 241 — media_241.jpg
+## Image 241 — ../../sa24-cusy/media_241.jpg
 
 **FR :** Feuille manuscrite ouverte en deux pages, en italien, suite du texte précédent. À droite, page numérotée « 4 ». Le texte mentionne la commanderie de S.t Joseph [?] et le marquis de Sales ; à gauche de la page de droite, une note marginale.
 
 **EN :** Handwritten sheet opened as two pages, in Italian, continuation of the previous text. On the right, page numbered “4”. The text mentions the commandery of S.t Joseph [?] and the marquis de Sales; to the left of the right-hand page, a marginal note.
 
-## Image 242 — media_242.jpg
+## Image 242 — ../../sa24-cusy/media_242.jpg
 
 **FR :** Page manuscrite en italien. En haut à gauche, « 8 » ; en haut à droite, « 1 ». Le texte commence par « Si premette che il fù S.r Claudio Eugenio di Pingone Barone di Cusy in aperto processo suo testamento… » et mentionne la sacra Religione di Malta, la dame Marie de Montmajeur [?] et le marquis de Salles.
 
 **EN :** Handwritten page in Italian. At the upper left, “8”; at the upper right, “1”. The text begins “Si premette che il fù S.r Claudio Eugenio di Pingone Barone di Cusy in aperto processo suo testamento…” and mentions the sacra Religione di Malta, dame Marie de Montmajeur [?] and the marquis de Salles.
 
-## Image 243 — media_243.jpg
+## Image 243 — ../../sa24-cusy/media_243.jpg
 
 **FR :** Feuille manuscrite ouverte en deux pages, en italien, suite du texte précédent. À droite, page numérotée « 2 ». Le texte mentionne la Religione di Malta, le marquis de Salles et la baronia di Cusy.
 
 **EN :** Handwritten sheet opened as two pages, in Italian, continuation of the previous text. On the right, page numbered “2”. The text mentions the Religione di Malta, the marquis de Salles and the baronia di Cusy.
 
-## Image 244 — media_244.jpg
+## Image 244 — ../../sa24-cusy/media_244.jpg
 
 **FR :** Feuille manuscrite ouverte en deux pages, en italien, suite du texte précédent. À droite, page numérotée « 3 ».
 
 **EN :** Handwritten sheet opened as two pages, in Italian, continuation of the previous text. On the right, page numbered “3”.
 
-## Image 245 — media_245.jpg
+## Image 245 — ../../sa24-cusy/media_245.jpg
 
 **FR :** Feuille manuscrite ouverte en deux pages, en italien, fin du texte précédent. À droite, page numérotée « 4 ». En bas à droite, une signature avec paraphe, suivie d’une mention « Ignatio Passerone [?], Ricard » [?].
 
 **EN :** Handwritten sheet opened as two pages, in Italian, end of the previous text. On the right, page numbered “4”. At the lower right, a signature with flourish, followed by a note “Ignatio Passerone [?], Ricard” [?].
 
-## Image 246 — media_246.jpg
+## Image 246 — ../../sa24-cusy/media_246.jpg
 
 **FR :** Revers d’une feuille pliée. En haut à droite, le titre : « Consulta per la Dama di Nidonne concernente l’heredita del Sig.r Barone di Cusy ». Le reste de la feuille laisse transparaître, écrit de côté, le texte du recto ; quelques taches.
 
 **EN :** Back of a folded sheet. At the upper right, the title: “Consulta per la Dama di Nidonne concernente l’heredita del Sig.r Barone di Cusy”. The rest of the sheet shows, written sideways, the text of the front; a few stains.
 
-## Image 247 — media_247.jpg
+## Image 247 — ../../sa24-cusy/media_247.jpg
 
 **FR :** Feuille manuscrite en français. En haut à gauche, « 9 ». À gauche, un petit arbre généalogique : « Aymé de Pingon a Suzanne de montmayeur », avec trois enfants, « françois », « Jacques silvestre » [?] et « Claude Eugene ». À droite, le titre « Extrait pour les proces sur la succession du Baron de Cusy. », puis « Testament » et « 1694. 31. mars. Claude Eugene de Pingon fait un testament solemnel », suivi d’entrées sur les dispositions du testament. Papier piqué de taches brunes.
 
 **EN :** Handwritten sheet in French. At the upper left, “9”. On the left, a small family tree: “Aymé de Pingon a Suzanne de montmayeur”, with three children, “françois”, “Jacques silvestre” [?] and “Claude Eugene”. On the right, the heading “Extrait pour les proces sur la succession du Baron de Cusy.”, then “Testament” and “1694. 31. mars. Claude Eugene de Pingon fait un testament solemnel”, followed by entries on the provisions of the will. Paper spotted with brown stains.
 
-## Image 248 — media_248.jpg
+## Image 248 — ../../sa24-cusy/media_248.jpg
 
 **FR :** Feuille manuscrite ouverte en deux pages, en français, suite de l’extrait précédent. Sur la partie gauche, une note marginale ; au milieu, les titres « Declaration » (1694, 31 mars), « 1.er Codicille » (1698, 28 de decembre) et « 2.d Codicille » (1699, 1. Jan.r), avec leurs entrées. La page de droite est blanche, tachée d’humidité ; bords déchirés.
 
 **EN :** Handwritten sheet opened as two pages, in French, continuation of the previous extract. On the left-hand part, a marginal note; in the middle, the headings “Declaration” (1694, 31 March), “1.er Codicille” (1698, 28 December) and “2.d Codicille” (1699, 1 January), with their entries. The right-hand page is blank, stained by damp; torn edges.
 
-## Image 249 — media_249.jpg
+## Image 249 — ../../sa24-cusy/media_249.jpg
 
 **FR :** Revers d’une feuille pliée, presque blanc. En haut à droite : « Paquet concernant les pretensions de l’ordre de Malte sur l’hoirie du Baron de Cusy ». Taches brunes le long du pli central et sur la partie droite ; bords usés et déchirés.
 

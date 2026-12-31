@@ -1,6 +1,6 @@
 # Dig Henry d’Aix — ancestralité, preuves contemporaines, pistes (22 déc. 2026)
 
-**Agent-only.** Bundle versé : [`henry-investigation-2026-12-22/`](henry-investigation-2026-12-22/) (rapport canvas, images, hits, inventaires). Tar d’origine : `pingon-henry-investigation-2026-12-22.tar.gz` dans le même dossier. Suit `REGLE-ARCHIVES.md` et la demande du propriétaire (Hugues de Pingon), 22 déc. 2026.
+**Agent-only.** Bundle versé : [`henry-investigation-2026-12-22/`](henry-investigation-2026-12-22/) (rapport canvas, images, hits, inventaires). Tar d’origine (retiré le 31 XII 2026, contenu identique déjà versé ; historique git, commit f5d9848) : `pingon-henry-investigation-2026-12-22.tar.gz` dans le même dossier. Suit `REGLE-ARCHIVES.md` et la demande du propriétaire (Hugues de Pingon), 22 déc. 2026.
 
 ## Verdict (honnête)
 

@@ -19,7 +19,7 @@ Aucune connexion trouvée.
 ### Biagio Aldimari, *Memorie historiche di diverse famiglie nobili*, Naples, 1691, liv. III
 - p. 683–685 : « Della Famiglia Pignone » (n° 305).
 - p. 685–689 : « Della Famiglia Pinelli » (n° 306), famille génoise. Les Pinelli occupent les quatre pages entre les Pignone et les Pinto ; le Pinto ne suit donc pas immédiatement les Pignone, comme le disait l’ancienne fiche.
-- p. 689 : « Della Famiglia Pinto. 307. Gode nobiltà nel Seggio di Portanova della Città di Salerno. » Sergio Pinto (1275), Ugone Pinto di Salerno (1270), « Andrea Pinto di Napoli, Milite, viveva nel 1347. », Cipriano Pinto di Salerno, Fabritio Pinto di Salerno. Image : `aldimari-1691-p689-andrea-pinto-full.jpg`.
+- p. 689 : « Della Famiglia Pinto. 307. Gode nobiltà nel Seggio di Portanova della Città di Salerno. » Sergio Pinto (1275), Ugone Pinto di Salerno (1270), « Andrea Pinto di Napoli, Milite, viveva nel 1347. », Cipriano Pinto di Salerno, Fabritio Pinto di Salerno. Image : `../archive-proofs-2026-12-23/aldimari-1691-p689-andrea-pinto-full.jpg`.
 - p. 690 : « Sono hoggi Baroni di S. Martino, nel Cilento. Sono li Pinti anco nobili in Portogallo… Delli quali è in Napoli D. Luise, Principe d’Ischitella… » Image : `aldimari-1691-p690-pinto-portogallo-708.jpg`.
 - Aldimari n’indique aucune parenté entre Pinto et Pignone ou Pinelli. Ailleurs il écrit aussi « Sergio Pinto » ; le « Pinco » de l’OCR n’apparaît qu’une fois, pour Andrea.
 
@@ -41,6 +41,6 @@ Aucune connexion trouvée.
 - Della Marra, *Discorsi delle famiglie estinte* : l’index porte « Pignone 100 » ; aucune entrée Pinto repérée.
 
 ### Pingon à Naples
-- Jean de Nostredame, *Histoire et chronique de Provence*, 1614, p. 360 : « Guillaume de Pingon originaire de la ville d’Aix… grand Chancelier de Robert à Naples ». Charge à la cour angevine, pas une branche établie, aucun lien avec les Pinto. Image : `nostredame-1614-p360-guillaume-pingon-naples-crop.png`.
+- Jean de Nostredame, *Histoire et chronique de Provence*, 1614, p. 360 : « Guillaume de Pingon originaire de la ville d’Aix… grand Chancelier de Robert à Naples ». Charge à la cour angevine, pas une branche établie, aucun lien avec les Pinto. Image : `../nostredame-1614/p360_pingon_paragraph_crop_hires.png`.
 - Archives d’État de Turin, SA 24 : consultation de juristes napolitains du 1er avril 1703 sur la succession de Claude-Eugène de Pingon ; pas une présence familiale à Naples.
 - Recherche plein texte dans Aldimari pour Pingon, Picono, Pigon, Pinco : seul le « Pinco » de l’OCR pour Andrea. Fascicule 1 des registres de la chancellerie angevine : aucune de ces formes.

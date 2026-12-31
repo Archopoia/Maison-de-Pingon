@@ -25,7 +25,7 @@ Dossier agent. Demandes de Hugues de Pingon du 24 décembre 2026 : retrouver la 
 
 ### L’image
 
-[Wikimedia Commons, *Blason-gueules-3-gerbes-or.svg*](https://commons.wikimedia.org/wiki/File:Blason-gueules-3-gerbes-or.svg), par Kontributor 2K, 17 février 2026, CC BY-SA 4.0. La fiche du fichier donne le blasonnement « De gueules à trois gerbes d'or » sans nom de famille. C’est un dessin générique de ce blasonnement, pas une représentation historique des armes de Pingon. Copie : `blason-gueules-3-gerbes-or-commons.svg` et `.png` ; galerie : [`pieces/aesthetics/blason-gueules-trois-gerbes-or.png`](../../aesthetics/blason-gueules-trois-gerbes-or.png).
+[Wikimedia Commons, *Blason-gueules-3-gerbes-or.svg*](https://commons.wikimedia.org/wiki/File:Blason-gueules-3-gerbes-or.svg), par Kontributor 2K, 17 février 2026, CC BY-SA 4.0. La fiche du fichier donne le blasonnement « De gueules à trois gerbes d'or » sans nom de famille. C’est un dessin générique de ce blasonnement, pas une représentation historique des armes de Pingon. Copie : `../../aesthetics/blason-gueules-trois-gerbes-or.svg` et `.png` ; galerie : [`pieces/aesthetics/blason-gueules-trois-gerbes-or.png`](../../aesthetics/blason-gueules-trois-gerbes-or.png).
 
 ### Lecture
 
@@ -69,9 +69,9 @@ Planche : `comparaison-pingon-gerbes-pignone-pignans.jpg`.
 
 ## Fichiers
 
-- `pignans-blason-spedona.svg` / `.png` : dessin de Spedona (Commons), identique au fichier d’origine (SHA-1 vérifié).
-- `pignans-blason-commune.svg` / `.png` : dessin publié par la commune (Commons).
-- `blason-gueules-3-gerbes-or-commons.svg` / `.png` : dessin générique « de gueules à trois gerbes d’or » (Commons).
+- `../../aesthetics/pignans-blason-var.svg` / `.png` : dessin de Spedona (Commons), identique au fichier d’origine (SHA-1 vérifié).
+- `../../aesthetics/pignans-blason-commune-var.svg` / `.png` : dessin publié par la commune (Commons).
+- `../../aesthetics/blason-gueules-trois-gerbes-or.svg` / `.png` : dessin générique « de gueules à trois gerbes d’or » (Commons).
 - `wp-armorial-pingon-row.png`, `wp-armorial-2013-pingon-row.png`, `wp-armorial-2013-note-chapier.png` : notice Pingon de Wikipédia, actuelle et de 2013.
 - `wp-chateau-cusy-chapier.png` : bibliographie du château de Cusy, Chapier p. 388-392.
 - `wp-pignans-heraldique.png` : section héraldique de Pignans.

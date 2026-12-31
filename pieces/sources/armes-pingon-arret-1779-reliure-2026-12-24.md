@@ -12,8 +12,8 @@ Fichiers :
 - [`pieces/arret-1779/armes-pingon-arret-1779-reliure-pointes.png`](../arret-1779/armes-pingon-arret-1779-reliure-pointes.png) : le même fer, pointes d’argent et champ d’azur.
 - [`pieces/arret-1779/armes-pingon-arret-1779-reliure-azur.png`](../arret-1779/armes-pingon-arret-1779-reliure-azur.png) : le même fer, d’azur à la fasce d’or.
 - [`pieces/arret-1779/armes-pingon-arret-1779-reliure-medaillon.jpg`](../arret-1779/armes-pingon-arret-1779-reliure-medaillon.jpg) : le médaillon du bas.
-- [`pieces/arret-1779/olivier-fer3-gaspard-pingon.png`](../arret-1779/olivier-fer3-gaspard-pingon.png) : fer n° 3, Olivier, planche 453.
-- [`pieces/arret-1779/olivier-fer3-croix-comtes-de-lyon.png`](../arret-1779/olivier-fer3-croix-comtes-de-lyon.png) : la croix du fer n° 3.
+- [`pieces/arret-1779/olivier-pl453-fer3-gaspard-pingon.png`](../arret-1779/olivier-pl453-fer3-gaspard-pingon.png) : fer n° 3, Olivier, planche 453.
+- [`pieces/arret-1779/olivier-pl453-fer3-croix-comtes-lyon.png`](../arret-1779/olivier-pl453-fer3-croix-comtes-lyon.png) : la croix du fer n° 3.
 - [`pieces/arret-1779/olivier-pl453-fer3-gaspard-pingon.png`](../arret-1779/olivier-pl453-fer3-gaspard-pingon.png) : même fer n° 3, fichier de la galerie.
 - [`pieces/arret-1779/olivier-pl453-fer3-croix-comtes-lyon.png`](../arret-1779/olivier-pl453-fer3-croix-comtes-lyon.png) : même croix, fichier de la galerie.
 

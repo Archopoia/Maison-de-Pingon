@@ -328,37 +328,37 @@ Brouillon de recherche uniquement. Aucun fichier du dépôt n'a été modifié. 
 ## (d) Pièces proposées pour la galerie publique des Archives
 
 1. **Candida Gonzaga (1878), t. IV, p. 192 : PIGNONE, armes et origine provençale**
-   - Découpe : `images/candida-gonzaga-1878-v4-p192-pignone-arms-crop.jpg` (page entière : `candida-gonzaga-1878-v4-p192-pignone-provenza-full.jpg`)
+   - Découpe : `../../name-links/candida-gonzaga-1878-v4-p192-pignone-arms-crop.jpg` (page entière : `candida-gonzaga-1878-v4-p192-pignone-provenza-full.jpg`)
    - Légende FR : *Armes gravées de la maison Pignone (d'azur à la fasce d'or accompagnée de cinq pommes de pin d'or) et notice d'origine provençale, Candida Gonzaga, 1878, t. IV, p. 192.*
    - Légende EN : *Engraved arms of House Pignone (azure, a fess or between five pine cones or) and Provençal origin notice, Candida Gonzaga, 1878, Vol. IV, p. 192.*
    - Source : https://archive.org/details/MemorieDelleFamiglieNobiliDelleProv1 (feuillet 197)
 
 2. **Candida Gonzaga (1878), t. IV, pp. 192-193 : Rostaino Pignone et la baillie de Castellane en Provence (1290)**
-   - Découpes : `images/candida-gonzaga-1878-v4-p192-feudi-castellana-crop.jpg` et `images/candida-gonzaga-1878-v4-p193-rostaino-1290-crop.jpg`
+   - Découpes : `../../name-links/candida-gonzaga-1878-v4-p192-feudi-castellana-crop.jpg` et `../../name-links/candida-gonzaga-1878-v4-p193-rostaino-1290-crop.jpg`
    - Légende FR : *Concession de la bagliva de Castellane en Provence à Rostaino Pignone par Charles II d'Anjou en 1290, Candida Gonzaga, 1878, t. IV, pp. 192-193.*
    - Légende EN : *Grant of the baillie of Castellane in Provence to Rostaino Pignone by Charles II of Anjou in 1290, Candida Gonzaga, 1878, Vol. IV, pp. 192-193.*
    - Source : https://archive.org/details/MemorieDelleFamiglieNobiliDelleProv1 (feuillets 197-198)
 
 3. **Biagio Aldimari (1691), liv. III, pp. 683-684 : Della Famiglia Pignone, origine provençale et Menochio**
-   - Découpes : `images/aldimari-1691-p683-pignone-provenza-crop.jpg` et `images/aldimari-1691-p684-origine-francese-crop.jpg`
+   - Découpes : `../../name-links/aldimari-1691-p683-pignone-provenza-crop.jpg` et `../../name-links/aldimari-1691-p684-origine-francese-crop.jpg`
    - Légende FR : *Origine provençale des Pignone et mention de leur présence persistante en Provence d'après Menochio (cons. 30, liv. 1), Aldimari, Naples, 1691, pp. 683-684.*
    - Légende EN : *Provençal origin of the Pignone and note on their continued presence in Provence after Menochio (cons. 30, Book 1), Aldimari, Naples, 1691, pp. 683-684.*
    - Source : https://archive.org/details/bub_gb_VY3PDPSSSFcC (feuillets 700-701)
 
 4. **Ernst Förstemann (1856), col. 257 : radical BIG unissant Bigo, Pigo (866), Picco (816), Picho (760), Bega (938) et Beccus (713)**
-   - Découpe : `images/forstemann-1856-col257-big-pigo-picco-crop.jpg` (page entière : `forstemann-1856-col257-258-big-pigo-picco-full.jpg`)
+   - Découpe : `../../name-links/forstemann-1856-col257-big-pigo-picco-crop.jpg` (page entière : `forstemann-1856-col257-258-big-pigo-picco-full.jpg`)
    - Légende FR : *Unification des formes en B- et en P- (Pigo 866, Picco 816, Picho 760, Bega 938, Beccus 713) sous le radical BIG, Förstemann, Altdeutsches Namenbuch, 1856, col. 257.*
    - Légende EN : *Unification of B- and P- forms (Pigo 866, Picco 816, Picho 760, Bega 938, Beccus 713) under stem BIG, Förstemann, Altdeutsches Namenbuch, 1856, col. 257.*
    - Source : https://archive.org/details/bub_gb_rw4JAAAAQAAJ (feuillet 147)
 
 5. **Cartulaire de Savigny (1853), n° 18, p. 20 : Adpigo / Vel ad Pigo en Lyonnais (juillet 832)**
-   - Découpe : `images/savigny-1853-p20-adpigo-832-crop.jpg` (page entière : `savigny-1853-p20-adpigo-832-full.jpg`)
+   - Découpe : `../../name-links/savigny-1853-p20-adpigo-832-crop.jpg` (page entière : `savigny-1853-p20-adpigo-832-full.jpg`)
    - Légende FR : *Charte de juillet 832 nommant « in loco qui dicitur Adpigo » (note : « Vel ad Pigo ») à Theizé en Lyonnais, Cartulaire de Savigny, 1853, p. 20.*
    - Légende EN : *Charter of July 832 naming "in loco qui dicitur Adpigo" (note: "Vel ad Pigo") at Theizé in the Lyonnais, Cartulaire de Savigny, 1853, p. 20.*
    - Source : https://archive.org/details/cartulairedelabb01saviuoft (feuillet 149)
 
 6. **HPM Chartarum I (1836), n° LV, col. 92 : Ellirada coniux Begoni, ex genere Francorum (Asti, janvier 899)**
-   - Découpe : `images/hpm1-1836-col92-ellirada-begoni-899-crop.jpg` (page entière : `hpm1-1836-col92-ellirada-begoni-899-full.jpg`)
+   - Découpe : `../../name-links/hpm1-1836-col92-ellirada-begoni-899-crop.jpg` (page entière : `hpm1-1836-col92-ellirada-begoni-899-full.jpg`)
    - Légende FR : *Charte de janvier 899 à Casasco (Asti) nommant Ellirada, épouse de Begone (coniux Begoni), ex genere Francorum, HPM Chartarum I, 1836, col. 92.*
    - Légende EN : *Charter of January 899 at Casasco (Asti) naming Ellirada, wife of Begone (coniux Begoni), ex genere Francorum, HPM Chartarum I, 1836, col. 92.*
    - Source : https://archive.org/details/HistoriaePatriaeMonumenta1 (feuillet 127)
@@ -370,7 +370,7 @@ Brouillon de recherche uniquement. Aucun fichier du dépôt n'a été modifié. 
    - Source : https://archive.org/details/cartulairesdel00grenuoft (feuillet 214)
 
 8. **Nécrologe et cartulaire des Dominicains de Grenoble (1870), p. 70 : dom. Flurimondo Piconis, sacrista (16 juin 1390)**
-   - Découpe : `images/dominicains-grenoble-1870-p70-flurimondo-piconis-crop.jpg` (page entière : `dominicains-grenoble-1870-p70-florimundus-piconis-full.jpg`)
+   - Découpe : `../../name-links/dominicains-grenoble-1870-p70-flurimondo-piconis-crop.jpg` (page entière : `dominicains-grenoble-1870-p70-florimundus-piconis-full.jpg`)
    - Légende FR : *Acte du 16 juin 1390 nommant « dom. Flurimondo Piconis, sacrista » à Grenoble, Nécrologe et cartulaire des Dominicains de Grenoble, 1870, p. 70.*
    - Légende EN : *Act of 16 June 1390 naming "dom. Flurimondo Piconis, sacrista" at Grenoble, Nécrologe et cartulaire des Dominicains de Grenoble, 1870, p. 70.*
    - Source : https://archive.org/details/bub_gb_ldItJ9QpspEC (feuillet 76)

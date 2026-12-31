@@ -44,10 +44,10 @@ The same passage names "Claude Philiberte de Pingon, fille de Berard de Pingon, 
 **Note on the table.** The book's table OCR reads "Pinçon. 117. 176.", but the table itself was reported by the site's own notes as reading "Pingon" on the image. I did not re-check the table image in this session.
 
 **Images saved:**
-- \`images/goussancourt-1643-authors-list-leaf22-sig-iij-Pinconius-crop.jpg\` (crop of the entry)
+- \`../../picono/goussancourt-1643-authors-list-leaf22-sig-iij-Pinconius-crop.jpg\` (crop of the entry)
 - \`images/goussancourt-1643-authors-list-leaf22-sig-iij-full.jpg\` and \`images/goussancourt-1643-leaf22-full.jpg\` (full page "des Autheurs.")
-- \`images/goussancourt-1643-sales-genealogy-leaf947-Pingon-arms-crop.jpg\` (Pingon arms in the Sales genealogy)
-- \`images/goussancourt-1643-leaf829.jpg\` (Antoine Pingon)
+- \`../../picono/goussancourt-1643-sales-genealogy-leaf947-Pingon-arms-crop.jpg\` (Pingon arms in the Sales genealogy)
+- \`../../picono/goussancourt-1643-leaf829.jpg\` (Antoine Pingon)
 
 **Later edition.** Goussancourt, 1663 (IA \`bub_gb_pp3GV2AFf1sC\`): the OCR shows "PINGON." and "Pingon" for the same notices and no "Pinconius". Its list of authors was not checked on the image.
 
@@ -89,7 +89,7 @@ No hit was found for Pincon, Pinconus, Pinconio, Pinconi, de Pincono or Pinconis
 - It is worth keeping as a c-spelling from the 13th century in the Savoyard area, but it proves nothing about the family.
 - Not earlier than 1225.
 
-**Image:** \`images/saint-hugon-cartulary-acadsavoie-2s11-1869-p421-no42-1247-Vuillermus-de-Pinco-crop.jpg\`, with full leaves \`saint-hugon-acadsavoie-2s11-leaf577-full.jpg\` (p. 420) and \`leaf578-full.jpg\` (p. 421).
+**Image:** \`../../picono/saint-hugon-cartulary-acadsavoie-2s11-1869-p421-no42-1247-Vuillermus-de-Pinco-crop.jpg\`, with full leaves \`saint-hugon-acadsavoie-2s11-leaf577-full.jpg\` (p. 420) and \`leaf578-full.jpg\` (p. 421).
 
 ---
 
@@ -114,7 +114,7 @@ Index: "Piconus (Guilielmus). 177."
 
 **Assessment.** A witness named Guillelmus Picono, without "de", at Castellane in Haute-Provence, three years after Henry's will. It is the only new person found under a "Picono" form. Nothing links him to Aix or to Henry's family. He is not earlier than 1225.
 
-**Image:** \`images/lerins-moris-1905-p177-no107-25mar1256-Castellane-Guillelmo-Picono-crop.jpg\`, full leaf \`images/lerins-1905-leaf301-p177-Guillelmo-Picono-full.jpg\`.
+**Image:** \`../../picono/lerins-moris-1905-p177-no107-25mar1256-Castellane-Guillelmo-Picono-crop.jpg\`, full leaf \`images/lerins-1905-leaf301-p177-Guillelmo-Picono-full.jpg\`.
 
 ### 3.3 Other late "Piconis"
 
@@ -179,9 +179,9 @@ Given by "Willelmus Grimoardi et frater meus Arnaldus" with others, witnessed by
 **Why the lead stays open:** the spelling overlap is real. The Aix canon is written "de Picono" in 1244 and "de Pigone" in 1246, and the Conques witness is written "de Pigon" and "de Picon". The Eynesse "château de Picon" shows that Picon could be a lordly place name. But a shared spelling is not a genealogy. Nothing found supports or excludes a link. Testing it would need the later lords of Picon at Eynesse (who they were, and their arms) and any record of movement between Guyenne and Provence, none of which was found here.
 
 **Images:**
-- \`images/conques-desjardins-1879-p52-no52-Braigs-1074-1087-Grimoardi-de-Pigon-crop.jpg\`
-- \`images/conques-desjardins-1879-p54-no53-Vinairols-1076-Grimoardi-de-Picon-crop.jpg\`
-- \`images/conques-desjardins-1879-p491-index-Picon-com-d-Eynesse-Gironde-crop.jpg\`
+- \`../../picono/conques-desjardins-1879-p52-no52-Braigs-1074-1087-Grimoardi-de-Pigon-crop.jpg\`
+- \`../../picono/conques-desjardins-1879-p54-no53-Vinairols-1076-Grimoardi-de-Picon-crop.jpg\`
+- \`../../picono/conques-desjardins-1879-p491-index-Picon-com-d-Eynesse-Gironde-crop.jpg\`
 - Full spreads: \`leaf103\`, \`leaf104\`, \`leaf323-index-full.jpg\`
 
 ---
@@ -209,7 +209,7 @@ Index, p. 588 (verified on image): "Pingonis, Humbertus de Poncino, Lugdun. dioc
 
 **Assessment.** The 1446 act itself says the Sion notary was "de Poncino", of the diocese of Lyon, living in Chambéry. Poncin in the Bugey was the base of the Savoyard Pingon notaries. So Humbertus Pingonis of Sion very probably belonged to the Poncin/Bugey Pingon family. That is a strong hypothesis: the act gives his origin, but no document found states his parentage. The site's own notes call the identity with the receiver of 1457 "tradition familiale". No link to Aix is shown.
 
-**Images:** \`images/valais-gremaud-MDR39-p339-1446-Humbertus-Pingonis-de-Poncino-crop.jpg\`, \`images/valais-gremaud-MDR39-p588-index-Pingonis-Humbertus-de-Poncino-crop.jpg\`, \`images/sion-archiv-schweiz-gesch-t2-1843-p242-1446-Humberto-Pingonis-crop.jpg\`.
+**Images:** \`../../picono/valais-gremaud-MDR39-p339-1446-Humbertus-Pingonis-de-Poncino-crop.jpg\`, \`../../picono/valais-gremaud-MDR39-p588-index-Pingonis-Humbertus-de-Poncino-crop.jpg\`, \`../../picono/sion-archiv-schweiz-gesch-t2-1843-p242-1446-Humberto-Pingonis-crop.jpg\`.
 
 ### 5.2 Widow of Petrus Pingonis, Geneva, 1477
 
@@ -221,7 +221,7 @@ The index lists "Pingonis, Petri relicta, videlicet heredes Guillermi de Boulo, 
 
 **Assessment.** A widow in Geneva in 1477, heir of Guillermus de Boulo. Nothing found connects her husband Petrus to Poncin, to the Sion notary, or to Aix.
 
-**Image:** \`images/geneva-blondel-1919-MDG-in4-t5-p121-cadastre-1477-no499-relicta-Petri-Pingonis-crop.jpg\`.
+**Image:** \`../../picono/geneva-blondel-1919-MDG-in4-t5-p121-cadastre-1477-no499-relicta-Petri-Pingonis-crop.jpg\`.
 
 ### 5.3 Amedeus son of the late Donatus Pingonis, Geneva, 13 January 1515
 
@@ -233,11 +233,11 @@ The index identifies "Sanctus Felix in Albanesio (St-Félix, Hte-Savoie)".
 
 **Assessment.** A weaver (*tissoctus*) from Saint-Félix in the Albanais (Haute-Savoie), made a burgess of Geneva in 1515, living in the parish of Saint-Victor. His origin in the Albanais, in northern Savoy, is documented. No document links him or his father Donatus to the Poncin notaries or to Aix.
 
-**Image:** \`images/geneva-registres-conseil-t8-p13-13jan1515-Amedeus-filius-Donati-Pingonis-crop.jpg\`.
+**Image:** \`../../picono/geneva-registres-conseil-t8-p13-13jan1515-Amedeus-filius-Donati-Pingonis-crop.jpg\`.
 
 ### 5.4 Other Pingon mentions in the region
 
-- **Vaud.** F. Forel, *Chartes communales du pays de Vaud dès l'an 1214 à l'an 1527* (Lausanne, 1872), p. 329, no. 115, "1515, 8 novembre. Franchises du roi des arquebusiers de la ville d'Yverdon. Archives d'Yverdon, n° 22". Ending, verified on image: "Datum Gebennis, die octava mensis novembris, millesimo quingentesimo decimo quinto. — Subsignatum Pingon." This is a ducal secretary's signature, and the person is not named. Ducal secretaries named Pingon (Pietro, 1452) are known from the Turin index, so a Savoyard ducal secretary is the likely reading, but that is a hypothesis. Image: \`images/vaud-forel-1872-chartes-communales-p329-no115-8nov1515-Subsignatum-Pingon-crop.jpg\`.
+- **Vaud.** F. Forel, *Chartes communales du pays de Vaud dès l'an 1214 à l'an 1527* (Lausanne, 1872), p. 329, no. 115, "1515, 8 novembre. Franchises du roi des arquebusiers de la ville d'Yverdon. Archives d'Yverdon, n° 22". Ending, verified on image: "Datum Gebennis, die octava mensis novembris, millesimo quingentesimo decimo quinto. — Subsignatum Pingon." This is a ducal secretary's signature, and the person is not named. Ducal secretaries named Pingon (Pietro, 1452) are known from the Turin index, so a Savoyard ducal secretary is the likely reading, but that is a hypothesis. Image: \`../../picono/vaud-forel-1872-chartes-communales-p329-no115-8nov1515-Subsignatum-Pingon-crop.jpg\`.
 - **Geneva registers** also contain Pinguini (Guido, Girardus, Julianus, Petrus dictus Malliciouz) and Pinget (Theobaldus, Petrus, Claudius of Cartigny). These look like separate names, and nothing ties them to Pingon.
 
 ### 5.5 Connection summary
@@ -297,4 +297,4 @@ Found while re-checking an earlier background scan of the Côte-d'Or inventories
 
 **Assessment.** A Burgundian captain-castellan named "Guy de Picons", in a bundle covering 1369–1542; the inventory gives no individual date for his receipts. The neighbouring entries mention Philippe le Bon and Duke Charles. Nothing links him to Aix, Provence or the Savoyard Pingon. It is recorded as another "Picon-" spelling, late and in Burgundy.
 
-**Images:** `images/cote-dor-inventaire-B-1878-p182-B11832-Rochefort-Guy-de-Picons-crop.jpg`, `images/cote-dor-inventaire-B-1878-p181-B11832-heading-crop.jpg`, and the full pages `…-p182-…-full.jpg`, `…-p181-…-full.jpg`.
+**Images:** `../../picono/cote-dor-inventaire-B-1878-p182-B11832-Rochefort-Guy-de-Picons-crop.jpg`, `images/cote-dor-inventaire-B-1878-p181-B11832-heading-crop.jpg`, and the full pages `…-p182-…-full.jpg`, `…-p181-…-full.jpg`.
