@@ -1,0 +1,993 @@
+{
+ "doubles": {
+  "cartulairedelabb01sain": "cartulairelabbaye00sain",
+  "bub_gb_VY3PDPSSSFcC": "bub_gb_ESZLdwn8640C",
+  "bub_gb_aerTW-MKeNgC": "gri_33125010707517",
+  "bub_gb_5Foq6N4zn6UC": "gri_33125010707517",
+  "bub_gb_YCufjBzjmmgC": "gri_33125010707517"
+ },
+ "proteges": [
+  "IA41522117_0017",
+  "SAB-51_3-4",
+  "SAB-Trabut-Cussac",
+  "fr-mmsh-mdq-prj-mg-004",
+  "slouisoftoulouse00toyn",
+  "lettrescommunes05romeuoft",
+  "lettrescommunes07romeuoft",
+  "memoiresetdocusocidarcgeninqu5",
+  "manueldelamateur05oliv",
+  "IA41546311_0059",
+  "cartulairedelabbayedebonneco1"
+ ],
+ "titres": {
+  "archive.org/details/cartulairelabbaye00sain": "Desjardins, Cartulaire de l’abbaye de Conques en Rouergue, 1879",
+  "archive.org/details/cartulairedelabb01saviuoft": "Bernard, Cartulaire de l’abbaye de Savigny, t. I, 1853",
+  "archive.org/details/cartulairedelabb02marsuoft": "Guérard, Cartulaire de l’abbaye de Saint-Victor de Marseille, t. II, 1857",
+  "archive.org/details/cartulairedelabbayedebonneco1": "Verlaguet, Cartulaire de l’abbaye de Bonnecombe, t. I, 1925",
+  "archive.org/details/cartulairedelab02natigoog": "Moris, Cartulaire de l’abbaye de Lérins, 2e partie, 1905",
+  "archive.org/details/cartulairesdel00grenuoft": "Marion, Cartulaires de l’église cathédrale de Grenoble, dits de Saint-Hugues, 1869",
+  "archive.org/details/cartulairedesain00ragu": "Ragut, Cartulaire de Saint-Vincent de Mâcon, 1864",
+  "archive.org/details/GrandidierPieces2": "Grandidier, Histoire d’Alsace, pièces justificatives, t. II, 1787",
+  "archive.org/details/HistoriaePatriaeMonumenta1": "Historiae Patriae Monumenta, Chartarum t. I, 1836",
+  "archive.org/details/HistoriaePatriaeMonumenta2": "Historiae Patriae Monumenta, t. II, Leges municipales, 1838",
+  "archive.org/details/HistoriaePatriaeMonumenta6": "Historiae Patriae Monumenta, Chartarum t. II, 1853",
+  "archive.org/details/HistoriaePatriaeMonumenta16": "Historiae Patriae Monumenta, t. XVI, Leges municipales, t. II, 1876",
+  "archive.org/details/IA41522117_0017": "Bonnecorse de Lubières, La condition des gens mariés en Provence, 1929",
+  "archive.org/details/IA41546311_0059": "Cordey, Les comtes de Savoie et les rois de France, 1911",
+  "archive.org/details/MemorieDelleFamiglieNobiliDelleProv1": "Candida Gonzaga, Memorie delle famiglie nobili, t. IV, 1878",
+  "archive.org/details/RegestaHonoriiPapaeIIIIvssvEtMvnif": "Pressutti, Regesta Honorii papae III, t. II, 1895",
+  "archive.org/details/RegestenZurSchweizergeschichte4yr1918": "Wirz, Regesten zur Schweizergeschichte aus den päpstlichen Archiven, 1918",
+  "archive.org/details/SAB-51_3-4": "Société archéologique de Bordeaux, t. 51, 1934",
+  "archive.org/details/SAB-Trabut-Cussac": "Trabut-Cussac, Le livre des hommages d’Aquitaine, 1959",
+  "archive.org/details/TO01235276": "Manno, Il patriziato subalpino, 1895",
+  "archive.org/details/TO0E047504": "Perachino di Cigliano, Memorie della vita e degli scritti di Emmanuele Filiberto di Pingon, 1792",
+  "archive.org/details/VEAE082423": "Arrêt de la Royale Chambre des comptes concernant les armoiries de la maison de Pingon, 1779",
+  "archive.org/details/actasanctorumquo24boll": "Acta Sanctorum, juin, t. V, 1867",
+  "archive.org/details/annalidelledues01camegoog": "Camera, Annali delle Due Sicilie, t. II, 1860",
+  "archive.org/details/archivesgnalogi03laingoog": "Lainé, Archives généalogiques et historiques de la noblesse de France, 1828",
+  "archive.org/details/archiveshistori00girogoog": "Archives historiques du département de la Gironde, t. 30, 1895",
+  "archive.org/details/archivfrschweize02zric": "Archiv für schweizerische Geschichte, t. 2, 1843",
+  "archive.org/details/arnoldvonselehof00baum": "Baumbach, Arnold von Selehofen, Erzbischof von Mainz, 1871",
+  "archive.org/details/bsss-iii": "Baudi di Vesme, Durando et Gabotto, Cartario della abazia di Cavour, 1912",
+  "archive.org/details/bub_gb_-IwL8ntNeU8C": "Goussancourt, Le martyrologe des chevaliers de Malte, 1643",
+  "archive.org/details/gri_33125010707517": "Guichenon, Histoire de Bresse et de Bugey, 1650",
+  "archive.org/details/gri_33125010872857": "Guichenon, Histoire généalogique de la royale maison de Savoie, 1660",
+  "archive.org/details/bub_gb_9mRHAAAAYAAJ": "Böhmer et Will, Regesta archiepiscoporum Maguntinensium, t. I, 1877",
+  "archive.org/details/bub_gb_ESZLdwn8640C": "Aldimari, Memorie historiche di diverse famiglie nobili, 1691",
+  "archive.org/details/bub_gb_NDQ1AAAAQAAJ": "Baux, Nobiliaire du département de l’Ain, 1864",
+  "archive.org/details/bub_gb_NhIteNbmImMC": "Pingon, Inclytorum Saxoniae Sabaudiaeque principum arbor gentilitia, 1581",
+  "archive.org/details/bub_gb_T5SdfK4DyLoC": "Bouche, La chorographie ou description de Provence, et l’histoire du même pays, 1664",
+  "archive.org/details/bub_gb_dsVWAAAAMAAJ": "Rheinischer Antiquarius, 1845",
+  "archive.org/details/bub_gb_ldItJ9QpspEC": "Nécrologe et cartulaire des Dominicains de Grenoble, 1870",
+  "archive.org/details/bub_gb_q98yAQAAMAAJ": "Hoogeweg, Urkundenbuch des Hochstifts Hildesheim, t. II, 1901",
+  "archive.org/details/bub_gb_qaJYAAAAMAAJ": "Artefeuil, Histoire héroïque de la noblesse de Provence, 1776",
+  "archive.org/details/bub_gb_rw4JAAAAQAAJ": "Förstemann, Altdeutsches Namenbuch, t. I, 1856",
+  "archive.org/details/bub_gb_rztB2BVg5xMC": "Menochio, Consilia, 1609",
+  "archive.org/details/bub_gb_wCS9sGpHP2QC": "Pingon, Augusta Taurinorum, 1577",
+  "archive.org/details/bub_man_ac40d0db4bc128759432545d8e1b246a": "Chevalier, Regeste dauphinois, t. II, 1913",
+  "archive.org/details/bub_man_894e5f1159bea4e53176edf102329a4b": "Chevalier, Regeste dauphinois, t. IV, 1915",
+  "archive.org/details/bub_man_052f628c83d4748ce71ea0869dd97e8d": "Chevalier, Regeste dauphinois, t. V, 1921",
+  "archive.org/details/chartescommunal00foregoog": "Forel, Chartes communales du pays de Vaud, 1872",
+  "archive.org/details/codexastensisqui02sell": "Sella, Codex Astensis, t. II",
+  "archive.org/details/dictionnairetopo00brun": "Brun-Durand, Dictionnaire topographique de la Drôme, 1891",
+  "archive.org/details/dictionnairetopo00philuoft": "Philipon, Dictionnaire topographique de l’Ain, 1911",
+  "archive.org/details/documentsrelati01gremgoog": "Gremaud, Documents relatifs à l’histoire du Vallais",
+  "archive.org/details/extraitsdescompt00lecouoft": "Lecoy de la Marche, Extraits des comptes et mémoriaux du roi René, 1873",
+  "archive.org/details/fr-mmsh-mdq-prj-mg-004": "Baratier, Enquêtes sur les droits et revenus de Charles Ier d’Anjou en Provence (1252 et 1278)",
+  "archive.org/details/galliachristiana02albauoft": "Albanès et Chevalier, Gallia christiana novissima, t. II, 1899",
+  "archive.org/details/goetheskunstsamm02goet": "Schuchardt, Goethe’s Kunstsammlungen, t. II, 1848",
+  "archive.org/details/inventairedesti00unkngoog": "Inventaire des titres recueillis par Samuel Guichenon, 1851",
+  "archive.org/details/inventairesomma00rhgoog": "Guigue, Archives du Rhône, inventaire sommaire, série H, t. I, 1895",
+  "archive.org/details/inventairesomma01rossgoog": "Rossignol, Archives de la Côte-d’Or, inventaire sommaire, série B, 1878",
+  "archive.org/details/inventairesomma02rossgoog": "Rossignol, Archives de la Côte-d’Or, inventaire sommaire, série B, 1873",
+  "archive.org/details/inventairesomma04rossgoog": "Rossignol, Archives de la Côte-d’Or, inventaire sommaire, série B, 1894",
+  "archive.org/details/lesregistresdegr01cathuoft": "Auvray, Les registres de Grégoire IX, t. I, 1896",
+  "archive.org/details/lettrescommunes05romeuoft": "Mollat, Jean XXII, Lettres communes, t. V",
+  "archive.org/details/lettrescommunes07romeuoft": "Mollat, Jean XXII, Lettres communes, t. VII",
+  "archive.org/details/manueldelamateur05oliv": "Olivier, Manuel de l’amateur de reliures armoriées françaises, 5e série, 1924",
+  "archive.org/details/memoiresetdocum32soci": "Société savoisienne d’histoire et d’archéologie, Mémoires et documents, t. 32",
+  "archive.org/details/memoiresetdocum33soci": "Société savoisienne d’histoire et d’archéologie, Mémoires et documents, t. 33",
+  "archive.org/details/memoiresetdocusocidarcgeninqu5": "Blondel, Les faubourgs de Genève au XVe siècle, 1919",
+  "archive.org/details/memoiresocieteacadsavoie2s11": "Académie de Savoie, Mémoires, 2e série, t. XI, 1869",
+  "archive.org/details/memoiresocieteacadsavoie4s4": "Académie de Savoie, Mémoires, 4e série, t. IV, 1893 (Mareschal de Luciane, Quelques vieux papiers des Pingon)",
+  "archive.org/details/miscellaneadist01patrgoog": "Miscellanea di storia italiana, 1906 (Rossi, Documenti inediti, Ventimiglia)",
+  "archive.org/details/mmoiresetdocume22gengoog": "Société d’histoire de Genève, Mémoires et documents, t. 22",
+  "archive.org/details/p2cataloguedelab00costuoft": "Vingtrinier, Catalogue de la bibliothèque lyonnaise de M. Coste, 1853",
+  "archive.org/details/procsdestempli01tempuoft": "Michelet, Procès des Templiers, t. I, 1841",
+  "archive.org/details/recueildactesrel34bmuoft": "Bémont, Recogniciones feodorum in Aquitania, 1914",
+  "archive.org/details/recueildescharte01clunuoft": "Bernard et Bruel, Recueil des chartes de l’abbaye de Cluny, t. I, 1876",
+  "archive.org/details/registresduconse08geneuoft": "Registres du Conseil de Genève, t. 8",
+  "archive.org/details/rlesgasc02michuoft": "Bémont, Rôles gascons, t. II",
+  "archive.org/details/runiondessoci20franuoft": "Réunion des sociétés des beaux-arts des départements, 20e session",
+  "archive.org/details/sancepublique04unkngoog": "Académie d’Aix, Séance publique, 1809",
+  "archive.org/details/slouisoftoulouse00toyn": "Toynbee, S. Louis of Toulouse and the process of canonisation, 1929",
+  "archive.org/details/A1112066": "La Chesnaye des Bois, Dictionnaire généalogique, héraldique, historique et chronologique, 1761",
+  "archive.org/details/RevueSavoisienne21": "Revue savoisienne, 21e année, 1880",
+  "archive.org/details/boletindelareala87madr": "Boletín de la Real Academia de la Historia, t. 87",
+  "archive.org/details/bub_gb_Dt0mtDAurGsC": "Grillet, Dictionnaire historique du Mont-Blanc et du Léman, 1807",
+  "archive.org/details/inventairesommai05arch": "Rolle, Archives communales de Lyon, inventaire sommaire, 1865",
+  "archive.org/details/lesarchivesangev01durr_0": "Durrieu, Les archives angevines de Naples, 1886",
+  "gallica.bnf.fr/ark:/12148/bpt6k1505128b": "Arrêt de Turin du 19 janvier 1779, Gallica",
+  "gallica.bnf.fr/ark:/12148/bpt6k54159264": "Révérend du Mesnil, Armorial historique de Bresse, Bugey, Dombes, Pays de Gex, Gallica",
+  "babel.hathitrust.org/cgi/pt?id=mdp.39015025953632&seq=538&view=plaintext": "Révérend du Mesnil, Armorial historique de Bresse, 1874, p. 518, le texte",
+  "babel.hathitrust.org/cgi/pt?id=mdp.39015025953632&seq=538&view=1up": "Révérend du Mesnil, Armorial historique de Bresse, 1874, p. 518, la page",
+  "babel.hathitrust.org/cgi/ssd?id=mdp.39015025953632&seq=538": "Révérend du Mesnil, Armorial historique de Bresse, 1874, p. 518, HathiTrust",
+  "gallica.bnf.fr/ark:/12148/bpt6k1505128b/f62.item.r=Pingon": "Arrêt de Turin du 19 janvier 1779, Gallica, recherche du nom",
+  "gallica.bnf.fr/ark:/12148/bpt6k3147037/f446.image": "Lurion, Nobiliaire de Franche-Comté, 1890, p. 416, Pingon de Vallier",
+  "gallica.bnf.fr/ark:/12148/bpt6k3147037/f657.image": "Lurion, Nobiliaire de Franche-Comté, 1890, p. 627",
+  "gallica.bnf.fr/ark:/12148/bpt6k3147037/f658.image": "Lurion, Nobiliaire de Franche-Comté, 1890, p. 628",
+  "gallica.bnf.fr/ark:/12148/bpt6k65800471/f59.item": "Foras, Armorial et nobiliaire de Savoie, t. I, vue 59, preuves de 1717",
+  "gallica.bnf.fr/ark:/12148/bpt6k65800471/f72.item": "Foras, Armorial et nobiliaire de Savoie, t. I, vue 72, Archives du Rhône, H 191",
+  "gallica.bnf.fr/ark:/12148/bpt6k65800471/f102.item": "Foras, Armorial et nobiliaire de Savoie, t. I, vue 102, article Arestel",
+  "catalogue.bnf.fr/ark:/12148/cb30881392z.public": "Foras, Armorial et nobiliaire de Savoie, notice de la Bibliothèque nationale",
+  "gallica.bnf.fr/ark:/12148/bpt6k1557055w": "Guichenon, sur Gallica",
+  "gallica.bnf.fr/ark:/12148/bpt6k8727898h": "Nicolas de Hauteville, Histoire de la maison de saint François de Sales, 1669, Gallica",
+  "catalogue.bnf.fr/ark:/12148/cb39341390t": "Nicolas de Hauteville, Histoire de la maison de saint François de Sales, 1669, notice",
+  "hdl.handle.net/2027/uc1.c2992667": "Guigue, Topographie historique du département de l’Ain, 1873",
+  "sindone.univoca.org/?portfolio=torino-biblioteca-reale-sindon-evangelica-accesserunt-hymni-aliquot-insignis-bulla-pontifica": "Bibliothèque royale de Turin, notice de la Sindon evangelica",
+  "columbusrarebooks.com/pages/books/909/philibert-de-pingon/sindon-evangelica-accesserunt-hymni-aliquot-insignis-bulla-pontificia": "Sindon evangelica, notice de Columbus Rare Books",
+  "colenda.library.upenn.edu/catalog/81431-p37d2qq3m": "Sindon evangelica, 1581, université de Pennsylvanie",
+  "voltaireathome.hautetfort.com/archive/2016/03/09/si-cette-proposition-vous-convient-voulez-vous-me-dire-combi-5771725.html": "Voltaire à Hyacinthe de Pingon, Ferney, 22 mars 1761",
+  "fr.wikisource.org/wiki/Correspondance_de_Voltaire/1764/Lettre_5838": "Voltaire à d’Argental, 7 décembre 1764, Wikisource, lettre 5838",
+  "republicofletters.stanford.edu/publications/voltaire/correspondents": "Université Stanford, les correspondants de Voltaire",
+  "fr.wikisource.org/wiki/Le_grand_dictionnaire_historique/éd._de_1759/Pingon": "Moréri, Grand dictionnaire historique, 1759, article Pingon",
+  "jesusmarie.free.fr/francois_de_sales_lettres_tome_1.html": "Œuvres de saint François de Sales, t. XI, lettre CV",
+  "donboscosanto.eu/francesco_di_sales/11-Oeuvres de Saint Francois de Sales-Tome XI-Vol.1-Lettres.pdf": "Œuvres de saint François de Sales, t. XI",
+  "gasconrolls.org/indexes/entity-027953.html": "Gascon Rolls, C 61/54, index des personnes",
+  "gasconrolls.org/en/edition/calendars/C61_54/document.html": "Gascon Rolls, C 61/54, nos 225-226",
+  "gasconrolls.org/en/edition/calendars/C61_70/chronological.html": "Gascon Rolls, C 61/70",
+  "guyenne.fr/ArchivesPerigord/Wolfenbuttel/recogniciones_feodorum_bemont.htm": "Bémont, Recogniciones feodorum, sur guyenne.fr",
+  "guyenne.fr/ArchivesPerigord/Wolfenbuttel/Recognitiones.htm": "Manuscrit de Wolfenbüttel, Recognitiones, sur guyenne.fr",
+  "guyenne.fr/ArchivesPerigord/SHAP/T47_1920/Bastides_roles_gascons.htm": "Société historique du Périgord, t. XLVII, 1920, Grimoart de Picon, 1265",
+  "guyenne.fr/ArchivesPerigord/BNF/Tome77/BnF_Tome77_Chartes.htm": "Bibliothèque nationale, collection Périgord, t. 77, chartes",
+  "guyenne.fr/ArchivesPerigord/Cartulaires/cartulaire_saint-florent.htm": "Cartulaire de Saint-Florent de Saumur, chartes de Guyenne",
+  "books.google.com/books?id=Ai3nfaCtjTYC": "Cartulaire de La Réole, Archives historiques de la Gironde, t. V, 1863",
+  "shsr.ch/mdr/MDR39_02.html": "Gremaud, Documents relatifs à l’histoire du Vallais, t. VIII, p. 339, 31 août 1446",
+  "coats-of-arms-heraldry.com/armoriaux/rietstap/blasons_PICA_PIEP.html": "Rietstap, Armorial général, Picon et Pico",
+  "mirador.scdi-montpellier.fr/?idmanifest=7058&mirador=124": "Montpellier, faculté de médecine, H 97, pièce 27-18bis, la page du mémoire",
+  "mirador.scdi-montpellier.fr/?idmanifest=7062": "Montpellier, faculté de médecine, H 97, pièce 27-21",
+  "mirador.scdi-montpellier.fr/?idmanifest=7063": "Montpellier, faculté de médecine, H 97, pièce 27-22",
+  "mirador.scdi-montpellier.fr/?idmanifest=7064": "Montpellier, faculté de médecine, H 97, pièce 27-23, mémoire de Cusy",
+  "archives.ain.fr/ark:/22231/vta69c0384f74a50329": "Archives de l’Ain, registre de Vieu-d’Izenave",
+  "archives.ain.fr/ark:/22231/vtab1cb1898db87f8b5": "Archives de l’Ain, mariage de 1691",
+  "archives.rhone.fr/ark:/28729/5nq1mgst6r7f": "Archives du Rhône, 1 E 2329 à 2331",
+  "archives.rhone.fr/ark:/28729/s1z8qkp2nwrg": "Archives du Rhône, 1 E 2328, notice",
+  "archives.rhone.fr/media/3ec9b370-b9ff-4f06-9492-a74ccb89db1e.pdf": "Archives du Rhône, inventaire des fonds de familles, 1 E 2328 et suivants",
+  "archives.rhone.fr/media/cfcbe585-edef-4f4c-8eca-7ebbc221d4df.pdf": "Archives du Rhône, inventaire 48 H, ordre de Malte",
+  "archives.rhone.fr/ark:/28729/j6vrc170gkfz/46dd25e3-14ce-4e37-857c-d9351fc2ad28": "Archives du Rhône, 1 G 51, folios 82v–84, visite du 30 août 1655",
+  "archives.ain.fr/ark:/22231/vtac9de51c8ac59b985/img:FRAD001_EC_LAGNIEU_1781-1781_BMS_056": "Archives de l’Ain, registre paroissial de Lagnieu, 1781, vue 56",
+  "archives13.fr/data/etat_sommaire_par_etude_18.pdf": "Archives des Bouches-du-Rhône, état sommaire des notaires, étude 18",
+  "archives13.fr/data/etat_sommaire_par_etude_7.pdf": "Archives des Bouches-du-Rhône, 301 E, état sommaire des notaires, étude 7",
+  "archives13.fr/archive/recherche/cadastre/n:36": "Archives des Bouches-du-Rhône, cadastre",
+  "archives13.fr/archive/recherche/notaire/n:47": "Archives des Bouches-du-Rhône, notaires",
+  "archives.ain.fr/archive/fonds/FRAD001_3E_NOTAIRES_005": "Archives de l’Ain, fonds des notaires",
+  "archives.ain.fr/archive/catalogue/Communesdelain/boyeux-saint-jerome/n:312": "Archives de l’Ain, catalogue de Boyeux-Saint-Jérôme",
+  "archives.ain.fr/archive/catalogue/Communesdelain/aranc/n:312": "Archives de l’Ain, catalogue d’Aranc",
+  "archives.ain.fr/archive/recherche/etatcivil/n:88": "Archives de l’Ain, état civil numérisé",
+  "archiviodistatotorino.cultura.gov.it/bibl_res": "Archives d’État de Turin, bibliothèque ancienne",
+  "archiviodistatotorino.cultura.gov.it/richiesta-di-riproduzione": "Archives d’État de Turin, demandes de reproduction",
+  "archiviodistatotorino.cultura.gov.it/sala-di-studio-virtuale": "Archives d’État de Turin, salle d’étude virtuelle",
+  "archiviodistatotorino.cultura.gov.it/aggiornamento-accesso-sale-studio": "Archives d’État de Turin, accès aux salles",
+  "archiviodistatotorino.cultura.gov.it/doc/Prot-Notai-Ducali_Inventari_P-Q.pdf": "Archives d’État de Turin, répertoire des protocoles des notaires ducaux, lettre P",
+  "francearchives.gouv.fr/fr/facomponent/3458eaf113420eb9ed33f3c92c90b40de42db07e": "Archives nationales, F/7/4835/1, Aimé-Vincent-Gaspard de Pingon",
+  "francearchives.gouv.fr/fr/facomponent/3d3236931e6ff2a00289904e3d5afe949d2c9d05": "Archives nationales, F/7/4835/1, notice du carton",
+  "francearchives.gouv.fr/fr/facomponent/4287129cd1679bb7dc89de614ca00b46877fa24e": "Archives nationales, cultes, Jean Julien de Pingon",
+  "francearchives.gouv.fr/fr/facomponent/dfd0fb5c3651a8f7edcce27877f23ff60cd98d99": "Archives nationales, cultes, Louis de Pingon",
+  "francearchives.gouv.fr/facomponent/04dcd08a0c232c591602a89febc3b2c4a743fd41": "FranceArchives, 1 J 124, 1554",
+  "arca.irht.cnrs.fr/ark:/63955/md25k930f40b": "Archives des Bouches-du-Rhône, B 1402, Liber Catene",
+  "arca.irht.cnrs.fr/ark:/63955/md29b5646z4n": "Archives de Maine-et-Loire, H 3466, rouleau de Montcaret",
+  "badigit.comune.bologna.it/stemmi/dettaglio.asp?lettera=1753": "Archiginnasio de Bologne, écu de Charles-Emmanuel de Pingon, 1588–1589",
+  "badigit.comune.bologna.it/stemmi/dettaglio.asp?lettera=2747": "Archiginnasio de Bologne, écu de Béraud de Pingon, 1581–1582",
+  "officiersgrepsomm.uqam.ca/page/biographie.php?tri=P": "Provincia, catalogue des officiers du comte de Provence, notice Pigono",
+  "legifrance.gouv.fr/jorf/texte_jo/JORFTEXT000044560868": "Journal officiel, décret du 23 décembre 2021",
+  "iris.unito.it/retrieve/e27ce430-a79d-2581-e053-d805fe0acbaa/Rosso_Insignia.pdf": "Rosso et Naso, Insignia doctoralia, n° 14",
+  "hal.science/hal-04916109/document": "Laurent Perrillat, étude de 2018, texte entier, HAL",
+  "shs.cairn.info/revue-dix-septieme-siecle-2009-2-page-239": "Andrea Merlotti, Dix-septième siècle, 2009",
+  "tcd.ie/French/assets/pdf/FD-French-Departmental-Newsletter-1-(MT 2022-23).pdf": "Trinity College de Dublin, lettre du département de français, 2022",
+  "treccani.it/enciclopedia/filiberto-pingone_(Dizionario-Biografico)": "Andrea Merlotti, Pingone, Emanuele Filiberto, Dizionario biografico degli italiani, 2015",
+  "treccani.it/enciclopedia/raimondo-berengario-d-angio_(Dizionario-Biografico)": "Dizionario biografico degli italiani, Raimondo Berengario d’Angiò",
+  "doi.org/10.3917/rma.202.0377": "Deux comtes au service de Louis le Pieux, Bégon et Bérenger, Revue du Moyen Âge",
+  "genealogie-aveyron.fr/spip.php?article496": "Cercle généalogique de l’Aveyron, toponymie",
+  "sabaudia.bibli.fr/index.php?id=10450&lvl=bulletin_display": "Roger Devos, La maison Pingon, Revue savoisienne, 1994 et 1995",
+  "books.openedition.org/alpara/1574": "La maison canoniale du comte de Pingon, à Lyon, Alpara",
+  "books.openedition.org/pur/129864": "La fin des chanoines-comtes de Lyon, Presses universitaires de Rennes",
+  "uppsatser.se/om/Hugues+de+Pingon": "Université de Linköping, mémoire de master d’Hugues de Pingon, 2025",
+  "enc.hal.science/hal-04011901": "Le duc, le châtelain et le territoire, thèse de l’École des chartes, 2020",
+  "en.centrejean23.com/tourism/sales-anglais.pdf": "Christian Regat, Académie salésienne",
+  "commons.wikimedia.org/wiki/File:CasaPingone1.JPG": "Wikimedia Commons, Casa del Pingone, première vue",
+  "commons.wikimedia.org/wiki/File:CasaPingone2.JPG": "Wikimedia Commons, Casa del Pingone, deuxième vue",
+  "commons.wikimedia.org/wiki/File:Maison_Pingon_Annecy_2.jpg": "Wikimedia Commons, maison Pingon à Annecy, deuxième vue",
+  "commons.wikimedia.org/wiki/File:Maison_Pingon_Annecy_1.jpg": "Wikimedia Commons, maison Pingon à Annecy",
+  "commons.wikimedia.org/wiki/File:Portrait_of_Gaspard_de_Pingon_de_Prangin_(by_Giuseppe_Dupra).png": "Wikimedia Commons, portrait de Gaspard de Pingon de Prangin, par Dupra",
+  "commons.wikimedia.org/wiki/File:Pingone_Emanuele_Filiberto._Sindon_Evangelica_Accesserunt_hymni_aliquot,_insignis_bulla_pontificia._Torino,_Eredi_di_Niccolò_Bevilaqua,_1581.png": "Wikimedia Commons, Sindon evangelica, 1581, page de titre",
+  "commons.wikimedia.org/wiki/Special:FilePath/Oraison.jpg": "Wikimedia Commons, blason d’Oraison",
+  "nobili-napoletani.it/images/foto/P/PIGNONE/stemma pignone del carretto.gif": "Nobili napoletani, dalle aux armes des Pignone del Carretto",
+  "nobili-napoletani.it/images/foto/P/stemma pignone.gif": "Nobili napoletani, relief aux armes des Pignone",
+  "en.wikipedia.org/wiki/Bego_(given_name)": "Wikipédia en anglais, Bego",
+  "infosols.developpement-durable.gouv.fr/documents/public/Fiche_BASIAS_détaillée_RHA7400469.pdf": "Ministère de l’Écologie, fiche BASIAS, Mécalac",
+  "batiactu.com/edito/accor-invente-hotel-pour-adulescent-13417.php": "Batiactu, Pascal Pingon, Suitehotel, 2002",
+  "pappers.fr/dirigeant/maurice_pingon_1932-12": "Pappers, Maurice Pingon, Transcâble",
+  "pappers.fr/entreprise/ppingon-conseil-488922402": "Pappers, PPingon Conseil",
+  "pappers.fr/entreprise/transcable-sa-327120903": "Pappers, Transcâble SA",
+  "consult-legal.fr/avocats/paris/pierre-de-pingon-56711": "Consult-legal, Pierre de Pingon, avocat",
+  "france-avocat.net/avocat/maitre-pierre-de-pingon": "Annuaire du barreau de Paris, Pierre de Pingon",
+  "justice.pappers.fr/avocat/de-pingon-julia-75116": "Barreau de Paris, Julia de Pingon, serment du 22 juin 2011",
+  "linkedin.com/in/hugues-ii-w-b-de-pingon": "LinkedIn, Hugues William Brenthone de Pingon",
+  "linkedin.com/in/pierre-de-pingon-a740438a": "LinkedIn, Pierre de Pingon",
+  "thediscordingtales.com": "The Discording Tales, l’équipe",
+  "tojkiston.ucoz.ru/index/dekha_pingon/0-3330": "Le village de Pingon au Tadjikistan, compilation",
+  "ligue-savoisienne.com/elementor-517": "Renaissance de la Ligue savoisienne, 2025",
+  "mediaclip.ina.fr/fr/grc9603308287-la-ligue-savoisienne.html": "INA, La Ligue savoisienne, 29 mars 1996",
+  "fr-academic.com/dic.nsf/frwiki/868543": "Academic, Jean de Pingon",
+  "kran-info.ch/hersteller/pingon/pingon.pdf": "Kran-info, histoire des grues Pingon",
+  "remontees-mecaniques.net/bdd/liste-6-55-transcable.html": "Remontées mécaniques, Transcâble",
+  "grutiers.net/les-fabricants-par-pays/pingon": "Grutiers, le fabricant Pingon",
+  "ecully.fr/histoire/balades-historiques/maison-des-lions-780.html": "Ville d’Écully, la maison des Lions",
+  "lakeannecystory.com/the-story/chapter-six": "Lake Annecy Story, chapitre 6, Antoine-François de Pingon, 1637",
+  "man8rove.com/fr/blason/640unrb1-malyvert-alias-malivert": "Man8rove, famille de Malyvert",
+  "tourisme-annecy.net/maison-pingon.html": "Office de tourisme d’Annecy, maison Pingon",
+  "ain-bugey-histoire.com/ain-01/decouverte-villages-ain/histoire-village-ain/24-1-histoire-aranc": "Ain Bugey Histoire, Aranc",
+  "chateau-fort-manoir-chateau.eu/chateaux-savoie-chateau-a-la-motte-servolex-chateau-pingon.html": "Châteaux de Savoie, notice du château de Pingon",
+  "saintromainengier.fr/louis-pingon": "Saint-Romain-en-Gier, Louis de Pingon",
+  "saintromainengier.fr": "Saint-Romain-en-Gier, parrainage de 1778",
+  "aixendecouvertes.com/sport-aviation-pigonnet-aix": "Aix en découvertes, Le Pigonnet et le Mémorial d’Aix, 1906",
+  "fr.wikipedia.org/wiki/Famille_de_Montfalcon": "Wikipédia, famille de Montfalcon",
+  "fr.wikipedia.org/wiki/Guillin_de_Pougelon": "Wikipédia, Guillin de Pougelon",
+  "fr.wikipedia.org/wiki/Lyon_sous_la_Révolution": "Wikipédia, Lyon sous la Révolution",
+  "fr.wikipedia.org/wiki/Révolte_des_deux_sous": "Wikipédia, la révolte des deux sous",
+  "fr.wikipedia.org/wiki/Commanderie_de_Bayle": "Wikipédia, commanderie de Bayle",
+  "fr.wikipedia.org/wiki/Richard_de_Millau": "Wikipédia, Richard de Millau",
+  "fr.wikipedia.org/wiki/Oingt": "Wikipédia, Oingt, lieux-dits",
+  "fr.wikipedia.org/wiki/Ordre_des_comtes_de_Lyon": "Wikipédia, ordre des comtes de Lyon",
+  "fr.wikipedia.org/wiki/La_Selve_(Aveyron)": "Wikipédia, La Selve (Aveyron)",
+  "fr.wikipedia.org/wiki/La_Motte-Servolex": "Wikipédia, La Motte-Servolex",
+  "fr.wikipedia.org/wiki/Bégon_de_Paris": "Wikipédia, Bégon de Paris",
+  "fr.wikipedia.org/wiki/Pignans": "Wikipédia, Pignans, héraldique",
+  "fr.wikipedia.org/wiki/Emmanuel-Philibert_de_Pingon": "Wikipédia, Emmanuel-Philibert de Pingon",
+  "fr.wikipedia.org/wiki/Ligue_savoisienne": "Wikipédia, Ligue savoisienne",
+  "fr.wikipedia.org/wiki/Mecalac": "Wikipédia, Mecalac",
+  "it.wikipedia.org/wiki/Filiberto_Pingone": "Wikipédia en italien, Filiberto Pingone",
+  "it.wikipedia.org/wiki/Casa_del_Pingone": "Wikipédia en italien, Casa del Pingone",
+  "archi-wiki.org/Adresse:Maison_Pingon_(Annecy)": "Archi-Wiki, maison Pingon à Annecy",
+  "fr.wikipedia.org/wiki/Armorial_et_nobiliaire_de_Savoie": "Wikipédia, Armorial et nobiliaire de Savoie",
+  "mirador.scdi-montpellier.fr/?idmanifest=7058": "Montpellier, faculté de médecine, H 97, pièce 27-18bis, preuves de Malte",
+  "ged.scdi-montpellier.fr/florabium45/rest/bium/iiif/presentation/ark:/85504/0127064/manifest.json": "Montpellier, faculté de médecine, H 97, images 7064",
+  "ged.scdi-montpellier.fr/florabium45/rest/bium/iiif/presentation/ark:/85504/0127062/manifest.json": "Montpellier, faculté de médecine, H 97, images 7062",
+  "ged.scdi-montpellier.fr/florabium45/rest/bium/iiif/presentation/ark:/85504/0127063/manifest.json": "Montpellier, faculté de médecine, H 97, images 7063",
+  "mirador.scdi-montpellier.fr/?idmanifest=6206": "Montpellier, faculté de médecine, H 97, pièce 16-428",
+  "ged.scdi-montpellier.fr/florabium45/rest/bium/iiif/presentation/ark:/85504/0126206/manifest.json": "Montpellier, faculté de médecine, H 97, images 6206",
+  "commons.wikimedia.org/wiki/File:Blason_de_la_famille_de_Grimoard.svg": "Wikimedia Commons, blason de la famille de Grimoard",
+  "pagesjaunes.fr/pros/08241202": "Pages jaunes, entreprise de Pierre de Pingon"
+ },
+ "films": {
+  "voltaire": [
+   "hiacynthe-sallenoves",
+   "chapitres.html#voltaire-feuillasse"
+  ],
+  "lieux-nom": [
+   "chapitres.html#toponymie"
+  ],
+  "siecles": [
+   "monographie.html#antiquite"
+  ]
+ },
+ "sans_ligne": [],
+ "locaux": {
+  "pieces/sources/ad13-equessery-1332-germi-1337-map.md": "Équessery 1332 et Germi 1337 : où chercher les originaux",
+  "pieces/sources/aranc-bms-ark-note.md": "Registres paroissiaux d’Aranc, adresses",
+  "pieces/sources/ad13-gorse-2026-12-04.md": "Archives des Bouches-du-Rhône : Michel Mayol, notaire, 308 E 216",
+  "pieces/sources/nostredame-1614/p360_pingon_paragraph_crop_hires.png": "Nostredame, 1614, p. 360",
+  "pieces/sources/nostredame-1614/p219_pierre_de_pingon_crop.png": "Nostredame, 1614, p. 219, Pierre de Pingon",
+  "pieces/sources/nostredame-1614/p539_pingon_full_context.png": "Nostredame, 1614, p. 539, Bermond",
+  "pieces/sources/nostredame-1614/p341_pingon_paragraph_crop_hires.png": "Nostredame, 1614, p. 341, Guilhem",
+  "pieces/sources/nostredame-1614/p560_jean_de_pingon_paragraph_crop_hires.png": "Nostredame, 1614, p. 560, Jean de Pingon",
+  "pieces/sources/nostredame-1614/p618_pingon_full_context.png": "Nostredame, 1614, p. 618, Jean",
+  "pieces/sources/nostredame-1614/googlebooks_p561_arbaud_passage_crop.png": "Nostredame, 1614, p. 561, Arbaud",
+  "pieces/sources/extraits/guichenon-guillaume-pingon-boheme-1333-ocr.txt": "Guichenon, passage sur Guillaume, 1333",
+  "pieces/sources/extraits/memorie-pingon-1792-antiquite-ocr.txt": "Perachino, 1792, les pages sur Aix",
+  "pieces/sources/extraits/artefeuil-pigono-passages-ocr.txt": "Artefeuil, les passages Pigono",
+  "pieces/sources/extraits/moreri-1759-pingon.txt": "Moréri, 1759, article Pingon, copie",
+  "pieces/sources/extraits/arret-1779-magdalain-delfin-ocr.txt": "Arrêt de 1779, passage sur Magdalain et le notaire Delfin",
+  "pieces/sources/extraits/inventaire-guichenon-dossiers-pingon-ocr.txt": "Inventaire des titres de Guichenon, articles Pingon",
+  "pieces/sources/perrillat-reponse-2026-12-31.md": "Laurent Perrillat : les degrés d’Henry à Philibert",
+  "pieces/sources/medaille-aumone-pigono-2026-12-31.md": "La médaille d’Emmanuel-Philibert et Notre-Dame de l’Aumône",
+  "pieces/sources/nostradamus-annecy-2026-12-31.md": "Emmanuel-Philibert et Nostradamus, texte latin et traduction",
+  "pieces/sources/devos-mareschal-calames-note.md": "Devos, Mareschal et Calames, note",
+  "pieces/sources/regain-aranc-vieu-indexes-note.md": "Relevés REGAIN d’Aranc, Boyeux et Vieu",
+  "pieces/sources/jasseron-aranc-autrefois-note.md": "Jasseron et Dupont, Aranc autrefois, 2013",
+  "pieces/sources/catalogues-hors-geneanet-2026-12-03.md": "Catalogues d’archives, relevé du 3 décembre 2026",
+  "pieces/sources/personnes-hors-ligne-pj.md": "Les autres porteurs du nom",
+  "pieces/sources/members/pingon-kran-info-2013.pdf": "Pius Meyer, histoire des grues Pingon, 2013",
+  "pieces/sources/members/basias-mecalac-rha7400469.pdf": "Fiche BASIAS de Mécalac",
+  "pieces/sources/dig-membres-dossiers-2026-12-03.md": "Portraits, maisons et presse de la famille",
+  "pieces/aesthetics/casa-pingone1-torino.jpg": "La Casa del Pingone, à Turin",
+  "pieces/sources/pigono-pignone-2026-12-31.md": "Pigono et Pignone, note de lecture",
+  "pieces/sources/pignone-menochio-2026-12-31.md": "Menochio et les Pignone, note de lecture",
+  "pieces/sources/theses-begon-pigono-2026-12-31.md": "Bégon et Pigono, les thèses parcourues"
+ },
+ "notes_tues": [],
+ "cotes_tues": [
+  "AD Ain (acte Neyron cité)",
+  "AD Ain 25 B - Melchionne veuve 1602",
+  "AD Rhône 1E2328 inventaire",
+  "AD Rhône 1E2328, pièce 4, 26 janvier 1635",
+  "Arrêt 1779",
+  "arrêt de 1779",
+  "Arrêt 1779 OCR / preuve Malte 1560",
+  "Arrêt Turin 19 I 1779",
+  "Artefeuil, Histoire héroïque…",
+  "contamine-sarzin Sallenove",
+  "e-rara Mémoires",
+  "Faure David-Nillet",
+  "Foras",
+  "forum Hadès t=6326 (jumeau Palais de l’Isle)",
+  "Guichenon H 97",
+  "index latin, Adpigo",
+  "Inventaire Cusy / monographie familiale",
+  "LOT2520 vue 108",
+  "Maison forte de Pingon (La Motte / Chambéry) - arrêt 1779 / monographie",
+  "Man8rove",
+  "Mariage Aranc 22 VI 1789",
+  "Mémoire 27-23",
+  "Mémoire 27-23 : pas de notaire Amédée. L’Amed du mémoire est le chevalier de Rhodes",
+  "Moréri 1759",
+  "nobili-napoletani.it, Famiglia Pignone",
+  "Olivier Manuel reliures armoriées sér. 5 (IA manueldelamateur05oliv)",
+  "Perrillat 2018",
+  "saintromainengier.fr",
+  "saintromainengier.fr / Louis de Pingon",
+  "table chronologique, 832",
+  "table géographique, Theizé et La Pigotière",
+  "TFDN",
+  "Vita jointe à l’arrêt 1779",
+  "Wikisource Dict. hist. 1759",
+  "Wikisource Dict. hist. 1759 Pingon",
+  "WP Emmanuel-Philibert / La Motte-Servolex",
+  "WP Mécalac ; grutiers.net (Pingon / Mécalac)",
+  "Requête 1906",
+  "Requête Belley 1906",
+  "Martyrologe Goussancourt 1643",
+  "Genmarenostrum, PIGNONE",
+  "Guichenon, pièce 27-23",
+  "Cartulaire de Savigny, charte 18",
+  "Noticia, fiche Pingon"
+ ],
+ "anglais": [
+  [
+   "notice Pigono",
+   "entry Pigono"
+  ],
+  [
+   "SA 51 et",
+   "SA 51 and"
+  ],
+  [
+   "1528 et",
+   "1528 and"
+  ],
+  [
+   "C 527 et",
+   "C 527 and"
+  ],
+  [
+   "preuves de 1717",
+   "proofs of 1717"
+  ],
+  [
+   "Aix, inventaire",
+   "Aix, inventory"
+  ],
+  [
+   "Turin, inventaire Storie",
+   "Turin, inventory Storie"
+  ],
+  [
+   "notice de la Bibliothèque nationale",
+   "entry of the Bibliothèque nationale"
+  ],
+  [
+   "Montpellier, faculté de médecine",
+   "Montpellier, faculty of medicine"
+  ],
+  [
+   ", pièce ",
+   ", item "
+  ],
+  [
+   ", images ",
+   ", images "
+  ],
+  [
+   "mémoire de Cusy",
+   "Cusy memoir"
+  ],
+  [
+   "la page du mémoire",
+   "the page of the memoir"
+  ],
+  [
+   "preuves de Malte",
+   "proofs for Malta"
+  ],
+  [
+   "procès devant le Parlement de Dijon",
+   "lawsuit before the Parlement of Dijon"
+  ],
+  [
+   "procès de la succession",
+   "inheritance lawsuit"
+  ],
+  [
+   "mort en 1699",
+   "died in 1699"
+  ],
+  [
+   "parchemins de",
+   "parchments of"
+  ],
+  [
+   "parchments of Cusy",
+   "Cusy parchments"
+  ],
+  [
+   "chapelle Saint-Sébastien et papiers de famille",
+   "chapel of Saint-Sébastien and family papers"
+  ],
+  [
+   "vente au Cheminet",
+   "sale at Le Cheminet"
+  ],
+  [
+   "gabelle du vin",
+   "wine tax"
+  ],
+  [
+   "quittances de",
+   "receipts of"
+  ],
+  [
+   "testament clos",
+   "sealed will"
+  ],
+  [
+   "mémoire sur la préséance",
+   "memoir on precedence"
+  ],
+  [
+   "domaine de Pingon",
+   "Pingon estate"
+  ],
+  [
+   "inféodation de",
+   "enfeoffment of"
+  ],
+  [
+   "investiture du 12 mars 1563",
+   "investiture of 12 March 1563"
+  ],
+  [
+   "requête de 1753",
+   "petition of 1753"
+  ],
+  [
+   "taille d’Hyacinthe",
+   "Hyacinthe’s tax"
+  ],
+  [
+   "servis de Servolex",
+   "dues of Servolex"
+  ],
+  [
+   "le pré de MM. de Pingon",
+   "the meadow of Messrs de Pingon"
+  ],
+  [
+   "le Nant-Bruant",
+   "the Nant-Bruant stream"
+  ],
+  [
+   "forêt des Échelles",
+   "forest of Les Échelles"
+  ],
+  [
+   "carte postale du château de Pingon",
+   "postcard of the château of Pingon"
+  ],
+  [
+   "contrat des mines de l’apanage",
+   "contract for the appanage mines"
+  ],
+  [
+   "plan Broissant",
+   "Broissant plan"
+  ],
+  [
+   ", en ligne",
+   ", online"
+  ],
+  [
+   "l’abbé de Pingon",
+   "the abbé de Pingon"
+  ],
+  [
+   "la Ferme de Pingon",
+   "the Pingon Farm"
+  ],
+  [
+   "catalogue des notaires",
+   "catalogue of notaries"
+  ],
+  [
+   "catalogue des officiers du comte de Provence",
+   "catalogue of the count of Provence’s officers"
+  ],
+  [
+   "catalogue d’",
+   "catalogue of "
+  ],
+  [
+   "catalogue de ",
+   "catalogue of "
+  ],
+  [
+   "fonds des notaires",
+   "notaries’ records"
+  ],
+  [
+   "mariage de 1691",
+   "marriage of 1691"
+  ],
+  [
+   "recherche Pingon",
+   "search for Pingon"
+  ],
+  [
+   "recherche du nom",
+   "search for the name"
+  ],
+  [
+   "registre paroissial de Lagnieu",
+   "parish register of Lagnieu"
+  ],
+  [
+   "registre de ",
+   "register of "
+  ],
+  [
+   "registre d’",
+   "register of "
+  ],
+  [
+   "état civil numérisé",
+   "digitised civil registers"
+  ],
+  [
+   "rouleau de Montcaret",
+   "Montcaret roll"
+  ],
+  [
+   "état sommaire des notaires, étude",
+   "summary list of notaries, office"
+  ],
+  [
+   ", cadastre",
+   ", land register"
+  ],
+  [
+   ", notaires",
+   ", notaries"
+  ],
+  [
+   "inventaire des fonds de familles, 1 E 2328 et suivants",
+   "inventory of family papers, 1 E 2328 and following"
+  ],
+  [
+   "inventaire 48 H, ordre de Malte",
+   "inventory 48 H, Order of Malta"
+  ],
+  [
+   "1 E 2329 à 2331",
+   "1 E 2329 to 2331"
+  ],
+  [
+   "visite du 30 août 1655",
+   "visitation of 30 August 1655"
+  ],
+  [
+   "Archives d’État de Turin",
+   "Turin State Archives"
+  ],
+  [
+   "accès aux salles",
+   "reading-room access"
+  ],
+  [
+   "bibliothèque ancienne",
+   "old library"
+  ],
+  [
+   "demandes de reproduction",
+   "copy requests"
+  ],
+  [
+   "salle d’étude virtuelle",
+   "virtual reading room"
+  ],
+  [
+   "répertoire des protocoles des notaires ducaux, lettre P",
+   "index of the ducal notaries’ protocols, letter P"
+  ],
+  [
+   "Archives nationales",
+   "French National Archives"
+  ],
+  [
+   "cultes, ",
+   "Religious affairs, "
+  ],
+  [
+   "notice du carton",
+   "entry for the box"
+  ],
+  [
+   "Archiginnasio de Bologne, écu de ",
+   "Archiginnasio of Bologna, arms of "
+  ],
+  [
+   "Journal officiel, décret du 23 décembre 2021",
+   "Journal officiel, decree of 23 December 2021"
+  ],
+  [
+   "croix pectorale des chanoines de Lyon",
+   "pectoral cross of the canons of Lyon"
+  ],
+  [
+   "Wikipédia en italien",
+   "Italian Wikipedia"
+  ],
+  [
+   "Wikipédia en russe",
+   "Russian Wikipedia"
+  ],
+  [
+   "Wikipédia en tadjik",
+   "Tajik Wikipedia"
+  ],
+  [
+   "Wikipédia en anglais",
+   "English Wikipedia"
+  ],
+  [
+   "Wikipédia",
+   "Wikipedia"
+  ],
+  [
+   "famille de ",
+   "family of "
+  ],
+  [
+   "la famille Pingon",
+   "the Pingon family"
+  ],
+  [
+   "château de ",
+   "château of "
+  ],
+  [
+   "commanderie de ",
+   "commandery of "
+  ],
+  [
+   "Commanderie de ",
+   "Commandery of "
+  ],
+  [
+   "la révolte des deux sous",
+   "the Two Sous revolt"
+  ],
+  [
+   "Lyon sous la Révolution",
+   "Lyon during the Revolution"
+  ],
+  [
+   "ordre des comtes de Lyon",
+   "order of the counts of Lyon"
+  ],
+  [
+   "lieux-dits",
+   "place names"
+  ],
+  [
+   "Pignans, héraldique",
+   "Pignans, heraldry"
+  ],
+  [
+   "blason de la ville de Pignans, publié par la commune",
+   "arms of the town of Pignans, published by the commune"
+  ],
+  [
+   "blason de la ",
+   "arms of the "
+  ],
+  [
+   "blason d’",
+   "arms of "
+  ],
+  [
+   "blason de ",
+   "arms of "
+  ],
+  [
+   "maison Pingon à Annecy",
+   "Maison Pingon in Annecy"
+  ],
+  [
+   "deuxième vue",
+   "second view"
+  ],
+  [
+   "première vue",
+   "first view"
+  ],
+  [
+   "page de titre",
+   "title page"
+  ],
+  [
+   "portrait de Gaspard",
+   "portrait of Gaspard"
+  ],
+  [
+   "par Dupra",
+   "by Dupra"
+  ],
+  [
+   "planche ",
+   "plate "
+  ],
+  [
+   "appendice ",
+   "appendix "
+  ],
+  [
+   "Annuaire du barreau de Paris",
+   "Paris bar directory"
+  ],
+  [
+   "Barreau de Paris",
+   "Paris bar"
+  ],
+  [
+   "serment du 22 juin 2011",
+   "sworn in on 22 June 2011"
+  ],
+  [
+   "Office de tourisme d’Annecy",
+   "Annecy tourist office"
+  ],
+  [
+   "histoire du village",
+   "history of the village"
+  ],
+  [
+   "histoire des grues Pingon",
+   "history of Pingon cranes"
+  ],
+  [
+   "le fabricant Pingon",
+   "the maker Pingon"
+  ],
+  [
+   "la maison des Lions",
+   "the Maison des Lions"
+  ],
+  [
+   "notice du ",
+   "entry on the "
+  ],
+  [
+   "notice de l",
+   "entry of the l"
+  ],
+  [
+   "notice de la Sindon",
+   "entry on the Sindon"
+  ],
+  [
+   "notice de Columbus",
+   "entry by Columbus"
+  ],
+  [
+   "Bibliothèque royale de Turin",
+   "Royal Library of Turin"
+  ],
+  [
+   "Bibliothèque nationale",
+   "Bibliothèque nationale"
+  ],
+  [
+   "les correspondants de Voltaire",
+   "Voltaire’s correspondents"
+  ],
+  [
+   "Université Stanford",
+   "Stanford University"
+  ],
+  [
+   "université de Pennsylvanie",
+   "University of Pennsylvania"
+  ],
+  [
+   "texte entier",
+   "full text"
+  ],
+  [
+   "le texte",
+   "the text"
+  ],
+  [
+   "la page",
+   "the page"
+  ],
+  [
+   " à Hyacinthe de Pingon",
+   " to Hyacinthe de Pingon"
+  ],
+  [
+   "Voltaire à d’Argental",
+   "Voltaire to d’Argental"
+  ],
+  [
+   "les toponymes burgondes",
+   "Burgundian place names"
+  ],
+  [
+   "glossaire des noms de lieux, lettre A",
+   "glossary of place names, letter A"
+  ],
+  [
+   "index des personnes",
+   "index of persons"
+  ],
+  [
+   "exemplaire aux armes",
+   "copy with the arms"
+  ],
+  [
+   "parrainage de",
+   "patronage of"
+  ],
+  [
+   "thèse de l’École des chartes",
+   "thesis, École des chartes"
+  ],
+  [
+   ", thèse,",
+   ", thesis,"
+  ],
+  [
+   "exposition de",
+   "exhibition of"
+  ],
+  [
+   ", armoiries",
+   ", arms"
+  ],
+  [
+   "avocat",
+   "lawyer"
+  ],
+  [
+   "notaire d’Aix",
+   "notary of Aix"
+  ],
+  [
+   "localité et ruisseau",
+   "settlement and stream"
+  ],
+  [
+   "Le village de Pingon au Tadjikistan, compilation",
+   "The village of Pingon in Tajikistan, compilation"
+  ],
+  [
+   "La commune de Begnins",
+   "The commune of Begnins"
+  ],
+  [
+   "passages Pigono",
+   "Pigono passages"
+  ],
+  [
+   "les Pigono",
+   "the Pigono"
+  ],
+  [
+   "passage sur",
+   "passage on"
+  ],
+  [
+   "les pages sur",
+   "the pages on"
+  ],
+  [
+   "où chercher les originaux",
+   "where to look for the originals"
+  ],
+  [
+   "relevé du 3 décembre 2026",
+   "list of 3 December 2026"
+  ],
+  [
+   "Portraits, maisons et presse de la famille",
+   "Portraits, houses and press of the family"
+  ],
+  [
+   "Les autres porteurs du nom",
+   "The other bearers of the name"
+  ],
+  [
+   "Arrêt de Turin du 19 janvier 1779",
+   "Turin judgment of 19 January 1779"
+  ],
+  [
+   "Arrêt de 1779",
+   "Judgment of 1779"
+  ],
+  [
+   "et le notaire",
+   "and the notary"
+  ],
+  [
+   "12 mars 1563",
+   "12 March 1563"
+  ],
+  [
+   "22 mars 1761",
+   "22 March 1761"
+  ],
+  [
+   "7 décembre 1764",
+   "7 December 1764"
+  ],
+  [
+   "31 août 1446",
+   "31 August 1446"
+  ],
+  [
+   "21 février 2018",
+   "21 February 2018"
+  ],
+  [
+   "29 mars 1996",
+   "29 March 1996"
+  ],
+  [
+   "25 septembre 2024",
+   "25 September 2024"
+  ],
+  [
+   "9 septembre 1594",
+   "9 September 1594"
+  ],
+  [
+   "17 septembre",
+   "17 September"
+  ],
+  [
+   "avril 1204",
+   "April 1204"
+  ],
+  [
+   "XIIIe siècle",
+   "13th century"
+  ],
+  [
+   ", vue ",
+   ", view "
+  ],
+  [
+   "article Pingon",
+   "entry Pingon"
+  ]
+ ]
+}

@@ -8,6 +8,7 @@ Disallow: /pieces/sources/archive-journal.html
 Disallow: /pieces/sources/archive-journal-README.md
 Disallow: /pieces/sources/chapitre-nom-avant-refonte-2026-12-31.html
 Disallow: /pieces/sources/geneanet-dumps/
+Disallow: /pieces/bibliotheque/textes/
 Disallow: /pieces/sources/extraits/
 Disallow: /pieces/sources/nostredame-1614/
 Disallow: /pieces/sources/agent-lock/

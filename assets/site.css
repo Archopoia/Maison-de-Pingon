@@ -3444,3 +3444,35 @@ figure.film.mosaique-solo {
   .nav { gap: .6rem; font-size: .84rem; }
   .nav .lang-switch { padding-left: .55rem; }
 }
+
+/* Bibliothèque de l'Archive : une ligne par source, écrite par scripts/bibliotheque.py */
+#tab-bibliotheque .ouvrage {
+  padding: .5rem 0;
+  border-bottom: 1px solid var(--rule);
+  font-size: .95rem;
+  line-height: 1.45;
+  overflow-wrap: anywhere;
+}
+#tab-bibliotheque .copie {
+  margin-left: .45rem;
+  font-family: var(--font-ui);
+  font-size: .82rem;
+  white-space: nowrap;
+}
+#tab-bibliotheque .cite-dans {
+  display: block;
+  font-family: var(--font-ui);
+  font-size: .82rem;
+  opacity: .85;
+}
+html:not([lang="en"]) #tab-bibliotheque [data-en],
+html[lang="en"] #tab-bibliotheque [data-fr] { display: none; }
+@media (min-width: 860px) {
+  #tab-bibliotheque { display: grid; grid-template-columns: 1fr 1fr; column-gap: 2.2rem; }
+  #tab-bibliotheque > :not(.ouvrage) { grid-column: 1 / -1; }
+}
+/* Le titre visé s'arrête sous l'en-tête et sous les trois rangs de boutons. */
+@media (min-width: 860px) {
+  .proof-jump ~ .proof-panel,
+  .proof-jump ~ .proof-panel [id] { scroll-margin-top: 12rem; }
+}

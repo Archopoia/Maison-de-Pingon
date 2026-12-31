@@ -62,7 +62,7 @@
     patronage: { dash: "1.4 2.4 4 2.4", color: "#5c6d86", width: 1.75, label: "" },
     "acte-nomme": { dash: "7 2.8", color: "#2a5a5a", width: 1.95, label: "" },
     /* Pingon ↔ Pignone house links: a lighter blue, distinct from filiation navy. */
-    "liaison-pignone": { dash: "2.6 2.4", color: "#3d9fd6", width: 2.45, label: "" },
+    "liaison-pignone": { dash: "2.6 2.4", color: "#3d9fd6", width: 3.6, label: "" },
   };
 
   const STATUS_LABEL = {
@@ -196,7 +196,7 @@
   ];
 
   /** Name parallels start dimmed; the house chips start lit. */
-  const DEFAULT_OFF_GROUPS = new Set(["begnins", "bingen", "begon", "picon", "pignone"]);
+  const DEFAULT_OFF_GROUPS = new Set(["begnins", "bingen", "begon", "picon"]);
 
   /** Cadet branch written on the Cusy memoir, folios 183r and 183v. */
   const CUSY_MEMOIR_IDS = [
@@ -2447,7 +2447,7 @@ if (!hit || !hit.href) return label;
       const bridgeForDraw = edge.bridgeId ? bridgeById[edge.bridgeId] : null;
       const tieEdge = !!(bridgeForDraw && (TIE_KINDS.has(bridgeForDraw.kind) || TIE_KINDS.has(bridgeForDraw.status)));
       const passes = !!bridgeForDraw && (bridgeForDraw.kind === "transmission" || bridgeForDraw.kind === "reconnaissance");
-      const drawStatus = tieEdge
+      const drawStatus = edge.status === "liaison-pignone" ? edge.status : tieEdge
         ? passes ? bridgeForDraw.kind : (bridgeForDraw.kind === "acte" || bridgeForDraw.status === "acte" ? "acte-nomme" : (bridgeForDraw.kind || bridgeForDraw.status))
         : edge.status;
       const style = statusDraw(drawStatus);
@@ -2956,7 +2956,7 @@ if (!hit || !hit.href) return label;
       "acte-nomme": "Acte nommé qui lie deux personnes.",
     };
     const occupation = bridge.status === "liaison-pignone"
-      ? "Rapprochement entre deux maisons. Leur parenté reste une hypothèse."
+      ? "Deux maisons sur les mêmes chemins, qu’un historien de Naples tient en 1691 pour une seule famille. Leur parenté est vraisemblable."
       : isTie
       ? tieBlurb[bridge.kind] || tieBlurb[bridge.status] || "Lien nommé entre deux personnes de l’arbre."
       : bridge.status === "arret" || bridge.status === "acte"

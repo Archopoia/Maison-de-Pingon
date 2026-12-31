@@ -1,6 +1,6 @@
 # Du Rouergue à Aix : sources en ligne (31 décembre 2026)
 
-Note de travail, non liée aux pages publiques. Question : un homme nommé Pigon ou Bégon est-il venu du Rouergue à Aix avec les gens du comte, de l'abbaye de Saint-Victor ou du Temple ?
+Note de travail. Le lieu-dit d'Aix (section 7) est repris dans `chapitres.html#lieu-dit-pigon`, à la demande du propriétaire ; la voie du Rouergue n'a pas été changée. Question : un homme nommé Pigon ou Bégon est-il venu du Rouergue à Aix avec les gens du comte, de l'abbaye de Saint-Victor ou du Temple ?
 
 ## Conclusion
 
