@@ -29459,6 +29459,224 @@
       "parentLinks": [],
       "aliases": [],
       "arms": []
+    },
+    {
+      "id": "walbert-avoue-bingen-1148",
+      "given": "Walbert",
+      "family": "Pinguia",
+      "particle": "de",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "avoué de Bingen, 1148",
+      "layoutYear": 1148,
+      "place": "Bingen",
+      "sex": "M",
+      "branch": "bingen-pinguia",
+      "occupation": "Avoué de Bingen",
+      "summary": "En 1148, une charte nomme « Walbertus aduocatus de Pinguia », Walbert, avoué de Bingen. L’avoué rendait la justice et menait les hommes d’armes au nom de l’Église, maîtresse de la ville. Ce sont les années où Hildegarde prépare son couvent du Rupertsberg, en face de Bingen.",
+      "tags": [
+        "1148",
+        "Bingen"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Rheinischer Antiquarius, 1845, acte de 1148",
+          "url": "https://archive.org/details/bub_gb_dsVWAAAAMAAJ"
+        }
+      ],
+      "parentLinks": [],
+      "aliases": [
+        "Walbertus de Pinguia"
+      ],
+      "arms": []
+    },
+    {
+      "id": "reginbodo-bingen-1181",
+      "given": "Reginbodo",
+      "family": "Pinguia",
+      "particle": "de",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "chevaliers de Bingen, 1181–1213",
+      "layoutYear": 1181,
+      "place": "Bingen",
+      "sex": "M",
+      "branch": "bingen-pinguia",
+      "occupation": "Chevaliers de Bingen, père et fils",
+      "summary": "« Reinbodo de Pinguia » et son fils, qui porte le même nom, sont dits chevaliers en 1181. Un Reginbodo de Bingen est encore témoin de l’archevêque de Mayence le 1er avril 1209, et témoin pour les moines de Saint-Alban le 16 avril 1213, avec l’avoué Gérard et deux chanoines de Bingen nommés Henri.\n\nLes actes montrent ainsi, sur deux générations, une famille de chevaliers dont le nom s’écrit « de Pinguia », au temps des premiers ancêtres d’Aix. Aucun ne la relie à la maison.",
+      "tags": [
+        "1181",
+        "1209",
+        "1213",
+        "Bingen",
+        "chevalier"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Baumbach, Arnold von Selehofen, 1871, acte de 1181",
+          "url": "https://archive.org/details/arnoldvonselehof00baum"
+        },
+        {
+          "label": "Hippchen, régestes du fonds de Bingen, Archives d’État de Darmstadt, A 2 n° 17",
+          "url": "https://regionalgeschichte.net/fileadmin/Rheinhessenportal/Teilnehmer/hg-bingen/Hippchen-Staatsarchiv_Darmstadt-Regesten.pdf"
+        }
+      ],
+      "parentLinks": [],
+      "aliases": [
+        "Reimboto de Pinguia",
+        "Reinbodo"
+      ],
+      "arms": []
+    },
+    {
+      "id": "dragebodo-bingen-1187",
+      "given": "Dragebodo",
+      "family": "Pinguia",
+      "particle": "de",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "entre 1186 et 1189",
+      "layoutYear": 1186,
+      "place": "Bingen",
+      "sex": "M",
+      "branch": "bingen-pinguia",
+      "occupation": "Témoin à Bingen",
+      "summary": "Entre 1186 et 1189, l’abbaye d’Eberbach reçoit un vignoble des moines de Saint-Alban de Mayence, et leur donne en échange une cour « in castello quod uocatur Pinguia », dans le château qu’on appelle Pinguia. Parmi les témoins venus de la ville, l’acte range « Dragebodo et frater eius Embricho, Henricus nepos eorundem ».\n\nDragebodo est donc le frère d’Embricho et l’oncle d’Henri.",
+      "tags": [
+        "Bingen"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Hippchen, régestes du fonds de Bingen, Archives d’État de Darmstadt, A 2 n° 17",
+          "url": "https://regionalgeschichte.net/fileadmin/Rheinhessenportal/Teilnehmer/hg-bingen/Hippchen-Staatsarchiv_Darmstadt-Regesten.pdf"
+        }
+      ],
+      "parentLinks": [],
+      "aliases": [],
+      "arms": []
+    },
+    {
+      "id": "embricho-bingen-1187",
+      "given": "Embricho",
+      "family": "Pinguia",
+      "particle": "de",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "entre 1186 et 1189",
+      "layoutYear": 1187,
+      "place": "Bingen",
+      "sex": "M",
+      "branch": "bingen-pinguia",
+      "occupation": "Témoin à Bingen",
+      "summary": "Entre 1186 et 1189, l’abbaye d’Eberbach reçoit un vignoble des moines de Saint-Alban de Mayence, et leur donne en échange une cour « in castello quod uocatur Pinguia », dans le château qu’on appelle Pinguia. Parmi les témoins venus de la ville, l’acte range « Dragebodo et frater eius Embricho, Henricus nepos eorundem ».\n\nEmbricho est donc le frère de Dragebodo et l’oncle d’Henri. Son prénom court à Bingen depuis le début du siècle.",
+      "tags": [
+        "Bingen"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Hippchen, régestes du fonds de Bingen, Archives d’État de Darmstadt, A 2 n° 17",
+          "url": "https://regionalgeschichte.net/fileadmin/Rheinhessenportal/Teilnehmer/hg-bingen/Hippchen-Staatsarchiv_Darmstadt-Regesten.pdf"
+        }
+      ],
+      "parentLinks": [],
+      "aliases": [],
+      "arms": []
+    },
+    {
+      "id": "henri-neveu-bingen-1187",
+      "given": "Henri",
+      "family": "Pinguia",
+      "particle": "de",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "entre 1186 et 1189",
+      "layoutYear": 1189,
+      "place": "Bingen",
+      "sex": "M",
+      "branch": "bingen-pinguia",
+      "occupation": "Témoin à Bingen, neveu de Dragebodo et d’Embricho",
+      "summary": "Entre 1186 et 1189, l’abbaye d’Eberbach reçoit un vignoble des moines de Saint-Alban de Mayence, et leur donne en échange une cour « in castello quod uocatur Pinguia », dans le château qu’on appelle Pinguia. Parmi les témoins venus de la ville, l’acte range « Dragebodo et frater eius Embricho, Henricus nepos eorundem ».\n\nC’est un laïc de Bingen nommé Henri, une génération avant Henry d’Aix. L’acte ne dit rien de plus de lui, et rien ne le conduit en Provence.",
+      "tags": [
+        "Bingen",
+        "Henri"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Hippchen, régestes du fonds de Bingen, Archives d’État de Darmstadt, A 2 n° 17",
+          "url": "https://regionalgeschichte.net/fileadmin/Rheinhessenportal/Teilnehmer/hg-bingen/Hippchen-Staatsarchiv_Darmstadt-Regesten.pdf"
+        }
+      ],
+      "parentLinks": [],
+      "aliases": [
+        "Henricus de Pinguia"
+      ],
+      "arms": []
+    },
+    {
+      "id": "maitre-henri-bingen-1221",
+      "given": "Henri",
+      "family": "Pinguia",
+      "particle": "de",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "maître Henri de Bingen, 1221–1230",
+      "layoutYear": 1227,
+      "place": "Bingen",
+      "sex": "M",
+      "branch": "bingen-pinguia",
+      "occupation": "Chanoine de Bingen, croisé, clerc du cardinal d’Albano, notaire de l’évêque de Hildesheim",
+      "summary": "Le 3 septembre 1221, au Latran, le pape Honorius III écrit au chapitre de Bingen, « capitulo Pinguensi ». Henri, leur confrère, prêche en Allemagne avec Conrad, élu de Hildesheim ; le chapitre doit lui verser ses revenus comme s’il était présent.\n\nLe 11 mai 1227, deux lettres de Grégoire IX le retrouvent à Rome : « maître Henri de Bingen », clerc du cardinal-évêque d’Albano. La première lui confirme une église que lui avait donnée un légat. La seconde le relève de sa naissance, car il était fils d’un prêtre : il avait racheté cette tache « en partant au secours de la Terre sainte », et en travaillant auprès de l’évêque de Hildesheim. En 1230, dans la région de Goslar, l’évêque Conrad le compte parmi ses témoins : « magister Henricus Pinguensis notarius noster », notre notaire.\n\nUn historien allemand, Otto Heinemann, a proposé de reconnaître encore en lui le prévôt Henri de Bingen, cité à Mayence en 1226.\n\nCes années sont celles d’Henry, chevalier et citoyen d’Aix en 1225. Les deux noms se répondent, « Henricus » et « Ping- », mais ce sont deux hommes : celui de Bingen est un clerc, celui d’Aix prend femme en 1239 et teste en 1253.",
+      "tags": [
+        "1221",
+        "1227",
+        "1230",
+        "Bingen",
+        "croisade",
+        "Rome"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Pressutti, Regesta Honorii papae III, t. II, n° 3528",
+          "url": "https://archive.org/details/RegestaHonoriiPapaeIIIIvssvEtMvnif"
+        },
+        {
+          "label": "Auvray, Les registres de Grégoire IX, t. I, n° 77 et 78",
+          "url": "https://archive.org/details/lesregistresdegr01cathuoft"
+        },
+        {
+          "label": "Hoogeweg, Urkundenbuch des Hochstifts Hildesheim, t. II, 1901, n° 290",
+          "url": "https://archive.org/details/bub_gb_q98yAQAAMAAJ"
+        },
+        {
+          "label": "Heinemann, Beiträge zur Diplomatik der älteren Bischöfe von Hildesheim, 1895, p. 20",
+          "url": "https://archive.org/details/HeinemannBeitrageZurDiplomatik"
+        }
+      ],
+      "parentLinks": [],
+      "aliases": [
+        "Henricus Pinguensis",
+        "Heinricus Pinguensis",
+        "magister Henricus"
+      ],
+      "arms": []
     }
   ],
   "focusLine": [

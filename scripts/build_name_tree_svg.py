@@ -79,6 +79,7 @@ NODES: dict[str, tuple[float, float, str, str, bool]] = {
     "pinguia": (660, 470, "Pinguia (983)", "place", False),
     "de-pinguia": (860, 470, "de Pinguia (Hildegarde)", "person", False),
     "rozelino": (660, 510, "Rozelino Pingonis 1064", "person", False),
+    "henricus-pinguensis": (900, 510, "Henricus Pinguensis 1221", "person", False),
     # --- Branche de Conques / Guyenne (y 530–600) ---
     "conques-bego": (340, 555, "Bego, abbé de Conques 852", "person", False),
     "conques-place": (340, 600, "Conques", "place", False),
@@ -268,6 +269,7 @@ EDGES: list[tuple[str, str, str]] = [
     ("pinge", "pinguia", "var"),
     ("pinguia", "de-pinguia", "var"),
     ("pinguia", "rozelino", "para"),
+    ("de-pinguia", "henricus-pinguensis", "var"),
     ("pinzonus", "pinguins", "para"),
     # --- Lyonnais ---
     ("adpigo", "ad-pigo", "var"),
@@ -1149,9 +1151,16 @@ def _build_notices() -> None:
         "de-pinguia": (
             "de Pinguia (Hildegarde)",
             "de Pinguia (Hildegard)",
-            "De Pinguia veut dire « de Bingen ». Le prévôt Henri le porte en 1123 ; sainte Hildegarde, abbesse au Rupertsberg, est la plus illustre de ces porteurs du nom.",
-            "De Pinguia means “of Bingen”. The provost Henry bears it in 1123; Saint Hildegard, abbess on the Rupertsberg, is the most illustrious of these bearers of the name.",
+            "De Pinguia veut dire « de Bingen ». Le prévôt Henri le porte en 1123, l’avoué Walbert en 1148, le chevalier Reginbodo en 1181 ; sainte Hildegarde, abbesse au Rupertsberg, est la plus illustre de ces porteurs du nom.",
+            "De Pinguia means “of Bingen”. The provost Henry bears it in 1123, the advocate Walbert in 1148, the knight Reginbodo in 1181; Saint Hildegard, abbess on the Rupertsberg, is the most illustrious of these bearers of the name.",
             "arbre.html#hildegarde-bingen",
+        ),
+        "henricus-pinguensis": (
+            "Henricus Pinguensis (1221–1230)",
+            "Henricus Pinguensis (1221–1230)",
+            "Maître Henri de Bingen, chanoine et croisé, est nommé par deux papes, en 1221 et en 1227, puis notaire de l’évêque de Hildesheim en 1230. Il vit dans les années d’Henry d’Aix, 1225 ; ce sont deux hommes, et la parenté n’est pas dite.",
+            "Master Henry of Bingen, canon and crusader, is named by two popes, in 1221 and in 1227, then notary to the bishop of Hildesheim in 1230. He lives in the years of Henry of Aix, 1225; they are two men, and kinship is not stated.",
+            "arbre.html#maitre-henri-bingen-1221",
         ),
         "pinguins": (
             "Pinguins (Vienne 1234)",

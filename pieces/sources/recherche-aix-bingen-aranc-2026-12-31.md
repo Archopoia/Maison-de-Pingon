@@ -62,3 +62,21 @@ Pistes de salle, dans l'ordre : AD Ain 3 E 1774-1775 (Rivat, contrat de mariage)
 - Bibliothèque de Philibert (Pasini 1749, t. II) : Bible, Virgile, César, Stace, Pline offert au duc.
 - Panégyrique signé « Pingon » : œuvre de Nagonius, signatures modifiées (Gwynne 2012 ; Saraceno 1887). Non attribué à Jean-Michel.
 - Ludovicus Pingonis, secrétaire ducal, décembre 1478 (HPM XIV, col. 438-440) : sans doute Louis Ier, à vérifier avant d'enrichir la fiche.
+
+## Suite : de l'an mille à Henry, formes Bingen, Pingo, Pingua, Pingones
+
+Recherche plein texte dans Internet Archive, le même jour : « Pingones », « Pingo », « Pinguonis », « Pinguone », « Bingonis », « de Pingone », « Pinguo », « de Pinguia », « Henricus Pinguensis », « Henricus de Pinguia ».
+
+- **Maître Henri de Bingen, un seul homme de 1221 à 1230** :
+  - Honorius III, Latran, 3 septembre 1221, au « Capitulo Pinguensi », pour « Henrico eorum concanonico », parti prêcher avec Conrad, élu de Hildesheim (Pressutti II, n° 3528) ;
+  - Grégoire IX, 11 mai 1227, n° 77 : « Magistro Henrico Pinguen[si], clerico … episcopi Albanensis » ; l'église contestée (*Fleytheringis*) lui venait de l'évêque de Porto, alors légat ;
+  - même jour, n° 78 : dispense de naissance, « proficiscendo in subsidium Terrae Sanctae, et collaborando Hildesemensi episcopo » ; son père était prêtre ;
+  - Hildesheim, 1230, *Urkundenbuch* II, n° 290 (n° 286 chez Heinemann) : « magister Henricus Pinguensis notarius noster ».
+  - L'évêque de Hildesheim, présent en 1221, 1227 et 1230, fait tenir les quatre actes ensemble. L'identité avec le prévôt Henri de Bingen (Mayence, 26 février 1226) est une proposition de Heinemann, 1895, p. 20.
+- **Ce n'est pas Henry d'Aix** : clerc d'un côté, marié en 1239 et testateur en 1253 de l'autre. Rencontre de nom et d'années.
+- **Laïcs « de Pinguia »** : Walbert avoué 1148 ; Reginbodo père et fils, chevaliers, 1181, puis 1209 et 1213 ; Dragebodo, Embricho et leur neveu Henri, 1186-1189 (Darmstadt A 2 n° 17, Hippchen). En 1213, deux chanoines Henri à la fois : *Heinricus Rufus* et *Heinricus Suidelgart* ; l'un des deux peut être celui de 1221. 1148 et 1181 : lus en extrait, dans des ouvrages du XIXe siècle.
+- Plus tard, sans fiche : Mathias 1249, Diele 1312, Emelricus, Balthazar 1481. Surnom de ville, familles diverses.
+- **« Pingones », « Pinguonis », « Bingonis »** : aucun porteur médiéval. Les réponses sont des coquilles de lecture (*Ringonis* chez Saxo, *Hugone* chez Migne), les Pinzón d'Espagne ou des mots modernes.
+- « D. de Pingonio militem » (Histoire de Languedoc) : Jean de Picquigny, vidame d'Amiens. À ne pas relier.
+- *Pinguis* (Bernard, Étienne, Guy, Ponce, en Bourgogne et en Lyonnais) : « le Gros », autre surnom.
+- Bilan : de 1000 à 1225, le seul *Pingonis* reste Rozelino, 1064. Aucun acte ne va de Bingen à Aix.

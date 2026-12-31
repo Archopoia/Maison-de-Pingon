@@ -2,8 +2,8 @@
   "meta": {
     "title": "Lieux de la carte",
     "updated": "2026-12-24",
-    "people": 708,
-    "nameTree": 133,
+    "people": 714,
+    "nameTree": 134,
     "unsupportedPeople": [],
     "unsupportedNameTree": [],
     "note": "Un lieu par fiche. La carte lit data/family.json et pieces/name-tree/notices.json ; une fiche nouvelle dont le lieu figure au gazetteer est placée même sans entrée dédiée."
@@ -9036,6 +9036,66 @@
       "precision": "commune",
       "from": "place",
       "reason": "place : Aix-en-Provence"
+    },
+    "walbert-avoue-bingen-1148": {
+      "placeKey": "bingen",
+      "label": "Bingen",
+      "labelEn": "Bingen",
+      "lat": 49.9668,
+      "lon": 7.895,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Bingen"
+    },
+    "reginbodo-bingen-1181": {
+      "placeKey": "bingen",
+      "label": "Bingen",
+      "labelEn": "Bingen",
+      "lat": 49.9668,
+      "lon": 7.895,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Bingen"
+    },
+    "dragebodo-bingen-1187": {
+      "placeKey": "bingen",
+      "label": "Bingen",
+      "labelEn": "Bingen",
+      "lat": 49.9668,
+      "lon": 7.895,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Bingen"
+    },
+    "embricho-bingen-1187": {
+      "placeKey": "bingen",
+      "label": "Bingen",
+      "labelEn": "Bingen",
+      "lat": 49.9668,
+      "lon": 7.895,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Bingen"
+    },
+    "henri-neveu-bingen-1187": {
+      "placeKey": "bingen",
+      "label": "Bingen",
+      "labelEn": "Bingen",
+      "lat": 49.9668,
+      "lon": 7.895,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Bingen"
+    },
+    "maitre-henri-bingen-1221": {
+      "placeKey": "bingen",
+      "label": "Bingen",
+      "labelEn": "Bingen",
+      "lat": 49.9668,
+      "lon": 7.895,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Bingen"
     }
   },
   "nameTree": {
@@ -9686,6 +9746,17 @@
       "precision": "commune",
       "from": "summary",
       "reason": "Bingen",
+      "kind": "person"
+    },
+    "henricus-pinguensis": {
+      "placeKey": "bingen",
+      "label": "Bingen",
+      "labelEn": "Bingen",
+      "lat": 49.9668,
+      "lon": 7.895,
+      "precision": "commune",
+      "from": "summary",
+      "reason": "notice : Bingen",
       "kind": "person"
     },
     "pinguins": {
