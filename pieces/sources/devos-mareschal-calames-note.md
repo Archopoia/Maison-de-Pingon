@@ -13,7 +13,7 @@ Pas de PDF libre trouvé. Les crédits Context et Firecrawl sont à 0. À collig
 
 ## Mareschal de Luciane
 
-*Quelques vieux papiers des Pingon*. Mémoires de l’Académie des sciences de Savoie, 4e série, tome II (1890), réimpression tome IV (1893), pages 465 à 489. Exemplaire : **Archives départementales de la Savoie, PER747-40** (Sabaudia). Critique des origines, via Muratore. Papiers de Philibert.
+*Quelques vieux papiers des Pingon*. Mémoires de l’Académie des sciences de Savoie, 4e série, tome II (1890), réimpression tome IV (1893), pages 465 à 489. Exemplaire : **Archives départementales de la Savoie, PER747-40** (Sabaudia). Critique des origines, via Muratore. Papiers de Philibert. **Correction du 31 décembre 2026** : l’article lu en entier ne critique pas l’origine ; il dit Emmanuel-Philibert descendu « d’une famille noble de la Provence » (p. 467-468). Voir `perrillat-reponse-2026-12-31.md`.
 
 ## Calames = Guichenon H 97 (Folia Montpellier)
 

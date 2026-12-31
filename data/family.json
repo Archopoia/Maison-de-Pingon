@@ -92,7 +92,7 @@
         "draw": "dashed"
       }
     ],
-    "peopleCount": 686
+    "peopleCount": 773
   },
   "branches": [
     {
@@ -135,7 +135,7 @@
       "id": "pignone-del-carretto",
       "label": "Pignone del Carretto (Provence · Naples · Alessandria)",
       "color": "#2f6f5e",
-      "note": "Maison d'origine provençale, venue à Naples avec Charles Ier d'Anjou en 1266 en la personne de Giacomo di Campagnola, dit Pignone. Patrice napolitain du siège de Montagna, marquis d'Oriolo dès 1558, princes d'Alessandria dès 1653, marquis de Lupara. Armes : d'azur à la fasce d'or accompagnée de cinq pommes de pin d'or."
+      "note": "Maison d'origine provençale, venue à Naples avec Charles Ier d'Anjou en 1266 en la personne de Giacomo di Campagnola, dit Pignone. Patrice napolitain du siège de Montagna, marquis d'Oriolo dès 1558, princes d'Alessandria dès 1653, marquis de Lupara. Armes : d'azur à la fasce d'or accompagnée de cinq pommes de pin d'or. Son nom et celui des Pigono d’Aix sont très probablement un seul nom ; leur parenté reste une hypothèse."
     },
     {
       "id": "binningi-begnins",
@@ -195,7 +195,7 @@
       "id": "picon-savone",
       "label": "Maison de Picon (Savone · Andrezel)",
       "color": "#2f5a5a",
-      "note": "Nicolas Piconis, gouverneur de Savone en 1259, souche de la maison de Picon passée à Andrezel en Brie, avec Jean-Baptiste-Louis Picon (1663-1727). À Gênes, des de Pigono paraissent en 1255 et en 1278 ; ils viennent de Pignone, près de La Spezia, et aucun lien de famille avec Nicolas ni avec Aix n’est établi."
+      "note": "Nicolas Piconis, gouverneur de Savone en 1259, souche de la maison de Picon passée à Andrezel en Brie, avec Jean-Baptiste-Louis Picon (1663-1727). À Gênes, des de Pigono paraissent en 1255 et en 1278 ; ils viennent de Pignone, près de La Spezia, et aucun lien de famille avec Nicolas n’est établi. L’écriture Pigono pour Pignone rapproche en revanche le nom d’Aix de celui des Pignone de Naples."
     },
     {
       "id": "picco-houses",
@@ -228,7 +228,7 @@
       "sex": "M",
       "branch": "aranc-medieval",
       "occupation": "Damoiseau d’Aranc ; Pierre Ier de l’arrêt (souche des cadettes)",
-      "summary": "Pierre de Pingon est le nœud qui unit l’antiquité aixoise de Guichenon aux nobles d’Aranc. Les actes le qualifient de noble et de damoiseau à Aranc, et le testament de 1424, inventorié sous la cote 1 E 2328, le donne pour père de François. L’arrêt de 1779 le place au rang de Pierre Ier, fils de Bermond et souche des deux cadettes : il est le père de Jean, chef de la branche de Savoie et des seigneurs de Prangin, et de François d’Aranc.\n\nLe mémoire que la maison de Cusy rédige vers 1660 le marie à Pernette d’Orlyé et lui donne un fils, Christophle, qui épouse en 1406 Jeanne Bolomier, de Pencin. Ce Christophle est donc le fils de Pierre Ier de l’arrêt. L’arbre d’une page, pièce 16-428, garde de lui une phrase qui résume tout le chemin de la maison : « Pierre de Pingon venu de Provence en la Cour de Savoye ».\n\nLe mémoire de Cusy dit que Pierre, fils de Bermond, continue la lignée en Savoie et est conseiller d’État du comte Amédée en 1356.",
+      "summary": "Pierre de Pingon est le nœud qui unit l’antiquité aixoise de Guichenon aux nobles d’Aranc. Les actes le qualifient de noble et de damoiseau à Aranc, et le testament de 1424, inventorié sous la cote 1 E 2328, le donne pour père de François. L’arrêt de 1779 le place au rang de Pierre Ier, fils de Bermond et souche des deux cadettes : il est le père de Jean, chef de la branche de Savoie et des seigneurs de Prangin, et de François d’Aranc.\n\nLe mémoire que la maison de Cusy rédige vers 1660 le marie à Pernette d’Orlyé et lui donne un fils, Christophle, qui épouse en 1406 Jeanne Bolomier, de Pencin. Ce Christophle est donc le fils de Pierre Ier de l’arrêt. L’arbre d’une page, pièce 16-428, garde de lui une phrase qui résume tout le chemin de la maison : « Pierre de Pingon venu de Provence en la Cour de Savoye ».\n\nLe mémoire de Cusy dit que Pierre, fils de Bermond, continue la lignée en Savoie et est conseiller d’État du comte Amédée en 1356.\n\nLe même mémoire dit qu’il hérite des biens des fils d’Henry, son oncle, bailli du comte de Savoie. C’est ainsi que la maison serait passée d’Aix en Savoie. Aucun acte d’époque ne le nomme encore à la fois à Aix et à Aranc.",
       "tags": [
         "1424",
         "souche Aranc",
@@ -255,6 +255,10 @@
         {
           "label": "Mémoire de Cusy, Montpellier BIU médecine, H 97, pièce 27-23",
           "url": "https://mirador.scdi-montpellier.fr/?idmanifest=7058&mirador=124"
+        },
+        {
+          "label": "Chapitres · L’origine d’Aix, par d’autres témoins",
+          "url": "chapitres.html#aix-autres-temoins"
         }
       ],
       "parentLinks": [
@@ -4427,7 +4431,7 @@
       "sex": "M",
       "branch": "savoy",
       "occupation": "Président du conseil de Genevois ; conseiller d’État ; référendaire ; vice-chancelier de Savoie ; baron de Cusy ; historien (Turin, Savoie) ; gouverneur d’Ivrée",
-      "summary": "Historiographe de Savoie, Emmanuel-Philibert de Pingon est l’une des grandes voix de la maison. Il naît le 18 janvier 1525 dans la maison paternelle de la rue de la Grenaterie, à Chambéry, et meurt à Turin le 18 janvier 1582, jour anniversaire de sa naissance. Fils de Louis II, seigneur de Pingon, et de Françoise de Chabeu, fille de Jean, seigneur de Feillens, il est cadet de Pingon d’Aix et l’aîné d’une fratrie de huit. Il est seigneur de Premeyzel en 1566.\n\nIl fait son droit à Padoue, où il a pour condisciple Michel de l’Hospital, et où Lucia Sensia lui donne deux enfants naturels. Le 23 avril 1560, il épouse Philiberte du Breul, gouvernante des filles de Marguerite de France ; le mémoire de Cusy dit le contrat signé ce jour-là à La Bastie-sur-Cerdon. Ce lien rattache la maison au Bugey, près de Poncin et de Cerdon, par alliance et non par une filiation vers Aranc.\n\nNeuf enfants légitimes naissent de cette union, et les actes les nomment : parmi eux Jean-Bérold, né le 4 janvier 1561, un Emmanuel-Philibert mort en bas âge en 1573, et Charles-Emmanuel, ces deux derniers portant les prénoms des souverains savoisiens qui furent leurs parrains. Charles-Emmanuel est chevalier des Saints-Maurice-et-Lazare. Les actes nomment aussi Claudine-Lucrèce, et Marie en 1567. Marguerite épouse un Chevron-Villette, Françoise un Verdon : les alliances touchent la très haute noblesse du duché.\n\nSa carrière le porte au sommet de l’État : président du conseil de Genevois, conseiller d’État, référendaire, historiographe, vice-chancelier et gouverneur d’Ivrée. Par lettres du 26 octobre 1562, il réforme les études de Turin. Historien, il se détache des chroniques de Cabaret, cite les archives et l’épigraphie, et dote d’un index son Augustae Taurinorum, en 1577. Il écrit la Sindon evangelica et l’Arbor gentilitia, en 1581, et son autobiographie, Hic vita mea, est imprimée en 1779 avec l’arrêt ; en 1779, l’autographe de sa Vie est chez le chanoine Gaspard de Pingon. Grillet loue ses talents et son érudition. Il est l’ami de Marc-Claude de Buttet, et la Casa del Pingone, à Turin, lui est attribuée.\n\nSa devise personnelle, Sapienter aude, se lit au revers de sa médaille, datée de 1573 ou de 1574 selon les exemplaires, où un arbre porte un paon et un aigle. Armand la donnait à Ruspagiari, Hill en doutait ; Goethe en possédait un exemplaire. La planche placée devant la Vie, dans l’arrêt de 1779, la reproduit avec l’année 1571.\n\nSon nom est passé dans la langue : à Turin, une roba ou une antichità di monsù Pingone désigne encore une vieillerie, et Luigi Gramegna en tire Monssu Pingon (1906-1978). Un volume chez Peter Lang est annoncé pour 2026.\n\nLors de son voyage en Provence, à Aix et à Arles, il relève les traces de la maison. Vers 1660, la maison de Cusy envoie à Guichenon un mémoire, la pièce 27-23, qui pose la souche à Aix, et l’arrêt de 1779 la confirme par titres : la reconnaissance de 1332 et l’achat de 1337. Le site s’appuie sur son corpus, la généalogie, la Sindon, l’Augusta, la Vita et l’arbre des princes, comme sur une source de la maison.\n\nEn février 1560, dans Hic vita mea (imprimée dans l’arrêt de 1779, p. 45-46), il décrit sa visite à Aix : « Non praetermittendum [quid] reditu per Aquas-Sextias ea in civitate de majoribus nostris observarim: vidi in Dominicanorum Templo Pingoniae antiquae familiae sacellum Divo Petro Martyri dicatum, quo stemmata patent fasciati scuti auro, atque azurro, namque pyramides postmodum a Sabaudis nostris additae sunt: calicem argenteum, & ornamenta ad res sacras eisdem stemmatibus notata ostenderunt Coenobitae: apud Carmelitas eadem & vidi: contractus plurimos vetustissimos a vidua Claudii Pingonii Equitis dono habui… » En français : Il ne faut pas omettre ce que, au retour, j’ai observé à Aix au sujet de nos aïeux : dans le temple des Dominicains, j’ai vu la chapelle de l’ancienne famille Pingon dédiée à saint Pierre Martyr, où paraissent les armes de l’écu fascé d’or et d’azur, car les pyramides ont été ajoutées ensuite par nos Savoisiens ; les religieux m’ont montré un calice d’argent et des ornements marqués des mêmes armes ; chez les Carmes j’ai vu la même chose ; j’ai reçu en don, de la veuve de Claude Pingon, chevalier, de très anciens contrats. Le 21 juin 1566 (p. 50), la veuve Clementia Ricia lui envoie les papiers par lesquels Magdalena et Francesia l’appellent, avec son frère, à la succession. Il se dit trinepos (arrière-arrière-petit-fils) de Bermond de Pingon, chevalier d’Aix. Laurent Perrillat (2018) et Amédée de Foras (Armorial, t. IV, p. 398-399) disent qu’il a trouvé à Aix les traces d’une ancienne famille noble de Pigon qu’il fait siennes. Goussancourt, Martyrologe (1643), l’imprime « Pinconius », armes d’azur à une fasce d’or et deux girons d’argent. Artefeuil écrit « Antoinette de Pigono ou Pingon » et « Catherine de Pigono ».\n\nSur le même chemin, à l’hôtellerie d’Aix, il croise par hasard Michel Nostradamus. L’astrologue lui dit qu’il songe à prendre femme, qu’elle sera très féconde, que ses richesses resteront médiocres, qu’il servira bientôt un plus grand prince et qu’il vaincra ses rivaux. Emmanuel-Philibert le rapporte lui-même (Hic vita mea, p. 45). Deux mois plus tard il se marie, et neuf enfants naîtront.",
+      "summary": "Historiographe de Savoie, Emmanuel-Philibert de Pingon est l’une des grandes voix de la maison. Il naît le 18 janvier 1525 dans la maison paternelle de la rue de la Grenaterie, à Chambéry, et meurt à Turin le 18 janvier 1582, jour anniversaire de sa naissance. Fils de Louis II, seigneur de Pingon, et de Françoise de Chabeu, fille de Jean, seigneur de Feillens, il est cadet de Pingon d’Aix et l’aîné d’une fratrie de huit. Il est seigneur de Premeyzel en 1566.\n\nIl fait son droit à Padoue, où il a pour condisciple Michel de l’Hospital, et où Lucia Sensia lui donne deux enfants naturels. Le 23 avril 1560, il épouse Philiberte du Breul, gouvernante des filles de Marguerite de France ; le mémoire de Cusy dit le contrat signé ce jour-là à La Bastie-sur-Cerdon. Ce lien rattache la maison au Bugey, près de Poncin et de Cerdon, par alliance et non par une filiation vers Aranc.\n\nNeuf enfants légitimes naissent de cette union, et les actes les nomment : parmi eux Jean-Bérold, né le 4 janvier 1561, un Emmanuel-Philibert mort en bas âge en 1573, et Charles-Emmanuel, ces deux derniers portant les prénoms des souverains savoisiens qui furent leurs parrains. Charles-Emmanuel est chevalier des Saints-Maurice-et-Lazare. Les actes nomment aussi Claudine-Lucrèce, et Marie en 1567. Marguerite épouse un Chevron-Villette, Françoise un Verdon : les alliances touchent la très haute noblesse du duché.\n\nSa carrière le porte au sommet de l’État : président du conseil de Genevois, conseiller d’État, référendaire, historiographe, vice-chancelier et gouverneur d’Ivrée. Par lettres du 26 octobre 1562, il réforme les études de Turin. Historien, il se détache des chroniques de Cabaret, cite les archives et l’épigraphie, et dote d’un index son Augustae Taurinorum, en 1577. Il écrit la Sindon evangelica et l’Arbor gentilitia, en 1581, et son autobiographie, Hic vita mea, est imprimée en 1779 avec l’arrêt ; en 1779, l’autographe de sa Vie est chez le chanoine Gaspard de Pingon. Grillet loue ses talents et son érudition. Il est l’ami de Marc-Claude de Buttet, et la Casa del Pingone, à Turin, lui est attribuée.\n\nSa devise personnelle, Sapienter aude, se lit au revers de sa médaille, datée de 1573 ou de 1574 selon les exemplaires, où un arbre porte un paon et un aigle. Armand la donnait à Ruspagiari, Hill en doutait ; Goethe en possédait un exemplaire. La planche placée devant la Vie, dans l’arrêt de 1779, la reproduit avec l’année 1571.\n\nSon nom est passé dans la langue : à Turin, une roba ou une antichità di monsù Pingone désigne encore une vieillerie, et Luigi Gramegna en tire Monssu Pingon (1906-1978). Un volume chez Peter Lang est annoncé pour 2026.\n\nLors de son voyage en Provence, à Aix et à Arles, il relève les traces de la maison. Vers 1660, la maison de Cusy envoie à Guichenon un mémoire, la pièce 27-23, qui pose la souche à Aix, et l’arrêt de 1779 la confirme par titres : la reconnaissance de 1332 et l’achat de 1337. Le site s’appuie sur son corpus, la généalogie, la Sindon, l’Augusta, la Vita et l’arbre des princes, comme sur une source de la maison.\n\nEn février 1560, dans Hic vita mea (imprimée dans l’arrêt de 1779, p. 45-46), il décrit sa visite à Aix : « Non praetermittendum [quid] reditu per Aquas-Sextias ea in civitate de majoribus nostris observarim: vidi in Dominicanorum Templo Pingoniae antiquae familiae sacellum Divo Petro Martyri dicatum, quo stemmata patent fasciati scuti auro, atque azurro, namque pyramides postmodum a Sabaudis nostris additae sunt: calicem argenteum, & ornamenta ad res sacras eisdem stemmatibus notata ostenderunt Coenobitae: apud Carmelitas eadem & vidi: contractus plurimos vetustissimos a vidua Claudii Pingonii Equitis dono habui… » En français : Il ne faut pas omettre ce que, au retour, j’ai observé à Aix au sujet de nos aïeux : dans le temple des Dominicains, j’ai vu la chapelle de l’ancienne famille Pingon dédiée à saint Pierre Martyr, où paraissent les armes de l’écu fascé d’or et d’azur, car les pyramides ont été ajoutées ensuite par nos Savoisiens ; les religieux m’ont montré un calice d’argent et des ornements marqués des mêmes armes ; chez les Carmes j’ai vu la même chose ; j’ai reçu en don, de la veuve de Claude Pingon, chevalier, de très anciens contrats. Le 21 juin 1566 (p. 50), la veuve Clementia Ricia lui envoie les papiers par lesquels Magdalena et Francesia l’appellent, avec son frère, à la succession. Il se dit trinepos (arrière-arrière-petit-fils) de Bermond de Pingon, chevalier d’Aix. Laurent Perrillat (2018) et Amédée de Foras (Armorial, t. IV, p. 398-399) disent qu’il a trouvé à Aix les traces d’une ancienne famille noble de Pigon qu’il fait siennes. Goussancourt, Martyrologe (1643), l’imprime « Pinconius », armes d’azur à une fasce d’or et deux girons d’argent. Artefeuil écrit « Antoinette de Pigono ou Pingon » et « Catherine de Pigono ».\n\nSur le même chemin, à l’hôtellerie d’Aix, il croise par hasard Michel Nostradamus. L’astrologue lui dit qu’il songe à prendre femme, qu’elle sera très féconde, que ses richesses resteront médiocres, qu’il servira bientôt un plus grand prince et qu’il vaincra ses rivaux. Emmanuel-Philibert le rapporte lui-même (Hic vita mea, p. 45). Deux mois plus tard il se marie, et neuf enfants naîtront.\n\nEn 1893, Clément de Mareschal, continuateur de l’Armorial de Foras, écrit qu’il « descendait d’une famille noble de la Provence, établie depuis deux siècles en Savoie ». Les Acta Sanctorum le citent sous le nom de Philibertus Pignonius.",
       "tags": [
         "Cusy",
         "Malte",
@@ -4615,18 +4619,22 @@
           "label": "Mareschal de Luciane, Quelques vieux papiers des Pingon, 1893",
           "url": "https://www.academiesavoie.org/images/memoires/serie4/Memoires_Academie_de_Savoie_serie4-tome-4.pdf",
           "kind": "article"
+        },
+        {
+          "label": "Chapitres · L’origine d’Aix, par d’autres témoins",
+          "url": "chapitres.html#aix-autres-temoins"
         }
       ],
       "parentLinks": [
         {
           "id": "louis-ii",
-          "status": "tradition",
-          "source": "Treccani DBI : Emmanuel-Philibert, fils de Louis II"
+          "status": "arret",
+          "source": "Arrêt de 1779 : fils de Louis II. Preuves de Malte de son frère Antoine, 1548-1549 : père Louis."
         },
         {
           "id": "francoise-chabeu",
-          "status": "tradition",
-          "source": "Treccani DBI et Wikipédia : fils de Françoise de Chabeu"
+          "status": "arret",
+          "source": "Arrêt de 1779 et preuves de Malte de son frère Antoine, 1548-1549 : mère Françoise Chabeu."
         }
       ],
       "marks": [
@@ -7243,9 +7251,8 @@
       "parentLinks": [
         {
           "id": "pierre-secretaire",
-          "status": "tradition",
-          "edgeLabel": "tradition familiale",
-          "source": "Guichenon : Louis II est petit-fils de Pierre. Vers 1520, le secrétaire Louis trouve un privilège de Venceslas dans les papiers de son aïeul. La plaque de 1560 porte PETRI FILIO NEP."
+          "status": "arret",
+          "source": "Arrêt de 1779. Preuves de Malte, 1548-1549 : grand-père Louis, aïeul Pierre. Vers 1520, Louis II cite les papiers de son grand-père. La plaque de 1560 porte PETRI FILIO NEP."
         },
         {
           "id": "girarde-rovenor",
@@ -14071,8 +14078,8 @@
       "place": "Valence / Die",
       "sex": "M",
       "branch": "savoy-tradition",
-      "occupation": "Quatrième fils de Nicolas ; gouverneur de Valence et Die (mémoire)",
-      "summary": "Henry de Pingon, quatrième fils de Nicolas, est le premier à porter les girons d’argent en brisure. Gouverneur de Valence et Die, bailli pour le comte Amédée (mandat de Chambéry, 8 mai 1360). Il épouse Barbe d’Alemands. Ses fils Blaise et Nicolas meurent sans enfants.",
+      "occupation": "Quatrième fils de Nicolas ; bailli de Maulévrier pour le comte de Savoie ; gouverneur de Valence et Die (mémoire)",
+      "summary": "Henry de Pingon, quatrième fils de Nicolas, est le premier à porter les girons d’argent en brisure. Gouverneur de Valence et Die, il est bailli de Maulévrier, en Normandie, pour le comte Amédée de Savoie, qui lui écrit de Chambéry un 8 mai : le titre produit en 1573 porte 1350, le mémoire de Cusy 1360. Les comtes de Savoie tenaient en effet cette vicomté, et leurs comptes de 1339 nomment un autre bailli au même office. Il épouse Barbe d’Alemands. Ses fils Blaise et Nicolas meurent sans enfants, et Pierre, fils de son frère Bermond, hérite de leurs biens.",
       "tags": [
         "mémoire 27-23",
         "Valence",
@@ -14084,6 +14091,18 @@
         {
           "label": "Mémoire de Cusy, Montpellier BIU médecine, H 97, pièce 27-23",
           "url": "https://mirador.scdi-montpellier.fr/?idmanifest=7058&mirador=124"
+        },
+        {
+          "label": "Chapitres · L’origine d’Aix, par d’autres témoins",
+          "url": "chapitres.html#aix-autres-temoins"
+        },
+        {
+          "label": "Cordey, Les comtes de Savoie et les rois de France, 1911, p. 51",
+          "url": "https://archive.org/details/IA41546311_0059"
+        },
+        {
+          "label": "Arrêt de Turin, 1779, p. 18",
+          "url": "https://archive.org/details/VEAE082423"
         }
       ],
       "parents": [
@@ -14440,7 +14459,7 @@
       "sex": "M",
       "branch": "pignone-del-carretto",
       "occupation": "Noble milite provençal venu avec Charles Ier d'Anjou ; capitaine de Montereale, d'Amatrice et de Brescia ; maréchal en Romanie ; justicier des Abruzzes et de la Terre de Bari ; seigneur d'Ortona, Carreto, Colle Pagano et Marsicello",
-      "summary": "Giacomo di Campagnola, dit Pignone, est la souche de la maison Pignone. Aldimari (1691) et Candida Gonzaga (1878) écrivent que la famille vient de Provence, où elle possédait plusieurs châteaux, « segnatamente la signoria di Campagnola ». Giacomo suit Charles Ier d’Anjou à Naples en 1265-1266, dix ans après que le syndic Pierre de Pigon eût négocié à Aix avec le même comte de Provence ; il est armé chevalier par Charles Ier en 1272, justicier de Terre de Bari en 1288, capitaine de Naples en 1296 et maître huissier en 1302. Ses fiefs comprennent la baillie de Castellana et Campagnola en Provence. Ses descendants portent son surnom, Pignone, et ses armes, d’azur à la fasce d’or accompagnée de cinq pommes de pin d’or, le même champ et la même fasce que les Pingon d’Aix. Parmi ses fils : Roberto, Pietro, Bernardo, et, dans la même maison, Rostaino et Federico. En Provence, la commune de Pignans (Var) porte d’azur aux trois pommes de pin tigées et feuillées d’or : même champ d’azur, même or et même meuble, trois pignes seules là où les Pignone en portent cinq autour de la fasce. Ce parallèle est héraldique, et aucune source ne relie la commune aux Pignone.",
+      "summary": "Giacomo di Campagnola, dit Pignone, est la souche de la maison Pignone. Aldimari (1691) et Candida Gonzaga (1878) écrivent que la famille vient de Provence, où elle possédait plusieurs châteaux, « segnatamente la signoria di Campagnola ». Giacomo suit Charles Ier d’Anjou à Naples en 1265-1266, dix ans après que le syndic Pierre de Pigon eût négocié à Aix avec le même comte de Provence ; il est armé chevalier par Charles Ier en 1272, justicier de Terre de Bari en 1288, capitaine de Naples en 1296 et maître huissier en 1302. Ses fiefs comprennent la baillie de Castellana et Campagnola en Provence. Ses descendants portent son surnom, Pignone, et ses armes, d’azur à la fasce d’or accompagnée de cinq pommes de pin d’or, le même champ et la même fasce que les Pingon d’Aix. Parmi ses fils : Roberto, Pietro, Bernardo, et, dans la même maison, Rostaino et Federico. En Provence, la commune de Pignans (Var) porte d’azur aux trois pommes de pin tigées et feuillées d’or : même champ d’azur, même or et même meuble, trois pignes seules là où les Pignone en portent cinq autour de la fasce. Ce parallèle est héraldique, et aucune source ne relie la commune aux Pignone. À Gênes, au même siècle, un même village s’écrit Pignono et Pigono : le nom de Giacomo et celui des Pigono d’Aix sont très probablement un seul nom. Aucun acte ne dit encore leur parenté.",
       "tags": [
         "souche provençale",
         "Provence",
@@ -14475,6 +14494,10 @@
         {
           "label": "Genmarenostrum, PIGNONE",
           "url": "http://www.genmarenostrum.com/pagine-lettere/letterap/PIGNONE.htm"
+        },
+        {
+          "label": "Chapitres · Pigono, Pignone, Pingon",
+          "url": "chapitres.html#pigono-pignone"
         }
       ],
       "parentLinks": [],
@@ -21511,7 +21534,7 @@
       "sex": "M",
       "branch": "savoy-tradition",
       "occupation": "Premier consul, recteur et syndic d’Aix (1256, 1265) ; péager d’Aix (1289)",
-      "summary": "Pierre de Pigon, premier consul et recteur d’Aix selon Nostredame (1614, p. 219), est chargé par la maison commune de recevoir les privilèges que Charles, comte de Provence, octroie à la ville. Le 24 septembre 1256, les prud’hommes d’Aix le nomment syndic pour traiter des franchises avec Charles d’Anjou et Béatrix : l’inventaire de la série AA (Livre de la Chaîne, fol. 31) écrit Pigon ; la forme latine attendue est Petrus de Pigono. Le 21 octobre 1289, péager d’Aix et fidèle du roi Charles II, il remet à la Chambre royale 30 livres et 12 sous de coronats. Perachino (1792) le dit « primo rettore della città di Aix » en 1255.\n\nIl n’est pas parmi les fils nommés d’Henry dans le mémoire de Cusy (Nicolas, Louis, Alexandre, Jacques, Artaude). La tradition de maison le place dans la même souche aixoise ; un acte de filiation n’a pas encore été produit. La même maison angevine le rattache à Naples, où Pietro Pignone, fils de Giacomo, tient la collecte de San Gennaro en 1299-1300.\n\nLe Livre de la Chaîne l’écrit Pierre de Pigon (24 septembre 1256). Les formes Pigon, Pigono, Picono et Pingon se lisent ensemble dans les actes d’Aix du XIIIᵉ siècle.\n\nEn 1265, Pierre de Pigone est encore premier syndic d’Aix : il accompagne la comtesse Béatrix lors de l’expédition angevine vers l’Italie. Les actes écrivent Pierre de Pigon, Petrus de Pigono, Pierre de Pigone.",
+      "summary": "Pierre de Pigon, premier consul et recteur d’Aix selon Nostredame (1614, p. 219), est chargé par la maison commune de recevoir les privilèges que Charles, comte de Provence, octroie à la ville. Le 24 septembre 1256, les prud’hommes d’Aix le nomment syndic pour traiter des franchises avec Charles d’Anjou et Béatrix : l’inventaire de la série AA (Livre de la Chaîne, fol. 31) écrit Pigon ; la forme latine attendue est Petrus de Pigono. Le 21 octobre 1289, péager d’Aix et fidèle du roi Charles II, il remet à la Chambre royale 30 livres et 12 sous de coronats. Perachino (1792) le dit « primo rettore della città di Aix » en 1255.\n\nIl n’est pas parmi les fils nommés d’Henry dans le mémoire de Cusy (Nicolas, Louis, Alexandre, Jacques, Artaude). La tradition de maison le place dans la même souche aixoise ; un acte de filiation n’a pas encore été produit. La même maison angevine le rattache à Naples, où Pietro Pignone, fils de Giacomo, tient la collecte de San Gennaro en 1299-1300.\n\nLe Livre de la Chaîne l’écrit Pierre de Pigon (24 septembre 1256). Les formes Pigon, Pigono, Picono et Pingon se lisent ensemble dans les actes d’Aix du XIIIᵉ siècle.\n\nEn 1265, Pierre de Pigone est encore premier syndic d’Aix : il accompagne la comtesse Béatrix lors de l’expédition angevine vers l’Italie. Les actes écrivent Pierre de Pigon, Petrus de Pigono, Pierre de Pigone. Son nom et celui des Pignone, partis de Provence pour Naples, sont très probablement un seul nom.",
       "tags": [
         "Aix",
         "Nostredame",
@@ -21549,6 +21572,10 @@
         {
           "label": "Séance publique (Académie d’Aix), t. 4 (1809) — Pierre de Pigone, premier syndic 1265",
           "url": "https://archive.org/details/sancepublique04unkngoog"
+        },
+        {
+          "label": "Chapitres · Pigono, Pignone, Pingon",
+          "url": "chapitres.html#pigono-pignone"
         }
       ],
       "parentLinks": [
@@ -31653,7 +31680,7 @@
       "sex": "M",
       "branch": "picon-savone",
       "occupation": "Venu de Pignone, à l’est de Gênes",
-      "summary": "Romito de Pigono est mort quand ses fils se partagent ses terres, le 8 avril 1255. Elles sont à Pignone, village de Ligurie près de La Spezia : c’est ce lieu que le notaire de Gênes écrit Pigono.",
+      "summary": "Romito de Pigono est mort quand ses fils se partagent ses terres, le 8 avril 1255. Elles sont à Pignone, village de Ligurie près de La Spezia : c’est ce lieu que le notaire de Gênes écrit Pigono. Un registre de la République écrit le même lieu Pignono en 1248.",
       "tags": [
         "Pigono",
         "Gênes",
@@ -31679,6 +31706,10 @@
         },
         {
           "label": "Archivio di Stato di Genova, notaire Matteo di Predono, cart. 31/II, f. 66r, 8 avril 1255"
+        },
+        {
+          "label": "Chapitres · Pigono, Pignone, Pingon",
+          "url": "chapitres.html#pigono-pignone"
         }
       ],
       "parentLinks": [],
@@ -32212,6 +32243,90 @@
           "id": "catherine-pigono-1434",
           "status": "collige",
           "source": "Anciennes familles de Provence, Duranti."
+        }
+      ],
+      "marks": [],
+      "aliases": []
+    },
+    {
+      "id": "giorgio-pignono",
+      "given": "Giorgio",
+      "family": "Pignono",
+      "particle": "de",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "mort avant janvier 1248",
+      "layoutYear": 1215,
+      "place": "Pignone (Ligurie)",
+      "sex": "M",
+      "branch": "picon-savone",
+      "occupation": "Père de Rustichino",
+      "summary": "Giorgio de Pignono est mort quand son fils Rustichino paraît devant le podestat de Gênes, le 7 janvier 1248. Son nom est celui de Pignone, village de Ligurie qu’un autre notaire écrit Pigono en 1255.",
+      "tags": [
+        "Pignone",
+        "Gênes",
+        "1248",
+        "piste"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [
+        "rustichino-pignono-1248"
+      ],
+      "sources": [
+        {
+          "label": "Chapitres · Pigono, Pignone, Pingon",
+          "url": "chapitres.html#pigono-pignone"
+        },
+        {
+          "label": "I Libri Iurium della Repubblica di Genova, I/5, 1999, n° 833",
+          "url": "https://storiapatriagenova.it/Docs/Biblioteca_Digitale/SB/e19bb8cfa7781ad69d77ae3fa48a2f4b/ad8e1777aa9fa6cd4506c492cd2f97a2.txt"
+        }
+      ],
+      "parentLinks": [],
+      "marks": [],
+      "aliases": []
+    },
+    {
+      "id": "rustichino-pignono-1248",
+      "given": "Rustichino",
+      "family": "Pignono",
+      "particle": "de",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "Gênes, 7 janvier 1248",
+      "layoutYear": 1248,
+      "place": "Pignone (Ligurie)",
+      "sex": "M",
+      "branch": "picon-savone",
+      "occupation": "Procureur des hommes de Casale",
+      "summary": "Rustichino, fils de feu Giorgio de Pignono, est l’un des deux syndics que les hommes de Casale, près de Pignone, envoient à Gênes. Le 7 janvier 1248, le podestat leur rend la grâce de la République.",
+      "tags": [
+        "Pignone",
+        "Gênes",
+        "1248",
+        "piste"
+      ],
+      "parents": [
+        "giorgio-pignono"
+      ],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Chapitres · Pigono, Pignone, Pingon",
+          "url": "chapitres.html#pigono-pignone"
+        },
+        {
+          "label": "I Libri Iurium della Repubblica di Genova, I/5, 1999, n° 833",
+          "url": "https://storiapatriagenova.it/Docs/Biblioteca_Digitale/SB/e19bb8cfa7781ad69d77ae3fa48a2f4b/ad8e1777aa9fa6cd4506c492cd2f97a2.txt"
+        }
+      ],
+      "parentLinks": [
+        {
+          "id": "giorgio-pignono",
+          "status": "acte",
+          "source": "Libri Iurium, n° 833, 7 janvier 1248 : fils de feu Giorgio de Pignono."
         }
       ],
       "marks": [],
@@ -33893,7 +34008,7 @@
       "to": "pignone-giacomo-campagnola",
       "status": "liaison-pignone",
       "edgeLabel": "Aix, Provence",
-      "source": "Henry de Pingon, chevalier et citoyen d'Aix en 1225 ; Pierre de Pingon, premier consul d'Aix, reçoit les privilèges de Charles Ier vers 1255 (Nostredame, 1614, p. 219). Giacomo di Campagnola, dit Pignone, noble milite provençal, passe à Naples avec Charles Ier d'Anjou en 1266. Même ville, même prince, même siècle, même fasce d'or sur azur.",
+      "source": "Henry de Pingon, chevalier et citoyen d'Aix en 1225 ; Pierre de Pingon, premier consul d'Aix, reçoit les privilèges de Charles Ier vers 1255 (Nostredame, 1614, p. 219). Giacomo di Campagnola, dit Pignone, noble milite provençal, passe à Naples avec Charles Ier d'Anjou en 1266. Même ville, même prince, même siècle, même fasce d'or sur azur. À Gênes, un même village s’écrit Pignono en 1248 et Pigono en 1255 : les deux noms sont très probablement un seul nom. La parenté reste une hypothèse.",
       "layoutYear": 1260
     },
     {
@@ -35354,6 +35469,19 @@
       "edge": true,
       "edgeLabel": "même nom",
       "reach": true
+    },
+    {
+      "id": "pont-genes-pigono-pignone",
+      "kind": "kinship",
+      "label": "Pigono et Pignone, un même nom",
+      "from": "romito-pigono-genes",
+      "to": "pignone-giacomo-campagnola",
+      "edge": true,
+      "reach": true,
+      "status": "liaison-pignone",
+      "edgeLabel": "même nom",
+      "source": "À Gênes, en 1255, le notaire écrit Pigono pour le village de Pignone. Rapprochement de nom, sans parenté établie avec Giacomo.",
+      "layoutYear": 1255
     }
   ],
   "armsCatalog": {

@@ -30,3 +30,5 @@ Ami littéraire : Marc-Claude de Buttet (*Apologie de la Savoie*, 1554).
 ## Usage
 
 **Source maison pour le site** - méthode, offices, alliances, corpus imprimé, Vita 1779. Ne pas traiter l’article comme une source de la chaîne agnatique d’Aranc vivante. Standing : [`renom-maximiser-standing.md`](renom-maximiser-standing.md) · [`voix-filiberto-souche-aix-2026-12-09.md`](voix-filiberto-souche-aix-2026-12-09.md). Les pages Foras citées par Perrillat restent hors voix d’origine (AGENTS 3).
+
+**31 décembre 2026.** À la demande du propriétaire, ses objections à l’origine d’Aix sont reprises et discutées : [`perrillat-reponse-2026-12-31.md`](perrillat-reponse-2026-12-31.md).

@@ -2955,7 +2955,9 @@ if (!hit || !hit.href) return label;
       acte: "Acte nommé qui lie deux personnes.",
       "acte-nomme": "Acte nommé qui lie deux personnes.",
     };
-    const occupation = isTie
+    const occupation = bridge.status === "liaison-pignone"
+      ? "Rapprochement entre deux maisons. Leur parenté reste une hypothèse."
+      : isTie
       ? tieBlurb[bridge.kind] || tieBlurb[bridge.status] || "Lien nommé entre deux personnes de l’arbre."
       : bridge.status === "arret" || bridge.status === "acte"
         ? "L’arrêt de 1779 porte cette continuité. Ce jalon n’est pas une personne."
