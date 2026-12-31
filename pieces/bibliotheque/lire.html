@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Lire un livre de la bibliothèque - Maison de Pingon</title>
+<link rel="stylesheet" href="../../assets/site.css?v=20261231-biblio">
+<style>
+.lire { max-width: 60rem; margin: 0 auto; padding: 1.2rem 1rem 4rem; }
+.lire form { position: sticky; top: 0; display: flex; flex-wrap: wrap; gap: .5rem; align-items: center; padding: .7rem 0; background: #f1f4fa; z-index: 2; border-bottom: 1px solid var(--rule); font-family: var(--font-ui); }
+.lire input { flex: 1 1 12rem; font: inherit; padding: .45rem .6rem; }
+.lire button { font: inherit; padding: .45rem .8rem; cursor: pointer; }
+.lire h1 { font-size: 1.5rem; overflow-wrap: anywhere; }
+.lire pre { white-space: pre-wrap; overflow-wrap: anywhere; font-family: var(--font-body, serif); font-size: 1rem; line-height: 1.55; content-visibility: auto; contain-intrinsic-size: auto 60rem; margin: 0; }
+</style>
+</head>
+<body>
+<main class="lire">
+<p><a id="retour" href="../../recherche.html#biblio-livres">Retour à la bibliothèque</a></p>
+<h1 id="titre"></h1>
+<p id="source"></p>
+<form id="cherche"><input id="mot" type="search" value="Pingon" aria-label="Chercher un mot"><button id="aller">Chercher</button><span id="compte" role="status"></span></form>
+<div id="texte"></div>
+</main>
+<script>
+(async () => {
+  const id = new URLSearchParams(location.search).get("l") || "";
+  let en = false;
+  try { en = new URL(document.referrer).searchParams.get("lang") === "en"; } catch (e) { /* pas de page d'origine */ }
+  const $ = (i) => document.getElementById(i), dit = (f, e) => (en ? e : f);
+  if (en) {
+    document.documentElement.lang = "en";
+    $("retour").textContent = "Back to the library";
+    $("retour").href = "../../recherche.html?lang=en#biblio-livres";
+    $("aller").textContent = "Search";
+    $("mot").setAttribute("aria-label", "Search for a word");
+  }
+  if (!/^[\w.-]+$/.test(id)) { $("titre").textContent = dit("Ce livre n’est pas dans la bibliothèque.", "This book is not in the library."); return; }
+  $("titre").textContent = dit("Le livre s’ouvre…", "Opening the book…");
+  let t;
+  try {
+    const r = await fetch("textes/" + id + ".txt.gz");
+    if (!r.ok) throw 0;
+    let o = await r.arrayBuffer();
+    const d = new Uint8Array(o);
+    if (d[0] === 31 && d[1] === 139) o = await new Response(new Blob([o]).stream().pipeThrough(new DecompressionStream("gzip"))).arrayBuffer();
+    t = new TextDecoder().decode(o);
+  } catch (e) {
+    $("titre").textContent = dit("Ce livre n’a pas pu s’ouvrir ici.", "This book could not be opened here.");
+    const a = document.createElement("a"); a.href = "https://archive.org/details/" + id; a.textContent = "Internet Archive"; $("source").append(a);
+    return;
+  }
+  const tete = t.split("\n\n", 1)[0].split("\n");
+  $("titre").textContent = tete[0]; document.title = tete[0] + " - Maison de Pingon";
+  const a = document.createElement("a"); a.href = "https://archive.org/details/" + id; a.textContent = "Internet Archive";
+  $("source").append([tete[1], tete[2]].filter(Boolean).join(", ") + ". Source : ", a, dit(". Texte lu par une machine : la page imprimée fait foi.", ". Text read by a machine: the printed page is the authority."));
+  t = t.slice(t.indexOf("\n\n") + 2);
+  // par morceaux : le navigateur ne met en page que ce que l'on regarde
+  for (let i = 0; i < t.length;) {
+    let j = t.indexOf("\n", i + 6000); if (j < 0) j = t.length;
+    const p = document.createElement("pre"); p.textContent = t.slice(i, j + 1); $("texte").append(p); i = j + 1;
+  }
+  const blocs = [...$("texte").children]; let hits = [], n = -1, dernier = "";
+  $("cherche").addEventListener("submit", (e) => {
+    e.preventDefault();
+    const m = $("mot").value.trim().toLowerCase(); if (!m) return;
+    if (m !== dernier) {
+      dernier = m; hits = []; n = -1;
+      for (const b of blocs) { const x = b.textContent.toLowerCase(); for (let i = x.indexOf(m); i >= 0; i = x.indexOf(m, i + m.length)) hits.push([b, i]); }
+    }
+    if (!hits.length) { $("compte").textContent = dit("Ce mot n’est pas dans le texte.", "This word is not in the text."); return; }
+    n = (n + 1) % hits.length;
+    const [b, i] = hits[n], r = document.createRange(); r.setStart(b.firstChild, i); r.setEnd(b.firstChild, i + m.length);
+    b.scrollIntoView();
+    requestAnimationFrame(() => {
+      const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+      scrollBy(0, r.getBoundingClientRect().top - innerHeight / 3);
+    });
+    $("compte").textContent = (n + 1) + dit(" sur ", " of ") + hits.length;
+    $("aller").textContent = dit("Suivant", "Next");
+  });
+  $("mot").addEventListener("input", () => { $("aller").textContent = dit("Chercher", "Search"); });
+})();
+</script>
+</body>
+</html>

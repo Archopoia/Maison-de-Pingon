@@ -17,6 +17,15 @@ Public `recherche.html` (nav **Archive** ; alias `archive.html`) = **galerie des
 6. **Si le texte est manuscrit ou OCR tenu** : garder **image + transcription** (les deux).  
 7. **Ne jamais résumer à la place d’archiver** : le plaidoyer / monographie peuvent synthétiser ; l’Archive doit garder le détail et le lien vers le fichier.
 
+## Bibliothèque : rien d'employé sans source, rien de cité sans copie (31 déc. 2026)
+
+Demande du propriétaire : tout ce qui est trouvé ou employé est gardé dans l'Archive du site, et cité là où il sert.
+
+1. **Citer.** Chaque section de l'Histoire et des Chapitres finit par une ligne de sources (`p.src`). Chaque fiche a ses `sources`. Chaque film et chaque moment du voyage renvoie à une fiche ou à une section sourcée.
+2. **Garder.** Un livre libre de droits d'Internet Archive : son texte entier dans `pieces/bibliotheque/textes/ID.txt.gz`, les passages utiles dans `passages/ID.txt`. Une œuvre encore protégée (thèse, livre récent) : le lien, et de courts passages seulement ; son identifiant va dans `proteges`, `catalogue.json`.
+3. **Publier.** `python3 scripts/bibliotheque.py` relève toutes les sources citées par les pages, les fiches et l'arbre du nom, et écrit la section **Bibliothèque** de `recherche.html`. Ne pas écrire cette section à la main.
+4. **Vérifier.** `python3 scripts/bibliotheque.py --verifier` avant chaque commit : il échoue si une source manque à l'Archive, si une fiche, un film, un moment du voyage ou une section n'a pas de source, ou si un livre cité n'a pas de copie.
+
 ## Ce qui ne doit jamais se perdre
 
 - Citations verbatim (même partielles) avec page  

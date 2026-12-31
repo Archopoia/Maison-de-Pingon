@@ -451,7 +451,7 @@
         },
         {
           "label": "Pasini, Codices manuscripti Bibliothecae Regii Taurinensis Athenaei, t. II, 1749",
-          "url": "https://archive.org/details/Codices_Manuscripti_Bibliothecae_Regii2"
+          "url": "https://archive.org/details/CodicesManuscriptiBibliothecaeRegii2"
         }
       ],
       "parentLinks": [
@@ -3027,6 +3027,9 @@
       ],
       "arms": [
         "pingon-pleines"
+      ],
+      "sources": [
+        "Fiche familiale : fils de Pierre-Joseph."
       ]
     },
     {
@@ -3273,7 +3276,9 @@
       "spouses": [],
       "children": [],
       "links": [],
-      "sources": [],
+      "sources": [
+        "Fiche familiale : fille de Jean."
+      ],
       "parentLinks": [
         {
           "id": "jean-1952",
@@ -3309,7 +3314,9 @@
       "spouses": [],
       "children": [],
       "links": [],
-      "sources": [],
+      "sources": [
+        "Fiche familiale : fils de Jean."
+      ],
       "parentLinks": [
         {
           "id": "jean-1952",
@@ -3345,7 +3352,9 @@
       "spouses": [],
       "children": [],
       "links": [],
-      "sources": [],
+      "sources": [
+        "Fiche familiale : fils de Jean."
+      ],
       "parentLinks": [
         {
           "id": "jean-1952",
@@ -13401,7 +13410,7 @@
         "Montpellier, BIU médecine, H 97, pièce 27-23, f. 183r",
         {
           "label": "Pasini, Codices manuscripti Bibliothecae Regii Taurinensis Athenaei, t. II, 1749",
-          "url": "https://archive.org/details/Codices_Manuscripti_Bibliothecae_Regii2"
+          "url": "https://archive.org/details/CodicesManuscriptiBibliothecaeRegii2"
         },
         {
           "label": "Paul Gwynne, Poets and Princes : the Panegyric Poetry of Johannes Michael Nagonius, 2012",
@@ -22824,15 +22833,15 @@
       "sources": [
         {
           "label": "Cartulaires de Saint-Hugues de Grenoble (Marion, 1869), B, n° XXXV, p. 110-111",
-          "url": "https://archive.org/details/cartulairedel00grenuoft"
+          "url": "https://archive.org/details/cartulairesdel00grenuoft"
         },
         {
           "label": "Même volume, index des noms, p. 467 : « Pics (Johannes), XXXV B. »",
-          "url": "https://archive.org/details/cartulairedel00grenuoft"
+          "url": "https://archive.org/details/cartulairesdel00grenuoft"
         },
         {
           "label": "Même volume, index géographique, p. 531 : Genevrea, Le Genevrey, Vif",
-          "url": "https://archive.org/details/cartulairedel00grenuoft"
+          "url": "https://archive.org/details/cartulairesdel00grenuoft"
         }
       ],
       "parentLinks": [
@@ -24976,11 +24985,11 @@
       "sources": [
         {
           "label": "Cartulaires de Saint-Hugues, Marion 1869, index : « Pics (Johannes) »",
-          "url": "https://archive.org/details/cartulairedel00grenuoft"
+          "url": "https://archive.org/details/cartulairesdel00grenuoft"
         },
         {
           "label": "Cartulaire B, n° XXXV, p. 111",
-          "url": "https://archive.org/details/cartulairedel00grenuoft"
+          "url": "https://archive.org/details/cartulairesdel00grenuoft"
         }
       ],
       "parentLinks": [],
@@ -29182,7 +29191,7 @@
       "sources": [
         {
           "label": "Pasini, Codices manuscripti Bibliothecae Regii Taurinensis Athenaei, t. II, 1749",
-          "url": "https://archive.org/details/Codices_Manuscripti_Bibliothecae_Regii2"
+          "url": "https://archive.org/details/CodicesManuscriptiBibliothecaeRegii2"
         }
       ],
       "parentLinks": [],

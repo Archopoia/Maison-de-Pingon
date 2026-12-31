@@ -112,6 +112,8 @@
         return;
       }
       if (url.origin !== location.origin) return;
+      // Une pièce, une note ou un PDF garde son chemin : seules les pages ont deux langues.
+      if (/^(\.\/)?(pieces|assets|data)\//.test(href)) return;
       url.searchParams.set("lang", "en");
       const file = url.pathname.split("/").pop();
       a.setAttribute("href", file + url.search + url.hash);

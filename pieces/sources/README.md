@@ -143,6 +143,7 @@ Mise à jour : 26 déc. 2026 - Actes d’Aranc et de Vieu, 1677, 1705, 1725, 172
 | Jules Baux, *Nobiliaire de l’Ain*, 1864 | [IA bub_gb_NDQ1AAAAQAAJ](https://archive.org/details/bub_gb_NDQ1AAAAQAAJ?q=Pingon) | [`baux-nobiliaire-ain-1864-pingon.md`](baux-nobiliaire-ain-1864-pingon.md). Cadette Aranc + chapelles + ecclésiastique Belley / industriel Mâcon |
 | AN Cultes Belley - Louis & jean Julien | [Louis](https://francearchives.gouv.fr/fr/facomponent/dfd0fb5c3651a8f7edcce27877f23ff60cd98d99) · [jean Julien](https://francearchives.gouv.fr/fr/facomponent/4287129cd1679bb7dc89de614ca00b46877fa24e) | [`an-cultes-belley-pingon.md`](an-cultes-belley-pingon.md) · thumbs `../an/cultes-*-thumb.jpg` · `#an-cultes` |
 | AN F/7/4835/1 AVG émigré | [FranceArchives](https://francearchives.gouv.fr/fr/facomponent/3458eaf113420eb9ed33f3c92c90b40de42db07e) | [`an-f7-4835-avg-pingon.md`](an-f7-4835-avg-pingon.md) · thumb `../an/avg-f7-4835-thumb.jpg` |
+| Bibliothèque du site, 31 déc. 2026 | toutes les sources citées | `scripts/bibliotheque.py` · [`../bibliotheque/`](../bibliotheque/) : textes entiers, passages, `catalogue.json` · Archive [`#bibliotheque`](../../recherche.html#bibliotheque) |
 
 PDF libres + couvertures : `../pdfs/` · aperçus Folia : `../guichenon/` · blason : `../blason-pingon.png` · esthétique : `../aesthetics/` - exposés dans **Archive · Pièces** (`recherche.html?view=pieces`). Les Guichenon complets (18–29 Mo) restent hors dépôt ; Mirador / Folia.
 
