@@ -50,13 +50,16 @@ function descend(t) {
   if (u >= 1) { j = k; u = 0; } arbre.dessine(id(j), id(k), u, cran); carte?.dessine(j, k, u, borne(0, 1, (t - r.a) / Math.max(1, r.b - r.a)), Math.floor(tt * 2.5));
 }
 // ---- la fin : le monde entier s'efface dans le blanc, puis l'histoire s'ouvre
-let bout = 0, parti = false;
+let bout = 0, parti = false, quitte = false;
+const blancVers = () => { try { sessionStorage.setItem('pingon:fondu', '1'); } catch (e) { /* stockage refusé */ } location.href = $('#maison').href; };
+// « Voir le site » : la même sortie par le blanc, plus courte, à tout moment
+$('#maison').addEventListener('click', e => { if (e.button || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return; e.preventDefault(); if (parti) return; parti = quitte = true; corps.classList.add('quitte'); setTimeout(blancVers, calme ? 50 : 950); });
 function fin(dt) {
-  if (parti) return 0; const la = !doigt && tire === null && t > v.duree - .4 && but > v.duree - .4; bout = la ? bout + dt : 0; corps.classList.toggle('fini', bout > 1.6);
-  if (bout > 5.4) { parti = true; history.replaceState(null, '', location.pathname + location.search); location.href = $('#maison').href; }
+  if (parti) return 1; const la = !doigt && tire === null && t > v.duree - .4 && but > v.duree - .4; bout = la ? bout + dt : 0; corps.classList.toggle('fini', bout > 1.6);
+  if (bout > 5.4) { parti = true; history.replaceState(null, '', location.pathname + location.search); blancVers(); }
   return borne(0, 1, (bout - 1.6) / 3.6);
 }
-addEventListener('pageshow', e => { if (e.persisted && parti) location.reload(); });
+addEventListener('pageshow', e => { if (!e.persisted || !parti) return; if (!quitte) return location.reload(); parti = quitte = false; corps.classList.remove('quitte'); });
 // ---- le fil du temps : un trait à peine visible au bas de l'écran, qui avance avec le voyage et que l'on peut tirer
 const fil = $('#fil'); let tire = null, filN = -1;
 const file = e => { if (!v) return; t = but = borne(0, 1, e.clientX / innerWidth) * (v.duree - .05); vit = 0; touche(); };

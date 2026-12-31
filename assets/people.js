@@ -267,6 +267,7 @@
       "arret": "arrêt de 1779",
       tradition: "tradition familiale",
       "collige": "sources familiales",
+      historien: "reconstitué par un historien",
     };
     const parentGrade = (parentId) => {
       const link = (p.parentLinks || []).find((item) => item.id === parentId);

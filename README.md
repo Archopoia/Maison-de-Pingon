@@ -8,7 +8,7 @@ Site statique sur la Maison de Pingon : information sourcée sur toutes les bran
 
 | Page | Rôle |
 |------|------|
-| `index.html` | Renvoie à l'histoire |
+| `index.html` | Première visite : renvoie au voyage. Ensuite : à l'histoire (mémoire `pingon:visite` du navigateur) |
 | `monographie.html` | Histoire (onglets Savoie / Aranc) |
 | `chapitres.html` | Chapitres tirés de l’archive (Aix, lieux, village) |
 | `branches.html` | Redirige vers l'histoire |

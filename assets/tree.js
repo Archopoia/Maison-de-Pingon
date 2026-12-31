@@ -46,6 +46,8 @@
     "arret": { dash: "", color: "#8f7328", width: 3.1, label: "" },
     tradition: { dash: "1.2 3.4", color: "#1e3d6e", width: 1.8, label: "" },
     "collige": { dash: "1.2 3.4", color: "#1e3d6e", width: 1.8, label: "" },
+    /* Filiation proposed by a historian from the witnesses of the deeds. */
+    historien: { dash: "1.2 3.4", color: "#1e3d6e", width: 1.8, label: "" },
     /* Same name or same office, no kinship stated. */
     rapprochement: { dash: "1.2 3.4", color: "#7a6a3a", width: 1.8, label: "" },
     // Non-filiation ties (distinct width / colour / dash from filiation & marriage).
@@ -68,6 +70,7 @@
     "arret": "Arrêt de 1779",
     tradition: "Tradition familiale",
     "collige": "Sources familiales",
+    historien: "Reconstitué par un historien",
     rapprochement: "Rapprochement",
     transmission: "Transmission",
     reconnaissance: "Reconnaissance",

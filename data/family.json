@@ -195,7 +195,7 @@
       "id": "picon-savone",
       "label": "Maison de Picon (Savone · Andrezel)",
       "color": "#2f5a5a",
-      "note": "Nicolas Piconis, gouverneur de Savone en 1259, souche de la maison de Picon passée à Andrezel en Brie, avec Jean-Baptiste-Louis Picon (1663-1727)."
+      "note": "Nicolas Piconis, gouverneur de Savone en 1259, souche de la maison de Picon passée à Andrezel en Brie, avec Jean-Baptiste-Louis Picon (1663-1727). À Gênes, des de Pigono paraissent en 1255 et en 1278 ; ils viennent de Pignone, près de La Spezia, et aucun lien de famille avec Nicolas ni avec Aix n’est établi."
     },
     {
       "id": "picco-houses",
@@ -4132,7 +4132,7 @@
       "sex": "M",
       "branch": "savoy",
       "occupation": "Secrétaire ducal ; seigneur de Pingon (La Motte) ; bourgeois de Chambéry",
-      "summary": "Louis II de Pingon, seigneur de Pingon à La Motte, secrétaire ducal et bourgeois de Chambéry, meurt en 1539. Il est le père d’Emmanuel-Philibert, de Pierre-Marie, historiographe en 1573, et d’Antoine, reçu à Malte en 1549.\n\nVers 1522, la particule « De Pingon » s’affirme sur le fief familial. Son testament du 20 mars 1534 fait remonter la chaîne jusqu’à Pierre le secrétaire, comme le rappelle l’arrêt de 1779. En lui s’affirme la cadette savoisienne de la souche aixoise.",
+      "summary": "Louis II de Pingon, seigneur de Pingon à La Motte, secrétaire ducal et bourgeois de Chambéry, meurt en 1539. Il est le père d’Emmanuel-Philibert, de Pierre-Marie, historiographe en 1573, et d’Antoine, reçu à Malte en 1549.\n\nVers 1522, la particule « De Pingon » s’affirme sur le fief familial. Son testament du 20 mars 1534 fait remonter la chaîne jusqu’à Pierre le secrétaire, comme le rappelle l’arrêt de 1779. En lui s’affirme la cadette savoisienne de la souche aixoise.\n\nEn mai et juin 1516, deux lettres du duc Charles au châtelain de Thonon portent la signature du secrétaire Pingon, sans doute Louis : l’une nourrit les poulains et les juments du duc, l’autre envoie trois cents piques à Genève, « des plus belles ».",
       "tags": [
         "historique",
         "Malte",
@@ -4179,6 +4179,10 @@
         {
           "label": "Maison forte de Pingon (La Motte / Chambéry) - arrêt 1779 / monographie",
           "kind": "house"
+        },
+        {
+          "label": "Le duc, le châtelain et le territoire, thèse de l’École des chartes, 2020, pièces 2 et 3 (AD Savoie, SA 14965)",
+          "url": "https://enc.hal.science/hal-04011901"
         }
       ],
       "parentLinks": [
@@ -22109,7 +22113,11 @@
       "spouses": [
         "catherine-pigono-1434"
       ],
-      "children": [],
+      "children": [
+        "jehan-duranti-1501",
+        "isoarde-duranti",
+        "catherine-duranti-1451"
+      ],
       "sources": [
         {
           "label": "Anciennes familles de Provence, Duranti",
@@ -22149,7 +22157,11 @@
       "spouses": [
         "jacques-duranti"
       ],
-      "children": [],
+      "children": [
+        "jehan-duranti-1501",
+        "isoarde-duranti",
+        "catherine-duranti-1451"
+      ],
       "sources": [
         {
           "label": "Anciennes familles de Provence, Duranti",
@@ -22201,7 +22213,9 @@
       "spouses": [
         "guillelme-pigono-1473"
       ],
-      "children": [],
+      "children": [
+        "catherine-andurin-1473"
+      ],
       "sources": [
         {
           "label": "Anciennes familles de Provence, Duranti",
@@ -22236,7 +22250,9 @@
       "spouses": [
         "hugues-andurin"
       ],
-      "children": [],
+      "children": [
+        "catherine-andurin-1473"
+      ],
       "sources": [
         {
           "label": "Anciennes familles de Provence, Duranti",
@@ -23375,7 +23391,7 @@
       "sex": "M",
       "branch": "begon-paris",
       "occupation": "Comte de Paris et de Toulouse, marquis de Septimanie",
-      "summary": "Le comte Bégon, comes nomine Bego, meurt le 28 octobre 816. Charlemagne l’appelle noster dilectus. Les diplômes et l’obituaire écrivent Bego et Begonis ; Ermold le Noir écrit Bigo et Bigonem ; les annales de Lorsch le nomment Picco, primus de amicis Regis. Un même homme illustre porte ainsi le radical en B et en P. Il épouse Elpheid, fille de Louis le Pieux. Ferdinand Lot l’appelle Bègues. Le IXe siècle lyonnais garde ensuite le lieu Adpigo ou ad Pigo (832), et Conques l’abbé Bego dès 852.",
+      "summary": "Le comte Bégon, comes nomine Bego, meurt le 28 octobre 816. Charlemagne l’appelle noster dilectus. Les diplômes et l’obituaire écrivent Bego et Begonis ; Ermold le Noir écrit Bigo et Bigonem ; les annales de Lorsch le nomment Picco, primus de amicis Regis. Un même homme illustre porte ainsi le radical en B et en P. Il épouse Elpheid, fille de Louis le Pieux. Ferdinand Lot l’appelle Bègues. Le IXe siècle lyonnais garde ensuite le lieu Adpigo ou ad Pigo (832), et Conques l’abbé Bego dès 852.\n\nLeutard, comte de Fezensac puis de Paris, passe pour son frère. Les deux noms reviennent ensemble en Rouergue en 862, puis en 914, autour de Conques ; l’historien Sébastien Fray y voit la probable descendance de Leutard.",
       "tags": [
         "Bégon",
         "Picco",
@@ -23409,6 +23425,14 @@
         {
           "label": "Name-links findings",
           "url": "pieces/sources/name-links-2026-12-22/findings.md"
+        },
+        {
+          "label": "Chapitres · Du comte Bégon à l’abbé de Conques",
+          "url": "chapitres.html#comte-abbe-begon"
+        },
+        {
+          "label": "Sébastien Fray, L’aristocratie laïque au miroir des récits hagiographiques, thèse, Paris-Sorbonne, 2011, appendice 2 et tableaux 17 à 19",
+          "url": "https://theses.hal.science/tel-00853564"
         }
       ],
       "parentLinks": [],
@@ -23874,14 +23898,16 @@
       "sex": "M",
       "branch": "seigneurs-picon",
       "occupation": "Abbé de Conques (Bégon III de Mouret)",
-      "summary": "Entre 1087 et 1108, l’abbé Begonem tient Conques. Son tombeau porte De nomine Bego vocatus. La même charte n° 84 nomme la vigne de Pinconesca, voisinage du radical Picon dans le dossier abbatial, à côté de Grimoardus de Pigon.",
+      "summary": "Entre 1087 et 1108, l’abbé Begonem tient Conques. Son tombeau porte De nomine Bego vocatus. La même charte n° 84 nomme la vigne de Pinconesca, voisinage du radical Picon dans le dossier abbatial, à côté de Grimoardus de Pigon.\n\nIl est le fils de Bernard de Mouret, qui l’offre enfant à l’abbaye. Une thèse de 2011 remonte sa lignée jusqu’à Segbald, avant 914, et la rapproche du vicomte Bégon de 862.",
       "tags": [
         "Bégon III",
         "Conques",
         "abbé",
         "Pinconesca"
       ],
-      "parents": [],
+      "parents": [
+        "bernard-mouret-1050"
+      ],
       "spouses": [],
       "children": [],
       "sources": [
@@ -23896,9 +23922,23 @@
         {
           "label": "Name-links findings",
           "url": "pieces/sources/name-links-2026-12-22/findings.md"
+        },
+        {
+          "label": "Chapitres · Du comte Bégon à l’abbé de Conques",
+          "url": "chapitres.html#comte-abbe-begon"
+        },
+        {
+          "label": "Sébastien Fray, L’aristocratie laïque au miroir des récits hagiographiques, thèse, Paris-Sorbonne, 2011, appendice 2 et tableaux 17 à 19",
+          "url": "https://theses.hal.science/tel-00853564"
         }
       ],
-      "parentLinks": [],
+      "parentLinks": [
+        {
+          "id": "bernard-mouret-1050",
+          "status": "acte",
+          "source": "Bernard de Mouret donne au monastère son fils Bégon, futur abbé, entre 1031 et 1065 ; Fray, p. 1278."
+        }
+      ],
       "marks": [],
       "aliases": [
         "Begonem",
@@ -30156,6 +30196,2026 @@
       "aliases": [
         "Arnoldus natus Pigonis de Lucemborg"
       ]
+    },
+    {
+      "id": "vicomte-begon-862",
+      "given": "Bégon",
+      "family": "",
+      "particle": "",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "vicomte · 855–868",
+      "layoutYear": 862,
+      "place": "Rouergue",
+      "sex": "M",
+      "branch": "seigneurs-picon",
+      "occupation": "Vicomte dans l’entourage des comtes Frédelon et Raimond",
+      "summary": "Bégon est garant pour le comte Frédelon en 855 ou 856, aux côtés du comte Raimond. En février 862 il souscrit avec un Leutard pour un Élian, près de Capdenac ; le 3 novembre 862 et le 17 avril 868, il est le vicomte Bégon, près du comte Raimond. C’est le premier vicomte que nomment les chartes rouergates.\n\nLeutard et Bégon sont aussi les noms de deux frères, le comte de Fezensac puis de Paris et le comte mort en 816. L’historien Sébastien Fray y voit une « probable descendance ». Il ne dit pas par quels hommes elle passe.",
+      "tags": [
+        "Bégon",
+        "vicomte",
+        "862",
+        "Rouergue",
+        "thèse"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Chapitres · Du comte Bégon à l’abbé de Conques",
+          "url": "chapitres.html#comte-abbe-begon"
+        },
+        {
+          "label": "Sébastien Fray, L’aristocratie laïque au miroir des récits hagiographiques, thèse, Paris-Sorbonne, 2011, appendice 2 et tableaux 17 à 19",
+          "url": "https://theses.hal.science/tel-00853564"
+        },
+        {
+          "label": "AD Aveyron, 3 G 300, n°s 2 et 3 ; Vabres, n°s 3 et 7, cités par S. Fray et J. Belmon"
+        }
+      ],
+      "parentLinks": [],
+      "marks": [],
+      "aliases": [
+        "Begon",
+        "Bego"
+      ]
+    },
+    {
+      "id": "segbald-rouergue",
+      "given": "Segbald",
+      "family": "",
+      "particle": "",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "avant 914",
+      "layoutYear": 875,
+      "place": "Conques (Rouergue)",
+      "sex": "M",
+      "branch": "seigneurs-picon",
+      "occupation": "Époux de Gondrade",
+      "summary": "Segbald et Gondrade sont les parents d’Arding, d’Austrin, de Leutard, de Samuel et de Didime, que nomme une donation à Conques en juin 914. Par les noms de leurs fils et de leur petit-fils, l’historien Sébastien Fray les rattache au groupe du vicomte Bégon et de Leutard en 862.",
+      "tags": [
+        "Conques",
+        "914",
+        "Austrinides",
+        "thèse"
+      ],
+      "parents": [],
+      "spouses": [
+        "gondrade-rouergue"
+      ],
+      "children": [
+        "arding-914",
+        "leutard-914",
+        "austrin-914"
+      ],
+      "sources": [
+        {
+          "label": "Chapitres · Du comte Bégon à l’abbé de Conques",
+          "url": "chapitres.html#comte-abbe-begon"
+        },
+        {
+          "label": "Sébastien Fray, L’aristocratie laïque au miroir des récits hagiographiques, thèse, Paris-Sorbonne, 2011, appendice 2 et tableaux 17 à 19",
+          "url": "https://theses.hal.science/tel-00853564"
+        },
+        {
+          "label": "Cartulaire de Conques, Desjardins 1879",
+          "url": "https://archive.org/details/cartulairedelabb01sain"
+        }
+      ],
+      "parentLinks": [],
+      "marks": [],
+      "aliases": []
+    },
+    {
+      "id": "gondrade-rouergue",
+      "given": "Gondrade",
+      "family": "",
+      "particle": "",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "avant 914",
+      "layoutYear": 876,
+      "place": "Conques (Rouergue)",
+      "sex": "F",
+      "branch": "seigneurs-picon",
+      "occupation": "Épouse de Segbald",
+      "summary": "Gondrade est l’épouse de Segbald et la mère d’Arding, qui donne à Conques en juin 914.",
+      "tags": [
+        "Conques",
+        "914",
+        "Austrinides"
+      ],
+      "parents": [],
+      "spouses": [
+        "segbald-rouergue"
+      ],
+      "children": [
+        "arding-914",
+        "leutard-914",
+        "austrin-914"
+      ],
+      "sources": [
+        {
+          "label": "Chapitres · Du comte Bégon à l’abbé de Conques",
+          "url": "chapitres.html#comte-abbe-begon"
+        },
+        {
+          "label": "Sébastien Fray, L’aristocratie laïque au miroir des récits hagiographiques, thèse, Paris-Sorbonne, 2011, appendice 2 et tableaux 17 à 19",
+          "url": "https://theses.hal.science/tel-00853564"
+        }
+      ],
+      "parentLinks": [],
+      "marks": [],
+      "aliases": []
+    },
+    {
+      "id": "arding-914",
+      "given": "Arding",
+      "family": "",
+      "particle": "",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "juin 914",
+      "layoutYear": 912,
+      "place": "Conques (Rouergue)",
+      "sex": "M",
+      "branch": "seigneurs-picon",
+      "occupation": "Donateur à Conques",
+      "summary": "Arding, fils de Segbald et de Gondrade, donne à l’abbaye de Conques, en juin 914, des terres près de Bozouls. L’acte nomme ses frères et son fils Bégon.",
+      "tags": [
+        "Conques",
+        "914",
+        "Austrinides"
+      ],
+      "parents": [
+        "segbald-rouergue",
+        "gondrade-rouergue"
+      ],
+      "spouses": [],
+      "children": [
+        "begon-fils-arding-914"
+      ],
+      "sources": [
+        {
+          "label": "Chapitres · Du comte Bégon à l’abbé de Conques",
+          "url": "chapitres.html#comte-abbe-begon"
+        },
+        {
+          "label": "Sébastien Fray, L’aristocratie laïque au miroir des récits hagiographiques, thèse, Paris-Sorbonne, 2011, appendice 2 et tableaux 17 à 19",
+          "url": "https://theses.hal.science/tel-00853564"
+        },
+        {
+          "label": "Cartulaire de Conques, Desjardins 1879",
+          "url": "https://archive.org/details/cartulairedelabb01sain"
+        }
+      ],
+      "parentLinks": [
+        {
+          "id": "segbald-rouergue",
+          "status": "acte",
+          "source": "Conques, n° 220, juin 914 ; Fray, tableau 18."
+        },
+        {
+          "id": "gondrade-rouergue",
+          "status": "acte",
+          "source": "Conques, n° 220, juin 914 ; Fray, tableau 18."
+        }
+      ],
+      "marks": [],
+      "aliases": []
+    },
+    {
+      "id": "begon-fils-arding-914",
+      "given": "Bégon",
+      "family": "",
+      "particle": "",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "juin 914",
+      "layoutYear": 940,
+      "place": "Conques (Rouergue)",
+      "sex": "M",
+      "branch": "seigneurs-picon",
+      "occupation": "Fils d’Arding",
+      "summary": "Bégon est nommé avec son père Arding, en juin 914, dans une donation à Conques. Il porte le nom du vicomte de 862.",
+      "tags": [
+        "Bégon",
+        "Conques",
+        "914"
+      ],
+      "parents": [
+        "arding-914"
+      ],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Chapitres · Du comte Bégon à l’abbé de Conques",
+          "url": "chapitres.html#comte-abbe-begon"
+        },
+        {
+          "label": "Sébastien Fray, L’aristocratie laïque au miroir des récits hagiographiques, thèse, Paris-Sorbonne, 2011, appendice 2 et tableaux 17 à 19",
+          "url": "https://theses.hal.science/tel-00853564"
+        },
+        {
+          "label": "Cartulaire de Conques, Desjardins 1879",
+          "url": "https://archive.org/details/cartulairedelabb01sain"
+        }
+      ],
+      "parentLinks": [
+        {
+          "id": "arding-914",
+          "status": "acte",
+          "source": "Conques, n° 220, juin 914 ; Fray, tableau 18."
+        }
+      ],
+      "marks": [],
+      "aliases": []
+    },
+    {
+      "id": "leutard-914",
+      "given": "Leutard",
+      "family": "",
+      "particle": "",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "juin 914",
+      "layoutYear": 914,
+      "place": "Conques (Rouergue)",
+      "sex": "M",
+      "branch": "seigneurs-picon",
+      "occupation": "Fils de Segbald",
+      "summary": "Leutard, frère d’Arding et d’Austrin, est le père de Bégon et d’Eustorge. Son nom est celui du frère du comte Bégon, un siècle plus tôt.",
+      "tags": [
+        "Leutard",
+        "Conques",
+        "914",
+        "Austrinides"
+      ],
+      "parents": [
+        "segbald-rouergue",
+        "gondrade-rouergue"
+      ],
+      "spouses": [],
+      "children": [
+        "begon-fils-leutard-937",
+        "eustorge-fils-leutard-937"
+      ],
+      "sources": [
+        {
+          "label": "Chapitres · Du comte Bégon à l’abbé de Conques",
+          "url": "chapitres.html#comte-abbe-begon"
+        },
+        {
+          "label": "Sébastien Fray, L’aristocratie laïque au miroir des récits hagiographiques, thèse, Paris-Sorbonne, 2011, appendice 2 et tableaux 17 à 19",
+          "url": "https://theses.hal.science/tel-00853564"
+        }
+      ],
+      "parentLinks": [
+        {
+          "id": "segbald-rouergue",
+          "status": "acte",
+          "source": "Conques, n° 220, juin 914 ; Fray, tableau 18."
+        },
+        {
+          "id": "gondrade-rouergue",
+          "status": "acte",
+          "source": "Conques, n° 220, juin 914 ; Fray, tableau 18."
+        }
+      ],
+      "marks": [],
+      "aliases": []
+    },
+    {
+      "id": "begon-fils-leutard-937",
+      "given": "Bégon",
+      "family": "",
+      "particle": "",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "937–954",
+      "layoutYear": 945,
+      "place": "Conques (Rouergue)",
+      "sex": "M",
+      "branch": "seigneurs-picon",
+      "occupation": "Donateur à Conques",
+      "summary": "Bégon et son frère Eustorge, fils de Leutard, donnent à Conques entre 937 et 954. Pour Sébastien Fray, l’évêque Bégon de Clermont descend sans doute de lui.",
+      "tags": [
+        "Bégon",
+        "Conques",
+        "937",
+        "Austrinides",
+        "thèse"
+      ],
+      "parents": [
+        "leutard-914"
+      ],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Chapitres · Du comte Bégon à l’abbé de Conques",
+          "url": "chapitres.html#comte-abbe-begon"
+        },
+        {
+          "label": "Sébastien Fray, L’aristocratie laïque au miroir des récits hagiographiques, thèse, Paris-Sorbonne, 2011, appendice 2 et tableaux 17 à 19",
+          "url": "https://theses.hal.science/tel-00853564"
+        }
+      ],
+      "parentLinks": [
+        {
+          "id": "leutard-914",
+          "status": "acte",
+          "source": "Donation de janvier 937-954 à Conques ; Fray, tableau 19."
+        }
+      ],
+      "marks": [],
+      "aliases": []
+    },
+    {
+      "id": "eustorge-fils-leutard-937",
+      "given": "Eustorge",
+      "family": "",
+      "particle": "",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "937–954",
+      "layoutYear": 947,
+      "place": "Conques (Rouergue)",
+      "sex": "M",
+      "branch": "seigneurs-picon",
+      "occupation": "Donateur à Conques",
+      "summary": "Eustorge donne à Conques avec son frère Bégon, entre 937 et 954.",
+      "tags": [
+        "Conques",
+        "937",
+        "Austrinides"
+      ],
+      "parents": [
+        "leutard-914"
+      ],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Chapitres · Du comte Bégon à l’abbé de Conques",
+          "url": "chapitres.html#comte-abbe-begon"
+        },
+        {
+          "label": "Sébastien Fray, L’aristocratie laïque au miroir des récits hagiographiques, thèse, Paris-Sorbonne, 2011, appendice 2 et tableaux 17 à 19",
+          "url": "https://theses.hal.science/tel-00853564"
+        }
+      ],
+      "parentLinks": [
+        {
+          "id": "leutard-914",
+          "status": "acte",
+          "source": "Donation de janvier 937-954 à Conques ; Fray, tableau 19."
+        }
+      ],
+      "marks": [],
+      "aliases": []
+    },
+    {
+      "id": "austrin-914",
+      "given": "Austrin",
+      "family": "",
+      "particle": "",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "908–936",
+      "layoutYear": 915,
+      "place": "Conques (Rouergue)",
+      "sex": "M",
+      "branch": "seigneurs-picon",
+      "occupation": "Acquéreur de terres près de Mouret",
+      "summary": "Austrin, frère d’Arding et de Leutard, est l’époux de Guibourc. Il est sans doute l’Austrin qui achète en 908 deux manses près de Mouret, où ses descendants auront leur château. L’abbé Bégon III de Conques est de sa postérité.",
+      "tags": [
+        "Austrin",
+        "Conques",
+        "Mouret",
+        "914",
+        "Austrinides"
+      ],
+      "parents": [
+        "segbald-rouergue",
+        "gondrade-rouergue"
+      ],
+      "spouses": [
+        "guibourc-932"
+      ],
+      "children": [
+        "austrin-956"
+      ],
+      "sources": [
+        {
+          "label": "Chapitres · Du comte Bégon à l’abbé de Conques",
+          "url": "chapitres.html#comte-abbe-begon"
+        },
+        {
+          "label": "Sébastien Fray, L’aristocratie laïque au miroir des récits hagiographiques, thèse, Paris-Sorbonne, 2011, appendice 2 et tableaux 17 à 19",
+          "url": "https://theses.hal.science/tel-00853564"
+        },
+        {
+          "label": "Cartulaire de Conques, Desjardins 1879",
+          "url": "https://archive.org/details/cartulairedelabb01sain"
+        }
+      ],
+      "parentLinks": [
+        {
+          "id": "segbald-rouergue",
+          "status": "acte",
+          "source": "Conques, n° 220, juin 914 ; Fray, tableau 18."
+        },
+        {
+          "id": "gondrade-rouergue",
+          "status": "acte",
+          "source": "Conques, n° 220, juin 914 ; Fray, tableau 18."
+        }
+      ],
+      "marks": [],
+      "aliases": []
+    },
+    {
+      "id": "guibourc-932",
+      "given": "Guibourc",
+      "family": "",
+      "particle": "",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "932",
+      "layoutYear": 917,
+      "place": "Conques (Rouergue)",
+      "sex": "F",
+      "branch": "seigneurs-picon",
+      "occupation": "Épouse d’Austrin",
+      "summary": "Guibourc est l’épouse d’Austrin, avec qui elle achète des terres en 932.",
+      "tags": [
+        "Conques",
+        "932",
+        "Austrinides"
+      ],
+      "parents": [],
+      "spouses": [
+        "austrin-914"
+      ],
+      "children": [
+        "austrin-956"
+      ],
+      "sources": [
+        {
+          "label": "Chapitres · Du comte Bégon à l’abbé de Conques",
+          "url": "chapitres.html#comte-abbe-begon"
+        },
+        {
+          "label": "Sébastien Fray, L’aristocratie laïque au miroir des récits hagiographiques, thèse, Paris-Sorbonne, 2011, appendice 2 et tableaux 17 à 19",
+          "url": "https://theses.hal.science/tel-00853564"
+        }
+      ],
+      "parentLinks": [],
+      "marks": [],
+      "aliases": []
+    },
+    {
+      "id": "austrin-956",
+      "given": "Austrin",
+      "family": "",
+      "particle": "",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "956–964",
+      "layoutYear": 958,
+      "place": "Conques (Rouergue)",
+      "sex": "M",
+      "branch": "seigneurs-picon",
+      "occupation": "Témoin aux actes de Conques",
+      "summary": "Austrin, fils d’Austrin et de Guibourc, souscrit des actes de Conques en 956, 962 et 964.",
+      "tags": [
+        "Austrin",
+        "Conques",
+        "956",
+        "Austrinides"
+      ],
+      "parents": [
+        "austrin-914",
+        "guibourc-932"
+      ],
+      "spouses": [],
+      "children": [
+        "gaucelm-conques-970"
+      ],
+      "sources": [
+        {
+          "label": "Chapitres · Du comte Bégon à l’abbé de Conques",
+          "url": "chapitres.html#comte-abbe-begon"
+        },
+        {
+          "label": "Sébastien Fray, L’aristocratie laïque au miroir des récits hagiographiques, thèse, Paris-Sorbonne, 2011, appendice 2 et tableaux 17 à 19",
+          "url": "https://theses.hal.science/tel-00853564"
+        }
+      ],
+      "parentLinks": [
+        {
+          "id": "austrin-914",
+          "status": "historien",
+          "source": "Fray, tableau 18 : lien reconstitué par les témoins des actes."
+        },
+        {
+          "id": "guibourc-932",
+          "status": "historien",
+          "source": "Fray, tableau 18 : lien reconstitué par les témoins des actes."
+        }
+      ],
+      "marks": [],
+      "aliases": []
+    },
+    {
+      "id": "gaucelm-conques-970",
+      "given": "Gaucelm",
+      "family": "",
+      "particle": "",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "entre 955 et 985",
+      "layoutYear": 975,
+      "place": "Conques (Rouergue)",
+      "sex": "M",
+      "branch": "seigneurs-picon",
+      "occupation": "Père d’Austrin de Conques",
+      "summary": "Gaucelm intervient à La Serre, près de Conques, entre 955 et 985. Il est le père d’Austrin de Conques. Sébastien Fray le tient pour un fils d’Austrin, probable et non assuré.",
+      "tags": [
+        "Conques",
+        "975",
+        "Austrinides",
+        "thèse"
+      ],
+      "parents": [
+        "austrin-956"
+      ],
+      "spouses": [],
+      "children": [
+        "austrin-conques-1012"
+      ],
+      "sources": [
+        {
+          "label": "Chapitres · Du comte Bégon à l’abbé de Conques",
+          "url": "chapitres.html#comte-abbe-begon"
+        },
+        {
+          "label": "Sébastien Fray, L’aristocratie laïque au miroir des récits hagiographiques, thèse, Paris-Sorbonne, 2011, appendice 2 et tableaux 17 à 19",
+          "url": "https://theses.hal.science/tel-00853564"
+        }
+      ],
+      "parentLinks": [
+        {
+          "id": "austrin-956",
+          "status": "historien",
+          "source": "Fray, tableau 18 : lien probable, en pointillé."
+        }
+      ],
+      "marks": [],
+      "aliases": []
+    },
+    {
+      "id": "austrin-conques-1012",
+      "given": "Austrin",
+      "family": "Conques",
+      "particle": "de",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "992–1052",
+      "layoutYear": 1012,
+      "place": "Conques (Rouergue)",
+      "sex": "M",
+      "branch": "seigneurs-picon",
+      "occupation": "Seigneur à Conques, puis à Mouret",
+      "summary": "Austrin de Conques, fils de Gaucelm, paraît dans les actes de l’abbaye et dans les miracles de sainte Foy. Il épouse Étiennette, puis Avierne. Son fils Bernard tient Mouret.",
+      "tags": [
+        "Austrin",
+        "Conques",
+        "Mouret",
+        "1012",
+        "Austrinides"
+      ],
+      "parents": [
+        "gaucelm-conques-970"
+      ],
+      "spouses": [
+        "etiennette-conques"
+      ],
+      "children": [
+        "bernard-mouret-1050"
+      ],
+      "sources": [
+        {
+          "label": "Chapitres · Du comte Bégon à l’abbé de Conques",
+          "url": "chapitres.html#comte-abbe-begon"
+        },
+        {
+          "label": "Sébastien Fray, L’aristocratie laïque au miroir des récits hagiographiques, thèse, Paris-Sorbonne, 2011, appendice 2 et tableaux 17 à 19",
+          "url": "https://theses.hal.science/tel-00853564"
+        },
+        {
+          "label": "Cartulaire de Conques, Desjardins 1879",
+          "url": "https://archive.org/details/cartulairedelabb01sain"
+        }
+      ],
+      "parentLinks": [
+        {
+          "id": "gaucelm-conques-970",
+          "status": "acte",
+          "source": "Conques, n° 131 ; Fray, tableau 19."
+        }
+      ],
+      "marks": [],
+      "aliases": []
+    },
+    {
+      "id": "etiennette-conques",
+      "given": "Étiennette",
+      "family": "",
+      "particle": "",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "vers l’an mil",
+      "layoutYear": 1013,
+      "place": "Conques (Rouergue)",
+      "sex": "F",
+      "branch": "seigneurs-picon",
+      "occupation": "Première épouse d’Austrin de Conques",
+      "summary": "Étiennette est la première épouse d’Austrin de Conques et la mère de Bernard de Mouret.",
+      "tags": [
+        "Conques",
+        "Mouret"
+      ],
+      "parents": [],
+      "spouses": [
+        "austrin-conques-1012"
+      ],
+      "children": [
+        "bernard-mouret-1050"
+      ],
+      "sources": [
+        {
+          "label": "Chapitres · Du comte Bégon à l’abbé de Conques",
+          "url": "chapitres.html#comte-abbe-begon"
+        },
+        {
+          "label": "Sébastien Fray, L’aristocratie laïque au miroir des récits hagiographiques, thèse, Paris-Sorbonne, 2011, appendice 2 et tableaux 17 à 19",
+          "url": "https://theses.hal.science/tel-00853564"
+        }
+      ],
+      "parentLinks": [],
+      "marks": [],
+      "aliases": []
+    },
+    {
+      "id": "bernard-mouret-1050",
+      "given": "Bernard",
+      "family": "Mouret",
+      "particle": "de",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "entre 1031 et 1065",
+      "layoutYear": 1050,
+      "place": "Conques (Rouergue)",
+      "sex": "M",
+      "branch": "seigneurs-picon",
+      "occupation": "Seigneur de Mouret",
+      "summary": "Bernard de Mouret donne à l’abbaye de Conques son fils Bégon, entre 1031 et 1065. L’enfant deviendra l’abbé Bégon III. Ses autres fils s’appellent Hugues et Austrin.",
+      "tags": [
+        "Mouret",
+        "Conques",
+        "1050",
+        "Austrinides"
+      ],
+      "parents": [
+        "austrin-conques-1012",
+        "etiennette-conques"
+      ],
+      "spouses": [],
+      "children": [
+        "begon-iii-conques"
+      ],
+      "sources": [
+        {
+          "label": "Chapitres · Du comte Bégon à l’abbé de Conques",
+          "url": "chapitres.html#comte-abbe-begon"
+        },
+        {
+          "label": "Sébastien Fray, L’aristocratie laïque au miroir des récits hagiographiques, thèse, Paris-Sorbonne, 2011, appendice 2 et tableaux 17 à 19",
+          "url": "https://theses.hal.science/tel-00853564"
+        }
+      ],
+      "parentLinks": [
+        {
+          "id": "austrin-conques-1012",
+          "status": "historien",
+          "source": "Fray, p. 1278-1279 et tableau 19 : Bernard, fils d’Austrin, est Bernard de Mouret."
+        },
+        {
+          "id": "etiennette-conques",
+          "status": "historien",
+          "source": "Fray, p. 1278-1279 et tableau 19 : Bernard, fils d’Austrin, est Bernard de Mouret."
+        }
+      ],
+      "marks": [],
+      "aliases": []
+    },
+    {
+      "id": "begon-eveque-clermont-962",
+      "given": "Bégon",
+      "family": "",
+      "particle": "",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "évêque de Clermont · attesté dès 958",
+      "layoutYear": 975,
+      "place": "Clermont (Auvergne)",
+      "sex": "M",
+      "branch": "seigneurs-picon",
+      "occupation": "Évêque de Clermont et abbé de Conques",
+      "summary": "Bégon est d’abord l’adjoint de l’évêque Étienne II, puis lui succède à Clermont, et il est abbé de Conques. Bernard d’Angers, dans les Miracles de sainte Foy, l’accuse d’avoir livré l’abbaye à ses neveux et d’avoir puisé dans le trésor pour la rançon de l’un d’eux. Sébastien Fray tempère ce portrait, écrit par un adversaire.\n\nIl descend sans doute de Bégon, fils de Leutard. Plusieurs historiens le reconnaissent, avec ses trois neveux, parmi les damnés du tympan de Conques.",
+      "tags": [
+        "Bégon",
+        "évêque",
+        "Clermont",
+        "Conques",
+        "tympan",
+        "thèse"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Chapitres · Du comte Bégon à l’abbé de Conques",
+          "url": "chapitres.html#comte-abbe-begon"
+        },
+        {
+          "label": "Sébastien Fray, L’aristocratie laïque au miroir des récits hagiographiques, thèse, Paris-Sorbonne, 2011, appendice 2 et tableaux 17 à 19",
+          "url": "https://theses.hal.science/tel-00853564"
+        },
+        {
+          "label": "Cartulaire de Conques, Desjardins 1879",
+          "url": "https://archive.org/details/cartulairedelabb01sain"
+        }
+      ],
+      "parentLinks": [],
+      "marks": [],
+      "aliases": [
+        "Begon",
+        "Bego"
+      ]
+    },
+    {
+      "id": "matfred-966",
+      "given": "Matfred",
+      "family": "",
+      "particle": "",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "966–984",
+      "layoutYear": 970,
+      "place": "Rouergue",
+      "sex": "M",
+      "branch": "seigneurs-picon",
+      "occupation": "Père des premiers seigneurs de Calmont",
+      "summary": "Matfred est le père de Bégon, d’Hugues, de Pierre et d’Étienne de Calmont. Il épouse sans doute une sœur de l’évêque Bégon.",
+      "tags": [
+        "Calmont",
+        "966",
+        "thèse"
+      ],
+      "parents": [],
+      "spouses": [
+        "soeur-eveque-begon"
+      ],
+      "children": [
+        "begon-calmont-1000",
+        "hugues-calmont-1000",
+        "pierre-calmont-1000",
+        "etienne-calmont-1030"
+      ],
+      "sources": [
+        {
+          "label": "Chapitres · Du comte Bégon à l’abbé de Conques",
+          "url": "chapitres.html#comte-abbe-begon"
+        },
+        {
+          "label": "Sébastien Fray, L’aristocratie laïque au miroir des récits hagiographiques, thèse, Paris-Sorbonne, 2011, appendice 2 et tableaux 17 à 19",
+          "url": "https://theses.hal.science/tel-00853564"
+        }
+      ],
+      "parentLinks": [],
+      "marks": [],
+      "aliases": []
+    },
+    {
+      "id": "soeur-eveque-begon",
+      "given": "N.",
+      "family": "",
+      "particle": "",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "Xe siècle",
+      "layoutYear": 972,
+      "place": "Rouergue",
+      "sex": "F",
+      "branch": "seigneurs-picon",
+      "occupation": "Sœur probable de l’évêque Bégon",
+      "summary": "Son nom est perdu. Les fils de Matfred sont les neveux de l’évêque Bégon, et Sébastien Fray en conclut que leur mère était sans doute sa sœur.",
+      "tags": [
+        "Calmont",
+        "Bégon",
+        "thèse"
+      ],
+      "parents": [],
+      "spouses": [
+        "matfred-966"
+      ],
+      "children": [
+        "begon-calmont-1000",
+        "hugues-calmont-1000",
+        "pierre-calmont-1000",
+        "etienne-calmont-1030"
+      ],
+      "sources": [
+        {
+          "label": "Chapitres · Du comte Bégon à l’abbé de Conques",
+          "url": "chapitres.html#comte-abbe-begon"
+        },
+        {
+          "label": "Sébastien Fray, L’aristocratie laïque au miroir des récits hagiographiques, thèse, Paris-Sorbonne, 2011, appendice 2 et tableaux 17 à 19",
+          "url": "https://theses.hal.science/tel-00853564"
+        }
+      ],
+      "parentLinks": [],
+      "marks": [],
+      "aliases": []
+    },
+    {
+      "id": "begon-calmont-1000",
+      "given": "Bégon",
+      "family": "Calmont",
+      "particle": "de",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "vers l’an mil",
+      "layoutYear": 1000,
+      "place": "Rouergue",
+      "sex": "M",
+      "branch": "seigneurs-picon",
+      "occupation": "De la maison de Calmont",
+      "summary": "Bégon de Calmont porte le nom de son oncle l’évêque. Il est le frère d’Hugues, de Pierre et d’Étienne.",
+      "tags": [
+        "Bégon",
+        "Calmont"
+      ],
+      "parents": [
+        "matfred-966",
+        "soeur-eveque-begon"
+      ],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Chapitres · Du comte Bégon à l’abbé de Conques",
+          "url": "chapitres.html#comte-abbe-begon"
+        },
+        {
+          "label": "Sébastien Fray, L’aristocratie laïque au miroir des récits hagiographiques, thèse, Paris-Sorbonne, 2011, appendice 2 et tableaux 17 à 19",
+          "url": "https://theses.hal.science/tel-00853564"
+        }
+      ],
+      "parentLinks": [
+        {
+          "id": "matfred-966",
+          "status": "historien",
+          "source": "Fray, tableau 17 : filiation maternelle probable, en pointillé."
+        },
+        {
+          "id": "soeur-eveque-begon",
+          "status": "historien",
+          "source": "Fray, tableau 17 : filiation maternelle probable, en pointillé."
+        }
+      ],
+      "marks": [],
+      "aliases": []
+    },
+    {
+      "id": "hugues-calmont-1000",
+      "given": "Hugues",
+      "family": "Calmont",
+      "particle": "de",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "vers l’an mil",
+      "layoutYear": 1001,
+      "place": "Rouergue",
+      "sex": "M",
+      "branch": "seigneurs-picon",
+      "occupation": "Neveu de l’évêque Bégon",
+      "summary": "Hugues tient l’abbaye de Conques au nom de son oncle. Blessé et pris à la guerre, il meurt avant que sa rançon soit payée ; l’auteur des Miracles y voit la main de sainte Foy.",
+      "tags": [
+        "Calmont",
+        "Conques",
+        "sainte Foy"
+      ],
+      "parents": [
+        "matfred-966",
+        "soeur-eveque-begon"
+      ],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Chapitres · Du comte Bégon à l’abbé de Conques",
+          "url": "chapitres.html#comte-abbe-begon"
+        },
+        {
+          "label": "Sébastien Fray, L’aristocratie laïque au miroir des récits hagiographiques, thèse, Paris-Sorbonne, 2011, appendice 2 et tableaux 17 à 19",
+          "url": "https://theses.hal.science/tel-00853564"
+        }
+      ],
+      "parentLinks": [
+        {
+          "id": "matfred-966",
+          "status": "historien",
+          "source": "Fray, tableau 17 : filiation maternelle probable, en pointillé."
+        },
+        {
+          "id": "soeur-eveque-begon",
+          "status": "historien",
+          "source": "Fray, tableau 17 : filiation maternelle probable, en pointillé."
+        }
+      ],
+      "marks": [],
+      "aliases": []
+    },
+    {
+      "id": "pierre-calmont-1000",
+      "given": "Pierre",
+      "family": "Calmont",
+      "particle": "de",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "vers l’an mil",
+      "layoutYear": 1002,
+      "place": "Rouergue",
+      "sex": "M",
+      "branch": "seigneurs-picon",
+      "occupation": "Neveu de l’évêque Bégon",
+      "summary": "Pierre exerce après son frère Hugues son autorité sur l’abbaye de Conques, au grand déplaisir des moines.",
+      "tags": [
+        "Calmont",
+        "Conques"
+      ],
+      "parents": [
+        "matfred-966",
+        "soeur-eveque-begon"
+      ],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Chapitres · Du comte Bégon à l’abbé de Conques",
+          "url": "chapitres.html#comte-abbe-begon"
+        },
+        {
+          "label": "Sébastien Fray, L’aristocratie laïque au miroir des récits hagiographiques, thèse, Paris-Sorbonne, 2011, appendice 2 et tableaux 17 à 19",
+          "url": "https://theses.hal.science/tel-00853564"
+        }
+      ],
+      "parentLinks": [
+        {
+          "id": "matfred-966",
+          "status": "historien",
+          "source": "Fray, tableau 17 : filiation maternelle probable, en pointillé."
+        },
+        {
+          "id": "soeur-eveque-begon",
+          "status": "historien",
+          "source": "Fray, tableau 17 : filiation maternelle probable, en pointillé."
+        }
+      ],
+      "marks": [],
+      "aliases": []
+    },
+    {
+      "id": "etienne-calmont-1030",
+      "given": "Étienne",
+      "family": "Calmont",
+      "particle": "de",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "jusque vers 1030–1052",
+      "layoutYear": 1030,
+      "place": "Rouergue",
+      "sex": "M",
+      "branch": "seigneurs-picon",
+      "occupation": "Tige des seigneurs de Calmont",
+      "summary": "Étienne de Calmont continue la maison des seigneurs de Calmont d’Olt. Il souscrit une donation d’Austrin de Conques, entre 1030 et 1052.",
+      "tags": [
+        "Calmont",
+        "Conques",
+        "1030"
+      ],
+      "parents": [
+        "matfred-966",
+        "soeur-eveque-begon"
+      ],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Chapitres · Du comte Bégon à l’abbé de Conques",
+          "url": "chapitres.html#comte-abbe-begon"
+        },
+        {
+          "label": "Sébastien Fray, L’aristocratie laïque au miroir des récits hagiographiques, thèse, Paris-Sorbonne, 2011, appendice 2 et tableaux 17 à 19",
+          "url": "https://theses.hal.science/tel-00853564"
+        }
+      ],
+      "parentLinks": [
+        {
+          "id": "matfred-966",
+          "status": "historien",
+          "source": "Fray, tableau 17 : filiation maternelle probable, en pointillé."
+        },
+        {
+          "id": "soeur-eveque-begon",
+          "status": "historien",
+          "source": "Fray, tableau 17 : filiation maternelle probable, en pointillé."
+        }
+      ],
+      "marks": [],
+      "aliases": []
+    },
+    {
+      "id": "bego-caylus-1040",
+      "given": "Bego",
+      "family": "Caylus",
+      "particle": "de",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "entre 1032 et 1060",
+      "layoutYear": 1040,
+      "place": "Caylus, en Carladez",
+      "sex": "M",
+      "branch": "seigneurs-picon",
+      "occupation": "Du château de Caylus",
+      "summary": "« Bego et frater meus Frotardus de Castro Castlucio » : Bego et son frère Frotard, du château de Caylus, au-dessus du Goul, donnent à Conques le manse de la Garrigue.",
+      "tags": [
+        "Bego",
+        "Conques",
+        "Caylus",
+        "1040",
+        "thèse"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Chapitres · Ce qui relie les trois noms",
+          "url": "chapitres.html#ce-qui-relie"
+        },
+        {
+          "label": "J.-L. Boudartchouk, Le Carladez de l’Antiquité au XIIIe siècle, thèse, 1998",
+          "url": "https://hal.science/tel-04030168"
+        },
+        {
+          "label": "Cartulaire de Conques, Desjardins 1879",
+          "url": "https://archive.org/details/cartulairedelabb01sain"
+        }
+      ],
+      "parentLinks": [],
+      "marks": [],
+      "aliases": []
+    },
+    {
+      "id": "frotard-caylus-1040",
+      "given": "Frotard",
+      "family": "Caylus",
+      "particle": "de",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "entre 1032 et 1060",
+      "layoutYear": 1041,
+      "place": "Caylus, en Carladez",
+      "sex": "M",
+      "branch": "seigneurs-picon",
+      "occupation": "Du château de Caylus",
+      "summary": "Frotard donne à Conques, avec son frère Bego, le manse de la Garrigue.",
+      "tags": [
+        "Conques",
+        "Caylus",
+        "1040"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Chapitres · Ce qui relie les trois noms",
+          "url": "chapitres.html#ce-qui-relie"
+        },
+        {
+          "label": "J.-L. Boudartchouk, Le Carladez de l’Antiquité au XIIIe siècle, thèse, 1998",
+          "url": "https://hal.science/tel-04030168"
+        },
+        {
+          "label": "Cartulaire de Conques, Desjardins 1879",
+          "url": "https://archive.org/details/cartulairedelabb01sain"
+        }
+      ],
+      "parentLinks": [],
+      "marks": [],
+      "aliases": []
+    },
+    {
+      "id": "begon-severac-1150",
+      "given": "Bégon",
+      "family": "Sévérac",
+      "particle": "de",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "1150",
+      "layoutYear": 1150,
+      "place": "Millau (Rouergue)",
+      "sex": "M",
+      "branch": "seigneurs-picon",
+      "occupation": "Chevalier ; seigneur de Sévérac",
+      "summary": "Bégon de Sévérac compte parmi les chevaliers du comte venu de Barcelone, maître de Millau et de la Provence. En 1150, il tient de lui son château.",
+      "tags": [
+        "Bégon",
+        "Sévérac",
+        "Millau",
+        "1150",
+        "Provence"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Chapitres · Ce qui relie les trois noms",
+          "url": "chapitres.html#ce-qui-relie"
+        },
+        {
+          "label": "Heresis, 2020, sur les serments de Millau"
+        }
+      ],
+      "parentLinks": [],
+      "marks": [],
+      "aliases": []
+    },
+    {
+      "id": "begon-creissels-xiie",
+      "given": "Bégon",
+      "family": "Creissels",
+      "particle": "de",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "XIIe siècle",
+      "layoutYear": 1151,
+      "place": "Millau (Rouergue)",
+      "sex": "M",
+      "branch": "seigneurs-picon",
+      "occupation": "Chevalier, aux portes de Millau",
+      "summary": "Bégon de Creissels compte, avec Bégon de Sévérac, parmi les chevaliers du comte de la maison de Barcelone, qui tient Millau et la Provence.",
+      "tags": [
+        "Bégon",
+        "Creissels",
+        "Millau",
+        "Provence"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Chapitres · Ce qui relie les trois noms",
+          "url": "chapitres.html#ce-qui-relie"
+        },
+        {
+          "label": "Heresis, 2020, sur les serments de Millau"
+        }
+      ],
+      "parentLinks": [],
+      "marks": [],
+      "aliases": []
+    },
+    {
+      "id": "frotard-begon-1154",
+      "given": "Frotard",
+      "family": "Begon",
+      "particle": "",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "testament, 1154",
+      "layoutYear": 1154,
+      "place": "Millau (Rouergue)",
+      "sex": "M",
+      "branch": "seigneurs-picon",
+      "occupation": "Bienfaiteur de l’hôpital de Creissels",
+      "summary": "En 1154, Frotard Begon lègue à l’hôpital de Creissels, aux portes de Millau. Bégon est ici son second nom, déjà presque un nom de famille.",
+      "tags": [
+        "Begon",
+        "Creissels",
+        "1154"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Chapitres · Ce qui relie les trois noms",
+          "url": "chapitres.html#ce-qui-relie"
+        },
+        {
+          "label": "Cartulaire de Gellone, 1897, n° 512"
+        },
+        {
+          "label": "Heresis, 2020, sur les serments de Millau"
+        }
+      ],
+      "parentLinks": [],
+      "marks": [],
+      "aliases": []
+    },
+    {
+      "id": "begon-montdardier-1260",
+      "given": "Begon",
+      "family": "Montdardier",
+      "particle": "de",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "entre 1255 et 1275",
+      "layoutYear": 1260,
+      "place": "Montdardier, en Cévennes",
+      "sex": "M",
+      "branch": "seigneurs-picon",
+      "occupation": "De Montdardier, près du Vigan",
+      "summary": "Begon de Montdardier et Marie de Crouze sont en litige avec les moines du voisinage, dans un acte non daté, classé entre 1255 et 1275.",
+      "tags": [
+        "Begon",
+        "Cévennes",
+        "1260",
+        "thèse"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Chapitres · Ce qui relie les trois noms",
+          "url": "chapitres.html#ce-qui-relie"
+        },
+        {
+          "label": "La charte et le paysage. Les écritures médiévales des Grands Causses, thèse, 2025",
+          "url": "https://theses.hal.science/tel-05518884"
+        }
+      ],
+      "parentLinks": [],
+      "marks": [],
+      "aliases": []
+    },
+    {
+      "id": "hugues-begon-1276",
+      "given": "Hugues",
+      "family": "Bégon",
+      "particle": "",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "23 août 1276",
+      "layoutYear": 1276,
+      "place": "Rodez",
+      "sex": "M",
+      "branch": "seigneurs-picon",
+      "occupation": "Notaire du comte de Rodez",
+      "summary": "Hugues Bégon, notaire du comte de Rodez, rédige le 23 août 1276 les coutumes accordées aux mineurs d’argent du Minier. Bégon est ici un nom de famille.",
+      "tags": [
+        "Bégon",
+        "Rodez",
+        "1276",
+        "notaire",
+        "mines"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Chapitres · Ce qui relie les trois noms",
+          "url": "chapitres.html#ce-qui-relie"
+        },
+        {
+          "label": "L’âge de l’argent. Mines, société et pouvoirs en Languedoc médiéval, 2023, p. 270 ; AD Aveyron, A 72, f. 48",
+          "url": "https://hal.science/hal-04015151"
+        }
+      ],
+      "parentLinks": [],
+      "marks": [],
+      "aliases": []
+    },
+    {
+      "id": "bego-fromatge-1320",
+      "given": "Bego",
+      "family": "Fromatge",
+      "particle": "",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "1320–1341",
+      "layoutYear": 1320,
+      "place": "Rodez",
+      "sex": "M",
+      "branch": "seigneurs-picon",
+      "occupation": "Notaire de la cité de Rodez",
+      "summary": "Bego Fromatge est notaire de la cité de Rodez en 1320-1321, et encore en 1340-1341. Le prénom Bego vit donc toujours en Rouergue au temps de Bertrand de Pigono et de Blacas, à Aix.",
+      "tags": [
+        "Bego",
+        "Rodez",
+        "1320",
+        "notaire",
+        "thèse"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Chapitres · Ce qui relie les trois noms",
+          "url": "chapitres.html#ce-qui-relie"
+        },
+        {
+          "label": "La fabrique sociale du gouvernement… dans le Rouergue médiéval, thèse, 2022",
+          "url": "https://theses.hal.science/tel-03936569"
+        }
+      ],
+      "parentLinks": [],
+      "marks": [],
+      "aliases": []
+    },
+    {
+      "id": "bego-sparone-1416",
+      "given": "Bego",
+      "family": "Sparone",
+      "particle": "de",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "1416",
+      "layoutYear": 1416,
+      "place": "Sélestat (Alsace)",
+      "sex": "M",
+      "branch": "seigneurs-picon",
+      "occupation": "Moine rouergat à Sélestat",
+      "summary": "Bego de Sparone est en 1416 l’un des moines venus du Rouergue au prieuré de Sélestat, en Alsace, que Conques tient depuis 1095. Le prénom est ainsi porté du Rouergue jusqu’au Rhin.",
+      "tags": [
+        "Bego",
+        "Conques",
+        "Sélestat",
+        "1416"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Chapitres · Ce qui relie les trois noms",
+          "url": "chapitres.html#ce-qui-relie"
+        },
+        {
+          "label": "Gabriel Braeuner, Des moines de Conques à Sélestat",
+          "url": "https://www.histoires-alsace.com/presence-occitane-dans-lalsace-du-saint-empire-des-moines-de-conques-a-selestat-xi-xve/"
+        }
+      ],
+      "parentLinks": [],
+      "marks": [],
+      "aliases": []
+    },
+    {
+      "id": "gautier-picon-temple-1310",
+      "given": "Gautier",
+      "family": "Picon",
+      "particle": "de",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "Paris, février–avril 1310",
+      "layoutYear": 1310,
+      "place": "Paris",
+      "sex": "M",
+      "branch": "seigneurs-picon",
+      "occupation": "Frère de l’ordre du Temple, du diocèse de Cambrai",
+      "summary": "Frère Gautier est amené de Poitiers à Paris et comparaît devant la commission du pape en février 1310. Il veut défendre l’ordre du Temple. Le 1er avril, il est l’un des vingt Templiers détenus à l’abbaye Sainte-Geneviève.\n\nLe procès l’écrit deux fois « Galterus de Pinçon », du diocèse de Cambrai, et une fois « Galterus de Picon ». C’est un homme du Nord ; rien ne le rattache à Aix ni au village de Bégon.",
+      "tags": [
+        "Temple",
+        "Templier",
+        "1310",
+        "Picon",
+        "Pinçon",
+        "Cambrai"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Chapitres · Un frère du Temple écrit de Picon",
+          "url": "chapitres.html#gautier-temple-1310"
+        },
+        {
+          "label": "Michelet, Procès des Templiers, t. I, p. 75, 111 et 119",
+          "url": "https://archive.org/details/procsdestempli01tempuoft"
+        }
+      ],
+      "parentLinks": [],
+      "marks": [],
+      "aliases": [
+        "Galterus de Picon",
+        "Galterus de Pinçon",
+        "Pinçon"
+      ]
+    },
+    {
+      "id": "romito-pigono-genes",
+      "given": "Romito",
+      "family": "Pigono",
+      "particle": "de",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "mort avant avril 1255",
+      "layoutYear": 1225,
+      "place": "Gênes (Ligurie)",
+      "sex": "M",
+      "branch": "picon-savone",
+      "occupation": "Venu de Pignone, à l’est de Gênes",
+      "summary": "Romito de Pigono est mort quand ses fils se partagent ses terres, le 8 avril 1255. Elles sont à Pignone, village de Ligurie près de La Spezia : c’est ce lieu que le notaire de Gênes écrit Pigono.",
+      "tags": [
+        "Pigono",
+        "Gênes",
+        "Pignone",
+        "1255",
+        "piste"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [
+        "girardo-pigono-1255",
+        "paganino-pigono-1255",
+        "audiano-pigono-1255"
+      ],
+      "sources": [
+        {
+          "label": "Chapitres · Des de Pigono à Gênes",
+          "url": "chapitres.html#pigono-genes"
+        },
+        {
+          "label": "Denise Bezzina, Artigiani a Genova nei secoli XII-XIII, 2015",
+          "url": "https://hal.science/hal-03503921"
+        },
+        {
+          "label": "Archivio di Stato di Genova, notaire Matteo di Predono, cart. 31/II, f. 66r, 8 avril 1255"
+        }
+      ],
+      "parentLinks": [],
+      "marks": [],
+      "aliases": [
+        "Romitus de Pigono"
+      ]
+    },
+    {
+      "id": "girardo-pigono-1255",
+      "given": "Girardo",
+      "family": "Pigono",
+      "particle": "de",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "Gênes, 8 avril 1255",
+      "layoutYear": 1255,
+      "place": "Gênes (Ligurie)",
+      "sex": "M",
+      "branch": "picon-savone",
+      "occupation": "Vendeur de terres à Pignone",
+      "summary": "Girardo, fils de feu Romito de Pigono, et sa femme Giovanna vendent pour 36 livres leurs terres de Pignone à ses frères Paganino et Audiano. Un artisan de la laine, Messerano di Santo Stefano, et sa femme Sibilla vendent avec eux.",
+      "tags": [
+        "Pigono",
+        "Gênes",
+        "1255",
+        "piste"
+      ],
+      "parents": [
+        "romito-pigono-genes"
+      ],
+      "spouses": [
+        "giovanna-girardo-1255"
+      ],
+      "children": [],
+      "sources": [
+        {
+          "label": "Chapitres · Des de Pigono à Gênes",
+          "url": "chapitres.html#pigono-genes"
+        },
+        {
+          "label": "Denise Bezzina, Artigiani a Genova nei secoli XII-XIII, 2015",
+          "url": "https://hal.science/hal-03503921"
+        },
+        {
+          "label": "Archivio di Stato di Genova, notaire Matteo di Predono, cart. 31/II, f. 66r, 8 avril 1255"
+        }
+      ],
+      "parentLinks": [
+        {
+          "id": "romito-pigono-genes",
+          "status": "acte",
+          "source": "Gênes, 8 avril 1255 : fils de feu Romito de Pigono."
+        }
+      ],
+      "marks": [],
+      "aliases": []
+    },
+    {
+      "id": "giovanna-girardo-1255",
+      "given": "Giovanna",
+      "family": "",
+      "particle": "",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "Gênes, 8 avril 1255",
+      "layoutYear": 1256,
+      "place": "Gênes (Ligurie)",
+      "sex": "F",
+      "branch": "picon-savone",
+      "occupation": "Épouse de Girardo de Pigono",
+      "summary": "Giovanna vend avec son mari Girardo leurs terres de Pignone, le 8 avril 1255.",
+      "tags": [
+        "Gênes",
+        "1255"
+      ],
+      "parents": [],
+      "spouses": [
+        "girardo-pigono-1255"
+      ],
+      "children": [],
+      "sources": [
+        {
+          "label": "Chapitres · Des de Pigono à Gênes",
+          "url": "chapitres.html#pigono-genes"
+        },
+        {
+          "label": "Denise Bezzina, Artigiani a Genova nei secoli XII-XIII, 2015",
+          "url": "https://hal.science/hal-03503921"
+        }
+      ],
+      "parentLinks": [],
+      "marks": [],
+      "aliases": []
+    },
+    {
+      "id": "paganino-pigono-1255",
+      "given": "Paganino",
+      "family": "Pigono",
+      "particle": "de",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "Gênes, 8 avril 1255",
+      "layoutYear": 1257,
+      "place": "Gênes (Ligurie)",
+      "sex": "M",
+      "branch": "picon-savone",
+      "occupation": "Acheteur de terres à Pignone",
+      "summary": "Paganino, fils de feu Romito de Pigono, achète avec son frère les terres de Pignone que vend Girardo, le 8 avril 1255.",
+      "tags": [
+        "Pigono",
+        "Gênes",
+        "1255",
+        "piste"
+      ],
+      "parents": [
+        "romito-pigono-genes"
+      ],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Chapitres · Des de Pigono à Gênes",
+          "url": "chapitres.html#pigono-genes"
+        },
+        {
+          "label": "Denise Bezzina, Artigiani a Genova nei secoli XII-XIII, 2015",
+          "url": "https://hal.science/hal-03503921"
+        },
+        {
+          "label": "Archivio di Stato di Genova, notaire Matteo di Predono, cart. 31/II, f. 66r, 8 avril 1255"
+        }
+      ],
+      "parentLinks": [
+        {
+          "id": "romito-pigono-genes",
+          "status": "acte",
+          "source": "Gênes, 8 avril 1255 : fils de feu Romito de Pigono."
+        }
+      ],
+      "marks": [],
+      "aliases": []
+    },
+    {
+      "id": "audiano-pigono-1255",
+      "given": "Audiano",
+      "family": "Pigono",
+      "particle": "de",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "Gênes, 8 avril 1255",
+      "layoutYear": 1257,
+      "place": "Gênes (Ligurie)",
+      "sex": "M",
+      "branch": "picon-savone",
+      "occupation": "Acheteur de terres à Pignone",
+      "summary": "Audiano, fils de feu Romito de Pigono, achète avec son frère les terres de Pignone que vend Girardo, le 8 avril 1255.",
+      "tags": [
+        "Pigono",
+        "Gênes",
+        "1255",
+        "piste"
+      ],
+      "parents": [
+        "romito-pigono-genes"
+      ],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Chapitres · Des de Pigono à Gênes",
+          "url": "chapitres.html#pigono-genes"
+        },
+        {
+          "label": "Denise Bezzina, Artigiani a Genova nei secoli XII-XIII, 2015",
+          "url": "https://hal.science/hal-03503921"
+        },
+        {
+          "label": "Archivio di Stato di Genova, notaire Matteo di Predono, cart. 31/II, f. 66r, 8 avril 1255"
+        }
+      ],
+      "parentLinks": [
+        {
+          "id": "romito-pigono-genes",
+          "status": "acte",
+          "source": "Gênes, 8 avril 1255 : fils de feu Romito de Pigono."
+        }
+      ],
+      "marks": [],
+      "aliases": []
+    },
+    {
+      "id": "guiberto-pigono-1278",
+      "given": "Guiberto",
+      "family": "Pigono",
+      "particle": "de",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "mort avant mai 1278",
+      "layoutYear": 1275,
+      "place": "Gênes (Ligurie)",
+      "sex": "M",
+      "branch": "picon-savone",
+      "occupation": "Époux de Giovanna",
+      "summary": "Guiberto de Pigono n’est connu que par sa veuve et par son frère Simone, dans un acte de Gênes du 17 mai 1278.",
+      "tags": [
+        "Pigono",
+        "Gênes",
+        "1278",
+        "piste"
+      ],
+      "parents": [],
+      "spouses": [
+        "giovanna-guiberto-1278"
+      ],
+      "children": [],
+      "sources": [
+        {
+          "label": "Chapitres · Des de Pigono à Gênes",
+          "url": "chapitres.html#pigono-genes"
+        },
+        {
+          "label": "Denise Bezzina, Gestione di beni e patrimonio, 2020, p. 227",
+          "url": "https://hal.science/hal-03504824"
+        },
+        {
+          "label": "Archivio di Stato di Genova, Notai Ignoti, 4.54, notaire Corrado de Baamonte, 17 mai 1278"
+        }
+      ],
+      "parentLinks": [],
+      "marks": [],
+      "aliases": []
+    },
+    {
+      "id": "giovanna-guiberto-1278",
+      "given": "Giovanna",
+      "family": "",
+      "particle": "",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "Gênes, 17 mai 1278",
+      "layoutYear": 1278,
+      "place": "Gênes (Ligurie)",
+      "sex": "F",
+      "branch": "picon-savone",
+      "occupation": "Veuve de Guiberto de Pigono",
+      "summary": "Giovanna, veuve de Guiberto de Pigono, prête vingt livres à son beau-frère Simone, à rendre dans l’année.",
+      "tags": [
+        "Gênes",
+        "1278"
+      ],
+      "parents": [],
+      "spouses": [
+        "guiberto-pigono-1278"
+      ],
+      "children": [],
+      "sources": [
+        {
+          "label": "Chapitres · Des de Pigono à Gênes",
+          "url": "chapitres.html#pigono-genes"
+        },
+        {
+          "label": "Denise Bezzina, Gestione di beni e patrimonio, 2020, p. 227",
+          "url": "https://hal.science/hal-03504824"
+        },
+        {
+          "label": "Archivio di Stato di Genova, Notai Ignoti, 4.54, notaire Corrado de Baamonte, 17 mai 1278"
+        }
+      ],
+      "parentLinks": [],
+      "marks": [],
+      "aliases": []
+    },
+    {
+      "id": "simone-pigono-1278",
+      "given": "Simone",
+      "family": "Pigono",
+      "particle": "de",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "Gênes, 17 mai 1278",
+      "layoutYear": 1279,
+      "place": "Gênes (Ligurie)",
+      "sex": "M",
+      "branch": "picon-savone",
+      "occupation": "Artisan de la laine à Gênes",
+      "summary": "Simone, frère de Guiberto de Pigono, travaille la laine à Gênes. Sa belle-sœur Giovanna lui prête vingt livres le 17 mai 1278.",
+      "tags": [
+        "Pigono",
+        "Gênes",
+        "1278",
+        "laine",
+        "piste"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Chapitres · Des de Pigono à Gênes",
+          "url": "chapitres.html#pigono-genes"
+        },
+        {
+          "label": "Denise Bezzina, Gestione di beni e patrimonio, 2020, p. 227",
+          "url": "https://hal.science/hal-03504824"
+        },
+        {
+          "label": "Archivio di Stato di Genova, Notai Ignoti, 4.54, notaire Corrado de Baamonte, 17 mai 1278"
+        }
+      ],
+      "parentLinks": [],
+      "marks": [],
+      "aliases": []
+    },
+    {
+      "id": "catherine-andurin-1473",
+      "given": "Catherine",
+      "family": "Andurin",
+      "particle": "d’",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "teste le 3 novembre 1473",
+      "layoutYear": 1473,
+      "place": "Aix-en-Provence",
+      "sex": "F",
+      "branch": "savoy-tradition",
+      "occupation": "Veuve de Pierre de Tournefort",
+      "summary": "Fille du président Hugues d’Andurin et de Guillelme de Pingon, Catherine est la veuve de Pierre de Tournefort. Par son testament du 3 novembre 1473, elle fait héritiers sa cousine germaine Catherine de Pingon et le fils de celle-ci, Jehan Duranti.",
+      "tags": [
+        "Aix",
+        "1473",
+        "Pigono"
+      ],
+      "parents": [
+        "hugues-andurin",
+        "guillelme-pigono-1473"
+      ],
+      "spouses": [
+        "pierre-tournefort"
+      ],
+      "children": [],
+      "sources": [
+        {
+          "label": "Anciennes familles de Provence, Duranti",
+          "url": "http://www.anciennesfamillesdeprovence.fr/provence/Duranti1.htm"
+        }
+      ],
+      "parentLinks": [
+        {
+          "id": "hugues-andurin",
+          "status": "collige",
+          "source": "Anciennes familles de Provence, Duranti : fille de Guillelme de Pigono et du président Hugues d’Andurin."
+        },
+        {
+          "id": "guillelme-pigono-1473",
+          "status": "collige",
+          "source": "Anciennes familles de Provence, Duranti : fille de Guillelme de Pigono et du président Hugues d’Andurin."
+        }
+      ],
+      "marks": [],
+      "aliases": []
+    },
+    {
+      "id": "pierre-tournefort",
+      "given": "Pierre",
+      "family": "Tournefort",
+      "particle": "de",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "mort avant novembre 1473",
+      "layoutYear": 1465,
+      "place": "Aix-en-Provence",
+      "sex": "M",
+      "branch": "savoy-tradition",
+      "occupation": "Époux de Catherine d’Andurin",
+      "summary": "Pierre de Tournefort est l’époux de Catherine d’Andurin, qui est sa veuve en 1473.",
+      "tags": [
+        "Aix",
+        "1473"
+      ],
+      "parents": [],
+      "spouses": [
+        "catherine-andurin-1473"
+      ],
+      "children": [],
+      "sources": [
+        {
+          "label": "Anciennes familles de Provence, Duranti",
+          "url": "http://www.anciennesfamillesdeprovence.fr/provence/Duranti1.htm"
+        }
+      ],
+      "parentLinks": [],
+      "marks": [],
+      "aliases": []
+    },
+    {
+      "id": "jehan-duranti-1501",
+      "given": "Jehan",
+      "family": "Duranti",
+      "particle": "",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "premier consul d’Aix en 1501, 1507 et 1513 ; † 1528",
+      "layoutYear": 1501,
+      "place": "Aix-en-Provence",
+      "sex": "M",
+      "branch": "savoy-tradition",
+      "occupation": "Notaire et écuyer ; premier consul d’Aix",
+      "summary": "Fils de Jacques Duranti et de Catherine de Pingon, Jehan est notaire d’Aix, qualifié d’écuyer, assesseur en 1487 et 1493, puis trois fois premier consul de la ville, en 1501, 1507 et 1513. Il meurt en 1528. Par sa mère, le sang des Pingon d’Aix gouverne encore la cité.",
+      "tags": [
+        "Aix",
+        "consul",
+        "1501",
+        "Duranti",
+        "Pigono"
+      ],
+      "parents": [
+        "jacques-duranti",
+        "catherine-pigono-1434"
+      ],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Anciennes familles de Provence, Duranti",
+          "url": "http://www.anciennesfamillesdeprovence.fr/provence/Duranti1.htm"
+        },
+        {
+          "label": "Jean Gallian, Duranti",
+          "url": "http://jean.gallian.free.fr/comm2/d/duranti.html"
+        }
+      ],
+      "parentLinks": [
+        {
+          "id": "jacques-duranti",
+          "status": "collige",
+          "source": "Anciennes familles de Provence, Duranti."
+        },
+        {
+          "id": "catherine-pigono-1434",
+          "status": "collige",
+          "source": "Anciennes familles de Provence, Duranti."
+        }
+      ],
+      "marks": [],
+      "aliases": []
+    },
+    {
+      "id": "isoarde-duranti",
+      "given": "Isoarde",
+      "family": "Duranti",
+      "particle": "",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "XVe siècle",
+      "layoutYear": 1450,
+      "place": "Aix-en-Provence",
+      "sex": "F",
+      "branch": "savoy-tradition",
+      "occupation": "Fille de Catherine de Pingon",
+      "summary": "Isoarde est la fille de Jacques Duranti et de Catherine de Pingon.",
+      "tags": [
+        "Aix",
+        "Duranti"
+      ],
+      "parents": [
+        "jacques-duranti",
+        "catherine-pigono-1434"
+      ],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Anciennes familles de Provence, Duranti",
+          "url": "http://www.anciennesfamillesdeprovence.fr/provence/Duranti1.htm"
+        }
+      ],
+      "parentLinks": [
+        {
+          "id": "jacques-duranti",
+          "status": "collige",
+          "source": "Anciennes familles de Provence, Duranti."
+        },
+        {
+          "id": "catherine-pigono-1434",
+          "status": "collige",
+          "source": "Anciennes familles de Provence, Duranti."
+        }
+      ],
+      "marks": [],
+      "aliases": []
+    },
+    {
+      "id": "catherine-duranti-1451",
+      "given": "Catherine",
+      "family": "Duranti",
+      "particle": "",
+      "birth": "",
+      "death": "",
+      "dateDisplay": "mariée en 1451, puis en 1459",
+      "layoutYear": 1451,
+      "place": "Aix-en-Provence",
+      "sex": "F",
+      "branch": "savoy-tradition",
+      "occupation": "Fille de Catherine de Pingon",
+      "summary": "Fille de Jacques Duranti et de Catherine de Pingon, Catherine épouse le 6 juin 1451 le juriste Jacques Lantelmi, puis le 29 septembre 1459 le notaire Vincent Feraud, tous deux d’Aix.",
+      "tags": [
+        "Aix",
+        "1451",
+        "Duranti"
+      ],
+      "parents": [
+        "jacques-duranti",
+        "catherine-pigono-1434"
+      ],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Anciennes familles de Provence, Duranti",
+          "url": "http://www.anciennesfamillesdeprovence.fr/provence/Duranti1.htm"
+        }
+      ],
+      "parentLinks": [
+        {
+          "id": "jacques-duranti",
+          "status": "collige",
+          "source": "Anciennes familles de Provence, Duranti."
+        },
+        {
+          "id": "catherine-pigono-1434",
+          "status": "collige",
+          "source": "Anciennes familles de Provence, Duranti."
+        }
+      ],
+      "marks": [],
+      "aliases": []
     }
   ],
   "focusLine": [

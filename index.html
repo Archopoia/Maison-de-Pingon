@@ -19,12 +19,20 @@
 <meta property="og:image" content="https://archopoia.github.io/Maison-de-Pingon/pieces/aesthetics/blason-pingon-commons-500.png" />
 <meta property="og:image:alt" content="Blason de la Maison de Pingon" />
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","@id":"https://archopoia.github.io/Maison-de-Pingon/#website","name":"Maison de Pingon","alternateName":["de Pingon","Maison Pingon"],"url":"https://archopoia.github.io/Maison-de-Pingon/","description":"Maison de Pingon : histoire familiale sourcée - souche aixoise, Aranc, maison savoisienne, arbre, personnes et archive des pièces.","inLanguage":"fr","publisher":{"@type":"Organization","name":"Maison de Pingon","url":"https://archopoia.github.io/Maison-de-Pingon/"}}</script>
-<meta http-equiv="refresh" content="0; url=monographie.html" />
+<noscript><meta http-equiv="refresh" content="0; url=monographie.html" /></noscript>
 <script>
 (function () {
   var q = location.search || "";
   var h = location.hash || "";
-  location.replace("monographie.html" + q + h);
+  // Première visite : le voyage. Ensuite, et tant que la mémoire du navigateur n'est pas vidée : l'histoire.
+  var neuf = false;
+  try {
+    if (!h && !/bot|crawl|spider|slurp|preview|lighthouse|facebookexternalhit/i.test(navigator.userAgent) && !localStorage.getItem("pingon:visite")) {
+      localStorage.setItem("pingon:visite", "1");
+      neuf = true;
+    }
+  } catch (e) { /* stockage refusé */ }
+  location.replace((neuf ? "voyage.html" : "monographie.html") + q + h);
 })();
 </script>
 </head>

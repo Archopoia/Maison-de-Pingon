@@ -2,7 +2,7 @@
   "meta": {
     "title": "Lieux de la carte",
     "updated": "2026-12-24",
-    "people": 722,
+    "people": 771,
     "nameTree": 134,
     "unsupportedPeople": [],
     "unsupportedNameTree": [],
@@ -1444,6 +1444,62 @@
       "label": "Ligurie",
       "labelEn": "Liguria"
     },
+    "albi": {
+      "lat": 43.9289,
+      "lon": 2.1464,
+      "precision": "commune",
+      "label": "Albi",
+      "labelEn": "Albi"
+    },
+    "luxembourg": {
+      "lat": 49.6117,
+      "lon": 6.1319,
+      "precision": "commune",
+      "label": "Luxembourg",
+      "labelEn": "Luxembourg"
+    },
+    "coblence": {
+      "lat": 50.3569,
+      "lon": 7.589,
+      "precision": "commune",
+      "label": "Coblence",
+      "labelEn": "Koblenz"
+    },
+    "millau": {
+      "lat": 44.0986,
+      "lon": 3.0783,
+      "precision": "commune",
+      "label": "Millau",
+      "labelEn": "Millau"
+    },
+    "genes": {
+      "lat": 44.4056,
+      "lon": 8.9463,
+      "precision": "commune",
+      "label": "Gênes",
+      "labelEn": "Genoa"
+    },
+    "caylus": {
+      "lat": 44.93,
+      "lon": 2.6,
+      "precision": "commune",
+      "label": "Caylus, en Carladez",
+      "labelEn": "Caylus, in Carladez"
+    },
+    "montdardier": {
+      "lat": 43.9269,
+      "lon": 3.5908,
+      "precision": "commune",
+      "label": "Montdardier",
+      "labelEn": "Montdardier"
+    },
+    "selestat": {
+      "lat": 48.2594,
+      "lon": 7.4542,
+      "precision": "commune",
+      "label": "Sélestat",
+      "labelEn": "Sélestat"
+    },
     "calabre": {
       "lat": 39.3,
       "lon": 16.25,
@@ -1499,34 +1555,6 @@
       "precision": "commune",
       "label": "Nocera",
       "labelEn": "Nocera"
-    },
-    "albi": {
-      "lat": 43.9289,
-      "lon": 2.1464,
-      "precision": "commune",
-      "label": "Albi",
-      "labelEn": "Albi"
-    },
-    "luxembourg": {
-      "lat": 49.6117,
-      "lon": 6.1319,
-      "precision": "commune",
-      "label": "Luxembourg",
-      "labelEn": "Luxembourg"
-    },
-    "coblence": {
-      "lat": 50.3569,
-      "lon": 7.589,
-      "precision": "commune",
-      "label": "Coblence",
-      "labelEn": "Koblenz"
-    },
-    "millau": {
-      "lat": 44.0986,
-      "lon": 3.0783,
-      "precision": "commune",
-      "label": "Millau",
-      "labelEn": "Millau"
     }
   },
   "aliases": {
@@ -1961,6 +1989,19 @@
     "Tarentaise": "tarentaise",
     "Piémont": "piemont",
     "Ligurie": "ligurie",
+    "Albi": "albi",
+    "Albi (Languedoc)": "albi",
+    "Luxembourg": "luxembourg",
+    "Coblence": "coblence",
+    "Millau": "millau",
+    "Millau (Rouergue)": "millau",
+    "Gênes": "genes",
+    "Gênes (Ligurie)": "genes",
+    "Caylus, en Carladez": "caylus",
+    "Montdardier": "montdardier",
+    "Montdardier, en Cévennes": "montdardier",
+    "Sélestat": "selestat",
+    "Sélestat (Alsace)": "selestat",
     "Calabre": "calabre",
     "Alessandria (Calabre)": "calabre",
     "Abruzzes": "abruzzes",
@@ -9213,6 +9254,496 @@
       "precision": "commune",
       "from": "place",
       "reason": "place : Bingen"
+    },
+    "bego-amiliavi-1216": {
+      "placeKey": "millau",
+      "label": "Millau",
+      "labelEn": "Millau",
+      "lat": 44.0986,
+      "lon": 3.0783,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Millau (Rouergue)"
+    },
+    "bernard-begonis-albi-1327": {
+      "placeKey": "albi",
+      "label": "Albi",
+      "labelEn": "Albi",
+      "lat": 43.9289,
+      "lon": 2.1464,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Albi (Languedoc)"
+    },
+    "pigo-luxembourg-1324": {
+      "placeKey": "luxembourg",
+      "label": "Luxembourg",
+      "labelEn": "Luxembourg",
+      "lat": 49.6117,
+      "lon": 6.1319,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Luxembourg"
+    },
+    "arnold-pigonis-luxembourg-1324": {
+      "placeKey": "coblence",
+      "label": "Coblence",
+      "labelEn": "Koblenz",
+      "lat": 50.3569,
+      "lon": 7.589,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Coblence (Rhin)"
+    },
+    "vicomte-begon-862": {
+      "placeKey": "rouergue",
+      "label": "Rouergue",
+      "labelEn": "Rouergue",
+      "lat": 44.35,
+      "lon": 2.57,
+      "precision": "region",
+      "from": "place",
+      "reason": "place : Rouergue"
+    },
+    "segbald-rouergue": {
+      "placeKey": "conques",
+      "label": "Conques",
+      "labelEn": "Conques",
+      "lat": 44.599,
+      "lon": 2.397,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Conques (Rouergue)"
+    },
+    "gondrade-rouergue": {
+      "placeKey": "conques",
+      "label": "Conques",
+      "labelEn": "Conques",
+      "lat": 44.599,
+      "lon": 2.397,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Conques (Rouergue)"
+    },
+    "arding-914": {
+      "placeKey": "conques",
+      "label": "Conques",
+      "labelEn": "Conques",
+      "lat": 44.599,
+      "lon": 2.397,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Conques (Rouergue)"
+    },
+    "begon-fils-arding-914": {
+      "placeKey": "conques",
+      "label": "Conques",
+      "labelEn": "Conques",
+      "lat": 44.599,
+      "lon": 2.397,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Conques (Rouergue)"
+    },
+    "leutard-914": {
+      "placeKey": "conques",
+      "label": "Conques",
+      "labelEn": "Conques",
+      "lat": 44.599,
+      "lon": 2.397,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Conques (Rouergue)"
+    },
+    "begon-fils-leutard-937": {
+      "placeKey": "conques",
+      "label": "Conques",
+      "labelEn": "Conques",
+      "lat": 44.599,
+      "lon": 2.397,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Conques (Rouergue)"
+    },
+    "eustorge-fils-leutard-937": {
+      "placeKey": "conques",
+      "label": "Conques",
+      "labelEn": "Conques",
+      "lat": 44.599,
+      "lon": 2.397,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Conques (Rouergue)"
+    },
+    "austrin-914": {
+      "placeKey": "conques",
+      "label": "Conques",
+      "labelEn": "Conques",
+      "lat": 44.599,
+      "lon": 2.397,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Conques (Rouergue)"
+    },
+    "guibourc-932": {
+      "placeKey": "conques",
+      "label": "Conques",
+      "labelEn": "Conques",
+      "lat": 44.599,
+      "lon": 2.397,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Conques (Rouergue)"
+    },
+    "austrin-956": {
+      "placeKey": "conques",
+      "label": "Conques",
+      "labelEn": "Conques",
+      "lat": 44.599,
+      "lon": 2.397,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Conques (Rouergue)"
+    },
+    "gaucelm-conques-970": {
+      "placeKey": "conques",
+      "label": "Conques",
+      "labelEn": "Conques",
+      "lat": 44.599,
+      "lon": 2.397,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Conques (Rouergue)"
+    },
+    "austrin-conques-1012": {
+      "placeKey": "conques",
+      "label": "Conques",
+      "labelEn": "Conques",
+      "lat": 44.599,
+      "lon": 2.397,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Conques (Rouergue)"
+    },
+    "etiennette-conques": {
+      "placeKey": "conques",
+      "label": "Conques",
+      "labelEn": "Conques",
+      "lat": 44.599,
+      "lon": 2.397,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Conques (Rouergue)"
+    },
+    "bernard-mouret-1050": {
+      "placeKey": "conques",
+      "label": "Conques",
+      "labelEn": "Conques",
+      "lat": 44.599,
+      "lon": 2.397,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Conques (Rouergue)"
+    },
+    "begon-eveque-clermont-962": {
+      "placeKey": "clermont",
+      "label": "Clermont",
+      "labelEn": "Clermont-Ferrand",
+      "lat": 45.7772,
+      "lon": 3.087,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Clermont (Auvergne)"
+    },
+    "matfred-966": {
+      "placeKey": "rouergue",
+      "label": "Rouergue",
+      "labelEn": "Rouergue",
+      "lat": 44.35,
+      "lon": 2.57,
+      "precision": "region",
+      "from": "place",
+      "reason": "place : Rouergue"
+    },
+    "soeur-eveque-begon": {
+      "placeKey": "rouergue",
+      "label": "Rouergue",
+      "labelEn": "Rouergue",
+      "lat": 44.35,
+      "lon": 2.57,
+      "precision": "region",
+      "from": "place",
+      "reason": "place : Rouergue"
+    },
+    "begon-calmont-1000": {
+      "placeKey": "rouergue",
+      "label": "Rouergue",
+      "labelEn": "Rouergue",
+      "lat": 44.35,
+      "lon": 2.57,
+      "precision": "region",
+      "from": "place",
+      "reason": "place : Rouergue"
+    },
+    "hugues-calmont-1000": {
+      "placeKey": "rouergue",
+      "label": "Rouergue",
+      "labelEn": "Rouergue",
+      "lat": 44.35,
+      "lon": 2.57,
+      "precision": "region",
+      "from": "place",
+      "reason": "place : Rouergue"
+    },
+    "pierre-calmont-1000": {
+      "placeKey": "rouergue",
+      "label": "Rouergue",
+      "labelEn": "Rouergue",
+      "lat": 44.35,
+      "lon": 2.57,
+      "precision": "region",
+      "from": "place",
+      "reason": "place : Rouergue"
+    },
+    "etienne-calmont-1030": {
+      "placeKey": "rouergue",
+      "label": "Rouergue",
+      "labelEn": "Rouergue",
+      "lat": 44.35,
+      "lon": 2.57,
+      "precision": "region",
+      "from": "place",
+      "reason": "place : Rouergue"
+    },
+    "bego-caylus-1040": {
+      "placeKey": "caylus",
+      "label": "Caylus, en Carladez",
+      "labelEn": "Caylus, in Carladez",
+      "lat": 44.93,
+      "lon": 2.6,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Caylus, en Carladez"
+    },
+    "frotard-caylus-1040": {
+      "placeKey": "caylus",
+      "label": "Caylus, en Carladez",
+      "labelEn": "Caylus, in Carladez",
+      "lat": 44.93,
+      "lon": 2.6,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Caylus, en Carladez"
+    },
+    "begon-severac-1150": {
+      "placeKey": "millau",
+      "label": "Millau",
+      "labelEn": "Millau",
+      "lat": 44.0986,
+      "lon": 3.0783,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Millau (Rouergue)"
+    },
+    "begon-creissels-xiie": {
+      "placeKey": "millau",
+      "label": "Millau",
+      "labelEn": "Millau",
+      "lat": 44.0986,
+      "lon": 3.0783,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Millau (Rouergue)"
+    },
+    "frotard-begon-1154": {
+      "placeKey": "millau",
+      "label": "Millau",
+      "labelEn": "Millau",
+      "lat": 44.0986,
+      "lon": 3.0783,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Millau (Rouergue)"
+    },
+    "begon-montdardier-1260": {
+      "placeKey": "montdardier",
+      "label": "Montdardier",
+      "labelEn": "Montdardier",
+      "lat": 43.9269,
+      "lon": 3.5908,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Montdardier, en Cévennes"
+    },
+    "hugues-begon-1276": {
+      "placeKey": "rodez",
+      "label": "Rodez",
+      "labelEn": "Rodez",
+      "lat": 44.3506,
+      "lon": 2.575,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Rodez"
+    },
+    "bego-fromatge-1320": {
+      "placeKey": "rodez",
+      "label": "Rodez",
+      "labelEn": "Rodez",
+      "lat": 44.3506,
+      "lon": 2.575,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Rodez"
+    },
+    "bego-sparone-1416": {
+      "placeKey": "selestat",
+      "label": "Sélestat",
+      "labelEn": "Sélestat",
+      "lat": 48.2594,
+      "lon": 7.4542,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Sélestat (Alsace)"
+    },
+    "gautier-picon-temple-1310": {
+      "placeKey": "paris",
+      "label": "Paris",
+      "labelEn": "Paris",
+      "lat": 48.8566,
+      "lon": 2.3522,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Paris"
+    },
+    "romito-pigono-genes": {
+      "placeKey": "genes",
+      "label": "Gênes",
+      "labelEn": "Genoa",
+      "lat": 44.4056,
+      "lon": 8.9463,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Gênes (Ligurie)"
+    },
+    "girardo-pigono-1255": {
+      "placeKey": "genes",
+      "label": "Gênes",
+      "labelEn": "Genoa",
+      "lat": 44.4056,
+      "lon": 8.9463,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Gênes (Ligurie)"
+    },
+    "giovanna-girardo-1255": {
+      "placeKey": "genes",
+      "label": "Gênes",
+      "labelEn": "Genoa",
+      "lat": 44.4056,
+      "lon": 8.9463,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Gênes (Ligurie)"
+    },
+    "paganino-pigono-1255": {
+      "placeKey": "genes",
+      "label": "Gênes",
+      "labelEn": "Genoa",
+      "lat": 44.4056,
+      "lon": 8.9463,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Gênes (Ligurie)"
+    },
+    "audiano-pigono-1255": {
+      "placeKey": "genes",
+      "label": "Gênes",
+      "labelEn": "Genoa",
+      "lat": 44.4056,
+      "lon": 8.9463,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Gênes (Ligurie)"
+    },
+    "guiberto-pigono-1278": {
+      "placeKey": "genes",
+      "label": "Gênes",
+      "labelEn": "Genoa",
+      "lat": 44.4056,
+      "lon": 8.9463,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Gênes (Ligurie)"
+    },
+    "giovanna-guiberto-1278": {
+      "placeKey": "genes",
+      "label": "Gênes",
+      "labelEn": "Genoa",
+      "lat": 44.4056,
+      "lon": 8.9463,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Gênes (Ligurie)"
+    },
+    "simone-pigono-1278": {
+      "placeKey": "genes",
+      "label": "Gênes",
+      "labelEn": "Genoa",
+      "lat": 44.4056,
+      "lon": 8.9463,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Gênes (Ligurie)"
+    },
+    "catherine-andurin-1473": {
+      "placeKey": "aix",
+      "label": "Aix-en-Provence",
+      "labelEn": "Aix-en-Provence",
+      "lat": 43.5297,
+      "lon": 5.4474,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Aix-en-Provence"
+    },
+    "pierre-tournefort": {
+      "placeKey": "aix",
+      "label": "Aix-en-Provence",
+      "labelEn": "Aix-en-Provence",
+      "lat": 43.5297,
+      "lon": 5.4474,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Aix-en-Provence"
+    },
+    "jehan-duranti-1501": {
+      "placeKey": "aix",
+      "label": "Aix-en-Provence",
+      "labelEn": "Aix-en-Provence",
+      "lat": 43.5297,
+      "lon": 5.4474,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Aix-en-Provence"
+    },
+    "isoarde-duranti": {
+      "placeKey": "aix",
+      "label": "Aix-en-Provence",
+      "labelEn": "Aix-en-Provence",
+      "lat": 43.5297,
+      "lon": 5.4474,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Aix-en-Provence"
+    },
+    "catherine-duranti-1451": {
+      "placeKey": "aix",
+      "label": "Aix-en-Provence",
+      "labelEn": "Aix-en-Provence",
+      "lat": 43.5297,
+      "lon": 5.4474,
+      "precision": "commune",
+      "from": "place",
+      "reason": "place : Aix-en-Provence"
     }
   },
   "nameTree": {

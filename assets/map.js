@@ -8,6 +8,7 @@
     arret: { dash: "", color: "#8f7328", width: 3.1 },
     tradition: { dash: "1.2 3.4", color: "#1e3d6e", width: 1.8 },
     collige: { dash: "1.2 3.4", color: "#1e3d6e", width: 1.8 },
+    historien: { dash: "1.2 3.4", color: "#1e3d6e", width: 1.8 },
     donation: { dash: "", color: "#4f6b3c", width: 2.55 },
     legs: { dash: "5 3", color: "#6a7a3e", width: 2.15 },
     kinship: { dash: "3 2.6", color: "#7a4558", width: 1.65 },

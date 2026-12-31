@@ -23,6 +23,25 @@ window.PingonLang = (function () {
 })();
 </script>
 <script>
+// Première visite venue de l'extérieur : le voyage d'abord, une seule fois. Au retour du voyage, la page sort du blanc.
+(function () {
+  try {
+    if (sessionStorage.getItem("pingon:fondu")) {
+      sessionStorage.removeItem("pingon:fondu");
+      document.documentElement.setAttribute("data-fondu", "");
+    }
+    var dedans = document.referrer.indexOf(location.origin + "/") === 0;
+    if (dedans || location.hash || localStorage.getItem("pingon:visite") || /bot|crawl|spider|slurp|preview|lighthouse|facebookexternalhit/i.test(navigator.userAgent)) return;
+    localStorage.setItem("pingon:visite", "1");
+    if (localStorage.getItem("pingon:visite")) location.replace("voyage.html" + location.search);
+  } catch (e) { /* stockage refusé */ }
+})();
+</script>
+<style>
+html[data-fondu]::after { content: ""; position: fixed; inset: 0; z-index: 9999; background: #fff; pointer-events: none; animation: sortie-du-blanc 1.9s ease .15s both; }
+@keyframes sortie-du-blanc { to { opacity: 0; visibility: hidden; } }
+</style>
+<script>
 if (location.hash === "#titres") location.replace("chapitres.html" + location.search + "#titres");
 </script>
 <meta charset="utf-8" />
