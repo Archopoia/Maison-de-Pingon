@@ -3,11 +3,9 @@
 (function () {
   const en = window.PingonLang && window.PingonLang.lang === "en";
   const T = en
-    ? { play: "Play", pause: "Pause", on: "Turn the music on", off: "Turn the music off", full: "Full screen" }
-    : { play: "Lire", pause: "Pause", on: "Mettre la musique", off: "Couper la musique", full: "Plein écran" };
+    ? { on: "Turn the music on", off: "Turn the music off", full: "Full screen" }
+    : { on: "Mettre la musique", off: "Couper la musique", full: "Plein écran" };
   const I = {
-    play: '<path d="M8 5l11 7-11 7z"/>',
-    pause: '<path d="M7 5h4v14H7zM13 5h4v14h-4z"/>',
     off: '<path d="M4 9h4l5-4v14l-5-4H4z"/><path d="M16 9l5 6M21 9l-5 6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>',
     on: '<path d="M4 9h4l5-4v14l-5-4H4z"/><path d="M16 9a4 4 0 010 6M18.5 6.5a8 8 0 010 11" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/>',
     full: '<path d="M5 10V5h5M14 5h5v5M19 14v5h-5M10 19H5v-5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>',
@@ -46,14 +44,13 @@
 
     const start = () => {
       const p = video.play();
-      if (p) p.catch(() => play.set("play", T.play));
+      if (p) p.catch(() => {});
     };
     const toggle = () => {
       film.stopped = !video.paused;
       if (video.paused) start();
       else video.pause();
     };
-    const play = button("play", toggle);
     const sound = button("off", () => {
       video.muted = !video.muted;
       if (!video.muted) {
@@ -64,9 +61,9 @@
     });
     sound.set("off", T.on);
     video.addEventListener("volumechange", () => sound.set(video.muted ? "off" : "on", video.muted ? T.on : T.off));
-    video.addEventListener("play", () => play.set("pause", T.pause));
-    video.addEventListener("pause", () => play.set("play", T.play));
     video.addEventListener("click", toggle);
+    video.tabIndex = 0;
+    video.addEventListener("keydown", (e) => { if (e.key === " " || e.key === "Enter") { e.preventDefault(); toggle(); } });
 
     const right = document.createElement("div");
     right.className = "film-right";
@@ -74,7 +71,7 @@
     if (stage.requestFullscreen && document.fullscreenEnabled) {
       right.append(button("full", () => (document.fullscreenElement ? document.exitFullscreen() : stage.requestFullscreen())));
     }
-    bar.append(play, line, right);
+    bar.append(line, right);
     stage.append(video, bar);
 
     const want = en ? "en" : "fr";

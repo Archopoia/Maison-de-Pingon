@@ -5,8 +5,8 @@
   if (!box) return;
   const en = !!(window.PingonLang && window.PingonLang.lang === "en");
   const T = en
-    ? { region: "Frieze of the de Pingon family, from 1225 to today", prev: "Previous scene", next: "Next scene", pause: "Pause the frieze", play: "Play the frieze", note: "Imagined drawings, based on the records, the costumes and the places. Click a name to open the tree." }
-    : { region: "Frise des Pingon, de 1225 à nos jours", prev: "Scène précédente", next: "Scène suivante", pause: "Arrêter la frise", play: "Lancer la frise", note: "Dessins d’imagination, d’après les actes, les costumes et les lieux. Un nom mène à l’arbre." };
+    ? { region: "Frieze of the de Pingon family, from 1225 to today" }
+    : { region: "Frise des Pingon, de 1225 à nos jours" };
   const calm = matchMedia("(prefers-reduced-motion: reduce)");
   const SPEED = 42, HOLD = 4500, FADE = 1500, KEY = "pingon:frise";
   const el = (tag, cls, txt) => {
@@ -67,26 +67,7 @@
       return { s, fig, img, people };
     });
 
-    const bar = el("div", "frise-barre");
-    const note = el("p", "frise-note", T.note);
-    const track = el("div", "frise-fil");
-    const done = el("i");
-    track.append(done);
-    const btn = (cls, label, d) => {
-      const b = el("button", cls);
-      b.type = "button";
-      b.setAttribute("aria-label", label);
-      b.innerHTML = '<svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="' + d + '"/></svg>';
-      return b;
-    };
-    const PAUSE = "M7 5h3.5v14H7zM13.5 5H17v14h-3.5z", PLAY = "M8 5l11 7-11 7z";
-    const prev = btn("", T.prev, "M15.5 4.5 8 12l7.5 7.5 1.6-1.6L11.2 12l5.9-5.9z");
-    const toggle = btn("", T.pause, PAUSE);
-    const next = btn("", T.next, "M8.5 4.5 16 12l-7.5 7.5-1.6-1.6L12.8 12 6.9 6.1z");
-    const keys = el("div", "frise-touches");
-    keys.append(prev, toggle, next);
-    bar.append(note, keys);
-    box.replaceChildren(view, track, bar);
+    box.replaceChildren(view);
 
     /* --- Noms : au-dessus de chaque tête, étagés pour ne jamais se couvrir --- */
     function place(it) {
@@ -156,10 +137,6 @@
     const max = () => row.scrollWidth - view.clientWidth;
     const set = (v) => { pos = Math.max(0, Math.min(max(), v)); view.scrollLeft = pos; mine = view.scrollLeft; };
     const hold = (ms) => { holdUntil = Math.max(holdUntil, performance.now() + ms); };
-    const label = () => {
-      toggle.setAttribute("aria-label", on ? T.pause : T.play);
-      toggle.querySelector("path").setAttribute("d", on ? PAUSE : PLAY);
-    };
     const wait = (ms) => new Promise((r) => setTimeout(r, ms));
     async function restart() {
       fading = true;
@@ -189,7 +166,6 @@
       if (now - tick > 150) {
         tick = now;
         near();
-        done.style.width = (100 * pos) / Math.max(1, max()) + "%";
         try { sessionStorage.setItem(KEY, String(pos / Math.max(1, max()))); } catch (_) {}
       }
     }
@@ -219,12 +195,10 @@
         if (u < 1) requestAnimationFrame(go);
       })();
     }
-    prev.addEventListener("click", () => step(-1));
-    next.addEventListener("click", () => step(1));
-    toggle.addEventListener("click", () => { on = !on; holdUntil = 0; label(); wake(); });
     view.addEventListener("keydown", (e) => {
       if (e.target !== view) return;
       if (e.key === "ArrowRight" || e.key === "ArrowLeft") { e.preventDefault(); step(e.key === "ArrowRight" ? 1 : -1); }
+      else if (e.key === " ") { e.preventDefault(); on = !on; holdUntil = 0; } // au clavier : espace arrête ou relance
     });
     view.addEventListener("focusin", (e) => {
       if (!e.target.matches("a:focus-visible")) return;
@@ -294,11 +268,10 @@
     let kept = 0;
     try { kept = parseFloat(sessionStorage.getItem(KEY)) || 0; } catch (_) {}
     if (kept > 0 && kept < 0.995) set(kept * max());
-    label();
     near();
     hold(1500);
     new IntersectionObserver((e) => { seen = e[e.length - 1].isIntersecting; wake(); }).observe(view);
     document.addEventListener("visibilitychange", wake);
-    calm.addEventListener("change", () => { on = !calm.matches; label(); });
+    calm.addEventListener("change", () => { on = !calm.matches; });
   }
 })();

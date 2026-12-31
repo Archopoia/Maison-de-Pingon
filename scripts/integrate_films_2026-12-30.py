@@ -2,7 +2,7 @@
 """Pose les films au crayon dans l'Histoire et les Chapitres, et leurs légendes dans le catalogue anglais.
 
 Relançable : la figure d'un film déjà posé est refaite à sa place.
-Les films sont des dessins d'imagination ; la légende dit ce que porte la source.
+Pas de mention « dessin d'imagination » (demande du propriétaire) ; la légende dit ce que porte la source.
 """
 import json, pathlib, re, sys
 
@@ -32,9 +32,9 @@ FILMS = [
   f"In September 1598, between Gières and Grenoble, Dom Philippin of Savoy fights Créquy. {T('charles-emmanuel-pingon','Charles-Emmanuel de Pingon')} is his second, according to Guichenon and the typescript of Pierre-Henri de Pingon."),
  ("foire", C, 'Aymé, capitaine au régiment de Savoie',
   "La foire de Cusy, 25 juin 1651",
-  f"Au temps de {T('jacques-sylvestre-cusy','Jacques-Sylvestre')} et de {T('claude-eugene-cusy','Claude-Eugène')}, l’avocat Charvet est bâtonné en pleine foire de Cusy. L’affaire va jusqu’au Sénat de Savoie. L’homme au bâton est imaginé : le texte ne dit pas qui le tient. Le récit est au tapuscrit de Pierre-Henri de Pingon, pages 190 et 191.",
+  f"Au temps de {T('jacques-sylvestre-cusy','Jacques-Sylvestre')} et de {T('claude-eugene-cusy','Claude-Eugène')}, l’avocat Charvet est bâtonné en pleine foire de Cusy. L’affaire va jusqu’au Sénat de Savoie. Le texte ne dit pas qui tient le bâton. Le récit est au tapuscrit de Pierre-Henri de Pingon, pages 190 et 191.",
   "The fair at Cusy, 25 June 1651",
-  f"In the days of {T('jacques-sylvestre-cusy','Jacques-Sylvestre')} and {T('claude-eugene-cusy','Claude-Eugène')}, the lawyer Charvet is beaten with a stick in the middle of the Cusy fair. The case goes up to the Senate of Savoy. The man with the stick is imagined: the text does not say who held it. The story is in the typescript of Pierre-Henri de Pingon, pages 190 and 191."),
+  f"In the days of {T('jacques-sylvestre-cusy','Jacques-Sylvestre')} and {T('claude-eugene-cusy','Claude-Eugène')}, the lawyer Charvet is beaten with a stick in the middle of the Cusy fair. The case goes up to the Senate of Savoy. The text does not say who held the stick. The story is in the typescript of Pierre-Henri de Pingon, pages 190 and 191."),
  ("abeilles", C, 'Claude-Eugène, qui se nomme dans ses vers',
   "Le chevalier des Abeilles",
   f"{T('claude-eugene-cusy','Claude-Eugène')}, baron de Cusy, signe ses vers du nom de chevalier des Abeilles. Le mémoire de la maison le dit présent à Saint-Jean-de-Luz pour la paix avec l’Espagne et le contrat de mariage de Louis XIV et de Marie-Thérèse.",
@@ -76,7 +76,6 @@ FILMS = [
   "Pierre-Joseph and the Pingon cranes",
   f"At Annecy, {T('pierre-joseph','Pierre-Joseph')} draws a lighter tower crane with a triangulated jib. Pingon cranes then reach Brazil and, in 1964, the Moscow fair."),
 ]
-NOTE_FR, NOTE_EN = "Dessin animé d’imagination, au crayon de couleur.", "An imagined scene, animated in coloured pencil."
 
 # Chapitres : les douze films à la suite, dans l'ordre du temps. Le lien mène au récit.
 ORDRE = {
@@ -93,7 +92,7 @@ def figure(k, title, cap, suite):
             f'<source src="{f}.mp4?v=2" type="video/mp4" />'
             f'<track kind="subtitles" srclang="fr" label="Français" src="{f}.fr.vtt" />'
             f'<track kind="subtitles" srclang="en" label="English" src="{f}.en.vtt" /></video>\n'
-            f' <figcaption><strong>{title}</strong> {cap} <em>{NOTE_FR}</em> {suite}</figcaption>\n </figure>\n')
+            f' <figcaption><strong>{title}</strong> {cap} {suite}</figcaption>\n </figure>\n')
 
 pages = {p: (ROOT / p).read_text() for p in (M, C)}
 ids = set(re.findall(r'"id": "([^"]+)"', (ROOT / "data/family.json").read_text()))
@@ -111,7 +110,7 @@ for k, page, mark, tf, cf, te, ce in FILMS:
     lire = (f'<a href="{ORDRE[k]}">Lire le récit</a>', f'<a href="{ORDRE[k]}">Read the story</a>')
     tous = (f'<a href="{C}#films">Voir les douze films</a>', f'<a href="{C}#films">Watch the twelve films</a>')
     for fr, en in (lire, tous) if page == M else (lire,):
-        ajoute(f"<strong>{tf}</strong> {cf} <em>{NOTE_FR}</em> {fr}", f"<strong>{te}</strong> {ce} <em>{NOTE_EN}</em> {en}")
+        ajoute(f"<strong>{tf}</strong> {cf} {fr}", f"<strong>{te}</strong> {ce} {en}")
     figures[k] = figure(k, tf, cf, lire[0])
     plan[k] = f' <a href="#film-{k}">{tf}</a>\n'
     if page != M: continue
@@ -133,7 +132,7 @@ def entre(s, nom, contenu):
 ordre = [k for k in ORDRE if k in figures]
 pages[C] = entre(pages[C], "films", "".join(figures[k] for k in ordre))
 pages[C] = entre(pages[C], "plan-films", "".join(plan[k] for k in ordre))
-TAG = '<script src="assets/films.js?v=20261231b" defer></script>\n'
+TAG = '<script src="assets/films.js?v=20261231c" defer></script>\n'
 for p, s in pages.items():
     s = re.sub(r'<script src="assets/films\.js[^\n]*\n', '', s)
     if TAG not in s:
