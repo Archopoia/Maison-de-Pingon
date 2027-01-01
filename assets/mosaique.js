@@ -4,7 +4,7 @@
       trois secondes et s'efface. Un geste, à tout moment, fait entrer dans le site. Une fois par visite.
    2. En pleine page, d'un clic sur la frise : la molette ou le doigt font avancer le mur, chaque case ouvre son film. */
 (function () {
-  const V = "?v=4", F = "assets/films/", KEY = "pingon:accueil";
+  const V = "?v=5", F = "assets/films/", KEY = "pingon:accueil";
   let en = false, T;
   // Ce fichier passe avant i18n.js : la langue se lit au moment d'ouvrir.
   const langue = () => {
@@ -54,7 +54,7 @@
           const i = new Image();
           i.onload = () => { v.poster = i.src; la(); };
           i.onerror = la;
-          i.src = F + k + ".jpg?v=4";
+          i.src = F + k + ".jpg?v=5";
         };
         t.la = false;
         v.removeAttribute("poster");
@@ -257,14 +257,14 @@
       const fig = el("figure", "film mosaique-solo");
       const film = el("video");
       film.playsInline = true;
-      film.poster = F + k + ".jpg?v=4";
+      film.poster = F + k + ".jpg?v=5";
       const src = el("source");
-      src.src = F + k + ".mp4?v=4";
+      src.src = F + k + ".mp4?v=5";
       src.type = "video/mp4";
       const tr = el("track");
       tr.kind = "subtitles";
       tr.srclang = en ? "en" : "fr";
-      tr.src = F + k + "." + tr.srclang + ".vtt?v=4";
+      tr.src = F + k + "." + tr.srclang + ".vtt?v=5";
       film.append(src, tr);
       const cap = el("figcaption");
       const read = el("a", "", T.read);

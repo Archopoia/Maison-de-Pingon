@@ -118,6 +118,7 @@ Dix-neuf planches nouvelles. `siecles`, `henry`, `chemin`, `testament` et `cheva
 | `maison-forte` | le chantier, la maison, la plaque de 1560 | `louis-ier` |
 | `gaspard`, `roi-lyon` | le portrait de Dupra, 1774 ; la réunion de 1790 ; la fuite du 16 décembre | `gaspard-chanoine-lyon` |
 | `particule` | l'abbé à Aranc, aux registres, au tribunal de Belley, le 9 mai 1906 | `jean-julien` |
+| `jean-antoine` | la chapelle Saint-Michel ; le contrat de 1644 devant Rivat ; le recteur de 1661 et ses fils. Les métiers ne sont dits que dans la fiche | `jean-antoine-pingon`, `claude-francois-pingon-1655` |
 | `jardin-rene` (nouveau) | le compte du roi René, 26 février 1448 : « maistre Jehan de Pigon, pour son jardrin », soixante florins ; l'identité avec l'archiviste de la reine Yolande est très vraisemblable, et dite ainsi | `jean-pingon-aix-1418` (Lecoy de la Marche, 1873, n° 347) |
 
 Retouché à la main (`scripts/films/crayon/corrige.py`) : fleurs de lis de quatre dessins ; la haute coupole de Turin et la basilique de Lyon, bâties au XIXe siècle, ôtées des scènes de 1774 et de 1790.

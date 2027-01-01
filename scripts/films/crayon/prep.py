@@ -21,7 +21,7 @@ def align(b,a):
     s=np.hypot(M[0,0],M[1,0]);n=int(i.sum())
     if n<28 or abs(s-1)>.05 or np.abs(M[:,2]).max()>45:return b,(n,round(float(s),3),M[:,2].round(1).tolist(),'NON')
     return cv2.warpAffine(b,M,(b.shape[1],b.shape[0]),flags=cv2.INTER_CUBIC,borderValue=P.tolist()),(n,round(float(s),3),M[:,2].round(1).tolist())
-for n in'abA abB foA foB roA roB voA voB pyB phA phB duA duB plA plB pyA py2 coA coB arA arB grA grB tu heB chA chB teA teB rhA rhB auA jaA csA csB guA guB mfB paB gaA gaB beA beB'.split():
+for n in'abA abB foA foB roA roB voA voB pyB phA phB duA duB plA plB pyA py2 coA coB arA arB grA grB tu heB chA chB teA teB rhA rhB auA jaA csA csB guA guB mfB paB gaA gaB beA beB jnA'.split():
     s=cv2.imread('foA_fix.png' if n=='foA' else f'planches/{n}.jpg')[:,:,:3];q=[norm(s[y:y+512,x:x+768]) for y in(0,512) for x in(0,768)]
     for a,b in((0,1),(2,3)):
         if n in('roB','voB','duA','pyB') and a==0 or n=='tu' and a==2:continue

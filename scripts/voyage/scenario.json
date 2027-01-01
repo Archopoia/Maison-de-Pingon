@@ -2353,7 +2353,7 @@
    "name": "Jean-Antoine de Pingon",
    "age": "jeune",
    "sex": "m",
-   "dress": "village tailor: grey-blue jacket, white shirt, thimble, shears on a cord, wool stockings",
+   "dress": "sober Sunday clothes: dark blue doublet, short cloak, broad white linen collar",
    "mount": "pied"
   },
   "others": [
@@ -2374,20 +2374,20 @@
     "role": "blots the marriage contract"
    }
   ],
-  "action": "Jean-Antoine puts down his shears, signs, and sets off up the path hand in hand with Anne.",
-  "set": "A hillside village above the Ain valley, early summer, hayfields, the plateau of Aranc in the distance.",
+  "action": "Jean-Antoine signs the contract, then walks with Anne towards the chapel on the hill.",
+  "set": "A hillside village above the Ain valley, early summer, hayfields, the plateau of Aranc and its small chapel.",
   "travel": "West again from the lake to the Bugey, down lanes of walnut trees.",
   "lines": [
    {
-    "fr": "Jean-Antoine, d’Aranc, épouse Anne Morrier. Il est tailleur et laboureur.",
-    "en": "Jean-Antoine, of Aranc, marries Anne Morrier. He is a tailor and ploughman."
+    "fr": "Jean-Antoine, d’Aranc, épouse Anne Morrier, par contrat devant le notaire Rivat.",
+    "en": "Jean-Antoine, of Aranc, marries Anne Morrier, by contract before the notary Rivat."
    },
    {
-    "fr": "Avec lui s’ouvre la lignée que suivent les registres, jusqu’à nous.",
-    "en": "With him opens the line the registers follow, down to us."
+    "fr": "Il sera recteur de la chapelle Saint-Michel, fondée par des aïeux Pingon.",
+    "en": "He will be rector of the chapel of Saint-Michel, founded by Pingon forebears."
    }
   ],
-  "source": "scripts/films/crayon/recits_b.py : jean-antoine ; data/family.json : jean-antoine-pingon",
+  "source": "scripts/films/crayon/recits_b.py : jean-antoine ; data/family.json : jean-antoine-pingon ; monographie.html#aranc-living (visite du 30 août 1655, recteur en 1661)",
   "certainty": "sûr"
  },
  {

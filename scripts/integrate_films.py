@@ -200,10 +200,10 @@ GROUPES = [
 def figure(k, title, cap, suite, ancre=True):
     f = f"assets/films/{k}"
     return (f' <!-- film:{k} -->\n <figure class="film"{ancre and f' id="film-{k}"' or ""}>\n'
-            f' <video controls muted loop playsinline preload="none" width="1280" height="720" data-poster="{f}.jpg?v=4" aria-label="{re.sub("<[^>]+>", "", title)}">'
-            f'<source src="{f}.mp4?v=4" type="video/mp4" />'
-            f'<track kind="subtitles" srclang="fr" label="Français" src="{f}.fr.vtt?v=4" />'
-            f'<track kind="subtitles" srclang="en" label="English" src="{f}.en.vtt?v=4" /></video>\n'
+            f' <video controls muted loop playsinline preload="none" width="1280" height="720" data-poster="{f}.jpg?v=5" aria-label="{re.sub("<[^>]+>", "", title)}">'
+            f'<source src="{f}.mp4?v=5" type="video/mp4" />'
+            f'<track kind="subtitles" srclang="fr" label="Français" src="{f}.fr.vtt?v=5" />'
+            f'<track kind="subtitles" srclang="en" label="English" src="{f}.en.vtt?v=5" /></video>\n'
             f' <figcaption><strong>{title}</strong> {cap} {suite}</figcaption>\n </figure>\n')
 
 pages = {p: (ROOT / p).read_text() for p in (M, C)}
@@ -315,13 +315,13 @@ for q in ROOT.glob("*.html"):
         t = q.read_text()
         u = re.sub(r'assets/site\.css\?v=[\w-]+"', 'assets/site.css?v=20270101"', t)
         if u != t: q.write_text(u)
-MOSA = '<script src="assets/mosaique.js?v=4"></script>\n'  # tout de suite après <body> : l'accueil passe avant la page
+MOSA = '<script src="assets/mosaique.js?v=5"></script>\n'  # tout de suite après <body> : l'accueil passe avant la page
 for q in ROOT.glob("*.html"):
     t = q.read_text()
     if '<div class="frise"' not in t: continue
     u = re.sub(r'<script src="assets/mosaique\.js[^\n]*\n', "", t)
     u = re.sub(r"<body[^>]*>\n", lambda m: m[0] + MOSA, u, count=1)
-    u = re.sub(r'data-frise="\d+"', 'data-frise="6"', u)
+    u = re.sub(r'data-frise="\d+"', 'data-frise="7"', u)
     u = re.sub(r"assets/frise\.js\?v=\d+", "assets/frise.js?v=4", u)
     assert MOSA in u, q.name
     q.write_text(u)

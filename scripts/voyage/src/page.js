@@ -4,7 +4,7 @@ import { Genealogie } from './genealogie.js';
 import { Carte } from './carte.js';
 import { annee, TEXTES, TITRE } from './monde.js';
 const en = window.PingonLang?.lang === 'en', L = en ? 1 : 0, $ = s => document.querySelector(s), corps = document.body;
-const cv = $('#toile'), an = $('#an'), lieu = $('#lieu'), ligne = $('#ligne'), BASE = 'assets/voyage/', V = '?v=1';
+const cv = $('#toile'), an = $('#an'), lieu = $('#lieu'), ligne = $('#ligne'), BASE = 'assets/voyage/', V = '?v=2';
 const calme = matchMedia('(prefers-reduced-motion: reduce)').matches, borne = (a, b, x) => Math.min(b, Math.max(a, x));
 const K = 90; // points de molette ou de doigt pour une seconde de voyage
 let v, t = 0, but = 0, main = -1e4, dernier = 0, tt = 0, fini = false, vu = false;
