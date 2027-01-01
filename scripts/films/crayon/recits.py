@@ -73,6 +73,7 @@ def dessin(v,i,dur,go):
     e=(cx-.5)*.5+(.045 if i%2 else -.045);z=1.13 if tetes else 1.1
     return Scene(Pose(nom),dur,go,fx=tuple(fx),over=ov,mist=.22,cam=CM(.5-e*.4,.335,1,.5+e,.31,z) if i%3 else CM(.5+e,.31,z,.5-e*.3,.335,1))
 def anime(n,dur,go):
+    if n in FF.N:return FF.V(n,dur,go)
     F=lambda a,b,m,k,d,**o:Scene(Pose(a,b,m,k,d),dur,go,**o)
     ride=lambda put,t,c:put('rider',-.12+t*1.7/dur,.41+.012*math.sin(t*13),.33,frame=t*8.5)
     duo=lambda put,t,c:put('duo',.02+t*.125,.475-abs(math.sin(t*6.3))*.006,.44,ang=math.sin(t*6.3)*.012)

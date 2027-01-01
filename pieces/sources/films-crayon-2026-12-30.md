@@ -101,9 +101,30 @@ Chaque légende dit ce que porte la notice des personnes nommées ; les sources 
 | `armes` | D’azur à la fasce d’or | `magdeleine-aix-1566` |
 | `lieux-nom` | Les montagnes qui portent le nom | les lieux |
 
+## Redessinés le 1er janvier 2027
+
+Dix-neuf planches nouvelles. `siecles`, `henry`, `chemin`, `testament` et `chevaliers` ne reprennent plus les personnages immobiles de la frise : chaque scène a ses deux dessins, avant et après le geste. `henry` garde la scène de Chieri de la frise. Huit récits reçoivent aussi leurs propres dessins.
+
+| Film | Ce que montrent les nouveaux dessins | Source (fiche) |
+|------|------|------|
+| `henry` | le contrat du 23 juillet 1239 ; les cinq enfants ; le testament d'octobre 1253 | `henry-aix-1225`, `artaude-fille-henry` |
+| `chemin` | la reconnaissance du 23 juillet 1332 ; l'achat du 9 janvier 1337 ; Guillaume en Bohême ; Pierre venu de Provence à la cour de Savoie | `bermond-aix-1332`, `alaface-veuve-bermond`, `guillaume-pingon`, `pierre-damoiseau` |
+| `testament` | le testament de 1424 ; la donation de 1457 à Michel, chapelain ; Pierre, secrétaire ducal ; la maison-forte | `francois-1424`, `michel-chapelain-1457`, `pierre-secretaire`, `louis-ier` |
+| `chevaliers` | Amad devant Rhodes ; le départ d'Antoine pour Pavie ; Antoine reçu à Malte ; le capitaine de galères | `amad-rhodes-1463`, `antoine-pavie`, `antoine-malte-1549`, `marie-hyacinthe-malte` |
+| `siecles`, `lac` | les sept d'aujourd'hui, de dos, tous à la même taille | `anne-pierre`, `julia-pierre`, `pierre-1992`, `laureline`, `louis-jean`, `charles-jean`, `hugues` |
+| `franchises` | le choix du syndic ; Charles d'Anjou et Béatrix ; la charte ; le péage de 1289 | `pierre-consul-aix-1255` |
+| `chancelier` | le Thoronet (Nostredame) ; la Bohême ; le sceau : tradition, dite comme telle | `guillaume-pingon` |
+| `edouard` | Antoine à Pavie, sa tombe à La Motte | `antoine-pavie` |
+| `maison-forte` | le chantier, la maison, la plaque de 1560 | `louis-ier` |
+| `gaspard`, `roi-lyon` | le portrait de Dupra, 1774 ; la réunion de 1790 ; la fuite du 16 décembre | `gaspard-chanoine-lyon` |
+| `particule` | l'abbé à Aranc, aux registres, au tribunal de Belley, le 9 mai 1906 | `jean-julien` |
+| `jardin-rene` (nouveau) | le compte du roi René, 26 février 1448 : « maistre Jehan de Pigon, pour son jardrin », soixante florins ; l'identité avec l'archiviste de la reine Yolande est très vraisemblable, et dite ainsi | `jean-pingon-aix-1418` (Lecoy de la Marche, 1873, n° 347) |
+
+Retouché à la main (`scripts/films/crayon/corrige.py`) : fleurs de lis de quatre dessins ; la haute coupole de Turin et la basilique de Lyon, bâties au XIXe siècle, ôtées des scènes de 1774 et de 1790.
+
 ## Fabrication
 
-`siecles`, `henry`, `chemin`, `testament` et `chevaliers` reprennent les dessins de la frise (`scripts/films/crayon/vues.py`) et la planche `heA`.
+`vues.py` garde les anciennes cases tirées de la frise.
 
 Manière voulue : *L'homme qui plantait des arbres* de Frédéric Back (1987), crayon de couleur sur acétate dépoli. Les dessins sont générés (Figma ; Canva pour `artaude`), puis animés par programme : `scripts/films/crayon/` et, pour `artaude`, `scripts/films/anime/`. Mode d'emploi : `scripts/films/crayon/LISEZMOI.md`. Musique originale et synthétique : `scripts/films/music.py`.
 

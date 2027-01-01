@@ -1,4 +1,6 @@
-# Planches des films de l’Histoire, à dessiner
+# Planches des films de l’Histoire
+
+**Dessinées le 1er janvier 2027** : `heB`, `chA`, `chB`, `teA`, `teB`, `rhA`, `rhB`, `auA`, `jaA`, `csA`, `csB`, `guA`, `guB`, `mfB`, `paB`, `gaA`, `gaB`, `beA`, `beB`. Elles servent à quatorze films : `siecles`, `henry`, `chemin`, `testament`, `chevaliers`, `franchises`, `chancelier`, `edouard`, `maison-forte`, `gaspard`, `roi-lyon`, `particule`, `lac` et `jardin-rene`, qui est nouveau. Plusieurs demandes ci-dessous ont été changées au moment de dessiner, pour ne montrer que ce que disent les notices : Alaface et ses fils en 1337, l’arrivée à la cour de Savoie, la chapelle d’Aranc en 1457, le péage d’Aix en 1289, le portrait de Dupra en 1774, la réunion de Lyon en 1790. Le texte ci-dessous reste comme mémoire du projet.
 
 Cinq films tirés de la frise couvrent déjà ces récits : `siecles`, `henry`, `chemin`, `testament`, `chevaliers`. Les planches ci-dessous servent à les redessiner ou à en ajouter.
 

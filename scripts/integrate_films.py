@@ -85,9 +85,9 @@ FILMS = [
   f"{T('henry-aix-1225','Henry')} at Aix in 1225, {T('francois-1424','François')} at Aranc in 1424, {T('emmanuel-philibert','Emmanuel-Philibert')} at Turin, {T('hiacynthe-sallenoves','Hyacinthe')} and Voltaire’s letter in 1761, the wedding at Aranc in 1789, then today’s generation."),
  ("henry", M, '<p>La maison naît à Aix. La généalogie conservée',
   "Henry d’Aix et les siens, 1225–1295",
-  f"{T('henry-aix-1225','Henry')}, chevalier et citoyen d’Aix en 1225, épouse Catherine d’Oraison par contrat du 23 juillet 1239. Ils ont quatre fils et une fille, {T('artaude-fille-henry','Artaude')}. {T('jacques-pingon-chieri-1275','Jacques')} s’établit à Chieri, en Piémont ; {T('jean-1295','Jean')}, petit-fils d’Henry, tient ses lettres de 1295.",
+  f"{T('henry-aix-1225','Henry')}, chevalier et citoyen d’Aix en 1225, épouse Catherine d’Oraison par contrat du 23 juillet 1239. Ils ont quatre fils et une fille, {T('artaude-fille-henry','Artaude')}. Henry fait son testament en octobre 1253. {T('jacques-pingon-chieri-1275','Jacques')} s’établit à Chieri, en Piémont ; {T('jean-1295','Jean')}, petit-fils d’Henry, tient ses lettres de 1295.",
   "Henry of Aix and his family, 1225–1295",
-  f"{T('henry-aix-1225','Henry')}, knight and citizen of Aix in 1225, marries Catherine d’Oraison by contract of 23 July 1239. They have four sons and a daughter, {T('artaude-fille-henry','Artaude')}. {T('jacques-pingon-chieri-1275','Jacques')} settles at Chieri, in Piedmont; {T('jean-1295','Jean')}, Henry’s grandson, holds his letters of 1295."),
+  f"{T('henry-aix-1225','Henry')}, knight and citizen of Aix in 1225, marries Catherine d’Oraison by contract of 23 July 1239. They have four sons and a daughter, {T('artaude-fille-henry','Artaude')}. Henry makes his will in October 1253. {T('jacques-pingon-chieri-1275','Jacques')} settles at Chieri, in Piedmont; {T('jean-1295','Jean')}, Henry’s grandson, holds his letters of 1295."),
  ("chemin", M, '<p><a href="arbre.html#jean-1295">Jean</a> tient des lettres de 1295',
   "D’Aix à la cour de Savoie, au XIV<sup>e</sup> siècle",
   f"{T('bermond-aix-1332','Bermond')} reçoit la reconnaissance d’un fief le 23 juillet 1332. Ses fils {T('louis-fils-bermond','Louis')} et {T('peyret-fils-bermond','Peyret')}, par leur mère Alaface, achètent un bien le 9 janvier 1337. La maison fait de {T('guillaume-pingon','Guillaume')} un chancelier du roi de Bohême. {T('pierre-damoiseau','Pierre')}, dit un arbre de la famille, est « venu de Provence en la Cour de Savoye ».",
@@ -95,9 +95,9 @@ FILMS = [
   f"{T('bermond-aix-1332','Bermond')} receives the acknowledgement of a fief on 23 July 1332. His sons {T('louis-fils-bermond','Louis')} and {T('peyret-fils-bermond','Peyret')}, through their mother Alaface, buy a property on 9 January 1337. The family makes {T('guillaume-pingon','Guillaume')} a chancellor to the king of Bohemia. {T('pierre-damoiseau','Pierre')}, says one family tree, “came from Provence to the court of Savoy”."),
  ("testament", M, '<p>En 1424, noble François de Pingon, d’Aranc, fils du damoiseau',
   "D’Aranc à la maison-forte de Pingon, 1424–1480",
-  f"En 1424, {T('francois-1424','François')} dicte son testament et fait de son fils {T('antoine-fils-francois','Antoine')} son héritier. Son neveu {T('pierre-secretaire','Pierre')} est secrétaire des ducs de Savoie. Vers 1480, {T('louis-ier','Louis')}, fils de Pierre, bâtit à La Motte la maison-forte de Pingon.",
+  f"En 1424, {T('francois-1424','François')} dicte son testament et fait de son fils {T('antoine-fils-francois','Antoine')} son héritier. Son neveu {T('pierre-secretaire','Pierre')}, secrétaire des ducs de Savoie, fait une donation à {T('michel-chapelain-1457','Michel')}, chapelain d’Aranc, en 1457. Vers 1480, {T('louis-ier','Louis')}, fils de Pierre, bâtit à La Motte la maison-forte de Pingon.",
   "From Aranc to the fortified house of Pingon, 1424–1480",
-  f"In 1424, {T('francois-1424','François')} dictates his will and makes his son {T('antoine-fils-francois','Antoine')} his heir. His nephew {T('pierre-secretaire','Pierre')} is secretary to the dukes of Savoy. About 1480, {T('louis-ier','Louis')}, Pierre’s son, builds the fortified house of Pingon at La Motte."),
+  f"In 1424, {T('francois-1424','François')} dictates his will and makes his son {T('antoine-fils-francois','Antoine')} his heir. His nephew {T('pierre-secretaire','Pierre')}, secretary to the dukes of Savoy, makes a gift to {T('michel-chapelain-1457','Michel')}, chaplain of Aranc, in 1457. About 1480, {T('louis-ier','Louis')}, Pierre’s son, builds the fortified house of Pingon at La Motte."),
  ("chevaliers", M, '<p>Antoine, petit-fils de Louis I<sup>er</sup>, entre à Malte',
   "Rhodes, Pavie et Malte",
   f"D’après le mémoire de Cusy, {T('amad-rhodes-1463','Amad')}, chevalier de Rhodes, meurt dans l’île en 1463, et le jeune {T('antoine-pavie','Antoine')} part à la guerre de Pavie. Un autre {T('antoine-malte-1549','Antoine')} est chevalier de Malte en 1549. Au XVIII<sup>e</sup> siècle, {T('marie-hyacinthe-malte','François-Marie-Hyacinthe')} sert l’ordre comme capitaine de galères.",
@@ -134,7 +134,7 @@ SIECLES = [
  ("ouverture", "D’un siècle à l’autre", "From century to century", "siecles armes lieux-nom"),
  ("xiii", "XIII<sup>e</sup> siècle", "13th century", "henry artaude fils-henry franchises vaud"),
  ("xiv", "XIV<sup>e</sup> siècle", "14th century", "saint-paul chemin blacas chancelier nazaret"),
- ("xv", "XV<sup>e</sup> siècle", "15th century", "fils-damoiseau yolande testament notaires lyobard trois-soeurs sion symond missel neuf-enfants maison-forte chambellan"),
+ ("xv", "XV<sup>e</sup> siècle", "15th century", "fils-damoiseau yolande jardin-rene testament notaires lyobard trois-soeurs sion symond missel neuf-enfants maison-forte chambellan"),
  ("xvi", "XVI<sup>e</sup> siècle", "16th century", "edouard louis-deux chevaliers soeurs antoine-malte monsu philibert achat-cusy luyrieu filles-turin fin-provence nantua lettre-pere quinze-articles bologne lettre-amour quatre-freres cloche-thonon duel"),
  ("xvii", "XVII<sup>e</sup> siècle", "17th century", "sales antoine-louis jumeaux trois-freres plume clouterie moutiers jardin ursulines visitandines jean-antoine foire visite abeilles registres rhin prangin passeport heritage-malte branches-reunies"),
  ("xviii", "XVIII<sup>e</sup> siècle", "18th century", "dole rougemont corlier recteurs mollie alexis marechal metz rousseau semoir voltaire ferney gaspard givors arret reconnus pyroscaphe deux-sous aranc roi-lyon noel revolution guillotin communion aumone"),
@@ -145,7 +145,7 @@ SIECLES = [
 GROUPES = [
  (M, '<p>Du vivant d’Henry, les chartes', "fils-henry franchises"),
  (M, '<p>Les écritures de la maison font de', "vaud chancelier blacas nazaret"),
- (M, '<p>En 1614, Nostredame consacre', "yolande fin-provence"),
+ (M, '<p>En 1614, Nostredame consacre', "yolande jardin-rene fin-provence"),
  (M, '<p>Le 7 décembre 1307, jeudi avant', "saint-paul"),
  (M, '<p>Le même fonds conserve la vente du 26 janvier 1635', "fils-damoiseau lyobard trois-soeurs"),
  (M, '<p>Deux Antoine vivent ainsi', "notaires sion symond"),
@@ -200,10 +200,10 @@ GROUPES = [
 def figure(k, title, cap, suite, ancre=True):
     f = f"assets/films/{k}"
     return (f' <!-- film:{k} -->\n <figure class="film"{ancre and f' id="film-{k}"' or ""}>\n'
-            f' <video controls muted loop playsinline preload="none" width="1280" height="720" data-poster="{f}.jpg?v=3" aria-label="{re.sub("<[^>]+>", "", title)}">'
-            f'<source src="{f}.mp4?v=3" type="video/mp4" />'
-            f'<track kind="subtitles" srclang="fr" label="Français" src="{f}.fr.vtt?v=3" />'
-            f'<track kind="subtitles" srclang="en" label="English" src="{f}.en.vtt?v=3" /></video>\n'
+            f' <video controls muted loop playsinline preload="none" width="1280" height="720" data-poster="{f}.jpg?v=4" aria-label="{re.sub("<[^>]+>", "", title)}">'
+            f'<source src="{f}.mp4?v=4" type="video/mp4" />'
+            f'<track kind="subtitles" srclang="fr" label="Français" src="{f}.fr.vtt?v=4" />'
+            f'<track kind="subtitles" srclang="en" label="English" src="{f}.en.vtt?v=4" /></video>\n'
             f' <figcaption><strong>{title}</strong> {cap} {suite}</figcaption>\n </figure>\n')
 
 pages = {p: (ROOT / p).read_text() for p in (M, C)}
@@ -308,14 +308,14 @@ for p, s in pages.items():
     if TAG not in s:
         at = s.index('<script src="assets/site-ux.js" defer></script>')
         s = s[:at] + TAG + s[at:]
-    s = re.sub(r'assets/site\.css(\?v=[\w-]+)?"', 'assets/site.css?v=20261231-biblio"', s)
+    s = re.sub(r'assets/site\.css(\?v=[\w-]+)?"', 'assets/site.css?v=20270101"', s)
     (ROOT / p).write_text(s)
 for q in ROOT.glob("*.html"):
     if q.name not in pages:
         t = q.read_text()
-        u = re.sub(r'assets/site\.css\?v=[\w-]+"', 'assets/site.css?v=20261231-biblio"', t)
+        u = re.sub(r'assets/site\.css\?v=[\w-]+"', 'assets/site.css?v=20270101"', t)
         if u != t: q.write_text(u)
-MOSA = '<script src="assets/mosaique.js?v=3"></script>\n'  # tout de suite après <body> : l'accueil passe avant la page
+MOSA = '<script src="assets/mosaique.js?v=4"></script>\n'  # tout de suite après <body> : l'accueil passe avant la page
 for q in ROOT.glob("*.html"):
     t = q.read_text()
     if '<div class="frise"' not in t: continue
