@@ -178,36 +178,47 @@ function tenir(am, J, t) {
   if (t.t === 'baton') baton(am, pt(-1.05), pt(.45), .014, c, os);
   if (t.t === 'epee') { baton(am, pt(.05), pt(.88), .017, col('#b9c0c8'), os, .006, 4); baton(am, pt(-.09), pt(.05), .013, c, os); baton(am, pt(.05, -.1), pt(.05, .1), .011, col('#c9a24a'), os); }
   if (t.t === 'rouleau') baton(am, pt(-.12), pt(.14), .02, col('#efe3c4'), os, .02, 9, TR.peau);
-  if (t.t === 'plan' && t.face) {
-    // plan présenté de face, tenu par le bord intérieur
-    const ob = () => [[19, 1]], P = [], F = [], tilt = .10;
-    const v = (a, b, z = .06) => [x * (a * Math.cos(tilt) - b * Math.sin(tilt)), a * Math.sin(tilt) + b * Math.cos(tilt), z];
-    for (const z of [.055, .067]) for (const [a,b] of [[-.06,-.25],[.60,-.25],[.60,.35],[-.06,.35]]) P.push(v(a,b,z));
-    F.push([0,1,2],[0,2,3],[4,6,5],[4,7,6],[0,4,5],[0,5,1],[1,5,6],[1,6,2],[2,6,7],[2,7,3],[3,7,4],[3,4,0]);
-    if (x < 0) for (const f of F) f.reverse();
-    am.piece(P,F,col(t.c || '#f7f1de'),TR.peau,ob);
-    const trait = (a,b) => { const A=v(...a,.071),B=v(...b,.071),dx=B[0]-A[0],dy=B[1]-A[1],l=Math.hypot(dx,dy),nx=-dy/l*.005,ny=dx/l*.005; const Q=[[A[0]-nx,A[1]-ny,A[2]],[B[0]-nx,B[1]-ny,B[2]],[B[0]+nx,B[1]+ny,B[2]],[A[0]+nx,A[1]+ny,A[2]]]; am.piece(Q,x>0?[[0,1,2],[0,2,3]]:[[0,2,1],[0,3,2]],col('#6f7d82'),TR.peau,ob); };
-    const rect=(a,b,c,d)=> { trait([a,b],[c,b]);trait([c,b],[c,d]);trait([c,d],[a,d]);trait([a,d],[a,b]); };
-    rect(.04,-.17,.50,.27); trait([.25,-.17],[.25,.08]); trait([.25,.17],[.25,.27]); trait([.25,.02],[.50,.02]); trait([.04,-.02],[.16,-.02]);
+  if (t.cote && (t.t === 'plan' || t.t === 'livre')) {
+    // objets portés naturellement sur le côté
+    const ob = () => [[19, 1]];
+    const tube = (A, B, R, couleur, bout) => {
+      A = new V3(...A); B = new V3(...B);
+      baton(am, A.toArray(), B.toArray(), R, col(couleur), ob, R, 14, TR.peau);
+      const d = B.clone().sub(A).normalize(), u = new V3(0, 1, 0).cross(d).normalize(), w = d.clone().cross(u);
+      for (const [C, sens] of [[A, -1], [B, 1]]) for (const [rad, couleur2, dec] of [[R, couleur, 0], [R * .62, bout, .002]]) {
+        const c = C.clone().addScaledVector(d, sens * dec), P = [c.toArray()], F = [];
+        for (let i = 0; i < 14; i++) { const a = i / 14 * Math.PI * 2; P.push(c.clone().addScaledVector(u, Math.cos(a) * rad).addScaledVector(w, Math.sin(a) * rad).toArray()); }
+        for (let i = 0; i < 14; i++) { const j = (i + 1) % 14; F.push([0, i + 1, j + 1], [0, j + 1, i + 1]); }
+        am.piece(P, F, col(couleur2), TR.peau, ob);
+      }
+    };
+    if (t.t === 'plan') {
+      // deux plans roulés, tenus sous le bras et dépassant vers l'arrière
+      const A = new V3(x * -.02, .43, .18), B = new V3(x * .19, -.34, -.30);
+      const at = k => A.clone().lerp(B, k);
+      for (const [dx, dz, R, k0, k1] of [[0, 0, .052, 0, 1], [.065, .025, .040, .10, .91]]) {
+        const o = new V3(x * dx, 0, dz);
+        tube(at(k0).add(o).toArray(), at(k1).add(o).toArray(), R, t.c || '#f4ecd6', '#8d8068');
+        tube(at(.43).add(o).toArray(), at(.49).add(o).toArray(), R + .006, '#9b7954', '#9b7954');
+      }
+    } else {
+      // livre fermé, tenu dans la main baissée le long du corps
+      // le livre est légèrement tourné pour montrer sa couverture et ses pages
+      const boite = (a0,b0,a1,b1,z0,z1,c) => {
+        const P=[],F=[[0,1,2],[0,2,3],[4,6,5],[4,7,6],[0,4,5],[0,5,1],[1,5,6],[1,6,2],[2,6,7],[2,7,3],[3,7,4],[3,4,0]];
+        const tr = (a,b,z) => [x * ((a + .01) * .80 - (z) * .60 + .02), b, (a + .01) * .60 + z * .80 - .06];
+        for(const z of [z0,z1]) for(const [a,b] of [[a0,b0],[a1,b0],[a1,b1],[a0,b1]]) P.push(tr(a,b,z));
+        if(x<0) for(const f of F) f.reverse();
+        am.piece(P,F,col(c),TR.peau,ob);
+      };
+      boite(-.02,-.31,.24,.01,-.035,-.020,t.c || '#7a4a32');
+      boite(.00,-.295,.225,-.005,-.020,.020,'#f4ecd6');
+      boite(-.02,-.31,.24,.01,.020,.035,t.c || '#7a4a32');
+      boite(-.025,-.31,.005,.01,-.035,.035,'#603a29');
+    }
     return;
   }
   if (t.t === 'plan') { const q = .006, w = .34, l = .62, P = [], F = []; for (const m of [-q, q]) for (const [a, b] of [[-w, -.10], [w, -.10], [w, l - .10], [-w, l - .10]]) P.push(pt(a, b, .04 + m)); F.push([0, 1, 2], [0, 2, 3], [4, 6, 5], [4, 7, 6], [0, 4, 5], [0, 5, 1], [1, 5, 6], [1, 6, 2], [2, 6, 7], [2, 7, 3], [3, 7, 4], [3, 4, 0]); am.piece(P, F, col(t.c || '#f7f1de'), TR.peau, os); }
-  if (t.t === 'livre' && t.face) {
-    const ob = () => [[19, 1]], P = [], F = [];
-    const v = (a, b, z = 0) => [x * (a * .985 - b * .174), a * .174 + b * .985, z];
-    const boite = (a0,b0,a1,b1,z0,z1,c) => {
-      const P=[],F=[[0,1,2],[0,2,3],[4,6,5],[4,7,6],[0,4,5],[0,5,1],[1,5,6],[1,6,2],[2,6,7],[2,7,3],[3,7,4],[3,4,0]];
-      for(const z of [z0,z1]) for(const [a,b] of [[a0,b0],[a1,b0],[a1,b1],[a0,b1]]) P.push(v(a,b,z));
-      if(x<0) for(const f of F) f.reverse();
-      am.piece(P,F,col(c),TR.peau,ob);
-    };
-    boite(-.04,-.06,.30,.34,.06,.075,'#7a4a32');
-    boite(-.02,-.045,.285,.325,.075,.10,'#f4ecd6');
-    boite(-.04,-.06,.30,.34,.10,.12,'#8a5336');
-    boite(.13,.02,.145,.26,.12,.124,'#e0c99c');
-    boite(.065,.155,.21,.17,.12,.124,'#e0c99c');
-    return;
-  }
   if (t.t === 'feuille' || t.t === 'livre') { const q = t.t === 'livre' ? (t.grand ? .02 : .012) : .001, w = t.grand ? .16 : .10, l = t.grand ? .34 : .24, P = [], F = []; for (const m of [-q, q]) for (const [a, b] of [[-w, -.04], [w, -.04], [w, l - .04], [-w, l - .04]]) P.push(pt(a, b, .015 + m)); F.push([0, 1, 2], [0, 2, 3], [4, 6, 5], [4, 7, 6], [0, 4, 5], [0, 5, 1], [1, 5, 6], [1, 6, 2], [2, 6, 7], [2, 7, 3], [3, 7, 4], [3, 4, 0]); am.piece(P, F, col(t.c || (t.t === 'livre' ? '#7a3f34' : '#f6efdc')), TR.peau, os); }
   if (t.t === 'plume') baton(am, pt(-.03), pt(t.grand ? .34 : .17, t.grand ? -.08 : -.05), t.grand ? .008 : .004, col('#f4f0e6'), os, t.grand ? .028 : .014, 5, TR.peau);
   if (t.t === 'beche') { baton(am, pt(-.75), pt(.35), .014, c, os); const P = [pt(-.75, -.09), pt(-.75, .09), pt(-1.02, .07), pt(-1.02, -.07)]; am.piece(P, [[0, 1, 2], [0, 2, 3]], col('#8b8f94'), TR.objet, os); }

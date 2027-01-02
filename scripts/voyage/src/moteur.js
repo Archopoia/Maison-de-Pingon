@@ -48,8 +48,8 @@ void main(){float nt=1.;if(encre<.995){nt=encre*1.25-fb(vW.xy*vec2(.5,.7)+vW.z*.
 #ifndef PEAU
  vec3 an=abs(n);vec2 hc=an.y>.62?vec2(vW.x,vW.z*.45):an.x>an.z?vec2(vW.z,vW.y):vec2(vW.x,vW.y);
  float px=max(length(fwidth(hc)),1e-5)*2.1;float lo=log2(px),li=floor(lo),lf=lo-li;float dk=clamp(length(r-papier)*1.15+.10,0.,1.);
- float ha=0.;for(int i=0;i<2;i++){float e=exp2(li+float(i));vec2 q=mat2(.61,-.79,.79,.61)*hc/e;q.x+=fb(q*.03+3.)*5.;float a=vn(vec2(q.x,q.y*.055)+float(i)*17.)*.72+vn(vec2(q.x*2.1,q.y*.09)+9.)*.28;ha+=a*(i==0?1.-lf:lf);}
- float pg=smoothstep(.78-dk*.75,1.02-dk*.55,ha+.12);
+ float ha=0.;for(int i=0;i<2;i++){float niv=li+float(i),e=exp2(niv),decal=mod(niv,2.)<.5?0.:17.;vec2 q=mat2(.61,-.79,.79,.61)*hc/e;q.x+=fb(q*.03+3.)*5.;float a=vn(vec2(q.x,q.y*.055)+decal)*.78+vn(vec2(q.x*2.1,q.y*.09)+9.+decal)*.22;float mixNiv=lf*lf*(3.-2.*lf);ha+=a*(i==0?1.-mixNiv:mixNiv);}
+ float pg=smoothstep(.74-dk*.75,1.06-dk*.55,ha+.12);
  if(vC.a<.545)r=mix(mix(r,papier,.52),r*mix(vec3(1.),vec3(.86,.84,.90),dk),pg);
 #endif
  r=mix(papier,r,nt);o0=vec4(r,(1.-f*f)*mix(.35,1.,nt));
@@ -79,41 +79,43 @@ void main(){gl_Position=vec4(9.,9.,9.,1.);vId=0.;vDz=0.;vU=vec2(0.);vCo=vec4(0.)
 #endif
  p=modelMatrix*p;n=normalize(mat3(modelMatrix)*n);p.xyz=souffle(p.xyz,max(0.,iV)*.24);
  vec4 v=viewMatrix*p;float z=-v.z;if(z<.3)return;vec4 q=projectionMatrix*v;vec2 a=q.xy/q.w;if(abs(a.x)>1.03||abs(a.y)>1.03)return;
- float kind=iS.w;vec3 vn=mat3(viewMatrix)*n;float face=dot(normalize(-v.xyz),vn);if(kind<.5&&face<-.02)return;
+ float kind=iS.w;vec3 vn=mat3(viewMatrix)*n;float face=dot(normalize(-v.xyz),vn);if(kind<.5&&face<-.02)return;float vis=kind<.5?smoothstep(-.02,.10,face):1.;
  vec2 uv=a*.5+.5;vec4 g=textureLod(geoT,uv,0.),c=textureLod(refT,uv,0.);
- float tol=.07+z*(kind>.5?.05:.018);if(g.w<z-tol||g.w<=0.)return;
- if(g.w>z+tol*3.&&kind<.5)return;
+ float tol=.07+z*(kind>.5?.05:.018);if(g.w<=0.)return;
+ vis*=1.-smoothstep(tol,tol*2.,z-g.w);
+ if(kind<.5)vis*=1.-smoothstep(tol*3.,tol*5.,g.w-z);
+ if(vis<=0.)return;
  float lu=dot(c.rgb,vec3(.3,.55,.15));float mx=max(c.r,max(c.g,c.b)),mn=min(c.r,min(c.g,c.b)),sat=mx-mn;
  float d=clamp(length(c.rgb-papier)*1.12+sat*.45,0.,1.)*c.a;
  // bords du dessin laissés au papier
  vec2 b=abs(a)*vec2(1.,.96);float bord=smoothstep(1.04,.66,max(b.x,b.y)+(fb(a*2.6+13.)-.5)*.5);
  d*=mix(.12,1.,bord);
- if(iV<-.05)d*=.42;float pc=s3;if(d<.02||clamp(d*1.5+.12,0.,1.)*mix(.25,1.,bord)<pc)return;
- float fc=mod(cran+s*3.,3.),fr=floor(fc),f2=mod(fr+1.,3.),fk=smoothstep(.0,1.,fc-fr);
- float ang=-.92+(s4-.5)*.42+(mix(h1(s+fr),h1(s+f2),fk)-.5)*.05;
- vec3 t=cross(vn,vec3(0.,0.,1.));float tl=length(t.xy);
- if(kind<.5&&tl>.25){float at=atan(t.y,t.x);float dl=at-ang;dl-=3.14159*floor(dl/3.14159+.5);ang+=dl*smoothstep(.25,1.,tl)*.42;}
+ if(iV<-.05)d*=.42;float pc=s3;float presence=clamp(d*1.5+.12,0.,1.)*mix(.25,1.,bord);
+ vis*=smoothstep(.015,.06,d)*smoothstep(pc-.09,pc+.09,presence);
+ if(vis<.005)return;
+ float ang=-.92+(s4-.5)*.42;
  if(kind>1.5&&kind<2.5)ang=1.57+(s4-.5)*.9;            // herbe
  if(kind>2.5)ang=(s4-.5)*.12;                           // eau
  if(kind>.5&&kind<1.5)ang=-.8+(s4-.5)*2.2;             // feuillage
  float px=echelle/z;
- float L=clamp(iS.y*px,3.2*pas,40.*pas)*(.6+.8*s2),W=clamp(iS.z*px,.62*pas,2.9*pas)*(.75+.5*s4);
+ float L=clamp(iS.y*px,3.2*pas,40.*pas)*(.6+.8*s2),W0=clamp(iS.z*px,.62*pas,2.9*pas)*(.75+.5*s4),W=max(W0,1.15*pas);
  vec2 dir=vec2(cos(ang),sin(ang)),nor=vec2(-dir.y,dir.x);
  float courbe=(s3-.5)*.16*L*(1.-position.x*position.x*4.);
  vec2 o=dir*position.x*L+nor*(position.y*W+courbe);
- o+=(mix(vec2(h1(s*5.+fr),h1(s*9.+fr)),vec2(h1(s*5.+f2),h1(s*9.+f2)),fk)-.5)*1.1*pas;
  vec3 k=c.rgb;
- float clairT=step(.9,h1(s*17.3))*step(.18,d);         // touches claires
+ float clairT=step(.9,h1(s*17.3))*smoothstep(.14,.22,d);         // touches claires
  vec3 comp=vec3(k.b,k.r*.6+k.b*.4,k.r);                 // couleur rompue
  k=mix(k,comp,.10*step(.72,h1(s*23.1)));
  float dec=step(kind,.5)*step(g.z,.5);k*=mix(mix(.68,.80,max(dec,step(.5,kind))),.97,h1(s*29.7));k=mix(vec3(dot(k,vec3(.33))),k,1.24);
  if(iV<-.05)k=mix(k,c.rgb*vec3(.93,.80,.74),.75);k=mix(k,vec3(.40,.35,.50),(iV<-.05?.05:.34)*(1.-smoothstep(.1,.6,lu)));k=mix(k,min(c.rgb*1.25+.2,1.),clairT);
- vCo=vec4(clamp(k,0.,1.),clamp(mix(.24+d*.50,.08+d*.66,dec),0.,.72)*force*mix(1.,.85,clairT)*smoothstep(0.,.12,vie-s2+.02));
+ vCo=vec4(clamp(k,0.,1.),clamp(mix(.24+d*.50,.08+d*.66,dec),0.,.72)*force*mix(1.,.85,clairT)*smoothstep(0.,.12,vie-s2+.02)*vis*mix(1.,W0/W,.65));
  vU=vec2(position.x+.5,position.y);vG=s;vId=kind>.5?-1.:g.z;vDz=g.w;
  gl_Position=vec4(a+o*2./ecran,0.,1.);}`;
 const TF = `precision highp float;in vec2 vU;in vec4 vCo;in float vG;flat in float vId;flat in float vDz;out vec4 o;uniform sampler2D grainT,geoT;uniform vec2 ecran;uniform float pas;
 void main(){float e=smoothstep(1.,.25,abs(vU.y))*smoothstep(0.,.14,vU.x)*smoothstep(1.,.62,vU.x);
- float g=texture(grainT,gl_FragCoord.xy/(256.*pas)).r;float a=vCo.a*e;if(vId>=0.){vec4 q=textureLod(geoT,gl_FragCoord.xy/ecran,0.);if(abs(q.z-vId)>.004||abs(q.w-vDz)>.35+vDz*.02)a*=.12;}a*=smoothstep(.16,.8,g+a*.62);
+ float g=texture(grainT,vec2(vU.x*.12+fract(vG*17.31),vU.y*.018+fract(vG*31.17))).r;float a=vCo.a*e;
+ if(vId>=0.){vec4 q=textureLod(geoT,gl_FragCoord.xy/ecran,0.);float lim=.55+vDz*.035;float cut=q.w<=0.?1.:max(step(.004,abs(q.z-vId)),smoothstep(lim,lim*2.2,abs(q.w-vDz)));a*=mix(1.,mix(.12,.35,step(.5,vId)),cut);}
+ a*=mix(.45,1.,smoothstep(.05,.85,g+a*.35));
  if(a<.012)discard;o=vec4(vCo.rgb,a);}`;
 const quad = new Float32Array([-.5, -1, 0, .5, -1, 0, .5, 1, 0, -.5, 1, 0]);
 export function hasard(g) { return () => { g |= 0; g = g + 0x6D2B79F5 | 0; let t = Math.imul(g ^ g >>> 15, 1 | g); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
@@ -150,27 +152,59 @@ const FLOU = `precision highp float;in vec2 uv;out vec4 o;uniform sampler2D t;un
 const FOND = `precision highp float;in vec2 uv;out vec4 o;uniform sampler2D refT,geoT,flouT,grainT;uniform vec2 ecran;uniform float cran,pas,contour,voile,loin;uniform vec3 papier;uniform vec3 ciel;
 ${BRUIT}
 vec4 geo(vec2 u){return textureLod(geoT,u,0.);}
-float bordure(vec2 u,vec2 e){vec4 c=geo(u),a=geo(u+vec2(e.x,0.)),b=geo(u-vec2(e.x,0.)),d=geo(u+vec2(0.,e.y)),f=geo(u-vec2(0.,e.y));
- float z=max(.1,min(c.w>0.?c.w:999.,min(a.w>0.?a.w:999.,min(b.w>0.?b.w:999.,min(d.w>0.?d.w:999.,f.w>0.?f.w:999.)))));
- float dz=abs(a.w-b.w)+abs(d.w-f.w);float k=smoothstep(.025,.16,dz/z*.6);
- float nn=length(a.xy-b.xy)+length(d.xy-f.xy);float fig=step(.5,max(c.z,max(a.z,b.z)));k=max(k,smoothstep(.75,1.7,nn)*mix(.55,.8,fig));
- k=max(k,step(.02,abs(a.z-b.z)+abs(d.z-f.z))*.8);
- if(min(c.z,min(min(a.z,b.z),min(d.z,f.z)))<-.5)k*=.07;return k*mix(1.,.12,smoothstep(16.*loin,75.*loin,z))*mix(.55,1.,fig);}
-void main(){vec2 px=1./ecran;vec2 a=uv*2.-1.;float g=texture(grainT,gl_FragCoord.xy/(256.*pas)).r;
- vec2 w=(vec2(vn(uv*ecran/(38.*pas)+cran*.17),vn(uv*ecran/(38.*pas)+40.-cran*.13))-.5);
- vec4 net=texture(refT,uv+w*px*2.*pas),fl=texture(flouT,uv+w*px*12.*pas);vec4 gg=geo(uv);
- vec2 b=abs(a)*vec2(1.,.96);float bord=smoothstep(1.06,.62,max(b.x,b.y)+(fb(a*2.6+13.)-.5)*.55);
+float difference(vec4 a,vec4 b){
+ if((a.w>0.)!=(b.w>0.))return 1.;
+ if(a.w<=0.)return 0.;
+ float z=max(.1,min(a.w,b.w));
+ float k=smoothstep(.025,.13,abs(a.w-b.w)/z);
+ float id=smoothstep(.01,.04,abs(a.z-b.z));
+ if(a.z<-.5||b.z<-.5)id*=.25;
+ return max(k,id);
+}
+vec3 couche(vec2 u,vec4 gg,vec4 fl,float bord,float g){
+ vec4 net=textureLod(refT,u,0.);
  float fig=step(.5,gg.z);
- vec3 c=mix(fl.rgb,net.rgb,(gg.z<-.5?.25:fig>.5?.8:.74)*net.a);float cov=mix(fl.a,max(net.a,fl.a*.6),fig);
- float tooth=mix(.72,1.12,smoothstep(.2,.8,g));
+ vec3 c=mix(fl.rgb,net.rgb,(gg.z<-.5?.25:fig>.5?.8:.74)*net.a);
+ float cov=mix(fl.a,max(net.a,fl.a*.6),fig);
+ float tooth=mix(.84,1.06,smoothstep(.2,.8,g));
  vec3 pa=papier*(1.-.018*(1.-g));
- pa=mix(pa,ciel,(1.-cov)*(1.-smoothstep(.0,.75,abs(uv.y-.78)*1.5))*smoothstep(.35,.7,fb(uv*vec2(2.2,5.)+3.))*.55*bord);
- vec3 r=mix(pa,min(c*1.01+.02,1.),clamp(cov*bord*tooth*mix(.86,.82,fig),0.,1.));
- vec2 dp=w*px*3.2*pas;float e1=bordure(uv+dp,px*1.05*pas),e2=bordure(uv-dp*1.7+px*1.3*pas,px*1.9*pas);
- float perdu=smoothstep(.25,.62,fb(uv*ecran/(120.*pas)+9.));float e=e1*mix(.35,.95,perdu)+e2*.38*mix(.2,1.,1.-perdu);
- e*=smoothstep(.12,.72,g+.3)*bord*contour;
- vec3 tr=mix(vec3(.27,.20,.22),c*.45,.45);r=mix(r,tr,clamp(e*.62,0.,.7));
- r=mix(r,papier,voile);o=vec4(r,1.);}`;
+ pa=mix(pa,ciel,(1.-cov)*(1.-smoothstep(.0,.75,abs(u.y-.78)*1.5))*smoothstep(.35,.7,fb(u*vec2(2.2,5.)+3.))*.55*bord);
+ return mix(pa,min(c*1.01+.02,1.),clamp(cov*bord*tooth*mix(.86,.82,fig),0.,1.));
+}
+void main(){
+ vec2 px=1./ecran;vec2 a=uv*2.-1.;
+ float g=texture(grainT,gl_FragCoord.xy/(256.*pas)).r;
+ vec4 fl=texture(flouT,uv),gg=geo(uv);
+ vec2 b=abs(a)*vec2(1.,.96);
+ float bord=smoothstep(1.06,.62,max(b.x,b.y)+(fb(a*2.6+13.)-.5)*.55);
+ vec3 r=couche(uv,gg,fl,bord,g);
+ // silhouette estompée, sans trait de contour
+ float distanceCam=gg.w>0.?gg.w:40.;
+ float rayon=mix(4.8,2.2,smoothstep(30.,100.,distanceCam))*pas;
+ vec2 dirs[8]=vec2[8](vec2(1.,0.),vec2(-1.,0.),vec2(0.,1.),vec2(0.,-1.),vec2(.707,.707),vec2(-.707,.707),vec2(.707,-.707),vec2(-.707,-.707));
+ float bordDoux=0.;
+ for(int i=0;i<8;i+=2){
+   bordDoux+=difference(gg,geo(uv+dirs[i]*px*rayon*.55));
+   bordDoux+=difference(gg,geo(uv+dirs[i+1]*px*rayon*.55));
+ }
+ bordDoux/=8.;
+ if(bordDoux>.001){
+   vec3 somme=r*2.;
+   for(int i=0;i<8;i++){
+     vec2 u=uv+dirs[i]*px*rayon*.65;
+     vec4 q=geo(u),net=textureLod(refT,u,0.);
+     float fig=step(.5,q.z);
+     vec3 c=mix(fl.rgb,net.rgb,(q.z<-.5?.25:fig>.5?.8:.74)*net.a);
+     float cov=mix(fl.a,max(net.a,fl.a*.6),fig);
+     vec3 pa=papier*(1.-.018*(1.-g));
+     pa=mix(pa,ciel,(1.-cov)*(1.-smoothstep(.0,.75,abs(u.y-.78)*1.5))*.28*bord);
+     somme+=mix(pa,min(c*1.01+.02,1.),clamp(cov*bord*.95*mix(.86,.82,fig),0.,1.));
+   }
+   r=mix(r,somme/10.,smoothstep(0.,.38,bordDoux)*.88*bord);
+ }
+ r=mix(r,papier,voile);o=vec4(r,1.);
+}
+`;
 export class Moteur {
   constructor(cv, o = {}) {
     this.r = new T.WebGLRenderer({ canvas: cv, antialias: false, alpha: false, powerPreference: 'high-performance' });
@@ -179,7 +213,7 @@ export class Moteur {
     const n = 256, d = new Uint8Array(n * n * 4), R = hasard(5), f = new Float32Array(n * n); for (let i = 0; i < n * n; i++) f[i] = R();
     const at = (x, y) => f[((y + n) % n) * n + (x + n) % n];
     for (let y = 0; y < n; y++) for (let x = 0; x < n; x++) { const v = at(x, y) * .34 + (at(x + 1, y) + at(x - 1, y) + at(x, y + 1) + at(x, y - 1)) * .165; const i = (y * n + x) * 4; d[i] = d[i + 1] = d[i + 2] = Math.max(0, Math.min(255, (v - .5) * 420 + 128)); d[i + 3] = 255; }
-    this.grain = new T.DataTexture(d, n, n); this.grain.wrapS = this.grain.wrapT = T.RepeatWrapping; this.grain.magFilter = this.grain.minFilter = T.LinearFilter; this.grain.needsUpdate = true;
+    this.grain = new T.DataTexture(d, n, n); this.grain.wrapS = this.grain.wrapT = T.RepeatWrapping; this.grain.magFilter = T.LinearFilter; this.grain.minFilter = T.LinearMipmapLinearFilter; this.grain.generateMipmaps = true; this.grain.anisotropy = Math.min(4, this.r.capabilities.getMaxAnisotropy()); this.grain.needsUpdate = true;
     this.ombre = new T.WebGLRenderTarget(1024, 1024, { depthTexture: new T.DepthTexture(1024, 1024, T.UnsignedIntType) }); commun.ombreT.value = this.ombre.depthTexture;
     this.lum = new T.OrthographicCamera(-26, 26, 26, -26, 1, 160);
     this.traitU = { refT: { value: null }, geoT: { value: null }, grainT: { value: this.grain }, ecran: { value: new T.Vector2() }, cran: { value: 0 }, echelle: { value: 1 }, pas: { value: 1 } };

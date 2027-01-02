@@ -78,15 +78,43 @@ function descend(t) {
   if (t < r.a && i > 0) { j = i - 1; u = pas(j, i); } else if (t > r.b && i < v.S.length - 1) { k = i + 1; u = pas(i, k); }
   if (u >= 1) { j = k; u = 0; } arbre.dessine(id(j), id(k), u, cran); carte?.dessine(j, k, u, borne(0, 1, (t - r.a) / Math.max(1, r.b - r.a)), Math.floor(tt * 2.5));
 }
-// ---- la fin : le monde entier s'efface dans le blanc ; le bouton ouvre l'histoire
+// ---- la fin : le monde entier s'efface dans le blanc, puis l'histoire s'ouvre
 let bout = 0, parti = false, quitte = false;
 const blancVers = () => { try { sessionStorage.setItem('pingon:fondu', '1'); } catch (e) { /* stockage refusé */ } location.href = $('#maison').href; };
 // « Aller sur le site » : la même sortie par le blanc, plus courte, à tout moment
-$('#maison').addEventListener('click', e => { if (e.button || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return; e.preventDefault(); if (parti) return; parti = quitte = true; for (const a of figees) if (a.effect?.target?.id === 'fin') { a.play(); figees.delete(a); } corps.classList.add('quitte'); setTimeout(blancVers, calme ? 50 : 950); });
+$('#maison').addEventListener('click', e => { if (e.button || e.ctrlKey || e.metaKey || e.shiftKey || e.altKey) return; e.preventDefault(); if (parti) return; parti = quitte = true; for (const a of figees) if (a.effect?.target?.id === 'fin') { a.play(); figees.delete(a); } const voileFin = $('#fin');
+  if (voileFin && voileFin.style.opacity !== '') {
+    const actuel = getComputedStyle(voileFin).opacity;
+    voileFin.style.opacity = actuel;
+    voileFin.style.transition = 'none';
+    void voileFin.offsetWidth;
+    voileFin.style.transition = 'opacity .9s ease';
+    voileFin.style.opacity = '1';
+  }
+  corps.classList.add('quitte'); setTimeout(blancVers, calme ? 50 : 950); });
 function fin(dt) {
-  if (parti) return 1; const la = !doigt && tire === null && t > v.duree - .4 && but > v.duree - .4; bout = la ? bout + dt : 0; corps.classList.toggle('fini', bout > 1.6);
-
-  return borne(0, 1, (bout - 1.6) / 3.6);
+  if (parti) return 1;
+  const la = !doigt && tire === null && t > v.duree - .4 && but > v.duree - .4;
+  if (!arret && !document.hidden) bout = la ? bout + dt : 0;
+  corps.classList.toggle('fini', bout > 1.6);
+  const f = calme ? (bout > 1.6 ? 1 : 0) : borne(0, 1, (bout - 1.6) / 3.6);
+  const voileFin = $('#fin');
+  if (voileFin) {
+    if (bout > 1.6) {
+      voileFin.style.transition = 'none';
+      voileFin.style.opacity = String(f * f * (3 - 2 * f));
+    } else if (voileFin.style.opacity !== '') {
+      voileFin.style.transition = '';
+      voileFin.style.opacity = '';
+    }
+  }
+  if (!arret && !document.hidden && f >= 1) {
+    parti = true;
+    history.replaceState(null, '', location.pathname + location.search);
+    blancVers();
+    return 1;
+  }
+  return f;
 }
 addEventListener('pageshow', e => { if (!e.persisted || !parti) return; if (!quitte) return location.reload(); parti = quitte = false; corps.classList.remove('quitte'); });
 // ---- le fil du temps : un trait à peine visible au bas de l'écran, qui avance avec le voyage et que l'on peut tirer
@@ -120,7 +148,7 @@ function image(n) {
   if (!doigt && Math.abs(vit) > .15) { pousse(vit * dt); vit *= Math.exp(-dt * 2.6); }
   if ((doigt && bouge) || tire !== null || n - main < 1700 || calme) { av = 0; const e = but - t; if (Math.abs(e) > 40) t = but; else t += e * (1 - Math.exp(-dt * 6)); }
   else { if (av === 0) but = t; av = Math.min(1, av + dt / .8); if (v.pret(t)) t = but = Math.min(v.duree - .05, t + dt * av); }
-  const la = v.prepare(t, v.pret(t) ? 6 : 24); const an0 = ecris(t); descend(t); avance(); musique(an0, dt, 1 - fin(dt));
+  const la = v.prepare(t, v.pret(t) ? 6 : 24); const an0 = ecris(t); descend(t); avance(); musique(an0, dt, 1 - fin(Math.min(1, Math.max(0, ec / 1000))));
   if (!la) { blanc = 1; cv.classList.add('blanc'); return; } if (blanc) { blanc = 0; cv.classList.remove('blanc'); }
   const g = performance.now(); v.image(t, tt, 0); if (!vu) { vu = true; corps.classList.add('pret'); } mesure(Math.max(ec, performance.now() - g));
 }
