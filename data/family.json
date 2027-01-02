@@ -32485,6 +32485,48 @@
       ],
       "marks": [],
       "aliases": []
+    },
+    {
+      "id": "jean-pingon-prangin-eveque",
+      "given": "Jean",
+      "family": "Pingon",
+      "particle": "de",
+      "birth": "",
+      "death": "1444",
+      "dateDisplay": "évêque de Lausanne de 1433 à 1440, d’Aoste de 1440 à 1444",
+      "place": "Lausanne, puis Aoste",
+      "sex": "M",
+      "branch": "savoy",
+      "occupation": "Évêque de Lausanne, puis d’Aoste, selon les anciens catalogues",
+      "summary": "Jean, évêque de Lausanne de 1433 à 1440, puis évêque d’Aoste de 1440 à 1444, est nommé de Pingono par des catalogues anciens. La Gallia christiana des frères de Sainte-Marthe, en 1656, page 231, écrit : « Ioannes de Pingono, aliis de Princin, ex dominis Bringini et Graffiti, ac episcopo Lausanensi permutationis gratia ad hanc sedem translatus ». Le catalogue des évêques de Lausanne imprimé en 1665, page 160, l’appelle « Ioannes de Prangino, siue Pingono ». Ughelli, Italia sacra, tome IV, page 1101, reprend « Ioannes de Pingono, aliis de Bringino ».\n\nEn 1807, Jean-Louis Grillet le compte parmi les Pingon : « II. DE PINGON (Jean II), seigneur de Prangin, fut élu évêque d’Aoste, en 1440 ». Jean-François Gonthier, en 1910, écarte cette notice et rappelle que Besson le nomme Jean de Prangins. Le passage exact d’Emmanuel-Philibert de Pingon reste à retrouver. Les listes modernes le nomment seulement « de Prangins ».",
+      "tags": [
+        "évêque",
+        "Lausanne",
+        "Aoste",
+        "Prangin",
+        "1433"
+      ],
+      "parents": [],
+      "spouses": [],
+      "children": [],
+      "sources": [
+        {
+          "label": "Sainte-Marthe, Gallia christiana, 1656, p. 231",
+          "url": "https://archive.org/details/bub_gb_qEx0d5Z3wMQC"
+        },
+        "Decreta et constitutiones synodales ecclesiae et episcopatus Lausannensis, 1665, p. 160",
+        {
+          "label": "Ughelli, Italia sacra, t. IV, 1719, p. 1101",
+          "url": "https://archive.org/details/bub_gb_92NSWo3UQHoC"
+        },
+        "Grillet, Dictionnaire historique, littéraire et statistique des départemens du Mont-Blanc et du Léman, t. III, 1807, p. 179",
+        "Gonthier, Mémoires et documents publiés par l’Académie salésienne, 1910"
+      ],
+      "parentLinks": [],
+      "layoutYear": 1433,
+      "arms": [
+        "pingon-pleines"
+      ]
     }
   ],
   "focusLine": [
