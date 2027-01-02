@@ -1227,6 +1227,58 @@
   "certainty": "sûr"
  },
  {
+  "id": "jean-eveque-1433",
+  "year": "1433",
+  "yearEn": "1433",
+  "place": "Lausanne, la cathédrale",
+  "placeEn": "Lausanne, the cathedral",
+  "walker": {
+   "id": "jean-pingon-prangin-eveque",
+   "name": "Jean de Pingon",
+   "age": "adulte",
+   "sex": "m",
+   "dress": "bishop: white alb, violet cope with gold orphreys, white mitre, crozier",
+   "mount": "pied"
+  },
+  "others": [
+   {
+    "id": null,
+    "name": "un chanoine de Lausanne",
+    "age": "adulte",
+    "sex": "m",
+    "dress": "white surplice over a dark cassock",
+    "role": "holds out the crozier"
+   },
+   {
+    "id": null,
+    "name": "un chanoine de Lausanne",
+    "age": "vieux",
+    "sex": "m",
+    "dress": "grey cope, white surplice",
+    "role": "bows before the new bishop"
+   }
+  ],
+  "action": "Jean, in mitre and cope, receives the crozier before the altar of Lausanne cathedral, while the canons bow.",
+  "set": "The gothic nave of Lausanne cathedral, tall windows, candlelight on the altar, the bishop’s throne.",
+  "travel": "From the shores of Lake Geneva up to the cathedral hill.",
+  "lines": [
+   {
+    "fr": "En 1433, Jean de Pingon devient évêque de Lausanne.",
+    "en": "In 1433, Jean de Pingon becomes bishop of Lausanne."
+   },
+   {
+    "fr": "En 1440, il passe au siège d’Aoste, où il fonde les archives et fait faire la châsse d’argent de saint Grat.",
+    "en": "In 1440, he moves to the see of Aosta, where he founds the archives and has the silver reliquary of Saint Grat made."
+   },
+   {
+    "fr": "La Gallia christiana de 1656 le nomme « Ioannes de Pingono ».",
+    "en": "The Gallia christiana of 1656 names him “Ioannes de Pingono”."
+   }
+  ],
+  "source": "chapitres.html#jean-eveque-lausanne ; data/family.json : jean-pingon-prangin-eveque",
+  "certainty": "sûr"
+ },
+ {
   "id": "noces-1437",
   "year": "3 janvier 1437",
   "yearEn": "3 January 1437",

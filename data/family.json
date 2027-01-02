@@ -32497,8 +32497,8 @@
       "place": "Lausanne, puis Aoste",
       "sex": "M",
       "branch": "savoy",
-      "occupation": "Évêque de Lausanne, puis d’Aoste, selon les anciens catalogues",
-      "summary": "Jean, évêque de Lausanne de 1433 à 1440, puis évêque d’Aoste de 1440 à 1444, est nommé de Pingono par des catalogues anciens. La Gallia christiana des frères de Sainte-Marthe, en 1656, page 231, écrit : « Ioannes de Pingono, aliis de Pringin, ex dominis Bringini et Graffiti, ac episcopo Lausanensi permutationis gratia ad hanc sedem translatus ». Le catalogue des évêques de Lausanne imprimé en 1665, page 160, l’appelle « Ioannes de Prangino, siue Pingono ». Ughelli, Italia sacra, tome IV, page 1101, reprend « Ioannes de Pingono, aliis de Bringino ».\n\nEn 1807, Jean-Louis Grillet le compte parmi les Pingon : « II. DE PINGON (Jean II), seigneur de Prangin, fut élu évêque d’Aoste, en 1440 ». Jean-François Gonthier, en 1910, écarte cette notice et rappelle que Besson le nomme Jean de Prangins. Le passage exact d’Emmanuel-Philibert de Pingon reste à retrouver. Les listes modernes le nomment seulement « de Prangins ».",
+      "occupation": "Évêque de Lausanne, puis d’Aoste",
+      "summary": "Jean de Pingon est évêque de Lausanne de 1433 à 1440, puis évêque d’Aoste de 1440 à 1444, année de sa mort. Quatre sources le nomment Pingon. La Gallia christiana des frères de Sainte-Marthe, en 1656, page 231, écrit : « Ioannes de Pingono, aliis de Pringin, ex dominis Bringini et Graffiti, ac episcopo Lausanensi permutationis gratia ad hanc sedem translatus ». Le catalogue des évêques de Lausanne imprimé en 1665, page 160, l’appelle « Ioannes de Prangino, siue Pingono ». Ughelli, Italia sacra, tome IV, page 1101, écrit « Ioannes de Pingono, aliis de Bringino ». En 1807, Jean-Louis Grillet le compte parmi les Pingon : « II. DE PINGON (Jean II), seigneur de Prangin, fut élu évêque d’Aoste, en 1440 », et le fait frère de Pierre III de Pingon.\n\nÀ Aoste, la Gallia christiana dit qu’il fonde les archives et fait faire la châsse d’argent de saint Grat. Jean-François Gonthier, en 1910, écarte la notice de Grillet en citant Besson et Foras, sans document nouveau : le catalogue du diocèse de Lausanne, en 1665, donne lui-même les deux noms, « de Prangino, siue Pingono ».",
       "tags": [
         "évêque",
         "Lausanne",
@@ -32520,6 +32520,8 @@
           "url": "https://archive.org/details/bub_gb_92NSWo3UQHoC"
         },
         "Grillet, Dictionnaire historique, littéraire et statistique des départemens du Mont-Blanc et du Léman, t. III, 1807, p. 179",
+        "Haller, Bibliothek der Schweizer-Geschichte, « de Prangino seu Pingono 1433 »",
+        "Zedler, Grosses vollständiges Universal-Lexicon, « de Pingono oder de Bringino 1444 »",
         "Gonthier, Mémoires et documents publiés par l’Académie salésienne, 1910"
       ],
       "parentLinks": [],
