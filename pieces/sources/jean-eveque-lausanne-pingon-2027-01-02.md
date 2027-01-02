@@ -6,7 +6,7 @@ Note de recherche. Elle garde les passages trouvés, ceux qui appuient l’attri
 
 1. Sainte-Marthe, *Gallia christiana*, Paris, 1656, évêques d’Aoste, n° 42, p. 231 (Internet Archive, bub_gb_qEx0d5Z3wMQC) :
 
-> 42. IOANNES DE PINGONO, [l.] aliis de PRINCIN ex dominis Bringini & Graffiti, ac Episcopo Lausanensi permutationis gratia ad hanc Sedem translatus, archiuium confecit, curauitque fieri magnificum loculum argenteum S. Grati, cui stipem non contemnendam contulit: mortuusque est an. 1444.
+> 42. IOANNES DE PINGONO, I. aliis de PRINCIN ex dominis Bringini & Graffiti, ac Episcopo Lausanensi permutationis gratia ad hanc Sedem translatus, archiuium confecit, curauitque fieri magnificum loculum argenteum S. Grati, cui stipem non contemnendam contulit: mortuusque est an. 1444.
 
 L’index du même volume porte « Ioannes de Pingono Auguft. 231 », distinct de « Ioannes de Prengin Laufannensis. 619 ».
 
