@@ -6,6 +6,7 @@ Mise à jour : 26 déc. 2026 - Actes d’Aranc et de Vieu, 1677, 1705, 1725, 172
 
 | Source | Lien | Note locale |
 |--------|------|-------------|
+| Accueil, armes de Lyon et référencement, 2 I 2027 | Accueil `index.html` ; Pièces `#armes-pingon-arret-1779-reliure-pointes` | [`seo-accueil-armes-lyon-2027-01-02.md`](seo-accueil-armes-lyon-2027-01-02.md). Image d’aperçu : fer peint de Gaspard, comte de Lyon, croix de l’Ordre au bas. Copies `assets/seo/`. |
 | Aix, Bingen, Begon et Aranc, 31 XII 2026 | Chapitres `#coulet-pigono` · `#bingen` · `#manuscrits-turin` · `#arbre-du-nom` ; `#bingen-henry` ; histoire `#antiquite` ; archive `#aix-registres` · `#bingen-pieces` ; arbre, bande Bingen, 36 fiches | [`recherche-aix-bingen-aranc-2026-12-31.md`](recherche-aix-bingen-aranc-2026-12-31.md). Noël Coulet, registres d’Aix, roi René 1448, Rozelino Pingonis 1064 ; pistes de salle et recherches sans résultat |
 | Frise des ancêtres, 31 XII 2026 | Sous la navigation des pages principales | [`frise-ancetres-2026-12-31.md`](frise-ancetres-2026-12-31.md). Dessins d’imagination : 38 scènes, 231 personnes |
 | Films au crayon de couleur, 30 XII 2026 | Chapitres `#films` | [`films-crayon-2026-12-30.md`](films-crayon-2026-12-30.md). Tous les films, avec les personnes et les sources de chaque récit |

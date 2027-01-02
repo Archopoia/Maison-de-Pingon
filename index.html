@@ -1,46 +1,192 @@
 <!DOCTYPE html>
 <html lang="fr">
 <head>
-<meta charset="utf-8" />
-<meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Maison de Pingon — Histoire familiale</title>
-<meta name="description" content="Maison de Pingon : histoire familiale sourcée - souche aixoise, Aranc, maison savoisienne, arbre, personnes et archive des pièces." />
-<meta name="google-site-verification" content="BkV6MxLHSJO_OfLDJFddsMQCCaNmx__osApXJFLsyPU" />
-<meta name="robots" content="index,follow,max-image-preview:large" />
-<meta name="author" content="Maison de Pingon" />
-<link rel="canonical" href="https://archopoia.github.io/Maison-de-Pingon/monographie.html" />
-<link rel="icon" type="image/svg+xml" href="pieces/aesthetics/Blason_famille_Pingon.svg" />
-<meta property="og:type" content="website" />
-<meta property="og:site_name" content="Maison de Pingon" />
-<meta property="og:locale" content="fr_FR" />
-<meta property="og:title" content="Maison de Pingon — Histoire familiale" />
-<meta property="og:description" content="Maison de Pingon : histoire familiale sourcée - souche aixoise, Aranc, maison savoisienne, arbre, personnes et archive des pièces." />
-<meta property="og:url" content="https://archopoia.github.io/Maison-de-Pingon/monographie.html" />
-<meta property="og:image" content="https://archopoia.github.io/Maison-de-Pingon/pieces/aesthetics/blason-pingon-commons-500.png" />
-<meta property="og:image:alt" content="Blason de la Maison de Pingon" />
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebSite","@id":"https://archopoia.github.io/Maison-de-Pingon/#website","name":"Maison de Pingon","alternateName":["de Pingon","Maison Pingon"],"url":"https://archopoia.github.io/Maison-de-Pingon/","description":"Maison de Pingon : histoire familiale sourcée - souche aixoise, Aranc, maison savoisienne, arbre, personnes et archive des pièces.","inLanguage":"fr","publisher":{"@type":"Organization","name":"Maison de Pingon","url":"https://archopoia.github.io/Maison-de-Pingon/"}}</script>
-<noscript><meta http-equiv="refresh" content="0; url=monographie.html" /></noscript>
+<script>
+window.PingonLang = (function () {
+  var q = new URLSearchParams(location.search).get("lang");
+  var lang = q === "en" ? "en" : "fr";
+  document.documentElement.lang = lang;
+  if (lang === "en") document.documentElement.setAttribute("data-lang-loading", "en");
+  if (lang === "en") setTimeout(function () { document.documentElement.removeAttribute("data-lang-loading"); }, 4000);
+  function href(target) {
+    var u = new URL(location.href);
+    if (target === "fr") u.searchParams.delete("lang");
+    else u.searchParams.set("lang", "en");
+    return u.pathname + u.search + u.hash;
+  }
+  function go(ev, target) {
+    if (ev) ev.preventDefault();
+    location.href = href(target);
+    return false;
+  }
+  return { lang: lang, href: href, go: go };
+})();
+</script>
 <script>
 (function () {
   var q = location.search || "";
   var h = location.hash || "";
-  // Première visite : le voyage. Ensuite, et tant que la mémoire du navigateur n'est pas vidée : l'histoire.
-  var neuf = false;
+  if (h) {
+    location.replace("monographie.html" + q + h);
+    return;
+  }
   try {
-    if (!h && !/bot|crawl|spider|slurp|preview|lighthouse|facebookexternalhit/i.test(navigator.userAgent) && !localStorage.getItem("pingon:visite")) {
+    if (!/bot|crawl|spider|slurp|preview|lighthouse|facebookexternalhit/i.test(navigator.userAgent) && !localStorage.getItem("pingon:visite")) {
       localStorage.setItem("pingon:visite", "1");
-      neuf = true;
+      location.replace("voyage.html" + q);
     }
   } catch (e) { /* stockage refusé */ }
-  location.replace((neuf ? "voyage.html" : "monographie.html") + q + h);
 })();
 </script>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Maison de Pingon · Histoire d’une famille noble</title>
+<meta name="description" content="Histoire et généalogie de la Maison de Pingon, famille noble d’Aix, d’Aranc et de Savoie : titres, alliances, offices, arbre et pièces d’archives." />
+<meta name="google-site-verification" content="BkV6MxLHSJO_OfLDJFddsMQCCaNmx__osApXJFLsyPU" />
+<meta name="robots" content="index,follow,max-image-preview:large" />
+<meta name="author" content="Maison de Pingon" />
+<meta name="application-name" content="Maison de Pingon" />
+<meta name="theme-color" content="#1e3d6e" />
+<link rel="canonical" href="https://archopoia.github.io/Maison-de-Pingon/" />
+<link rel="alternate" hreflang="fr" href="https://archopoia.github.io/Maison-de-Pingon/" />
+<link rel="alternate" hreflang="en" href="https://archopoia.github.io/Maison-de-Pingon/?lang=en" />
+<link rel="icon" href="favicon.ico" sizes="any" />
+<link rel="icon" type="image/svg+xml" href="favicon.svg" />
+<link rel="icon" type="image/png" sizes="48x48" href="favicon-48.png" />
+<link rel="icon" type="image/png" sizes="192x192" href="favicon-192.png" />
+<link rel="icon" type="image/png" sizes="512x512" href="favicon-512.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="apple-touch-icon.png" />
+<link rel="manifest" href="site.webmanifest" />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="Maison de Pingon" />
+<meta property="og:locale" content="fr_FR" />
+<meta property="og:title" content="Maison de Pingon · Histoire d’une famille noble" />
+<meta property="og:description" content="Histoire et généalogie de la Maison de Pingon, famille noble d’Aix, d’Aranc et de Savoie : titres, alliances, offices, arbre et pièces d’archives." />
+<meta property="og:url" content="https://archopoia.github.io/Maison-de-Pingon/" />
+<meta property="og:image" content="https://archopoia.github.io/Maison-de-Pingon/assets/seo/og-maison-de-pingon-1200x630.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta property="og:image:alt" content="Armes de la Maison de Pingon, fer de Gaspard de Pingon, comte de Lyon, avec la croix de l’Ordre au bas" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Maison de Pingon · Histoire d’une famille noble" />
+<meta name="twitter:description" content="Histoire et généalogie de la Maison de Pingon, famille noble d’Aix, d’Aranc et de Savoie : titres, alliances, offices, arbre et pièces d’archives." />
+<meta name="twitter:image" content="https://archopoia.github.io/Maison-de-Pingon/assets/seo/og-maison-de-pingon-1200x630.png" />
+<meta name="twitter:image:alt" content="Armes de la Maison de Pingon, fer de Gaspard de Pingon, comte de Lyon, avec la croix de l’Ordre au bas" />
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://archopoia.github.io/Maison-de-Pingon/#website",
+      "name": "Maison de Pingon",
+      "alternateName": "Famille de Pingon",
+      "url": "https://archopoia.github.io/Maison-de-Pingon/",
+      "description": "Histoire et généalogie de la Maison de Pingon, famille noble d’Aix, d’Aranc et de Savoie : titres, alliances, offices, arbre et pièces d’archives.",
+      "inLanguage": "fr",
+      "publisher": { "@id": "https://archopoia.github.io/Maison-de-Pingon/#org" }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://archopoia.github.io/Maison-de-Pingon/#org",
+      "name": "Maison de Pingon",
+      "alternateName": "Famille de Pingon",
+      "url": "https://archopoia.github.io/Maison-de-Pingon/",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://archopoia.github.io/Maison-de-Pingon/assets/seo/armes-lyon-1200.png",
+        "width": 1200,
+        "height": 1200
+      },
+      "image": "https://archopoia.github.io/Maison-de-Pingon/assets/seo/armes-lyon-1200.png",
+      "description": "Maison noble d’Aix, d’Aranc et de Savoie, depuis Henry, chevalier et citoyen d’Aix en 1225, jusqu’à la lignée vivante."
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://archopoia.github.io/Maison-de-Pingon/#webpage",
+      "url": "https://archopoia.github.io/Maison-de-Pingon/",
+      "name": "Maison de Pingon · Histoire d’une famille noble",
+      "description": "Histoire et généalogie de la Maison de Pingon, famille noble d’Aix, d’Aranc et de Savoie : titres, alliances, offices, arbre et pièces d’archives.",
+      "isPartOf": { "@id": "https://archopoia.github.io/Maison-de-Pingon/#website" },
+      "about": { "@id": "https://archopoia.github.io/Maison-de-Pingon/#org" },
+      "primaryImageOfPage": {
+        "@type": "ImageObject",
+        "url": "https://archopoia.github.io/Maison-de-Pingon/assets/seo/armes-lyon-1200.png",
+        "width": 1200,
+        "height": 1200
+      },
+      "inLanguage": "fr"
+    }
+  ]
+}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,650&family=IBM+Plex+Sans:wght@400;500;650&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="assets/site.css?v=20270102b" />
 </head>
-<body>
-<main>
- <h1>Maison de Pingon</h1>
- <p>Site de la Maison de Pingon : histoire familiale sourcée, de la souche aixoise (1225) aux nobles d’Aranc, à la maison savoisienne, à Dôle et à la lignée vivante. On y lit aussi « de Pingon » dans les actes, les inventaires et l’arrêt de Turin de 1779.</p>
- <p><a href="monographie.html">Histoire de la Maison de Pingon</a> · <a href="voyage.html">Voyage</a> · <a href="arbre.html">Arbre</a> · <a href="chapitres.html">Chapitres</a> · <a href="recherche.html">Archive</a></p>
+<body class="accueil-page">
+<a class="skip-link" href="#contenu">Aller au contenu</a>
+<header class="site-header">
+ <div class="wrap inner">
+ <div class="brand-lockup">
+ <a class="brand-mark" href="./">
+  <picture>
+   <source srcset="pieces/aesthetics/armes-pingon-foras-header.webp" type="image/webp" />
+   <img src="pieces/aesthetics/armes-pingon-foras-header.png" width="65" height="54" alt="Armes de la Maison de Pingon" />
+  </picture>
+ </a>
+ <div class="brand-text">
+ <a class="brand" href="./">Maison de Pingon</a>
+ <p class="brand-rank"><a href="chapitres.html#titres">Comtes, barons, seigneurs, chevaliers</a></p>
+ </div>
+ </div>
+ <div class="house-mottoes" lang="la">
+ <p class="house-motto house-motto-personal">Sapienter aude</p>
+ <p class="house-motto">Soli Deo Gloria</p>
+ </div>
+  <nav class="nav" aria-label="Principal">
+ <a href="monographie.html">Histoire</a>
+ <a href="voyage.html">Voyage</a>
+ <a href="arbre.html">Arbre</a>
+ <a href="chapitres.html">Chapitres</a>
+ <a href="recherche.html">Archive</a>
+  <span class="lang-switch" role="navigation">
+ <a data-lang="fr" hreflang="fr" lang="fr" href="" onclick="return PingonLang.go(event,'fr')" aria-current="true">FR</a>
+ <a data-lang="en" hreflang="en" lang="en" href="" onclick="return PingonLang.go(event,'en')">EN</a>
+ </span>
+</nav>
+ </div>
+</header>
+
+<section class="hero accueil-hero">
+ <div class="wrap accueil-hero-grid">
+  <figure class="accueil-blason">
+   <img src="assets/seo/armes-lyon-1200.png" width="1200" height="1200" alt="Armes de la Maison de Pingon : écu d’azur à la fasce d’or et pointes d’argent, tenu par deux anges, avec au bas la croix des comtes de Lyon" />
+   <figcaption>Armes de la maison, fer de <a href="arbre.html#gaspard-chanoine-lyon">Gaspard de Pingon</a>, comte de Lyon. Au bas, la croix de l’Ordre. <a href="recherche.html?view=pieces#armes-pingon-arret-1779-reliure-pointes">Voir la pièce</a>.</figcaption>
+  </figure>
+  <div class="accueil-intro">
+   <h1>Maison de Pingon</h1>
+   <p class="lede">La Maison de Pingon est une famille noble d’Aix-en-Provence. Henry, chevalier et citoyen d’Aix, paraît en 1225. L’arrêt de Turin du 19 janvier 1779 confirme cette souche. De là viennent les nobles d’Aranc, la maison savoisienne, la cadette de Dôle et la lignée vivante.</p>
+   <p class="lede">On lit ici l’histoire, l’arbre, les chapitres et l’archive des pièces. Les titres, les alliances et les offices se suivent d’Aix à la Savoie, de Malte au chapitre de Lyon, jusqu’aux vivants.</p>
+   <p class="src"><a href="https://archive.org/details/VEAE082423">Arrêt de Turin, 19 janvier 1779</a> · <a href="https://gallica.bnf.fr/ark:/12148/bpt6k1505128b">le même texte sur Gallica</a> · <a href="https://librairie-ancienne-clagahe.fr/livre/arret-de-la-royale-chambre-des-comptes-concernant-les-armoiries-de-la-maison-pingon-originaire-de-la-ville-daix-en-provence-en-date-du-19-janvier-1779/">exemplaire aux armes, Librairie Clagahé</a></p>
+  </div>
+ </div>
+</section>
+
+<main id="contenu" class="wrap">
+ <h2>Lire la Maison de Pingon</h2>
+ <p>L’<a href="monographie.html">Histoire</a> suit la maison d’Aix jusqu’aux vivants. L’<a href="arbre.html">arbre</a> montre toutes les branches. Les <a href="chapitres.html">chapitres</a> tiennent Aix, la Savoie, les titres, Aranc, les armes et les lieux. L’<a href="recherche.html">Archive</a> garde les actes, les arrêts et les portraits. Le <a href="voyage.html">voyage</a> traverse les siècles au crayon.</p>
+ <p>La généalogie des papiers de Guichenon s’ouvre sur <a href="arbre.html#henry-aix-1225">Henry</a> en 1225. Bermond reçoit un fief le 23 juillet 1332. Louis et Peyret, par leur mère Alaface, achètent un bien le 9 janvier 1337. En 1779 encore, l’arrêt de Turin cite ces pièces.</p>
+ <p class="src"><a href="guichenon.html">Papiers de Guichenon, H 97</a> · <a href="https://archive.org/details/VEAE082423">Arrêt de Turin, 19 janvier 1779</a> · <a href="monographie.html#antiquite">Histoire, Aix</a></p>
 </main>
+
+<footer class="site-footer">
+ <div class="wrap"><a href="./">Maison de Pingon</a> · <a href="monographie.html">Histoire</a> · <a href="arbre.html">arbre</a> · <a href="recherche.html">archive</a>.</div>
+ <div class="wrap footer-legal">© 2026 Hugues de Pingon. Tous droits réservés. Les textes originaux et la mise en page relèvent de l’auteur ; les pièces d’archives et ouvrages anciens reproduits ou cités demeurent dans le domaine public ou sous les droits de leurs dépôts.</div>
+ <div class="wrap footer-contact">Travaux généalogiques : pour faire établir votre généalogie, consulter <a href="https://hugues-de-pingon.com/" rel="noopener">hugues-de-pingon.com</a> ou écrire à <a href="mailto:hugues.ii.w.b.depingon@gmail.com">hugues.ii.w.b.depingon@gmail.com</a>.</div>
+</footer>
+<script src="assets/i18n.js?v=20261231"></script>
+<script src="assets/site-ux.js" defer></script>
 </body>
 </html>
