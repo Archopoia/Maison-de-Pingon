@@ -2843,16 +2843,16 @@
   "travel": "By sea back to Provence, up the Rhône to Lake Geneva, on foot along an avenue of bare elms.",
   "lines": [
    {
-    "fr": "Voltaire écrit à Hyacinthe, son voisin.",
-    "en": "Voltaire writes to Hyacinthe, his neighbour."
+    "fr": "Voltaire veut acheter à Hyacinthe la terre de Feuillasse.",
+    "en": "Voltaire wants to buy the estate of Feuillasse from Hyacinthe."
    },
    {
-    "fr": "Il est question de la terre de Feuillasse, à céder à vie.",
-    "en": "It concerns the estate of Feuillasse, to be made over for life."
+    "fr": "Hyacinthe répond ; la vente n’a pas lieu.",
+    "en": "Hyacinthe replies; the sale does not take place."
    },
    {
-    "fr": "Hyacinthe répond le 28 mars.",
-    "en": "Hyacinthe replies on 28 March."
+    "fr": "Feuillasse, à Meyrin, est aujourd’hui en bordure de l’aéroport de Genève.",
+    "en": "Feuillasse, in Meyrin, now borders Geneva Airport."
    }
   ],
   "source": "chapitres.html#voltaire-feuillasse ; scripts/integrate_films.py : voltaire ; data/family.json : hiacynthe-sallenoves",
@@ -2903,8 +2903,8 @@
   "travel": "By road, from the scene before.",
   "lines": [
    {
-    "fr": "Il y a une noce chez les Pingon. Voltaire invite Louise-Catherine et toute la noce.",
-    "en": "There is a wedding at the Pingons’. Voltaire invites Louise-Catherine and the whole wedding party."
+    "fr": "Après la vente manquée de Feuillasse, Voltaire invite Louise-Catherine et toute la noce au théâtre de Ferney.",
+    "en": "After the failed sale of Feuillasse, Voltaire invites Louise-Catherine and the whole wedding party to the theatre at Ferney."
    },
    {
     "fr": "« Je voudrais avoir des lits pour vous, mais je n’ai que des pierres et des maçons. »",
