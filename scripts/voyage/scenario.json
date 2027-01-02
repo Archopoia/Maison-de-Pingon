@@ -735,8 +735,8 @@
     "en": "Her husband catches her. The bread has turned to carnations, roses and violets."
    },
    {
-    "fr": "C’est la légende que garde la maison.",
-    "en": "That is the legend the family keeps."
+    "fr": "C’est une légende que garde la maison.",
+    "en": "That is a legend the family keeps."
    }
   ],
   "source": "scripts/integrate_films.py : artaude ; data/family.json : artaude-fille-henry",
