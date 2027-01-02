@@ -3027,16 +3027,16 @@
   "travel": "By road, from the scene before.",
   "lines": [
    {
-    "fr": "Gaspard, chanoine-comte de Lyon, a lu les vieux titres, un à un.",
-    "en": "Gaspard, canon-count of Lyon, has read the old deeds, one by one."
+    "fr": "Gaspard de Pingon, chanoine-comte de Lyon, a compilé les vieux titres, un à un.",
+    "en": "Gaspard de Pingon, canon-count of Lyon, has compiled the old deeds, one by one."
    },
    {
     "fr": "Savoie, Aranc et Dole sortent du même Pierre de Pingon.",
     "en": "Savoy, Aranc and Dole come from the same Pierre de Pingon."
    },
    {
-    "fr": "Devant notaires, Gaspard « les reconnaît pour ses parents ».",
-    "en": "Before notaries, Gaspard “recognises them as his kin”."
+    "fr": "Devant notaire royal, Gaspard « les reconnaît pour ses parents ».",
+    "en": "Before a royal notary, Gaspard “recognises them as his kin”."
    }
   ],
   "source": "Archives du Rhône, minutes Dugueyt, E3 9460 ; Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 233–234 ; pieces/sources/pierre-henri-p201-238-2026-12-31.md",
