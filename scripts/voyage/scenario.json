@@ -1671,8 +1671,8 @@
     "en": "He says farewell to his family and goes to sea."
    },
    {
-    "fr": "Un martyrologe le dit tué contre les Turcs, en 1551.",
-    "en": "A martyrology says he was killed fighting the Turks, in 1551."
+    "fr": "Un martyrologe le dit tué lors d’une bataille contre les Turcs, en 1551.",
+    "en": "A martyrology says he was killed in a battle against the Turks, in 1551."
    }
   ],
   "source": "scripts/films/crayon/recits_b.py : antoine-malte ; data/family.json : antoine-malte-1549",
