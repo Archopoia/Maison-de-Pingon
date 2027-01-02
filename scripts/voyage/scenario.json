@@ -2396,8 +2396,8 @@
  },
  {
   "id": "foire-1651",
-  "year": "25 juin 1651",
-  "yearEn": "25 June 1651",
+  "year": "25 juillet 1651",
+  "yearEn": "25 July 1651",
   "place": "La foire de Cusy",
   "placeEn": "The fair at Cusy",
   "walker": {
@@ -2431,7 +2431,7 @@
     "age": "adulte",
     "sex": "f",
     "dress": "aprons, straw hats, bright kerchiefs",
-    "role": "parts, shouting and laughing; one raised stick, its owner hidden"
+    "role": "parts, shouting and laughing; one man-at-arms with a raised stick"
    }
   ],
   "action": "The crowd opens: a stick rises above the hats and comes down on the lawyer; baskets overturn, geese scatter.",
@@ -2439,12 +2439,12 @@
   "travel": "Over the Rhône and through the Albanais on horseback to the noise of the fair.",
   "lines": [
    {
-    "fr": "Jour de foire à Cusy. L’avocat Charvet est bastonné devant tout le monde.",
-    "en": "Fair day at Cusy. The lawyer Charvet is beaten with a stick before everyone."
+    "fr": "À Cusy, on dit que les Charvet ont trouvé de l’or et font de la fausse monnaie.",
+    "en": "At Cusy, the Charvets are said to have found gold and to make false coins."
    },
    {
-    "fr": "Par qui ? Le texte ne le dit pas. L’affaire va jusqu’au Sénat de Savoie.",
-    "en": "By whom? The text does not say. The case goes up to the Senate of Savoy."
+    "fr": "Charvet est bastonné par les hommes d’armes des barons ; l’affaire va au Sénat.",
+    "en": "Charvet is beaten with a stick by the barons’ men-at-arms; the case goes to the Senate."
    }
   ],
   "source": "scripts/integrate_films.py : foire (tapuscrit, p. 190-191)",

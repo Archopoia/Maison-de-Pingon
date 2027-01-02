@@ -6,7 +6,7 @@ Quatre-vingt-neuf films d'une trentaine de secondes, posés le 31 XII 2026 : dix
 |------|------|-----------------|
 | `artaude` | Chapitres `#memorie` | Mémoire de Cusy, H 97, pièce 27-23 ; légende |
 | `rousseau` | Chapitres `#malte-offices` | Tapuscrit de Pierre-Henri de Pingon, p. 218 ; livre de raison d'Antoine, 15 mars 1739 |
-| `foire` | Chapitres `#cusy-barons` | Tapuscrit, p. 190-191. La victime est l'avocat Charvet ; la source lue ne nomme pas qui tient le bâton |
+| `foire` | Chapitres `#cusy-barons` | Tapuscrit, p. 190-191. Le 25 juillet 1651, Jacques-Sylvestre et Claude-Eugène font donner la bastonnade à l'avocat Charvet par leurs hommes d'armes ; le bruit court que les Charvet ont trouvé de l'or dans le Chéran et font passer de la fausse monnaie à Genève |
 | `abeilles` | Chapitres `#cusy-barons` | Mémoire de Cusy, f. 191v-192r |
 | `voltaire` | Chapitres `#voltaire-feuillasse` | Voltaire, 22 mars 1761 ; réponse du 28 mars (D 9704) |
 | `grues` | Chapitres `#xxe` | *B.T.P. Matériels Magazine* ; brevets |
