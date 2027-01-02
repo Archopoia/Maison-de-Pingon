@@ -3383,16 +3383,16 @@
   "travel": "North by the road to Paris between two gendarmes.",
   "lines": [
    {
-    "fr": "Aimé-Vincent, comte et officier, est enfermé à Paris.",
-    "en": "Aimé-Vincent, count and officer, is locked up in Paris."
+    "fr": "Dénoncé pour avoir fait dire la messe chez lui, Aimé-Vincent est enfermé à Paris.",
+    "en": "Denounced for having Mass said in his home, Aimé-Vincent is locked up in Paris."
    },
    {
-    "fr": "Le docteur Guillotin, médecin, vient en aide à Aimé-Vincent.",
-    "en": "Doctor Guillotin, a physician, comes to the aid of Aimé-Vincent."
+    "fr": "Le docteur Guillotin soigne Aimé-Vincent, qui trouve ses visites trop chères et ne lui fait guère confiance.",
+    "en": "Doctor Guillotin treats Aimé-Vincent, who finds his visits too expensive and has little trust in him."
    },
    {
-    "fr": "En 1800, Aimé-Vincent est libre et repart vers la Savoie.",
-    "en": "In 1800, Aimé-Vincent is free, and sets off again for Savoy."
+    "fr": "Libéré une première fois en 1794 grâce aux habitants de ses terres, Aimé-Vincent sort de prison à Paris en 1800.",
+    "en": "First freed in 1794 thanks to the inhabitants of his lands, Aimé-Vincent leaves prison in Paris in 1800."
    }
   ],
   "source": "scripts/films/crayon/recits_c.py : guillotin ; data/family.json : aime-vincent",
