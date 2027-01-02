@@ -126,7 +126,7 @@ RECIT = {
  "rousseau": "#malte-offices", "voltaire": "#voltaire-feuillasse", "pyroscaphe": f"{M}#dole",
  "aranc": f"{M}#mariage-1789", "communion": f"{M}#dole", "grues": "#xxe",
  "cloche-thonon": "#cloche-thonon", "branches-reunies": "#reunion-branches", "reconnus": "#reunion-branches", "ferney": "#comedie-ferney",
- "deux-sous": "#deux-sous-1786", "roi-lyon": "#roi-lyon-1790", "aumone": "#voeu-rumilly", "guillotin": "#aime-vincent-revolution",
+ "jean-eveque": "#jean-eveque-lausanne", "deux-sous": "#deux-sous-1786", "roi-lyon": "#roi-lyon-1790", "aumone": "#voeu-rumilly", "guillotin": "#aime-vincent-revolution",
 }
 
 # Chapitre des films : tous, dans l'ordre du temps, par siècle.
@@ -134,7 +134,7 @@ SIECLES = [
  ("ouverture", "D’un siècle à l’autre", "From century to century", "siecles armes lieux-nom"),
  ("xiii", "XIII<sup>e</sup> siècle", "13th century", "henry artaude fils-henry franchises vaud"),
  ("xiv", "XIV<sup>e</sup> siècle", "14th century", "saint-paul chemin blacas chancelier nazaret"),
- ("xv", "XV<sup>e</sup> siècle", "15th century", "fils-damoiseau yolande jardin-rene testament notaires lyobard trois-soeurs sion symond missel neuf-enfants maison-forte chambellan"),
+ ("xv", "XV<sup>e</sup> siècle", "15th century", "fils-damoiseau yolande jardin-rene testament notaires lyobard jean-eveque trois-soeurs sion symond missel neuf-enfants maison-forte chambellan"),
  ("xvi", "XVI<sup>e</sup> siècle", "16th century", "edouard louis-deux chevaliers soeurs antoine-malte monsu philibert achat-cusy luyrieu filles-turin fin-provence nantua lettre-pere quinze-articles bologne lettre-amour quatre-freres cloche-thonon duel"),
  ("xvii", "XVII<sup>e</sup> siècle", "17th century", "sales antoine-louis jumeaux trois-freres plume clouterie moutiers jardin ursulines visitandines jean-antoine foire visite abeilles registres rhin prangin passeport heritage-malte branches-reunies"),
  ("xviii", "XVIII<sup>e</sup> siècle", "18th century", "dole rougemont corlier recteurs mollie alexis marechal metz rousseau semoir voltaire ferney gaspard givors arret reconnus pyroscaphe deux-sous aranc roi-lyon noel revolution guillotin communion aumone"),
@@ -148,6 +148,7 @@ GROUPES = [
  (M, '<p>En 1614, Nostredame consacre', "yolande jardin-rene fin-provence"),
  (M, '<p>Le 7 décembre 1307, jeudi avant', "saint-paul"),
  (M, '<p>Le même fonds conserve la vente du 26 janvier 1635', "fils-damoiseau lyobard trois-soeurs"),
+ (M, '<h4 id="jean-eveque-lausanne">', "jean-eveque"),
  (M, '<p>Deux Antoine vivent ainsi', "notaires sion symond"),
  (M, '<p>Guichenon fait de Louis II le petit-fils', "missel neuf-enfants"),
  (M, '<p>De Pierre le chambellan et', "chambellan edouard"),
@@ -192,6 +193,7 @@ GROUPES = [
  (C, '<p>À Annecy, <a href="arbre.html#francois-duines">', "branches-reunies"),
  (C, '<p>Deux ans plus tôt, l’arrêt de Turin', "reconnus"),
  (C, '<p>Hyacinthe est homme de son siècle', "ferney"),
+ (C, '<h3 id="jean-eveque-lausanne">', "jean-eveque"),
  (C, '<p id="voeu-rumilly">', "aumone"),
  (C, '<p>Le 16 décembre, il part en chaise', "deux-sous roi-lyon"),
  (C, '<p>À Annecy, la maison porte encore le nom. ', "clouterie"),

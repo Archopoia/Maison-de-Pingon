@@ -139,6 +139,10 @@ N={  # cases des planches du 1er janvier 2027 : nom -> (pose, effets, feuilles o
 'brA2':lambda d:Scene(Pose('brA2','brA3','fade',((2.3,1),),1.2),d,fx=(glow(.15,.22,.12,.1),),mist=.1,cam=C(.46,.335,1,.54,.32,1.14)),
 'pjA0':lambda d:Scene(Pose('pjA0','pjA1','fade',((2.3,1),),1.2),d,mist=.12,cam=C(.46,.335,1,.55,.32,1.14)),
 'pjA2':lambda d:Scene(Pose('pjA2','pjA3','fade',((2.3,1),),1.2),d,fx=(wind(.15,.14,.08,1.5),),mist=.15,cam=C(.45,.335,1,.55,.31,1.14)),
+'jeA0':lambda d:Scene(Pose('jeA0','jeA1','fade',((2.3,1),),1.2),d,fx=(glow(.5,.2,.14,.16),),mist=.1,cam=C(.46,.335,1,.54,.32,1.14)),
+'jeA1':lambda d:Scene(Pose('jeA1'),d,fx=(glow(.5,.2,.14,.16),),mist=.1,cam=C(.54,.335,1,.46,.32,1.13)),
+'jeA2':lambda d:Scene(Pose('jeA2','jeA3','fade',((2.3,1),),1.2),d,fx=(glow(.5,.22,.14,.16),),mist=.1,cam=C(.46,.335,1,.54,.32,1.14)),
+'jeA3':lambda d:Scene(Pose('jeA3'),d,fx=(glow(.5,.22,.14,.16),),mist=.1,cam=C(.54,.335,1,.46,.32,1.13)),
 }
 def V(nom,dur,go='R'):
     s=N[nom](dur);s.go=go;return s
