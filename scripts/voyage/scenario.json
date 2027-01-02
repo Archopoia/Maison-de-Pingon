@@ -215,12 +215,12 @@
   "travel": "On horseback north along the old road, forests opening on a great hall; he dismounts at the door.",
   "lines": [
    {
-    "fr": "Le comte Bégon est cher à l’empereur. Un poète l’appelle Bigo, « le bien-aimé ».",
-    "en": "Count Bégon is dear to the emperor. A poet calls him Bigo, “the beloved”."
+    "fr": "Bégon est cher à Louis le Pieux. Un poète l’appelle Bigo, « le bien-aimé ».",
+    "en": "Bégon is dear to Louis the Pious. A poet calls Bégon Bigo, “the beloved”."
    },
    {
-    "fr": "Mais à Lorsch, près de Bingen, un moine écrit son nom « Picco ».",
-    "en": "But at Lorsch, near Bingen, a monk writes his name “Picco”."
+    "fr": "Mais à Lorsch, près de Bingen, un moine écrit le nom de Bégon « Picco ».",
+    "en": "But at Lorsch, near Bingen, a monk writes Bégon’s name as “Picco”."
    },
    {
     "fr": "Le B devient P, comme à Bingen. C’est la piste du nom la plus probable, non une filiation.",
@@ -259,8 +259,8 @@
   "travel": "South on foot along the Saône, then up a white path between vines.",
   "lines": [
    {
-    "fr": "Un prêtre donne aux moines de Savigny une maison et des vignes.",
-    "en": "A priest gives the monks of Savigny a house and vines."
+    "fr": "Georges, prêtre, donne aux moines de Savigny une maison et des vignes.",
+    "en": "Georges, a priest, gives the monks of Savigny a house and vines."
    },
    {
     "fr": "Le lieu s’appelle « Adpigo », ou « ad Pigo ».",
@@ -307,8 +307,8 @@
   "travel": "West over the high grass plateaus and down a pilgrim path into a narrow wooded valley.",
   "lines": [
    {
-    "fr": "À Conques, un témoin signe « de Pigon », puis « de Picon ».",
-    "en": "At Conques, a witness signs “de Pigon”, and then “de Picon”."
+    "fr": "À Conques, Grimoardus de Pigon est témoin et signe « de Pigon », puis « de Picon ».",
+    "en": "At Conques, Grimoardus de Pigon is a witness and signs “de Pigon”, and then “de Picon”."
    },
    {
     "fr": "Un siècle plus tôt, un vicaire Bego est témoin près d’un autre Grimoardus.",
@@ -346,8 +346,8 @@
     "en": "On 23 July 1095, the bishop of Strasbourg and his brothers give Sélestat, in Alsace, to Conques."
    },
    {
-    "fr": "L’abbé de Conques s’appelle Bégon. L’abbaye a aussi des terres près de Genève.",
-    "en": "The abbot of Conques is named Bégon. The abbey also has lands near Geneva."
+    "fr": "Bégon est abbé de Conques. L’abbaye a aussi des terres près de Genève.",
+    "en": "Bégon is abbot of Conques. The abbey also has lands near Geneva."
    },
    {
     "fr": "Rouergue, Genève, Alsace : une seule abbaye relie ces routes.",
@@ -381,8 +381,8 @@
     "en": "On 3 February 1112, Douce marries Raimond-Bérenger, count of Barcelona."
    },
    {
-    "fr": "Elle lui apporte la Provence, et Millau, en Rouergue.",
-    "en": "She brings him Provence, and Millau, in Rouergue."
+    "fr": "Douce apporte à Raimond-Bérenger la Provence, et Millau, en Rouergue.",
+    "en": "Douce brings Raimond-Bérenger Provence, and Millau, in Rouergue."
    },
    {
     "fr": "Aix et Millau ont les mêmes princes. Le nom a pu suivre cette route.",
@@ -512,8 +512,8 @@
   "travel": "",
   "lines": [
    {
-    "fr": "En Rouergue, le 22 décembre 1235, un prieur nommé Bego est au cloître de Vabres.",
-    "en": "In Rouergue, on 22 December 1235, a prior named Bego is in the cloister of Vabres."
+    "fr": "En Rouergue, le 22 décembre 1235, Bego est prieur au cloître de Vabres.",
+    "en": "In Rouergue, on 22 December 1235, Bego is prior in the cloister of Vabres."
    },
    {
     "fr": "Avec ses frères, il promet obéissance à l’abbé de Saint-Victor de Marseille.",
@@ -572,8 +572,8 @@
   "travel": "On foot through the shaded lanes of Aix, his mail laid aside.",
   "lines": [
    {
-    "fr": "Le 23 juillet 1239, il épouse Catherine d’Oraison.",
-    "en": "On 23 July 1239, he marries Catherine d’Oraison."
+    "fr": "Le 23 juillet 1239, Henry épouse Catherine d’Oraison.",
+    "en": "On 23 July 1239, Henry marries Catherine d’Oraison."
    },
    {
     "fr": "Ils auront quatre fils et une fille.",
@@ -683,8 +683,8 @@
     "en": "October 1253. Henry dictates his will."
    },
    {
-    "fr": "Il y nomme Nicolas, Louis, Alexandre et Jacques. Leur sœur est Artaude.",
-    "en": "It names Nicolas, Louis, Alexandre and Jacques. Their sister is Artaude."
+    "fr": "Henry y nomme Nicolas, Louis, Alexandre et Jacques. Leur sœur est Artaude.",
+    "en": "Henry names Nicolas, Louis, Alexandre and Jacques in it. Their sister is Artaude."
    }
   ],
   "source": "scripts/films/crayon/recits_a.py : fils-henry ; data/family.json : henry-aix-1225",
@@ -887,8 +887,8 @@
     "en": "Jean de Pingon, Henry’s grandson, serves Louis of Savoy, baron of Vaud."
    },
    {
-    "fr": "Le premier mercredi après la mi-carême 1295, il reçoit 200 livres pour s’équiper en chevalier.",
-    "en": "On the first Wednesday after Mid-Lent 1295, he is given 200 livres to equip himself as a knight."
+    "fr": "Le premier mercredi après la mi-carême 1295, Jean reçoit 200 livres pour s’équiper en chevalier.",
+    "en": "On the first Wednesday after Mid-Lent 1295, Jean is given 200 livres to equip himself as a knight."
    }
   ],
   "source": "scripts/films/crayon/recits_a.py : vaud ; data/family.json : jean-1295",
@@ -943,8 +943,8 @@
     "en": "On 23 July 1332, one Jacques acknowledges that he holds a fief from Bermond, knight of Aix."
    },
    {
-    "fr": "En 1337, sa veuve Alaface achète un bien au nom de leurs fils, Louis et Peyret.",
-    "en": "In 1337, his widow Alaface buys a property in the name of their sons, Louis and Peyret."
+    "fr": "En 1337, Alaface, veuve de Bermond, achète un bien au nom de leurs fils, Louis et Peyret.",
+    "en": "In 1337, Alaface, Bermond’s widow, buys a property in the name of their sons, Louis and Peyret."
    },
    {
     "fr": "Quatre siècles plus tard, des juges reliront ces actes pour rendre un arrêt à la Royale Chambre des comptes de Turin.",
@@ -995,12 +995,12 @@
     "en": "Guillaume, born at Aix, travels very far."
    },
    {
-    "fr": "La maison le dit chancelier de Jean, roi de Bohême, puis de Savoie.",
-    "en": "The family calls him chancellor to John, king of Bohemia, then of Savoy."
+    "fr": "Selon la maison, Guillaume est chancelier de Jean, roi de Bohême, puis de Savoie.",
+    "en": "The family calls Guillaume chancellor to John, king of Bohemia, then of Savoy."
    },
    {
-    "fr": "Des lettres du 7 mars 1337 le nomment archidiacre d’Orange.",
-    "en": "Letters of 7 March 1337 name him archdeacon of Orange."
+    "fr": "Des lettres du 7 mars 1337 nomment Guillaume archidiacre d’Orange.",
+    "en": "Letters of 7 March 1337 name Guillaume archdeacon of Orange."
    }
   ],
   "source": "scripts/films/crayon/recits_a.py : chancelier ; data/family.json : guillaume-pingon",
@@ -1107,8 +1107,8 @@
     "en": "“Pierre de Pingon, come from Provence to the court of Savoy.”"
    },
    {
-    "fr": "Il épouse Pernette d’Orlyé. La maison a changé de montagnes.",
-    "en": "He marries Pernette d’Orlyé. The family has changed mountains."
+    "fr": "Pierre épouse Pernette d’Orlyé. La maison a changé de montagnes.",
+    "en": "Pierre marries Pernette d’Orlyé. The family has changed mountains."
    }
   ],
   "source": "scripts/integrate_films.py : chemin ; scripts/films/crayon/recits_a.py : fils-damoiseau ; data/family.json : pierre-damoiseau",
@@ -1159,8 +1159,8 @@
     "en": "In 1418, Jean de Pingon is Queen Yolande’s archivist and secretary."
    },
    {
-    "fr": "C’est lui qui négociera le traité de dédition de Nice à la Savoie.",
-    "en": "It is he who will negotiate the treaty ceding Nice to Savoy."
+    "fr": "C’est Jean qui négociera le traité de dédition de Nice à la Savoie.",
+    "en": "It is Jean who will negotiate the treaty ceding Nice to Savoy."
    }
   ],
   "source": "scripts/films/crayon/recits_a.py : yolande ; data/family.json : jean-pingon-aix-1418",
@@ -1211,16 +1211,16 @@
   "travel": "North again up the Rhône by towed barge, then on foot up through the gorges to the plateau.",
   "lines": [
    {
-    "fr": "Aranc, 1424. Noble François dicte son testament.",
-    "en": "Aranc, 1424. The nobleman François dictates his will."
+    "fr": "Aranc, 1424. François dicte son testament.",
+    "en": "Aranc, 1424. François dictates his will."
    },
    {
-    "fr": "Son fils Antoine sera son héritier.",
-    "en": "His son Antoine will be his heir."
+    "fr": "Antoine, fils de François, sera son héritier.",
+    "en": "Antoine, François’s son, will be his heir."
    },
    {
-    "fr": "Son neveu Pierre est secrétaire des ducs de Savoie.",
-    "en": "His nephew Pierre is secretary to the dukes of Savoy."
+    "fr": "Pierre, neveu de François, est secrétaire des ducs de Savoie.",
+    "en": "Pierre, François’s nephew, is secretary to the dukes of Savoy."
    }
   ],
   "source": "scripts/integrate_films.py : testament ; data/family.json : francois-1424 ; monographie.html#francois-1424-testament",
@@ -1363,8 +1363,8 @@
     "en": "Amad, godson of Duke Amadeus, is a knight of Rhodes."
    },
    {
-    "fr": "Il meurt dans l’île, en 1463, loin des montagnes.",
-    "en": "He dies on the island in 1463, far from the mountains."
+    "fr": "Amad meurt dans l’île, en 1463, loin des montagnes.",
+    "en": "Amad dies on the island in 1463, far from the mountains."
    }
   ],
   "source": "scripts/integrate_films.py : chevaliers ; data/family.json : amad-rhodes-1463 (mémoire de Cusy)",
@@ -1411,8 +1411,8 @@
     "en": "Pierre, secretary to the dukes, gives a missal and a chalice."
    },
    {
-    "fr": "La note de son don se lit encore dans un livre de Chambéry.",
-    "en": "The note of his gift can still be read in a book at Chambéry."
+    "fr": "La note du don de Pierre se lit encore dans un livre de Chambéry.",
+    "en": "The note of Pierre’s gift can still be read in a book at Chambéry."
    }
   ],
   "source": "scripts/films/crayon/recits_a.py : missel ; data/family.json : pierre-secretaire",
@@ -1559,12 +1559,12 @@
   "travel": "Down from the plateau, along the river and into the snowy streets of Chambéry.",
   "lines": [
    {
-    "fr": "Rue de la Grenaterie naît Emmanuel-Philibert, l’aîné de huit enfants.",
-    "en": "In rue de la Grenaterie Emmanuel-Philibert is born, the eldest of eight."
+    "fr": "Rue de la Grenaterie, chez Louis II et Françoise, naît Emmanuel-Philibert, l’aîné de huit enfants.",
+    "en": "In rue de la Grenaterie, in the home of Louis II and Françoise, Emmanuel-Philibert is born, the eldest of eight."
    },
    {
-    "fr": "C’est lui qui écrira l’histoire de la maison.",
-    "en": "It is he who will write the family’s history."
+    "fr": "C’est Emmanuel-Philibert qui écrira l’histoire de la maison.",
+    "en": "It is Emmanuel-Philibert who will write the family’s history."
    }
   ],
   "source": "scripts/films/crayon/recits_b.py : louis-deux ; chapitres.html#filiberto-historiographe ; data/family.json : emmanuel-philibert",
@@ -1611,8 +1611,8 @@
     "en": "Antoine, Édouard’s son, leaves for the war of Pavia."
    },
    {
-    "fr": "Il meurt jeune, et repose à La Motte.",
-    "en": "He dies young, and rests at La Motte."
+    "fr": "Antoine meurt jeune, et repose à La Motte.",
+    "en": "Antoine dies young, and rests at La Motte."
    }
   ],
   "source": "scripts/films/crayon/recits_b.py : edouard ; data/family.json : antoine-pavie (mémoire de Cusy, f. 183v)",
@@ -1663,16 +1663,16 @@
   "travel": "Home from Italy over the pass; from the house the road slopes straight down to the Mediterranean.",
   "lines": [
    {
-    "fr": "Antoine naît au château de Pingon. En 1549, l’ordre de Malte le reçoit.",
-    "en": "Antoine was born at the castle of Pingon. In 1549 the Order of Malta admits him."
+    "fr": "Antoine naît au château de Pingon. En 1549, l’ordre de Malte reçoit Antoine.",
+    "en": "Antoine was born at the castle of Pingon. In 1549 the Order of Malta admits Antoine."
    },
    {
-    "fr": "Il dit adieu aux siens et part sur la mer.",
-    "en": "He says farewell to his family and goes to sea."
+    "fr": "Antoine dit adieu aux siens et part sur la mer.",
+    "en": "Antoine says farewell to his family and goes to sea."
    },
    {
-    "fr": "Un martyrologe le dit tué lors d’une bataille contre les Turcs, en 1551.",
-    "en": "A martyrology says he was killed in a battle against the Turks, in 1551."
+    "fr": "Un martyrologe rapporte qu’Antoine est tué lors d’une bataille contre les Turcs, en 1551.",
+    "en": "A martyrology says Antoine was killed in a battle against the Turks, in 1551."
    }
   ],
   "source": "scripts/films/crayon/recits_b.py : antoine-malte ; data/family.json : antoine-malte-1549",
@@ -1719,8 +1719,8 @@
     "en": "At Aix, Emmanuel-Philibert de Pingon, come from Savoy, finds the chapel of his forebears."
    },
    {
-    "fr": "Sur le mur, l’écu d’azur et d’or. La veuve de Claude lui donne de vieux actes.",
-    "en": "On the wall, the blue and gold shield. Claude’s widow gives him old deeds."
+    "fr": "Sur le mur, l’écu d’azur et d’or. La veuve de Claude donne à Emmanuel-Philibert de vieux actes.",
+    "en": "On the wall, the blue and gold shield. Claude’s widow gives Emmanuel-Philibert old deeds."
    }
   ],
   "source": "data/family.json : emmanuel-philibert (Hic vita mea, arrêt de 1779, p. 45-46)",
@@ -1763,16 +1763,16 @@
   "travel": "From the church to the inn, in the same town.",
   "lines": [
    {
-    "fr": "À l’hôtellerie, le hasard lui fait croiser Michel Nostradamus.",
-    "en": "At the inn, chance brings him face to face with Michel Nostradamus."
+    "fr": "À l’hôtellerie, Emmanuel-Philibert croise par hasard Michel Nostradamus.",
+    "en": "At the inn, chance brings Emmanuel-Philibert face to face with Michel Nostradamus."
    },
    {
     "fr": "« Tu songes à prendre femme. Tu en auras une très féconde. »",
     "en": "“You are thinking of taking a wife. You will have a most fruitful one.”"
    },
    {
-    "fr": "Deux mois plus tard, il se marie. Ils auront neuf enfants.",
-    "en": "Two months later, he marries. They will have nine children."
+    "fr": "Deux mois plus tard, Emmanuel-Philibert se marie. Emmanuel-Philibert et Philiberte auront neuf enfants.",
+    "en": "Two months later, Emmanuel-Philibert marries. Emmanuel-Philibert and Philiberte will have nine children."
    }
   ],
   "source": "Hic vita mea, arrêt de 1779, p. 45 ; pieces/sources/nostradamus-annecy-2026-12-31.md",
@@ -1815,12 +1815,12 @@
   "travel": "On horseback from Provence to Savoy; the brothers pass Cusy, then the road goes on to the court.",
   "lines": [
    {
-    "fr": "En 1560, Emmanuel-Philibert et son frère Louis ont acheté Cusy.",
-    "en": "In 1560, Emmanuel-Philibert and his brother Louis bought Cusy."
+    "fr": "En 1560, Emmanuel-Philibert de Pingon et Louis ont acheté Cusy.",
+    "en": "In 1560, Emmanuel-Philibert de Pingon and Louis bought Cusy."
    },
    {
-    "fr": "Le duc le fait baron, avec l’épée, « et un baiser à la joue dextre ».",
-    "en": "The duke makes him baron, with the sword “and a kiss on the right cheek”."
+    "fr": "Le duc Emmanuel-Philibert de Savoie fait Emmanuel-Philibert de Pingon baron, avec l’épée, « et un baiser à la joue dextre ».",
+    "en": "Duke Emmanuel-Philibert of Savoy makes Emmanuel-Philibert de Pingon baron, with the sword “and a kiss on the right cheek”."
    }
   ],
   "source": "chapitres.html#cusy-barons ; scripts/films/crayon/recits_b.py : achat-cusy",
@@ -1875,8 +1875,8 @@
     "en": "Aix, June 1566. The elder line is dying out."
    },
    {
-    "fr": "Elle remet ses armes pures, d’azur à la fasce d’or, aux cousins de Savoie.",
-    "en": "It passes its plain arms, blue with a gold band, to the cousins of Savoy."
+    "fr": "Magdeléne remet les armes pures, d’azur à la fasce d’or, aux cousins de Savoie.",
+    "en": "Magdeléne passes the plain arms, blue with a gold band, to the cousins of Savoy."
    }
   ],
   "source": "scripts/films/crayon/recits_b.py : fin-provence ; chapitres.html (arrêt de 1779, notaire Delfin) ; data/family.json : magdeleine-aix-1566",
@@ -1923,12 +1923,12 @@
     "en": "“There is no other wealth than knowledge.”"
    },
    {
-    "fr": "De Turin, l’historien écrit à son fils Bérold, écolier à Annecy.",
-    "en": "From Turin, the historian writes to his son Bérold, a schoolboy at Annecy."
+    "fr": "De Turin, Emmanuel-Philibert écrit à Bérold, écolier à Annecy.",
+    "en": "From Turin, Emmanuel-Philibert writes to Bérold, a schoolboy at Annecy."
    },
    {
-    "fr": "Il lui envoie son premier cachet, pour qu’il écrive souvent.",
-    "en": "He sends him his first seal, so that he will write often."
+    "fr": "Emmanuel-Philibert envoie à Bérold son premier cachet, pour que Bérold écrive souvent.",
+    "en": "Emmanuel-Philibert sends Bérold his first seal, so that Bérold will write often."
    }
   ],
   "source": "scripts/films/crayon/recits_b.py : lettre-pere",
@@ -1963,16 +1963,16 @@
   "travel": "The schoolboy walks south from Annecy and grows up on the way; at Cusy he takes a horse.",
   "lines": [
    {
-    "fr": "Bérold écrit à sa fiancée Charlotte, sa « belle maystresse ».",
-    "en": "Bérold writes to his betrothed Charlotte, his “fair mistress”."
+    "fr": "Bérold écrit à Charlotte, sa fiancée, sa « belle maystresse ».",
+    "en": "Bérold writes to Charlotte, his betrothed, his “fair mistress”."
    },
    {
     "fr": "Il signe près d’un cœur percé d’une flèche.",
     "en": "He signs beside a heart pierced by an arrow."
    },
    {
-    "fr": "Trente-trois ans plus tard, leur fils retrouvera la lettre.",
-    "en": "Thirty-three years later, their son will find the letter."
+    "fr": "Trente-trois ans plus tard, Aymé retrouvera la lettre.",
+    "en": "Thirty-three years later, Aymé will find the letter."
    }
   ],
   "source": "scripts/films/crayon/recits_b.py : lettre-amour ; data/family.json : berard",
@@ -2067,8 +2067,8 @@
     "en": "At Thonon, the Protestants want to ring the Catholics’ bell."
    },
    {
-    "fr": "« Je vous supplie tres humblement de bailler ma lettre » à Son Altesse. Il signe : « Vostre tres humble neveu et serviteur ».",
-    "en": "“I beg you most humbly to hand over my letter” to His Highness. He signs: “Your very humble nephew and servant”."
+    "fr": "« Je vous supplie tres humblement de bailler ma lettre » à Son Altesse. François de Sales signe : « Vostre tres humble neveu et serviteur ».",
+    "en": "“I beg you most humbly to hand over my letter” to His Highness. Francis de Sales signs: “Your very humble nephew and servant”."
    }
   ],
   "source": "Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 204 ; Œuvres de saint François de Sales, t. XI, lettre CV ; pieces/sources/pierre-henri-p201-238-2026-12-31.md",
@@ -2115,8 +2115,8 @@
     "en": "Dom Philippin of Savoy fights a duel with Créquy."
    },
    {
-    "fr": "Son second est Charles-Emmanuel de Pingon.",
-    "en": "His second is Charles-Emmanuel de Pingon."
+    "fr": "Charles-Emmanuel de Pingon est le second de Dom Philippin de Savoie.",
+    "en": "Charles-Emmanuel de Pingon is the second of Dom Philippin of Savoy."
    }
   ],
   "source": "scripts/integrate_films.py : duel ; data/family.json : charles-emmanuel-pingon (Guichenon, p. 768 ; tapuscrit, p. 199)",
@@ -2171,8 +2171,8 @@
     "en": "Philiberte, Bérold’s daughter, marries Louis de Sales."
    },
    {
-    "fr": "Le frère du marié bénit leur mariage : c’est saint François de Sales.",
-    "en": "The groom’s brother blesses the marriage: he is Saint Francis de Sales."
+    "fr": "Saint François de Sales, frère de Louis de Sales, bénit le mariage de Philiberte et de Louis.",
+    "en": "Saint Francis de Sales, brother of Louis de Sales, blesses the marriage of Philiberte and Louis."
    }
   ],
   "source": "scripts/films/crayon/recits_b.py : sales ; data/family.json : philiberte-pingon-sales",
@@ -2231,8 +2231,8 @@
     "en": "Philibert and Innocent live about forty hours."
    },
    {
-    "fr": "Leur père écrit leurs noms dans son livre.",
-    "en": "Their father writes their names in his book."
+    "fr": "Aymé écrit les noms de Philibert et d’Innocent dans son livre.",
+    "en": "Aymé writes the names of Philibert and Innocent in his book."
    }
   ],
   "source": "scripts/films/crayon/recits_b.py : jumeaux (livre de raison d’Aymé)",
@@ -2283,12 +2283,12 @@
   "travel": "Through the Rhône gorges and up on foot to the plateau of Aranc in hard frost.",
   "lines": [
    {
-    "fr": "Aranc, 1635. Noble Benoît achète trois pièces de terre.",
-    "en": "Aranc, 1635. The nobleman Benoît buys three plots of land."
+    "fr": "Aranc, 1635. Benoît de Pingon achète trois pièces de terre.",
+    "en": "Aranc, 1635. Benoît de Pingon buys three plots of land."
    },
    {
-    "fr": "La terre lui est remise selon l’usage : « par le bail d’une plume ».",
-    "en": "The land is made over by custom: “by the handing over of a feather”."
+    "fr": "La terre est remise à Benoît de Pingon selon l’usage : « par le bail d’une plume ».",
+    "en": "The land is made over to Benoît de Pingon by custom: “by the handing over of a feather”."
    }
   ],
   "source": "scripts/integrate_films.py : plume ; data/family.json : benoit-aranc ; monographie.html#acquisition-1635",
@@ -2335,12 +2335,12 @@
     "en": "Antoine-François, general of the mines of Savoy, makes firearms."
    },
    {
-    "fr": "Cent vingt ouvriers y travaillent. En 1638, le Thiou fait tourner sa roue.",
-    "en": "One hundred and twenty people work there. In 1638, the Thiou turns his wheel."
+    "fr": "Cent vingt ouvriers y travaillent. En 1638, le Thiou fait tourner la roue d’Antoine-François.",
+    "en": "One hundred and twenty people work there. In 1638, the Thiou turns Antoine-François’s wheel."
    },
    {
-    "fr": "Pour l’eau, il donne mille clous par an au château. Le couvent proteste, la ville le soutient.",
-    "en": "For the water, he gives the castle a thousand nails a year. The convent protests; the town supports him."
+    "fr": "Pour l’eau, Antoine-François donne mille clous par an au château. Le couvent proteste, la ville soutient Antoine-François.",
+    "en": "For the water, Antoine-François gives the castle a thousand nails a year. The convent protests; the town supports Antoine-François."
    }
   ],
   "source": "scripts/films/crayon/recits_b.py : clouterie ; data/family.json : antoine-francois-annecy",
@@ -2387,8 +2387,8 @@
     "en": "Jean-Antoine, of Aranc, marries Anne Morrier, by contract before the notary Rivat."
    },
    {
-    "fr": "Il sera recteur de la chapelle Saint-Michel, fondée par des aïeux Pingon.",
-    "en": "He will be rector of the chapel of Saint-Michel, founded by Pingon forebears."
+    "fr": "Jean-Antoine sera recteur de la chapelle Saint-Michel, fondée par des aïeux Pingon.",
+    "en": "Jean-Antoine will be rector of the chapel of Saint-Michel, founded by Pingon forebears."
    }
   ],
   "source": "scripts/films/crayon/recits_b.py : jean-antoine ; data/family.json : jean-antoine-pingon ; monographie.html#aranc-living (visite du 30 août 1655, recteur en 1661)",
@@ -2443,8 +2443,8 @@
     "en": "At Cusy, the Charvets are said to have found gold and to make false coins."
    },
    {
-    "fr": "Charvet est bastonné par les hommes d’armes des barons ; l’affaire va au Sénat.",
-    "en": "Charvet is beaten with a stick by the barons’ men-at-arms; the case goes to the Senate."
+    "fr": "Les hommes d’armes de Jacques-Sylvestre et de Claude-Eugène donnent la bastonnade à Charvet ; appel au Sénat.",
+    "en": "Charvet is beaten with a stick by the men-at-arms of Jacques-Sylvestre and Claude-Eugène; Charvet appeals to the Senate."
    }
   ],
   "source": "scripts/integrate_films.py : foire (tapuscrit, p. 190-191)",
@@ -2499,8 +2499,8 @@
     "en": "Claude-Eugène signs his verses “the Knight of the Bees”."
    },
    {
-    "fr": "Le mémoire de la maison le dit présent au contrat de mariage de Louis XIV.",
-    "en": "The family memoir places him at the marriage contract of Louis XIV."
+    "fr": "Selon le mémoire de la maison, Claude-Eugène est présent au contrat de mariage de Louis XIV.",
+    "en": "The family memoir places Claude-Eugène at the marriage contract of Louis XIV."
    }
   ],
   "source": "scripts/integrate_films.py : abeilles ; data/family.json : claude-eugene-cusy",
@@ -2539,8 +2539,8 @@
     "en": "Jacques, son of Victor-Amédée, is on the banks of the Rhine."
    },
    {
-    "fr": "Il y est tué le jour de la Pentecôte 1672.",
-    "en": "He is killed there on Whit Sunday 1672."
+    "fr": "Jacques y est tué le jour de la Pentecôte 1672.",
+    "en": "Jacques is killed there on Whit Sunday 1672."
    }
   ],
   "source": "scripts/films/crayon/recits_b.py : rhin ; data/family.json : jacques-rhin-1672 (tapuscrit)",
@@ -2595,8 +2595,8 @@
     "en": "Jean-Baptiste has left Bugey and settled in Franche-Comté."
    },
    {
-    "fr": "Son fils Claude-Antoine est baptisé à Étrepigney. C’est la branche de Dole.",
-    "en": "His son Claude-Antoine is baptised at Étrepigney. This is the Dole branch."
+    "fr": "Claude-Antoine, fils de Jean-Baptiste, est baptisé à Étrepigney. C’est la branche de Dole.",
+    "en": "Claude-Antoine, Jean-Baptiste’s son, is baptised at Étrepigney. This is the Dole branch."
    }
   ],
   "source": "scripts/films/crayon/recits_c.py : dole ; data/family.json : jean-baptiste-etrepigney",
@@ -2703,8 +2703,8 @@
     "en": "Joseph, a merchant of Aranc, marries Thérèse Mollie."
    },
    {
-    "fr": "Leur petit-fils Augustin se mariera à Aranc, en 1789.",
-    "en": "Their grandson Augustin will marry at Aranc, in 1789."
+    "fr": "Augustin, petit-fils de Joseph et de Thérèse, se mariera à Aranc, en 1789.",
+    "en": "Augustin, grandson of Joseph and Thérèse, will marry at Aranc, in 1789."
    }
   ],
   "source": "scripts/films/crayon/recits_c.py : mollie ; data/family.json : joseph-mollie",
@@ -2751,8 +2751,8 @@
     "en": "Philippe-Eugène has left the Navarre regiment."
    },
    {
-    "fr": "À Metz, il épouse Barbe Bastien. Ils auront treize enfants.",
-    "en": "At Metz, he marries Barbe Bastien. They will have thirteen children."
+    "fr": "À Metz, Philippe-Eugène épouse Barbe Bastien. Philippe-Eugène et Barbe auront treize enfants.",
+    "en": "At Metz, Philippe-Eugène marries Barbe Bastien. Philippe-Eugène and Barbe will have thirteen children."
    }
   ],
   "source": "scripts/films/crayon/recits_c.py : metz ; data/family.json : philippe-eugene-metz",
@@ -2787,12 +2787,12 @@
   "travel": "By coach from Lorraine to Savoy, the last stretch on foot among the vines.",
   "lines": [
    {
-    "fr": "Un jeune maître lui donne des leçons : Jean-Jacques Rousseau.",
-    "en": "A young tutor gives him lessons: Jean-Jacques Rousseau."
+    "fr": "Jean-Jacques Rousseau, jeune maître, donne des leçons à François-Marie-Hyacinthe.",
+    "en": "Jean-Jacques Rousseau, a young tutor, gives lessons to François-Marie-Hyacinthe."
    },
    {
-    "fr": "L’élève sera capitaine de galères de l’ordre de Malte.",
-    "en": "The pupil will be a galley captain of the Order of Malta."
+    "fr": "François-Marie-Hyacinthe sera capitaine de galères de l’ordre de Malte.",
+    "en": "François-Marie-Hyacinthe will be a galley captain of the Order of Malta."
    }
   ],
   "source": "scripts/integrate_films.py : rousseau (tapuscrit, p. 218)",
@@ -2843,16 +2843,16 @@
   "travel": "By sea back to Provence, up the Rhône to Lake Geneva, on foot along an avenue of bare elms.",
   "lines": [
    {
-    "fr": "Voltaire écrit à son voisin, Hyacinthe de Pingon.",
-    "en": "Voltaire writes to his neighbour, Hyacinthe de Pingon."
+    "fr": "Voltaire écrit à Hyacinthe, son voisin.",
+    "en": "Voltaire writes to Hyacinthe, his neighbour."
    },
    {
     "fr": "Il est question de la terre de Feuillasse, à céder à vie.",
     "en": "It concerns the estate of Feuillasse, to be made over for life."
    },
    {
-    "fr": "Le comte répond le 28 mars.",
-    "en": "The count replies on 28 March."
+    "fr": "Hyacinthe répond le 28 mars.",
+    "en": "Hyacinthe replies on 28 March."
    }
   ],
   "source": "chapitres.html#voltaire-feuillasse ; scripts/integrate_films.py : voltaire ; data/family.json : hiacynthe-sallenoves",
@@ -2903,8 +2903,8 @@
   "travel": "By road, from the scene before.",
   "lines": [
    {
-    "fr": "Il y a une noce chez les Pingon. Voltaire invite tout le monde.",
-    "en": "There is a wedding at the Pingons’. Voltaire invites everyone."
+    "fr": "Il y a une noce chez les Pingon. Voltaire invite Louise-Catherine et toute la noce.",
+    "en": "There is a wedding at the Pingons’. Voltaire invites Louise-Catherine and the whole wedding party."
    },
    {
     "fr": "« Je voudrais avoir des lits pour vous, mais je n’ai que des pierres et des maçons. »",
@@ -2967,8 +2967,8 @@
     "en": "On 19 January 1779, the judges of Turin have reread the old deeds of Aix."
    },
    {
-    "fr": "Ils reconnaissent la maison. À Dole, trois jeunes gens font imprimer l’arrêt.",
-    "en": "They recognise the family. At Dole, three young people have the decree printed."
+    "fr": "Les juges reconnaissent la maison. À Dole, Augustin-Charles, Françoise-Magdeleine et Anne-Philippe-Augustine font imprimer l’arrêt.",
+    "en": "The judges recognise the family. At Dole, Augustin-Charles, Françoise-Magdeleine and Anne-Philippe-Augustine have the decree printed."
    }
   ],
   "source": "scripts/films/crayon/recits_c.py : arret ; data/family.json : augustin-charles-dole",
@@ -3027,16 +3027,16 @@
   "travel": "By road, from the scene before.",
   "lines": [
    {
-    "fr": "Le chanoine Gaspard a lu les vieux titres, un à un.",
-    "en": "Canon Gaspard has read the old deeds, one by one."
+    "fr": "Gaspard, chanoine-comte de Lyon, a lu les vieux titres, un à un.",
+    "en": "Gaspard, canon-count of Lyon, has read the old deeds, one by one."
    },
    {
     "fr": "Savoie, Aranc et Dole sortent du même Pierre de Pingon.",
     "en": "Savoy, Aranc and Dole come from the same Pierre de Pingon."
    },
    {
-    "fr": "Devant notaires, il « les reconnaît pour ses parents ».",
-    "en": "Before notaries, he “recognises them as his kin”."
+    "fr": "Devant notaires, Gaspard « les reconnaît pour ses parents ».",
+    "en": "Before notaries, Gaspard “recognises them as his kin”."
    }
   ],
   "source": "Archives du Rhône, minutes Dugueyt, E3 9460 ; Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 233–234 ; pieces/sources/pierre-henri-p201-238-2026-12-31.md",
@@ -3079,12 +3079,12 @@
   "travel": "By stagecoach from Dole to Écully, then down to the quays of Lyon on foot.",
   "lines": [
    {
-    "fr": "Le 10 mai, à Écully, elle a épousé l’inventeur Jouffroy d’Abbans.",
-    "en": "On 10 May, at Écully, she married the inventor Jouffroy d’Abbans."
+    "fr": "Le 10 mai, à Écully, Françoise-Magdeleine a épousé Claude-François de Jouffroy d’Abbans, inventeur.",
+    "en": "On 10 May, at Écully, Françoise-Magdeleine married Claude-François de Jouffroy d’Abbans, an inventor."
    },
    {
-    "fr": "Le 15 juillet, son bateau à vapeur remonte la Saône devant la foule.",
-    "en": "On 15 July, his steamboat travels up the Saône before the crowd."
+    "fr": "Le 15 juillet, le bateau à vapeur de Claude-François remonte la Saône devant la foule.",
+    "en": "On 15 July, Claude-François’s steamboat travels up the Saône before the crowd."
    }
   ],
   "source": "scripts/integrate_films.py : pyroscaphe ; data/family.json : francoise-magdeleine-dole, jouffroy-abbans",
@@ -3123,12 +3123,12 @@
     "en": "The silk workers of Lyon ask for two sous more."
    },
    {
-    "fr": "Le chanoine Gaspard va leur parler, de guinguette en guinguette.",
-    "en": "Canon Gaspard goes to talk to them, from tavern to tavern."
+    "fr": "Gaspard, chanoine-comte de Lyon, va parler aux ouvriers, de guinguette en guinguette.",
+    "en": "Gaspard, canon-count of Lyon, goes to talk to the workers, from tavern to tavern."
    },
    {
-    "fr": "Ils rentrent chez eux. La ville le chante : « fort honnête, mais bredouillon ».",
-    "en": "They go home. The city sings of him: “most honest, but a mumbler”."
+    "fr": "Les ouvriers rentrent chez eux. La ville chante Gaspard : « fort honnête, mais bredouillon ».",
+    "en": "The workers go home. The city sings of Gaspard: “most honest, but a mumbler”."
    }
   ],
   "source": "Monfalcon, Histoire de Lyon, t. III, p. 10 ; Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 221–222 ; pieces/sources/pierre-henri-p201-238-2026-12-31.md",
@@ -3231,12 +3231,12 @@
     "en": "At seventy-two, Gaspard wants to bring Louis XVI to Lyon."
    },
    {
-    "fr": "Il réunit un envoyé du roi et Denis Monnet, ouvrier en soie.",
-    "en": "He brings together an envoy of the king and Denis Monnet, a silk worker."
+    "fr": "Gaspard réunit un envoyé de Louis XVI et Denis Monnet, ouvrier en soie.",
+    "en": "Gaspard brings together an envoy of Louis XVI and Denis Monnet, a silk worker."
    },
    {
-    "fr": "Le roi hésite, le secret est éventé. Il faut partir.",
-    "en": "The king hesitates, the secret is out. It is time to leave."
+    "fr": "Louis XVI hésite, le secret est éventé. Il faut partir.",
+    "en": "Louis XVI hesitates, the secret is out. It is time to leave."
    }
   ],
   "source": "E. Vingtrinier, La contre-révolution, 1924, t. I, p. 82–83 et 340 ; Pierre-Henri de Pingon, tapuscrit inédit, chap. III, p. 222–224 ; pieces/sources/pierre-henri-p201-238-2026-12-31.md",
@@ -3279,12 +3279,12 @@
   "travel": "From the plateau down to Lyon; then flight by night on horseback, stopped at Belley, over the Rhône into Savoy.",
   "lines": [
    {
-    "fr": "Le chanoine Gaspard fuit Lyon et la Révolution. Il a soixante-douze ans.",
-    "en": "Canon Gaspard flees Lyon and the Revolution. He is seventy-two."
+    "fr": "Gaspard, chanoine-comte de Lyon, fuit Lyon et la Révolution. Gaspard a soixante-douze ans.",
+    "en": "Gaspard, canon-count of Lyon, flees Lyon and the Revolution. Gaspard is seventy-two."
    },
    {
-    "fr": "Arrêté à Belley, il repart. À Noël, il frappe à la porte de Marlioz.",
-    "en": "Arrested at Belley, he sets off again. At Christmas, he knocks at Marlioz."
+    "fr": "Arrêté à Belley, Gaspard repart. À Noël, Gaspard frappe à la porte de Marlioz.",
+    "en": "Arrested at Belley, Gaspard sets off again. At Christmas, Gaspard knocks at Marlioz."
    }
   ],
   "source": "scripts/films/crayon/recits_c.py : noel ; data/family.json : gaspard-chanoine-lyon (tapuscrit)",
@@ -3339,8 +3339,8 @@
     "en": "Worship is in hiding. Françoise-Magdeleine opens her house at Écully."
    },
    {
-    "fr": "Un petit paysan y fait sa première communion : le futur curé d’Ars.",
-    "en": "A peasant boy makes his first communion there: the future Curé d’Ars."
+    "fr": "Jean-Marie Vianney, petit paysan, y fait sa première communion ; Jean-Marie sera le curé d’Ars.",
+    "en": "Jean-Marie Vianney, a peasant boy, makes his first communion there; Jean-Marie will become the Curé d’Ars."
    }
   ],
   "source": "scripts/integrate_films.py : communion (tapuscrit, p. 243-245) ; data/family.json : francoise-magdeleine-dole",
@@ -3387,12 +3387,12 @@
     "en": "Aimé-Vincent, count and officer, is locked up in Paris."
    },
    {
-    "fr": "Un médecin lui vient en aide : le docteur Guillotin.",
-    "en": "A physician comes to his aid: Doctor Guillotin."
+    "fr": "Le docteur Guillotin, médecin, vient en aide à Aimé-Vincent.",
+    "en": "Doctor Guillotin, a physician, comes to the aid of Aimé-Vincent."
    },
    {
-    "fr": "En 1800, il est libre et repart vers la Savoie.",
-    "en": "In 1800 he is free, and sets off again for Savoy."
+    "fr": "En 1800, Aimé-Vincent est libre et repart vers la Savoie.",
+    "en": "In 1800, Aimé-Vincent is free, and sets off again for Savoy."
    }
   ],
   "source": "scripts/films/crayon/recits_c.py : guillotin ; data/family.json : aime-vincent",
@@ -3435,16 +3435,16 @@
   "travel": "By road, from the scene before.",
   "lines": [
    {
-    "fr": "En prison, il avait fait un vœu, s’il échappait à la guillotine.",
-    "en": "In prison, he had made a vow, if he escaped the guillotine."
+    "fr": "En prison, Aimé-Vincent avait fait un vœu, s’il échappait à la guillotine.",
+    "en": "In prison, Aimé-Vincent had made a vow, if he escaped the guillotine."
    },
    {
-    "fr": "Il rachète pour cinquante louis la vieille chapelle de Rumilly.",
-    "en": "For fifty louis he buys back the old chapel of Rumilly."
+    "fr": "Aimé-Vincent rachète pour cinquante louis la vieille chapelle de Rumilly.",
+    "en": "For fifty louis Aimé-Vincent buys back the old chapel of Rumilly."
    },
    {
-    "fr": "Puis il la donne à la ville. Son nom reste au-dessus de la porte.",
-    "en": "Then he gives it to the town. His name remains above the door."
+    "fr": "Puis Aimé-Vincent donne la chapelle à la ville. Le nom d’Aimé-Vincent reste au-dessus de la porte.",
+    "en": "Then Aimé-Vincent gives the chapel to the town. Aimé-Vincent’s name remains above the door."
    },
    {
     "fr": "En 1808, Rumilly veut laisser « à la postérité un monument public » de sa reconnaissance.",
@@ -3715,8 +3715,8 @@
     "en": "After the cranes, cables climbing through the snow: Transcâble."
    },
    {
-    "fr": "Maurice, son frère, dirige l’entreprise.",
-    "en": "His brother Maurice runs the company."
+    "fr": "Maurice, frère de Pierre-Joseph, dirige l’entreprise.",
+    "en": "Maurice, Pierre-Joseph’s brother, runs the company."
    },
    {
     "fr": "En 1998, Belley donnera à Pierre-Joseph le nom d’une rue.",
