@@ -3283,8 +3283,8 @@
     "en": "Gaspard, canon-count of Lyon, flees Lyon and the Revolution. Gaspard is seventy-two."
    },
    {
-    "fr": "Arrêté à Belley, Gaspard repart. À Noël, Gaspard frappe à la porte de Marlioz.",
-    "en": "Arrested at Belley, Gaspard sets off again. At Christmas, Gaspard knocks at Marlioz."
+    "fr": "Arrêté à Belley, Gaspard repart. À Noël, Gaspard s’arrête au château de Marlioz.",
+    "en": "Arrested at Belley, Gaspard sets off again. At Christmas, Gaspard stops at the castle of Marlioz."
    }
   ],
   "source": "scripts/films/crayon/recits_c.py : noel ; data/family.json : gaspard-chanoine-lyon (tapuscrit)",
