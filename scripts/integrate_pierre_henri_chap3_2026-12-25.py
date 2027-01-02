@@ -1121,7 +1121,7 @@ def enrich(data):
     add_source(ay, cite("188–190"))
 
     js = ix["jacques-sylvestre-cusy"]
-    append_summary(js, "Avec Claude-Eugène, il bâtit une chapelle près du Pont de Bange. Le 25 juin 1651, à la foire de Cusy, l’avocat Charvet est bâtonné ; le procès va au Sénat de Savoie. Le 15 septembre 1689, Jacques-Sylvestre délivre le sauf-conduit pour son frère, visé à Brogny et Cruseilles le 20 septembre ; le 21 septembre, le marquis de Sales ordonne de garder Cusy et le Pont de Bange. Les sépultures de la chapelle sont détruites en 1886, lors de la reconstruction de l’église de Cusy.")
+    append_summary(js, "Avec Claude-Eugène, il bâtit une chapelle près du Pont de Bange. Le 25 juin 1651, à la foire de Cusy, l’avocat Charvet est bastonné ; le procès va au Sénat de Savoie. Le 15 septembre 1689, Jacques-Sylvestre délivre le sauf-conduit pour son frère, visé à Brogny et Cruseilles le 20 septembre ; le 21 septembre, le marquis de Sales ordonne de garder Cusy et le Pont de Bange. Les sépultures de la chapelle sont détruites en 1886, lors de la reconstruction de l’église de Cusy.")
     add_source(js, cite("190–195"))
     add_source(js, cite("197"))
 

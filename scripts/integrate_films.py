@@ -35,7 +35,7 @@ FILMS = [
   f"In September 1598, between Gières and Grenoble, Dom Philippin of Savoy fights Créquy. {T('charles-emmanuel-pingon','Charles-Emmanuel de Pingon')} is his second, according to Guichenon and the typescript of Pierre-Henri de Pingon."),
  ("foire", C, 'Aymé, capitaine au régiment de Savoie',
   "La foire de Cusy, 25 juin 1651",
-  f"Au temps de {T('jacques-sylvestre-cusy','Jacques-Sylvestre')} et de {T('claude-eugene-cusy','Claude-Eugène')}, l’avocat Charvet est bâtonné en pleine foire de Cusy. L’affaire va jusqu’au Sénat de Savoie. Le texte ne dit pas qui tient le bâton. Le récit est au tapuscrit de Pierre-Henri de Pingon, pages 190 et 191.",
+  f"Au temps de {T('jacques-sylvestre-cusy','Jacques-Sylvestre')} et de {T('claude-eugene-cusy','Claude-Eugène')}, l’avocat Charvet est bastonné en pleine foire de Cusy. L’affaire va jusqu’au Sénat de Savoie. Le texte ne dit pas qui tient le bâton. Le récit est au tapuscrit de Pierre-Henri de Pingon, pages 190 et 191.",
   "The fair at Cusy, 25 June 1651",
   f"In the days of {T('jacques-sylvestre-cusy','Jacques-Sylvestre')} and {T('claude-eugene-cusy','Claude-Eugène')}, the lawyer Charvet is beaten with a stick in the middle of the Cusy fair. The case goes up to the Senate of Savoy. The text does not say who held the stick. The story is in the typescript of Pierre-Henri de Pingon, pages 190 and 191."),
  ("abeilles", C, 'Claude-Eugène, qui se nomme dans ses vers',

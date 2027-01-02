@@ -42,7 +42,7 @@ L = {
   (15, 21.4, "Le mémoire de la maison le dit à Saint-Jean-de-Luz, pour le contrat de mariage de Louis XIV.", "The family memoir places him at Saint-Jean-de-Luz, for the marriage contract of Louis XIV."),
   (22.4, 28.6, "Et ses abeilles volent vers Cusy.", "And his bees fly home to Cusy.")],
  "foire": [(.8, 6.6, "25 juin 1651, jour de foire à Cusy.", "25 June 1651, fair day at Cusy."),
-  (7.6, 14, "L’avocat Charvet est bâtonné devant tout le monde.", "The lawyer Charvet is beaten with a stick, in front of everyone."),
+  (7.6, 14, "L’avocat Charvet est bastonné devant tout le monde.", "The lawyer Charvet is beaten with a stick, in front of everyone."),
   (15, 21, "L’affaire ne s’arrête pas là.", "The matter does not end there."),
   (22, 28.4, "Elle va jusqu’au Sénat de Savoie.", "It goes all the way to the Senate of Savoy.")],
  "rousseau": [(.8, 7, "Chambéry, 1738. François-Marie-Hyacinthe de Pingon prend des leçons auprès de Jean-Jacques Rousseau.", "Chambéry, 1738. François-Marie-Hyacinthe de Pingon takes lessons from Jean-Jacques Rousseau."),
