@@ -883,12 +883,12 @@
   "travel": "Back north over the high pass on horseback and down to the lake where the journey began.",
   "lines": [
    {
-    "fr": "Jean, petit-fils d’Henry, sert Louis de Savoie, baron de Vaud.",
-    "en": "Jean, Henry’s grandson, serves Louis of Savoy, baron of Vaud."
+    "fr": "Jean de Pingon, petit-fils d’Henry, sert Louis de Savoie, baron de Vaud.",
+    "en": "Jean de Pingon, Henry’s grandson, serves Louis of Savoy, baron of Vaud."
    },
    {
-    "fr": "Il reçoit 200 livres pour s’équiper en chevalier.",
-    "en": "He is given 200 livres to equip himself as a knight."
+    "fr": "Il reçoit 200 livres pour s’équiper : Jean de Pingon est fait chevalier.",
+    "en": "He is given 200 livres to equip himself: Jean de Pingon is made a knight."
    }
   ],
   "source": "scripts/films/crayon/recits_a.py : vaud ; data/family.json : jean-1295",
