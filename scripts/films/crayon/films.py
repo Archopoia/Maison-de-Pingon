@@ -8,8 +8,8 @@ def F_abeilles():
 def F_foire():
     burst=lambda t,a:None if t+a[0]*2.6<2.45+a[5]*.4 or t>7 else (lambda u:(.78+(a[1]-.5)*.35*u+.03*u,.2-.16*math.sin(min(u,1.6)*1.2)*(.5+a[4])+.055*u*u,1))(t+a[0]*2.6-2.45-a[5]*.4)
     fall=lambda t,a:(lambda u:(.12+a[1]*.76+math.sin(u*2+a[2]*6)*.03,-.02+u*.42,1))(((t*.32+a[4]*1.0)%1.0))
-    return[Scene(Pose('foA0','foA1',keys=((2.8,1),),dur=.8),7,cam=((.42,.33,1.),(.55,.35,1.16)),fx=(wind(.13,.15,.08,1.5),)),
-     Scene(Pose('foA2','foA3',keys=((2.0,1),(2.9,.8),(3.3,1),(4.1,.8),(4.5,1)),dur=.45),7.4,'R',over=sheets(16,burst,.05),fx=(wind(.12,.36,.09,2),),cam=((.5,.335,.99),(.52,.33,1.14))),
+    return[Scene(Pose('foA0','foA1','fade',keys=((2.6,1),),dur=1.1),7,cam=((.44,.33,1.),(.54,.35,1.14)),fx=(wind(.13,.15,.08,1.5),)),
+     Scene(Pose('foA2','foA3','fade',keys=((2.1,1),),dur=1.0),7.4,'R',over=sheets(16,burst,.05),fx=(wind(.12,.36,.09,2),),cam=((.48,.335,1.),(.52,.33,1.14))),
      Scene(Pose('foB0','foB1',keys=((2.6,1),)),7,'R',fx=(wind(.3,.4,.1,1.5),)),
      Scene(Pose('foB2','foB3','wipe',((1.3,1),),4.2,dir=(0,-1)),8,'D',over=sheets(26,fall,.05),fx=(glow(.1,.2,.12,.08,1.5),),mist=.1,cam=((.5,.36,1.),(.5,.31,1.14)))]
 def F_rousseau():
@@ -128,6 +128,17 @@ N={  # cases des planches du 1er janvier 2027 : nom -> (pose, effets, feuilles o
 'jaA1':lambda d:Scene(Pose('jaA0','jaA1','fade',((.9,1),),1.2),d,fx=(wind(.14,.13,.12,1.9),),over=petals(40),mist=.2,cam=C(.55,.335,1,.48,.33,1.16)),
 'jaA2':lambda d:Scene(Pose('jaA2'),d,fx=(T(.45,.2,5,1.4,3.6,.06),B(.5,.36,6,((1,1),(1.7,0),(2.4,1),(3.1,0),(3.8,1),(4.5,0)),.05,.06),T(.8,.19,-5,2.4,4.8,.05)),over=petals(24),mist=.15,cam=C(.45,.335,1,.55,.34,1.15)),
 'jaA3':lambda d:Scene(Pose('jaA3'),d,fx=(B(.52,.32,6,((1,1),(1.9,0),(2.8,1),(3.7,0),(4.6,1)),.06,.06),T(.26,.13,-5,1.6,4.2,.045),wind(.66,.2,.07,1.8)),over=petals(18),mist=.35,cam=C(.55,.335,1,.45,.32,1.13)),
+'soA0':lambda d:Scene(Pose('soA0','soA1','fade',((2.3,1),),1.2),d,fx=(wind(.14,.16,.08,1.6),),mist=.15,cam=C(.46,.335,1,.54,.32,1.13)),
+'soA1':lambda d:Scene(Pose('soA1'),d,fx=(wind(.14,.16,.08,1.6),),mist=.15,cam=C(.54,.335,1,.46,.32,1.13)),
+'soA2':lambda d:Scene(Pose('soA2','soA3','fade',((2.2,1),),1.2),d,fx=(water(.36,.55,2.2,.25,.95),wind(.12,.18,.1,2.0)),mist=.25,cam=C(.45,.335,1,.56,.31,1.14)),
+'lyA0':lambda d:Scene(Pose('lyA0','lyA1','fade',((2.3,1),),1.1),d,fx=(glow(.65,.28,.12,.2),),mist=.06,cam=C(.48,.335,1,.53,.32,1.15)),
+'lyA2':lambda d:Scene(Pose('lyA2','lyA3','fade',((2.3,1),),1.2),d,fx=(glow(.82,.28,.12,.18),),over=snow(65),mist=.25,cam=C(.45,.335,1,.55,.32,1.13)),
+'glA0':lambda d:Scene(Pose('glA0','glA1','fade',((2.3,1),),1.1),d,mist=.08,cam=C(.48,.335,1,.54,.32,1.14)),
+'glA2':lambda d:Scene(Pose('glA2','glA3','fade',((2.3,1),),1.1),d,fx=(wind(.14,.16,.08,1.6),),mist=.18,cam=C(.46,.335,1,.55,.32,1.13)),
+'brA0':lambda d:Scene(Pose('brA0','brA1','fade',((2.3,1),),1.2),d,fx=(wind(.14,.15,.08,1.5),),over=leaves(16),mist=.25,cam=C(.45,.335,1,.55,.32,1.13)),
+'brA2':lambda d:Scene(Pose('brA2','brA3','fade',((2.3,1),),1.2),d,fx=(glow(.15,.22,.12,.1),),mist=.1,cam=C(.46,.335,1,.54,.32,1.14)),
+'pjA0':lambda d:Scene(Pose('pjA0','pjA1','fade',((2.3,1),),1.2),d,mist=.12,cam=C(.46,.335,1,.55,.32,1.14)),
+'pjA2':lambda d:Scene(Pose('pjA2','pjA3','fade',((2.3,1),),1.2),d,fx=(wind(.15,.14,.08,1.5),),mist=.15,cam=C(.45,.335,1,.55,.31,1.14)),
 }
 def V(nom,dur,go='R'):
     s=N[nom](dur);s.go=go;return s
