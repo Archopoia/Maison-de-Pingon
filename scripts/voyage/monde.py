@@ -13,7 +13,33 @@ def ascend(i):
         if p not in G: G.add(p); ascend(p)
 for i in list(VU): ascend(i)
 for b in ('maurice', 'pierre-joseph', 'colette-marie'): G.update(enf(b))  # la génération d'avant celle du lac
-G = [i for i in G if bon(i)]; S_ = set(G)
+G = [i for i in G if bon(i)]
+# Dernier plan du Voyage : les Pingon, leurs conjoints et les figures des origines.
+ORIGINES_MONDE = {'bego-jordani-vergna', 'guillaume-alaman-begon-1150', 'deusde-de-begoin-1150',
+                  'willelmus-grimoardi-1074', 'arnaldus-grimoardi-1074', 'begon-iii-conques',
+                  'grimoardus-de-pigon-1076', 'begon-paris-816', 'elpheid-alpaide', 'becco-clermont-vie'}
+def garder_monde(ids):
+    def pingon_(i):
+        return i in D and bool(re.search(r'pingon|pigon|picon|pico\b|dep[iy]ng', D[i].get('family') or '', re.I))
+    def sp(i):
+        return [e for e in D[i].get('spouses', []) if e in D]
+    def gardee(i):
+        if not pingon_(i): return False
+        if D[i].get('sex') == 'F':
+            ep = sp(i)
+            if any(pingon_(e) for e in ep): return True
+            enfants = [c for c in D[i].get('children', []) if c in D]
+            if ep or any(D[c].get('family') and not pingon_(c) for c in enfants): return False
+        return True
+    membres = {i for i in ids if gardee(i)}
+    garder = membres | {i for i in ids if i in ORIGINES_MONDE}
+    for i in ids:
+        if any(e in membres for e in sp(i)) or any(i in sp(e) for e in membres):
+            garder.add(i)
+    return garder
+
+garder_ = garder_monde(G)
+G = [i for i in G if i in garder_]; S_ = set(G)
 P_ = {i: [p for p in par(i) if p in S_] for i in G}; E_ = {i: [e for e in epo(i) if e in S_ and not (i in SEULS and e in SEULS)] for i in G}
 E_.update({i: epo(i) for i in SEULS if i in S_})
 E_ = {i: [e for e in v if e in S_] for i, v in E_.items()}
