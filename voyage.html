@@ -65,7 +65,7 @@ body.recul #arbre, body.recul #carte.la { opacity: 0; transition: opacity 1.8s; 
 #jour.la { opacity: 1; }
 #lieu { margin: .45rem 0 0; font-size: clamp(.92rem, 1.25vw, 1.1rem); font-style: italic; color: #675e74; text-shadow: 0 0 .4em #fff, 0 0 .4em #fff, 0 0 .9em #fff; opacity: 0; transition: opacity .7s; }
 #lieu.la { opacity: 1; }
-#ligne { position: fixed; left: 50%; bottom: calc(max(1.5rem, env(safe-area-inset-bottom)) + .2rem); transform: translateX(-50%); width: max-content; max-width: calc(100vw - 27rem); margin: 0; text-align: center; font-size: clamp(1.02rem, 1.62vw, 1.5rem); line-height: 1.35; color: #3b3442; opacity: 0; transition: opacity .55s; pointer-events: none; text-shadow: 0 0 .5em #fff, 0 0 .5em #fff, 0 0 1em #fff, 0 0 1.4em #fff; }
+#ligne { position: fixed; left: 50%; bottom: calc(max(1.5rem, env(safe-area-inset-bottom)) + .2rem); transform: translateX(-50%); width: max-content; max-width: calc(100vw - 32rem); margin: 0; text-align: center; font-size: clamp(1.02rem, 1.62vw, 1.5rem); line-height: 1.35; color: #3b3442; opacity: 0; transition: opacity .55s; pointer-events: none; text-shadow: 0 0 .5em #fff, 0 0 .5em #fff, 0 0 1em #fff, 0 0 1.4em #fff; }
 #ligne.la { opacity: 1; }
 #titre { position: fixed; inset: 0; display: grid; place-content: center; justify-items: center; gap: 1.1rem; text-align: center; pointer-events: none; transition: opacity 1.8s ease .9s; padding: 0 1.5rem; }
 #titre img { width: clamp(4.4rem, 9vw, 7rem); height: auto; }
@@ -103,8 +103,32 @@ a:focus-visible, button:focus-visible { outline: 2px solid #2c4f8c; outline-offs
 .recit { max-width: 42rem; margin: 0 auto 5rem; padding: 0 1.5rem; list-style: none; line-height: 1.6; }
 .recit li { margin: 0 0 1.1rem; }
 .recit strong { display: block; font-weight: 600; color: #1c3568; }
+@media (max-width: 1050px) and (min-width: 761px) { #ligne { bottom: 4.6rem; max-width: calc(100vw - 2.4rem); } }
 @media (max-width: 760px) { #ligne { bottom: 4.6rem; max-width: calc(100vw - 2.4rem); } #carte { width: 14.5rem; height: 10rem; top: -1.6rem; right: -1.6rem; } }
-@media (max-height: 460px) { #an { font-size: 1.7rem; } #temps { top: .8rem; } #ligne { bottom: .9rem; } }
+@media (max-height: 460px) { #an { font-size: 1.7rem; } #temps { top: .8rem; } #ligne { bottom: 4.2rem; } }
+#pause, #son { z-index: 2; width: 44px; height: 44px; padding: 11px; border: 1px solid rgba(75,67,88,.22); border-radius: 50%; background: rgba(255,255,255,.82); opacity: .9; touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
+#pause { left: max(1rem, env(safe-area-inset-left)); bottom: max(1rem, env(safe-area-inset-bottom)); }
+#son { left: calc(max(1rem, env(safe-area-inset-left)) + 50px); }
+#pause:hover, #son:hover { opacity: 1; border-color: rgba(75,67,88,.5); }
+#pause .lecture, #pause.reprendre .arret { display: none; }
+#pause.reprendre .lecture { display: inline; }
+.fini #pause, .fini #son, .fini #pied { z-index: 6; }
+#pied a { display: inline-flex; align-items: center; justify-content: center; box-sizing: border-box; min-width: 32px; min-height: 44px; white-space: nowrap; touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
+#pied #maison { min-height: 44px; }
+@media (max-width: 760px) {
+ #pause { left: max(.6rem, env(safe-area-inset-left)); }
+ #son { left: calc(max(.6rem, env(safe-area-inset-left)) + 49px); }
+ #pied { right: max(.6rem, env(safe-area-inset-right)); bottom: max(1rem, env(safe-area-inset-bottom)); gap: .4rem; }
+ #pied a { min-width: 28px; }
+ #pied #maison { padding: .4rem .7rem; font-size: .82rem; }
+}
+@media (max-width: 340px) {
+ #pause, #son { width: 42px; height: 42px; padding: 10px; }
+ #son { left: calc(max(.6rem, env(safe-area-inset-left)) + 46px); }
+ #pied { gap: .25rem; }
+ #pied a { min-width: 22px; }
+ #pied #maison { padding: .4rem .45rem; font-size: .76rem; }
+}
 @media (prefers-reduced-motion: reduce) { #toile, #titre, #ligne, #lieu, #jour { transition-duration: .01s; } }
 </style>
 </head>
@@ -118,10 +142,11 @@ a:focus-visible, button:focus-visible { outline: 2px solid #2c4f8c; outline-offs
  <noscript><p style="position:relative;max-width:36rem;margin:4rem auto;padding:0 1.5rem">Le voyage se dessine dans le navigateur, avec JavaScript. L’histoire se lit aussi en entier sur la page <a href="monographie.html">Histoire</a>.</p></noscript>
  <div id="fin" aria-hidden="true"></div>
 </main>
+<button class="bouton" id="pause" type="button" aria-label="Mettre le voyage en pause" title="Mettre le voyage en pause" data-en="Pause the journey"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="arret" d="M8.5 5.5v13M15.5 5.5v13" /><path class="lecture" d="M8 5.5l10.5 6.5L8 18.5z" /></svg></button>
 <button class="bouton" id="son" type="button" aria-label="Mettre la musique"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 9.5v5h3.6L12 18.5v-13L7.6 9.5z" /><path class="ondes" d="M15.3 9a4.2 4.2 0 0 1 0 6M17.8 6.6a7.6 7.6 0 0 1 0 10.8" /><path class="croix" d="M16 9.6l4.8 4.8M20.8 9.6L16 14.4" /></svg></button>
 <button class="bouton" id="grand" type="button" aria-label="Plein écran" data-en="Full screen"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="ouvre" d="M4 9V4h5M20 9V4h-5M4 15v5h5M20 15v5h-5" /><path class="ferme" d="M9 4v5H4M15 4v5h5M9 20v-5H4M15 20v-5h5" /></svg></button>
 <div id="fil" role="slider" tabindex="0" aria-label="Avancer dans l’histoire" data-en="Move through the history" aria-valuemin="0" aria-valuemax="100" aria-valuenow="0"></div>
-<nav id="pied" aria-label="Site"><a href="monographie.html" id="maison" data-en="Visit the site">Voir le site</a><a lang="en" hreflang="en" href="voyage.html?lang=en" id="langue">EN</a></nav>
-<script type="module" src="assets/voyage/voyage.js?v=14"></script>
+<nav id="pied" aria-label="Site"><a href="monographie.html" id="maison" data-en="Go to the site">Aller sur le site</a><a lang="en" hreflang="en" href="voyage.html?lang=en" id="langue">EN</a></nav>
+<script type="module" src="assets/voyage/voyage.js?v=15"></script>
 </body>
 </html>
