@@ -3651,16 +3651,16 @@
   "travel": "By road from Lyon to Annecy, the wooden blocks becoming a drawing board.",
   "lines": [
    {
-    "fr": "À Annecy, Pierre-Joseph ouvre son bureau d’études.",
-    "en": "At Annecy, Pierre-Joseph opens his design office."
+    "fr": "À Annecy, Pierre-Joseph ouvre son bureau d’études et invente sa propre grue à tour.",
+    "en": "At Annecy, Pierre-Joseph opens his design office and invents his own tower crane."
    },
    {
-    "fr": "Il dessine une grue plus légère, au bras triangulé.",
-    "en": "He draws a lighter crane, with a triangulated jib."
+    "fr": "Pierre-Joseph soude les éléments de sa grue Pingon, plus légère, et lui donne un bras triangulé.",
+    "en": "Pierre-Joseph welds the parts of his Pingon crane, which is lighter and has a triangulated jib."
    },
    {
-    "fr": "Les grues Pingon iront jusqu’au Brésil et à Moscou.",
-    "en": "Pingon cranes will go as far as Brazil and Moscow."
+    "fr": "Les grues inventées par Pierre-Joseph iront jusqu’au Brésil et à Moscou.",
+    "en": "The cranes invented by Pierre-Joseph will go as far as Brazil and Moscow."
    }
   ],
   "source": "scripts/integrate_films.py : grues ; scripts/films/crayon/recits_c.py : ingenieur ; data/family.json : pierre-joseph",
