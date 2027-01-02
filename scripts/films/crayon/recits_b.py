@@ -28,7 +28,7 @@ B = [
  [("la-motte-1549:1", "Antoine naît au château de Pingon, à La Motte.", "Antoine is born at the castle of Pingon, at La Motte."),
   ("la-motte-1549:1,2", "En 1549, l’ordre de Malte le reçoit. Il dit adieu aux siens.", "In 1549 the Order of Malta receives him. He bids his family farewell."),
   ("P:galere", "Il part sur la mer.", "He goes out to sea."),
-  ("rhodes-1463:0", "Un martyrologe le dit tué lors d’une bataille contre les Turcs, vers 1551.", "A martyrology says he was killed in a battle against the Turks, about 1551.")]),
+  ("P:soA2", "Un martyrologe le dit tué lors d’une bataille contre les Turcs, vers 1551.", "A martyrology says he was killed in a battle against the Turks, about 1551.")]),
 ("nantua", "priere", "C", 16, "Pierre-Marie, prieur de Nantua", "Pierre-Marie, prior of Nantua",
  "[pierre-marie-pingon|Pierre-Marie], docteur en droit, prend possession du prieuré de Nantua le 10 mars 1571. Le 19 janvier 1573, il est nommé historiographe de Savoie, à la suite de son frère [emmanuel-philibert|Emmanuel-Philibert]. L’année suivante, il est vicaire général de l’ordre de Cluny.",
  "[pierre-marie-pingon|Pierre-Marie], doctor of law, takes possession of the priory of Nantua on 10 March 1571. On 19 January 1573 he is named historiographer of Savoy, after his brother [emmanuel-philibert|Emmanuel-Philibert]. The next year he is vicar general of the Order of Cluny.",
