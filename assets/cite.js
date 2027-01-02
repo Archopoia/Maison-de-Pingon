@@ -11,7 +11,7 @@
   const ARRET = "https://archive.org/details/VEAE082423";
   const RULES = [
     [/pieces\/[^\s,;)]+\.(?:md|html|jpg|jpeg|png|pdf|txt)/i, null],
-    [/Fiche familiale|fils de Clément/i, "monographie.html#xxe-vivants"],
+    [/Fiche familiale|fils de Clément-César/i, "monographie.html#xxe-vivants"],
     [/Inventaire Cusy \/ monographie familiale/i, "monographie.html#savoy"],
     [/27-18bis|preuves? de Malte|Preuve Malte 1560/i, MIRADOR + "7058"],
     [/27-21/i, MIRADOR + "7062"],

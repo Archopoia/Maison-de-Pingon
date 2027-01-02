@@ -3566,7 +3566,7 @@
   "placeEn": "Lyon",
   "walker": {
    "id": "clement",
-   "name": "Clément de Pingon",
+   "name": "Clément-César de Pingon",
    "age": "adulte",
    "sex": "m",
    "dress": "1920s town dress: light grey suit, waistcoat, soft hat, moustache",
@@ -3598,13 +3598,13 @@
     "role": "sleeps"
    }
   ],
-  "action": "Clément crouches with open arms; his small son takes a few steps towards him, then goes back to stack one more block.",
+  "action": "Clément-César crouches with open arms; his small son takes a few steps towards him, then goes back to stack one more block.",
   "set": "A Lyon apartment with tall windows open on the Rhône, August light, a tram bell, bridges.",
   "travel": "By train from Belley to Lyon: the first railway of the journey.",
   "lines": [
    {
-    "fr": "Clément, né à Aranc, a sa famille à Lyon.",
-    "en": "Clément, born at Aranc, has his family in Lyon."
+    "fr": "Clément-César, né à Aranc, a sa famille à Lyon.",
+    "en": "Clément-César, born at Aranc, has his family in Lyon."
    },
    {
     "fr": "Pierre-Joseph a un an, et Colette vient de naître. Maurice sera leur frère.",

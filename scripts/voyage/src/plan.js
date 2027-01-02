@@ -9,7 +9,7 @@ export const GENS = [
 [-2.14,5.15,1932,0,"Maurice",0,"cables-1958:maurice",0],
 [-0.39,5.15,1923,1,"Colette Marie",0,0,0],
 [1.74,5.15,1922,0,"Pierre-Joseph",0,"grues-1949:moi",0],
-[-0.81,7.1,1888,0,"Clément",0,"lyon-1923:moi",0],
+[-0.81,7.1,1888,0,"Clément-César",0,"lyon-1923:moi",0],
 [0.24,7.1,1897,1,"Marie Jeanne Deloble",0,"lyon-1923:marie",0],
 [-2.71,9.05,1867,0,"François Alexandre Deloble",0,0,0],
 [-1.66,9.05,1867,1,"Catherine Chaudy",0,0,0],

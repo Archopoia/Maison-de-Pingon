@@ -5,8 +5,8 @@
       "en": "Journey along the line"
     },
     "intro": {
-      "fr": "De Henry d'Aix, vers 1225, jusqu'aux descendants vivants de Clément : la ligne directe de la maison, une personne après l'autre.",
-      "en": "From Henry of Aix, around 1225, to the living descendants of Clément: the house's direct line, one person after another."
+      "fr": "De Henry d'Aix, vers 1225, jusqu'aux descendants vivants de Clément-César : la ligne directe de la maison, une personne après l'autre.",
+      "en": "From Henry of Aix, around 1225, to the living descendants of Clément-César: the house's direct line, one person after another."
     }
   },
   "steps": [
@@ -231,8 +231,8 @@
         "en": "Jean-Louis de Pingon is born on 25 January 1825 at Aranc and dies in 1905. He marries Claudine Henriette Brunet. Father of Jean Aimé Élysée and of the abbé Jean Julien, he appears in Noticia for the years 1825–1905, on the Aranc line."
       },
       "link": {
-        "fr": "Jean Aimé Élysée, 1854–1893, est le père de Clément.",
-        "en": "Jean Aimé Élysée, 1854–1893, is the father of Clément."
+        "fr": "Jean Aimé Élysée, 1854–1893, est le père de Clément-César.",
+        "en": "Jean Aimé Élysée, 1854–1893, is the father of Clément-César."
       }
     },
     {
@@ -242,23 +242,23 @@
         "en": "Jean Aimé Élysée"
       },
       "body": {
-        "fr": "Jean Aimé Élysée de Pingon, né en 1854, mort en 1893, est le frère de l’abbé Jean Julien. Il est le père de Clément et le grand-père de Pierre-Joseph. La requête de 1906 et Noticia le tiennent dans la même ligne que Jean-Louis.",
-        "en": "Jean Aimé Élysée de Pingon, born 1854, died 1893, is the brother of the abbé Jean Julien. He is the father of Clément and the grandfather of Pierre-Joseph. The 1906 petition and Noticia keep him on the same line as Jean-Louis."
+        "fr": "Jean Aimé Élysée de Pingon, né en 1854, mort en 1893, est le frère de l’abbé Jean Julien. Il est le père de Clément-César et le grand-père de Pierre-Joseph. La requête de 1906 et Noticia le tiennent dans la même ligne que Jean-Louis.",
+        "en": "Jean Aimé Élysée de Pingon, born 1854, died 1893, is the brother of the abbé Jean Julien. He is the father of Clément-César and the grandfather of Pierre-Joseph. The 1906 petition and Noticia keep him on the same line as Jean-Louis."
       },
       "link": {
-        "fr": "Clément de Pingon, son fils, est le père de Pierre-Joseph.",
-        "en": "Clément de Pingon, his son, is the father of Pierre-Joseph."
+        "fr": "Clément-César de Pingon, son fils, est le père de Pierre-Joseph.",
+        "en": "Clément-César de Pingon, his son, is the father of Pierre-Joseph."
       }
     },
     {
       "id": "clement",
       "title": {
-        "fr": "Clément, père de Maurice, de Pierre-Joseph et de Colette",
-        "en": "Clément, father of Maurice, Pierre-Joseph and Colette"
+        "fr": "Clément-César, père de Maurice, de Pierre-Joseph et de Colette",
+        "en": "Clément-César, father of Maurice, Pierre-Joseph and Colette"
       },
       "body": {
-        "fr": "Clément de Pingon, fils de Jean Aimé Élysée et de Jeanne Marie Célestine Mathieu selon les arbres de la famille, est le père de Maurice, de Pierre-Joseph et de Colette Marie. Ni Noticia ni la requête de 1906 ne le nomment ; la maison le tient par tradition et par les fiches familiales.",
-        "en": "Clément de Pingon, son of Jean Aimé Élysée and of Jeanne Marie Célestine Mathieu according to the family trees, is the father of Maurice, Pierre-Joseph and Colette Marie. Neither Noticia nor the 1906 petition names him; the house holds him by tradition and by the family records."
+        "fr": "Clément-César de Pingon, fils de Jean Aimé Élysée et de Jeanne Marie Célestine Mathieu selon les arbres de la famille, est le père de Maurice, de Pierre-Joseph et de Colette Marie. Ni Noticia ni la requête de 1906 ne le nomment ; la maison le tient par tradition et par les fiches familiales.",
+        "en": "Clément-César de Pingon, son of Jean Aimé Élysée and of Jeanne Marie Célestine Mathieu according to the family trees, is the father of Maurice, Pierre-Joseph and Colette Marie. Neither Noticia nor the 1906 petition names him; the house holds him by tradition and by the family records."
       },
       "link": {
         "fr": "Pierre-Joseph de Pingon, ingénieur, ouvre le siècle des grues et de Mécalac.",

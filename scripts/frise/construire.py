@@ -18,7 +18,7 @@ def date(p):
     m=re.search(r'\b1[2-9]\d\d\b',p['id']) or re.search(r'\((1[2-9]\d\d)\b',p.get('occupation') or '')
     if d:return f'† {d}'
     return b or (m and (m[1] if m.lastindex else m[0])) or ''
-fix={'etienne-pingon':'Étienne','pingon-pretre-aranc-1705':'N., prêtre','pingon-saint-claude-1791':'N., recteur','hugues':'Hugues','clement':'Clément'}
+fix={'etienne-pingon':'Étienne','pingon-pretre-aranc-1705':'N., prêtre','pingon-saint-claude-1791':'N., recteur','hugues':'Hugues','clement':'Clément-César'}
 en={'louis-ier':'Louis I','pingon-pretre-aranc-1705':'N., priest','pingon-saint-claude-1791':'N., rector'}
 S=[]
 for l in open(ICI/'scenes.txt'):

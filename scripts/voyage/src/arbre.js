@@ -63,7 +63,7 @@ export const NOMS = {
 "claude-pj":["Claude",""],
 "claudine-coeur":["Claudine","de Cœur"],
 "claudine-lucrece-pingon":["Claudine-Lucrèce",""],
-"clement":["Clément",""],
+"clement":["Clément-César",""],
 "colette-marie":["Colette Marie",""],
 "deusde-de-begoin-1150":["Deusde","de Begoin"],
 "edouard-pingon":["Édouard",""],
