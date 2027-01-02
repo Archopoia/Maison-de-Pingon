@@ -516,8 +516,8 @@
     "en": "In Rouergue, on 22 December 1235, Bego is prior in the cloister of Vabres."
    },
    {
-    "fr": "Avec ses frères, il promet obéissance à l’abbé de Saint-Victor de Marseille.",
-    "en": "With his brothers, he promises obedience to the abbot of Saint-Victor in Marseille."
+    "fr": "Avec ses frères, Bego promet obéissance à l’abbé de Saint-Victor de Marseille.",
+    "en": "With his brothers, Bego promises obedience to the abbot of Saint-Victor in Marseille."
    },
    {
     "fr": "Neuf ans plus tard, le même recueil nomme à Aix Bertrand « de Picono ».",
@@ -791,8 +791,8 @@
     "en": "Aix chooses Pierre de Pigon to defend its liberties."
    },
    {
-    "fr": "Il traite avec Charles d’Anjou et reçoit les privilèges de la ville.",
-    "en": "He negotiates with Charles of Anjou and receives the town’s privileges."
+    "fr": "Pierre traite avec Charles d’Anjou et reçoit les privilèges de la ville.",
+    "en": "Pierre negotiates with Charles of Anjou and receives the town’s privileges."
    }
   ],
   "source": "scripts/films/crayon/recits_a.py : franchises ; data/family.json : pierre-consul-aix-1255",
@@ -839,8 +839,8 @@
     "en": "Jacques, the fourth son, has crossed the mountains."
    },
    {
-    "fr": "À Chieri, en 1275, il reconnaît ses fiefs.",
-    "en": "At Chieri, in 1275, he acknowledges his fiefs."
+    "fr": "À Chieri, en 1275, Jacques reconnaît ses fiefs.",
+    "en": "At Chieri, in 1275, Jacques acknowledges his fiefs."
    }
   ],
   "source": "data/family.json : jacques-pingon-chieri-1275 ; scripts/films/crayon/recits_a.py : fils-henry",
@@ -1159,8 +1159,8 @@
     "en": "In 1418, Jean de Pingon is Queen Yolande’s archivist and secretary."
    },
    {
-    "fr": "C’est Jean qui négociera le traité de dédition de Nice à la Savoie.",
-    "en": "It is Jean who will negotiate the treaty ceding Nice to Savoy."
+    "fr": "C’est sur son conseil que la reine cède Nice à la Savoie.",
+    "en": "It is on his advice that the queen cedes Nice to Savoy."
    }
   ],
   "source": "scripts/films/crayon/recits_a.py : yolande ; data/family.json : jean-pingon-aix-1418",
@@ -1967,8 +1967,8 @@
     "en": "Bérold writes to Charlotte, his betrothed, his “fair mistress”."
    },
    {
-    "fr": "Il signe près d’un cœur percé d’une flèche.",
-    "en": "He signs beside a heart pierced by an arrow."
+    "fr": "Bérold signe près d’un cœur percé d’une flèche.",
+    "en": "Bérold signs beside a heart pierced by an arrow."
    },
    {
     "fr": "Trente-trois ans plus tard, Aymé retrouvera la lettre.",
@@ -3263,7 +3263,7 @@
     "age": "vieux",
     "sex": "f",
     "dress": "black canoness’s dress, white collar, shawl",
-    "role": "opens the door with a lamp and pulls him in from the cold"
+    "role": "welcomes him with a lamp"
    },
    {
     "id": "jeanne-reine-pingon",
@@ -3274,7 +3274,7 @@
     "role": "brings a blanket"
    }
   ],
-  "action": "The old man knocks at the castle door in the snow; it opens, lamplight falls on him, and he is drawn inside.",
+  "action": "The old man arrives at the castle of Marlioz in the snow and stops there.",
   "set": "Christmas night, deep blue snow, one lit window, church bells muffled, tracks of a single horse.",
   "travel": "From the plateau down to Lyon; then flight by night on horseback, stopped at Belley, over the Rhône into Savoy.",
   "lines": [
@@ -3499,8 +3499,8 @@
   "travel": "East from Paris by coach, then on foot up to the plateau he has always come back to.",
   "lines": [
    {
-    "fr": "À Aranc, la Révolution a emporté le « de », pas la famille.",
-    "en": "At Aranc, the Revolution took away the “de”, not the family."
+    "fr": "À Aranc, en 1790, on écrit encore « Depingon », en un mot. La particule tombe sous la Terreur.",
+    "en": "At Aranc, in 1790, the name is still written “Depingon”, in one word. The particle falls away during the Terror."
    },
    {
     "fr": "Jean-Louis a deux fils : Jean Aimé, puis Jean Julien, qui sera prêtre.",

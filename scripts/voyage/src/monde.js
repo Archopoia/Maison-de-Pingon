@@ -50,6 +50,28 @@ function lieux(d) {
   for (const [x, z, w, p] of [[36, 24, 8, 0], [45, 20, 9, 1], [54, 25, 8, 0], [42, 32, 9, 0], [55, 35, 8, 1]]) d.maison(x, z, w, 7, 3.6, 4, 'chaux', 'tuile', { pignon: p, chem: 1, nb: 2, niv: 1 }); eglise(34, 35, 0, 'pierre', 'tuile', 10, 5);
   d.boite(-46, -1, 20, 13, 10, 8, 'pierre'); d.toit(-46, 9, 20, 13, 8, 4.5, 'tuile', { croupe: 1 }); d.rangee(-46, 5, 24.1, 12, 5, 1.1, 1.8); d.tourC(-37, 21, 5, 13, 'pierre', { toit: 4.4, ct: 'tuile' }); d.tourC(-55, 22, 4.8, 11.5, 'pierre', { toit: 4.4, ct: 'tuile' }); bourg(-45, 31, 0, 7, 'chaux', 'tuile', 26, 5); // Annecy
   { const x0 = -31, z0 = 44, B = (a, b) => d.tronc(a, b, .09, .09, '#d2603c'); for (let i = 0; i < 9; i++) for (const s of [-.6, .6]) { B([x0 + s, i * 1.5, z0], [x0 + s, i * 1.5 + 1.5, z0]); B([x0 - s, i * 1.5, z0], [x0 + s, i * 1.5 + 1.5, z0]); } B([x0 - 4, 13.5, z0], [x0 + 11, 13.5, z0]); B([x0, 15.5, z0], [x0 + 11, 13.5, z0]); B([x0, 13.5, z0], [x0, 15.5, z0]); B([x0, 15.5, z0], [x0 - 4, 13.5, z0]); d.boite(x0 - 3.6, 12.2, z0, 1.2, 1.3, 1, 'gris'); d.tronc([x0 + 9, 13.5, z0], [x0 + 9, 7, z0], .04, .04, 'sombre'); } // les grues
+  // les ouvrages de Pierre-Joseph : barrages, ponts et grues, dans les vallées de Savoie, autour d'Annecy
+  const barrage = (x, z, w, h, ry = 0, p = 2.6) => { // barrage-poids : mur de béton trapézoïdal, retenue en amont, contreforts en aval
+    const c = Math.cos(ry), s_ = Math.sin(ry), P_ = (a, b, yy) => [x + a * c + b * s_, yy, z - a * s_ + b * c];
+    const A = p / 2, B = -p / 2, C = -p / 2 - h * .55, y0 = -1.5;
+    const sec = [[A, y0], [A, h], [B, h], [C, y0]];
+    const V = []; for (const a of [-w / 2, w / 2]) for (const [b, yy] of sec) V.push(P_(a, b, yy));
+    const F = [[0, 1, 5, 4], [1, 2, 6, 5], [2, 3, 7, 6], [3, 0, 4, 7], [4, 5, 6, 7], [3, 2, 1, 0]];
+    d.tri(V, F, d.c0('#cfccc4'), d.tr(z, .9));
+    d.boite(...(() => { const q = P_(0, (A + B) / 2, h); return [q[0], q[1], q[2], w + .4, .35, p + .5, '#dcd9d1', { ry }]; })());
+    for (let k = -2; k <= 2; k++) { const q = P_(k * w / 6, C + .3, 0); d.boite(q[0], y0, q[2], .7, h - .3 + 1.5, 1.2, '#c2bfb7', { ry }); }
+    const u0 = P_(0, A + .3, 0), u1 = P_(0, A + 9, 0);
+    d.eau(Math.min(u0[0], u1[0]) - w * .46, Math.max(u0[0], u1[0]) + w * .46, Math.min(u0[2], u1[2]), Math.max(u0[2], u1[2]), h - .6, '#6f9fc4', { k: 1 });
+  };
+  const grue = (x0, z0, H = 12, L = 13, ry = 0) => { const B = (a, b) => d.tronc(a, b, .11, .11, '#d2603c'), c = Math.cos(ry), s_ = Math.sin(ry), R_ = (a, b, yy) => [x0 + a * c + b * s_, yy, z0 - a * s_ + b * c];
+    for (let i = 0; i < Math.round(H / 1.5); i++) { for (const a of [-.6, .6]) for (const b of [-.6, .6]) B(R_(a, b, i * 1.5), R_(a, b, i * 1.5 + 1.5)); for (const b of [-.6, .6]) B(R_(-.6, b, i * 1.5), R_(.6, b, i * 1.5 + 1.5)); for (const a of [-.6, .6]) B(R_(a, -.6, i * 1.5), R_(a, .6, i * 1.5 + 1.5)); }
+    B(R_(0, 0, H), R_(L, 0, H)); B(R_(0, 0, H + 2), R_(L, 0, H)); B(R_(0, 0, H), R_(0, 0, H + 2)); B(R_(0, 0, H + 2), R_(-4, 0, H)); B(R_(-4, 0, H), R_(0, 0, H));
+    const q = R_(-3.6, 0, H - 1.3); d.boite(q[0], q[1], q[2], 1.2, 1.3, 1, 'gris'); d.tronc(R_(L * .72, 0, H), R_(L * .72, 0, H - 5.5), .04, .04, 'sombre'); };
+  barrage(-19, 40, 16, 8, .15); grue(-11, 47, 13, 12, .2); // un barrage et sa grue, à gauche, devant Annecy
+  barrage(18, 46, 14, 7, -.2); // un second barrage, à droite, vers Aranc
+  d.pont(-16, 27, 18, 4, 4.4, 'pierre', { y: -1, larg: 3.4, ry: PI / 2 + .2 }); // un pont de pierre sur la rivière, à gauche
+  d.pont(15, 29, 16, 3, 4, 'gris', { y: -1, larg: 3.2, ry: PI / 2 - .25 }); // un pont moderne, à droite
+  grue(22, 37, 11, 10, -.3);
   for (const [x, z] of [[-30, 0], [28, 5], [30, 15], [-29, 9], [-38, 40], [30, 52], [44, 46], [-44, 48], [62, 60], [-62, 54], [70, 42], [-70, 44], [30, -3]]) d.arbre('rond', x, z, 6 + R() * 3, undefined, { y: 0 }); for (const x of [-25, 25]) d.arbre('peuplier', x, 1, 10, undefined, { y: 0 });
 }
 const bateau = d => { const n = 15; for (let i = 0; i < n; i++) { const u = (i + .5) / n * 2 - 1, w = 1.3 * Math.sqrt(Math.max(.03, 1 - Math.abs(u) ** 5)); d.boite(-11 + (i + .5) * 22 / n, -.2 + Math.abs(u) ** 5 * .5, 0, 22 / n + .04, 1.1, w * 2, 'bois'); } d.cyl(-1, .8, 0, .3, 5.8, 'sombre', { r2: .26 }); d.boite(-1, .9, 0, 2.6, 1, 1.4, 'brique'); d.cyl(-6, .2, 1.7, 1.7, .5, 'bois', { n: 10 }); for (let i = 0; i < 9; i++) d.touffe(-1.6 - i * 1.3, 6.8 + i * .4 + sin(i * 2) * .2, 0, .5 + i * .13, i < 3 ? '#8d8a94' : '#d5d3da', { k: .7, v: .5 }); };

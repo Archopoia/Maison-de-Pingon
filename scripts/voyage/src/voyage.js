@@ -70,7 +70,7 @@ function objet(t, o, c) { // petits objets, à leur taille vraie
   const g = d.fini(o, 700); g.children[0].material.uniforms.ident.value = .7; g.rotation.order = 'YXZ'; return { g, d };
 }
 class Acteur {
-  constructor(s, sc, o, id) { this.s = s; this.sc = sc; const h = { ...s.h }; this.h = new P.Humain(h, { ...o, id: id % 12, n: s.loin ? 4500 : s.n || 12000 }); this.S = {}; this.S2 = {}; this.S3 = {}; this.r = 0; this.pos = V(); this.id = id; this.ph0 = id * 2.7; if (s.mont) { this.c = new P.Cheval({ ...o, ...(typeof s.mont === 'object' ? s.mont : {}) }); sc.o.add(this.c.o); } sc.o.add(this.h.o);
+  constructor(s, sc, o, id) { this.s = s; this.sc = sc; const h = { ...s.h, loin: s.loin }; this.h = new P.Humain(h, { ...o, id: id % 12, n: s.loin ? 4500 : s.n || 12000 }); this.S = {}; this.S2 = {}; this.S3 = {}; this.r = 0; this.pos = V(); this.id = id; this.ph0 = id * 2.7; if (s.mont) { this.c = new P.Cheval({ ...o, ...(typeof s.mont === 'object' ? s.mont : {}) }); sc.o.add(this.c.o); } sc.o.add(this.h.o);
     const t0 = s.h.tient?.[0]; this.outil = t0 ? (t0.main === 'L' ? 'L' : 'R') : null; this.prises = []; this.chemin(); }
   vie(k) { this.h.vie(k); this.c?.vie(k); }
   chemin() { const w = this.s.va; if (!w) return; let d = 0; this.D = w.map((p, i) => { if (i) d += Math.hypot(p[1] - w[i - 1][1], p[2] - w[i - 1][2]); return d; }); this.V = []; let i = 0; while (i < w.length - 1) { let j = i, v = 0; const l = k => this.D[k + 1] - this.D[k]; if (l(i) < .02) { this.V[i] = 0; i++; continue; } while (j < w.length - 1 && l(j) >= .02) { v = Math.max(v, l(j) / (w[j + 1][0] - w[j][0])); j++; } while (i < j) this.V[i++] = v; } }
@@ -241,6 +241,7 @@ export class Voyage {
     const cz = (rr, tl) => { const s = rr.s, c = s.cam || {}, a = L(-1.6, 1.4, tl) * (1 - L(s.dur || 9, (s.dur || 9) + 1.8, tl)), an = this.scene(rr.i, true).A.moi, xm = an.ou(tl), sens = rr.i % 2 ? 1 : -1; const g = (n, d0, d1) => mixn(s.int ? (c[n + '0'] ?? (n === 'd' ? 8.6 : d0)) : (c[n + '0'] ?? d0), c[n] ?? d1, a); const mont = s.moi.mont ? 1 : 0; const act = s.dur || 9, q = Math.max(0, Math.min(1, tl / act)); return { x: mixn(rr.X + xm.x + .9, rr.X + (c.x ?? (s.marque?.[0] || 0) + .6), a), z: mixn(0, c.z ?? 0, a), d: g('d', 12.5 + mont * 2.5, s.int ? 6.6 : 8.4) * (1 - .07 * q), h: g('h', 2.0 + mont * .3, s.int ? 1.75 : 1.8), y: g('y', s.int ? 1.35 : 1.75 + mont * .45, 1.3), a: g('a', .10 * sens, .20 * sens) + sens * .07 * (q - .5), f: g('f', 30, 30) }; };
     let c = cz(r, Math.min(tl, this.recul - r.a)); if (vois !== null) { const d = cz(this.S[vois], t - this.S[vois].a), q = L(0, 1, 1 - kmix); for (const n in c) c[n] = mixn(c[n], d[n], q); }
     if (this.portrait) { c.d *= 1.2; c.f = 40; c.y -= .55; c.h -= .1; }
+    if (this.portrait && r.s.cam?.dp) c.d = r.s.cam.dp; // portrait : recul propre à la scène (les vivants, tous visibles)
     const K = this.m.cam; K.fov = c.f; const fl = Math.sin(tt * .21) * .06; K.position.set(c.x + Math.sin(c.a) * c.d + fl, c.h + Math.sin(tt * .17) * .03, c.z + Math.cos(c.a) * c.d); K.lookAt(c.x, c.y, c.z); K.updateProjectionMatrix(); K.updateMatrixWorld();
     if (tf > 0) return this.fin(tf, tt, r, c, A); if (this.mo) this.mo.o.visible = false; commun.loin.value = 1; this.m.dessine(tt, V(c.x, 0, c.z)); return { i, tl, r, kmix, vois };
   }

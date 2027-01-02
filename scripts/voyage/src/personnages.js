@@ -37,6 +37,18 @@ class Amas {
 }
 const lisse = (a, b, x) => { x = Math.max(0, Math.min(1, (x - a) / (b - a))); return x * x * (3 - 2 * x); };
 const TR = { peau: [.020, .0026, 13000, 0], tissu: [.085, .0052, 4200, 0], poil: [.045, .0032, 9000, 0], objet: [.06, .005, 2500, 0] };
+// idéalisation de la maison : peau claire, cheveux plus clairs (blonds, châtains clairs), yeux bleus ou clairs, avec de la variété
+const CLAIR = { '#5b4030': ['#a67c4e', '#b98d52', '#8f6a42'], '#3a2f2c': ['#7a5637', '#9c7448', '#6b4c34'], '#7a5637': ['#b98d52', '#c9a463', '#a67c4e'] };
+const YEUX = ['#4f7fb0', '#5d8fbd', '#6b9a8a', '#4a739e', '#7a8fa8'];
+function idealise(ha, o) {
+  if (ha.loin) return ha;
+  const k = (o.id || 0) % 3, q = (o.id || 0) % 5, h = { ...ha, famille: 1 };
+  if (!h.peau) h.peau = ['#f4d2b8', '#f1cdb2', '#f6d8c0'][k];
+  if (h.cheveux && h.cheveux.c && CLAIR[h.cheveux.c.toLowerCase()] && !h.cheveuxFixe) h.cheveux = { ...h.cheveux, c: CLAIR[h.cheveux.c.toLowerCase()][k] };
+  h.yeux ||= YEUX[q];
+  if (!h.tailleFixe) h.taille = (h.taille || 1) * (h.corps === 'garcon' || h.corps === 'fille' ? 1.04 : 1.06);
+  return h;
+}
 function mise(ha) {
   const sh = ha.corps || 'homme', J = C.shapes[sh], v = lire(C, CB, 'v_' + sh).slice(), vh = lire(C, CB, 'v_homme'), SI = lire(C, CB, 'si'), SW = lire(C, CB, 'sw'), am = new Amas();
   const e = [], y = i => vh[i * 3 + 1] / 1e4, z = i => vh[i * 3 + 2] / 1e4, x = i => vh[i * 3] / 1e4;
@@ -46,6 +58,18 @@ function mise(ha) {
   for (const s of ['L', 'R']) { const h = J.j[I['hand' + s]], e = J.e['hand' + s], x = s === 'L' ? 1 : -1, d = new V3(...e).sub(new V3(...h)), lm = d.length(); d.normalize(); const pn = new V3(-.80 * x, -.55, .1); pn.addScaledVector(d, -pn.dot(d)).normalize(); const la = d.clone().cross(pn).normalize(), id = I['hand' + s];
     for (let i = 0; i < SI.length / 4; i++) { if (SI[i * 4] !== id) continue; const p = new V3(v[i * 3] / 1e4 - h[0], v[i * 3 + 1] / 1e4 - h[1], v[i * 3 + 2] / 1e4 - h[2]); let a = p.dot(d), b = p.dot(pn), c = p.dot(la); const u = a - lm * .92; if (u <= 0) continue; const an = Math.min(1.25, u * 11), r = 1 / 11; const cx = u < 1.25 / 11 ? Math.sin(an) * r : Math.sin(1.25) * r + (u - 1.25 / 11) * Math.cos(1.25), cy = u < 1.25 / 11 ? (1 - Math.cos(an)) * r : (1 - Math.cos(1.25)) * r + (u - 1.25 / 11) * Math.sin(1.25); a = lm * .92 + cx - b * Math.sin(an); b = cy + b * Math.cos(an); c *= 1 - .28 * lisse(0, .05, u);
       p.set(0, 0, 0).addScaledVector(d, a).addScaledVector(pn, b).addScaledVector(la, c); v[i * 3] = (p.x + h[0]) * 1e4; v[i * 3 + 1] = (p.y + h[1]) * 1e4; v[i * 3 + 2] = (p.z + h[2]) * 1e4; } }
+  // la maison : des corps plus grands, plus forts, mieux bâtis ; les foules du fond (loin) restent comme avant
+  if (ha.famille) {
+    const kh0 = J.j[0][1] / .9335, cs = J.j[2], yc = cs[1], zc = cs[2], enf = sh === 'garcon' || sh === 'fille', fem = sh === 'femme' || sh === 'vieille';
+    const ep = enf ? .045 : fem ? .065 : .085, lg = enf ? .03 : fem ? .045 : .06; // carrure, épaisseur du buste
+    for (let i = 0; i < v.length / 3; i++) {
+      const X = v[i * 3] / 1e4, Y = v[i * 3 + 1] / 1e4, Z = v[i * 3 + 2] / 1e4, d = SI[i * 4];
+      if (d === 4) continue; // la tête garde ses proportions
+      const haut = lisse(yc - .22 * kh0, yc + .16 * kh0, Y), bas = 1 - lisse(.25, .75, Y) * .55;
+      const kx = 1 + ep * (.55 + .45 * haut) * (1 - .35 * bas), kz = 1 + lg * (.5 + .5 * haut);
+      v[i * 3] = X * kx * 1e4; v[i * 3 + 2] = (zc + (Z - zc) * kz) * 1e4;
+    }
+  }
   // normales du corps pour gonfler
   const tire = (g, garde, ep, c, tr, vent) => {
     const f = lire(C, CB, 'f_' + g), m = new Map(), P = [], O = [], F = [], N = [];
@@ -57,7 +81,7 @@ function mise(ha) {
   };
   const dom = i => SI[i * 4], bras = i => [6, 7, 13, 14].includes(dom(i)), main = i => dom(i) === 8 || dom(i) === 15, jambe = i => [9, 10, 16, 17].includes(dom(i)), pied = i => dom(i) === 11 || dom(i) === 18, tete = i => dom(i) === 4;
   // peau : visage, cou, mains
-  const joue = col('#df8f78'), levre = col('#b8604f'), oeil = col('#3a2c28');
+  const joue = col('#df8f78'), levre = col('#b8604f'), oeil = col(ha.yeux || '#3a2c28');
   const mel = (a, b, t) => a.map((q, i) => q + (b[i] - q) * t);
   tire('body', i => tete(i) || dom(i) === 3 || main(i) || (ha.brasNus && bras(i)) || (dom(i) === 2 && y(i) > (ha.decollete || 1.43)), 0, i => {
     if (!tete(i)) return peau; const a = Math.abs(x(i)), Y = y(i), Z = z(i); let c = peau;
@@ -182,9 +206,10 @@ export function clip(n, t, boucle, S = {}) { // t secondes
 export function mele(a, b, k) { for (let i = 0; i < N; i++) a.q[i].slerp(b.q[i], k); a.r.lerp(b.r, k); return a; }
 export class Humain {
   constructor(ha, o = {}) {
+    ha = idealise(ha, o);
     const { geo, J } = mise(ha); this.J = J; this.R = J.j.map(p => new V3(...p)); this.B = {}; for (const k in J.e) this.B[k] = new V3(...J.e[k]);
     this.k = J.j[0][1] / .9335; this.o = new T.Group(); this.m = matiere(true, .6 + (o.id || 0) * .03); this.mesh = new T.Mesh(geo, this.m); this.mesh.frustumCulled = false; this.o.add(this.mesh);
-    this.o.scale.setScalar(ha.taille || 1);
+    this.o.scale.setScalar(ha.taille || 1); this.ha = ha;
     this.tr = traits(geo, { traitU: o.traitU }, o.n || 14000, 3 + (o.id || 0), true); this.tr.material.uniforms.os = this.m.uniforms.os; this.tr.matrixAutoUpdate = true; this.o.add(this.tr);
     this.G = Array.from({ length: N }, () => new Q4()); this.P = Array.from({ length: N }, () => new V3()); PA ||= par();
   }
