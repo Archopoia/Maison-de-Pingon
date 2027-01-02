@@ -10,7 +10,7 @@ Mirador, Preuves : https://mirador.scdi-montpellier.fr/?idmanifest=7058&mirador=
 | `27-18bis-preuves.pdf` (40 p.) | 7058 | 27-18bis | Preuves de Malte d’Anthoine, et titres de Cusy |
 | `27-21-memoires.pdf` (10 p.) | 7062 | 27-21 | Mémoires, Guichenon et Cusy |
 | `27-22-memoires.pdf` (8 p.) | 7063 | 27-22 | Épitaphes et odes Pingon |
-| `27-23-genealogie.pdf` (62 p.) | 7064 | 27-23 | Généalogie de la maison de Pingon |
+| `27-23-genealogie.pdf` (62 p.) | 7064 | 27-23 | Généalogie de la Maison de Pingon |
 
 ## Transcriptions (`transcriptions/`)
 

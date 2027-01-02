@@ -170,7 +170,7 @@ NEW_PEOPLE = [
             "de Bretenord au cartulaire de Saint-Florent n° IX, et paraît comme témoin aux actes "
             "Saint-Florent I et III. Son oncle maternel est Boson de Montravel. La continuité du "
             "patronyme et du paysage de la Dordogne le rattache à Grimoardus de Pigon, et par là à la "
-            "constellation Pigon / Picon qui rejoint plus tard les formes aixoises de la maison de Pingon."
+            "constellation Pigon / Picon qui rejoint plus tard les formes aixoises de la Maison de Pingon."
         ),
         sources=[
             src("Conques, Desjardins, n° 52", "https://www.lacabalesta.it/biblioteca/SantaFede/Desjardins/CartulairedeConques/Cartes/Cart052.html"),
@@ -1695,7 +1695,7 @@ def enrich_existing(data, en, hashes, report):
         fam = (p.get("family") or "")
         branch = p.get("branch") or ""
         if re.search(r"pingon", fam, re.I) or branch in ("savoy", "savoy-tradition", "aranc", "aranc-medieval", "dole"):
-            bits.append("Cette notice appartient à la maison de Pingon.")
+            bits.append("Cette notice appartient à la Maison de Pingon.")
         elif branch == "pignone-del-carretto":
             bits.append(
                 "Branche Pignone / Pignone del Carretto, maison napolitaine liée par le radical du nom et "
@@ -1709,7 +1709,7 @@ def enrich_existing(data, en, hashes, report):
         elif "begon" in branch or "binningi" in branch or "forstemann" in branch:
             bits.append(
                 "Attestation du radical Bégon / Bingo / Picco, lue dans l’horizon du nom avant et autour "
-                "de la maison de Pingon."
+                "de la Maison de Pingon."
             )
         # sources mention
         labels = []

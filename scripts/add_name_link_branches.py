@@ -224,7 +224,7 @@ def build_people():
                 "lisent dans le toponyme un *Binningos plus ancien, « chez les Binningi », la gens de Bino. "
                 "Le prénom court Bingo ou Bingon porte le même radical. Perrenot rattache Bino à la racine "
                 "burgonde bên / bīn, sobriquet de guerrier. C’est la branche burgonde du bassin de Prangins, "
-                "où la maison de Pingon tiendra plus tard ses titres."
+                "où la Maison de Pingon tiendra plus tard ses titres."
             ),
             sources=[
                 src("Henry Suter, Begnins et *Binningos", SUTER),

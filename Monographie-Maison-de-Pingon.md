@@ -1,4 +1,4 @@
-# La maison de Pingon - monographie exhaustive
+# La Maison de Pingon - monographie exhaustive
 
 *Synthèse décembre 2026, **texte intégral restauré** (voix du 9 XII 2026). Pièces Guichenon H 97, arrêt 1779, Malte 1548–49, Treccani, Blasonario, digs Aranc. Règle : maximiser l’information sourcée ; distinguer faits, actes et pistes ; **Aix est la souche** ; Malte / La Motte / Aranc sont le bras bugiste–savoisien.*
 
@@ -63,7 +63,7 @@ Attention. **Pigono / Pingon d’Aix n’est pas Pignone de Naples**. Ce sont de
 
 Dans les papiers Guichenon de Montpellier, il y a justement cette version de la maison.
 
-Elle commence fort. « La maison de Pingon est originaire de Provence. » Le premier ancêtre prouvé serait **Henry**, chevalier, citoyen d’**Aix** en **1225**, marié à Catherine d’Oraison en 1239. Puis viennent Nicolas, Bermond, consul d’Aix, une branche aînée qui reste en Provence jusqu’à un certain Honorat, mort sans enfants, et une branche cadette qui passe en Savoie. La brisure d’armes est de deux girons d’argent.
+Elle commence fort. « La Maison de Pingon est originaire de Provence. » Le premier ancêtre prouvé serait **Henry**, chevalier, citoyen d’**Aix** en **1225**, marié à Catherine d’Oraison en 1239. Puis viennent Nicolas, Bermond, consul d’Aix, une branche aînée qui reste en Provence jusqu’à un certain Honorat, mort sans enfants, et une branche cadette qui passe en Savoie. La brisure d’armes est de deux girons d’argent.
 
 On y trouve aussi **Guillaume de Pingon**. On le dit originaire d’Aix, grand chancelier du roi de Bohême, archidiacre d’Orange, et même chancelier de **Robert** à Naples. Les renvois vont à Nostradamus et aux archives de Cusy et de Nice.
 

@@ -1099,7 +1099,7 @@ def _build_notices() -> None:
         "pignonus": (
             "Petrus Pignonus 1299",
             "Petrus Pignonus 1299",
-            "Petrus Pignonus paraît en 1299-1300 dans le dossier napolitain. Forme latine de Pignone, elle reste une parallèle du nom, non une filiation de la maison de Pingon.",
+            "Petrus Pignonus paraît en 1299-1300 dans le dossier napolitain. Forme latine de Pignone, elle reste une parallèle du nom, non une filiation de la Maison de Pingon.",
             "Petrus Pignonus appears in 1299-1300 in the Neapolitan dossier. A Latin form of Pignone, it remains a parallel of the name, not a filiation of the house of Pingon.",
             "chapitres.html#arbre-du-nom",
         ),
