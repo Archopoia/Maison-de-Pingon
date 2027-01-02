@@ -2,7 +2,7 @@
 
 Mise à jour : 2 déc. 2026 ~07h (Europe/Zurich).
 
-Source : Gérard Jacquet, *Val d’Aranc / Rougemont… inventaire patrimoine* (automne 1990), PDF local « patrimoineArancInventaire1990.pdf » (jimcontent). C’est une compilation d’habitants, une bibliographie (Jasseron, Dubois) et des archives. Ce n’est **pas** un inventaire de l’ANF. Il faut le croiser avec le greffe et avec les Archives nationales.
+Source : Gérard Jacquet, *Val d’Aranc / Rougemont… inventaire patrimoine* (automne 1990), PDF « patrimoineArancInventaire1990.pdf », publié par la [commune d’Aranc](https://www.aranc.info/app/download/3934495863/patrimoineArancInventaire1990.pdf#page=7), page 7 du PDF. C’est une compilation d’habitants, une bibliographie (Jasseron, Dubois) et des archives. Ce n’est **pas** un inventaire de l’ANF. Il faut le croiser avec le greffe et avec les Archives nationales.
 
 ## Mentions Pingon (section Révolution)
 
@@ -20,3 +20,7 @@ La chapelle **2** de l’église est **Saint-Michel** (ancienne), signalée en 1
 ## Ce que ça n’établit pas
 
 La ligne Joseph, puis Claude François, porte *Depingon écuyer* en 1790, dans le greffe du marquisat. Un **J.B.** Pingon tient la justice de paix du canton dans les années 1790 — continuité de la maison au village.
+
+## Chronologie vérifiée le 2 janvier 2027
+
+L’inventaire écrit, pour 1790 : « Un litige existe entre Demoiselle E. Grand de Nantua et Sieur C.F. Depingon, écuyer, demeurant à Aranc. On possède les minutes de greffe de "la curialité des terres du Marquisat de Rougemont et dépendances." » Il ne donne pas de cote d’archives. En 1791, Aranc est nommé chef-lieu de canton (Aranc, Corlier, Montgriffon, Lacoux et Chaley). En 1793, il écrit « J.B. Pingon », juge de paix du canton d’Aranc ; en prairial an VI, il nomme « Pingon » commissaire du Directoire exécutif pour le canton. Cette chronologie s’accorde avec le récit de la famille : en 1790, le nom est encore écrit « Depingon », en un mot, avec la qualité d’écuyer ; la famille abandonne la particule pendant la Terreur (1793-1794).

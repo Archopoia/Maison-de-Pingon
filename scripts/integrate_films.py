@@ -164,7 +164,7 @@ GROUPES = [
  (M, '<p>Un autre fils de Jean-Baptiste et de Françoise', "dole metz"),
  (M, '<p>Au milieu du XVII<sup>e</sup> siècle, <a href="arbre.html#jean-antoine-pingon">', "jean-antoine"),
  (M, '<p>Après Jean-Antoine, les actes paroissiaux', "rougemont mollie alexis marechal"),
- (M, '<p>De 1793 à 1799, un J. B. de Pingon', "revolution noel"),
+ (M, '<p>Pendant la Terreur (1793-1794), la famille abandonne la particule. Jacquet écrit « J.B. Pingon »', "revolution noel"),
  (M, '<p>Le 9 mai 1906, par le ministère', "particule jean-louis"),
  (M, '<p>L’église paroissiale est Saint-Paul', "visite recteurs"),
  (M, '<p>Le service d’église se poursuit au village', "corlier registres"),

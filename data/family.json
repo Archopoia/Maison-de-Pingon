@@ -2271,7 +2271,7 @@
       "sex": "M",
       "branch": "aranc",
       "occupation": "Cultivateur ; stylé « écuyer » en 1790 (Jacquet)",
-      "summary": "Claude François de Pingon, né en 1729 et mort en 1799, épouse le 28 août 1758 à Jujurieux Suzanne Geneviève Cattin, d’après l’arbre de Faust. Il est le père d’Augustin. Au mariage de son fils, en 1789, le registre le nomme « Sr Claude François de pingon », et il signe « De Pingon père ».\n\nL’inventaire de Jacquet, en 1990, décrit un litige de 1790 entre la demoiselle E. Grand, de Nantua, et le sieur C. F. Depingon, écuyer, demeurant à Aranc, dans la curialité du marquisat de Rougemont : les initiales et le lieu le désignent. La tradition en fait un cultivateur, et Jacquet documente au village ce style d’écuyer.\n\nLe 1er juin 1729, à Aranc, un autre Claude François est baptisé, fils de Joseph Pingon, maréchal-ferrant, et d’Anne Roland. Ce baptême ne se confond pas avec la naissance du cultivateur de 1729–1799, que les arbres en ligne font fils de Joseph, marchand, et de Thérèse Mollie.",
+      "summary": "Claude François de Pingon, né en 1729 et mort en 1799, épouse le 28 août 1758 à Jujurieux Suzanne Geneviève Cattin, d’après l’arbre de Faust. Il est le père d’Augustin. Au mariage de son fils, en 1789, le registre le nomme « Sr Claude François de pingon », et il signe « De Pingon père ».\n\nL’inventaire de Jacquet, en 1990, décrit un litige de 1790 entre la demoiselle E. Grand, de Nantua, et le sieur C. F. Depingon, écuyer, demeurant à Aranc, dans la curialité du marquisat de Rougemont : les initiales et le lieu le désignent. La tradition en fait un cultivateur, et Jacquet documente au village ce style d’écuyer. En 1790, le nom s’écrit ainsi encore « Depingon », en un mot, avec la qualité d’écuyer. Pendant la Terreur (1793-1794), la famille abandonne la particule : en 1793, Jacquet nomme « J.B. Pingon », juge de paix du canton d’Aranc.\n\nLe 1er juin 1729, à Aranc, un autre Claude François est baptisé, fils de Joseph Pingon, maréchal-ferrant, et d’Anne Roland. Ce baptême ne se confond pas avec la naissance du cultivateur de 1729–1799, que les arbres en ligne font fils de Joseph, marchand, et de Thérèse Mollie.",
       "tags": [
         "écuyer",
         "père 1789"
@@ -2296,6 +2296,10 @@
         "Geneanet faust3",
         "Faure David-Nillet (14 enfants)",
         "Jacquet inventaire Aranc 1990 (C.F. Depingon écuyer)",
+        {
+          "label": "Commune d’Aranc, Gérard Jacquet, inventaire du patrimoine d’Aranc, 1990, page 7 du PDF",
+          "url": "https://www.aranc.info/app/download/3934495863/patrimoineArancInventaire1990.pdf#page=7"
+        },
         {
           "label": "Archives de l’Ain, registre d’Aranc, 1726–1729, vue 20, baptême du 1er juin 1729",
           "url": "https://www.archives.ain.fr/ark:/22231/vtae93f69dcef4ee6e9"
