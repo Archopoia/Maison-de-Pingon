@@ -1155,12 +1155,12 @@
     "en": "The elder line has stayed in Provence."
    },
    {
-    "fr": "En 1418, Jean de Pingon est le secrétaire et l’archiviste de la reine Yolande.",
-    "en": "In 1418, Jean de Pingon is Queen Yolande’s secretary and archivist."
+    "fr": "En 1418, Jean de Pingon est archiviste et secrétaire de la reine Yolande.",
+    "en": "In 1418, Jean de Pingon is Queen Yolande’s archivist and secretary."
    },
    {
-    "fr": "Il négocie le traité de dédition de Nice à la Savoie.",
-    "en": "He negotiates the treaty that cedes Nice to Savoy."
+    "fr": "C’est lui qui négociera le traité de dédition de Nice à la Savoie.",
+    "en": "It is he who will negotiate the treaty ceding Nice to Savoy."
    }
   ],
   "source": "scripts/films/crayon/recits_a.py : yolande ; data/family.json : jean-pingon-aix-1418",
