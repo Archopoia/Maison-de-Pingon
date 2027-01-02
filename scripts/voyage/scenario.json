@@ -887,8 +887,8 @@
     "en": "Jean de Pingon, Henry’s grandson, serves Louis of Savoy, baron of Vaud."
    },
    {
-    "fr": "Il reçoit 200 livres pour s’équiper : Jean de Pingon est fait chevalier.",
-    "en": "He is given 200 livres to equip himself: Jean de Pingon is made a knight."
+    "fr": "Le premier mercredi après la mi-carême 1295, il reçoit 200 livres pour s’équiper en chevalier.",
+    "en": "On the first Wednesday after Mid-Lent 1295, he is given 200 livres to equip himself as a knight."
    }
   ],
   "source": "scripts/films/crayon/recits_a.py : vaud ; data/family.json : jean-1295",
