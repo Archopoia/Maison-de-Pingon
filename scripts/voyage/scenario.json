@@ -3839,12 +3839,12 @@
   "travel": "Down from the snow on foot, slower and slower, to the shore.",
   "lines": [
    {
-    "fr": "Claude, Jean et Pierre-Henri ; Yannick et Pascal ; François.",
-    "en": "Claude, Jean and Pierre-Henri; Yannick and Pascal; François."
+    "fr": "Claude, Jean, Pierre-Henri et Pascal.",
+    "en": "Claude, Jean, Pierre-Henri and Pascal."
    },
    {
-    "fr": "Anne, Julia, Laureline, Louis, Charles, Hugues, Pierre, Guillaume, Alice et Claire.",
-    "en": "Anne, Julia, Laureline, Louis, Charles, Hugues, Pierre, Guillaume, Alice and Claire."
+    "fr": "Anne, Julia, Laureline, Louis, Charles, Hugues et Pierre.",
+    "en": "Anne, Julia, Laureline, Louis, Charles, Hugues and Pierre."
    },
    {
     "fr": "Ils viennent après tous les autres.",

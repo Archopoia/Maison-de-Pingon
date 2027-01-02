@@ -1,7 +1,7 @@
 """L'arbre vivant du voyage : pour chaque moment, le marcheur et ses proches du temps, d'après data/family.json.
 python3 scripts/voyage/arbre.py [voir]   écrit scripts/voyage/src/arbre.js ; « voir » affiche chaque arbre.
 Trait plein : acte ou arrêt ; pointillé : mémoire de la maison ou lien colligé, comme sur la page Arbre."""
-import json, re, sys, pathlib, collections
+import json, re, sys, pathlib, collections, copy
 R = pathlib.Path(__file__).resolve().parents[2]
 D = {p['id']: p for p in json.load(open(R / 'data/family.json'))['people']}
 S = json.load(open(R / 'scripts/voyage/scenario.json'))
@@ -147,6 +147,113 @@ def aujourdhui():
             pl[b] = (sum(xb) / len(xb), 1); xa.append(pl[b][0])
         pl[a] = (sum(xa) / len(xa) if xa else x, 0); x += pas if a != 'colette-marie' else 0
     return None, [], {i: (round(a * .605, 2), b) for i, (a, b) in pl.items()}, 2026
+def filtrer_pingon(O):
+    """Garde les Pingon, leurs conjoints et les ancêtres nécessaires à la continuité."""
+    def est_pingon(i):
+        return i in D and bool(re.search(r'pingon|pigon|picon|pico\b|dep[iy]ng', D[i].get('family') or '', re.I))
+
+    def parents(i):
+        return [p for p in D[i].get('parents', []) if p in D] if i in D else []
+
+    def conjoints(i):
+        return [p for p in D[i].get('spouses', []) if p in D] if i in D else []
+
+    def ancetres(i):
+        vus, pile = set(), list(parents(i))
+        while pile:
+            q = pile.pop()
+            if q not in vus:
+                vus.add(q); pile.extend(parents(q))
+        return vus
+
+    def mariee_dehors(i):
+        if not est_pingon(i) or D[i].get('sex') != 'F': return False
+        ep = conjoints(i)
+        if any(est_pingon(e) for e in ep): return False
+        enfants = [c for c in D[i].get('children', []) if c in D]
+        return bool(ep) or any(D[c].get('family') and not est_pingon(c) for c in enfants)
+
+    # Les ancêtres de la lignée actuelle restent, même si le nom a changé avant l'époque moderne.
+    lignee = set()
+    for i in ('hugues', 'anne-pierre', 'julia-pierre', 'pierre-1992'):
+        if i in D: lignee.update(ancetres(i)); lignee.add(i)
+
+    output = {}
+    for sid, original in O.items():
+        o = copy.deepcopy(original)
+        ids = [q[0] for q in o['p']]
+        if not ids:
+            output[sid] = o; continue
+        # Les premières scènes retracent les origines avant la fixation du nom.
+        if N.get(sid, 2026) < 1225:
+            output[sid] = o; continue
+
+        garder = {i for i in ids if est_pingon(i) and not mariee_dehors(i)}
+        # Une fille qui est le personnage principal de son moment reste pertinente dans cette scène.
+        garder.update(q[0] for q in o['p'] if q[3] == 2 and est_pingon(q[0]))
+
+        necessaires = set()
+        for i in garder:
+            necessaires.update(ancetres(i))
+        garder.update(i for i in ids if i in necessaires and (est_pingon(i) or i in lignee or any(
+            j in garder and i in parents(j) for j in ids)))
+
+        # Conjoints montrés des membres conservés ; pas les maris des filles mariées hors de la Maison,
+        # sauf si cette fille est elle-même le sujet du moment.
+        membres = set(garder)
+        for i in ids:
+            if i in garder: continue
+            for e in conjoints(i):
+                if e in membres and est_pingon(e):
+                    if not mariee_dehors(e) or any(q[0] == e and q[3] == 2 for q in o['p']):
+                        garder.add(i)
+        # Scènes dont le personnage central appartient à une branche alliée ancêtre de la Maison.
+        for q in o['p']:
+            if q[3] == 2 and q[0] in lignee:
+                garder.add(q[0])
+
+        if len(garder) == len(ids):
+            output[sid] = o; continue
+        # Les parents d'une épouse venue d'une autre famille ne font pas partie de la lignée.
+        for i in list(garder):
+            if i not in lignee and not est_pingon(i) and i in D:
+                epoux = any(e in garder and est_pingon(e) for e in conjoints(i))
+                if not epoux:
+                    garder.remove(i)
+
+        if not garder:
+            # Une scène ancienne consacrée à la recherche des origines garde son personnage.
+            if not any(est_pingon(i) for i in ids):
+                output[sid] = original; continue
+
+        o['p'] = [q for q in o['p'] if q[0] in garder]
+        o['c'] = [c for c in o['c'] if c[0] in garder and c[1] in garder]
+        liens = []
+        for ps, i, dots in o['d']:
+            remaining = [q for q in ps if q in garder]
+            if i in garder and remaining: liens.append([remaining, i, dots])
+        o['d'] = liens
+
+        if sid == 'aujourdhui' and o['p']:
+            # Maurice et Pascal à gauche ; Pierre-Joseph et ses descendants à droite.
+            positions = {
+                'maurice': (.10, 0), 'pierre-joseph': (2.60, 0),
+                'pascal': (.10, 1), 'claude-pj': (1.05, 1),
+                'pierre-1952': (2.00, 1), 'jean-1952': (3.40, 1),
+                'pierre-1992': (.10, 2),
+                'anne-pierre': (1.80, 2), 'julia-pierre': (2.20, 2.94),
+                'laureline': (2.85, 2), 'louis-jean': (3.23, 2.47),
+                'charles-jean': (3.61, 2.94), 'hugues': (4.00, 2),
+            }
+            for q in o['p']:
+                if q[0] in positions: q[1], q[2] = positions[q[0]]
+        elif o['p']:
+            gauche = min(q[1] for q in o['p'])
+            if gauche > 0:
+                for q in o['p']: q[1] = round(q[1] - gauche, 2)
+        output[sid] = o
+    return output
+
 O, noms, avant, avant_id = {}, {}, None, [None]
 for s in S:
     a = aujourdhui() if s['id'] == 'aujourdhui' else arbre(s, avant)
@@ -163,6 +270,8 @@ for s in S:
             d.append([ps, i, 0 if st.get(ps[0]) in ('acte', 'arret') else 1])
     for i in pl: noms[i] = nom(i)
     O[s['id']] = {'p': [[i, x, y, 2 if i == w and s['id'] != 'aujourdhui' else 1 if i in dits else 0, 0 if VIVANT(i) or i == 'maurice' else 1 if (MORT(i) or NE.get(i, n) + 72) < n else 0] for i, (x, y) in pl.items()], 'c': c, 'd': d}
+O = filtrer_pingon(O)
+noms = {i: v for i, v in noms.items() if any(q[0] == i for o in O.values() for q in o['p'])}
 j = lambda o: json.dumps(o, ensure_ascii=False, separators=(',', ':'))
 (R / 'scripts/voyage/src/arbre.js').write_text('// Écrit par scripts/voyage/arbre.py. p : personne, colonne, rang, 2 marcheur 1 présent, 1 mort ; c : couples ; d : parents, enfant, 1 pointillé.\nexport const NOMS = {\n' + ',\n'.join(j(k) + ':' + j(v) for k, v in sorted(noms.items())) + '\n};\nexport const ARBRE = {\n' + ',\n'.join(j(k) + ':' + j(v) for k, v in O.items()) + '\n};\n', encoding='utf8')
 if 'voir' in sys.argv:
