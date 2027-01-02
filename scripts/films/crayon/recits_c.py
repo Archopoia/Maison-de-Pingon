@@ -170,7 +170,7 @@ D = [
  "On 19 May 1695, [victor-amedee-pingon|Victor-Amédée], almost eighty, confirms the gift of his property to [louis-prangin-1634|Louis], of Prangin, “to keep his goods in the house and family of Pingon”. In 1712, [francois-duines|François], of Annecy, gives everything to [antoine-pere-gaspard|Antoine], Louis’s son.",
  [("pingon-1616:0", "1695. Au château de Pingon, Victor-Amédée n’a plus de fils pour lui succéder.", "1695. At the castle of Pingon, Victor-Amédée has no son left to succeed him."),
   ("prangin-1674:2", "Il donne tout à son cousin Louis, de Prangin.", "He gives everything to his cousin Louis, of Prangin."),
-  ("annecy-1637:4", "En 1712, à Annecy, François fait de même.", "In 1712, at Annecy, François does the same."),
+  ("annecy-1637:4", "En 1712, François, d’Annecy, déshérite ses deux filles et donne tout à la branche de Prangin.", "In 1712, François, of Annecy, disinherits his two daughters and gives everything to the Prangin branch."),
   ("prangin-1674:4", "Antoine réunit les branches, « dans la maison et famille de Pingon ».", "Antoine brings the branches together, “in the house and family of Pingon”.")]),
 ("ferney", "danse", "C", 18, "La comédie chez Voltaire, 1765", "A play at Voltaire’s, 1765",
  "Le 25 septembre 1765, Voltaire invite [louise-malyvert|la comtesse de Pingon] et toute une noce au théâtre de Ferney : « Je voudrais avoir des lits pour vous, pour les jeunes mariées… mais je n’ai que des pierres et des maçons. » [hiacynthe-sallenoves|Hyacinthe] est son voisin à Feuillasse.",

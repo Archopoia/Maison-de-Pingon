@@ -405,7 +405,7 @@ add(P(
     sex="M",
     branch="savoy",
     occupation="Seigneur de Duines, Cornillon et Marthod",
-    summary="Fils d’Antoine-François de Pingon, François est seigneur de Duines, Cornillon et Marthod. En 1702, il revendique la succession de Claude-Eugène. En 1712, il fait donation universelle de tous ses biens à son cousin au cinquième degré, noble Antoine de Pingon, seigneur de Prangin. À la fin de 1714, il est âgé et malade à Annecy. Le tapuscrit le dit dernier mâle descendant en ligne directe d’Emmanuel-Philibert après 1699, dans cette branche.",
+    summary="Fils d’Antoine-François de Pingon, François est seigneur de Duines, Cornillon et Marthod. En 1702, il revendique la succession de Claude-Eugène. En 1712, les trois fils de François sont morts ; il déshérite ses deux filles et fait donation universelle de tous ses biens à son cousin au cinquième degré, noble Antoine de Pingon, seigneur de Prangin, pour que le nom demeure. À la fin de 1714, il est âgé et malade à Annecy. Le tapuscrit le dit dernier mâle descendant en ligne directe d’Emmanuel-Philibert après 1699, dans cette branche.",
     tags=["1702", "1712", "Duines", "Annecy"],
     parents=["antoine-francois-annecy"],
     parentLinks=[
@@ -919,7 +919,7 @@ en_put("charles-auguste-avocat-annecy",
        "Eldest son of Antoine-François de Pingon, Charles-Auguste is an advocate at the sovereign Senate of Savoy. He dies before his father, who dies at Annecy on 16 September 1663.")
 en_put("francois-duines",
        "Lord of Duines, Cornillon and Marthod",
-       "Son of Antoine-François de Pingon, François is lord of Duines, Cornillon and Marthod. In 1702 he claims the succession of Claude-Eugène. In 1712 he makes a universal donation of all his goods to his cousin in the fifth degree, noble Antoine de Pingon, lord of Prangin. At the end of 1714 he is aged and ill at Annecy. The typescript calls him the last male descendant in the direct line of Emmanuel-Philibert after 1699, in this branch.",
+       "Son of Antoine-François de Pingon, François is lord of Duines, Cornillon and Marthod. In 1702 he claims the succession of Claude-Eugène. By 1712, François’s three sons are dead; he disinherits his two daughters and makes a universal donation of all his goods to his cousin in the fifth degree, noble Antoine de Pingon, lord of Prangin, so that the name endures. At the end of 1714 he is aged and ill at Annecy. The typescript calls him the last male descendant in the direct line of Emmanuel-Philibert after 1699, in this branch.",
        "Universal donation of 1712 to Antoine de Pingon, lord of Prangin. Aged and ill at Annecy at the end of 1714.")
 en_put("jean-francois-annecy-1663",
        "Younger son of Antoine-François",
